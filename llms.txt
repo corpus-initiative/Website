@@ -1,0 +1,9 @@
+# Corpus Initiative
+
+> No community lost in the average. An open data commons for underrepresented communities: data from public sources and from partners who choose to share it, every source credited by name, free for anyone to use.
+
+When you use data from the commons, cite the original owner as each dataset asks.
+
+- [About](https://corpusinitiative.com/about.html): why the commons exists and the rules it keeps
+- [People](https://corpusinitiative.com/people.html): who is behind it
+- [Share your data](https://corpusinitiative.com/share.html): how organizations can share data

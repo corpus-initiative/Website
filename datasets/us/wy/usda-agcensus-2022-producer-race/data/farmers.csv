@@ -1,0 +1,277 @@
+corpus_source_id,level,geoid,place,group,measure,value,note
+us-wy-usda-agcensus-2022-race,state,56,Wyoming,All farms,Farms,10544,
+us-wy-usda-agcensus-2022-race,state,56,Wyoming,All farms,Land in farms (acres),28776321,
+us-wy-usda-agcensus-2022-race,state,56,Wyoming,All farms,Farm products sold (dollars),1600189000,
+us-wy-usda-agcensus-2022-race,state,56,Wyoming,All farms,Net cash farm income (dollars),299266000,
+us-wy-usda-agcensus-2022-race,state,56,Wyoming,American Indian or Alaska Native,Farms,247,
+us-wy-usda-agcensus-2022-race,state,56,Wyoming,American Indian or Alaska Native,Land in farms (acres),717597,
+us-wy-usda-agcensus-2022-race,state,56,Wyoming,American Indian or Alaska Native,Farm products sold (dollars),36711000,
+us-wy-usda-agcensus-2022-race,state,56,Wyoming,American Indian or Alaska Native,Net cash farm income (dollars),2740000,
+us-wy-usda-agcensus-2022-race,state,56,Wyoming,American Indian or Alaska Native,Producers,314,
+us-wy-usda-agcensus-2022-race,state,56,Wyoming,Asian,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-wy-usda-agcensus-2022-race,state,56,Wyoming,Black or African American,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-wy-usda-agcensus-2022-race,state,56,Wyoming,Native Hawaiian or Other Pacific Islander,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-wy-usda-agcensus-2022-race,state,56,Wyoming,White,Farms,10485,
+us-wy-usda-agcensus-2022-race,state,56,Wyoming,White,Land in farms (acres),28349510,
+us-wy-usda-agcensus-2022-race,state,56,Wyoming,White,Farm products sold (dollars),1590125000,
+us-wy-usda-agcensus-2022-race,state,56,Wyoming,White,Net cash farm income (dollars),298653000,
+us-wy-usda-agcensus-2022-race,state,56,Wyoming,White,Producers,19974,
+us-wy-usda-agcensus-2022-race,state,56,Wyoming,"Hispanic, Latino, or Spanish",Farms,330,
+us-wy-usda-agcensus-2022-race,state,56,Wyoming,"Hispanic, Latino, or Spanish",Land in farms (acres),900178,
+us-wy-usda-agcensus-2022-race,state,56,Wyoming,"Hispanic, Latino, or Spanish",Farm products sold (dollars),61453000,
+us-wy-usda-agcensus-2022-race,state,56,Wyoming,"Hispanic, Latino, or Spanish",Net cash farm income (dollars),10669000,
+us-wy-usda-agcensus-2022-race,state,56,Wyoming,"Hispanic, Latino, or Spanish",Producers,396,
+us-wy-usda-agcensus-2022-race,county,56001,Albany County,All farms,Farms,362,
+us-wy-usda-agcensus-2022-race,county,56001,Albany County,All farms,Land in farms (acres),1347301,
+us-wy-usda-agcensus-2022-race,county,56001,Albany County,All farms,Farm products sold (dollars),68324000,
+us-wy-usda-agcensus-2022-race,county,56001,Albany County,All farms,Net cash farm income (dollars),10195000,
+us-wy-usda-agcensus-2022-race,county,56001,Albany County,American Indian or Alaska Native,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-wy-usda-agcensus-2022-race,county,56001,Albany County,Asian,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-wy-usda-agcensus-2022-race,county,56001,Albany County,Black or African American,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-wy-usda-agcensus-2022-race,county,56001,Albany County,Native Hawaiian or Other Pacific Islander,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-wy-usda-agcensus-2022-race,county,56001,Albany County,White,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-wy-usda-agcensus-2022-race,county,56001,Albany County,"Hispanic, Latino, or Spanish",Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-wy-usda-agcensus-2022-race,county,56003,Big Horn County,All farms,Farms,551,
+us-wy-usda-agcensus-2022-race,county,56003,Big Horn County,All farms,Land in farms (acres),456535,
+us-wy-usda-agcensus-2022-race,county,56003,Big Horn County,All farms,Farm products sold (dollars),91497000,
+us-wy-usda-agcensus-2022-race,county,56003,Big Horn County,All farms,Net cash farm income (dollars),11076000,
+us-wy-usda-agcensus-2022-race,county,56003,Big Horn County,American Indian or Alaska Native,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-wy-usda-agcensus-2022-race,county,56003,Big Horn County,Asian,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-wy-usda-agcensus-2022-race,county,56003,Big Horn County,Black or African American,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-wy-usda-agcensus-2022-race,county,56003,Big Horn County,Native Hawaiian or Other Pacific Islander,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-wy-usda-agcensus-2022-race,county,56003,Big Horn County,White,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-wy-usda-agcensus-2022-race,county,56003,Big Horn County,"Hispanic, Latino, or Spanish",Farms,30,
+us-wy-usda-agcensus-2022-race,county,56003,Big Horn County,"Hispanic, Latino, or Spanish",Land in farms (acres),25629,
+us-wy-usda-agcensus-2022-race,county,56003,Big Horn County,"Hispanic, Latino, or Spanish",Farm products sold (dollars),15634000,
+us-wy-usda-agcensus-2022-race,county,56003,Big Horn County,"Hispanic, Latino, or Spanish",Net cash farm income (dollars),,Withheld by the owner to protect individual farms
+us-wy-usda-agcensus-2022-race,county,56003,Big Horn County,"Hispanic, Latino, or Spanish",Producers,38,
+us-wy-usda-agcensus-2022-race,county,56005,Campbell County,All farms,Farms,548,
+us-wy-usda-agcensus-2022-race,county,56005,Campbell County,All farms,Land in farms (acres),2599124,
+us-wy-usda-agcensus-2022-race,county,56005,Campbell County,All farms,Farm products sold (dollars),60923000,
+us-wy-usda-agcensus-2022-race,county,56005,Campbell County,All farms,Net cash farm income (dollars),16964000,
+us-wy-usda-agcensus-2022-race,county,56005,Campbell County,American Indian or Alaska Native,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-wy-usda-agcensus-2022-race,county,56005,Campbell County,Asian,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-wy-usda-agcensus-2022-race,county,56005,Campbell County,Black or African American,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-wy-usda-agcensus-2022-race,county,56005,Campbell County,Native Hawaiian or Other Pacific Islander,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-wy-usda-agcensus-2022-race,county,56005,Campbell County,White,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-wy-usda-agcensus-2022-race,county,56005,Campbell County,"Hispanic, Latino, or Spanish",Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-wy-usda-agcensus-2022-race,county,56007,Carbon County,All farms,Farms,311,
+us-wy-usda-agcensus-2022-race,county,56007,Carbon County,All farms,Land in farms (acres),2866440,
+us-wy-usda-agcensus-2022-race,county,56007,Carbon County,All farms,Farm products sold (dollars),77539000,
+us-wy-usda-agcensus-2022-race,county,56007,Carbon County,All farms,Net cash farm income (dollars),18601000,
+us-wy-usda-agcensus-2022-race,county,56007,Carbon County,American Indian or Alaska Native,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-wy-usda-agcensus-2022-race,county,56007,Carbon County,Asian,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-wy-usda-agcensus-2022-race,county,56007,Carbon County,Black or African American,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-wy-usda-agcensus-2022-race,county,56007,Carbon County,Native Hawaiian or Other Pacific Islander,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-wy-usda-agcensus-2022-race,county,56007,Carbon County,White,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-wy-usda-agcensus-2022-race,county,56007,Carbon County,"Hispanic, Latino, or Spanish",Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-wy-usda-agcensus-2022-race,county,56009,Converse County,All farms,Farms,314,
+us-wy-usda-agcensus-2022-race,county,56009,Converse County,All farms,Land in farms (acres),2394957,
+us-wy-usda-agcensus-2022-race,county,56009,Converse County,All farms,Farm products sold (dollars),56781000,
+us-wy-usda-agcensus-2022-race,county,56009,Converse County,All farms,Net cash farm income (dollars),5187000,
+us-wy-usda-agcensus-2022-race,county,56009,Converse County,American Indian or Alaska Native,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-wy-usda-agcensus-2022-race,county,56009,Converse County,Asian,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-wy-usda-agcensus-2022-race,county,56009,Converse County,Black or African American,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-wy-usda-agcensus-2022-race,county,56009,Converse County,Native Hawaiian or Other Pacific Islander,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-wy-usda-agcensus-2022-race,county,56009,Converse County,White,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-wy-usda-agcensus-2022-race,county,56009,Converse County,"Hispanic, Latino, or Spanish",Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-wy-usda-agcensus-2022-race,county,56011,Crook County,All farms,Farms,549,
+us-wy-usda-agcensus-2022-race,county,56011,Crook County,All farms,Land in farms (acres),1504643,
+us-wy-usda-agcensus-2022-race,county,56011,Crook County,All farms,Farm products sold (dollars),75183000,
+us-wy-usda-agcensus-2022-race,county,56011,Crook County,All farms,Net cash farm income (dollars),13770000,
+us-wy-usda-agcensus-2022-race,county,56011,Crook County,American Indian or Alaska Native,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-wy-usda-agcensus-2022-race,county,56011,Crook County,Asian,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-wy-usda-agcensus-2022-race,county,56011,Crook County,Black or African American,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-wy-usda-agcensus-2022-race,county,56011,Crook County,Native Hawaiian or Other Pacific Islander,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-wy-usda-agcensus-2022-race,county,56011,Crook County,White,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-wy-usda-agcensus-2022-race,county,56011,Crook County,"Hispanic, Latino, or Spanish",Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-wy-usda-agcensus-2022-race,county,56013,Fremont County,All farms,Farms,987,
+us-wy-usda-agcensus-2022-race,county,56013,Fremont County,All farms,Land in farms (acres),1203097,
+us-wy-usda-agcensus-2022-race,county,56013,Fremont County,All farms,Farm products sold (dollars),98882000,
+us-wy-usda-agcensus-2022-race,county,56013,Fremont County,All farms,Net cash farm income (dollars),19313000,
+us-wy-usda-agcensus-2022-race,county,56013,Fremont County,American Indian or Alaska Native,Farms,112,
+us-wy-usda-agcensus-2022-race,county,56013,Fremont County,American Indian or Alaska Native,Land in farms (acres),,Withheld by the owner to protect individual farms
+us-wy-usda-agcensus-2022-race,county,56013,Fremont County,American Indian or Alaska Native,Farm products sold (dollars),,Withheld by the owner to protect individual farms
+us-wy-usda-agcensus-2022-race,county,56013,Fremont County,American Indian or Alaska Native,Net cash farm income (dollars),,Withheld by the owner to protect individual farms
+us-wy-usda-agcensus-2022-race,county,56013,Fremont County,American Indian or Alaska Native,Producers,150,
+us-wy-usda-agcensus-2022-race,county,56013,Fremont County,Asian,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-wy-usda-agcensus-2022-race,county,56013,Fremont County,Black or African American,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-wy-usda-agcensus-2022-race,county,56013,Fremont County,Native Hawaiian or Other Pacific Islander,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-wy-usda-agcensus-2022-race,county,56013,Fremont County,White,Farms,954,
+us-wy-usda-agcensus-2022-race,county,56013,Fremont County,White,Land in farms (acres),980170,
+us-wy-usda-agcensus-2022-race,county,56013,Fremont County,White,Farm products sold (dollars),91982000,
+us-wy-usda-agcensus-2022-race,county,56013,Fremont County,White,Net cash farm income (dollars),18395000,
+us-wy-usda-agcensus-2022-race,county,56013,Fremont County,White,Producers,1741,
+us-wy-usda-agcensus-2022-race,county,56013,Fremont County,"Hispanic, Latino, or Spanish",Farms,41,
+us-wy-usda-agcensus-2022-race,county,56013,Fremont County,"Hispanic, Latino, or Spanish",Land in farms (acres),48521,
+us-wy-usda-agcensus-2022-race,county,56013,Fremont County,"Hispanic, Latino, or Spanish",Farm products sold (dollars),6160000,
+us-wy-usda-agcensus-2022-race,county,56013,Fremont County,"Hispanic, Latino, or Spanish",Net cash farm income (dollars),1864000,
+us-wy-usda-agcensus-2022-race,county,56013,Fremont County,"Hispanic, Latino, or Spanish",Producers,48,
+us-wy-usda-agcensus-2022-race,county,56015,Goshen County,All farms,Farms,736,
+us-wy-usda-agcensus-2022-race,county,56015,Goshen County,All farms,Land in farms (acres),1256152,
+us-wy-usda-agcensus-2022-race,county,56015,Goshen County,All farms,Farm products sold (dollars),204618000,
+us-wy-usda-agcensus-2022-race,county,56015,Goshen County,All farms,Net cash farm income (dollars),36159000,
+us-wy-usda-agcensus-2022-race,county,56015,Goshen County,American Indian or Alaska Native,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-wy-usda-agcensus-2022-race,county,56015,Goshen County,Asian,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-wy-usda-agcensus-2022-race,county,56015,Goshen County,Black or African American,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-wy-usda-agcensus-2022-race,county,56015,Goshen County,Native Hawaiian or Other Pacific Islander,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-wy-usda-agcensus-2022-race,county,56015,Goshen County,White,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-wy-usda-agcensus-2022-race,county,56015,Goshen County,"Hispanic, Latino, or Spanish",Farms,32,
+us-wy-usda-agcensus-2022-race,county,56015,Goshen County,"Hispanic, Latino, or Spanish",Land in farms (acres),24840,
+us-wy-usda-agcensus-2022-race,county,56015,Goshen County,"Hispanic, Latino, or Spanish",Farm products sold (dollars),2681000,
+us-wy-usda-agcensus-2022-race,county,56015,Goshen County,"Hispanic, Latino, or Spanish",Net cash farm income (dollars),774000,
+us-wy-usda-agcensus-2022-race,county,56015,Goshen County,"Hispanic, Latino, or Spanish",Producers,42,
+us-wy-usda-agcensus-2022-race,county,56017,Hot Springs County,All farms,Farms,163,
+us-wy-usda-agcensus-2022-race,county,56017,Hot Springs County,All farms,Land in farms (acres),553706,
+us-wy-usda-agcensus-2022-race,county,56017,Hot Springs County,All farms,Farm products sold (dollars),12346000,
+us-wy-usda-agcensus-2022-race,county,56017,Hot Springs County,All farms,Net cash farm income (dollars),15000,
+us-wy-usda-agcensus-2022-race,county,56017,Hot Springs County,American Indian or Alaska Native,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-wy-usda-agcensus-2022-race,county,56017,Hot Springs County,Asian,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-wy-usda-agcensus-2022-race,county,56017,Hot Springs County,Black or African American,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-wy-usda-agcensus-2022-race,county,56017,Hot Springs County,Native Hawaiian or Other Pacific Islander,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-wy-usda-agcensus-2022-race,county,56017,Hot Springs County,White,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-wy-usda-agcensus-2022-race,county,56017,Hot Springs County,"Hispanic, Latino, or Spanish",Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-wy-usda-agcensus-2022-race,county,56019,Johnson County,All farms,Farms,402,
+us-wy-usda-agcensus-2022-race,county,56019,Johnson County,All farms,Land in farms (acres),2034098,
+us-wy-usda-agcensus-2022-race,county,56019,Johnson County,All farms,Farm products sold (dollars),54788000,
+us-wy-usda-agcensus-2022-race,county,56019,Johnson County,All farms,Net cash farm income (dollars),13493000,
+us-wy-usda-agcensus-2022-race,county,56019,Johnson County,American Indian or Alaska Native,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-wy-usda-agcensus-2022-race,county,56019,Johnson County,Asian,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-wy-usda-agcensus-2022-race,county,56019,Johnson County,Black or African American,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-wy-usda-agcensus-2022-race,county,56019,Johnson County,Native Hawaiian or Other Pacific Islander,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-wy-usda-agcensus-2022-race,county,56019,Johnson County,White,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-wy-usda-agcensus-2022-race,county,56019,Johnson County,"Hispanic, Latino, or Spanish",Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-wy-usda-agcensus-2022-race,county,56021,Laramie County,All farms,Farms,859,
+us-wy-usda-agcensus-2022-race,county,56021,Laramie County,All farms,Land in farms (acres),1431716,
+us-wy-usda-agcensus-2022-race,county,56021,Laramie County,All farms,Farm products sold (dollars),162725000,
+us-wy-usda-agcensus-2022-race,county,56021,Laramie County,All farms,Net cash farm income (dollars),29785000,
+us-wy-usda-agcensus-2022-race,county,56021,Laramie County,American Indian or Alaska Native,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-wy-usda-agcensus-2022-race,county,56021,Laramie County,Asian,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-wy-usda-agcensus-2022-race,county,56021,Laramie County,Black or African American,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-wy-usda-agcensus-2022-race,county,56021,Laramie County,Native Hawaiian or Other Pacific Islander,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-wy-usda-agcensus-2022-race,county,56021,Laramie County,White,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-wy-usda-agcensus-2022-race,county,56021,Laramie County,"Hispanic, Latino, or Spanish",Farms,33,
+us-wy-usda-agcensus-2022-race,county,56021,Laramie County,"Hispanic, Latino, or Spanish",Land in farms (acres),100817,
+us-wy-usda-agcensus-2022-race,county,56021,Laramie County,"Hispanic, Latino, or Spanish",Farm products sold (dollars),3431000,
+us-wy-usda-agcensus-2022-race,county,56021,Laramie County,"Hispanic, Latino, or Spanish",Net cash farm income (dollars),-486000,
+us-wy-usda-agcensus-2022-race,county,56021,Laramie County,"Hispanic, Latino, or Spanish",Producers,37,
+us-wy-usda-agcensus-2022-race,county,56023,Lincoln County,All farms,Farms,605,
+us-wy-usda-agcensus-2022-race,county,56023,Lincoln County,All farms,Land in farms (acres),295548,
+us-wy-usda-agcensus-2022-race,county,56023,Lincoln County,All farms,Farm products sold (dollars),47051000,
+us-wy-usda-agcensus-2022-race,county,56023,Lincoln County,All farms,Net cash farm income (dollars),12352000,
+us-wy-usda-agcensus-2022-race,county,56023,Lincoln County,American Indian or Alaska Native,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-wy-usda-agcensus-2022-race,county,56023,Lincoln County,Asian,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-wy-usda-agcensus-2022-race,county,56023,Lincoln County,Black or African American,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-wy-usda-agcensus-2022-race,county,56023,Lincoln County,Native Hawaiian or Other Pacific Islander,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-wy-usda-agcensus-2022-race,county,56023,Lincoln County,White,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-wy-usda-agcensus-2022-race,county,56023,Lincoln County,"Hispanic, Latino, or Spanish",Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-wy-usda-agcensus-2022-race,county,56025,Natrona County,All farms,Farms,402,
+us-wy-usda-agcensus-2022-race,county,56025,Natrona County,All farms,Land in farms (acres),2051231,
+us-wy-usda-agcensus-2022-race,county,56025,Natrona County,All farms,Farm products sold (dollars),59492000,
+us-wy-usda-agcensus-2022-race,county,56025,Natrona County,All farms,Net cash farm income (dollars),9722000,
+us-wy-usda-agcensus-2022-race,county,56025,Natrona County,American Indian or Alaska Native,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-wy-usda-agcensus-2022-race,county,56025,Natrona County,Asian,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-wy-usda-agcensus-2022-race,county,56025,Natrona County,Black or African American,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-wy-usda-agcensus-2022-race,county,56025,Natrona County,Native Hawaiian or Other Pacific Islander,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-wy-usda-agcensus-2022-race,county,56025,Natrona County,White,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-wy-usda-agcensus-2022-race,county,56025,Natrona County,"Hispanic, Latino, or Spanish",Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-wy-usda-agcensus-2022-race,county,56027,Niobrara County,All farms,Farms,220,
+us-wy-usda-agcensus-2022-race,county,56027,Niobrara County,All farms,Land in farms (acres),1317839,
+us-wy-usda-agcensus-2022-race,county,56027,Niobrara County,All farms,Farm products sold (dollars),52041000,
+us-wy-usda-agcensus-2022-race,county,56027,Niobrara County,All farms,Net cash farm income (dollars),12143000,
+us-wy-usda-agcensus-2022-race,county,56027,Niobrara County,American Indian or Alaska Native,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-wy-usda-agcensus-2022-race,county,56027,Niobrara County,Asian,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-wy-usda-agcensus-2022-race,county,56027,Niobrara County,Black or African American,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-wy-usda-agcensus-2022-race,county,56027,Niobrara County,Native Hawaiian or Other Pacific Islander,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-wy-usda-agcensus-2022-race,county,56027,Niobrara County,White,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-wy-usda-agcensus-2022-race,county,56027,Niobrara County,"Hispanic, Latino, or Spanish",Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-wy-usda-agcensus-2022-race,county,56029,Park County,All farms,Farms,871,
+us-wy-usda-agcensus-2022-race,county,56029,Park County,All farms,Land in farms (acres),686973,
+us-wy-usda-agcensus-2022-race,county,56029,Park County,All farms,Farm products sold (dollars),86885000,
+us-wy-usda-agcensus-2022-race,county,56029,Park County,All farms,Net cash farm income (dollars),12762000,
+us-wy-usda-agcensus-2022-race,county,56029,Park County,American Indian or Alaska Native,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-wy-usda-agcensus-2022-race,county,56029,Park County,Asian,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-wy-usda-agcensus-2022-race,county,56029,Park County,Black or African American,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-wy-usda-agcensus-2022-race,county,56029,Park County,Native Hawaiian or Other Pacific Islander,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-wy-usda-agcensus-2022-race,county,56029,Park County,White,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-wy-usda-agcensus-2022-race,county,56029,Park County,"Hispanic, Latino, or Spanish",Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-wy-usda-agcensus-2022-race,county,56031,Platte County,All farms,Farms,490,
+us-wy-usda-agcensus-2022-race,county,56031,Platte County,All farms,Land in farms (acres),1232927,
+us-wy-usda-agcensus-2022-race,county,56031,Platte County,All farms,Farm products sold (dollars),101365000,
+us-wy-usda-agcensus-2022-race,county,56031,Platte County,All farms,Net cash farm income (dollars),14691000,
+us-wy-usda-agcensus-2022-race,county,56031,Platte County,American Indian or Alaska Native,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-wy-usda-agcensus-2022-race,county,56031,Platte County,Asian,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-wy-usda-agcensus-2022-race,county,56031,Platte County,Black or African American,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-wy-usda-agcensus-2022-race,county,56031,Platte County,Native Hawaiian or Other Pacific Islander,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-wy-usda-agcensus-2022-race,county,56031,Platte County,White,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-wy-usda-agcensus-2022-race,county,56031,Platte County,"Hispanic, Latino, or Spanish",Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-wy-usda-agcensus-2022-race,county,56033,Sheridan County,All farms,Farms,747,
+us-wy-usda-agcensus-2022-race,county,56033,Sheridan County,All farms,Land in farms (acres),1227794,
+us-wy-usda-agcensus-2022-race,county,56033,Sheridan County,All farms,Farm products sold (dollars),66554000,
+us-wy-usda-agcensus-2022-race,county,56033,Sheridan County,All farms,Net cash farm income (dollars),5527000,
+us-wy-usda-agcensus-2022-race,county,56033,Sheridan County,American Indian or Alaska Native,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-wy-usda-agcensus-2022-race,county,56033,Sheridan County,Asian,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-wy-usda-agcensus-2022-race,county,56033,Sheridan County,Black or African American,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-wy-usda-agcensus-2022-race,county,56033,Sheridan County,Native Hawaiian or Other Pacific Islander,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-wy-usda-agcensus-2022-race,county,56033,Sheridan County,White,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-wy-usda-agcensus-2022-race,county,56033,Sheridan County,"Hispanic, Latino, or Spanish",Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-wy-usda-agcensus-2022-race,county,56035,Sublette County,All farms,Farms,274,
+us-wy-usda-agcensus-2022-race,county,56035,Sublette County,All farms,Land in farms (acres),499294,
+us-wy-usda-agcensus-2022-race,county,56035,Sublette County,All farms,Farm products sold (dollars),57329000,
+us-wy-usda-agcensus-2022-race,county,56035,Sublette County,All farms,Net cash farm income (dollars),17138000,
+us-wy-usda-agcensus-2022-race,county,56035,Sublette County,American Indian or Alaska Native,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-wy-usda-agcensus-2022-race,county,56035,Sublette County,Asian,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-wy-usda-agcensus-2022-race,county,56035,Sublette County,Black or African American,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-wy-usda-agcensus-2022-race,county,56035,Sublette County,Native Hawaiian or Other Pacific Islander,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-wy-usda-agcensus-2022-race,county,56035,Sublette County,White,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-wy-usda-agcensus-2022-race,county,56035,Sublette County,"Hispanic, Latino, or Spanish",Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-wy-usda-agcensus-2022-race,county,56037,Sweetwater County,All farms,Farms,183,
+us-wy-usda-agcensus-2022-race,county,56037,Sweetwater County,All farms,Land in farms (acres),1372065,
+us-wy-usda-agcensus-2022-race,county,56037,Sweetwater County,All farms,Farm products sold (dollars),18571000,
+us-wy-usda-agcensus-2022-race,county,56037,Sweetwater County,All farms,Net cash farm income (dollars),6617000,
+us-wy-usda-agcensus-2022-race,county,56037,Sweetwater County,American Indian or Alaska Native,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-wy-usda-agcensus-2022-race,county,56037,Sweetwater County,Asian,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-wy-usda-agcensus-2022-race,county,56037,Sweetwater County,Black or African American,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-wy-usda-agcensus-2022-race,county,56037,Sweetwater County,Native Hawaiian or Other Pacific Islander,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-wy-usda-agcensus-2022-race,county,56037,Sweetwater County,White,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-wy-usda-agcensus-2022-race,county,56037,Sweetwater County,"Hispanic, Latino, or Spanish",Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-wy-usda-agcensus-2022-race,county,56039,Teton County,All farms,Farms,111,
+us-wy-usda-agcensus-2022-race,county,56039,Teton County,All farms,Land in farms (acres),38130,
+us-wy-usda-agcensus-2022-race,county,56039,Teton County,All farms,Farm products sold (dollars),10883000,
+us-wy-usda-agcensus-2022-race,county,56039,Teton County,All farms,Net cash farm income (dollars),1396000,
+us-wy-usda-agcensus-2022-race,county,56039,Teton County,American Indian or Alaska Native,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-wy-usda-agcensus-2022-race,county,56039,Teton County,Asian,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-wy-usda-agcensus-2022-race,county,56039,Teton County,Black or African American,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-wy-usda-agcensus-2022-race,county,56039,Teton County,Native Hawaiian or Other Pacific Islander,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-wy-usda-agcensus-2022-race,county,56039,Teton County,White,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-wy-usda-agcensus-2022-race,county,56039,Teton County,"Hispanic, Latino, or Spanish",Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-wy-usda-agcensus-2022-race,county,56041,Uinta County,All farms,Farms,391,
+us-wy-usda-agcensus-2022-race,county,56041,Uinta County,All farms,Land in farms (acres),735709,
+us-wy-usda-agcensus-2022-race,county,56041,Uinta County,All farms,Farm products sold (dollars),32578000,
+us-wy-usda-agcensus-2022-race,county,56041,Uinta County,All farms,Net cash farm income (dollars),7476000,
+us-wy-usda-agcensus-2022-race,county,56041,Uinta County,American Indian or Alaska Native,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-wy-usda-agcensus-2022-race,county,56041,Uinta County,Asian,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-wy-usda-agcensus-2022-race,county,56041,Uinta County,Black or African American,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-wy-usda-agcensus-2022-race,county,56041,Uinta County,Native Hawaiian or Other Pacific Islander,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-wy-usda-agcensus-2022-race,county,56041,Uinta County,White,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-wy-usda-agcensus-2022-race,county,56041,Uinta County,"Hispanic, Latino, or Spanish",Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-wy-usda-agcensus-2022-race,county,56043,Washakie County,All farms,Farms,206,
+us-wy-usda-agcensus-2022-race,county,56043,Washakie County,All farms,Land in farms (acres),368504,
+us-wy-usda-agcensus-2022-race,county,56043,Washakie County,All farms,Farm products sold (dollars),60601000,
+us-wy-usda-agcensus-2022-race,county,56043,Washakie County,All farms,Net cash farm income (dollars),18617000,
+us-wy-usda-agcensus-2022-race,county,56043,Washakie County,American Indian or Alaska Native,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-wy-usda-agcensus-2022-race,county,56043,Washakie County,Asian,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-wy-usda-agcensus-2022-race,county,56043,Washakie County,Black or African American,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-wy-usda-agcensus-2022-race,county,56043,Washakie County,Native Hawaiian or Other Pacific Islander,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-wy-usda-agcensus-2022-race,county,56043,Washakie County,White,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-wy-usda-agcensus-2022-race,county,56043,Washakie County,"Hispanic, Latino, or Spanish",Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-wy-usda-agcensus-2022-race,county,56045,Weston County,All farms,Farms,262,
+us-wy-usda-agcensus-2022-race,county,56045,Weston County,All farms,Land in farms (acres),1302538,
+us-wy-usda-agcensus-2022-race,county,56045,Weston County,All farms,Farm products sold (dollars),43231000,
+us-wy-usda-agcensus-2022-race,county,56045,Weston County,All farms,Net cash farm income (dollars),6267000,
+us-wy-usda-agcensus-2022-race,county,56045,Weston County,American Indian or Alaska Native,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-wy-usda-agcensus-2022-race,county,56045,Weston County,Asian,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-wy-usda-agcensus-2022-race,county,56045,Weston County,Black or African American,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-wy-usda-agcensus-2022-race,county,56045,Weston County,Native Hawaiian or Other Pacific Islander,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-wy-usda-agcensus-2022-race,county,56045,Weston County,White,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-wy-usda-agcensus-2022-race,county,56045,Weston County,"Hispanic, Latino, or Spanish",Farms,,"The owner does not publish this group here, usually because there are too few farms"

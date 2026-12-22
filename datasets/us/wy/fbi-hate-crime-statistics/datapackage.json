@@ -1,7 +1,7 @@
 {
   "name": "us-wy-fbi-hate-crime",
-  "title": "Wyoming hate crime incidents by bias motivation (FBI Hate Crime Statistics)",
-  "description": "Hate crime incidents reported by Wyoming law enforcement agencies, by bias motivation (such as anti-Black, anti-Hispanic, anti-Asian, anti-American Indian, anti-Arab, anti-Jewish), offense type and agency.",
+  "title": "Wyoming hate crime incidents by bias, 1992 to 2025 (FBI Hate Crime Statistics)",
+  "description": "Hate crime incidents reported by Wyoming law enforcement each year, by the bias behind them (such as anti-Black, anti-Hispanic, anti-Asian, anti-American Indian, anti-Arab, anti-Jewish), counted from the FBI's incident file.",
   "homepage": "https://corpusinitiative.com/datasets/us/wy/fbi-hate-crime-statistics/",
   "licenses": [
     {
@@ -16,7 +16,7 @@
       "path": "https://catalog.data.gov/dataset/hate-crime-statistics"
     }
   ],
-  "citation": "Federal Bureau of Investigation. Hate Crime Statistics, Wyoming, {year}. Uniform Crime Reporting Program. Retrieved [date of retrieval] from https://cde.ucr.cjis.gov/. Accessed via the Corpus Initiative, ID us-wy-fbi-hate-crime.",
+  "citation": "Federal Bureau of Investigation. Hate Crime Statistics, Wyoming, 1991 to 2025. Uniform Crime Reporting Program. Retrieved 2026-12-22 from https://cde.ucr.cjis.gov/. Accessed via the Corpus Initiative, ID us-wy-fbi-hate-crime.",
   "keywords": [
     "Wyoming",
     "hate crime",
@@ -24,5 +24,12 @@
     "FBI",
     "civil rights"
   ],
-  "resources": []
+  "resources": [
+    {
+      "name": "hate_crimes",
+      "path": "data/hate_crimes.csv",
+      "mediatype": "text/csv",
+      "description": "One row per year and bias, with the number of incidents reported in the state."
+    }
+  ]
 }

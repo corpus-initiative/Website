@@ -7,8 +7,8 @@
   "@type": "Dataset",
   "@id": "https://corpusinitiative.com/datasets/us/wy/fbi-hate-crime-statistics/",
   "identifier": "us-wy-fbi-hate-crime",
-  "name": "Wyoming hate crime incidents by bias motivation (FBI Hate Crime Statistics)",
-  "description": "Hate crime incidents reported by Wyoming law enforcement agencies, by bias motivation (such as anti-Black, anti-Hispanic, anti-Asian, anti-American Indian, anti-Arab, anti-Jewish), offense type and agency.",
+  "name": "Wyoming hate crime incidents by bias, 1992 to 2025 (FBI Hate Crime Statistics)",
+  "description": "Hate crime incidents reported by Wyoming law enforcement each year, by the bias behind them (such as anti-Black, anti-Hispanic, anti-Asian, anti-American Indian, anti-Arab, anti-Jewish), counted from the FBI's incident file.",
   "url": "https://corpusinitiative.com/datasets/us/wy/fbi-hate-crime-statistics/",
   "sameAs": "https://catalog.data.gov/dataset/hate-crime-statistics",
   "isBasedOn": "https://catalog.data.gov/dataset/hate-crime-statistics",
@@ -27,8 +27,8 @@
     "url": "https://corpusinitiative.com"
   },
   "license": "https://catalog.data.gov/dataset/hate-crime-statistics",
-  "citation": "Federal Bureau of Investigation. Hate Crime Statistics, Wyoming, {year}. Uniform Crime Reporting Program. Retrieved [date of retrieval] from https://cde.ucr.cjis.gov/. Accessed via the Corpus Initiative, ID us-wy-fbi-hate-crime.",
-  "creditText": "Federal Bureau of Investigation. Hate Crime Statistics, Wyoming, {year}. Uniform Crime Reporting Program. Retrieved [date of retrieval] from https://cde.ucr.cjis.gov/. Accessed via the Corpus Initiative, ID us-wy-fbi-hate-crime.",
+  "citation": "Federal Bureau of Investigation. Hate Crime Statistics, Wyoming, 1991 to 2025. Uniform Crime Reporting Program. Retrieved 2026-12-22 from https://cde.ucr.cjis.gov/. Accessed via the Corpus Initiative, ID us-wy-fbi-hate-crime.",
+  "creditText": "Federal Bureau of Investigation. Hate Crime Statistics, Wyoming, 1991 to 2025. Uniform Crime Reporting Program. Retrieved 2026-12-22 from https://cde.ucr.cjis.gov/. Accessed via the Corpus Initiative, ID us-wy-fbi-hate-crime.",
   "keywords": [
     "Wyoming",
     "hate crime",
@@ -50,17 +50,17 @@
     "name": "Wyoming",
     "identifier": "US-WY"
   },
-  "temporalCoverage": "1996/2025",
+  "temporalCoverage": "1992/2025",
   "datePublished": "2026-08",
+  "dateModified": "2026-12-22",
   "isAccessibleForFree": true,
   "dct:conformsTo": "http://mlcommons.org/croissant/1.0",
-  "cr:citeAs": "Federal Bureau of Investigation. Hate Crime Statistics, Wyoming, {year}. Uniform Crime Reporting Program. Retrieved [date of retrieval] from https://cde.ucr.cjis.gov/. Accessed via the Corpus Initiative, ID us-wy-fbi-hate-crime.",
+  "cr:citeAs": "Federal Bureau of Investigation. Hate Crime Statistics, Wyoming, 1991 to 2025. Uniform Crime Reporting Program. Retrieved 2026-12-22 from https://cde.ucr.cjis.gov/. Accessed via the Corpus Initiative, ID us-wy-fbi-hate-crime.",
   "distribution": [
     {
       "@type": "DataDownload",
-      "contentUrl": "https://cde.ucr.cjis.gov/LATEST/webapp/#/pages/downloads",
-      "encodingFormat": "text/html",
-      "description": "Hosted by the owner (link-only)"
+      "contentUrl": "https://corpusinitiative.com/datasets/us/wy/fbi-hate-crime-statistics/data/hate_crimes.csv",
+      "encodingFormat": "text/csv"
     }
   ]
 }

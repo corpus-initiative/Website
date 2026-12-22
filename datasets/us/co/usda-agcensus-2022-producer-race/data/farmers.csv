@@ -1,0 +1,822 @@
+corpus_source_id,level,geoid,place,group,measure,value,note
+us-co-usda-agcensus-2022-race,state,08,Colorado,All farms,Farms,36056,
+us-co-usda-agcensus-2022-race,state,08,Colorado,All farms,Land in farms (acres),30213899,
+us-co-usda-agcensus-2022-race,state,08,Colorado,All farms,Farm products sold (dollars),9222516000,
+us-co-usda-agcensus-2022-race,state,08,Colorado,All farms,Net cash farm income (dollars),1827767000,
+us-co-usda-agcensus-2022-race,state,08,Colorado,American Indian or Alaska Native,Farms,792,
+us-co-usda-agcensus-2022-race,state,08,Colorado,American Indian or Alaska Native,Land in farms (acres),1200799,
+us-co-usda-agcensus-2022-race,state,08,Colorado,American Indian or Alaska Native,Farm products sold (dollars),103372000,
+us-co-usda-agcensus-2022-race,state,08,Colorado,American Indian or Alaska Native,Net cash farm income (dollars),15187000,
+us-co-usda-agcensus-2022-race,state,08,Colorado,American Indian or Alaska Native,Producers,983,
+us-co-usda-agcensus-2022-race,state,08,Colorado,Asian,Farms,380,
+us-co-usda-agcensus-2022-race,state,08,Colorado,Asian,Land in farms (acres),90519,
+us-co-usda-agcensus-2022-race,state,08,Colorado,Asian,Farm products sold (dollars),77974000,
+us-co-usda-agcensus-2022-race,state,08,Colorado,Asian,Net cash farm income (dollars),18473000,
+us-co-usda-agcensus-2022-race,state,08,Colorado,Asian,Producers,459,
+us-co-usda-agcensus-2022-race,state,08,Colorado,Black or African American,Farms,113,
+us-co-usda-agcensus-2022-race,state,08,Colorado,Black or African American,Land in farms (acres),44785,
+us-co-usda-agcensus-2022-race,state,08,Colorado,Black or African American,Farm products sold (dollars),10107000,
+us-co-usda-agcensus-2022-race,state,08,Colorado,Black or African American,Net cash farm income (dollars),2902000,
+us-co-usda-agcensus-2022-race,state,08,Colorado,Black or African American,Producers,135,
+us-co-usda-agcensus-2022-race,state,08,Colorado,Native Hawaiian or Other Pacific Islander,Farms,107,
+us-co-usda-agcensus-2022-race,state,08,Colorado,Native Hawaiian or Other Pacific Islander,Land in farms (acres),66996,
+us-co-usda-agcensus-2022-race,state,08,Colorado,Native Hawaiian or Other Pacific Islander,Farm products sold (dollars),7244000,
+us-co-usda-agcensus-2022-race,state,08,Colorado,Native Hawaiian or Other Pacific Islander,Net cash farm income (dollars),950000,
+us-co-usda-agcensus-2022-race,state,08,Colorado,Native Hawaiian or Other Pacific Islander,Producers,133,
+us-co-usda-agcensus-2022-race,state,08,Colorado,White,Farms,35759,
+us-co-usda-agcensus-2022-race,state,08,Colorado,White,Land in farms (acres),29342898,
+us-co-usda-agcensus-2022-race,state,08,Colorado,White,Farm products sold (dollars),9176186000,
+us-co-usda-agcensus-2022-race,state,08,Colorado,White,Net cash farm income (dollars),1814257000,
+us-co-usda-agcensus-2022-race,state,08,Colorado,White,Producers,66811,
+us-co-usda-agcensus-2022-race,state,08,Colorado,"Hispanic, Latino, or Spanish",Farms,2809,
+us-co-usda-agcensus-2022-race,state,08,Colorado,"Hispanic, Latino, or Spanish",Land in farms (acres),1823102,
+us-co-usda-agcensus-2022-race,state,08,Colorado,"Hispanic, Latino, or Spanish",Farm products sold (dollars),935277000,
+us-co-usda-agcensus-2022-race,state,08,Colorado,"Hispanic, Latino, or Spanish",Net cash farm income (dollars),156102000,
+us-co-usda-agcensus-2022-race,state,08,Colorado,"Hispanic, Latino, or Spanish",Producers,3637,
+us-co-usda-agcensus-2022-race,county,08001,Adams County,All farms,Farms,877,
+us-co-usda-agcensus-2022-race,county,08001,Adams County,All farms,Land in farms (acres),638190,
+us-co-usda-agcensus-2022-race,county,08001,Adams County,All farms,Farm products sold (dollars),94363000,
+us-co-usda-agcensus-2022-race,county,08001,Adams County,All farms,Net cash farm income (dollars),18692000,
+us-co-usda-agcensus-2022-race,county,08001,Adams County,American Indian or Alaska Native,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08001,Adams County,Asian,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08001,Adams County,Black or African American,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08001,Adams County,Native Hawaiian or Other Pacific Islander,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08001,Adams County,White,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08001,Adams County,"Hispanic, Latino, or Spanish",Farms,101,
+us-co-usda-agcensus-2022-race,county,08001,Adams County,"Hispanic, Latino, or Spanish",Land in farms (acres),6467,
+us-co-usda-agcensus-2022-race,county,08001,Adams County,"Hispanic, Latino, or Spanish",Farm products sold (dollars),1235000,
+us-co-usda-agcensus-2022-race,county,08001,Adams County,"Hispanic, Latino, or Spanish",Net cash farm income (dollars),,Withheld by the owner to protect individual farms
+us-co-usda-agcensus-2022-race,county,08001,Adams County,"Hispanic, Latino, or Spanish",Producers,165,
+us-co-usda-agcensus-2022-race,county,08003,Alamosa County,All farms,Farms,262,
+us-co-usda-agcensus-2022-race,county,08003,Alamosa County,All farms,Land in farms (acres),141342,
+us-co-usda-agcensus-2022-race,county,08003,Alamosa County,All farms,Farm products sold (dollars),112412000,
+us-co-usda-agcensus-2022-race,county,08003,Alamosa County,All farms,Net cash farm income (dollars),41388000,
+us-co-usda-agcensus-2022-race,county,08003,Alamosa County,American Indian or Alaska Native,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08003,Alamosa County,Asian,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08003,Alamosa County,Black or African American,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08003,Alamosa County,Native Hawaiian or Other Pacific Islander,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08003,Alamosa County,White,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08003,Alamosa County,"Hispanic, Latino, or Spanish",Farms,43,
+us-co-usda-agcensus-2022-race,county,08003,Alamosa County,"Hispanic, Latino, or Spanish",Land in farms (acres),19070,
+us-co-usda-agcensus-2022-race,county,08003,Alamosa County,"Hispanic, Latino, or Spanish",Farm products sold (dollars),21169000,
+us-co-usda-agcensus-2022-race,county,08003,Alamosa County,"Hispanic, Latino, or Spanish",Net cash farm income (dollars),6302000,
+us-co-usda-agcensus-2022-race,county,08003,Alamosa County,"Hispanic, Latino, or Spanish",Producers,67,
+us-co-usda-agcensus-2022-race,county,08005,Arapahoe County,All farms,Farms,607,
+us-co-usda-agcensus-2022-race,county,08005,Arapahoe County,All farms,Land in farms (acres),269428,
+us-co-usda-agcensus-2022-race,county,08005,Arapahoe County,All farms,Farm products sold (dollars),11346000,
+us-co-usda-agcensus-2022-race,county,08005,Arapahoe County,All farms,Net cash farm income (dollars),-6162000,
+us-co-usda-agcensus-2022-race,county,08005,Arapahoe County,American Indian or Alaska Native,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08005,Arapahoe County,Asian,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08005,Arapahoe County,Black or African American,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08005,Arapahoe County,Native Hawaiian or Other Pacific Islander,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08005,Arapahoe County,White,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08005,Arapahoe County,"Hispanic, Latino, or Spanish",Farms,61,
+us-co-usda-agcensus-2022-race,county,08005,Arapahoe County,"Hispanic, Latino, or Spanish",Land in farms (acres),34165,
+us-co-usda-agcensus-2022-race,county,08005,Arapahoe County,"Hispanic, Latino, or Spanish",Farm products sold (dollars),766000,
+us-co-usda-agcensus-2022-race,county,08005,Arapahoe County,"Hispanic, Latino, or Spanish",Net cash farm income (dollars),,Withheld by the owner to protect individual farms
+us-co-usda-agcensus-2022-race,county,08005,Arapahoe County,"Hispanic, Latino, or Spanish",Producers,85,
+us-co-usda-agcensus-2022-race,county,08007,Archuleta County,All farms,Farms,396,
+us-co-usda-agcensus-2022-race,county,08007,Archuleta County,All farms,Land in farms (acres),174130,
+us-co-usda-agcensus-2022-race,county,08007,Archuleta County,All farms,Farm products sold (dollars),11908000,
+us-co-usda-agcensus-2022-race,county,08007,Archuleta County,All farms,Net cash farm income (dollars),957000,
+us-co-usda-agcensus-2022-race,county,08007,Archuleta County,American Indian or Alaska Native,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08007,Archuleta County,Asian,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08007,Archuleta County,Black or African American,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08007,Archuleta County,Native Hawaiian or Other Pacific Islander,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08007,Archuleta County,White,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08007,Archuleta County,"Hispanic, Latino, or Spanish",Farms,72,
+us-co-usda-agcensus-2022-race,county,08007,Archuleta County,"Hispanic, Latino, or Spanish",Land in farms (acres),37308,
+us-co-usda-agcensus-2022-race,county,08007,Archuleta County,"Hispanic, Latino, or Spanish",Farm products sold (dollars),1738000,
+us-co-usda-agcensus-2022-race,county,08007,Archuleta County,"Hispanic, Latino, or Spanish",Net cash farm income (dollars),1097000,
+us-co-usda-agcensus-2022-race,county,08007,Archuleta County,"Hispanic, Latino, or Spanish",Producers,107,
+us-co-usda-agcensus-2022-race,county,08009,Baca County,All farms,Farms,696,
+us-co-usda-agcensus-2022-race,county,08009,Baca County,All farms,Land in farms (acres),1236174,
+us-co-usda-agcensus-2022-race,county,08009,Baca County,All farms,Farm products sold (dollars),130867000,
+us-co-usda-agcensus-2022-race,county,08009,Baca County,All farms,Net cash farm income (dollars),39727000,
+us-co-usda-agcensus-2022-race,county,08009,Baca County,American Indian or Alaska Native,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08009,Baca County,Asian,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08009,Baca County,Black or African American,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08009,Baca County,Native Hawaiian or Other Pacific Islander,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08009,Baca County,White,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08009,Baca County,"Hispanic, Latino, or Spanish",Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08011,Bent County,All farms,Farms,208,
+us-co-usda-agcensus-2022-race,county,08011,Bent County,All farms,Land in farms (acres),759098,
+us-co-usda-agcensus-2022-race,county,08011,Bent County,All farms,Farm products sold (dollars),54238000,
+us-co-usda-agcensus-2022-race,county,08011,Bent County,All farms,Net cash farm income (dollars),8171000,
+us-co-usda-agcensus-2022-race,county,08011,Bent County,American Indian or Alaska Native,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08011,Bent County,Asian,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08011,Bent County,Black or African American,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08011,Bent County,Native Hawaiian or Other Pacific Islander,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08011,Bent County,White,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08011,Bent County,"Hispanic, Latino, or Spanish",Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08013,Boulder County,All farms,Farms,826,
+us-co-usda-agcensus-2022-race,county,08013,Boulder County,All farms,Land in farms (acres),74242,
+us-co-usda-agcensus-2022-race,county,08013,Boulder County,All farms,Farm products sold (dollars),25680000,
+us-co-usda-agcensus-2022-race,county,08013,Boulder County,All farms,Net cash farm income (dollars),-2890000,
+us-co-usda-agcensus-2022-race,county,08013,Boulder County,American Indian or Alaska Native,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08013,Boulder County,Asian,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08013,Boulder County,Black or African American,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08013,Boulder County,Native Hawaiian or Other Pacific Islander,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08013,Boulder County,White,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08013,Boulder County,"Hispanic, Latino, or Spanish",Farms,53,
+us-co-usda-agcensus-2022-race,county,08013,Boulder County,"Hispanic, Latino, or Spanish",Land in farms (acres),2986,
+us-co-usda-agcensus-2022-race,county,08013,Boulder County,"Hispanic, Latino, or Spanish",Farm products sold (dollars),418000,
+us-co-usda-agcensus-2022-race,county,08013,Boulder County,"Hispanic, Latino, or Spanish",Net cash farm income (dollars),-1469000,
+us-co-usda-agcensus-2022-race,county,08013,Boulder County,"Hispanic, Latino, or Spanish",Producers,53,
+us-co-usda-agcensus-2022-race,county,08015,Chaffee County,All farms,Farms,273,
+us-co-usda-agcensus-2022-race,county,08015,Chaffee County,All farms,Land in farms (acres),63301,
+us-co-usda-agcensus-2022-race,county,08015,Chaffee County,All farms,Farm products sold (dollars),10117000,
+us-co-usda-agcensus-2022-race,county,08015,Chaffee County,All farms,Net cash farm income (dollars),922000,
+us-co-usda-agcensus-2022-race,county,08015,Chaffee County,American Indian or Alaska Native,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08015,Chaffee County,Asian,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08015,Chaffee County,Black or African American,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08015,Chaffee County,Native Hawaiian or Other Pacific Islander,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08015,Chaffee County,White,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08015,Chaffee County,"Hispanic, Latino, or Spanish",Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08017,Cheyenne County,All farms,Farms,379,
+us-co-usda-agcensus-2022-race,county,08017,Cheyenne County,All farms,Land in farms (acres),963154,
+us-co-usda-agcensus-2022-race,county,08017,Cheyenne County,All farms,Farm products sold (dollars),98174000,
+us-co-usda-agcensus-2022-race,county,08017,Cheyenne County,All farms,Net cash farm income (dollars),36883000,
+us-co-usda-agcensus-2022-race,county,08017,Cheyenne County,American Indian or Alaska Native,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08017,Cheyenne County,Asian,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08017,Cheyenne County,Black or African American,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08017,Cheyenne County,Native Hawaiian or Other Pacific Islander,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08017,Cheyenne County,White,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08017,Cheyenne County,"Hispanic, Latino, or Spanish",Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08019,Clear Creek County,All farms,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08019,Clear Creek County,American Indian or Alaska Native,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08019,Clear Creek County,Asian,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08019,Clear Creek County,Black or African American,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08019,Clear Creek County,Native Hawaiian or Other Pacific Islander,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08019,Clear Creek County,White,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08019,Clear Creek County,"Hispanic, Latino, or Spanish",Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08021,Conejos County,All farms,Farms,423,
+us-co-usda-agcensus-2022-race,county,08021,Conejos County,All farms,Land in farms (acres),169051,
+us-co-usda-agcensus-2022-race,county,08021,Conejos County,All farms,Farm products sold (dollars),44641000,
+us-co-usda-agcensus-2022-race,county,08021,Conejos County,All farms,Net cash farm income (dollars),12609000,
+us-co-usda-agcensus-2022-race,county,08021,Conejos County,American Indian or Alaska Native,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08021,Conejos County,Asian,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08021,Conejos County,Black or African American,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08021,Conejos County,Native Hawaiian or Other Pacific Islander,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08021,Conejos County,White,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08021,Conejos County,"Hispanic, Latino, or Spanish",Farms,204,
+us-co-usda-agcensus-2022-race,county,08021,Conejos County,"Hispanic, Latino, or Spanish",Land in farms (acres),70645,
+us-co-usda-agcensus-2022-race,county,08021,Conejos County,"Hispanic, Latino, or Spanish",Farm products sold (dollars),18608000,
+us-co-usda-agcensus-2022-race,county,08021,Conejos County,"Hispanic, Latino, or Spanish",Net cash farm income (dollars),5051000,
+us-co-usda-agcensus-2022-race,county,08021,Conejos County,"Hispanic, Latino, or Spanish",Producers,333,
+us-co-usda-agcensus-2022-race,county,08023,Costilla County,All farms,Farms,159,
+us-co-usda-agcensus-2022-race,county,08023,Costilla County,All farms,Land in farms (acres),364724,
+us-co-usda-agcensus-2022-race,county,08023,Costilla County,All farms,Farm products sold (dollars),28714000,
+us-co-usda-agcensus-2022-race,county,08023,Costilla County,All farms,Net cash farm income (dollars),2828000,
+us-co-usda-agcensus-2022-race,county,08023,Costilla County,American Indian or Alaska Native,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08023,Costilla County,Asian,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08023,Costilla County,Black or African American,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08023,Costilla County,Native Hawaiian or Other Pacific Islander,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08023,Costilla County,White,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08023,Costilla County,"Hispanic, Latino, or Spanish",Farms,133,
+us-co-usda-agcensus-2022-race,county,08023,Costilla County,"Hispanic, Latino, or Spanish",Land in farms (acres),262384,
+us-co-usda-agcensus-2022-race,county,08023,Costilla County,"Hispanic, Latino, or Spanish",Farm products sold (dollars),20231000,
+us-co-usda-agcensus-2022-race,county,08023,Costilla County,"Hispanic, Latino, or Spanish",Net cash farm income (dollars),818000,
+us-co-usda-agcensus-2022-race,county,08023,Costilla County,"Hispanic, Latino, or Spanish",Producers,219,
+us-co-usda-agcensus-2022-race,county,08025,Crowley County,All farms,Farms,185,
+us-co-usda-agcensus-2022-race,county,08025,Crowley County,All farms,Land in farms (acres),290733,
+us-co-usda-agcensus-2022-race,county,08025,Crowley County,All farms,Farm products sold (dollars),,Withheld by the owner to protect individual farms
+us-co-usda-agcensus-2022-race,county,08025,Crowley County,All farms,Net cash farm income (dollars),15021000,
+us-co-usda-agcensus-2022-race,county,08025,Crowley County,American Indian or Alaska Native,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08025,Crowley County,Asian,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08025,Crowley County,Black or African American,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08025,Crowley County,Native Hawaiian or Other Pacific Islander,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08025,Crowley County,White,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08025,Crowley County,"Hispanic, Latino, or Spanish",Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08027,Custer County,All farms,Farms,274,
+us-co-usda-agcensus-2022-race,county,08027,Custer County,All farms,Land in farms (acres),99280,
+us-co-usda-agcensus-2022-race,county,08027,Custer County,All farms,Farm products sold (dollars),5558000,
+us-co-usda-agcensus-2022-race,county,08027,Custer County,All farms,Net cash farm income (dollars),-697000,
+us-co-usda-agcensus-2022-race,county,08027,Custer County,American Indian or Alaska Native,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08027,Custer County,Asian,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08027,Custer County,Black or African American,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08027,Custer County,Native Hawaiian or Other Pacific Islander,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08027,Custer County,White,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08027,Custer County,"Hispanic, Latino, or Spanish",Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08029,Delta County,All farms,Farms,1511,
+us-co-usda-agcensus-2022-race,county,08029,Delta County,All farms,Land in farms (acres),187247,
+us-co-usda-agcensus-2022-race,county,08029,Delta County,All farms,Farm products sold (dollars),79085000,
+us-co-usda-agcensus-2022-race,county,08029,Delta County,All farms,Net cash farm income (dollars),15656000,
+us-co-usda-agcensus-2022-race,county,08029,Delta County,American Indian or Alaska Native,Farms,42,
+us-co-usda-agcensus-2022-race,county,08029,Delta County,American Indian or Alaska Native,Land in farms (acres),4338,
+us-co-usda-agcensus-2022-race,county,08029,Delta County,American Indian or Alaska Native,Farm products sold (dollars),5209000,
+us-co-usda-agcensus-2022-race,county,08029,Delta County,American Indian or Alaska Native,Net cash farm income (dollars),1575000,
+us-co-usda-agcensus-2022-race,county,08029,Delta County,American Indian or Alaska Native,Producers,48,
+us-co-usda-agcensus-2022-race,county,08029,Delta County,Asian,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08029,Delta County,Black or African American,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08029,Delta County,Native Hawaiian or Other Pacific Islander,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08029,Delta County,White,Farms,1506,
+us-co-usda-agcensus-2022-race,county,08029,Delta County,White,Land in farms (acres),186280,
+us-co-usda-agcensus-2022-race,county,08029,Delta County,White,Farm products sold (dollars),76012000,
+us-co-usda-agcensus-2022-race,county,08029,Delta County,White,Net cash farm income (dollars),14898000,
+us-co-usda-agcensus-2022-race,county,08029,Delta County,White,Producers,2764,
+us-co-usda-agcensus-2022-race,county,08029,Delta County,"Hispanic, Latino, or Spanish",Farms,115,
+us-co-usda-agcensus-2022-race,county,08029,Delta County,"Hispanic, Latino, or Spanish",Land in farms (acres),5825,
+us-co-usda-agcensus-2022-race,county,08029,Delta County,"Hispanic, Latino, or Spanish",Farm products sold (dollars),4305000,
+us-co-usda-agcensus-2022-race,county,08029,Delta County,"Hispanic, Latino, or Spanish",Net cash farm income (dollars),1200000,
+us-co-usda-agcensus-2022-race,county,08029,Delta County,"Hispanic, Latino, or Spanish",Producers,145,
+us-co-usda-agcensus-2022-race,county,08031,Denver County,All farms,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08031,Denver County,American Indian or Alaska Native,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08031,Denver County,Asian,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08031,Denver County,Black or African American,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08031,Denver County,Native Hawaiian or Other Pacific Islander,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08031,Denver County,White,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08031,Denver County,"Hispanic, Latino, or Spanish",Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08033,Dolores County,All farms,Farms,264,
+us-co-usda-agcensus-2022-race,county,08033,Dolores County,All farms,Land in farms (acres),161407,
+us-co-usda-agcensus-2022-race,county,08033,Dolores County,All farms,Farm products sold (dollars),7524000,
+us-co-usda-agcensus-2022-race,county,08033,Dolores County,All farms,Net cash farm income (dollars),-631000,
+us-co-usda-agcensus-2022-race,county,08033,Dolores County,American Indian or Alaska Native,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08033,Dolores County,Asian,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08033,Dolores County,Black or African American,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08033,Dolores County,Native Hawaiian or Other Pacific Islander,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08033,Dolores County,White,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08033,Dolores County,"Hispanic, Latino, or Spanish",Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08035,Douglas County,All farms,Farms,1127,
+us-co-usda-agcensus-2022-race,county,08035,Douglas County,All farms,Land in farms (acres),218374,
+us-co-usda-agcensus-2022-race,county,08035,Douglas County,All farms,Farm products sold (dollars),14866000,
+us-co-usda-agcensus-2022-race,county,08035,Douglas County,All farms,Net cash farm income (dollars),-12955000,
+us-co-usda-agcensus-2022-race,county,08035,Douglas County,American Indian or Alaska Native,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08035,Douglas County,Asian,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08035,Douglas County,Black or African American,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08035,Douglas County,Native Hawaiian or Other Pacific Islander,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08035,Douglas County,White,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08035,Douglas County,"Hispanic, Latino, or Spanish",Farms,63,
+us-co-usda-agcensus-2022-race,county,08035,Douglas County,"Hispanic, Latino, or Spanish",Land in farms (acres),5847,
+us-co-usda-agcensus-2022-race,county,08035,Douglas County,"Hispanic, Latino, or Spanish",Farm products sold (dollars),297000,
+us-co-usda-agcensus-2022-race,county,08035,Douglas County,"Hispanic, Latino, or Spanish",Net cash farm income (dollars),-1475000,
+us-co-usda-agcensus-2022-race,county,08035,Douglas County,"Hispanic, Latino, or Spanish",Producers,67,
+us-co-usda-agcensus-2022-race,county,08037,Eagle County,All farms,Farms,211,
+us-co-usda-agcensus-2022-race,county,08037,Eagle County,All farms,Land in farms (acres),127056,
+us-co-usda-agcensus-2022-race,county,08037,Eagle County,All farms,Farm products sold (dollars),8575000,
+us-co-usda-agcensus-2022-race,county,08037,Eagle County,All farms,Net cash farm income (dollars),268000,
+us-co-usda-agcensus-2022-race,county,08037,Eagle County,American Indian or Alaska Native,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08037,Eagle County,Asian,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08037,Eagle County,Black or African American,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08037,Eagle County,Native Hawaiian or Other Pacific Islander,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08037,Eagle County,White,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08037,Eagle County,"Hispanic, Latino, or Spanish",Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08041,El Paso County,All farms,Farms,1207,
+us-co-usda-agcensus-2022-race,county,08041,El Paso County,All farms,Land in farms (acres),490740,
+us-co-usda-agcensus-2022-race,county,08041,El Paso County,All farms,Farm products sold (dollars),24546000,
+us-co-usda-agcensus-2022-race,county,08041,El Paso County,All farms,Net cash farm income (dollars),-11513000,
+us-co-usda-agcensus-2022-race,county,08041,El Paso County,American Indian or Alaska Native,Farms,37,
+us-co-usda-agcensus-2022-race,county,08041,El Paso County,American Indian or Alaska Native,Land in farms (acres),1741,
+us-co-usda-agcensus-2022-race,county,08041,El Paso County,American Indian or Alaska Native,Farm products sold (dollars),,Withheld by the owner to protect individual farms
+us-co-usda-agcensus-2022-race,county,08041,El Paso County,American Indian or Alaska Native,Net cash farm income (dollars),,Withheld by the owner to protect individual farms
+us-co-usda-agcensus-2022-race,county,08041,El Paso County,American Indian or Alaska Native,Producers,50,
+us-co-usda-agcensus-2022-race,county,08041,El Paso County,Asian,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08041,El Paso County,Black or African American,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08041,El Paso County,Native Hawaiian or Other Pacific Islander,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08041,El Paso County,White,Farms,1191,
+us-co-usda-agcensus-2022-race,county,08041,El Paso County,White,Land in farms (acres),489996,
+us-co-usda-agcensus-2022-race,county,08041,El Paso County,White,Farm products sold (dollars),24490000,
+us-co-usda-agcensus-2022-race,county,08041,El Paso County,White,Net cash farm income (dollars),-11276000,
+us-co-usda-agcensus-2022-race,county,08041,El Paso County,White,Producers,2176,
+us-co-usda-agcensus-2022-race,county,08041,El Paso County,"Hispanic, Latino, or Spanish",Farms,114,
+us-co-usda-agcensus-2022-race,county,08041,El Paso County,"Hispanic, Latino, or Spanish",Land in farms (acres),20974,
+us-co-usda-agcensus-2022-race,county,08041,El Paso County,"Hispanic, Latino, or Spanish",Farm products sold (dollars),2161000,
+us-co-usda-agcensus-2022-race,county,08041,El Paso County,"Hispanic, Latino, or Spanish",Net cash farm income (dollars),-1298000,
+us-co-usda-agcensus-2022-race,county,08041,El Paso County,"Hispanic, Latino, or Spanish",Producers,145,
+us-co-usda-agcensus-2022-race,county,08039,Elbert County,All farms,Farms,1714,
+us-co-usda-agcensus-2022-race,county,08039,Elbert County,All farms,Land in farms (acres),929434,
+us-co-usda-agcensus-2022-race,county,08039,Elbert County,All farms,Farm products sold (dollars),47118000,
+us-co-usda-agcensus-2022-race,county,08039,Elbert County,All farms,Net cash farm income (dollars),-9927000,
+us-co-usda-agcensus-2022-race,county,08039,Elbert County,American Indian or Alaska Native,Farms,52,
+us-co-usda-agcensus-2022-race,county,08039,Elbert County,American Indian or Alaska Native,Land in farms (acres),24724,
+us-co-usda-agcensus-2022-race,county,08039,Elbert County,American Indian or Alaska Native,Farm products sold (dollars),1700000,
+us-co-usda-agcensus-2022-race,county,08039,Elbert County,American Indian or Alaska Native,Net cash farm income (dollars),-362000,
+us-co-usda-agcensus-2022-race,county,08039,Elbert County,American Indian or Alaska Native,Producers,70,
+us-co-usda-agcensus-2022-race,county,08039,Elbert County,Asian,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08039,Elbert County,Black or African American,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08039,Elbert County,Native Hawaiian or Other Pacific Islander,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08039,Elbert County,White,Farms,1693,
+us-co-usda-agcensus-2022-race,county,08039,Elbert County,White,Land in farms (acres),915345,
+us-co-usda-agcensus-2022-race,county,08039,Elbert County,White,Farm products sold (dollars),46477000,
+us-co-usda-agcensus-2022-race,county,08039,Elbert County,White,Net cash farm income (dollars),-9961000,
+us-co-usda-agcensus-2022-race,county,08039,Elbert County,White,Producers,3137,
+us-co-usda-agcensus-2022-race,county,08039,Elbert County,"Hispanic, Latino, or Spanish",Farms,109,
+us-co-usda-agcensus-2022-race,county,08039,Elbert County,"Hispanic, Latino, or Spanish",Land in farms (acres),15062,
+us-co-usda-agcensus-2022-race,county,08039,Elbert County,"Hispanic, Latino, or Spanish",Farm products sold (dollars),1076000,
+us-co-usda-agcensus-2022-race,county,08039,Elbert County,"Hispanic, Latino, or Spanish",Net cash farm income (dollars),-873000,
+us-co-usda-agcensus-2022-race,county,08039,Elbert County,"Hispanic, Latino, or Spanish",Producers,138,
+us-co-usda-agcensus-2022-race,county,08043,Fremont County,All farms,Farms,681,
+us-co-usda-agcensus-2022-race,county,08043,Fremont County,All farms,Land in farms (acres),231567,
+us-co-usda-agcensus-2022-race,county,08043,Fremont County,All farms,Farm products sold (dollars),11394000,
+us-co-usda-agcensus-2022-race,county,08043,Fremont County,All farms,Net cash farm income (dollars),-8238000,
+us-co-usda-agcensus-2022-race,county,08043,Fremont County,American Indian or Alaska Native,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08043,Fremont County,Asian,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08043,Fremont County,Black or African American,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08043,Fremont County,Native Hawaiian or Other Pacific Islander,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08043,Fremont County,White,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08043,Fremont County,"Hispanic, Latino, or Spanish",Farms,39,
+us-co-usda-agcensus-2022-race,county,08043,Fremont County,"Hispanic, Latino, or Spanish",Land in farms (acres),4977,
+us-co-usda-agcensus-2022-race,county,08043,Fremont County,"Hispanic, Latino, or Spanish",Farm products sold (dollars),192000,
+us-co-usda-agcensus-2022-race,county,08043,Fremont County,"Hispanic, Latino, or Spanish",Net cash farm income (dollars),-461000,
+us-co-usda-agcensus-2022-race,county,08043,Fremont County,"Hispanic, Latino, or Spanish",Producers,53,
+us-co-usda-agcensus-2022-race,county,08045,Garfield County,All farms,Farms,601,
+us-co-usda-agcensus-2022-race,county,08045,Garfield County,All farms,Land in farms (acres),402741,
+us-co-usda-agcensus-2022-race,county,08045,Garfield County,All farms,Farm products sold (dollars),25052000,
+us-co-usda-agcensus-2022-race,county,08045,Garfield County,All farms,Net cash farm income (dollars),3838000,
+us-co-usda-agcensus-2022-race,county,08045,Garfield County,American Indian or Alaska Native,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08045,Garfield County,Asian,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08045,Garfield County,Black or African American,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08045,Garfield County,Native Hawaiian or Other Pacific Islander,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08045,Garfield County,White,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08045,Garfield County,"Hispanic, Latino, or Spanish",Farms,37,
+us-co-usda-agcensus-2022-race,county,08045,Garfield County,"Hispanic, Latino, or Spanish",Land in farms (acres),36395,
+us-co-usda-agcensus-2022-race,county,08045,Garfield County,"Hispanic, Latino, or Spanish",Farm products sold (dollars),1497000,
+us-co-usda-agcensus-2022-race,county,08045,Garfield County,"Hispanic, Latino, or Spanish",Net cash farm income (dollars),-521000,
+us-co-usda-agcensus-2022-race,county,08045,Garfield County,"Hispanic, Latino, or Spanish",Producers,48,
+us-co-usda-agcensus-2022-race,county,08047,Gilpin County,All farms,Farms,38,
+us-co-usda-agcensus-2022-race,county,08047,Gilpin County,All farms,Land in farms (acres),3428,
+us-co-usda-agcensus-2022-race,county,08047,Gilpin County,All farms,Farm products sold (dollars),81000,
+us-co-usda-agcensus-2022-race,county,08047,Gilpin County,All farms,Net cash farm income (dollars),-648000,
+us-co-usda-agcensus-2022-race,county,08047,Gilpin County,American Indian or Alaska Native,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08047,Gilpin County,Asian,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08047,Gilpin County,Black or African American,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08047,Gilpin County,Native Hawaiian or Other Pacific Islander,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08047,Gilpin County,White,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08047,Gilpin County,"Hispanic, Latino, or Spanish",Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08049,Grand County,All farms,Farms,267,
+us-co-usda-agcensus-2022-race,county,08049,Grand County,All farms,Land in farms (acres),249554,
+us-co-usda-agcensus-2022-race,county,08049,Grand County,All farms,Farm products sold (dollars),10342000,
+us-co-usda-agcensus-2022-race,county,08049,Grand County,All farms,Net cash farm income (dollars),5578000,
+us-co-usda-agcensus-2022-race,county,08049,Grand County,American Indian or Alaska Native,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08049,Grand County,Asian,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08049,Grand County,Black or African American,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08049,Grand County,Native Hawaiian or Other Pacific Islander,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08049,Grand County,White,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08049,Grand County,"Hispanic, Latino, or Spanish",Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08051,Gunnison County,All farms,Farms,333,
+us-co-usda-agcensus-2022-race,county,08051,Gunnison County,All farms,Land in farms (acres),227945,
+us-co-usda-agcensus-2022-race,county,08051,Gunnison County,All farms,Farm products sold (dollars),21290000,
+us-co-usda-agcensus-2022-race,county,08051,Gunnison County,All farms,Net cash farm income (dollars),3493000,
+us-co-usda-agcensus-2022-race,county,08051,Gunnison County,American Indian or Alaska Native,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08051,Gunnison County,Asian,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08051,Gunnison County,Black or African American,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08051,Gunnison County,Native Hawaiian or Other Pacific Islander,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08051,Gunnison County,White,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08051,Gunnison County,"Hispanic, Latino, or Spanish",Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08053,Hinsdale County,All farms,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08053,Hinsdale County,American Indian or Alaska Native,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08053,Hinsdale County,Asian,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08053,Hinsdale County,Black or African American,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08053,Hinsdale County,Native Hawaiian or Other Pacific Islander,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08053,Hinsdale County,White,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08053,Hinsdale County,"Hispanic, Latino, or Spanish",Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08055,Huerfano County,All farms,Farms,393,
+us-co-usda-agcensus-2022-race,county,08055,Huerfano County,All farms,Land in farms (acres),467348,
+us-co-usda-agcensus-2022-race,county,08055,Huerfano County,All farms,Farm products sold (dollars),13319000,
+us-co-usda-agcensus-2022-race,county,08055,Huerfano County,All farms,Net cash farm income (dollars),598000,
+us-co-usda-agcensus-2022-race,county,08055,Huerfano County,American Indian or Alaska Native,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08055,Huerfano County,Asian,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08055,Huerfano County,Black or African American,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08055,Huerfano County,Native Hawaiian or Other Pacific Islander,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08055,Huerfano County,White,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08055,Huerfano County,"Hispanic, Latino, or Spanish",Farms,73,
+us-co-usda-agcensus-2022-race,county,08055,Huerfano County,"Hispanic, Latino, or Spanish",Land in farms (acres),50879,
+us-co-usda-agcensus-2022-race,county,08055,Huerfano County,"Hispanic, Latino, or Spanish",Farm products sold (dollars),855000,
+us-co-usda-agcensus-2022-race,county,08055,Huerfano County,"Hispanic, Latino, or Spanish",Net cash farm income (dollars),-306000,
+us-co-usda-agcensus-2022-race,county,08055,Huerfano County,"Hispanic, Latino, or Spanish",Producers,94,
+us-co-usda-agcensus-2022-race,county,08057,Jackson County,All farms,Farms,112,
+us-co-usda-agcensus-2022-race,county,08057,Jackson County,All farms,Land in farms (acres),371376,
+us-co-usda-agcensus-2022-race,county,08057,Jackson County,All farms,Farm products sold (dollars),48484000,
+us-co-usda-agcensus-2022-race,county,08057,Jackson County,All farms,Net cash farm income (dollars),8598000,
+us-co-usda-agcensus-2022-race,county,08057,Jackson County,American Indian or Alaska Native,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08057,Jackson County,Asian,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08057,Jackson County,Black or African American,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08057,Jackson County,Native Hawaiian or Other Pacific Islander,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08057,Jackson County,White,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08057,Jackson County,"Hispanic, Latino, or Spanish",Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08059,Jefferson County,All farms,Farms,531,
+us-co-usda-agcensus-2022-race,county,08059,Jefferson County,All farms,Land in farms (acres),43436,
+us-co-usda-agcensus-2022-race,county,08059,Jefferson County,All farms,Farm products sold (dollars),25088000,
+us-co-usda-agcensus-2022-race,county,08059,Jefferson County,All farms,Net cash farm income (dollars),3271000,
+us-co-usda-agcensus-2022-race,county,08059,Jefferson County,American Indian or Alaska Native,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08059,Jefferson County,Asian,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08059,Jefferson County,Black or African American,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08059,Jefferson County,Native Hawaiian or Other Pacific Islander,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08059,Jefferson County,White,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08059,Jefferson County,"Hispanic, Latino, or Spanish",Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08061,Kiowa County,All farms,Farms,452,
+us-co-usda-agcensus-2022-race,county,08061,Kiowa County,All farms,Land in farms (acres),1127660,
+us-co-usda-agcensus-2022-race,county,08061,Kiowa County,All farms,Farm products sold (dollars),80480000,
+us-co-usda-agcensus-2022-race,county,08061,Kiowa County,All farms,Net cash farm income (dollars),26206000,
+us-co-usda-agcensus-2022-race,county,08061,Kiowa County,American Indian or Alaska Native,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08061,Kiowa County,Asian,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08061,Kiowa County,Black or African American,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08061,Kiowa County,Native Hawaiian or Other Pacific Islander,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08061,Kiowa County,White,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08061,Kiowa County,"Hispanic, Latino, or Spanish",Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08063,Kit Carson County,All farms,Farms,559,
+us-co-usda-agcensus-2022-race,county,08063,Kit Carson County,All farms,Land in farms (acres),1376521,
+us-co-usda-agcensus-2022-race,county,08063,Kit Carson County,All farms,Farm products sold (dollars),765061000,
+us-co-usda-agcensus-2022-race,county,08063,Kit Carson County,All farms,Net cash farm income (dollars),86135000,
+us-co-usda-agcensus-2022-race,county,08063,Kit Carson County,American Indian or Alaska Native,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08063,Kit Carson County,Asian,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08063,Kit Carson County,Black or African American,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08063,Kit Carson County,Native Hawaiian or Other Pacific Islander,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08063,Kit Carson County,White,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08063,Kit Carson County,"Hispanic, Latino, or Spanish",Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08067,La Plata County,All farms,Farms,1131,
+us-co-usda-agcensus-2022-race,county,08067,La Plata County,All farms,Land in farms (acres),529782,
+us-co-usda-agcensus-2022-race,county,08067,La Plata County,All farms,Farm products sold (dollars),33074000,
+us-co-usda-agcensus-2022-race,county,08067,La Plata County,All farms,Net cash farm income (dollars),-2808000,
+us-co-usda-agcensus-2022-race,county,08067,La Plata County,American Indian or Alaska Native,Farms,43,
+us-co-usda-agcensus-2022-race,county,08067,La Plata County,American Indian or Alaska Native,Land in farms (acres),,Withheld by the owner to protect individual farms
+us-co-usda-agcensus-2022-race,county,08067,La Plata County,American Indian or Alaska Native,Farm products sold (dollars),3699000,
+us-co-usda-agcensus-2022-race,county,08067,La Plata County,American Indian or Alaska Native,Net cash farm income (dollars),,Withheld by the owner to protect individual farms
+us-co-usda-agcensus-2022-race,county,08067,La Plata County,American Indian or Alaska Native,Producers,52,
+us-co-usda-agcensus-2022-race,county,08067,La Plata County,Asian,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08067,La Plata County,Black or African American,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08067,La Plata County,Native Hawaiian or Other Pacific Islander,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08067,La Plata County,White,Farms,1116,
+us-co-usda-agcensus-2022-race,county,08067,La Plata County,White,Land in farms (acres),,Withheld by the owner to protect individual farms
+us-co-usda-agcensus-2022-race,county,08067,La Plata County,White,Farm products sold (dollars),30909000,
+us-co-usda-agcensus-2022-race,county,08067,La Plata County,White,Net cash farm income (dollars),-2893000,
+us-co-usda-agcensus-2022-race,county,08067,La Plata County,White,Producers,2184,
+us-co-usda-agcensus-2022-race,county,08067,La Plata County,"Hispanic, Latino, or Spanish",Farms,127,
+us-co-usda-agcensus-2022-race,county,08067,La Plata County,"Hispanic, Latino, or Spanish",Land in farms (acres),,Withheld by the owner to protect individual farms
+us-co-usda-agcensus-2022-race,county,08067,La Plata County,"Hispanic, Latino, or Spanish",Farm products sold (dollars),4573000,
+us-co-usda-agcensus-2022-race,county,08067,La Plata County,"Hispanic, Latino, or Spanish",Net cash farm income (dollars),-333000,
+us-co-usda-agcensus-2022-race,county,08067,La Plata County,"Hispanic, Latino, or Spanish",Producers,149,
+us-co-usda-agcensus-2022-race,county,08065,Lake County,All farms,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08065,Lake County,American Indian or Alaska Native,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08065,Lake County,Asian,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08065,Lake County,Black or African American,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08065,Lake County,Native Hawaiian or Other Pacific Islander,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08065,Lake County,White,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08065,Lake County,"Hispanic, Latino, or Spanish",Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08069,Larimer County,All farms,Farms,1620,
+us-co-usda-agcensus-2022-race,county,08069,Larimer County,All farms,Land in farms (acres),467157,
+us-co-usda-agcensus-2022-race,county,08069,Larimer County,All farms,Farm products sold (dollars),270616000,
+us-co-usda-agcensus-2022-race,county,08069,Larimer County,All farms,Net cash farm income (dollars),43967000,
+us-co-usda-agcensus-2022-race,county,08069,Larimer County,American Indian or Alaska Native,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08069,Larimer County,Asian,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08069,Larimer County,Black or African American,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08069,Larimer County,Native Hawaiian or Other Pacific Islander,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08069,Larimer County,White,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08069,Larimer County,"Hispanic, Latino, or Spanish",Farms,75,
+us-co-usda-agcensus-2022-race,county,08069,Larimer County,"Hispanic, Latino, or Spanish",Land in farms (acres),31845,
+us-co-usda-agcensus-2022-race,county,08069,Larimer County,"Hispanic, Latino, or Spanish",Farm products sold (dollars),4367000,
+us-co-usda-agcensus-2022-race,county,08069,Larimer County,"Hispanic, Latino, or Spanish",Net cash farm income (dollars),-400000,
+us-co-usda-agcensus-2022-race,county,08069,Larimer County,"Hispanic, Latino, or Spanish",Producers,96,
+us-co-usda-agcensus-2022-race,county,08071,Las Animas County,All farms,Farms,485,
+us-co-usda-agcensus-2022-race,county,08071,Las Animas County,All farms,Land in farms (acres),1805818,
+us-co-usda-agcensus-2022-race,county,08071,Las Animas County,All farms,Farm products sold (dollars),31634000,
+us-co-usda-agcensus-2022-race,county,08071,Las Animas County,All farms,Net cash farm income (dollars),8910000,
+us-co-usda-agcensus-2022-race,county,08071,Las Animas County,American Indian or Alaska Native,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08071,Las Animas County,Asian,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08071,Las Animas County,Black or African American,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08071,Las Animas County,Native Hawaiian or Other Pacific Islander,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08071,Las Animas County,White,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08071,Las Animas County,"Hispanic, Latino, or Spanish",Farms,100,
+us-co-usda-agcensus-2022-race,county,08071,Las Animas County,"Hispanic, Latino, or Spanish",Land in farms (acres),151052,
+us-co-usda-agcensus-2022-race,county,08071,Las Animas County,"Hispanic, Latino, or Spanish",Farm products sold (dollars),2295000,
+us-co-usda-agcensus-2022-race,county,08071,Las Animas County,"Hispanic, Latino, or Spanish",Net cash farm income (dollars),-629000,
+us-co-usda-agcensus-2022-race,county,08071,Las Animas County,"Hispanic, Latino, or Spanish",Producers,138,
+us-co-usda-agcensus-2022-race,county,08073,Lincoln County,All farms,Farms,505,
+us-co-usda-agcensus-2022-race,county,08073,Lincoln County,All farms,Land in farms (acres),1598737,
+us-co-usda-agcensus-2022-race,county,08073,Lincoln County,All farms,Farm products sold (dollars),84995000,
+us-co-usda-agcensus-2022-race,county,08073,Lincoln County,All farms,Net cash farm income (dollars),24149000,
+us-co-usda-agcensus-2022-race,county,08073,Lincoln County,American Indian or Alaska Native,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08073,Lincoln County,Asian,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08073,Lincoln County,Black or African American,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08073,Lincoln County,Native Hawaiian or Other Pacific Islander,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08073,Lincoln County,White,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08073,Lincoln County,"Hispanic, Latino, or Spanish",Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08075,Logan County,All farms,Farms,901,
+us-co-usda-agcensus-2022-race,county,08075,Logan County,All farms,Land in farms (acres),1126091,
+us-co-usda-agcensus-2022-race,county,08075,Logan County,All farms,Farm products sold (dollars),732734000,
+us-co-usda-agcensus-2022-race,county,08075,Logan County,All farms,Net cash farm income (dollars),99042000,
+us-co-usda-agcensus-2022-race,county,08075,Logan County,American Indian or Alaska Native,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08075,Logan County,Asian,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08075,Logan County,Black or African American,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08075,Logan County,Native Hawaiian or Other Pacific Islander,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08075,Logan County,White,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08075,Logan County,"Hispanic, Latino, or Spanish",Farms,51,
+us-co-usda-agcensus-2022-race,county,08075,Logan County,"Hispanic, Latino, or Spanish",Land in farms (acres),108579,
+us-co-usda-agcensus-2022-race,county,08075,Logan County,"Hispanic, Latino, or Spanish",Farm products sold (dollars),14246000,
+us-co-usda-agcensus-2022-race,county,08075,Logan County,"Hispanic, Latino, or Spanish",Net cash farm income (dollars),3168000,
+us-co-usda-agcensus-2022-race,county,08075,Logan County,"Hispanic, Latino, or Spanish",Producers,58,
+us-co-usda-agcensus-2022-race,county,08077,Mesa County,All farms,Farms,2353,
+us-co-usda-agcensus-2022-race,county,08077,Mesa County,All farms,Land in farms (acres),268323,
+us-co-usda-agcensus-2022-race,county,08077,Mesa County,All farms,Farm products sold (dollars),90764000,
+us-co-usda-agcensus-2022-race,county,08077,Mesa County,All farms,Net cash farm income (dollars),4469000,
+us-co-usda-agcensus-2022-race,county,08077,Mesa County,American Indian or Alaska Native,Farms,34,
+us-co-usda-agcensus-2022-race,county,08077,Mesa County,American Indian or Alaska Native,Land in farms (acres),1921,
+us-co-usda-agcensus-2022-race,county,08077,Mesa County,American Indian or Alaska Native,Farm products sold (dollars),3016000,
+us-co-usda-agcensus-2022-race,county,08077,Mesa County,American Indian or Alaska Native,Net cash farm income (dollars),1057000,
+us-co-usda-agcensus-2022-race,county,08077,Mesa County,American Indian or Alaska Native,Producers,39,
+us-co-usda-agcensus-2022-race,county,08077,Mesa County,Asian,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08077,Mesa County,Black or African American,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08077,Mesa County,Native Hawaiian or Other Pacific Islander,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08077,Mesa County,White,Farms,2346,
+us-co-usda-agcensus-2022-race,county,08077,Mesa County,White,Land in farms (acres),268228,
+us-co-usda-agcensus-2022-race,county,08077,Mesa County,White,Farm products sold (dollars),89328000,
+us-co-usda-agcensus-2022-race,county,08077,Mesa County,White,Net cash farm income (dollars),3743000,
+us-co-usda-agcensus-2022-race,county,08077,Mesa County,White,Producers,4307,
+us-co-usda-agcensus-2022-race,county,08077,Mesa County,"Hispanic, Latino, or Spanish",Farms,155,
+us-co-usda-agcensus-2022-race,county,08077,Mesa County,"Hispanic, Latino, or Spanish",Land in farms (acres),8027,
+us-co-usda-agcensus-2022-race,county,08077,Mesa County,"Hispanic, Latino, or Spanish",Farm products sold (dollars),8223000,
+us-co-usda-agcensus-2022-race,county,08077,Mesa County,"Hispanic, Latino, or Spanish",Net cash farm income (dollars),1467000,
+us-co-usda-agcensus-2022-race,county,08077,Mesa County,"Hispanic, Latino, or Spanish",Producers,176,
+us-co-usda-agcensus-2022-race,county,08079,Mineral County,All farms,Farms,37,
+us-co-usda-agcensus-2022-race,county,08079,Mineral County,All farms,Land in farms (acres),16878,
+us-co-usda-agcensus-2022-race,county,08079,Mineral County,All farms,Farm products sold (dollars),1015000,
+us-co-usda-agcensus-2022-race,county,08079,Mineral County,All farms,Net cash farm income (dollars),879000,
+us-co-usda-agcensus-2022-race,county,08079,Mineral County,American Indian or Alaska Native,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08079,Mineral County,Asian,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08079,Mineral County,Black or African American,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08079,Mineral County,Native Hawaiian or Other Pacific Islander,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08079,Mineral County,White,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08079,Mineral County,"Hispanic, Latino, or Spanish",Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08081,Moffat County,All farms,Farms,461,
+us-co-usda-agcensus-2022-race,county,08081,Moffat County,All farms,Land in farms (acres),994625,
+us-co-usda-agcensus-2022-race,county,08081,Moffat County,All farms,Farm products sold (dollars),39943000,
+us-co-usda-agcensus-2022-race,county,08081,Moffat County,All farms,Net cash farm income (dollars),9437000,
+us-co-usda-agcensus-2022-race,county,08081,Moffat County,American Indian or Alaska Native,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08081,Moffat County,Asian,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08081,Moffat County,Black or African American,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08081,Moffat County,Native Hawaiian or Other Pacific Islander,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08081,Moffat County,White,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08081,Moffat County,"Hispanic, Latino, or Spanish",Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08083,Montezuma County,All farms,Farms,1017,
+us-co-usda-agcensus-2022-race,county,08083,Montezuma County,All farms,Land in farms (acres),686481,
+us-co-usda-agcensus-2022-race,county,08083,Montezuma County,All farms,Farm products sold (dollars),37866000,
+us-co-usda-agcensus-2022-race,county,08083,Montezuma County,All farms,Net cash farm income (dollars),5848000,
+us-co-usda-agcensus-2022-race,county,08083,Montezuma County,American Indian or Alaska Native,Farms,65,
+us-co-usda-agcensus-2022-race,county,08083,Montezuma County,American Indian or Alaska Native,Land in farms (acres),,Withheld by the owner to protect individual farms
+us-co-usda-agcensus-2022-race,county,08083,Montezuma County,American Indian or Alaska Native,Farm products sold (dollars),9130000,
+us-co-usda-agcensus-2022-race,county,08083,Montezuma County,American Indian or Alaska Native,Net cash farm income (dollars),2667000,
+us-co-usda-agcensus-2022-race,county,08083,Montezuma County,American Indian or Alaska Native,Producers,75,
+us-co-usda-agcensus-2022-race,county,08083,Montezuma County,Asian,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08083,Montezuma County,Black or African American,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08083,Montezuma County,Native Hawaiian or Other Pacific Islander,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08083,Montezuma County,White,Farms,1004,
+us-co-usda-agcensus-2022-race,county,08083,Montezuma County,White,Land in farms (acres),,Withheld by the owner to protect individual farms
+us-co-usda-agcensus-2022-race,county,08083,Montezuma County,White,Farm products sold (dollars),30113000,
+us-co-usda-agcensus-2022-race,county,08083,Montezuma County,White,Net cash farm income (dollars),3584000,
+us-co-usda-agcensus-2022-race,county,08083,Montezuma County,White,Producers,1867,
+us-co-usda-agcensus-2022-race,county,08083,Montezuma County,"Hispanic, Latino, or Spanish",Farms,103,
+us-co-usda-agcensus-2022-race,county,08083,Montezuma County,"Hispanic, Latino, or Spanish",Land in farms (acres),22162,
+us-co-usda-agcensus-2022-race,county,08083,Montezuma County,"Hispanic, Latino, or Spanish",Farm products sold (dollars),1850000,
+us-co-usda-agcensus-2022-race,county,08083,Montezuma County,"Hispanic, Latino, or Spanish",Net cash farm income (dollars),-737000,
+us-co-usda-agcensus-2022-race,county,08083,Montezuma County,"Hispanic, Latino, or Spanish",Producers,121,
+us-co-usda-agcensus-2022-race,county,08085,Montrose County,All farms,Farms,1050,
+us-co-usda-agcensus-2022-race,county,08085,Montrose County,All farms,Land in farms (acres),285524,
+us-co-usda-agcensus-2022-race,county,08085,Montrose County,All farms,Farm products sold (dollars),87900000,
+us-co-usda-agcensus-2022-race,county,08085,Montrose County,All farms,Net cash farm income (dollars),17159000,
+us-co-usda-agcensus-2022-race,county,08085,Montrose County,American Indian or Alaska Native,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08085,Montrose County,Asian,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08085,Montrose County,Black or African American,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08085,Montrose County,Native Hawaiian or Other Pacific Islander,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08085,Montrose County,White,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08085,Montrose County,"Hispanic, Latino, or Spanish",Farms,55,
+us-co-usda-agcensus-2022-race,county,08085,Montrose County,"Hispanic, Latino, or Spanish",Land in farms (acres),9541,
+us-co-usda-agcensus-2022-race,county,08085,Montrose County,"Hispanic, Latino, or Spanish",Farm products sold (dollars),2071000,
+us-co-usda-agcensus-2022-race,county,08085,Montrose County,"Hispanic, Latino, or Spanish",Net cash farm income (dollars),-28000,
+us-co-usda-agcensus-2022-race,county,08085,Montrose County,"Hispanic, Latino, or Spanish",Producers,63,
+us-co-usda-agcensus-2022-race,county,08087,Morgan County,All farms,Farms,653,
+us-co-usda-agcensus-2022-race,county,08087,Morgan County,All farms,Land in farms (acres),592714,
+us-co-usda-agcensus-2022-race,county,08087,Morgan County,All farms,Farm products sold (dollars),765893000,
+us-co-usda-agcensus-2022-race,county,08087,Morgan County,All farms,Net cash farm income (dollars),142975000,
+us-co-usda-agcensus-2022-race,county,08087,Morgan County,American Indian or Alaska Native,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08087,Morgan County,Asian,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08087,Morgan County,Black or African American,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08087,Morgan County,Native Hawaiian or Other Pacific Islander,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08087,Morgan County,White,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08087,Morgan County,"Hispanic, Latino, or Spanish",Farms,35,
+us-co-usda-agcensus-2022-race,county,08087,Morgan County,"Hispanic, Latino, or Spanish",Land in farms (acres),25476,
+us-co-usda-agcensus-2022-race,county,08087,Morgan County,"Hispanic, Latino, or Spanish",Farm products sold (dollars),4794000,
+us-co-usda-agcensus-2022-race,county,08087,Morgan County,"Hispanic, Latino, or Spanish",Net cash farm income (dollars),1496000,
+us-co-usda-agcensus-2022-race,county,08087,Morgan County,"Hispanic, Latino, or Spanish",Producers,40,
+us-co-usda-agcensus-2022-race,county,08089,Otero County,All farms,Farms,397,
+us-co-usda-agcensus-2022-race,county,08089,Otero County,All farms,Land in farms (acres),529274,
+us-co-usda-agcensus-2022-race,county,08089,Otero County,All farms,Farm products sold (dollars),132611000,
+us-co-usda-agcensus-2022-race,county,08089,Otero County,All farms,Net cash farm income (dollars),51564000,
+us-co-usda-agcensus-2022-race,county,08089,Otero County,American Indian or Alaska Native,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08089,Otero County,Asian,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08089,Otero County,Black or African American,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08089,Otero County,Native Hawaiian or Other Pacific Islander,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08089,Otero County,White,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08089,Otero County,"Hispanic, Latino, or Spanish",Farms,49,
+us-co-usda-agcensus-2022-race,county,08089,Otero County,"Hispanic, Latino, or Spanish",Land in farms (acres),18602,
+us-co-usda-agcensus-2022-race,county,08089,Otero County,"Hispanic, Latino, or Spanish",Farm products sold (dollars),10623000,
+us-co-usda-agcensus-2022-race,county,08089,Otero County,"Hispanic, Latino, or Spanish",Net cash farm income (dollars),2870000,
+us-co-usda-agcensus-2022-race,county,08089,Otero County,"Hispanic, Latino, or Spanish",Producers,67,
+us-co-usda-agcensus-2022-race,county,08091,Ouray County,All farms,Farms,116,
+us-co-usda-agcensus-2022-race,county,08091,Ouray County,All farms,Land in farms (acres),86363,
+us-co-usda-agcensus-2022-race,county,08091,Ouray County,All farms,Farm products sold (dollars),3281000,
+us-co-usda-agcensus-2022-race,county,08091,Ouray County,All farms,Net cash farm income (dollars),-465000,
+us-co-usda-agcensus-2022-race,county,08091,Ouray County,American Indian or Alaska Native,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08091,Ouray County,Asian,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08091,Ouray County,Black or African American,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08091,Ouray County,Native Hawaiian or Other Pacific Islander,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08091,Ouray County,White,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08091,Ouray County,"Hispanic, Latino, or Spanish",Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08093,Park County,All farms,Farms,284,
+us-co-usda-agcensus-2022-race,county,08093,Park County,All farms,Land in farms (acres),225695,
+us-co-usda-agcensus-2022-race,county,08093,Park County,All farms,Farm products sold (dollars),8148000,
+us-co-usda-agcensus-2022-race,county,08093,Park County,All farms,Net cash farm income (dollars),-971000,
+us-co-usda-agcensus-2022-race,county,08093,Park County,American Indian or Alaska Native,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08093,Park County,Asian,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08093,Park County,Black or African American,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08093,Park County,Native Hawaiian or Other Pacific Islander,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08093,Park County,White,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08093,Park County,"Hispanic, Latino, or Spanish",Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08095,Phillips County,All farms,Farms,352,
+us-co-usda-agcensus-2022-race,county,08095,Phillips County,All farms,Land in farms (acres),440076,
+us-co-usda-agcensus-2022-race,county,08095,Phillips County,All farms,Farm products sold (dollars),236562000,
+us-co-usda-agcensus-2022-race,county,08095,Phillips County,All farms,Net cash farm income (dollars),67954000,
+us-co-usda-agcensus-2022-race,county,08095,Phillips County,American Indian or Alaska Native,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08095,Phillips County,Asian,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08095,Phillips County,Black or African American,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08095,Phillips County,Native Hawaiian or Other Pacific Islander,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08095,Phillips County,White,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08095,Phillips County,"Hispanic, Latino, or Spanish",Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08097,Pitkin County,All farms,Farms,116,
+us-co-usda-agcensus-2022-race,county,08097,Pitkin County,All farms,Land in farms (acres),36630,
+us-co-usda-agcensus-2022-race,county,08097,Pitkin County,All farms,Farm products sold (dollars),4289000,
+us-co-usda-agcensus-2022-race,county,08097,Pitkin County,All farms,Net cash farm income (dollars),-3763000,
+us-co-usda-agcensus-2022-race,county,08097,Pitkin County,American Indian or Alaska Native,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08097,Pitkin County,Asian,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08097,Pitkin County,Black or African American,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08097,Pitkin County,Native Hawaiian or Other Pacific Islander,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08097,Pitkin County,White,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08097,Pitkin County,"Hispanic, Latino, or Spanish",Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08099,Prowers County,All farms,Farms,408,
+us-co-usda-agcensus-2022-race,county,08099,Prowers County,All farms,Land in farms (acres),802212,
+us-co-usda-agcensus-2022-race,county,08099,Prowers County,All farms,Farm products sold (dollars),429644000,
+us-co-usda-agcensus-2022-race,county,08099,Prowers County,All farms,Net cash farm income (dollars),50513000,
+us-co-usda-agcensus-2022-race,county,08099,Prowers County,American Indian or Alaska Native,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08099,Prowers County,Asian,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08099,Prowers County,Black or African American,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08099,Prowers County,Native Hawaiian or Other Pacific Islander,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08099,Prowers County,White,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08099,Prowers County,"Hispanic, Latino, or Spanish",Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08101,Pueblo County,All farms,Farms,758,
+us-co-usda-agcensus-2022-race,county,08101,Pueblo County,All farms,Land in farms (acres),833740,
+us-co-usda-agcensus-2022-race,county,08101,Pueblo County,All farms,Farm products sold (dollars),52023000,
+us-co-usda-agcensus-2022-race,county,08101,Pueblo County,All farms,Net cash farm income (dollars),6299000,
+us-co-usda-agcensus-2022-race,county,08101,Pueblo County,American Indian or Alaska Native,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08101,Pueblo County,Asian,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08101,Pueblo County,Black or African American,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08101,Pueblo County,Native Hawaiian or Other Pacific Islander,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08101,Pueblo County,White,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08101,Pueblo County,"Hispanic, Latino, or Spanish",Farms,110,
+us-co-usda-agcensus-2022-race,county,08101,Pueblo County,"Hispanic, Latino, or Spanish",Land in farms (acres),48950,
+us-co-usda-agcensus-2022-race,county,08101,Pueblo County,"Hispanic, Latino, or Spanish",Farm products sold (dollars),7317000,
+us-co-usda-agcensus-2022-race,county,08101,Pueblo County,"Hispanic, Latino, or Spanish",Net cash farm income (dollars),-2762000,
+us-co-usda-agcensus-2022-race,county,08101,Pueblo County,"Hispanic, Latino, or Spanish",Producers,134,
+us-co-usda-agcensus-2022-race,county,08103,Rio Blanco County,All farms,Farms,321,
+us-co-usda-agcensus-2022-race,county,08103,Rio Blanco County,All farms,Land in farms (acres),466136,
+us-co-usda-agcensus-2022-race,county,08103,Rio Blanco County,All farms,Farm products sold (dollars),23193000,
+us-co-usda-agcensus-2022-race,county,08103,Rio Blanco County,All farms,Net cash farm income (dollars),1489000,
+us-co-usda-agcensus-2022-race,county,08103,Rio Blanco County,American Indian or Alaska Native,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08103,Rio Blanco County,Asian,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08103,Rio Blanco County,Black or African American,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08103,Rio Blanco County,Native Hawaiian or Other Pacific Islander,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08103,Rio Blanco County,White,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08103,Rio Blanco County,"Hispanic, Latino, or Spanish",Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08105,Rio Grande County,All farms,Farms,318,
+us-co-usda-agcensus-2022-race,county,08105,Rio Grande County,All farms,Land in farms (acres),174641,
+us-co-usda-agcensus-2022-race,county,08105,Rio Grande County,All farms,Farm products sold (dollars),150733000,
+us-co-usda-agcensus-2022-race,county,08105,Rio Grande County,All farms,Net cash farm income (dollars),57216000,
+us-co-usda-agcensus-2022-race,county,08105,Rio Grande County,American Indian or Alaska Native,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08105,Rio Grande County,Asian,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08105,Rio Grande County,Black or African American,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08105,Rio Grande County,Native Hawaiian or Other Pacific Islander,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08105,Rio Grande County,White,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08105,Rio Grande County,"Hispanic, Latino, or Spanish",Farms,46,
+us-co-usda-agcensus-2022-race,county,08105,Rio Grande County,"Hispanic, Latino, or Spanish",Land in farms (acres),15032,
+us-co-usda-agcensus-2022-race,county,08105,Rio Grande County,"Hispanic, Latino, or Spanish",Farm products sold (dollars),6687000,
+us-co-usda-agcensus-2022-race,county,08105,Rio Grande County,"Hispanic, Latino, or Spanish",Net cash farm income (dollars),2105000,
+us-co-usda-agcensus-2022-race,county,08105,Rio Grande County,"Hispanic, Latino, or Spanish",Producers,51,
+us-co-usda-agcensus-2022-race,county,08107,Routt County,All farms,Farms,918,
+us-co-usda-agcensus-2022-race,county,08107,Routt County,All farms,Land in farms (acres),669742,
+us-co-usda-agcensus-2022-race,county,08107,Routt County,All farms,Farm products sold (dollars),47869000,
+us-co-usda-agcensus-2022-race,county,08107,Routt County,All farms,Net cash farm income (dollars),7573000,
+us-co-usda-agcensus-2022-race,county,08107,Routt County,American Indian or Alaska Native,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08107,Routt County,Asian,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08107,Routt County,Black or African American,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08107,Routt County,Native Hawaiian or Other Pacific Islander,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08107,Routt County,White,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08107,Routt County,"Hispanic, Latino, or Spanish",Farms,37,
+us-co-usda-agcensus-2022-race,county,08107,Routt County,"Hispanic, Latino, or Spanish",Land in farms (acres),53332,
+us-co-usda-agcensus-2022-race,county,08107,Routt County,"Hispanic, Latino, or Spanish",Farm products sold (dollars),4448000,
+us-co-usda-agcensus-2022-race,county,08107,Routt County,"Hispanic, Latino, or Spanish",Net cash farm income (dollars),308000,
+us-co-usda-agcensus-2022-race,county,08107,Routt County,"Hispanic, Latino, or Spanish",Producers,39,
+us-co-usda-agcensus-2022-race,county,08109,Saguache County,All farms,Farms,281,
+us-co-usda-agcensus-2022-race,county,08109,Saguache County,All farms,Land in farms (acres),302749,
+us-co-usda-agcensus-2022-race,county,08109,Saguache County,All farms,Farm products sold (dollars),157647000,
+us-co-usda-agcensus-2022-race,county,08109,Saguache County,All farms,Net cash farm income (dollars),66049000,
+us-co-usda-agcensus-2022-race,county,08109,Saguache County,American Indian or Alaska Native,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08109,Saguache County,Asian,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08109,Saguache County,Black or African American,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08109,Saguache County,Native Hawaiian or Other Pacific Islander,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08109,Saguache County,White,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08109,Saguache County,"Hispanic, Latino, or Spanish",Farms,37,
+us-co-usda-agcensus-2022-race,county,08109,Saguache County,"Hispanic, Latino, or Spanish",Land in farms (acres),30533,
+us-co-usda-agcensus-2022-race,county,08109,Saguache County,"Hispanic, Latino, or Spanish",Farm products sold (dollars),13033000,
+us-co-usda-agcensus-2022-race,county,08109,Saguache County,"Hispanic, Latino, or Spanish",Net cash farm income (dollars),1733000,
+us-co-usda-agcensus-2022-race,county,08109,Saguache County,"Hispanic, Latino, or Spanish",Producers,49,
+us-co-usda-agcensus-2022-race,county,08111,San Juan County,All farms,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08111,San Juan County,American Indian or Alaska Native,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08111,San Juan County,Asian,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08111,San Juan County,Black or African American,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08111,San Juan County,Native Hawaiian or Other Pacific Islander,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08111,San Juan County,White,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08111,San Juan County,"Hispanic, Latino, or Spanish",Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08113,San Miguel County,All farms,Farms,120,
+us-co-usda-agcensus-2022-race,county,08113,San Miguel County,All farms,Land in farms (acres),164931,
+us-co-usda-agcensus-2022-race,county,08113,San Miguel County,All farms,Farm products sold (dollars),5418000,
+us-co-usda-agcensus-2022-race,county,08113,San Miguel County,All farms,Net cash farm income (dollars),1386000,
+us-co-usda-agcensus-2022-race,county,08113,San Miguel County,American Indian or Alaska Native,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08113,San Miguel County,Asian,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08113,San Miguel County,Black or African American,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08113,San Miguel County,Native Hawaiian or Other Pacific Islander,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08113,San Miguel County,White,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08113,San Miguel County,"Hispanic, Latino, or Spanish",Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08115,Sedgwick County,All farms,Farms,189,
+us-co-usda-agcensus-2022-race,county,08115,Sedgwick County,All farms,Land in farms (acres),267833,
+us-co-usda-agcensus-2022-race,county,08115,Sedgwick County,All farms,Farm products sold (dollars),97023000,
+us-co-usda-agcensus-2022-race,county,08115,Sedgwick County,All farms,Net cash farm income (dollars),22382000,
+us-co-usda-agcensus-2022-race,county,08115,Sedgwick County,American Indian or Alaska Native,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08115,Sedgwick County,Asian,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08115,Sedgwick County,Black or African American,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08115,Sedgwick County,Native Hawaiian or Other Pacific Islander,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08115,Sedgwick County,White,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08115,Sedgwick County,"Hispanic, Latino, or Spanish",Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08117,Summit County,All farms,Farms,59,
+us-co-usda-agcensus-2022-race,county,08117,Summit County,All farms,Land in farms (acres),17258,
+us-co-usda-agcensus-2022-race,county,08117,Summit County,All farms,Farm products sold (dollars),2656000,
+us-co-usda-agcensus-2022-race,county,08117,Summit County,All farms,Net cash farm income (dollars),289000,
+us-co-usda-agcensus-2022-race,county,08117,Summit County,American Indian or Alaska Native,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08117,Summit County,Asian,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08117,Summit County,Black or African American,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08117,Summit County,Native Hawaiian or Other Pacific Islander,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08117,Summit County,White,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08117,Summit County,"Hispanic, Latino, or Spanish",Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08119,Teller County,All farms,Farms,112,
+us-co-usda-agcensus-2022-race,county,08119,Teller County,All farms,Land in farms (acres),54299,
+us-co-usda-agcensus-2022-race,county,08119,Teller County,All farms,Farm products sold (dollars),1681000,
+us-co-usda-agcensus-2022-race,county,08119,Teller County,All farms,Net cash farm income (dollars),-1876000,
+us-co-usda-agcensus-2022-race,county,08119,Teller County,American Indian or Alaska Native,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08119,Teller County,Asian,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08119,Teller County,Black or African American,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08119,Teller County,Native Hawaiian or Other Pacific Islander,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08119,Teller County,White,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08119,Teller County,"Hispanic, Latino, or Spanish",Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08121,Washington County,All farms,Farms,709,
+us-co-usda-agcensus-2022-race,county,08121,Washington County,All farms,Land in farms (acres),1381696,
+us-co-usda-agcensus-2022-race,county,08121,Washington County,All farms,Farm products sold (dollars),241765000,
+us-co-usda-agcensus-2022-race,county,08121,Washington County,All farms,Net cash farm income (dollars),61405000,
+us-co-usda-agcensus-2022-race,county,08121,Washington County,American Indian or Alaska Native,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08121,Washington County,Asian,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08121,Washington County,Black or African American,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08121,Washington County,Native Hawaiian or Other Pacific Islander,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08121,Washington County,White,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08121,Washington County,"Hispanic, Latino, or Spanish",Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08123,Weld County,All farms,Farms,3881,
+us-co-usda-agcensus-2022-race,county,08123,Weld County,All farms,Land in farms (acres),1987213,
+us-co-usda-agcensus-2022-race,county,08123,Weld County,All farms,Farm products sold (dollars),2384705000,
+us-co-usda-agcensus-2022-race,county,08123,Weld County,All farms,Net cash farm income (dollars),581251000,
+us-co-usda-agcensus-2022-race,county,08123,Weld County,American Indian or Alaska Native,Farms,58,
+us-co-usda-agcensus-2022-race,county,08123,Weld County,American Indian or Alaska Native,Land in farms (acres),15207,
+us-co-usda-agcensus-2022-race,county,08123,Weld County,American Indian or Alaska Native,Farm products sold (dollars),,Withheld by the owner to protect individual farms
+us-co-usda-agcensus-2022-race,county,08123,Weld County,American Indian or Alaska Native,Net cash farm income (dollars),,Withheld by the owner to protect individual farms
+us-co-usda-agcensus-2022-race,county,08123,Weld County,American Indian or Alaska Native,Producers,72,
+us-co-usda-agcensus-2022-race,county,08123,Weld County,Asian,Farms,67,
+us-co-usda-agcensus-2022-race,county,08123,Weld County,Asian,Land in farms (acres),22303,
+us-co-usda-agcensus-2022-race,county,08123,Weld County,Asian,Farm products sold (dollars),56010000,
+us-co-usda-agcensus-2022-race,county,08123,Weld County,Asian,Net cash farm income (dollars),14902000,
+us-co-usda-agcensus-2022-race,county,08123,Weld County,Asian,Producers,81,
+us-co-usda-agcensus-2022-race,county,08123,Weld County,Black or African American,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08123,Weld County,Native Hawaiian or Other Pacific Islander,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08123,Weld County,White,Farms,3839,
+us-co-usda-agcensus-2022-race,county,08123,Weld County,White,Land in farms (acres),1977131,
+us-co-usda-agcensus-2022-race,county,08123,Weld County,White,Farm products sold (dollars),2377301000,
+us-co-usda-agcensus-2022-race,county,08123,Weld County,White,Net cash farm income (dollars),579574000,
+us-co-usda-agcensus-2022-race,county,08123,Weld County,White,Producers,7220,
+us-co-usda-agcensus-2022-race,county,08123,Weld County,"Hispanic, Latino, or Spanish",Farms,312,
+us-co-usda-agcensus-2022-race,county,08123,Weld County,"Hispanic, Latino, or Spanish",Land in farms (acres),85824,
+us-co-usda-agcensus-2022-race,county,08123,Weld County,"Hispanic, Latino, or Spanish",Farm products sold (dollars),207929000,
+us-co-usda-agcensus-2022-race,county,08123,Weld County,"Hispanic, Latino, or Spanish",Net cash farm income (dollars),79559000,
+us-co-usda-agcensus-2022-race,county,08123,Weld County,"Hispanic, Latino, or Spanish",Producers,386,
+us-co-usda-agcensus-2022-race,county,08125,Yuma County,All farms,Farms,826,
+us-co-usda-agcensus-2022-race,county,08125,Yuma County,All farms,Land in farms (acres),1511087,
+us-co-usda-agcensus-2022-race,county,08125,Yuma County,All farms,Farm products sold (dollars),1090606000,
+us-co-usda-agcensus-2022-race,county,08125,Yuma County,All farms,Net cash farm income (dollars),228694000,
+us-co-usda-agcensus-2022-race,county,08125,Yuma County,American Indian or Alaska Native,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08125,Yuma County,Asian,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08125,Yuma County,Black or African American,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08125,Yuma County,Native Hawaiian or Other Pacific Islander,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08125,Yuma County,White,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-co-usda-agcensus-2022-race,county,08125,Yuma County,"Hispanic, Latino, or Spanish",Farms,,"The owner does not publish this group here, usually because there are too few farms"

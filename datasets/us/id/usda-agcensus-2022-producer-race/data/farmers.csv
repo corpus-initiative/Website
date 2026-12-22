@@ -1,0 +1,539 @@
+corpus_source_id,level,geoid,place,group,measure,value,note
+us-id-usda-agcensus-2022-race,state,16,Idaho,All farms,Farms,22877,
+us-id-usda-agcensus-2022-race,state,16,Idaho,All farms,Land in farms (acres),11547963,
+us-id-usda-agcensus-2022-race,state,16,Idaho,All farms,Farm products sold (dollars),10892201000,
+us-id-usda-agcensus-2022-race,state,16,Idaho,All farms,Net cash farm income (dollars),2034090000,
+us-id-usda-agcensus-2022-race,state,16,Idaho,American Indian or Alaska Native,Farms,440,
+us-id-usda-agcensus-2022-race,state,16,Idaho,American Indian or Alaska Native,Land in farms (acres),564360,
+us-id-usda-agcensus-2022-race,state,16,Idaho,American Indian or Alaska Native,Farm products sold (dollars),29241000,
+us-id-usda-agcensus-2022-race,state,16,Idaho,American Indian or Alaska Native,Net cash farm income (dollars),10641000,
+us-id-usda-agcensus-2022-race,state,16,Idaho,American Indian or Alaska Native,Producers,517,
+us-id-usda-agcensus-2022-race,state,16,Idaho,Asian,Farms,179,
+us-id-usda-agcensus-2022-race,state,16,Idaho,Asian,Land in farms (acres),59671,
+us-id-usda-agcensus-2022-race,state,16,Idaho,Asian,Farm products sold (dollars),71389000,
+us-id-usda-agcensus-2022-race,state,16,Idaho,Asian,Net cash farm income (dollars),14879000,
+us-id-usda-agcensus-2022-race,state,16,Idaho,Asian,Producers,208,
+us-id-usda-agcensus-2022-race,state,16,Idaho,Black or African American,Farms,35,
+us-id-usda-agcensus-2022-race,state,16,Idaho,Black or African American,Land in farms (acres),9104,
+us-id-usda-agcensus-2022-race,state,16,Idaho,Black or African American,Farm products sold (dollars),,Withheld by the owner to protect individual farms
+us-id-usda-agcensus-2022-race,state,16,Idaho,Black or African American,Net cash farm income (dollars),-529000,
+us-id-usda-agcensus-2022-race,state,16,Idaho,Black or African American,Producers,38,
+us-id-usda-agcensus-2022-race,state,16,Idaho,Native Hawaiian or Other Pacific Islander,Farms,70,
+us-id-usda-agcensus-2022-race,state,16,Idaho,Native Hawaiian or Other Pacific Islander,Land in farms (acres),32725,
+us-id-usda-agcensus-2022-race,state,16,Idaho,Native Hawaiian or Other Pacific Islander,Farm products sold (dollars),13184000,
+us-id-usda-agcensus-2022-race,state,16,Idaho,Native Hawaiian or Other Pacific Islander,Net cash farm income (dollars),1628000,
+us-id-usda-agcensus-2022-race,state,16,Idaho,Native Hawaiian or Other Pacific Islander,Producers,78,
+us-id-usda-agcensus-2022-race,state,16,Idaho,White,Farms,22753,
+us-id-usda-agcensus-2022-race,state,16,Idaho,White,Land in farms (acres),11165574,
+us-id-usda-agcensus-2022-race,state,16,Idaho,White,Farm products sold (dollars),10850723000,
+us-id-usda-agcensus-2022-race,state,16,Idaho,White,Net cash farm income (dollars),2026472000,
+us-id-usda-agcensus-2022-race,state,16,Idaho,White,Producers,42831,
+us-id-usda-agcensus-2022-race,state,16,Idaho,"Hispanic, Latino, or Spanish",Farms,1091,
+us-id-usda-agcensus-2022-race,state,16,Idaho,"Hispanic, Latino, or Spanish",Land in farms (acres),534607,
+us-id-usda-agcensus-2022-race,state,16,Idaho,"Hispanic, Latino, or Spanish",Farm products sold (dollars),793072000,
+us-id-usda-agcensus-2022-race,state,16,Idaho,"Hispanic, Latino, or Spanish",Net cash farm income (dollars),155836000,
+us-id-usda-agcensus-2022-race,state,16,Idaho,"Hispanic, Latino, or Spanish",Producers,1341,
+us-id-usda-agcensus-2022-race,county,16001,Ada County,All farms,Farms,1142,
+us-id-usda-agcensus-2022-race,county,16001,Ada County,All farms,Land in farms (acres),112556,
+us-id-usda-agcensus-2022-race,county,16001,Ada County,All farms,Farm products sold (dollars),191322000,
+us-id-usda-agcensus-2022-race,county,16001,Ada County,All farms,Net cash farm income (dollars),8474000,
+us-id-usda-agcensus-2022-race,county,16001,Ada County,American Indian or Alaska Native,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-id-usda-agcensus-2022-race,county,16001,Ada County,Asian,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-id-usda-agcensus-2022-race,county,16001,Ada County,Black or African American,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-id-usda-agcensus-2022-race,county,16001,Ada County,Native Hawaiian or Other Pacific Islander,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-id-usda-agcensus-2022-race,county,16001,Ada County,White,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-id-usda-agcensus-2022-race,county,16001,Ada County,"Hispanic, Latino, or Spanish",Farms,57,
+us-id-usda-agcensus-2022-race,county,16001,Ada County,"Hispanic, Latino, or Spanish",Land in farms (acres),8060,
+us-id-usda-agcensus-2022-race,county,16001,Ada County,"Hispanic, Latino, or Spanish",Farm products sold (dollars),,Withheld by the owner to protect individual farms
+us-id-usda-agcensus-2022-race,county,16001,Ada County,"Hispanic, Latino, or Spanish",Net cash farm income (dollars),731000,
+us-id-usda-agcensus-2022-race,county,16001,Ada County,"Hispanic, Latino, or Spanish",Producers,68,
+us-id-usda-agcensus-2022-race,county,16003,Adams County,All farms,Farms,229,
+us-id-usda-agcensus-2022-race,county,16003,Adams County,All farms,Land in farms (acres),145570,
+us-id-usda-agcensus-2022-race,county,16003,Adams County,All farms,Farm products sold (dollars),15577000,
+us-id-usda-agcensus-2022-race,county,16003,Adams County,All farms,Net cash farm income (dollars),4111000,
+us-id-usda-agcensus-2022-race,county,16003,Adams County,American Indian or Alaska Native,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-id-usda-agcensus-2022-race,county,16003,Adams County,Asian,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-id-usda-agcensus-2022-race,county,16003,Adams County,Black or African American,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-id-usda-agcensus-2022-race,county,16003,Adams County,Native Hawaiian or Other Pacific Islander,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-id-usda-agcensus-2022-race,county,16003,Adams County,White,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-id-usda-agcensus-2022-race,county,16003,Adams County,"Hispanic, Latino, or Spanish",Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-id-usda-agcensus-2022-race,county,16005,Bannock County,All farms,Farms,1005,
+us-id-usda-agcensus-2022-race,county,16005,Bannock County,All farms,Land in farms (acres),419823,
+us-id-usda-agcensus-2022-race,county,16005,Bannock County,All farms,Farm products sold (dollars),45676000,
+us-id-usda-agcensus-2022-race,county,16005,Bannock County,All farms,Net cash farm income (dollars),7890000,
+us-id-usda-agcensus-2022-race,county,16005,Bannock County,American Indian or Alaska Native,Farms,44,
+us-id-usda-agcensus-2022-race,county,16005,Bannock County,American Indian or Alaska Native,Land in farms (acres),,Withheld by the owner to protect individual farms
+us-id-usda-agcensus-2022-race,county,16005,Bannock County,American Indian or Alaska Native,Farm products sold (dollars),1313000,
+us-id-usda-agcensus-2022-race,county,16005,Bannock County,American Indian or Alaska Native,Net cash farm income (dollars),,Withheld by the owner to protect individual farms
+us-id-usda-agcensus-2022-race,county,16005,Bannock County,American Indian or Alaska Native,Producers,57,
+us-id-usda-agcensus-2022-race,county,16005,Bannock County,Asian,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-id-usda-agcensus-2022-race,county,16005,Bannock County,Black or African American,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-id-usda-agcensus-2022-race,county,16005,Bannock County,Native Hawaiian or Other Pacific Islander,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-id-usda-agcensus-2022-race,county,16005,Bannock County,White,Farms,986,
+us-id-usda-agcensus-2022-race,county,16005,Bannock County,White,Land in farms (acres),,Withheld by the owner to protect individual farms
+us-id-usda-agcensus-2022-race,county,16005,Bannock County,White,Farm products sold (dollars),44804000,
+us-id-usda-agcensus-2022-race,county,16005,Bannock County,White,Net cash farm income (dollars),8156000,
+us-id-usda-agcensus-2022-race,county,16005,Bannock County,White,Producers,1988,
+us-id-usda-agcensus-2022-race,county,16005,Bannock County,"Hispanic, Latino, or Spanish",Farms,35,
+us-id-usda-agcensus-2022-race,county,16005,Bannock County,"Hispanic, Latino, or Spanish",Land in farms (acres),668,
+us-id-usda-agcensus-2022-race,county,16005,Bannock County,"Hispanic, Latino, or Spanish",Farm products sold (dollars),115000,
+us-id-usda-agcensus-2022-race,county,16005,Bannock County,"Hispanic, Latino, or Spanish",Net cash farm income (dollars),,Withheld by the owner to protect individual farms
+us-id-usda-agcensus-2022-race,county,16005,Bannock County,"Hispanic, Latino, or Spanish",Producers,42,
+us-id-usda-agcensus-2022-race,county,16007,Bear Lake County,All farms,Farms,353,
+us-id-usda-agcensus-2022-race,county,16007,Bear Lake County,All farms,Land in farms (acres),209678,
+us-id-usda-agcensus-2022-race,county,16007,Bear Lake County,All farms,Farm products sold (dollars),29034000,
+us-id-usda-agcensus-2022-race,county,16007,Bear Lake County,All farms,Net cash farm income (dollars),6257000,
+us-id-usda-agcensus-2022-race,county,16007,Bear Lake County,American Indian or Alaska Native,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-id-usda-agcensus-2022-race,county,16007,Bear Lake County,Asian,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-id-usda-agcensus-2022-race,county,16007,Bear Lake County,Black or African American,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-id-usda-agcensus-2022-race,county,16007,Bear Lake County,Native Hawaiian or Other Pacific Islander,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-id-usda-agcensus-2022-race,county,16007,Bear Lake County,White,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-id-usda-agcensus-2022-race,county,16007,Bear Lake County,"Hispanic, Latino, or Spanish",Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-id-usda-agcensus-2022-race,county,16009,Benewah County,All farms,Farms,240,
+us-id-usda-agcensus-2022-race,county,16009,Benewah County,All farms,Land in farms (acres),130471,
+us-id-usda-agcensus-2022-race,county,16009,Benewah County,All farms,Farm products sold (dollars),25444000,
+us-id-usda-agcensus-2022-race,county,16009,Benewah County,All farms,Net cash farm income (dollars),5474000,
+us-id-usda-agcensus-2022-race,county,16009,Benewah County,American Indian or Alaska Native,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-id-usda-agcensus-2022-race,county,16009,Benewah County,Asian,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-id-usda-agcensus-2022-race,county,16009,Benewah County,Black or African American,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-id-usda-agcensus-2022-race,county,16009,Benewah County,Native Hawaiian or Other Pacific Islander,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-id-usda-agcensus-2022-race,county,16009,Benewah County,White,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-id-usda-agcensus-2022-race,county,16009,Benewah County,"Hispanic, Latino, or Spanish",Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-id-usda-agcensus-2022-race,county,16011,Bingham County,All farms,Farms,1081,
+us-id-usda-agcensus-2022-race,county,16011,Bingham County,All farms,Land in farms (acres),897796,
+us-id-usda-agcensus-2022-race,county,16011,Bingham County,All farms,Farm products sold (dollars),575692000,
+us-id-usda-agcensus-2022-race,county,16011,Bingham County,All farms,Net cash farm income (dollars),114772000,
+us-id-usda-agcensus-2022-race,county,16011,Bingham County,American Indian or Alaska Native,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-id-usda-agcensus-2022-race,county,16011,Bingham County,Asian,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-id-usda-agcensus-2022-race,county,16011,Bingham County,Black or African American,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-id-usda-agcensus-2022-race,county,16011,Bingham County,Native Hawaiian or Other Pacific Islander,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-id-usda-agcensus-2022-race,county,16011,Bingham County,White,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-id-usda-agcensus-2022-race,county,16011,Bingham County,"Hispanic, Latino, or Spanish",Farms,53,
+us-id-usda-agcensus-2022-race,county,16011,Bingham County,"Hispanic, Latino, or Spanish",Land in farms (acres),7302,
+us-id-usda-agcensus-2022-race,county,16011,Bingham County,"Hispanic, Latino, or Spanish",Farm products sold (dollars),11690000,
+us-id-usda-agcensus-2022-race,county,16011,Bingham County,"Hispanic, Latino, or Spanish",Net cash farm income (dollars),2201000,
+us-id-usda-agcensus-2022-race,county,16011,Bingham County,"Hispanic, Latino, or Spanish",Producers,68,
+us-id-usda-agcensus-2022-race,county,16013,Blaine County,All farms,Farms,203,
+us-id-usda-agcensus-2022-race,county,16013,Blaine County,All farms,Land in farms (acres),259553,
+us-id-usda-agcensus-2022-race,county,16013,Blaine County,All farms,Farm products sold (dollars),65466000,
+us-id-usda-agcensus-2022-race,county,16013,Blaine County,All farms,Net cash farm income (dollars),16939000,
+us-id-usda-agcensus-2022-race,county,16013,Blaine County,American Indian or Alaska Native,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-id-usda-agcensus-2022-race,county,16013,Blaine County,Asian,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-id-usda-agcensus-2022-race,county,16013,Blaine County,Black or African American,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-id-usda-agcensus-2022-race,county,16013,Blaine County,Native Hawaiian or Other Pacific Islander,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-id-usda-agcensus-2022-race,county,16013,Blaine County,White,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-id-usda-agcensus-2022-race,county,16013,Blaine County,"Hispanic, Latino, or Spanish",Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-id-usda-agcensus-2022-race,county,16015,Boise County,All farms,Farms,108,
+us-id-usda-agcensus-2022-race,county,16015,Boise County,All farms,Land in farms (acres),66311,
+us-id-usda-agcensus-2022-race,county,16015,Boise County,All farms,Farm products sold (dollars),7330000,
+us-id-usda-agcensus-2022-race,county,16015,Boise County,All farms,Net cash farm income (dollars),3016000,
+us-id-usda-agcensus-2022-race,county,16015,Boise County,American Indian or Alaska Native,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-id-usda-agcensus-2022-race,county,16015,Boise County,Asian,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-id-usda-agcensus-2022-race,county,16015,Boise County,Black or African American,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-id-usda-agcensus-2022-race,county,16015,Boise County,Native Hawaiian or Other Pacific Islander,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-id-usda-agcensus-2022-race,county,16015,Boise County,White,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-id-usda-agcensus-2022-race,county,16015,Boise County,"Hispanic, Latino, or Spanish",Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-id-usda-agcensus-2022-race,county,16017,Bonner County,All farms,Farms,798,
+us-id-usda-agcensus-2022-race,county,16017,Bonner County,All farms,Land in farms (acres),97446,
+us-id-usda-agcensus-2022-race,county,16017,Bonner County,All farms,Farm products sold (dollars),14709000,
+us-id-usda-agcensus-2022-race,county,16017,Bonner County,All farms,Net cash farm income (dollars),-405000,
+us-id-usda-agcensus-2022-race,county,16017,Bonner County,American Indian or Alaska Native,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-id-usda-agcensus-2022-race,county,16017,Bonner County,Asian,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-id-usda-agcensus-2022-race,county,16017,Bonner County,Black or African American,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-id-usda-agcensus-2022-race,county,16017,Bonner County,Native Hawaiian or Other Pacific Islander,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-id-usda-agcensus-2022-race,county,16017,Bonner County,White,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-id-usda-agcensus-2022-race,county,16017,Bonner County,"Hispanic, Latino, or Spanish",Farms,44,
+us-id-usda-agcensus-2022-race,county,16017,Bonner County,"Hispanic, Latino, or Spanish",Land in farms (acres),8678,
+us-id-usda-agcensus-2022-race,county,16017,Bonner County,"Hispanic, Latino, or Spanish",Farm products sold (dollars),944000,
+us-id-usda-agcensus-2022-race,county,16017,Bonner County,"Hispanic, Latino, or Spanish",Net cash farm income (dollars),,Less than half of the unit shown
+us-id-usda-agcensus-2022-race,county,16017,Bonner County,"Hispanic, Latino, or Spanish",Producers,49,
+us-id-usda-agcensus-2022-race,county,16019,Bonneville County,All farms,Farms,893,
+us-id-usda-agcensus-2022-race,county,16019,Bonneville County,All farms,Land in farms (acres),406594,
+us-id-usda-agcensus-2022-race,county,16019,Bonneville County,All farms,Farm products sold (dollars),256056000,
+us-id-usda-agcensus-2022-race,county,16019,Bonneville County,All farms,Net cash farm income (dollars),59343000,
+us-id-usda-agcensus-2022-race,county,16019,Bonneville County,American Indian or Alaska Native,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-id-usda-agcensus-2022-race,county,16019,Bonneville County,Asian,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-id-usda-agcensus-2022-race,county,16019,Bonneville County,Black or African American,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-id-usda-agcensus-2022-race,county,16019,Bonneville County,Native Hawaiian or Other Pacific Islander,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-id-usda-agcensus-2022-race,county,16019,Bonneville County,White,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-id-usda-agcensus-2022-race,county,16019,Bonneville County,"Hispanic, Latino, or Spanish",Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-id-usda-agcensus-2022-race,county,16021,Boundary County,All farms,Farms,319,
+us-id-usda-agcensus-2022-race,county,16021,Boundary County,All farms,Land in farms (acres),73364,
+us-id-usda-agcensus-2022-race,county,16021,Boundary County,All farms,Farm products sold (dollars),48912000,
+us-id-usda-agcensus-2022-race,county,16021,Boundary County,All farms,Net cash farm income (dollars),7880000,
+us-id-usda-agcensus-2022-race,county,16021,Boundary County,American Indian or Alaska Native,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-id-usda-agcensus-2022-race,county,16021,Boundary County,Asian,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-id-usda-agcensus-2022-race,county,16021,Boundary County,Black or African American,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-id-usda-agcensus-2022-race,county,16021,Boundary County,Native Hawaiian or Other Pacific Islander,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-id-usda-agcensus-2022-race,county,16021,Boundary County,White,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-id-usda-agcensus-2022-race,county,16021,Boundary County,"Hispanic, Latino, or Spanish",Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-id-usda-agcensus-2022-race,county,16023,Butte County,All farms,Farms,147,
+us-id-usda-agcensus-2022-race,county,16023,Butte County,All farms,Land in farms (acres),99988,
+us-id-usda-agcensus-2022-race,county,16023,Butte County,All farms,Farm products sold (dollars),64126000,
+us-id-usda-agcensus-2022-race,county,16023,Butte County,All farms,Net cash farm income (dollars),25602000,
+us-id-usda-agcensus-2022-race,county,16023,Butte County,American Indian or Alaska Native,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-id-usda-agcensus-2022-race,county,16023,Butte County,Asian,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-id-usda-agcensus-2022-race,county,16023,Butte County,Black or African American,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-id-usda-agcensus-2022-race,county,16023,Butte County,Native Hawaiian or Other Pacific Islander,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-id-usda-agcensus-2022-race,county,16023,Butte County,White,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-id-usda-agcensus-2022-race,county,16023,Butte County,"Hispanic, Latino, or Spanish",Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-id-usda-agcensus-2022-race,county,16025,Camas County,All farms,Farms,111,
+us-id-usda-agcensus-2022-race,county,16025,Camas County,All farms,Land in farms (acres),186429,
+us-id-usda-agcensus-2022-race,county,16025,Camas County,All farms,Farm products sold (dollars),32695000,
+us-id-usda-agcensus-2022-race,county,16025,Camas County,All farms,Net cash farm income (dollars),16489000,
+us-id-usda-agcensus-2022-race,county,16025,Camas County,American Indian or Alaska Native,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-id-usda-agcensus-2022-race,county,16025,Camas County,Asian,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-id-usda-agcensus-2022-race,county,16025,Camas County,Black or African American,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-id-usda-agcensus-2022-race,county,16025,Camas County,Native Hawaiian or Other Pacific Islander,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-id-usda-agcensus-2022-race,county,16025,Camas County,White,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-id-usda-agcensus-2022-race,county,16025,Camas County,"Hispanic, Latino, or Spanish",Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-id-usda-agcensus-2022-race,county,16027,Canyon County,All farms,Farms,2311,
+us-id-usda-agcensus-2022-race,county,16027,Canyon County,All farms,Land in farms (acres),277388,
+us-id-usda-agcensus-2022-race,county,16027,Canyon County,All farms,Farm products sold (dollars),829378000,
+us-id-usda-agcensus-2022-race,county,16027,Canyon County,All farms,Net cash farm income (dollars),133261000,
+us-id-usda-agcensus-2022-race,county,16027,Canyon County,American Indian or Alaska Native,Farms,46,
+us-id-usda-agcensus-2022-race,county,16027,Canyon County,American Indian or Alaska Native,Land in farms (acres),1071,
+us-id-usda-agcensus-2022-race,county,16027,Canyon County,American Indian or Alaska Native,Farm products sold (dollars),818000,
+us-id-usda-agcensus-2022-race,county,16027,Canyon County,American Indian or Alaska Native,Net cash farm income (dollars),,Withheld by the owner to protect individual farms
+us-id-usda-agcensus-2022-race,county,16027,Canyon County,American Indian or Alaska Native,Producers,52,
+us-id-usda-agcensus-2022-race,county,16027,Canyon County,Asian,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-id-usda-agcensus-2022-race,county,16027,Canyon County,Black or African American,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-id-usda-agcensus-2022-race,county,16027,Canyon County,Native Hawaiian or Other Pacific Islander,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-id-usda-agcensus-2022-race,county,16027,Canyon County,White,Farms,2290,
+us-id-usda-agcensus-2022-race,county,16027,Canyon County,White,Land in farms (acres),271591,
+us-id-usda-agcensus-2022-race,county,16027,Canyon County,White,Farm products sold (dollars),812550000,
+us-id-usda-agcensus-2022-race,county,16027,Canyon County,White,Net cash farm income (dollars),131055000,
+us-id-usda-agcensus-2022-race,county,16027,Canyon County,White,Producers,4195,
+us-id-usda-agcensus-2022-race,county,16027,Canyon County,"Hispanic, Latino, or Spanish",Farms,174,
+us-id-usda-agcensus-2022-race,county,16027,Canyon County,"Hispanic, Latino, or Spanish",Land in farms (acres),18634,
+us-id-usda-agcensus-2022-race,county,16027,Canyon County,"Hispanic, Latino, or Spanish",Farm products sold (dollars),78344000,
+us-id-usda-agcensus-2022-race,county,16027,Canyon County,"Hispanic, Latino, or Spanish",Net cash farm income (dollars),23946000,
+us-id-usda-agcensus-2022-race,county,16027,Canyon County,"Hispanic, Latino, or Spanish",Producers,193,
+us-id-usda-agcensus-2022-race,county,16029,Caribou County,All farms,Farms,399,
+us-id-usda-agcensus-2022-race,county,16029,Caribou County,All farms,Land in farms (acres),416460,
+us-id-usda-agcensus-2022-race,county,16029,Caribou County,All farms,Farm products sold (dollars),114212000,
+us-id-usda-agcensus-2022-race,county,16029,Caribou County,All farms,Net cash farm income (dollars),26875000,
+us-id-usda-agcensus-2022-race,county,16029,Caribou County,American Indian or Alaska Native,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-id-usda-agcensus-2022-race,county,16029,Caribou County,Asian,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-id-usda-agcensus-2022-race,county,16029,Caribou County,Black or African American,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-id-usda-agcensus-2022-race,county,16029,Caribou County,Native Hawaiian or Other Pacific Islander,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-id-usda-agcensus-2022-race,county,16029,Caribou County,White,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-id-usda-agcensus-2022-race,county,16029,Caribou County,"Hispanic, Latino, or Spanish",Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-id-usda-agcensus-2022-race,county,16031,Cassia County,All farms,Farms,554,
+us-id-usda-agcensus-2022-race,county,16031,Cassia County,All farms,Land in farms (acres),657664,
+us-id-usda-agcensus-2022-race,county,16031,Cassia County,All farms,Farm products sold (dollars),1153031000,
+us-id-usda-agcensus-2022-race,county,16031,Cassia County,All farms,Net cash farm income (dollars),187358000,
+us-id-usda-agcensus-2022-race,county,16031,Cassia County,American Indian or Alaska Native,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-id-usda-agcensus-2022-race,county,16031,Cassia County,Asian,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-id-usda-agcensus-2022-race,county,16031,Cassia County,Black or African American,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-id-usda-agcensus-2022-race,county,16031,Cassia County,Native Hawaiian or Other Pacific Islander,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-id-usda-agcensus-2022-race,county,16031,Cassia County,White,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-id-usda-agcensus-2022-race,county,16031,Cassia County,"Hispanic, Latino, or Spanish",Farms,37,
+us-id-usda-agcensus-2022-race,county,16031,Cassia County,"Hispanic, Latino, or Spanish",Land in farms (acres),20833,
+us-id-usda-agcensus-2022-race,county,16031,Cassia County,"Hispanic, Latino, or Spanish",Farm products sold (dollars),,Withheld by the owner to protect individual farms
+us-id-usda-agcensus-2022-race,county,16031,Cassia County,"Hispanic, Latino, or Spanish",Net cash farm income (dollars),,Withheld by the owner to protect individual farms
+us-id-usda-agcensus-2022-race,county,16031,Cassia County,"Hispanic, Latino, or Spanish",Producers,47,
+us-id-usda-agcensus-2022-race,county,16033,Clark County,All farms,Farms,67,
+us-id-usda-agcensus-2022-race,county,16033,Clark County,All farms,Land in farms (acres),206127,
+us-id-usda-agcensus-2022-race,county,16033,Clark County,All farms,Farm products sold (dollars),49051000,
+us-id-usda-agcensus-2022-race,county,16033,Clark County,All farms,Net cash farm income (dollars),7642000,
+us-id-usda-agcensus-2022-race,county,16033,Clark County,American Indian or Alaska Native,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-id-usda-agcensus-2022-race,county,16033,Clark County,Asian,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-id-usda-agcensus-2022-race,county,16033,Clark County,Black or African American,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-id-usda-agcensus-2022-race,county,16033,Clark County,Native Hawaiian or Other Pacific Islander,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-id-usda-agcensus-2022-race,county,16033,Clark County,White,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-id-usda-agcensus-2022-race,county,16033,Clark County,"Hispanic, Latino, or Spanish",Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-id-usda-agcensus-2022-race,county,16035,Clearwater County,All farms,Farms,273,
+us-id-usda-agcensus-2022-race,county,16035,Clearwater County,All farms,Land in farms (acres),66230,
+us-id-usda-agcensus-2022-race,county,16035,Clearwater County,All farms,Farm products sold (dollars),8481000,
+us-id-usda-agcensus-2022-race,county,16035,Clearwater County,All farms,Net cash farm income (dollars),1666000,
+us-id-usda-agcensus-2022-race,county,16035,Clearwater County,American Indian or Alaska Native,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-id-usda-agcensus-2022-race,county,16035,Clearwater County,Asian,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-id-usda-agcensus-2022-race,county,16035,Clearwater County,Black or African American,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-id-usda-agcensus-2022-race,county,16035,Clearwater County,Native Hawaiian or Other Pacific Islander,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-id-usda-agcensus-2022-race,county,16035,Clearwater County,White,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-id-usda-agcensus-2022-race,county,16035,Clearwater County,"Hispanic, Latino, or Spanish",Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-id-usda-agcensus-2022-race,county,16037,Custer County,All farms,Farms,235,
+us-id-usda-agcensus-2022-race,county,16037,Custer County,All farms,Land in farms (acres),113930,
+us-id-usda-agcensus-2022-race,county,16037,Custer County,All farms,Farm products sold (dollars),31092000,
+us-id-usda-agcensus-2022-race,county,16037,Custer County,All farms,Net cash farm income (dollars),9270000,
+us-id-usda-agcensus-2022-race,county,16037,Custer County,American Indian or Alaska Native,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-id-usda-agcensus-2022-race,county,16037,Custer County,Asian,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-id-usda-agcensus-2022-race,county,16037,Custer County,Black or African American,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-id-usda-agcensus-2022-race,county,16037,Custer County,Native Hawaiian or Other Pacific Islander,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-id-usda-agcensus-2022-race,county,16037,Custer County,White,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-id-usda-agcensus-2022-race,county,16037,Custer County,"Hispanic, Latino, or Spanish",Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-id-usda-agcensus-2022-race,county,16039,Elmore County,All farms,Farms,284,
+us-id-usda-agcensus-2022-race,county,16039,Elmore County,All farms,Land in farms (acres),296190,
+us-id-usda-agcensus-2022-race,county,16039,Elmore County,All farms,Farm products sold (dollars),591747000,
+us-id-usda-agcensus-2022-race,county,16039,Elmore County,All farms,Net cash farm income (dollars),90335000,
+us-id-usda-agcensus-2022-race,county,16039,Elmore County,American Indian or Alaska Native,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-id-usda-agcensus-2022-race,county,16039,Elmore County,Asian,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-id-usda-agcensus-2022-race,county,16039,Elmore County,Black or African American,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-id-usda-agcensus-2022-race,county,16039,Elmore County,Native Hawaiian or Other Pacific Islander,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-id-usda-agcensus-2022-race,county,16039,Elmore County,White,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-id-usda-agcensus-2022-race,county,16039,Elmore County,"Hispanic, Latino, or Spanish",Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-id-usda-agcensus-2022-race,county,16041,Franklin County,All farms,Farms,727,
+us-id-usda-agcensus-2022-race,county,16041,Franklin County,All farms,Land in farms (acres),276073,
+us-id-usda-agcensus-2022-race,county,16041,Franklin County,All farms,Farm products sold (dollars),131820000,
+us-id-usda-agcensus-2022-race,county,16041,Franklin County,All farms,Net cash farm income (dollars),39763000,
+us-id-usda-agcensus-2022-race,county,16041,Franklin County,American Indian or Alaska Native,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-id-usda-agcensus-2022-race,county,16041,Franklin County,Asian,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-id-usda-agcensus-2022-race,county,16041,Franklin County,Black or African American,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-id-usda-agcensus-2022-race,county,16041,Franklin County,Native Hawaiian or Other Pacific Islander,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-id-usda-agcensus-2022-race,county,16041,Franklin County,White,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-id-usda-agcensus-2022-race,county,16041,Franklin County,"Hispanic, Latino, or Spanish",Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-id-usda-agcensus-2022-race,county,16043,Fremont County,All farms,Farms,545,
+us-id-usda-agcensus-2022-race,county,16043,Fremont County,All farms,Land in farms (acres),275247,
+us-id-usda-agcensus-2022-race,county,16043,Fremont County,All farms,Farm products sold (dollars),247228000,
+us-id-usda-agcensus-2022-race,county,16043,Fremont County,All farms,Net cash farm income (dollars),65794000,
+us-id-usda-agcensus-2022-race,county,16043,Fremont County,American Indian or Alaska Native,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-id-usda-agcensus-2022-race,county,16043,Fremont County,Asian,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-id-usda-agcensus-2022-race,county,16043,Fremont County,Black or African American,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-id-usda-agcensus-2022-race,county,16043,Fremont County,Native Hawaiian or Other Pacific Islander,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-id-usda-agcensus-2022-race,county,16043,Fremont County,White,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-id-usda-agcensus-2022-race,county,16043,Fremont County,"Hispanic, Latino, or Spanish",Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-id-usda-agcensus-2022-race,county,16045,Gem County,All farms,Farms,718,
+us-id-usda-agcensus-2022-race,county,16045,Gem County,All farms,Land in farms (acres),199547,
+us-id-usda-agcensus-2022-race,county,16045,Gem County,All farms,Farm products sold (dollars),37861000,
+us-id-usda-agcensus-2022-race,county,16045,Gem County,All farms,Net cash farm income (dollars),3911000,
+us-id-usda-agcensus-2022-race,county,16045,Gem County,American Indian or Alaska Native,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-id-usda-agcensus-2022-race,county,16045,Gem County,Asian,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-id-usda-agcensus-2022-race,county,16045,Gem County,Black or African American,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-id-usda-agcensus-2022-race,county,16045,Gem County,Native Hawaiian or Other Pacific Islander,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-id-usda-agcensus-2022-race,county,16045,Gem County,White,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-id-usda-agcensus-2022-race,county,16045,Gem County,"Hispanic, Latino, or Spanish",Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-id-usda-agcensus-2022-race,county,16047,Gooding County,All farms,Farms,499,
+us-id-usda-agcensus-2022-race,county,16047,Gooding County,All farms,Land in farms (acres),212600,
+us-id-usda-agcensus-2022-race,county,16047,Gooding County,All farms,Farm products sold (dollars),1117613000,
+us-id-usda-agcensus-2022-race,county,16047,Gooding County,All farms,Net cash farm income (dollars),222651000,
+us-id-usda-agcensus-2022-race,county,16047,Gooding County,American Indian or Alaska Native,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-id-usda-agcensus-2022-race,county,16047,Gooding County,Asian,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-id-usda-agcensus-2022-race,county,16047,Gooding County,Black or African American,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-id-usda-agcensus-2022-race,county,16047,Gooding County,Native Hawaiian or Other Pacific Islander,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-id-usda-agcensus-2022-race,county,16047,Gooding County,White,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-id-usda-agcensus-2022-race,county,16047,Gooding County,"Hispanic, Latino, or Spanish",Farms,57,
+us-id-usda-agcensus-2022-race,county,16047,Gooding County,"Hispanic, Latino, or Spanish",Land in farms (acres),24396,
+us-id-usda-agcensus-2022-race,county,16047,Gooding County,"Hispanic, Latino, or Spanish",Farm products sold (dollars),219954000,
+us-id-usda-agcensus-2022-race,county,16047,Gooding County,"Hispanic, Latino, or Spanish",Net cash farm income (dollars),31609000,
+us-id-usda-agcensus-2022-race,county,16047,Gooding County,"Hispanic, Latino, or Spanish",Producers,73,
+us-id-usda-agcensus-2022-race,county,16049,Idaho County,All farms,Farms,696,
+us-id-usda-agcensus-2022-race,county,16049,Idaho County,All farms,Land in farms (acres),545260,
+us-id-usda-agcensus-2022-race,county,16049,Idaho County,All farms,Farm products sold (dollars),76139000,
+us-id-usda-agcensus-2022-race,county,16049,Idaho County,All farms,Net cash farm income (dollars),20307000,
+us-id-usda-agcensus-2022-race,county,16049,Idaho County,American Indian or Alaska Native,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-id-usda-agcensus-2022-race,county,16049,Idaho County,Asian,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-id-usda-agcensus-2022-race,county,16049,Idaho County,Black or African American,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-id-usda-agcensus-2022-race,county,16049,Idaho County,Native Hawaiian or Other Pacific Islander,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-id-usda-agcensus-2022-race,county,16049,Idaho County,White,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-id-usda-agcensus-2022-race,county,16049,Idaho County,"Hispanic, Latino, or Spanish",Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-id-usda-agcensus-2022-race,county,16051,Jefferson County,All farms,Farms,679,
+us-id-usda-agcensus-2022-race,county,16051,Jefferson County,All farms,Land in farms (acres),262180,
+us-id-usda-agcensus-2022-race,county,16051,Jefferson County,All farms,Farm products sold (dollars),380801000,
+us-id-usda-agcensus-2022-race,county,16051,Jefferson County,All farms,Net cash farm income (dollars),60311000,
+us-id-usda-agcensus-2022-race,county,16051,Jefferson County,American Indian or Alaska Native,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-id-usda-agcensus-2022-race,county,16051,Jefferson County,Asian,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-id-usda-agcensus-2022-race,county,16051,Jefferson County,Black or African American,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-id-usda-agcensus-2022-race,county,16051,Jefferson County,Native Hawaiian or Other Pacific Islander,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-id-usda-agcensus-2022-race,county,16051,Jefferson County,White,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-id-usda-agcensus-2022-race,county,16051,Jefferson County,"Hispanic, Latino, or Spanish",Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-id-usda-agcensus-2022-race,county,16053,Jerome County,All farms,Farms,448,
+us-id-usda-agcensus-2022-race,county,16053,Jerome County,All farms,Land in farms (acres),180152,
+us-id-usda-agcensus-2022-race,county,16053,Jerome County,All farms,Farm products sold (dollars),944081000,
+us-id-usda-agcensus-2022-race,county,16053,Jerome County,All farms,Net cash farm income (dollars),164687000,
+us-id-usda-agcensus-2022-race,county,16053,Jerome County,American Indian or Alaska Native,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-id-usda-agcensus-2022-race,county,16053,Jerome County,Asian,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-id-usda-agcensus-2022-race,county,16053,Jerome County,Black or African American,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-id-usda-agcensus-2022-race,county,16053,Jerome County,Native Hawaiian or Other Pacific Islander,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-id-usda-agcensus-2022-race,county,16053,Jerome County,White,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-id-usda-agcensus-2022-race,county,16053,Jerome County,"Hispanic, Latino, or Spanish",Farms,49,
+us-id-usda-agcensus-2022-race,county,16053,Jerome County,"Hispanic, Latino, or Spanish",Land in farms (acres),8556,
+us-id-usda-agcensus-2022-race,county,16053,Jerome County,"Hispanic, Latino, or Spanish",Farm products sold (dollars),59801000,
+us-id-usda-agcensus-2022-race,county,16053,Jerome County,"Hispanic, Latino, or Spanish",Net cash farm income (dollars),11475000,
+us-id-usda-agcensus-2022-race,county,16053,Jerome County,"Hispanic, Latino, or Spanish",Producers,60,
+us-id-usda-agcensus-2022-race,county,16055,Kootenai County,All farms,Farms,968,
+us-id-usda-agcensus-2022-race,county,16055,Kootenai County,All farms,Land in farms (acres),107727,
+us-id-usda-agcensus-2022-race,county,16055,Kootenai County,All farms,Farm products sold (dollars),23353000,
+us-id-usda-agcensus-2022-race,county,16055,Kootenai County,All farms,Net cash farm income (dollars),-2489000,
+us-id-usda-agcensus-2022-race,county,16055,Kootenai County,American Indian or Alaska Native,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-id-usda-agcensus-2022-race,county,16055,Kootenai County,Asian,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-id-usda-agcensus-2022-race,county,16055,Kootenai County,Black or African American,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-id-usda-agcensus-2022-race,county,16055,Kootenai County,Native Hawaiian or Other Pacific Islander,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-id-usda-agcensus-2022-race,county,16055,Kootenai County,White,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-id-usda-agcensus-2022-race,county,16055,Kootenai County,"Hispanic, Latino, or Spanish",Farms,32,
+us-id-usda-agcensus-2022-race,county,16055,Kootenai County,"Hispanic, Latino, or Spanish",Land in farms (acres),1070,
+us-id-usda-agcensus-2022-race,county,16055,Kootenai County,"Hispanic, Latino, or Spanish",Farm products sold (dollars),210000,
+us-id-usda-agcensus-2022-race,county,16055,Kootenai County,"Hispanic, Latino, or Spanish",Net cash farm income (dollars),-480000,
+us-id-usda-agcensus-2022-race,county,16055,Kootenai County,"Hispanic, Latino, or Spanish",Producers,36,
+us-id-usda-agcensus-2022-race,county,16057,Latah County,All farms,Farms,989,
+us-id-usda-agcensus-2022-race,county,16057,Latah County,All farms,Land in farms (acres),324990,
+us-id-usda-agcensus-2022-race,county,16057,Latah County,All farms,Farm products sold (dollars),101510000,
+us-id-usda-agcensus-2022-race,county,16057,Latah County,All farms,Net cash farm income (dollars),24890000,
+us-id-usda-agcensus-2022-race,county,16057,Latah County,American Indian or Alaska Native,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-id-usda-agcensus-2022-race,county,16057,Latah County,Asian,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-id-usda-agcensus-2022-race,county,16057,Latah County,Black or African American,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-id-usda-agcensus-2022-race,county,16057,Latah County,Native Hawaiian or Other Pacific Islander,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-id-usda-agcensus-2022-race,county,16057,Latah County,White,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-id-usda-agcensus-2022-race,county,16057,Latah County,"Hispanic, Latino, or Spanish",Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-id-usda-agcensus-2022-race,county,16059,Lemhi County,All farms,Farms,306,
+us-id-usda-agcensus-2022-race,county,16059,Lemhi County,All farms,Land in farms (acres),131616,
+us-id-usda-agcensus-2022-race,county,16059,Lemhi County,All farms,Farm products sold (dollars),32180000,
+us-id-usda-agcensus-2022-race,county,16059,Lemhi County,All farms,Net cash farm income (dollars),9493000,
+us-id-usda-agcensus-2022-race,county,16059,Lemhi County,American Indian or Alaska Native,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-id-usda-agcensus-2022-race,county,16059,Lemhi County,Asian,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-id-usda-agcensus-2022-race,county,16059,Lemhi County,Black or African American,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-id-usda-agcensus-2022-race,county,16059,Lemhi County,Native Hawaiian or Other Pacific Islander,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-id-usda-agcensus-2022-race,county,16059,Lemhi County,White,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-id-usda-agcensus-2022-race,county,16059,Lemhi County,"Hispanic, Latino, or Spanish",Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-id-usda-agcensus-2022-race,county,16061,Lewis County,All farms,Farms,219,
+us-id-usda-agcensus-2022-race,county,16061,Lewis County,All farms,Land in farms (acres),249015,
+us-id-usda-agcensus-2022-race,county,16061,Lewis County,All farms,Farm products sold (dollars),76489000,
+us-id-usda-agcensus-2022-race,county,16061,Lewis County,All farms,Net cash farm income (dollars),30370000,
+us-id-usda-agcensus-2022-race,county,16061,Lewis County,American Indian or Alaska Native,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-id-usda-agcensus-2022-race,county,16061,Lewis County,Asian,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-id-usda-agcensus-2022-race,county,16061,Lewis County,Black or African American,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-id-usda-agcensus-2022-race,county,16061,Lewis County,Native Hawaiian or Other Pacific Islander,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-id-usda-agcensus-2022-race,county,16061,Lewis County,White,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-id-usda-agcensus-2022-race,county,16061,Lewis County,"Hispanic, Latino, or Spanish",Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-id-usda-agcensus-2022-race,county,16063,Lincoln County,All farms,Farms,229,
+us-id-usda-agcensus-2022-race,county,16063,Lincoln County,All farms,Land in farms (acres),104847,
+us-id-usda-agcensus-2022-race,county,16063,Lincoln County,All farms,Farm products sold (dollars),254603000,
+us-id-usda-agcensus-2022-race,county,16063,Lincoln County,All farms,Net cash farm income (dollars),40735000,
+us-id-usda-agcensus-2022-race,county,16063,Lincoln County,American Indian or Alaska Native,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-id-usda-agcensus-2022-race,county,16063,Lincoln County,Asian,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-id-usda-agcensus-2022-race,county,16063,Lincoln County,Black or African American,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-id-usda-agcensus-2022-race,county,16063,Lincoln County,Native Hawaiian or Other Pacific Islander,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-id-usda-agcensus-2022-race,county,16063,Lincoln County,White,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-id-usda-agcensus-2022-race,county,16063,Lincoln County,"Hispanic, Latino, or Spanish",Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-id-usda-agcensus-2022-race,county,16065,Madison County,All farms,Farms,358,
+us-id-usda-agcensus-2022-race,county,16065,Madison County,All farms,Land in farms (acres),166920,
+us-id-usda-agcensus-2022-race,county,16065,Madison County,All farms,Farm products sold (dollars),212410000,
+us-id-usda-agcensus-2022-race,county,16065,Madison County,All farms,Net cash farm income (dollars),61359000,
+us-id-usda-agcensus-2022-race,county,16065,Madison County,American Indian or Alaska Native,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-id-usda-agcensus-2022-race,county,16065,Madison County,Asian,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-id-usda-agcensus-2022-race,county,16065,Madison County,Black or African American,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-id-usda-agcensus-2022-race,county,16065,Madison County,Native Hawaiian or Other Pacific Islander,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-id-usda-agcensus-2022-race,county,16065,Madison County,White,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-id-usda-agcensus-2022-race,county,16065,Madison County,"Hispanic, Latino, or Spanish",Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-id-usda-agcensus-2022-race,county,16067,Minidoka County,All farms,Farms,454,
+us-id-usda-agcensus-2022-race,county,16067,Minidoka County,All farms,Land in farms (acres),308562,
+us-id-usda-agcensus-2022-race,county,16067,Minidoka County,All farms,Farm products sold (dollars),547338000,
+us-id-usda-agcensus-2022-race,county,16067,Minidoka County,All farms,Net cash farm income (dollars),85107000,
+us-id-usda-agcensus-2022-race,county,16067,Minidoka County,American Indian or Alaska Native,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-id-usda-agcensus-2022-race,county,16067,Minidoka County,Asian,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-id-usda-agcensus-2022-race,county,16067,Minidoka County,Black or African American,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-id-usda-agcensus-2022-race,county,16067,Minidoka County,Native Hawaiian or Other Pacific Islander,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-id-usda-agcensus-2022-race,county,16067,Minidoka County,White,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-id-usda-agcensus-2022-race,county,16067,Minidoka County,"Hispanic, Latino, or Spanish",Farms,63,
+us-id-usda-agcensus-2022-race,county,16067,Minidoka County,"Hispanic, Latino, or Spanish",Land in farms (acres),60906,
+us-id-usda-agcensus-2022-race,county,16067,Minidoka County,"Hispanic, Latino, or Spanish",Farm products sold (dollars),118036000,
+us-id-usda-agcensus-2022-race,county,16067,Minidoka County,"Hispanic, Latino, or Spanish",Net cash farm income (dollars),26309000,
+us-id-usda-agcensus-2022-race,county,16067,Minidoka County,"Hispanic, Latino, or Spanish",Producers,92,
+us-id-usda-agcensus-2022-race,county,16069,Nez Perce County,All farms,Farms,415,
+us-id-usda-agcensus-2022-race,county,16069,Nez Perce County,All farms,Land in farms (acres),344412,
+us-id-usda-agcensus-2022-race,county,16069,Nez Perce County,All farms,Farm products sold (dollars),95985000,
+us-id-usda-agcensus-2022-race,county,16069,Nez Perce County,All farms,Net cash farm income (dollars),20139000,
+us-id-usda-agcensus-2022-race,county,16069,Nez Perce County,American Indian or Alaska Native,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-id-usda-agcensus-2022-race,county,16069,Nez Perce County,Asian,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-id-usda-agcensus-2022-race,county,16069,Nez Perce County,Black or African American,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-id-usda-agcensus-2022-race,county,16069,Nez Perce County,Native Hawaiian or Other Pacific Islander,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-id-usda-agcensus-2022-race,county,16069,Nez Perce County,White,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-id-usda-agcensus-2022-race,county,16069,Nez Perce County,"Hispanic, Latino, or Spanish",Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-id-usda-agcensus-2022-race,county,16071,Oneida County,All farms,Farms,446,
+us-id-usda-agcensus-2022-race,county,16071,Oneida County,All farms,Land in farms (acres),327714,
+us-id-usda-agcensus-2022-race,county,16071,Oneida County,All farms,Farm products sold (dollars),53734000,
+us-id-usda-agcensus-2022-race,county,16071,Oneida County,All farms,Net cash farm income (dollars),7750000,
+us-id-usda-agcensus-2022-race,county,16071,Oneida County,American Indian or Alaska Native,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-id-usda-agcensus-2022-race,county,16071,Oneida County,Asian,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-id-usda-agcensus-2022-race,county,16071,Oneida County,Black or African American,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-id-usda-agcensus-2022-race,county,16071,Oneida County,Native Hawaiian or Other Pacific Islander,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-id-usda-agcensus-2022-race,county,16071,Oneida County,White,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-id-usda-agcensus-2022-race,county,16071,Oneida County,"Hispanic, Latino, or Spanish",Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-id-usda-agcensus-2022-race,county,16073,Owyhee County,All farms,Farms,461,
+us-id-usda-agcensus-2022-race,county,16073,Owyhee County,All farms,Land in farms (acres),729407,
+us-id-usda-agcensus-2022-race,county,16073,Owyhee County,All farms,Farm products sold (dollars),463023000,
+us-id-usda-agcensus-2022-race,county,16073,Owyhee County,All farms,Net cash farm income (dollars),97181000,
+us-id-usda-agcensus-2022-race,county,16073,Owyhee County,American Indian or Alaska Native,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-id-usda-agcensus-2022-race,county,16073,Owyhee County,Asian,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-id-usda-agcensus-2022-race,county,16073,Owyhee County,Black or African American,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-id-usda-agcensus-2022-race,county,16073,Owyhee County,Native Hawaiian or Other Pacific Islander,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-id-usda-agcensus-2022-race,county,16073,Owyhee County,White,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-id-usda-agcensus-2022-race,county,16073,Owyhee County,"Hispanic, Latino, or Spanish",Farms,35,
+us-id-usda-agcensus-2022-race,county,16073,Owyhee County,"Hispanic, Latino, or Spanish",Land in farms (acres),60278,
+us-id-usda-agcensus-2022-race,county,16073,Owyhee County,"Hispanic, Latino, or Spanish",Farm products sold (dollars),16354000,
+us-id-usda-agcensus-2022-race,county,16073,Owyhee County,"Hispanic, Latino, or Spanish",Net cash farm income (dollars),3331000,
+us-id-usda-agcensus-2022-race,county,16073,Owyhee County,"Hispanic, Latino, or Spanish",Producers,43,
+us-id-usda-agcensus-2022-race,county,16075,Payette County,All farms,Farms,574,
+us-id-usda-agcensus-2022-race,county,16075,Payette County,All farms,Land in farms (acres),171424,
+us-id-usda-agcensus-2022-race,county,16075,Payette County,All farms,Farm products sold (dollars),313664000,
+us-id-usda-agcensus-2022-race,county,16075,Payette County,All farms,Net cash farm income (dollars),59034000,
+us-id-usda-agcensus-2022-race,county,16075,Payette County,American Indian or Alaska Native,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-id-usda-agcensus-2022-race,county,16075,Payette County,Asian,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-id-usda-agcensus-2022-race,county,16075,Payette County,Black or African American,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-id-usda-agcensus-2022-race,county,16075,Payette County,Native Hawaiian or Other Pacific Islander,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-id-usda-agcensus-2022-race,county,16075,Payette County,White,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-id-usda-agcensus-2022-race,county,16075,Payette County,"Hispanic, Latino, or Spanish",Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-id-usda-agcensus-2022-race,county,16077,Power County,All farms,Farms,276,
+us-id-usda-agcensus-2022-race,county,16077,Power County,All farms,Land in farms (acres),443958,
+us-id-usda-agcensus-2022-race,county,16077,Power County,All farms,Farm products sold (dollars),360522000,
+us-id-usda-agcensus-2022-race,county,16077,Power County,All farms,Net cash farm income (dollars),51135000,
+us-id-usda-agcensus-2022-race,county,16077,Power County,American Indian or Alaska Native,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-id-usda-agcensus-2022-race,county,16077,Power County,Asian,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-id-usda-agcensus-2022-race,county,16077,Power County,Black or African American,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-id-usda-agcensus-2022-race,county,16077,Power County,Native Hawaiian or Other Pacific Islander,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-id-usda-agcensus-2022-race,county,16077,Power County,White,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-id-usda-agcensus-2022-race,county,16077,Power County,"Hispanic, Latino, or Spanish",Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-id-usda-agcensus-2022-race,county,16079,Shoshone County,All farms,Farms,44,
+us-id-usda-agcensus-2022-race,county,16079,Shoshone County,All farms,Land in farms (acres),1605,
+us-id-usda-agcensus-2022-race,county,16079,Shoshone County,All farms,Farm products sold (dollars),222000,
+us-id-usda-agcensus-2022-race,county,16079,Shoshone County,All farms,Net cash farm income (dollars),-107000,
+us-id-usda-agcensus-2022-race,county,16079,Shoshone County,American Indian or Alaska Native,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-id-usda-agcensus-2022-race,county,16079,Shoshone County,Asian,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-id-usda-agcensus-2022-race,county,16079,Shoshone County,Black or African American,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-id-usda-agcensus-2022-race,county,16079,Shoshone County,Native Hawaiian or Other Pacific Islander,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-id-usda-agcensus-2022-race,county,16079,Shoshone County,White,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-id-usda-agcensus-2022-race,county,16079,Shoshone County,"Hispanic, Latino, or Spanish",Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-id-usda-agcensus-2022-race,county,16081,Teton County,All farms,Farms,268,
+us-id-usda-agcensus-2022-race,county,16081,Teton County,All farms,Land in farms (acres),112072,
+us-id-usda-agcensus-2022-race,county,16081,Teton County,All farms,Farm products sold (dollars),62626000,
+us-id-usda-agcensus-2022-race,county,16081,Teton County,All farms,Net cash farm income (dollars),6576000,
+us-id-usda-agcensus-2022-race,county,16081,Teton County,American Indian or Alaska Native,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-id-usda-agcensus-2022-race,county,16081,Teton County,Asian,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-id-usda-agcensus-2022-race,county,16081,Teton County,Black or African American,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-id-usda-agcensus-2022-race,county,16081,Teton County,Native Hawaiian or Other Pacific Islander,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-id-usda-agcensus-2022-race,county,16081,Teton County,White,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-id-usda-agcensus-2022-race,county,16081,Teton County,"Hispanic, Latino, or Spanish",Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-id-usda-agcensus-2022-race,county,16083,Twin Falls County,All farms,Farms,1169,
+us-id-usda-agcensus-2022-race,county,16083,Twin Falls County,All farms,Land in farms (acres),459167,
+us-id-usda-agcensus-2022-race,county,16083,Twin Falls County,All farms,Farm products sold (dollars),1135933000,
+us-id-usda-agcensus-2022-race,county,16083,Twin Falls County,All farms,Net cash farm income (dollars),212232000,
+us-id-usda-agcensus-2022-race,county,16083,Twin Falls County,American Indian or Alaska Native,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-id-usda-agcensus-2022-race,county,16083,Twin Falls County,Asian,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-id-usda-agcensus-2022-race,county,16083,Twin Falls County,Black or African American,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-id-usda-agcensus-2022-race,county,16083,Twin Falls County,Native Hawaiian or Other Pacific Islander,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-id-usda-agcensus-2022-race,county,16083,Twin Falls County,White,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-id-usda-agcensus-2022-race,county,16083,Twin Falls County,"Hispanic, Latino, or Spanish",Farms,84,
+us-id-usda-agcensus-2022-race,county,16083,Twin Falls County,"Hispanic, Latino, or Spanish",Land in farms (acres),19966,
+us-id-usda-agcensus-2022-race,county,16083,Twin Falls County,"Hispanic, Latino, or Spanish",Farm products sold (dollars),89646000,
+us-id-usda-agcensus-2022-race,county,16083,Twin Falls County,"Hispanic, Latino, or Spanish",Net cash farm income (dollars),10747000,
+us-id-usda-agcensus-2022-race,county,16083,Twin Falls County,"Hispanic, Latino, or Spanish",Producers,130,
+us-id-usda-agcensus-2022-race,county,16085,Valley County,All farms,Farms,142,
+us-id-usda-agcensus-2022-race,county,16085,Valley County,All farms,Land in farms (acres),45321,
+us-id-usda-agcensus-2022-race,county,16085,Valley County,All farms,Farm products sold (dollars),12423000,
+us-id-usda-agcensus-2022-race,county,16085,Valley County,All farms,Net cash farm income (dollars),3360000,
+us-id-usda-agcensus-2022-race,county,16085,Valley County,American Indian or Alaska Native,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-id-usda-agcensus-2022-race,county,16085,Valley County,Asian,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-id-usda-agcensus-2022-race,county,16085,Valley County,Black or African American,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-id-usda-agcensus-2022-race,county,16085,Valley County,Native Hawaiian or Other Pacific Islander,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-id-usda-agcensus-2022-race,county,16085,Valley County,White,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-id-usda-agcensus-2022-race,county,16085,Valley County,"Hispanic, Latino, or Spanish",Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-id-usda-agcensus-2022-race,county,16087,Washington County,All farms,Farms,495,
+us-id-usda-agcensus-2022-race,county,16087,Washington County,All farms,Land in farms (acres),428579,
+us-id-usda-agcensus-2022-race,county,16087,Washington County,All farms,Farm products sold (dollars),61610000,
+us-id-usda-agcensus-2022-race,county,16087,Washington County,All farms,Net cash farm income (dollars),17651000,
+us-id-usda-agcensus-2022-race,county,16087,Washington County,American Indian or Alaska Native,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-id-usda-agcensus-2022-race,county,16087,Washington County,Asian,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-id-usda-agcensus-2022-race,county,16087,Washington County,Black or African American,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-id-usda-agcensus-2022-race,county,16087,Washington County,Native Hawaiian or Other Pacific Islander,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-id-usda-agcensus-2022-race,county,16087,Washington County,White,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-id-usda-agcensus-2022-race,county,16087,Washington County,"Hispanic, Latino, or Spanish",Farms,,"The owner does not publish this group here, usually because there are too few farms"

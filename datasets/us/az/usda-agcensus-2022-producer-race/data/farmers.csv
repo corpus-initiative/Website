@@ -1,0 +1,313 @@
+corpus_source_id,level,geoid,place,group,measure,value,note
+us-az-usda-agcensus-2022-race,state,04,Arizona,All farms,Farms,16710,
+us-az-usda-agcensus-2022-race,state,04,Arizona,All farms,Land in farms (acres),25525087,
+us-az-usda-agcensus-2022-race,state,04,Arizona,All farms,Farm products sold (dollars),5202714000,
+us-az-usda-agcensus-2022-race,state,04,Arizona,All farms,Net cash farm income (dollars),1213123000,
+us-az-usda-agcensus-2022-race,state,04,Arizona,American Indian or Alaska Native,Farms,10435,
+us-az-usda-agcensus-2022-race,state,04,Arizona,American Indian or Alaska Native,Land in farms (acres),20837222,
+us-az-usda-agcensus-2022-race,state,04,Arizona,American Indian or Alaska Native,Farm products sold (dollars),131569000,
+us-az-usda-agcensus-2022-race,state,04,Arizona,American Indian or Alaska Native,Net cash farm income (dollars),-55969000,
+us-az-usda-agcensus-2022-race,state,04,Arizona,American Indian or Alaska Native,Producers,17087,
+us-az-usda-agcensus-2022-race,state,04,Arizona,Asian,Farms,128,
+us-az-usda-agcensus-2022-race,state,04,Arizona,Asian,Land in farms (acres),35282,
+us-az-usda-agcensus-2022-race,state,04,Arizona,Asian,Farm products sold (dollars),124956000,
+us-az-usda-agcensus-2022-race,state,04,Arizona,Asian,Net cash farm income (dollars),53125000,
+us-az-usda-agcensus-2022-race,state,04,Arizona,Asian,Producers,156,
+us-az-usda-agcensus-2022-race,state,04,Arizona,Black or African American,Farms,56,
+us-az-usda-agcensus-2022-race,state,04,Arizona,Black or African American,Land in farms (acres),8655,
+us-az-usda-agcensus-2022-race,state,04,Arizona,Black or African American,Farm products sold (dollars),3898000,
+us-az-usda-agcensus-2022-race,state,04,Arizona,Black or African American,Net cash farm income (dollars),-129000,
+us-az-usda-agcensus-2022-race,state,04,Arizona,Black or African American,Producers,81,
+us-az-usda-agcensus-2022-race,state,04,Arizona,Native Hawaiian or Other Pacific Islander,Farms,63,
+us-az-usda-agcensus-2022-race,state,04,Arizona,Native Hawaiian or Other Pacific Islander,Land in farms (acres),35327,
+us-az-usda-agcensus-2022-race,state,04,Arizona,Native Hawaiian or Other Pacific Islander,Farm products sold (dollars),6962000,
+us-az-usda-agcensus-2022-race,state,04,Arizona,Native Hawaiian or Other Pacific Islander,Net cash farm income (dollars),1263000,
+us-az-usda-agcensus-2022-race,state,04,Arizona,Native Hawaiian or Other Pacific Islander,Producers,84,
+us-az-usda-agcensus-2022-race,state,04,Arizona,White,Farms,6493,
+us-az-usda-agcensus-2022-race,state,04,Arizona,White,Land in farms (acres),4915336,
+us-az-usda-agcensus-2022-race,state,04,Arizona,White,Farm products sold (dollars),5013588000,
+us-az-usda-agcensus-2022-race,state,04,Arizona,White,Net cash farm income (dollars),1219252000,
+us-az-usda-agcensus-2022-race,state,04,Arizona,White,Producers,11923,
+us-az-usda-agcensus-2022-race,state,04,Arizona,"Hispanic, Latino, or Spanish",Farms,1074,
+us-az-usda-agcensus-2022-race,state,04,Arizona,"Hispanic, Latino, or Spanish",Land in farms (acres),704403,
+us-az-usda-agcensus-2022-race,state,04,Arizona,"Hispanic, Latino, or Spanish",Farm products sold (dollars),988906000,
+us-az-usda-agcensus-2022-race,state,04,Arizona,"Hispanic, Latino, or Spanish",Net cash farm income (dollars),327061000,
+us-az-usda-agcensus-2022-race,state,04,Arizona,"Hispanic, Latino, or Spanish",Producers,1431,
+us-az-usda-agcensus-2022-race,county,04001,Apache County,All farms,Farms,5343,
+us-az-usda-agcensus-2022-race,county,04001,Apache County,All farms,Land in farms (acres),5534505,
+us-az-usda-agcensus-2022-race,county,04001,Apache County,All farms,Farm products sold (dollars),16985000,
+us-az-usda-agcensus-2022-race,county,04001,Apache County,All farms,Net cash farm income (dollars),-38618000,
+us-az-usda-agcensus-2022-race,county,04001,Apache County,American Indian or Alaska Native,Farms,5088,
+us-az-usda-agcensus-2022-race,county,04001,Apache County,American Indian or Alaska Native,Land in farms (acres),,Withheld by the owner to protect individual farms
+us-az-usda-agcensus-2022-race,county,04001,Apache County,American Indian or Alaska Native,Farm products sold (dollars),,Withheld by the owner to protect individual farms
+us-az-usda-agcensus-2022-race,county,04001,Apache County,American Indian or Alaska Native,Net cash farm income (dollars),-38234000,
+us-az-usda-agcensus-2022-race,county,04001,Apache County,American Indian or Alaska Native,Producers,8304,
+us-az-usda-agcensus-2022-race,county,04001,Apache County,Asian,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-az-usda-agcensus-2022-race,county,04001,Apache County,Black or African American,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-az-usda-agcensus-2022-race,county,04001,Apache County,Native Hawaiian or Other Pacific Islander,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-az-usda-agcensus-2022-race,county,04001,Apache County,White,Farms,287,
+us-az-usda-agcensus-2022-race,county,04001,Apache County,White,Land in farms (acres),,Withheld by the owner to protect individual farms
+us-az-usda-agcensus-2022-race,county,04001,Apache County,White,Farm products sold (dollars),,Withheld by the owner to protect individual farms
+us-az-usda-agcensus-2022-race,county,04001,Apache County,White,Net cash farm income (dollars),,Withheld by the owner to protect individual farms
+us-az-usda-agcensus-2022-race,county,04001,Apache County,White,Producers,509,
+us-az-usda-agcensus-2022-race,county,04001,Apache County,"Hispanic, Latino, or Spanish",Farms,70,
+us-az-usda-agcensus-2022-race,county,04001,Apache County,"Hispanic, Latino, or Spanish",Land in farms (acres),34525,
+us-az-usda-agcensus-2022-race,county,04001,Apache County,"Hispanic, Latino, or Spanish",Farm products sold (dollars),423000,
+us-az-usda-agcensus-2022-race,county,04001,Apache County,"Hispanic, Latino, or Spanish",Net cash farm income (dollars),-342000,
+us-az-usda-agcensus-2022-race,county,04001,Apache County,"Hispanic, Latino, or Spanish",Producers,101,
+us-az-usda-agcensus-2022-race,county,04003,Cochise County,All farms,Farms,1002,
+us-az-usda-agcensus-2022-race,county,04003,Cochise County,All farms,Land in farms (acres),1035831,
+us-az-usda-agcensus-2022-race,county,04003,Cochise County,All farms,Farm products sold (dollars),340527000,
+us-az-usda-agcensus-2022-race,county,04003,Cochise County,All farms,Net cash farm income (dollars),71358000,
+us-az-usda-agcensus-2022-race,county,04003,Cochise County,American Indian or Alaska Native,Farms,43,
+us-az-usda-agcensus-2022-race,county,04003,Cochise County,American Indian or Alaska Native,Land in farms (acres),11986,
+us-az-usda-agcensus-2022-race,county,04003,Cochise County,American Indian or Alaska Native,Farm products sold (dollars),1844000,
+us-az-usda-agcensus-2022-race,county,04003,Cochise County,American Indian or Alaska Native,Net cash farm income (dollars),,Withheld by the owner to protect individual farms
+us-az-usda-agcensus-2022-race,county,04003,Cochise County,American Indian or Alaska Native,Producers,52,
+us-az-usda-agcensus-2022-race,county,04003,Cochise County,Asian,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-az-usda-agcensus-2022-race,county,04003,Cochise County,Black or African American,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-az-usda-agcensus-2022-race,county,04003,Cochise County,Native Hawaiian or Other Pacific Islander,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-az-usda-agcensus-2022-race,county,04003,Cochise County,White,Farms,981,
+us-az-usda-agcensus-2022-race,county,04003,Cochise County,White,Land in farms (acres),1031726,
+us-az-usda-agcensus-2022-race,county,04003,Cochise County,White,Farm products sold (dollars),338072000,
+us-az-usda-agcensus-2022-race,county,04003,Cochise County,White,Net cash farm income (dollars),71994000,
+us-az-usda-agcensus-2022-race,county,04003,Cochise County,White,Producers,1819,
+us-az-usda-agcensus-2022-race,county,04003,Cochise County,"Hispanic, Latino, or Spanish",Farms,167,
+us-az-usda-agcensus-2022-race,county,04003,Cochise County,"Hispanic, Latino, or Spanish",Land in farms (acres),180338,
+us-az-usda-agcensus-2022-race,county,04003,Cochise County,"Hispanic, Latino, or Spanish",Farm products sold (dollars),33968000,
+us-az-usda-agcensus-2022-race,county,04003,Cochise County,"Hispanic, Latino, or Spanish",Net cash farm income (dollars),2201000,
+us-az-usda-agcensus-2022-race,county,04003,Cochise County,"Hispanic, Latino, or Spanish",Producers,210,
+us-az-usda-agcensus-2022-race,county,04005,Coconino County,All farms,Farms,2057,
+us-az-usda-agcensus-2022-race,county,04005,Coconino County,All farms,Land in farms (acres),5513546,
+us-az-usda-agcensus-2022-race,county,04005,Coconino County,All farms,Farm products sold (dollars),22593000,
+us-az-usda-agcensus-2022-race,county,04005,Coconino County,All farms,Net cash farm income (dollars),-15806000,
+us-az-usda-agcensus-2022-race,county,04005,Coconino County,American Indian or Alaska Native,Farms,1870,
+us-az-usda-agcensus-2022-race,county,04005,Coconino County,American Indian or Alaska Native,Land in farms (acres),,Withheld by the owner to protect individual farms
+us-az-usda-agcensus-2022-race,county,04005,Coconino County,American Indian or Alaska Native,Farm products sold (dollars),6625000,
+us-az-usda-agcensus-2022-race,county,04005,Coconino County,American Indian or Alaska Native,Net cash farm income (dollars),-15967000,
+us-az-usda-agcensus-2022-race,county,04005,Coconino County,American Indian or Alaska Native,Producers,2944,
+us-az-usda-agcensus-2022-race,county,04005,Coconino County,Asian,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-az-usda-agcensus-2022-race,county,04005,Coconino County,Black or African American,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-az-usda-agcensus-2022-race,county,04005,Coconino County,Native Hawaiian or Other Pacific Islander,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-az-usda-agcensus-2022-race,county,04005,Coconino County,White,Farms,201,
+us-az-usda-agcensus-2022-race,county,04005,Coconino County,White,Land in farms (acres),,Withheld by the owner to protect individual farms
+us-az-usda-agcensus-2022-race,county,04005,Coconino County,White,Farm products sold (dollars),17508000,
+us-az-usda-agcensus-2022-race,county,04005,Coconino County,White,Net cash farm income (dollars),616000,
+us-az-usda-agcensus-2022-race,county,04005,Coconino County,White,Producers,396,
+us-az-usda-agcensus-2022-race,county,04005,Coconino County,"Hispanic, Latino, or Spanish",Farms,39,
+us-az-usda-agcensus-2022-race,county,04005,Coconino County,"Hispanic, Latino, or Spanish",Land in farms (acres),38582,
+us-az-usda-agcensus-2022-race,county,04005,Coconino County,"Hispanic, Latino, or Spanish",Farm products sold (dollars),530000,
+us-az-usda-agcensus-2022-race,county,04005,Coconino County,"Hispanic, Latino, or Spanish",Net cash farm income (dollars),-429000,
+us-az-usda-agcensus-2022-race,county,04005,Coconino County,"Hispanic, Latino, or Spanish",Producers,42,
+us-az-usda-agcensus-2022-race,county,04007,Gila County,All farms,Farms,191,
+us-az-usda-agcensus-2022-race,county,04007,Gila County,All farms,Land in farms (acres),1328043,
+us-az-usda-agcensus-2022-race,county,04007,Gila County,All farms,Farm products sold (dollars),9351000,
+us-az-usda-agcensus-2022-race,county,04007,Gila County,All farms,Net cash farm income (dollars),-2174000,
+us-az-usda-agcensus-2022-race,county,04007,Gila County,American Indian or Alaska Native,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-az-usda-agcensus-2022-race,county,04007,Gila County,Asian,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-az-usda-agcensus-2022-race,county,04007,Gila County,Black or African American,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-az-usda-agcensus-2022-race,county,04007,Gila County,Native Hawaiian or Other Pacific Islander,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-az-usda-agcensus-2022-race,county,04007,Gila County,White,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-az-usda-agcensus-2022-race,county,04007,Gila County,"Hispanic, Latino, or Spanish",Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-az-usda-agcensus-2022-race,county,04009,Graham County,All farms,Farms,359,
+us-az-usda-agcensus-2022-race,county,04009,Graham County,All farms,Land in farms (acres),1215892,
+us-az-usda-agcensus-2022-race,county,04009,Graham County,All farms,Farm products sold (dollars),56969000,
+us-az-usda-agcensus-2022-race,county,04009,Graham County,All farms,Net cash farm income (dollars),12996000,
+us-az-usda-agcensus-2022-race,county,04009,Graham County,American Indian or Alaska Native,Farms,107,
+us-az-usda-agcensus-2022-race,county,04009,Graham County,American Indian or Alaska Native,Land in farms (acres),1095495,
+us-az-usda-agcensus-2022-race,county,04009,Graham County,American Indian or Alaska Native,Farm products sold (dollars),2327000,
+us-az-usda-agcensus-2022-race,county,04009,Graham County,American Indian or Alaska Native,Net cash farm income (dollars),,Withheld by the owner to protect individual farms
+us-az-usda-agcensus-2022-race,county,04009,Graham County,American Indian or Alaska Native,Producers,241,
+us-az-usda-agcensus-2022-race,county,04009,Graham County,Asian,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-az-usda-agcensus-2022-race,county,04009,Graham County,Black or African American,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-az-usda-agcensus-2022-race,county,04009,Graham County,Native Hawaiian or Other Pacific Islander,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-az-usda-agcensus-2022-race,county,04009,Graham County,White,Farms,253,
+us-az-usda-agcensus-2022-race,county,04009,Graham County,White,Land in farms (acres),,Withheld by the owner to protect individual farms
+us-az-usda-agcensus-2022-race,county,04009,Graham County,White,Farm products sold (dollars),56213000,
+us-az-usda-agcensus-2022-race,county,04009,Graham County,White,Net cash farm income (dollars),12976000,
+us-az-usda-agcensus-2022-race,county,04009,Graham County,White,Producers,491,
+us-az-usda-agcensus-2022-race,county,04009,Graham County,"Hispanic, Latino, or Spanish",Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-az-usda-agcensus-2022-race,county,04011,Greenlee County,All farms,Farms,95,
+us-az-usda-agcensus-2022-race,county,04011,Greenlee County,All farms,Land in farms (acres),23269,
+us-az-usda-agcensus-2022-race,county,04011,Greenlee County,All farms,Farm products sold (dollars),3110000,
+us-az-usda-agcensus-2022-race,county,04011,Greenlee County,All farms,Net cash farm income (dollars),-729000,
+us-az-usda-agcensus-2022-race,county,04011,Greenlee County,American Indian or Alaska Native,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-az-usda-agcensus-2022-race,county,04011,Greenlee County,Asian,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-az-usda-agcensus-2022-race,county,04011,Greenlee County,Black or African American,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-az-usda-agcensus-2022-race,county,04011,Greenlee County,Native Hawaiian or Other Pacific Islander,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-az-usda-agcensus-2022-race,county,04011,Greenlee County,White,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-az-usda-agcensus-2022-race,county,04011,Greenlee County,"Hispanic, Latino, or Spanish",Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-az-usda-agcensus-2022-race,county,04012,La Paz County,All farms,Farms,107,
+us-az-usda-agcensus-2022-race,county,04012,La Paz County,All farms,Land in farms (acres),235666,
+us-az-usda-agcensus-2022-race,county,04012,La Paz County,All farms,Farm products sold (dollars),270641000,
+us-az-usda-agcensus-2022-race,county,04012,La Paz County,All farms,Net cash farm income (dollars),65477000,
+us-az-usda-agcensus-2022-race,county,04012,La Paz County,American Indian or Alaska Native,Farms,53,
+us-az-usda-agcensus-2022-race,county,04012,La Paz County,American Indian or Alaska Native,Land in farms (acres),173573,
+us-az-usda-agcensus-2022-race,county,04012,La Paz County,American Indian or Alaska Native,Farm products sold (dollars),49123000,
+us-az-usda-agcensus-2022-race,county,04012,La Paz County,American Indian or Alaska Native,Net cash farm income (dollars),9525000,
+us-az-usda-agcensus-2022-race,county,04012,La Paz County,American Indian or Alaska Native,Producers,62,
+us-az-usda-agcensus-2022-race,county,04012,La Paz County,Asian,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-az-usda-agcensus-2022-race,county,04012,La Paz County,Black or African American,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-az-usda-agcensus-2022-race,county,04012,La Paz County,Native Hawaiian or Other Pacific Islander,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-az-usda-agcensus-2022-race,county,04012,La Paz County,White,Farms,77,
+us-az-usda-agcensus-2022-race,county,04012,La Paz County,White,Land in farms (acres),75613,
+us-az-usda-agcensus-2022-race,county,04012,La Paz County,White,Farm products sold (dollars),238629000,
+us-az-usda-agcensus-2022-race,county,04012,La Paz County,White,Net cash farm income (dollars),57311000,
+us-az-usda-agcensus-2022-race,county,04012,La Paz County,White,Producers,135,
+us-az-usda-agcensus-2022-race,county,04012,La Paz County,"Hispanic, Latino, or Spanish",Farms,65,
+us-az-usda-agcensus-2022-race,county,04012,La Paz County,"Hispanic, Latino, or Spanish",Land in farms (acres),76945,
+us-az-usda-agcensus-2022-race,county,04012,La Paz County,"Hispanic, Latino, or Spanish",Farm products sold (dollars),99515000,
+us-az-usda-agcensus-2022-race,county,04012,La Paz County,"Hispanic, Latino, or Spanish",Net cash farm income (dollars),29552000,
+us-az-usda-agcensus-2022-race,county,04012,La Paz County,"Hispanic, Latino, or Spanish",Producers,73,
+us-az-usda-agcensus-2022-race,county,04013,Maricopa County,All farms,Farms,1527,
+us-az-usda-agcensus-2022-race,county,04013,Maricopa County,All farms,Land in farms (acres),502029,
+us-az-usda-agcensus-2022-race,county,04013,Maricopa County,All farms,Farm products sold (dollars),1558021000,
+us-az-usda-agcensus-2022-race,county,04013,Maricopa County,All farms,Net cash farm income (dollars),389762000,
+us-az-usda-agcensus-2022-race,county,04013,Maricopa County,American Indian or Alaska Native,Farms,50,
+us-az-usda-agcensus-2022-race,county,04013,Maricopa County,American Indian or Alaska Native,Land in farms (acres),,Withheld by the owner to protect individual farms
+us-az-usda-agcensus-2022-race,county,04013,Maricopa County,American Indian or Alaska Native,Farm products sold (dollars),755000,
+us-az-usda-agcensus-2022-race,county,04013,Maricopa County,American Indian or Alaska Native,Net cash farm income (dollars),-1723000,
+us-az-usda-agcensus-2022-race,county,04013,Maricopa County,American Indian or Alaska Native,Producers,58,
+us-az-usda-agcensus-2022-race,county,04013,Maricopa County,Asian,Farms,32,
+us-az-usda-agcensus-2022-race,county,04013,Maricopa County,Asian,Land in farms (acres),462,
+us-az-usda-agcensus-2022-race,county,04013,Maricopa County,Asian,Farm products sold (dollars),2811000,
+us-az-usda-agcensus-2022-race,county,04013,Maricopa County,Asian,Net cash farm income (dollars),-1352000,
+us-az-usda-agcensus-2022-race,county,04013,Maricopa County,Asian,Producers,43,
+us-az-usda-agcensus-2022-race,county,04013,Maricopa County,Black or African American,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-az-usda-agcensus-2022-race,county,04013,Maricopa County,Native Hawaiian or Other Pacific Islander,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-az-usda-agcensus-2022-race,county,04013,Maricopa County,White,Farms,1484,
+us-az-usda-agcensus-2022-race,county,04013,Maricopa County,White,Land in farms (acres),443096,
+us-az-usda-agcensus-2022-race,county,04013,Maricopa County,White,Farm products sold (dollars),1556725000,
+us-az-usda-agcensus-2022-race,county,04013,Maricopa County,White,Net cash farm income (dollars),389665000,
+us-az-usda-agcensus-2022-race,county,04013,Maricopa County,White,Producers,2695,
+us-az-usda-agcensus-2022-race,county,04013,Maricopa County,"Hispanic, Latino, or Spanish",Farms,166,
+us-az-usda-agcensus-2022-race,county,04013,Maricopa County,"Hispanic, Latino, or Spanish",Land in farms (acres),39813,
+us-az-usda-agcensus-2022-race,county,04013,Maricopa County,"Hispanic, Latino, or Spanish",Farm products sold (dollars),153668000,
+us-az-usda-agcensus-2022-race,county,04013,Maricopa County,"Hispanic, Latino, or Spanish",Net cash farm income (dollars),54356000,
+us-az-usda-agcensus-2022-race,county,04013,Maricopa County,"Hispanic, Latino, or Spanish",Producers,240,
+us-az-usda-agcensus-2022-race,county,04015,Mohave County,All farms,Farms,274,
+us-az-usda-agcensus-2022-race,county,04015,Mohave County,All farms,Land in farms (acres),753799,
+us-az-usda-agcensus-2022-race,county,04015,Mohave County,All farms,Farm products sold (dollars),56558000,
+us-az-usda-agcensus-2022-race,county,04015,Mohave County,All farms,Net cash farm income (dollars),9386000,
+us-az-usda-agcensus-2022-race,county,04015,Mohave County,American Indian or Alaska Native,Farms,68,
+us-az-usda-agcensus-2022-race,county,04015,Mohave County,American Indian or Alaska Native,Land in farms (acres),,Withheld by the owner to protect individual farms
+us-az-usda-agcensus-2022-race,county,04015,Mohave County,American Indian or Alaska Native,Farm products sold (dollars),4370000,
+us-az-usda-agcensus-2022-race,county,04015,Mohave County,American Indian or Alaska Native,Net cash farm income (dollars),,Withheld by the owner to protect individual farms
+us-az-usda-agcensus-2022-race,county,04015,Mohave County,American Indian or Alaska Native,Producers,76,
+us-az-usda-agcensus-2022-race,county,04015,Mohave County,Asian,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-az-usda-agcensus-2022-race,county,04015,Mohave County,Black or African American,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-az-usda-agcensus-2022-race,county,04015,Mohave County,Native Hawaiian or Other Pacific Islander,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-az-usda-agcensus-2022-race,county,04015,Mohave County,White,Farms,222,
+us-az-usda-agcensus-2022-race,county,04015,Mohave County,White,Land in farms (acres),274346,
+us-az-usda-agcensus-2022-race,county,04015,Mohave County,White,Farm products sold (dollars),55990000,
+us-az-usda-agcensus-2022-race,county,04015,Mohave County,White,Net cash farm income (dollars),8865000,
+us-az-usda-agcensus-2022-race,county,04015,Mohave County,White,Producers,418,
+us-az-usda-agcensus-2022-race,county,04015,Mohave County,"Hispanic, Latino, or Spanish",Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-az-usda-agcensus-2022-race,county,04017,Navajo County,All farms,Farms,3269,
+us-az-usda-agcensus-2022-race,county,04017,Navajo County,All farms,Land in farms (acres),4637488,
+us-az-usda-agcensus-2022-race,county,04017,Navajo County,All farms,Farm products sold (dollars),47996000,
+us-az-usda-agcensus-2022-race,county,04017,Navajo County,All farms,Net cash farm income (dollars),-26034000,
+us-az-usda-agcensus-2022-race,county,04017,Navajo County,American Indian or Alaska Native,Farms,2949,
+us-az-usda-agcensus-2022-race,county,04017,Navajo County,American Indian or Alaska Native,Land in farms (acres),4352708,
+us-az-usda-agcensus-2022-race,county,04017,Navajo County,American Indian or Alaska Native,Farm products sold (dollars),6938000,
+us-az-usda-agcensus-2022-race,county,04017,Navajo County,American Indian or Alaska Native,Net cash farm income (dollars),-23417000,
+us-az-usda-agcensus-2022-race,county,04017,Navajo County,American Indian or Alaska Native,Producers,5081,
+us-az-usda-agcensus-2022-race,county,04017,Navajo County,Asian,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-az-usda-agcensus-2022-race,county,04017,Navajo County,Black or African American,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-az-usda-agcensus-2022-race,county,04017,Navajo County,Native Hawaiian or Other Pacific Islander,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-az-usda-agcensus-2022-race,county,04017,Navajo County,White,Farms,347,
+us-az-usda-agcensus-2022-race,county,04017,Navajo County,White,Land in farms (acres),288225,
+us-az-usda-agcensus-2022-race,county,04017,Navajo County,White,Farm products sold (dollars),42824000,
+us-az-usda-agcensus-2022-race,county,04017,Navajo County,White,Net cash farm income (dollars),-2316000,
+us-az-usda-agcensus-2022-race,county,04017,Navajo County,White,Producers,611,
+us-az-usda-agcensus-2022-race,county,04017,Navajo County,"Hispanic, Latino, or Spanish",Farms,59,
+us-az-usda-agcensus-2022-race,county,04017,Navajo County,"Hispanic, Latino, or Spanish",Land in farms (acres),3964,
+us-az-usda-agcensus-2022-race,county,04017,Navajo County,"Hispanic, Latino, or Spanish",Farm products sold (dollars),642000,
+us-az-usda-agcensus-2022-race,county,04017,Navajo County,"Hispanic, Latino, or Spanish",Net cash farm income (dollars),50000,
+us-az-usda-agcensus-2022-race,county,04017,Navajo County,"Hispanic, Latino, or Spanish",Producers,76,
+us-az-usda-agcensus-2022-race,county,04019,Pima County,All farms,Farms,478,
+us-az-usda-agcensus-2022-race,county,04019,Pima County,All farms,Land in farms (acres),2275756,
+us-az-usda-agcensus-2022-race,county,04019,Pima County,All farms,Farm products sold (dollars),97973000,
+us-az-usda-agcensus-2022-race,county,04019,Pima County,All farms,Net cash farm income (dollars),22411000,
+us-az-usda-agcensus-2022-race,county,04019,Pima County,American Indian or Alaska Native,Farms,43,
+us-az-usda-agcensus-2022-race,county,04019,Pima County,American Indian or Alaska Native,Land in farms (acres),,Withheld by the owner to protect individual farms
+us-az-usda-agcensus-2022-race,county,04019,Pima County,American Indian or Alaska Native,Farm products sold (dollars),6109000,
+us-az-usda-agcensus-2022-race,county,04019,Pima County,American Indian or Alaska Native,Net cash farm income (dollars),1173000,
+us-az-usda-agcensus-2022-race,county,04019,Pima County,American Indian or Alaska Native,Producers,56,
+us-az-usda-agcensus-2022-race,county,04019,Pima County,Asian,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-az-usda-agcensus-2022-race,county,04019,Pima County,Black or African American,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-az-usda-agcensus-2022-race,county,04019,Pima County,Native Hawaiian or Other Pacific Islander,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-az-usda-agcensus-2022-race,county,04019,Pima County,White,Farms,437,
+us-az-usda-agcensus-2022-race,county,04019,Pima County,White,Land in farms (acres),,Withheld by the owner to protect individual farms
+us-az-usda-agcensus-2022-race,county,04019,Pima County,White,Farm products sold (dollars),91983000,
+us-az-usda-agcensus-2022-race,county,04019,Pima County,White,Net cash farm income (dollars),21176000,
+us-az-usda-agcensus-2022-race,county,04019,Pima County,White,Producers,769,
+us-az-usda-agcensus-2022-race,county,04019,Pima County,"Hispanic, Latino, or Spanish",Farms,64,
+us-az-usda-agcensus-2022-race,county,04019,Pima County,"Hispanic, Latino, or Spanish",Land in farms (acres),62612,
+us-az-usda-agcensus-2022-race,county,04019,Pima County,"Hispanic, Latino, or Spanish",Farm products sold (dollars),13242000,
+us-az-usda-agcensus-2022-race,county,04019,Pima County,"Hispanic, Latino, or Spanish",Net cash farm income (dollars),673000,
+us-az-usda-agcensus-2022-race,county,04019,Pima County,"Hispanic, Latino, or Spanish",Producers,94,
+us-az-usda-agcensus-2022-race,county,04021,Pinal County,All farms,Farms,718,
+us-az-usda-agcensus-2022-race,county,04021,Pinal County,All farms,Land in farms (acres),1476279,
+us-az-usda-agcensus-2022-race,county,04021,Pinal County,All farms,Farm products sold (dollars),1169581000,
+us-az-usda-agcensus-2022-race,county,04021,Pinal County,All farms,Net cash farm income (dollars),212090000,
+us-az-usda-agcensus-2022-race,county,04021,Pinal County,American Indian or Alaska Native,Farms,82,
+us-az-usda-agcensus-2022-race,county,04021,Pinal County,American Indian or Alaska Native,Land in farms (acres),1051878,
+us-az-usda-agcensus-2022-race,county,04021,Pinal County,American Indian or Alaska Native,Farm products sold (dollars),41352000,
+us-az-usda-agcensus-2022-race,county,04021,Pinal County,American Indian or Alaska Native,Net cash farm income (dollars),12316000,
+us-az-usda-agcensus-2022-race,county,04021,Pinal County,American Indian or Alaska Native,Producers,113,
+us-az-usda-agcensus-2022-race,county,04021,Pinal County,Asian,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-az-usda-agcensus-2022-race,county,04021,Pinal County,Black or African American,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-az-usda-agcensus-2022-race,county,04021,Pinal County,Native Hawaiian or Other Pacific Islander,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-az-usda-agcensus-2022-race,county,04021,Pinal County,White,Farms,680,
+us-az-usda-agcensus-2022-race,county,04021,Pinal County,White,Land in farms (acres),444393,
+us-az-usda-agcensus-2022-race,county,04021,Pinal County,White,Farm products sold (dollars),1140617000,
+us-az-usda-agcensus-2022-race,county,04021,Pinal County,White,Net cash farm income (dollars),199836000,
+us-az-usda-agcensus-2022-race,county,04021,Pinal County,White,Producers,1266,
+us-az-usda-agcensus-2022-race,county,04021,Pinal County,"Hispanic, Latino, or Spanish",Farms,179,
+us-az-usda-agcensus-2022-race,county,04021,Pinal County,"Hispanic, Latino, or Spanish",Land in farms (acres),92365,
+us-az-usda-agcensus-2022-race,county,04021,Pinal County,"Hispanic, Latino, or Spanish",Farm products sold (dollars),151433000,
+us-az-usda-agcensus-2022-race,county,04021,Pinal County,"Hispanic, Latino, or Spanish",Net cash farm income (dollars),37777000,
+us-az-usda-agcensus-2022-race,county,04021,Pinal County,"Hispanic, Latino, or Spanish",Producers,232,
+us-az-usda-agcensus-2022-race,county,04023,Santa Cruz County,All farms,Farms,166,
+us-az-usda-agcensus-2022-race,county,04023,Santa Cruz County,All farms,Land in farms (acres),119188,
+us-az-usda-agcensus-2022-race,county,04023,Santa Cruz County,All farms,Farm products sold (dollars),11332000,
+us-az-usda-agcensus-2022-race,county,04023,Santa Cruz County,All farms,Net cash farm income (dollars),-1672000,
+us-az-usda-agcensus-2022-race,county,04023,Santa Cruz County,American Indian or Alaska Native,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-az-usda-agcensus-2022-race,county,04023,Santa Cruz County,Asian,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-az-usda-agcensus-2022-race,county,04023,Santa Cruz County,Black or African American,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-az-usda-agcensus-2022-race,county,04023,Santa Cruz County,Native Hawaiian or Other Pacific Islander,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-az-usda-agcensus-2022-race,county,04023,Santa Cruz County,White,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-az-usda-agcensus-2022-race,county,04023,Santa Cruz County,"Hispanic, Latino, or Spanish",Farms,43,
+us-az-usda-agcensus-2022-race,county,04023,Santa Cruz County,"Hispanic, Latino, or Spanish",Land in farms (acres),34744,
+us-az-usda-agcensus-2022-race,county,04023,Santa Cruz County,"Hispanic, Latino, or Spanish",Farm products sold (dollars),6488000,
+us-az-usda-agcensus-2022-race,county,04023,Santa Cruz County,"Hispanic, Latino, or Spanish",Net cash farm income (dollars),19000,
+us-az-usda-agcensus-2022-race,county,04023,Santa Cruz County,"Hispanic, Latino, or Spanish",Producers,65,
+us-az-usda-agcensus-2022-race,county,04025,Yavapai County,All farms,Farms,727,
+us-az-usda-agcensus-2022-race,county,04025,Yavapai County,All farms,Land in farms (acres),661643,
+us-az-usda-agcensus-2022-race,county,04025,Yavapai County,All farms,Farm products sold (dollars),34010000,
+us-az-usda-agcensus-2022-race,county,04025,Yavapai County,All farms,Net cash farm income (dollars),-13828000,
+us-az-usda-agcensus-2022-race,county,04025,Yavapai County,American Indian or Alaska Native,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-az-usda-agcensus-2022-race,county,04025,Yavapai County,Asian,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-az-usda-agcensus-2022-race,county,04025,Yavapai County,Black or African American,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-az-usda-agcensus-2022-race,county,04025,Yavapai County,Native Hawaiian or Other Pacific Islander,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-az-usda-agcensus-2022-race,county,04025,Yavapai County,White,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-az-usda-agcensus-2022-race,county,04025,Yavapai County,"Hispanic, Latino, or Spanish",Farms,72,
+us-az-usda-agcensus-2022-race,county,04025,Yavapai County,"Hispanic, Latino, or Spanish",Land in farms (acres),51380,
+us-az-usda-agcensus-2022-race,county,04025,Yavapai County,"Hispanic, Latino, or Spanish",Farm products sold (dollars),2981000,
+us-az-usda-agcensus-2022-race,county,04025,Yavapai County,"Hispanic, Latino, or Spanish",Net cash farm income (dollars),-1322000,
+us-az-usda-agcensus-2022-race,county,04025,Yavapai County,"Hispanic, Latino, or Spanish",Producers,86,
+us-az-usda-agcensus-2022-race,county,04027,Yuma County,All farms,Farms,397,
+us-az-usda-agcensus-2022-race,county,04027,Yuma County,All farms,Land in farms (acres),212153,
+us-az-usda-agcensus-2022-race,county,04027,Yuma County,All farms,Farm products sold (dollars),1507066000,
+us-az-usda-agcensus-2022-race,county,04027,Yuma County,All farms,Net cash farm income (dollars),528505000,
+us-az-usda-agcensus-2022-race,county,04027,Yuma County,American Indian or Alaska Native,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-az-usda-agcensus-2022-race,county,04027,Yuma County,Asian,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-az-usda-agcensus-2022-race,county,04027,Yuma County,Black or African American,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-az-usda-agcensus-2022-race,county,04027,Yuma County,Native Hawaiian or Other Pacific Islander,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-az-usda-agcensus-2022-race,county,04027,Yuma County,White,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-az-usda-agcensus-2022-race,county,04027,Yuma County,"Hispanic, Latino, or Spanish",Farms,90,
+us-az-usda-agcensus-2022-race,county,04027,Yuma County,"Hispanic, Latino, or Spanish",Land in farms (acres),39055,
+us-az-usda-agcensus-2022-race,county,04027,Yuma County,"Hispanic, Latino, or Spanish",Farm products sold (dollars),491919000,
+us-az-usda-agcensus-2022-race,county,04027,Yuma County,"Hispanic, Latino, or Spanish",Net cash farm income (dollars),194935000,
+us-az-usda-agcensus-2022-race,county,04027,Yuma County,"Hispanic, Latino, or Spanish",Producers,137,

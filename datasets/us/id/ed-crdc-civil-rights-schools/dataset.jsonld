@@ -7,8 +7,8 @@
   "@type": "Dataset",
   "@id": "https://corpusinitiative.com/datasets/us/id/ed-crdc-civil-rights-schools/",
   "identifier": "us-id-ed-crdc",
-  "name": "Idaho schools: discipline, advanced courses and staffing by race and ethnicity (Civil Rights Data Collection, 2023-24)",
-  "description": "For every Idaho public school: suspensions, expulsions, arrests, chronic absence, advanced courses, gifted programs and English learner services, each broken down by race, ethnicity, sex, disability and English learner status. Collected by the U.S. Department of Education's Office for Civil Rights.",
+  "name": "Idaho students suspended from school by race and ethnicity, by district (Civil Rights Data Collection, 2023-24)",
+  "description": "How many students of each race and ethnicity were suspended out of school in Idaho and each of its school districts, and the share that is of all their students. Collected by the U.S. Department of Education's Office for Civil Rights. The owner's files also cover expulsions, arrests, advanced courses and more, down to each school.",
   "url": "https://corpusinitiative.com/datasets/us/id/ed-crdc-civil-rights-schools/",
   "sameAs": "https://civilrightsdata.ed.gov/",
   "isBasedOn": "https://civilrightsdata.ed.gov/",
@@ -27,8 +27,8 @@
     "url": "https://corpusinitiative.com"
   },
   "license": "https://www.ed.gov/laws-and-policy/civil-rights-laws/civil-rights-data-collection-crdc/civil-rights-data/civil-rights-data-collection-crdc-2021-22-school-year",
-  "citation": "U.S. Department of Education, Office for Civil Rights. Civil Rights Data Collection, 2023-24, Idaho. Retrieved [date of retrieval] from https://civilrightsdata.ed.gov/data. Accessed via the Corpus Initiative, ID us-id-ed-crdc.",
-  "creditText": "U.S. Department of Education, Office for Civil Rights. Civil Rights Data Collection, 2023-24, Idaho. Retrieved [date of retrieval] from https://civilrightsdata.ed.gov/data. Accessed via the Corpus Initiative, ID us-id-ed-crdc.",
+  "citation": "U.S. Department of Education, Office for Civil Rights. Civil Rights Data Collection, 2023-24, Idaho. Retrieved 2026-12-22 from https://civilrightsdata.ed.gov/data. Accessed via the Corpus Initiative, ID us-id-ed-crdc.",
+  "creditText": "U.S. Department of Education, Office for Civil Rights. Civil Rights Data Collection, 2023-24, Idaho. Retrieved 2026-12-22 from https://civilrightsdata.ed.gov/data. Accessed via the Corpus Initiative, ID us-id-ed-crdc.",
   "keywords": [
     "Idaho",
     "schools",
@@ -55,15 +55,15 @@
   },
   "temporalCoverage": "2023/2024",
   "datePublished": "2026-08",
+  "dateModified": "2026-12-22",
   "isAccessibleForFree": true,
   "dct:conformsTo": "http://mlcommons.org/croissant/1.0",
-  "cr:citeAs": "U.S. Department of Education, Office for Civil Rights. Civil Rights Data Collection, 2023-24, Idaho. Retrieved [date of retrieval] from https://civilrightsdata.ed.gov/data. Accessed via the Corpus Initiative, ID us-id-ed-crdc.",
+  "cr:citeAs": "U.S. Department of Education, Office for Civil Rights. Civil Rights Data Collection, 2023-24, Idaho. Retrieved 2026-12-22 from https://civilrightsdata.ed.gov/data. Accessed via the Corpus Initiative, ID us-id-ed-crdc.",
   "distribution": [
     {
       "@type": "DataDownload",
-      "contentUrl": "https://civilrightsdata.ed.gov/data",
-      "encodingFormat": "text/html",
-      "description": "Hosted by the owner (link-only)"
+      "contentUrl": "https://corpusinitiative.com/datasets/us/id/ed-crdc-civil-rights-schools/data/suspensions.csv",
+      "encodingFormat": "text/csv"
     }
   ]
 }

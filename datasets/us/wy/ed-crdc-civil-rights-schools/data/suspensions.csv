@@ -1,0 +1,1138 @@
+corpus_source_id,level,geoid,place,group,measure,value,note
+us-wy-ed-crdc,state,56,Wyoming,All students,Students,90692,
+us-wy-ed-crdc,state,56,Wyoming,All students,Students suspended out of school,3746,
+us-wy-ed-crdc,state,56,Wyoming,All students,Suspension rate (%),4.1,
+us-wy-ed-crdc,state,56,Wyoming,Hispanic or Latino,Students,13487,
+us-wy-ed-crdc,state,56,Wyoming,Hispanic or Latino,Students suspended out of school,781,
+us-wy-ed-crdc,state,56,Wyoming,Hispanic or Latino,Suspension rate (%),5.8,
+us-wy-ed-crdc,state,56,Wyoming,American Indian or Alaska Native,Students,3086,
+us-wy-ed-crdc,state,56,Wyoming,American Indian or Alaska Native,Students suspended out of school,243,
+us-wy-ed-crdc,state,56,Wyoming,American Indian or Alaska Native,Suspension rate (%),7.9,
+us-wy-ed-crdc,state,56,Wyoming,Asian,Students,584,
+us-wy-ed-crdc,state,56,Wyoming,Asian,Students suspended out of school,10,
+us-wy-ed-crdc,state,56,Wyoming,Asian,Suspension rate (%),1.7,
+us-wy-ed-crdc,state,56,Wyoming,Native Hawaiian or Other Pacific Islander,Students,151,
+us-wy-ed-crdc,state,56,Wyoming,Native Hawaiian or Other Pacific Islander,Students suspended out of school,3,
+us-wy-ed-crdc,state,56,Wyoming,Native Hawaiian or Other Pacific Islander,Suspension rate (%),2.0,
+us-wy-ed-crdc,state,56,Wyoming,Black or African American,Students,846,
+us-wy-ed-crdc,state,56,Wyoming,Black or African American,Students suspended out of school,70,
+us-wy-ed-crdc,state,56,Wyoming,Black or African American,Suspension rate (%),8.3,
+us-wy-ed-crdc,state,56,Wyoming,White,Students,69323,
+us-wy-ed-crdc,state,56,Wyoming,White,Students suspended out of school,2467,
+us-wy-ed-crdc,state,56,Wyoming,White,Suspension rate (%),3.6,
+us-wy-ed-crdc,state,56,Wyoming,Two or more races,Students,3215,
+us-wy-ed-crdc,state,56,Wyoming,Two or more races,Students suspended out of school,172,
+us-wy-ed-crdc,state,56,Wyoming,Two or more races,Suspension rate (%),5.3,
+us-wy-ed-crdc,district,5600730,Albany County School District #1,All students,Students,3848,
+us-wy-ed-crdc,district,5600730,Albany County School District #1,All students,Students suspended out of school,127,
+us-wy-ed-crdc,district,5600730,Albany County School District #1,All students,Suspension rate (%),3.3,
+us-wy-ed-crdc,district,5600730,Albany County School District #1,Hispanic or Latino,Students,703,
+us-wy-ed-crdc,district,5600730,Albany County School District #1,Hispanic or Latino,Students suspended out of school,42,
+us-wy-ed-crdc,district,5600730,Albany County School District #1,Hispanic or Latino,Suspension rate (%),6.0,
+us-wy-ed-crdc,district,5600730,Albany County School District #1,American Indian or Alaska Native,Students,31,
+us-wy-ed-crdc,district,5600730,Albany County School District #1,American Indian or Alaska Native,Students suspended out of school,,1 to 4 students: exact count left out to protect them
+us-wy-ed-crdc,district,5600730,Albany County School District #1,American Indian or Alaska Native,Suspension rate (%),,1 to 4 students: exact count left out to protect them
+us-wy-ed-crdc,district,5600730,Albany County School District #1,Asian,Students,75,
+us-wy-ed-crdc,district,5600730,Albany County School District #1,Asian,Students suspended out of school,,1 to 4 students: exact count left out to protect them
+us-wy-ed-crdc,district,5600730,Albany County School District #1,Asian,Suspension rate (%),,1 to 4 students: exact count left out to protect them
+us-wy-ed-crdc,district,5600730,Albany County School District #1,Native Hawaiian or Other Pacific Islander,Students,,1 to 4 students: exact count left out to protect them
+us-wy-ed-crdc,district,5600730,Albany County School District #1,Native Hawaiian or Other Pacific Islander,Students suspended out of school,0,
+us-wy-ed-crdc,district,5600730,Albany County School District #1,Native Hawaiian or Other Pacific Islander,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
+us-wy-ed-crdc,district,5600730,Albany County School District #1,Black or African American,Students,42,
+us-wy-ed-crdc,district,5600730,Albany County School District #1,Black or African American,Students suspended out of school,0,
+us-wy-ed-crdc,district,5600730,Albany County School District #1,Black or African American,Suspension rate (%),0.0,
+us-wy-ed-crdc,district,5600730,Albany County School District #1,White,Students,2795,
+us-wy-ed-crdc,district,5600730,Albany County School District #1,White,Students suspended out of school,72,
+us-wy-ed-crdc,district,5600730,Albany County School District #1,White,Suspension rate (%),2.6,
+us-wy-ed-crdc,district,5600730,Albany County School District #1,Two or more races,Students,201,
+us-wy-ed-crdc,district,5600730,Albany County School District #1,Two or more races,Students suspended out of school,9,
+us-wy-ed-crdc,district,5600730,Albany County School District #1,Two or more races,Suspension rate (%),4.5,
+us-wy-ed-crdc,district,5601420,Big Horn County School District #1,All students,Students,1247,
+us-wy-ed-crdc,district,5601420,Big Horn County School District #1,All students,Students suspended out of school,,1 to 4 students: exact count left out to protect them
+us-wy-ed-crdc,district,5601420,Big Horn County School District #1,All students,Suspension rate (%),,1 to 4 students: exact count left out to protect them
+us-wy-ed-crdc,district,5601420,Big Horn County School District #1,Hispanic or Latino,Students,111,
+us-wy-ed-crdc,district,5601420,Big Horn County School District #1,Hispanic or Latino,Students suspended out of school,0,
+us-wy-ed-crdc,district,5601420,Big Horn County School District #1,Hispanic or Latino,Suspension rate (%),0.0,
+us-wy-ed-crdc,district,5601420,Big Horn County School District #1,American Indian or Alaska Native,Students,31,
+us-wy-ed-crdc,district,5601420,Big Horn County School District #1,American Indian or Alaska Native,Students suspended out of school,0,
+us-wy-ed-crdc,district,5601420,Big Horn County School District #1,American Indian or Alaska Native,Suspension rate (%),0.0,
+us-wy-ed-crdc,district,5601420,Big Horn County School District #1,Asian,Students,10,
+us-wy-ed-crdc,district,5601420,Big Horn County School District #1,Asian,Students suspended out of school,0,
+us-wy-ed-crdc,district,5601420,Big Horn County School District #1,Asian,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
+us-wy-ed-crdc,district,5601420,Big Horn County School District #1,Native Hawaiian or Other Pacific Islander,Students,,1 to 4 students: exact count left out to protect them
+us-wy-ed-crdc,district,5601420,Big Horn County School District #1,Native Hawaiian or Other Pacific Islander,Students suspended out of school,0,
+us-wy-ed-crdc,district,5601420,Big Horn County School District #1,Native Hawaiian or Other Pacific Islander,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
+us-wy-ed-crdc,district,5601420,Big Horn County School District #1,Black or African American,Students,20,
+us-wy-ed-crdc,district,5601420,Big Horn County School District #1,Black or African American,Students suspended out of school,0,
+us-wy-ed-crdc,district,5601420,Big Horn County School District #1,Black or African American,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
+us-wy-ed-crdc,district,5601420,Big Horn County School District #1,White,Students,1073,
+us-wy-ed-crdc,district,5601420,Big Horn County School District #1,White,Students suspended out of school,,1 to 4 students: exact count left out to protect them
+us-wy-ed-crdc,district,5601420,Big Horn County School District #1,White,Suspension rate (%),,1 to 4 students: exact count left out to protect them
+us-wy-ed-crdc,district,5601460,Big Horn County School District #2,All students,Students,699,
+us-wy-ed-crdc,district,5601460,Big Horn County School District #2,All students,Students suspended out of school,25,
+us-wy-ed-crdc,district,5601460,Big Horn County School District #2,All students,Suspension rate (%),3.6,
+us-wy-ed-crdc,district,5601460,Big Horn County School District #2,Hispanic or Latino,Students,84,
+us-wy-ed-crdc,district,5601460,Big Horn County School District #2,Hispanic or Latino,Students suspended out of school,,1 to 4 students: exact count left out to protect them
+us-wy-ed-crdc,district,5601460,Big Horn County School District #2,Hispanic or Latino,Suspension rate (%),,1 to 4 students: exact count left out to protect them
+us-wy-ed-crdc,district,5601460,Big Horn County School District #2,American Indian or Alaska Native,Students,5,
+us-wy-ed-crdc,district,5601460,Big Horn County School District #2,American Indian or Alaska Native,Students suspended out of school,,1 to 4 students: exact count left out to protect them
+us-wy-ed-crdc,district,5601460,Big Horn County School District #2,American Indian or Alaska Native,Suspension rate (%),,1 to 4 students: exact count left out to protect them
+us-wy-ed-crdc,district,5601460,Big Horn County School District #2,Asian,Students,,1 to 4 students: exact count left out to protect them
+us-wy-ed-crdc,district,5601460,Big Horn County School District #2,Asian,Students suspended out of school,,1 to 4 students: exact count left out to protect them
+us-wy-ed-crdc,district,5601460,Big Horn County School District #2,Asian,Suspension rate (%),,1 to 4 students: exact count left out to protect them
+us-wy-ed-crdc,district,5601460,Big Horn County School District #2,Black or African American,Students,7,
+us-wy-ed-crdc,district,5601460,Big Horn County School District #2,Black or African American,Students suspended out of school,0,
+us-wy-ed-crdc,district,5601460,Big Horn County School District #2,Black or African American,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
+us-wy-ed-crdc,district,5601460,Big Horn County School District #2,White,Students,587,
+us-wy-ed-crdc,district,5601460,Big Horn County School District #2,White,Students suspended out of school,20,
+us-wy-ed-crdc,district,5601460,Big Horn County School District #2,White,Suspension rate (%),3.4,
+us-wy-ed-crdc,district,5601460,Big Horn County School District #2,Two or more races,Students,12,
+us-wy-ed-crdc,district,5601460,Big Horn County School District #2,Two or more races,Students suspended out of school,0,
+us-wy-ed-crdc,district,5601460,Big Horn County School District #2,Two or more races,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
+us-wy-ed-crdc,district,5603170,Big Horn County School District #3,All students,Students,462,
+us-wy-ed-crdc,district,5603170,Big Horn County School District #3,All students,Students suspended out of school,,1 to 4 students: exact count left out to protect them
+us-wy-ed-crdc,district,5603170,Big Horn County School District #3,All students,Suspension rate (%),,1 to 4 students: exact count left out to protect them
+us-wy-ed-crdc,district,5603170,Big Horn County School District #3,Hispanic or Latino,Students,99,
+us-wy-ed-crdc,district,5603170,Big Horn County School District #3,Hispanic or Latino,Students suspended out of school,0,
+us-wy-ed-crdc,district,5603170,Big Horn County School District #3,Hispanic or Latino,Suspension rate (%),0.0,
+us-wy-ed-crdc,district,5603170,Big Horn County School District #3,American Indian or Alaska Native,Students,,1 to 4 students: exact count left out to protect them
+us-wy-ed-crdc,district,5603170,Big Horn County School District #3,American Indian or Alaska Native,Students suspended out of school,0,
+us-wy-ed-crdc,district,5603170,Big Horn County School District #3,American Indian or Alaska Native,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
+us-wy-ed-crdc,district,5603170,Big Horn County School District #3,Asian,Students,,1 to 4 students: exact count left out to protect them
+us-wy-ed-crdc,district,5603170,Big Horn County School District #3,Asian,Students suspended out of school,,1 to 4 students: exact count left out to protect them
+us-wy-ed-crdc,district,5603170,Big Horn County School District #3,Asian,Suspension rate (%),,1 to 4 students: exact count left out to protect them
+us-wy-ed-crdc,district,5603170,Big Horn County School District #3,Black or African American,Students,,1 to 4 students: exact count left out to protect them
+us-wy-ed-crdc,district,5603170,Big Horn County School District #3,Black or African American,Students suspended out of school,0,
+us-wy-ed-crdc,district,5603170,Big Horn County School District #3,Black or African American,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
+us-wy-ed-crdc,district,5603170,Big Horn County School District #3,White,Students,348,
+us-wy-ed-crdc,district,5603170,Big Horn County School District #3,White,Students suspended out of school,,1 to 4 students: exact count left out to protect them
+us-wy-ed-crdc,district,5603170,Big Horn County School District #3,White,Suspension rate (%),,1 to 4 students: exact count left out to protect them
+us-wy-ed-crdc,district,5603170,Big Horn County School District #3,Two or more races,Students,9,
+us-wy-ed-crdc,district,5603170,Big Horn County School District #3,Two or more races,Students suspended out of school,0,
+us-wy-ed-crdc,district,5603170,Big Horn County School District #3,Two or more races,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
+us-wy-ed-crdc,district,5601090,Big Horn County School District #4,All students,Students,258,
+us-wy-ed-crdc,district,5601090,Big Horn County School District #4,All students,Students suspended out of school,8,
+us-wy-ed-crdc,district,5601090,Big Horn County School District #4,All students,Suspension rate (%),3.1,
+us-wy-ed-crdc,district,5601090,Big Horn County School District #4,Hispanic or Latino,Students,28,
+us-wy-ed-crdc,district,5601090,Big Horn County School District #4,Hispanic or Latino,Students suspended out of school,,1 to 4 students: exact count left out to protect them
+us-wy-ed-crdc,district,5601090,Big Horn County School District #4,Hispanic or Latino,Suspension rate (%),,1 to 4 students: exact count left out to protect them
+us-wy-ed-crdc,district,5601090,Big Horn County School District #4,American Indian or Alaska Native,Students,,1 to 4 students: exact count left out to protect them
+us-wy-ed-crdc,district,5601090,Big Horn County School District #4,American Indian or Alaska Native,Students suspended out of school,0,
+us-wy-ed-crdc,district,5601090,Big Horn County School District #4,American Indian or Alaska Native,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
+us-wy-ed-crdc,district,5601090,Big Horn County School District #4,White,Students,221,
+us-wy-ed-crdc,district,5601090,Big Horn County School District #4,White,Students suspended out of school,7,
+us-wy-ed-crdc,district,5601090,Big Horn County School District #4,White,Suspension rate (%),3.2,
+us-wy-ed-crdc,district,5601090,Big Horn County School District #4,Two or more races,Students,8,
+us-wy-ed-crdc,district,5601090,Big Horn County School District #4,Two or more races,Students suspended out of school,0,
+us-wy-ed-crdc,district,5601090,Big Horn County School District #4,Two or more races,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
+us-wy-ed-crdc,district,5601470,Campbell County School District #1,All students,Students,9015,
+us-wy-ed-crdc,district,5601470,Campbell County School District #1,All students,Students suspended out of school,253,
+us-wy-ed-crdc,district,5601470,Campbell County School District #1,All students,Suspension rate (%),2.8,
+us-wy-ed-crdc,district,5601470,Campbell County School District #1,Hispanic or Latino,Students,961,
+us-wy-ed-crdc,district,5601470,Campbell County School District #1,Hispanic or Latino,Students suspended out of school,27,
+us-wy-ed-crdc,district,5601470,Campbell County School District #1,Hispanic or Latino,Suspension rate (%),2.8,
+us-wy-ed-crdc,district,5601470,Campbell County School District #1,American Indian or Alaska Native,Students,255,
+us-wy-ed-crdc,district,5601470,Campbell County School District #1,American Indian or Alaska Native,Students suspended out of school,8,
+us-wy-ed-crdc,district,5601470,Campbell County School District #1,American Indian or Alaska Native,Suspension rate (%),3.1,
+us-wy-ed-crdc,district,5601470,Campbell County School District #1,Asian,Students,94,
+us-wy-ed-crdc,district,5601470,Campbell County School District #1,Asian,Students suspended out of school,,1 to 4 students: exact count left out to protect them
+us-wy-ed-crdc,district,5601470,Campbell County School District #1,Asian,Suspension rate (%),,1 to 4 students: exact count left out to protect them
+us-wy-ed-crdc,district,5601470,Campbell County School District #1,Native Hawaiian or Other Pacific Islander,Students,24,
+us-wy-ed-crdc,district,5601470,Campbell County School District #1,Native Hawaiian or Other Pacific Islander,Students suspended out of school,0,
+us-wy-ed-crdc,district,5601470,Campbell County School District #1,Native Hawaiian or Other Pacific Islander,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
+us-wy-ed-crdc,district,5601470,Campbell County School District #1,Black or African American,Students,149,
+us-wy-ed-crdc,district,5601470,Campbell County School District #1,Black or African American,Students suspended out of school,9,
+us-wy-ed-crdc,district,5601470,Campbell County School District #1,Black or African American,Suspension rate (%),6.0,
+us-wy-ed-crdc,district,5601470,Campbell County School District #1,White,Students,7532,
+us-wy-ed-crdc,district,5601470,Campbell County School District #1,White,Students suspended out of school,208,
+us-wy-ed-crdc,district,5601470,Campbell County School District #1,White,Suspension rate (%),2.8,
+us-wy-ed-crdc,district,5601030,Carbon County School District #1,All students,Students,1534,
+us-wy-ed-crdc,district,5601030,Carbon County School District #1,All students,Students suspended out of school,68,
+us-wy-ed-crdc,district,5601030,Carbon County School District #1,All students,Suspension rate (%),4.4,
+us-wy-ed-crdc,district,5601030,Carbon County School District #1,Hispanic or Latino,Students,530,
+us-wy-ed-crdc,district,5601030,Carbon County School District #1,Hispanic or Latino,Students suspended out of school,28,
+us-wy-ed-crdc,district,5601030,Carbon County School District #1,Hispanic or Latino,Suspension rate (%),5.3,
+us-wy-ed-crdc,district,5601030,Carbon County School District #1,American Indian or Alaska Native,Students,17,
+us-wy-ed-crdc,district,5601030,Carbon County School District #1,American Indian or Alaska Native,Students suspended out of school,0,
+us-wy-ed-crdc,district,5601030,Carbon County School District #1,American Indian or Alaska Native,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
+us-wy-ed-crdc,district,5601030,Carbon County School District #1,Asian,Students,10,
+us-wy-ed-crdc,district,5601030,Carbon County School District #1,Asian,Students suspended out of school,0,
+us-wy-ed-crdc,district,5601030,Carbon County School District #1,Asian,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
+us-wy-ed-crdc,district,5601030,Carbon County School District #1,Native Hawaiian or Other Pacific Islander,Students,,1 to 4 students: exact count left out to protect them
+us-wy-ed-crdc,district,5601030,Carbon County School District #1,Native Hawaiian or Other Pacific Islander,Students suspended out of school,0,
+us-wy-ed-crdc,district,5601030,Carbon County School District #1,Native Hawaiian or Other Pacific Islander,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
+us-wy-ed-crdc,district,5601030,Carbon County School District #1,Black or African American,Students,9,
+us-wy-ed-crdc,district,5601030,Carbon County School District #1,Black or African American,Students suspended out of school,0,
+us-wy-ed-crdc,district,5601030,Carbon County School District #1,Black or African American,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
+us-wy-ed-crdc,district,5601030,Carbon County School District #1,White,Students,934,
+us-wy-ed-crdc,district,5601030,Carbon County School District #1,White,Students suspended out of school,37,
+us-wy-ed-crdc,district,5601030,Carbon County School District #1,White,Suspension rate (%),4.0,
+us-wy-ed-crdc,district,5601030,Carbon County School District #1,Two or more races,Students,33,
+us-wy-ed-crdc,district,5601030,Carbon County School District #1,Two or more races,Students suspended out of school,,1 to 4 students: exact count left out to protect them
+us-wy-ed-crdc,district,5601030,Carbon County School District #1,Two or more races,Suspension rate (%),,1 to 4 students: exact count left out to protect them
+us-wy-ed-crdc,district,5601700,Carbon County School District #2,All students,Students,615,
+us-wy-ed-crdc,district,5601700,Carbon County School District #2,All students,Students suspended out of school,26,
+us-wy-ed-crdc,district,5601700,Carbon County School District #2,All students,Suspension rate (%),4.2,
+us-wy-ed-crdc,district,5601700,Carbon County School District #2,Hispanic or Latino,Students,45,
+us-wy-ed-crdc,district,5601700,Carbon County School District #2,Hispanic or Latino,Students suspended out of school,,1 to 4 students: exact count left out to protect them
+us-wy-ed-crdc,district,5601700,Carbon County School District #2,Hispanic or Latino,Suspension rate (%),,1 to 4 students: exact count left out to protect them
+us-wy-ed-crdc,district,5601700,Carbon County School District #2,American Indian or Alaska Native,Students,9,
+us-wy-ed-crdc,district,5601700,Carbon County School District #2,American Indian or Alaska Native,Students suspended out of school,0,
+us-wy-ed-crdc,district,5601700,Carbon County School District #2,American Indian or Alaska Native,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
+us-wy-ed-crdc,district,5601700,Carbon County School District #2,Asian,Students,5,
+us-wy-ed-crdc,district,5601700,Carbon County School District #2,Asian,Students suspended out of school,0,
+us-wy-ed-crdc,district,5601700,Carbon County School District #2,Asian,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
+us-wy-ed-crdc,district,5601700,Carbon County School District #2,Native Hawaiian or Other Pacific Islander,Students,6,
+us-wy-ed-crdc,district,5601700,Carbon County School District #2,Native Hawaiian or Other Pacific Islander,Students suspended out of school,0,
+us-wy-ed-crdc,district,5601700,Carbon County School District #2,Native Hawaiian or Other Pacific Islander,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
+us-wy-ed-crdc,district,5601700,Carbon County School District #2,Black or African American,Students,18,
+us-wy-ed-crdc,district,5601700,Carbon County School District #2,Black or African American,Students suspended out of school,0,
+us-wy-ed-crdc,district,5601700,Carbon County School District #2,Black or African American,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
+us-wy-ed-crdc,district,5601700,Carbon County School District #2,White,Students,528,
+us-wy-ed-crdc,district,5601700,Carbon County School District #2,White,Students suspended out of school,22,
+us-wy-ed-crdc,district,5601700,Carbon County School District #2,White,Suspension rate (%),4.2,
+us-wy-ed-crdc,district,5601700,Carbon County School District #2,Two or more races,Students,,1 to 4 students: exact count left out to protect them
+us-wy-ed-crdc,district,5601700,Carbon County School District #2,Two or more races,Students suspended out of school,0,
+us-wy-ed-crdc,district,5601700,Carbon County School District #2,Two or more races,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
+us-wy-ed-crdc,district,5602140,Converse County School District #1,All students,Students,1666,
+us-wy-ed-crdc,district,5602140,Converse County School District #1,All students,Students suspended out of school,,1 to 4 students: exact count left out to protect them
+us-wy-ed-crdc,district,5602140,Converse County School District #1,All students,Suspension rate (%),,1 to 4 students: exact count left out to protect them
+us-wy-ed-crdc,district,5602140,Converse County School District #1,Hispanic or Latino,Students,203,
+us-wy-ed-crdc,district,5602140,Converse County School District #1,Hispanic or Latino,Students suspended out of school,0,
+us-wy-ed-crdc,district,5602140,Converse County School District #1,Hispanic or Latino,Suspension rate (%),0.0,
+us-wy-ed-crdc,district,5602140,Converse County School District #1,American Indian or Alaska Native,Students,9,
+us-wy-ed-crdc,district,5602140,Converse County School District #1,American Indian or Alaska Native,Students suspended out of school,0,
+us-wy-ed-crdc,district,5602140,Converse County School District #1,American Indian or Alaska Native,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
+us-wy-ed-crdc,district,5602140,Converse County School District #1,Asian,Students,,1 to 4 students: exact count left out to protect them
+us-wy-ed-crdc,district,5602140,Converse County School District #1,Asian,Students suspended out of school,0,
+us-wy-ed-crdc,district,5602140,Converse County School District #1,Asian,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
+us-wy-ed-crdc,district,5602140,Converse County School District #1,Black or African American,Students,11,
+us-wy-ed-crdc,district,5602140,Converse County School District #1,Black or African American,Students suspended out of school,0,
+us-wy-ed-crdc,district,5602140,Converse County School District #1,Black or African American,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
+us-wy-ed-crdc,district,5602140,Converse County School District #1,White,Students,1396,
+us-wy-ed-crdc,district,5602140,Converse County School District #1,White,Students suspended out of school,,1 to 4 students: exact count left out to protect them
+us-wy-ed-crdc,district,5602140,Converse County School District #1,White,Suspension rate (%),,1 to 4 students: exact count left out to protect them
+us-wy-ed-crdc,district,5602140,Converse County School District #1,Two or more races,Students,45,
+us-wy-ed-crdc,district,5602140,Converse County School District #1,Two or more races,Students suspended out of school,0,
+us-wy-ed-crdc,district,5602140,Converse County School District #1,Two or more races,Suspension rate (%),0.0,
+us-wy-ed-crdc,district,5602150,Converse County School District #2,All students,Students,631,
+us-wy-ed-crdc,district,5602150,Converse County School District #2,All students,Students suspended out of school,30,
+us-wy-ed-crdc,district,5602150,Converse County School District #2,All students,Suspension rate (%),4.8,
+us-wy-ed-crdc,district,5602150,Converse County School District #2,Hispanic or Latino,Students,39,
+us-wy-ed-crdc,district,5602150,Converse County School District #2,Hispanic or Latino,Students suspended out of school,,1 to 4 students: exact count left out to protect them
+us-wy-ed-crdc,district,5602150,Converse County School District #2,Hispanic or Latino,Suspension rate (%),,1 to 4 students: exact count left out to protect them
+us-wy-ed-crdc,district,5602150,Converse County School District #2,American Indian or Alaska Native,Students,11,
+us-wy-ed-crdc,district,5602150,Converse County School District #2,American Indian or Alaska Native,Students suspended out of school,,1 to 4 students: exact count left out to protect them
+us-wy-ed-crdc,district,5602150,Converse County School District #2,American Indian or Alaska Native,Suspension rate (%),,1 to 4 students: exact count left out to protect them
+us-wy-ed-crdc,district,5602150,Converse County School District #2,Asian,Students,,1 to 4 students: exact count left out to protect them
+us-wy-ed-crdc,district,5602150,Converse County School District #2,Asian,Students suspended out of school,0,
+us-wy-ed-crdc,district,5602150,Converse County School District #2,Asian,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
+us-wy-ed-crdc,district,5602150,Converse County School District #2,Black or African American,Students,,1 to 4 students: exact count left out to protect them
+us-wy-ed-crdc,district,5602150,Converse County School District #2,Black or African American,Students suspended out of school,0,
+us-wy-ed-crdc,district,5602150,Converse County School District #2,Black or African American,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
+us-wy-ed-crdc,district,5602150,Converse County School District #2,White,Students,566,
+us-wy-ed-crdc,district,5602150,Converse County School District #2,White,Students suspended out of school,25,
+us-wy-ed-crdc,district,5602150,Converse County School District #2,White,Suspension rate (%),4.4,
+us-wy-ed-crdc,district,5602150,Converse County School District #2,Two or more races,Students,11,
+us-wy-ed-crdc,district,5602150,Converse County School District #2,Two or more races,Students suspended out of school,0,
+us-wy-ed-crdc,district,5602150,Converse County School District #2,Two or more races,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
+us-wy-ed-crdc,district,5602370,Crook County School District #1,All students,Students,1225,
+us-wy-ed-crdc,district,5602370,Crook County School District #1,All students,Students suspended out of school,5,
+us-wy-ed-crdc,district,5602370,Crook County School District #1,All students,Suspension rate (%),0.4,
+us-wy-ed-crdc,district,5602370,Crook County School District #1,Hispanic or Latino,Students,37,
+us-wy-ed-crdc,district,5602370,Crook County School District #1,Hispanic or Latino,Students suspended out of school,0,
+us-wy-ed-crdc,district,5602370,Crook County School District #1,Hispanic or Latino,Suspension rate (%),0.0,
+us-wy-ed-crdc,district,5602370,Crook County School District #1,American Indian or Alaska Native,Students,8,
+us-wy-ed-crdc,district,5602370,Crook County School District #1,American Indian or Alaska Native,Students suspended out of school,0,
+us-wy-ed-crdc,district,5602370,Crook County School District #1,American Indian or Alaska Native,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
+us-wy-ed-crdc,district,5602370,Crook County School District #1,Black or African American,Students,,1 to 4 students: exact count left out to protect them
+us-wy-ed-crdc,district,5602370,Crook County School District #1,Black or African American,Students suspended out of school,0,
+us-wy-ed-crdc,district,5602370,Crook County School District #1,Black or African American,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
+us-wy-ed-crdc,district,5602370,Crook County School District #1,White,Students,1158,
+us-wy-ed-crdc,district,5602370,Crook County School District #1,White,Students suspended out of school,5,
+us-wy-ed-crdc,district,5602370,Crook County School District #1,White,Suspension rate (%),0.4,
+us-wy-ed-crdc,district,5602370,Crook County School District #1,Two or more races,Students,20,
+us-wy-ed-crdc,district,5602370,Crook County School District #1,Two or more races,Students suspended out of school,0,
+us-wy-ed-crdc,district,5602370,Crook County School District #1,Two or more races,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
+us-wy-ed-crdc,district,5602870,Fremont County School District # 1,All students,Students,1613,
+us-wy-ed-crdc,district,5602870,Fremont County School District # 1,All students,Students suspended out of school,72,
+us-wy-ed-crdc,district,5602870,Fremont County School District # 1,All students,Suspension rate (%),4.5,
+us-wy-ed-crdc,district,5602870,Fremont County School District # 1,Hispanic or Latino,Students,103,
+us-wy-ed-crdc,district,5602870,Fremont County School District # 1,Hispanic or Latino,Students suspended out of school,10,
+us-wy-ed-crdc,district,5602870,Fremont County School District # 1,Hispanic or Latino,Suspension rate (%),9.7,
+us-wy-ed-crdc,district,5602870,Fremont County School District # 1,American Indian or Alaska Native,Students,147,
+us-wy-ed-crdc,district,5602870,Fremont County School District # 1,American Indian or Alaska Native,Students suspended out of school,16,
+us-wy-ed-crdc,district,5602870,Fremont County School District # 1,American Indian or Alaska Native,Suspension rate (%),10.9,
+us-wy-ed-crdc,district,5602870,Fremont County School District # 1,Asian,Students,9,
+us-wy-ed-crdc,district,5602870,Fremont County School District # 1,Asian,Students suspended out of school,0,
+us-wy-ed-crdc,district,5602870,Fremont County School District # 1,Asian,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
+us-wy-ed-crdc,district,5602870,Fremont County School District # 1,Black or African American,Students,5,
+us-wy-ed-crdc,district,5602870,Fremont County School District # 1,Black or African American,Students suspended out of school,,1 to 4 students: exact count left out to protect them
+us-wy-ed-crdc,district,5602870,Fremont County School District # 1,Black or African American,Suspension rate (%),,1 to 4 students: exact count left out to protect them
+us-wy-ed-crdc,district,5602870,Fremont County School District # 1,White,Students,1225,
+us-wy-ed-crdc,district,5602870,Fremont County School District # 1,White,Students suspended out of school,42,
+us-wy-ed-crdc,district,5602870,Fremont County School District # 1,White,Suspension rate (%),3.4,
+us-wy-ed-crdc,district,5602870,Fremont County School District # 1,Two or more races,Students,124,
+us-wy-ed-crdc,district,5602870,Fremont County School District # 1,Two or more races,Students suspended out of school,,1 to 4 students: exact count left out to protect them
+us-wy-ed-crdc,district,5602870,Fremont County School District # 1,Two or more races,Suspension rate (%),,1 to 4 students: exact count left out to protect them
+us-wy-ed-crdc,district,5602670,Fremont County School District # 2,All students,Students,181,
+us-wy-ed-crdc,district,5602670,Fremont County School District # 2,All students,Students suspended out of school,,1 to 4 students: exact count left out to protect them
+us-wy-ed-crdc,district,5602670,Fremont County School District # 2,All students,Suspension rate (%),,1 to 4 students: exact count left out to protect them
+us-wy-ed-crdc,district,5602670,Fremont County School District # 2,Hispanic or Latino,Students,9,
+us-wy-ed-crdc,district,5602670,Fremont County School District # 2,Hispanic or Latino,Students suspended out of school,0,
+us-wy-ed-crdc,district,5602670,Fremont County School District # 2,Hispanic or Latino,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
+us-wy-ed-crdc,district,5602670,Fremont County School District # 2,American Indian or Alaska Native,Students,,1 to 4 students: exact count left out to protect them
+us-wy-ed-crdc,district,5602670,Fremont County School District # 2,American Indian or Alaska Native,Students suspended out of school,0,
+us-wy-ed-crdc,district,5602670,Fremont County School District # 2,American Indian or Alaska Native,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
+us-wy-ed-crdc,district,5602670,Fremont County School District # 2,Asian,Students,,1 to 4 students: exact count left out to protect them
+us-wy-ed-crdc,district,5602670,Fremont County School District # 2,Asian,Students suspended out of school,0,
+us-wy-ed-crdc,district,5602670,Fremont County School District # 2,Asian,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
+us-wy-ed-crdc,district,5602670,Fremont County School District # 2,Native Hawaiian or Other Pacific Islander,Students,,1 to 4 students: exact count left out to protect them
+us-wy-ed-crdc,district,5602670,Fremont County School District # 2,Native Hawaiian or Other Pacific Islander,Students suspended out of school,0,
+us-wy-ed-crdc,district,5602670,Fremont County School District # 2,Native Hawaiian or Other Pacific Islander,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
+us-wy-ed-crdc,district,5602670,Fremont County School District # 2,Black or African American,Students,,1 to 4 students: exact count left out to protect them
+us-wy-ed-crdc,district,5602670,Fremont County School District # 2,Black or African American,Students suspended out of school,0,
+us-wy-ed-crdc,district,5602670,Fremont County School District # 2,Black or African American,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
+us-wy-ed-crdc,district,5602670,Fremont County School District # 2,White,Students,152,
+us-wy-ed-crdc,district,5602670,Fremont County School District # 2,White,Students suspended out of school,,1 to 4 students: exact count left out to protect them
+us-wy-ed-crdc,district,5602670,Fremont County School District # 2,White,Suspension rate (%),,1 to 4 students: exact count left out to protect them
+us-wy-ed-crdc,district,5602670,Fremont County School District # 2,Two or more races,Students,13,
+us-wy-ed-crdc,district,5602670,Fremont County School District # 2,Two or more races,Students suspended out of school,0,
+us-wy-ed-crdc,district,5602670,Fremont County School District # 2,Two or more races,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
+us-wy-ed-crdc,district,5602830,Fremont County School District # 6,All students,Students,444,
+us-wy-ed-crdc,district,5602830,Fremont County School District # 6,All students,Students suspended out of school,20,
+us-wy-ed-crdc,district,5602830,Fremont County School District # 6,All students,Suspension rate (%),4.5,
+us-wy-ed-crdc,district,5602830,Fremont County School District # 6,Hispanic or Latino,Students,31,
+us-wy-ed-crdc,district,5602830,Fremont County School District # 6,Hispanic or Latino,Students suspended out of school,,1 to 4 students: exact count left out to protect them
+us-wy-ed-crdc,district,5602830,Fremont County School District # 6,Hispanic or Latino,Suspension rate (%),,1 to 4 students: exact count left out to protect them
+us-wy-ed-crdc,district,5602830,Fremont County School District # 6,American Indian or Alaska Native,Students,93,
+us-wy-ed-crdc,district,5602830,Fremont County School District # 6,American Indian or Alaska Native,Students suspended out of school,9,
+us-wy-ed-crdc,district,5602830,Fremont County School District # 6,American Indian or Alaska Native,Suspension rate (%),9.7,
+us-wy-ed-crdc,district,5602830,Fremont County School District # 6,Native Hawaiian or Other Pacific Islander,Students,,1 to 4 students: exact count left out to protect them
+us-wy-ed-crdc,district,5602830,Fremont County School District # 6,Native Hawaiian or Other Pacific Islander,Students suspended out of school,0,
+us-wy-ed-crdc,district,5602830,Fremont County School District # 6,Native Hawaiian or Other Pacific Islander,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
+us-wy-ed-crdc,district,5602830,Fremont County School District # 6,White,Students,275,
+us-wy-ed-crdc,district,5602830,Fremont County School District # 6,White,Students suspended out of school,8,
+us-wy-ed-crdc,district,5602830,Fremont County School District # 6,White,Suspension rate (%),2.9,
+us-wy-ed-crdc,district,5602830,Fremont County School District # 6,Two or more races,Students,42,
+us-wy-ed-crdc,district,5602830,Fremont County School District # 6,Two or more races,Students suspended out of school,0,
+us-wy-ed-crdc,district,5602830,Fremont County School District # 6,Two or more races,Suspension rate (%),0.0,
+us-wy-ed-crdc,district,5604450,Fremont County School District #14,All students,Students,578,
+us-wy-ed-crdc,district,5604450,Fremont County School District #14,All students,Students suspended out of school,41,
+us-wy-ed-crdc,district,5604450,Fremont County School District #14,All students,Suspension rate (%),7.1,
+us-wy-ed-crdc,district,5604450,Fremont County School District #14,Hispanic or Latino,Students,5,
+us-wy-ed-crdc,district,5604450,Fremont County School District #14,Hispanic or Latino,Students suspended out of school,0,
+us-wy-ed-crdc,district,5604450,Fremont County School District #14,Hispanic or Latino,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
+us-wy-ed-crdc,district,5604450,Fremont County School District #14,American Indian or Alaska Native,Students,564,
+us-wy-ed-crdc,district,5604450,Fremont County School District #14,American Indian or Alaska Native,Students suspended out of school,41,
+us-wy-ed-crdc,district,5604450,Fremont County School District #14,American Indian or Alaska Native,Suspension rate (%),7.3,
+us-wy-ed-crdc,district,5604450,Fremont County School District #14,Native Hawaiian or Other Pacific Islander,Students,,1 to 4 students: exact count left out to protect them
+us-wy-ed-crdc,district,5604450,Fremont County School District #14,Native Hawaiian or Other Pacific Islander,Students suspended out of school,0,
+us-wy-ed-crdc,district,5604450,Fremont County School District #14,Native Hawaiian or Other Pacific Islander,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
+us-wy-ed-crdc,district,5604450,Fremont County School District #14,White,Students,,1 to 4 students: exact count left out to protect them
+us-wy-ed-crdc,district,5604450,Fremont County School District #14,White,Students suspended out of school,0,
+us-wy-ed-crdc,district,5604450,Fremont County School District #14,White,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
+us-wy-ed-crdc,district,5604450,Fremont County School District #14,Two or more races,Students,6,
+us-wy-ed-crdc,district,5604450,Fremont County School District #14,Two or more races,Students suspended out of school,0,
+us-wy-ed-crdc,district,5604450,Fremont County School District #14,Two or more races,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
+us-wy-ed-crdc,district,5602820,Fremont County School District #21,All students,Students,413,
+us-wy-ed-crdc,district,5602820,Fremont County School District #21,All students,Students suspended out of school,39,
+us-wy-ed-crdc,district,5602820,Fremont County School District #21,All students,Suspension rate (%),9.4,
+us-wy-ed-crdc,district,5602820,Fremont County School District #21,Hispanic or Latino,Students,5,
+us-wy-ed-crdc,district,5602820,Fremont County School District #21,Hispanic or Latino,Students suspended out of school,0,
+us-wy-ed-crdc,district,5602820,Fremont County School District #21,Hispanic or Latino,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
+us-wy-ed-crdc,district,5602820,Fremont County School District #21,American Indian or Alaska Native,Students,399,
+us-wy-ed-crdc,district,5602820,Fremont County School District #21,American Indian or Alaska Native,Students suspended out of school,39,
+us-wy-ed-crdc,district,5602820,Fremont County School District #21,American Indian or Alaska Native,Suspension rate (%),9.8,
+us-wy-ed-crdc,district,5602820,Fremont County School District #21,Native Hawaiian or Other Pacific Islander,Students,,1 to 4 students: exact count left out to protect them
+us-wy-ed-crdc,district,5602820,Fremont County School District #21,Native Hawaiian or Other Pacific Islander,Students suspended out of school,0,
+us-wy-ed-crdc,district,5602820,Fremont County School District #21,Native Hawaiian or Other Pacific Islander,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
+us-wy-ed-crdc,district,5602820,Fremont County School District #21,Black or African American,Students,,1 to 4 students: exact count left out to protect them
+us-wy-ed-crdc,district,5602820,Fremont County School District #21,Black or African American,Students suspended out of school,0,
+us-wy-ed-crdc,district,5602820,Fremont County School District #21,Black or African American,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
+us-wy-ed-crdc,district,5602820,Fremont County School District #21,White,Students,,1 to 4 students: exact count left out to protect them
+us-wy-ed-crdc,district,5602820,Fremont County School District #21,White,Students suspended out of school,0,
+us-wy-ed-crdc,district,5602820,Fremont County School District #21,White,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
+us-wy-ed-crdc,district,5602820,Fremont County School District #21,Two or more races,Students,,1 to 4 students: exact count left out to protect them
+us-wy-ed-crdc,district,5602820,Fremont County School District #21,Two or more races,Students suspended out of school,0,
+us-wy-ed-crdc,district,5602820,Fremont County School District #21,Two or more races,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
+us-wy-ed-crdc,district,5605700,Fremont County School District #24,All students,Students,390,
+us-wy-ed-crdc,district,5605700,Fremont County School District #24,All students,Students suspended out of school,6,
+us-wy-ed-crdc,district,5605700,Fremont County School District #24,All students,Suspension rate (%),1.5,
+us-wy-ed-crdc,district,5605700,Fremont County School District #24,Hispanic or Latino,Students,31,
+us-wy-ed-crdc,district,5605700,Fremont County School District #24,Hispanic or Latino,Students suspended out of school,0,
+us-wy-ed-crdc,district,5605700,Fremont County School District #24,Hispanic or Latino,Suspension rate (%),0.0,
+us-wy-ed-crdc,district,5605700,Fremont County School District #24,American Indian or Alaska Native,Students,13,
+us-wy-ed-crdc,district,5605700,Fremont County School District #24,American Indian or Alaska Native,Students suspended out of school,,1 to 4 students: exact count left out to protect them
+us-wy-ed-crdc,district,5605700,Fremont County School District #24,American Indian or Alaska Native,Suspension rate (%),,1 to 4 students: exact count left out to protect them
+us-wy-ed-crdc,district,5605700,Fremont County School District #24,Black or African American,Students,,1 to 4 students: exact count left out to protect them
+us-wy-ed-crdc,district,5605700,Fremont County School District #24,Black or African American,Students suspended out of school,0,
+us-wy-ed-crdc,district,5605700,Fremont County School District #24,Black or African American,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
+us-wy-ed-crdc,district,5605700,Fremont County School District #24,White,Students,325,
+us-wy-ed-crdc,district,5605700,Fremont County School District #24,White,Students suspended out of school,5,
+us-wy-ed-crdc,district,5605700,Fremont County School District #24,White,Suspension rate (%),1.5,
+us-wy-ed-crdc,district,5605700,Fremont County School District #24,Two or more races,Students,19,
+us-wy-ed-crdc,district,5605700,Fremont County School District #24,Two or more races,Students suspended out of school,0,
+us-wy-ed-crdc,district,5605700,Fremont County School District #24,Two or more races,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
+us-wy-ed-crdc,district,5605220,Fremont County School District #25,All students,Students,2444,
+us-wy-ed-crdc,district,5605220,Fremont County School District #25,All students,Students suspended out of school,135,
+us-wy-ed-crdc,district,5605220,Fremont County School District #25,All students,Suspension rate (%),5.5,
+us-wy-ed-crdc,district,5605220,Fremont County School District #25,Hispanic or Latino,Students,218,
+us-wy-ed-crdc,district,5605220,Fremont County School District #25,Hispanic or Latino,Students suspended out of school,11,
+us-wy-ed-crdc,district,5605220,Fremont County School District #25,Hispanic or Latino,Suspension rate (%),5.0,
+us-wy-ed-crdc,district,5605220,Fremont County School District #25,American Indian or Alaska Native,Students,528,
+us-wy-ed-crdc,district,5605220,Fremont County School District #25,American Indian or Alaska Native,Students suspended out of school,52,
+us-wy-ed-crdc,district,5605220,Fremont County School District #25,American Indian or Alaska Native,Suspension rate (%),9.8,
+us-wy-ed-crdc,district,5605220,Fremont County School District #25,Asian,Students,15,
+us-wy-ed-crdc,district,5605220,Fremont County School District #25,Asian,Students suspended out of school,0,
+us-wy-ed-crdc,district,5605220,Fremont County School District #25,Asian,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
+us-wy-ed-crdc,district,5605220,Fremont County School District #25,Native Hawaiian or Other Pacific Islander,Students,,1 to 4 students: exact count left out to protect them
+us-wy-ed-crdc,district,5605220,Fremont County School District #25,Native Hawaiian or Other Pacific Islander,Students suspended out of school,0,
+us-wy-ed-crdc,district,5605220,Fremont County School District #25,Native Hawaiian or Other Pacific Islander,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
+us-wy-ed-crdc,district,5605220,Fremont County School District #25,Black or African American,Students,10,
+us-wy-ed-crdc,district,5605220,Fremont County School District #25,Black or African American,Students suspended out of school,,1 to 4 students: exact count left out to protect them
+us-wy-ed-crdc,district,5605220,Fremont County School District #25,Black or African American,Suspension rate (%),,1 to 4 students: exact count left out to protect them
+us-wy-ed-crdc,district,5605220,Fremont County School District #25,White,Students,1465,
+us-wy-ed-crdc,district,5605220,Fremont County School District #25,White,Students suspended out of school,62,
+us-wy-ed-crdc,district,5605220,Fremont County School District #25,White,Suspension rate (%),4.2,
+us-wy-ed-crdc,district,5605220,Fremont County School District #25,Two or more races,Students,207,
+us-wy-ed-crdc,district,5605220,Fremont County School District #25,Two or more races,Students suspended out of school,8,
+us-wy-ed-crdc,district,5605220,Fremont County School District #25,Two or more races,Suspension rate (%),3.9,
+us-wy-ed-crdc,district,5600960,Fremont County School District #38,All students,Students,511,
+us-wy-ed-crdc,district,5600960,Fremont County School District #38,All students,Students suspended out of school,33,
+us-wy-ed-crdc,district,5600960,Fremont County School District #38,All students,Suspension rate (%),6.5,
+us-wy-ed-crdc,district,5600960,Fremont County School District #38,Hispanic or Latino,Students,,1 to 4 students: exact count left out to protect them
+us-wy-ed-crdc,district,5600960,Fremont County School District #38,Hispanic or Latino,Students suspended out of school,0,
+us-wy-ed-crdc,district,5600960,Fremont County School District #38,Hispanic or Latino,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
+us-wy-ed-crdc,district,5600960,Fremont County School District #38,American Indian or Alaska Native,Students,500,
+us-wy-ed-crdc,district,5600960,Fremont County School District #38,American Indian or Alaska Native,Students suspended out of school,33,
+us-wy-ed-crdc,district,5600960,Fremont County School District #38,American Indian or Alaska Native,Suspension rate (%),6.6,
+us-wy-ed-crdc,district,5600960,Fremont County School District #38,White,Students,7,
+us-wy-ed-crdc,district,5600960,Fremont County School District #38,White,Students suspended out of school,0,
+us-wy-ed-crdc,district,5600960,Fremont County School District #38,White,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
+us-wy-ed-crdc,district,5600960,Fremont County School District #38,Two or more races,Students,,1 to 4 students: exact count left out to protect them
+us-wy-ed-crdc,district,5600960,Fremont County School District #38,Two or more races,Students suspended out of school,0,
+us-wy-ed-crdc,district,5600960,Fremont County School District #38,Two or more races,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
+us-wy-ed-crdc,district,5602990,Goshen County School District #1,All students,Students,1523,
+us-wy-ed-crdc,district,5602990,Goshen County School District #1,All students,Students suspended out of school,68,
+us-wy-ed-crdc,district,5602990,Goshen County School District #1,All students,Suspension rate (%),4.5,
+us-wy-ed-crdc,district,5602990,Goshen County School District #1,Hispanic or Latino,Students,284,
+us-wy-ed-crdc,district,5602990,Goshen County School District #1,Hispanic or Latino,Students suspended out of school,20,
+us-wy-ed-crdc,district,5602990,Goshen County School District #1,Hispanic or Latino,Suspension rate (%),7.0,
+us-wy-ed-crdc,district,5602990,Goshen County School District #1,American Indian or Alaska Native,Students,10,
+us-wy-ed-crdc,district,5602990,Goshen County School District #1,American Indian or Alaska Native,Students suspended out of school,0,
+us-wy-ed-crdc,district,5602990,Goshen County School District #1,American Indian or Alaska Native,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
+us-wy-ed-crdc,district,5602990,Goshen County School District #1,Asian,Students,,1 to 4 students: exact count left out to protect them
+us-wy-ed-crdc,district,5602990,Goshen County School District #1,Asian,Students suspended out of school,0,
+us-wy-ed-crdc,district,5602990,Goshen County School District #1,Asian,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
+us-wy-ed-crdc,district,5602990,Goshen County School District #1,Black or African American,Students,12,
+us-wy-ed-crdc,district,5602990,Goshen County School District #1,Black or African American,Students suspended out of school,,1 to 4 students: exact count left out to protect them
+us-wy-ed-crdc,district,5602990,Goshen County School District #1,Black or African American,Suspension rate (%),,1 to 4 students: exact count left out to protect them
+us-wy-ed-crdc,district,5602990,Goshen County School District #1,White,Students,1172,
+us-wy-ed-crdc,district,5602990,Goshen County School District #1,White,Students suspended out of school,44,
+us-wy-ed-crdc,district,5602990,Goshen County School District #1,White,Suspension rate (%),3.8,
+us-wy-ed-crdc,district,5602990,Goshen County School District #1,Two or more races,Students,41,
+us-wy-ed-crdc,district,5602990,Goshen County School District #1,Two or more races,Students suspended out of school,,1 to 4 students: exact count left out to protect them
+us-wy-ed-crdc,district,5602990,Goshen County School District #1,Two or more races,Suspension rate (%),,1 to 4 students: exact count left out to protect them
+us-wy-ed-crdc,district,5603310,Hot Springs County School District #1,All students,Students,619,
+us-wy-ed-crdc,district,5603310,Hot Springs County School District #1,All students,Students suspended out of school,22,
+us-wy-ed-crdc,district,5603310,Hot Springs County School District #1,All students,Suspension rate (%),3.6,
+us-wy-ed-crdc,district,5603310,Hot Springs County School District #1,Hispanic or Latino,Students,36,
+us-wy-ed-crdc,district,5603310,Hot Springs County School District #1,Hispanic or Latino,Students suspended out of school,0,
+us-wy-ed-crdc,district,5603310,Hot Springs County School District #1,Hispanic or Latino,Suspension rate (%),0.0,
+us-wy-ed-crdc,district,5603310,Hot Springs County School District #1,American Indian or Alaska Native,Students,9,
+us-wy-ed-crdc,district,5603310,Hot Springs County School District #1,American Indian or Alaska Native,Students suspended out of school,,1 to 4 students: exact count left out to protect them
+us-wy-ed-crdc,district,5603310,Hot Springs County School District #1,American Indian or Alaska Native,Suspension rate (%),,1 to 4 students: exact count left out to protect them
+us-wy-ed-crdc,district,5603310,Hot Springs County School District #1,Black or African American,Students,10,
+us-wy-ed-crdc,district,5603310,Hot Springs County School District #1,Black or African American,Students suspended out of school,,1 to 4 students: exact count left out to protect them
+us-wy-ed-crdc,district,5603310,Hot Springs County School District #1,Black or African American,Suspension rate (%),,1 to 4 students: exact count left out to protect them
+us-wy-ed-crdc,district,5603310,Hot Springs County School District #1,White,Students,525,
+us-wy-ed-crdc,district,5603310,Hot Springs County School District #1,White,Students suspended out of school,17,
+us-wy-ed-crdc,district,5603310,Hot Springs County School District #1,White,Suspension rate (%),3.2,
+us-wy-ed-crdc,district,5603310,Hot Springs County School District #1,Two or more races,Students,39,
+us-wy-ed-crdc,district,5603310,Hot Springs County School District #1,Two or more races,Students suspended out of school,,1 to 4 students: exact count left out to protect them
+us-wy-ed-crdc,district,5603310,Hot Springs County School District #1,Two or more races,Suspension rate (%),,1 to 4 students: exact count left out to protect them
+us-wy-ed-crdc,district,5603770,Johnson County School District #1,All students,Students,1186,
+us-wy-ed-crdc,district,5603770,Johnson County School District #1,All students,Students suspended out of school,16,
+us-wy-ed-crdc,district,5603770,Johnson County School District #1,All students,Suspension rate (%),1.3,
+us-wy-ed-crdc,district,5603770,Johnson County School District #1,Hispanic or Latino,Students,91,
+us-wy-ed-crdc,district,5603770,Johnson County School District #1,Hispanic or Latino,Students suspended out of school,0,
+us-wy-ed-crdc,district,5603770,Johnson County School District #1,Hispanic or Latino,Suspension rate (%),0.0,
+us-wy-ed-crdc,district,5603770,Johnson County School District #1,American Indian or Alaska Native,Students,16,
+us-wy-ed-crdc,district,5603770,Johnson County School District #1,American Indian or Alaska Native,Students suspended out of school,,1 to 4 students: exact count left out to protect them
+us-wy-ed-crdc,district,5603770,Johnson County School District #1,American Indian or Alaska Native,Suspension rate (%),,1 to 4 students: exact count left out to protect them
+us-wy-ed-crdc,district,5603770,Johnson County School District #1,Asian,Students,,1 to 4 students: exact count left out to protect them
+us-wy-ed-crdc,district,5603770,Johnson County School District #1,Asian,Students suspended out of school,0,
+us-wy-ed-crdc,district,5603770,Johnson County School District #1,Asian,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
+us-wy-ed-crdc,district,5603770,Johnson County School District #1,Black or African American,Students,,1 to 4 students: exact count left out to protect them
+us-wy-ed-crdc,district,5603770,Johnson County School District #1,Black or African American,Students suspended out of school,,1 to 4 students: exact count left out to protect them
+us-wy-ed-crdc,district,5603770,Johnson County School District #1,Black or African American,Suspension rate (%),,1 to 4 students: exact count left out to protect them
+us-wy-ed-crdc,district,5603770,Johnson County School District #1,White,Students,1014,
+us-wy-ed-crdc,district,5603770,Johnson County School District #1,White,Students suspended out of school,12,
+us-wy-ed-crdc,district,5603770,Johnson County School District #1,White,Suspension rate (%),1.2,
+us-wy-ed-crdc,district,5603770,Johnson County School District #1,Two or more races,Students,59,
+us-wy-ed-crdc,district,5603770,Johnson County School District #1,Two or more races,Students suspended out of school,,1 to 4 students: exact count left out to protect them
+us-wy-ed-crdc,district,5603770,Johnson County School District #1,Two or more races,Suspension rate (%),,1 to 4 students: exact count left out to protect them
+us-wy-ed-crdc,district,5601980,Laramie County School District #1,All students,Students,13341,
+us-wy-ed-crdc,district,5601980,Laramie County School District #1,All students,Students suspended out of school,881,
+us-wy-ed-crdc,district,5601980,Laramie County School District #1,All students,Suspension rate (%),6.6,
+us-wy-ed-crdc,district,5601980,Laramie County School District #1,Hispanic or Latino,Students,3149,
+us-wy-ed-crdc,district,5601980,Laramie County School District #1,Hispanic or Latino,Students suspended out of school,311,
+us-wy-ed-crdc,district,5601980,Laramie County School District #1,Hispanic or Latino,Suspension rate (%),9.9,
+us-wy-ed-crdc,district,5601980,Laramie County School District #1,American Indian or Alaska Native,Students,77,
+us-wy-ed-crdc,district,5601980,Laramie County School District #1,American Indian or Alaska Native,Students suspended out of school,8,
+us-wy-ed-crdc,district,5601980,Laramie County School District #1,American Indian or Alaska Native,Suspension rate (%),10.4,
+us-wy-ed-crdc,district,5601980,Laramie County School District #1,Asian,Students,90,
+us-wy-ed-crdc,district,5601980,Laramie County School District #1,Asian,Students suspended out of school,,1 to 4 students: exact count left out to protect them
+us-wy-ed-crdc,district,5601980,Laramie County School District #1,Asian,Suspension rate (%),,1 to 4 students: exact count left out to protect them
+us-wy-ed-crdc,district,5601980,Laramie County School District #1,Native Hawaiian or Other Pacific Islander,Students,40,
+us-wy-ed-crdc,district,5601980,Laramie County School District #1,Native Hawaiian or Other Pacific Islander,Students suspended out of school,,1 to 4 students: exact count left out to protect them
+us-wy-ed-crdc,district,5601980,Laramie County School District #1,Native Hawaiian or Other Pacific Islander,Suspension rate (%),,1 to 4 students: exact count left out to protect them
+us-wy-ed-crdc,district,5601980,Laramie County School District #1,Black or African American,Students,254,
+us-wy-ed-crdc,district,5601980,Laramie County School District #1,Black or African American,Students suspended out of school,31,
+us-wy-ed-crdc,district,5601980,Laramie County School District #1,Black or African American,Suspension rate (%),12.2,
+us-wy-ed-crdc,district,5601980,Laramie County School District #1,White,Students,8961,
+us-wy-ed-crdc,district,5601980,Laramie County School District #1,White,Students suspended out of school,473,
+us-wy-ed-crdc,district,5601980,Laramie County School District #1,White,Suspension rate (%),5.3,
+us-wy-ed-crdc,district,5601980,Laramie County School District #1,Two or more races,Students,770,
+us-wy-ed-crdc,district,5601980,Laramie County School District #1,Two or more races,Students suspended out of school,54,
+us-wy-ed-crdc,district,5601980,Laramie County School District #1,Two or more races,Suspension rate (%),7.0,
+us-wy-ed-crdc,district,5604120,Laramie County School District #2,All students,Students,1053,
+us-wy-ed-crdc,district,5604120,Laramie County School District #2,All students,Students suspended out of school,23,
+us-wy-ed-crdc,district,5604120,Laramie County School District #2,All students,Suspension rate (%),2.2,
+us-wy-ed-crdc,district,5604120,Laramie County School District #2,Hispanic or Latino,Students,168,
+us-wy-ed-crdc,district,5604120,Laramie County School District #2,Hispanic or Latino,Students suspended out of school,,1 to 4 students: exact count left out to protect them
+us-wy-ed-crdc,district,5604120,Laramie County School District #2,Hispanic or Latino,Suspension rate (%),,1 to 4 students: exact count left out to protect them
+us-wy-ed-crdc,district,5604120,Laramie County School District #2,American Indian or Alaska Native,Students,,1 to 4 students: exact count left out to protect them
+us-wy-ed-crdc,district,5604120,Laramie County School District #2,American Indian or Alaska Native,Students suspended out of school,,1 to 4 students: exact count left out to protect them
+us-wy-ed-crdc,district,5604120,Laramie County School District #2,American Indian or Alaska Native,Suspension rate (%),,1 to 4 students: exact count left out to protect them
+us-wy-ed-crdc,district,5604120,Laramie County School District #2,Asian,Students,,1 to 4 students: exact count left out to protect them
+us-wy-ed-crdc,district,5604120,Laramie County School District #2,Asian,Students suspended out of school,0,
+us-wy-ed-crdc,district,5604120,Laramie County School District #2,Asian,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
+us-wy-ed-crdc,district,5604120,Laramie County School District #2,Black or African American,Students,,1 to 4 students: exact count left out to protect them
+us-wy-ed-crdc,district,5604120,Laramie County School District #2,Black or African American,Students suspended out of school,0,
+us-wy-ed-crdc,district,5604120,Laramie County School District #2,Black or African American,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
+us-wy-ed-crdc,district,5604120,Laramie County School District #2,White,Students,857,
+us-wy-ed-crdc,district,5604120,Laramie County School District #2,White,Students suspended out of school,19,
+us-wy-ed-crdc,district,5604120,Laramie County School District #2,White,Suspension rate (%),2.2,
+us-wy-ed-crdc,district,5604120,Laramie County School District #2,Two or more races,Students,20,
+us-wy-ed-crdc,district,5604120,Laramie County School District #2,Two or more races,Students suspended out of school,0,
+us-wy-ed-crdc,district,5604120,Laramie County School District #2,Two or more races,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
+us-wy-ed-crdc,district,5604030,Lincoln County School District #1,All students,Students,667,
+us-wy-ed-crdc,district,5604030,Lincoln County School District #1,All students,Students suspended out of school,,1 to 4 students: exact count left out to protect them
+us-wy-ed-crdc,district,5604030,Lincoln County School District #1,All students,Suspension rate (%),,1 to 4 students: exact count left out to protect them
+us-wy-ed-crdc,district,5604030,Lincoln County School District #1,Hispanic or Latino,Students,47,
+us-wy-ed-crdc,district,5604030,Lincoln County School District #1,Hispanic or Latino,Students suspended out of school,0,
+us-wy-ed-crdc,district,5604030,Lincoln County School District #1,Hispanic or Latino,Suspension rate (%),0.0,
+us-wy-ed-crdc,district,5604030,Lincoln County School District #1,American Indian or Alaska Native,Students,14,
+us-wy-ed-crdc,district,5604030,Lincoln County School District #1,American Indian or Alaska Native,Students suspended out of school,0,
+us-wy-ed-crdc,district,5604030,Lincoln County School District #1,American Indian or Alaska Native,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
+us-wy-ed-crdc,district,5604030,Lincoln County School District #1,Black or African American,Students,6,
+us-wy-ed-crdc,district,5604030,Lincoln County School District #1,Black or African American,Students suspended out of school,0,
+us-wy-ed-crdc,district,5604030,Lincoln County School District #1,Black or African American,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
+us-wy-ed-crdc,district,5604030,Lincoln County School District #1,White,Students,583,
+us-wy-ed-crdc,district,5604030,Lincoln County School District #1,White,Students suspended out of school,,1 to 4 students: exact count left out to protect them
+us-wy-ed-crdc,district,5604030,Lincoln County School District #1,White,Suspension rate (%),,1 to 4 students: exact count left out to protect them
+us-wy-ed-crdc,district,5604030,Lincoln County School District #1,Two or more races,Students,17,
+us-wy-ed-crdc,district,5604030,Lincoln County School District #1,Two or more races,Students suspended out of school,0,
+us-wy-ed-crdc,district,5604030,Lincoln County School District #1,Two or more races,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
+us-wy-ed-crdc,district,5604060,Lincoln County School District #2,All students,Students,2944,
+us-wy-ed-crdc,district,5604060,Lincoln County School District #2,All students,Students suspended out of school,36,
+us-wy-ed-crdc,district,5604060,Lincoln County School District #2,All students,Suspension rate (%),1.2,
+us-wy-ed-crdc,district,5604060,Lincoln County School District #2,Hispanic or Latino,Students,181,
+us-wy-ed-crdc,district,5604060,Lincoln County School District #2,Hispanic or Latino,Students suspended out of school,0,
+us-wy-ed-crdc,district,5604060,Lincoln County School District #2,Hispanic or Latino,Suspension rate (%),0.0,
+us-wy-ed-crdc,district,5604060,Lincoln County School District #2,American Indian or Alaska Native,Students,16,
+us-wy-ed-crdc,district,5604060,Lincoln County School District #2,American Indian or Alaska Native,Students suspended out of school,,1 to 4 students: exact count left out to protect them
+us-wy-ed-crdc,district,5604060,Lincoln County School District #2,American Indian or Alaska Native,Suspension rate (%),,1 to 4 students: exact count left out to protect them
+us-wy-ed-crdc,district,5604060,Lincoln County School District #2,Asian,Students,,1 to 4 students: exact count left out to protect them
+us-wy-ed-crdc,district,5604060,Lincoln County School District #2,Asian,Students suspended out of school,0,
+us-wy-ed-crdc,district,5604060,Lincoln County School District #2,Asian,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
+us-wy-ed-crdc,district,5604060,Lincoln County School District #2,Native Hawaiian or Other Pacific Islander,Students,12,
+us-wy-ed-crdc,district,5604060,Lincoln County School District #2,Native Hawaiian or Other Pacific Islander,Students suspended out of school,0,
+us-wy-ed-crdc,district,5604060,Lincoln County School District #2,Native Hawaiian or Other Pacific Islander,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
+us-wy-ed-crdc,district,5604060,Lincoln County School District #2,Black or African American,Students,10,
+us-wy-ed-crdc,district,5604060,Lincoln County School District #2,Black or African American,Students suspended out of school,,1 to 4 students: exact count left out to protect them
+us-wy-ed-crdc,district,5604060,Lincoln County School District #2,Black or African American,Suspension rate (%),,1 to 4 students: exact count left out to protect them
+us-wy-ed-crdc,district,5604060,Lincoln County School District #2,White,Students,2671,
+us-wy-ed-crdc,district,5604060,Lincoln County School District #2,White,Students suspended out of school,32,
+us-wy-ed-crdc,district,5604060,Lincoln County School District #2,White,Suspension rate (%),1.2,
+us-wy-ed-crdc,district,5604060,Lincoln County School District #2,Two or more races,Students,51,
+us-wy-ed-crdc,district,5604060,Lincoln County School District #2,Two or more races,Students suspended out of school,,1 to 4 students: exact count left out to protect them
+us-wy-ed-crdc,district,5604060,Lincoln County School District #2,Two or more races,Suspension rate (%),,1 to 4 students: exact count left out to protect them
+us-wy-ed-crdc,district,5604510,Natrona County School District #1,All students,Students,12497,
+us-wy-ed-crdc,district,5604510,Natrona County School District #1,All students,Students suspended out of school,1026,
+us-wy-ed-crdc,district,5604510,Natrona County School District #1,All students,Suspension rate (%),8.2,
+us-wy-ed-crdc,district,5604510,Natrona County School District #1,Hispanic or Latino,Students,1809,
+us-wy-ed-crdc,district,5604510,Natrona County School District #1,Hispanic or Latino,Students suspended out of school,167,
+us-wy-ed-crdc,district,5604510,Natrona County School District #1,Hispanic or Latino,Suspension rate (%),9.2,
+us-wy-ed-crdc,district,5604510,Natrona County School District #1,American Indian or Alaska Native,Students,124,
+us-wy-ed-crdc,district,5604510,Natrona County School District #1,American Indian or Alaska Native,Students suspended out of school,17,
+us-wy-ed-crdc,district,5604510,Natrona County School District #1,American Indian or Alaska Native,Suspension rate (%),13.7,
+us-wy-ed-crdc,district,5604510,Natrona County School District #1,Asian,Students,84,
+us-wy-ed-crdc,district,5604510,Natrona County School District #1,Asian,Students suspended out of school,,1 to 4 students: exact count left out to protect them
+us-wy-ed-crdc,district,5604510,Natrona County School District #1,Asian,Suspension rate (%),,1 to 4 students: exact count left out to protect them
+us-wy-ed-crdc,district,5604510,Natrona County School District #1,Native Hawaiian or Other Pacific Islander,Students,15,
+us-wy-ed-crdc,district,5604510,Natrona County School District #1,Native Hawaiian or Other Pacific Islander,Students suspended out of school,0,
+us-wy-ed-crdc,district,5604510,Natrona County School District #1,Native Hawaiian or Other Pacific Islander,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
+us-wy-ed-crdc,district,5604510,Natrona County School District #1,Black or African American,Students,129,
+us-wy-ed-crdc,district,5604510,Natrona County School District #1,Black or African American,Students suspended out of school,17,
+us-wy-ed-crdc,district,5604510,Natrona County School District #1,Black or African American,Suspension rate (%),13.2,
+us-wy-ed-crdc,district,5604510,Natrona County School District #1,White,Students,9778,
+us-wy-ed-crdc,district,5604510,Natrona County School District #1,White,Students suspended out of school,756,
+us-wy-ed-crdc,district,5604510,Natrona County School District #1,White,Suspension rate (%),7.7,
+us-wy-ed-crdc,district,5604510,Natrona County School District #1,Two or more races,Students,558,
+us-wy-ed-crdc,district,5604510,Natrona County School District #1,Two or more races,Students suspended out of school,66,
+us-wy-ed-crdc,district,5604510,Natrona County School District #1,Two or more races,Suspension rate (%),11.8,
+us-wy-ed-crdc,district,5604230,Niobrara County School District #1,All students,Students,327,
+us-wy-ed-crdc,district,5604230,Niobrara County School District #1,All students,Students suspended out of school,0,
+us-wy-ed-crdc,district,5604230,Niobrara County School District #1,All students,Suspension rate (%),0.0,
+us-wy-ed-crdc,district,5604230,Niobrara County School District #1,Hispanic or Latino,Students,22,
+us-wy-ed-crdc,district,5604230,Niobrara County School District #1,Hispanic or Latino,Students suspended out of school,0,
+us-wy-ed-crdc,district,5604230,Niobrara County School District #1,Hispanic or Latino,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
+us-wy-ed-crdc,district,5604230,Niobrara County School District #1,Asian,Students,,1 to 4 students: exact count left out to protect them
+us-wy-ed-crdc,district,5604230,Niobrara County School District #1,Asian,Students suspended out of school,0,
+us-wy-ed-crdc,district,5604230,Niobrara County School District #1,Asian,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
+us-wy-ed-crdc,district,5604230,Niobrara County School District #1,Native Hawaiian or Other Pacific Islander,Students,,1 to 4 students: exact count left out to protect them
+us-wy-ed-crdc,district,5604230,Niobrara County School District #1,Native Hawaiian or Other Pacific Islander,Students suspended out of school,0,
+us-wy-ed-crdc,district,5604230,Niobrara County School District #1,Native Hawaiian or Other Pacific Islander,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
+us-wy-ed-crdc,district,5604230,Niobrara County School District #1,Black or African American,Students,,1 to 4 students: exact count left out to protect them
+us-wy-ed-crdc,district,5604230,Niobrara County School District #1,Black or African American,Students suspended out of school,0,
+us-wy-ed-crdc,district,5604230,Niobrara County School District #1,Black or African American,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
+us-wy-ed-crdc,district,5604230,Niobrara County School District #1,White,Students,289,
+us-wy-ed-crdc,district,5604230,Niobrara County School District #1,White,Students suspended out of school,0,
+us-wy-ed-crdc,district,5604230,Niobrara County School District #1,White,Suspension rate (%),0.0,
+us-wy-ed-crdc,district,5604230,Niobrara County School District #1,Two or more races,Students,9,
+us-wy-ed-crdc,district,5604230,Niobrara County School District #1,Two or more races,Students suspended out of school,0,
+us-wy-ed-crdc,district,5604230,Niobrara County School District #1,Two or more races,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
+us-wy-ed-crdc,district,5680180,Northeast Wyoming BOCES,All students,Students,42,
+us-wy-ed-crdc,district,5680180,Northeast Wyoming BOCES,All students,Students suspended out of school,,1 to 4 students: exact count left out to protect them
+us-wy-ed-crdc,district,5680180,Northeast Wyoming BOCES,All students,Suspension rate (%),,1 to 4 students: exact count left out to protect them
+us-wy-ed-crdc,district,5680180,Northeast Wyoming BOCES,American Indian or Alaska Native,Students,,1 to 4 students: exact count left out to protect them
+us-wy-ed-crdc,district,5680180,Northeast Wyoming BOCES,American Indian or Alaska Native,Students suspended out of school,0,
+us-wy-ed-crdc,district,5680180,Northeast Wyoming BOCES,American Indian or Alaska Native,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
+us-wy-ed-crdc,district,5680180,Northeast Wyoming BOCES,Black or African American,Students,,1 to 4 students: exact count left out to protect them
+us-wy-ed-crdc,district,5680180,Northeast Wyoming BOCES,Black or African American,Students suspended out of school,0,
+us-wy-ed-crdc,district,5680180,Northeast Wyoming BOCES,Black or African American,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
+us-wy-ed-crdc,district,5680180,Northeast Wyoming BOCES,White,Students,39,
+us-wy-ed-crdc,district,5680180,Northeast Wyoming BOCES,White,Students suspended out of school,,1 to 4 students: exact count left out to protect them
+us-wy-ed-crdc,district,5680180,Northeast Wyoming BOCES,White,Suspension rate (%),,1 to 4 students: exact count left out to protect them
+us-wy-ed-crdc,district,5600016,Northwest Wyoming BOCES,All students,Students,11,
+us-wy-ed-crdc,district,5600016,Northwest Wyoming BOCES,All students,Students suspended out of school,0,
+us-wy-ed-crdc,district,5600016,Northwest Wyoming BOCES,All students,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
+us-wy-ed-crdc,district,5600016,Northwest Wyoming BOCES,Hispanic or Latino,Students,,1 to 4 students: exact count left out to protect them
+us-wy-ed-crdc,district,5600016,Northwest Wyoming BOCES,Hispanic or Latino,Students suspended out of school,0,
+us-wy-ed-crdc,district,5600016,Northwest Wyoming BOCES,Hispanic or Latino,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
+us-wy-ed-crdc,district,5600016,Northwest Wyoming BOCES,White,Students,9,
+us-wy-ed-crdc,district,5600016,Northwest Wyoming BOCES,White,Students suspended out of school,0,
+us-wy-ed-crdc,district,5600016,Northwest Wyoming BOCES,White,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
+us-wy-ed-crdc,district,5680259,PRAIRIE VIEW COMMUNITY SCHOOL,All students,Students,56,
+us-wy-ed-crdc,district,5680259,PRAIRIE VIEW COMMUNITY SCHOOL,All students,Students suspended out of school,0,
+us-wy-ed-crdc,district,5680259,PRAIRIE VIEW COMMUNITY SCHOOL,All students,Suspension rate (%),0.0,
+us-wy-ed-crdc,district,5680259,PRAIRIE VIEW COMMUNITY SCHOOL,Hispanic or Latino,Students,5,
+us-wy-ed-crdc,district,5680259,PRAIRIE VIEW COMMUNITY SCHOOL,Hispanic or Latino,Students suspended out of school,0,
+us-wy-ed-crdc,district,5680259,PRAIRIE VIEW COMMUNITY SCHOOL,Hispanic or Latino,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
+us-wy-ed-crdc,district,5680259,PRAIRIE VIEW COMMUNITY SCHOOL,White,Students,51,
+us-wy-ed-crdc,district,5680259,PRAIRIE VIEW COMMUNITY SCHOOL,White,Students suspended out of school,0,
+us-wy-ed-crdc,district,5680259,PRAIRIE VIEW COMMUNITY SCHOOL,White,Suspension rate (%),0.0,
+us-wy-ed-crdc,district,5605160,Park County School District # 1,All students,Students,1803,
+us-wy-ed-crdc,district,5605160,Park County School District # 1,All students,Students suspended out of school,57,
+us-wy-ed-crdc,district,5605160,Park County School District # 1,All students,Suspension rate (%),3.2,
+us-wy-ed-crdc,district,5605160,Park County School District # 1,Hispanic or Latino,Students,208,
+us-wy-ed-crdc,district,5605160,Park County School District # 1,Hispanic or Latino,Students suspended out of school,10,
+us-wy-ed-crdc,district,5605160,Park County School District # 1,Hispanic or Latino,Suspension rate (%),4.8,
+us-wy-ed-crdc,district,5605160,Park County School District # 1,American Indian or Alaska Native,Students,6,
+us-wy-ed-crdc,district,5605160,Park County School District # 1,American Indian or Alaska Native,Students suspended out of school,0,
+us-wy-ed-crdc,district,5605160,Park County School District # 1,American Indian or Alaska Native,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
+us-wy-ed-crdc,district,5605160,Park County School District # 1,Asian,Students,7,
+us-wy-ed-crdc,district,5605160,Park County School District # 1,Asian,Students suspended out of school,0,
+us-wy-ed-crdc,district,5605160,Park County School District # 1,Asian,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
+us-wy-ed-crdc,district,5605160,Park County School District # 1,Native Hawaiian or Other Pacific Islander,Students,,1 to 4 students: exact count left out to protect them
+us-wy-ed-crdc,district,5605160,Park County School District # 1,Native Hawaiian or Other Pacific Islander,Students suspended out of school,0,
+us-wy-ed-crdc,district,5605160,Park County School District # 1,Native Hawaiian or Other Pacific Islander,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
+us-wy-ed-crdc,district,5605160,Park County School District # 1,Black or African American,Students,6,
+us-wy-ed-crdc,district,5605160,Park County School District # 1,Black or African American,Students suspended out of school,,1 to 4 students: exact count left out to protect them
+us-wy-ed-crdc,district,5605160,Park County School District # 1,Black or African American,Suspension rate (%),,1 to 4 students: exact count left out to protect them
+us-wy-ed-crdc,district,5605160,Park County School District # 1,White,Students,1500,
+us-wy-ed-crdc,district,5605160,Park County School District # 1,White,Students suspended out of school,43,
+us-wy-ed-crdc,district,5605160,Park County School District # 1,White,Suspension rate (%),2.9,
+us-wy-ed-crdc,district,5605160,Park County School District # 1,Two or more races,Students,74,
+us-wy-ed-crdc,district,5605160,Park County School District # 1,Two or more races,Students suspended out of school,,1 to 4 students: exact count left out to protect them
+us-wy-ed-crdc,district,5605160,Park County School District # 1,Two or more races,Suspension rate (%),,1 to 4 students: exact count left out to protect them
+us-wy-ed-crdc,district,5602070,Park County School District # 6,All students,Students,2011,
+us-wy-ed-crdc,district,5602070,Park County School District # 6,All students,Students suspended out of school,54,
+us-wy-ed-crdc,district,5602070,Park County School District # 6,All students,Suspension rate (%),2.7,
+us-wy-ed-crdc,district,5602070,Park County School District # 6,Hispanic or Latino,Students,126,
+us-wy-ed-crdc,district,5602070,Park County School District # 6,Hispanic or Latino,Students suspended out of school,10,
+us-wy-ed-crdc,district,5602070,Park County School District # 6,Hispanic or Latino,Suspension rate (%),7.9,
+us-wy-ed-crdc,district,5602070,Park County School District # 6,American Indian or Alaska Native,Students,6,
+us-wy-ed-crdc,district,5602070,Park County School District # 6,American Indian or Alaska Native,Students suspended out of school,0,
+us-wy-ed-crdc,district,5602070,Park County School District # 6,American Indian or Alaska Native,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
+us-wy-ed-crdc,district,5602070,Park County School District # 6,Asian,Students,20,
+us-wy-ed-crdc,district,5602070,Park County School District # 6,Asian,Students suspended out of school,0,
+us-wy-ed-crdc,district,5602070,Park County School District # 6,Asian,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
+us-wy-ed-crdc,district,5602070,Park County School District # 6,Native Hawaiian or Other Pacific Islander,Students,,1 to 4 students: exact count left out to protect them
+us-wy-ed-crdc,district,5602070,Park County School District # 6,Native Hawaiian or Other Pacific Islander,Students suspended out of school,0,
+us-wy-ed-crdc,district,5602070,Park County School District # 6,Native Hawaiian or Other Pacific Islander,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
+us-wy-ed-crdc,district,5602070,Park County School District # 6,Black or African American,Students,9,
+us-wy-ed-crdc,district,5602070,Park County School District # 6,Black or African American,Students suspended out of school,0,
+us-wy-ed-crdc,district,5602070,Park County School District # 6,Black or African American,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
+us-wy-ed-crdc,district,5602070,Park County School District # 6,White,Students,1788,
+us-wy-ed-crdc,district,5602070,Park County School District # 6,White,Students suspended out of school,41,
+us-wy-ed-crdc,district,5602070,Park County School District # 6,White,Suspension rate (%),2.3,
+us-wy-ed-crdc,district,5602070,Park County School District # 6,Two or more races,Students,59,
+us-wy-ed-crdc,district,5602070,Park County School District # 6,Two or more races,Students suspended out of school,,1 to 4 students: exact count left out to protect them
+us-wy-ed-crdc,district,5602070,Park County School District # 6,Two or more races,Suspension rate (%),,1 to 4 students: exact count left out to protect them
+us-wy-ed-crdc,district,5604380,Park County School District #16,All students,Students,104,
+us-wy-ed-crdc,district,5604380,Park County School District #16,All students,Students suspended out of school,0,
+us-wy-ed-crdc,district,5604380,Park County School District #16,All students,Suspension rate (%),0.0,
+us-wy-ed-crdc,district,5604380,Park County School District #16,Hispanic or Latino,Students,5,
+us-wy-ed-crdc,district,5604380,Park County School District #16,Hispanic or Latino,Students suspended out of school,0,
+us-wy-ed-crdc,district,5604380,Park County School District #16,Hispanic or Latino,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
+us-wy-ed-crdc,district,5604380,Park County School District #16,American Indian or Alaska Native,Students,,1 to 4 students: exact count left out to protect them
+us-wy-ed-crdc,district,5604380,Park County School District #16,American Indian or Alaska Native,Students suspended out of school,0,
+us-wy-ed-crdc,district,5604380,Park County School District #16,American Indian or Alaska Native,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
+us-wy-ed-crdc,district,5604380,Park County School District #16,Black or African American,Students,,1 to 4 students: exact count left out to protect them
+us-wy-ed-crdc,district,5604380,Park County School District #16,Black or African American,Students suspended out of school,0,
+us-wy-ed-crdc,district,5604380,Park County School District #16,Black or African American,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
+us-wy-ed-crdc,district,5604380,Park County School District #16,White,Students,94,
+us-wy-ed-crdc,district,5604380,Park County School District #16,White,Students suspended out of school,0,
+us-wy-ed-crdc,district,5604380,Park County School District #16,White,Suspension rate (%),0.0,
+us-wy-ed-crdc,district,5605090,Platte County School District #1,All students,Students,906,
+us-wy-ed-crdc,district,5605090,Platte County School District #1,All students,Students suspended out of school,23,
+us-wy-ed-crdc,district,5605090,Platte County School District #1,All students,Suspension rate (%),2.5,
+us-wy-ed-crdc,district,5605090,Platte County School District #1,Hispanic or Latino,Students,141,
+us-wy-ed-crdc,district,5605090,Platte County School District #1,Hispanic or Latino,Students suspended out of school,5,
+us-wy-ed-crdc,district,5605090,Platte County School District #1,Hispanic or Latino,Suspension rate (%),3.5,
+us-wy-ed-crdc,district,5605090,Platte County School District #1,American Indian or Alaska Native,Students,9,
+us-wy-ed-crdc,district,5605090,Platte County School District #1,American Indian or Alaska Native,Students suspended out of school,0,
+us-wy-ed-crdc,district,5605090,Platte County School District #1,American Indian or Alaska Native,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
+us-wy-ed-crdc,district,5605090,Platte County School District #1,Asian,Students,17,
+us-wy-ed-crdc,district,5605090,Platte County School District #1,Asian,Students suspended out of school,0,
+us-wy-ed-crdc,district,5605090,Platte County School District #1,Asian,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
+us-wy-ed-crdc,district,5605090,Platte County School District #1,Black or African American,Students,8,
+us-wy-ed-crdc,district,5605090,Platte County School District #1,Black or African American,Students suspended out of school,0,
+us-wy-ed-crdc,district,5605090,Platte County School District #1,Black or African American,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
+us-wy-ed-crdc,district,5605090,Platte County School District #1,White,Students,731,
+us-wy-ed-crdc,district,5605090,Platte County School District #1,White,Students suspended out of school,18,
+us-wy-ed-crdc,district,5605090,Platte County School District #1,White,Suspension rate (%),2.5,
+us-wy-ed-crdc,district,5603180,Platte County School District #2,All students,Students,215,
+us-wy-ed-crdc,district,5603180,Platte County School District #2,All students,Students suspended out of school,,1 to 4 students: exact count left out to protect them
+us-wy-ed-crdc,district,5603180,Platte County School District #2,All students,Suspension rate (%),,1 to 4 students: exact count left out to protect them
+us-wy-ed-crdc,district,5603180,Platte County School District #2,Hispanic or Latino,Students,39,
+us-wy-ed-crdc,district,5603180,Platte County School District #2,Hispanic or Latino,Students suspended out of school,0,
+us-wy-ed-crdc,district,5603180,Platte County School District #2,Hispanic or Latino,Suspension rate (%),0.0,
+us-wy-ed-crdc,district,5603180,Platte County School District #2,American Indian or Alaska Native,Students,,1 to 4 students: exact count left out to protect them
+us-wy-ed-crdc,district,5603180,Platte County School District #2,American Indian or Alaska Native,Students suspended out of school,0,
+us-wy-ed-crdc,district,5603180,Platte County School District #2,American Indian or Alaska Native,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
+us-wy-ed-crdc,district,5603180,Platte County School District #2,Asian,Students,,1 to 4 students: exact count left out to protect them
+us-wy-ed-crdc,district,5603180,Platte County School District #2,Asian,Students suspended out of school,0,
+us-wy-ed-crdc,district,5603180,Platte County School District #2,Asian,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
+us-wy-ed-crdc,district,5603180,Platte County School District #2,Black or African American,Students,,1 to 4 students: exact count left out to protect them
+us-wy-ed-crdc,district,5603180,Platte County School District #2,Black or African American,Students suspended out of school,0,
+us-wy-ed-crdc,district,5603180,Platte County School District #2,Black or African American,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
+us-wy-ed-crdc,district,5603180,Platte County School District #2,White,Students,170,
+us-wy-ed-crdc,district,5603180,Platte County School District #2,White,Students suspended out of school,,1 to 4 students: exact count left out to protect them
+us-wy-ed-crdc,district,5603180,Platte County School District #2,White,Suspension rate (%),,1 to 4 students: exact count left out to protect them
+us-wy-ed-crdc,district,5603180,Platte County School District #2,Two or more races,Students,,1 to 4 students: exact count left out to protect them
+us-wy-ed-crdc,district,5603180,Platte County School District #2,Two or more races,Students suspended out of school,0,
+us-wy-ed-crdc,district,5603180,Platte County School District #2,Two or more races,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
+us-wy-ed-crdc,district,5680250,Region V BOCES,All students,Students,80,
+us-wy-ed-crdc,district,5680250,Region V BOCES,All students,Students suspended out of school,,1 to 4 students: exact count left out to protect them
+us-wy-ed-crdc,district,5680250,Region V BOCES,All students,Suspension rate (%),,1 to 4 students: exact count left out to protect them
+us-wy-ed-crdc,district,5680250,Region V BOCES,Hispanic or Latino,Students,8,
+us-wy-ed-crdc,district,5680250,Region V BOCES,Hispanic or Latino,Students suspended out of school,0,
+us-wy-ed-crdc,district,5680250,Region V BOCES,Hispanic or Latino,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
+us-wy-ed-crdc,district,5680250,Region V BOCES,American Indian or Alaska Native,Students,10,
+us-wy-ed-crdc,district,5680250,Region V BOCES,American Indian or Alaska Native,Students suspended out of school,,1 to 4 students: exact count left out to protect them
+us-wy-ed-crdc,district,5680250,Region V BOCES,American Indian or Alaska Native,Suspension rate (%),,1 to 4 students: exact count left out to protect them
+us-wy-ed-crdc,district,5680250,Region V BOCES,Black or African American,Students,,1 to 4 students: exact count left out to protect them
+us-wy-ed-crdc,district,5680250,Region V BOCES,Black or African American,Students suspended out of school,0,
+us-wy-ed-crdc,district,5680250,Region V BOCES,Black or African American,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
+us-wy-ed-crdc,district,5680250,Region V BOCES,White,Students,54,
+us-wy-ed-crdc,district,5680250,Region V BOCES,White,Students suspended out of school,0,
+us-wy-ed-crdc,district,5680250,Region V BOCES,White,Suspension rate (%),0.0,
+us-wy-ed-crdc,district,5680250,Region V BOCES,Two or more races,Students,6,
+us-wy-ed-crdc,district,5680250,Region V BOCES,Two or more races,Students suspended out of school,0,
+us-wy-ed-crdc,district,5680250,Region V BOCES,Two or more races,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
+us-wy-ed-crdc,district,5680255,Rite of Passage,All students,Students,21,
+us-wy-ed-crdc,district,5680255,Rite of Passage,All students,Students suspended out of school,0,
+us-wy-ed-crdc,district,5680255,Rite of Passage,All students,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
+us-wy-ed-crdc,district,5680255,Rite of Passage,American Indian or Alaska Native,Students,,1 to 4 students: exact count left out to protect them
+us-wy-ed-crdc,district,5680255,Rite of Passage,American Indian or Alaska Native,Students suspended out of school,0,
+us-wy-ed-crdc,district,5680255,Rite of Passage,American Indian or Alaska Native,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
+us-wy-ed-crdc,district,5680255,Rite of Passage,Black or African American,Students,,1 to 4 students: exact count left out to protect them
+us-wy-ed-crdc,district,5680255,Rite of Passage,Black or African American,Students suspended out of school,0,
+us-wy-ed-crdc,district,5680255,Rite of Passage,Black or African American,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
+us-wy-ed-crdc,district,5680255,Rite of Passage,White,Students,9,
+us-wy-ed-crdc,district,5680255,Rite of Passage,White,Students suspended out of school,0,
+us-wy-ed-crdc,district,5680255,Rite of Passage,White,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
+us-wy-ed-crdc,district,5680255,Rite of Passage,Two or more races,Students,6,
+us-wy-ed-crdc,district,5680255,Rite of Passage,Two or more races,Students suspended out of school,0,
+us-wy-ed-crdc,district,5680255,Rite of Passage,Two or more races,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
+us-wy-ed-crdc,district,5605690,Sheridan County School District #1,All students,Students,1162,
+us-wy-ed-crdc,district,5605690,Sheridan County School District #1,All students,Students suspended out of school,11,
+us-wy-ed-crdc,district,5605690,Sheridan County School District #1,All students,Suspension rate (%),0.9,
+us-wy-ed-crdc,district,5605690,Sheridan County School District #1,Hispanic or Latino,Students,40,
+us-wy-ed-crdc,district,5605690,Sheridan County School District #1,Hispanic or Latino,Students suspended out of school,,1 to 4 students: exact count left out to protect them
+us-wy-ed-crdc,district,5605690,Sheridan County School District #1,Hispanic or Latino,Suspension rate (%),,1 to 4 students: exact count left out to protect them
+us-wy-ed-crdc,district,5605690,Sheridan County School District #1,American Indian or Alaska Native,Students,22,
+us-wy-ed-crdc,district,5605690,Sheridan County School District #1,American Indian or Alaska Native,Students suspended out of school,0,
+us-wy-ed-crdc,district,5605690,Sheridan County School District #1,American Indian or Alaska Native,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
+us-wy-ed-crdc,district,5605690,Sheridan County School District #1,Asian,Students,9,
+us-wy-ed-crdc,district,5605690,Sheridan County School District #1,Asian,Students suspended out of school,0,
+us-wy-ed-crdc,district,5605690,Sheridan County School District #1,Asian,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
+us-wy-ed-crdc,district,5605690,Sheridan County School District #1,Native Hawaiian or Other Pacific Islander,Students,,1 to 4 students: exact count left out to protect them
+us-wy-ed-crdc,district,5605690,Sheridan County School District #1,Native Hawaiian or Other Pacific Islander,Students suspended out of school,0,
+us-wy-ed-crdc,district,5605690,Sheridan County School District #1,Native Hawaiian or Other Pacific Islander,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
+us-wy-ed-crdc,district,5605690,Sheridan County School District #1,Black or African American,Students,,1 to 4 students: exact count left out to protect them
+us-wy-ed-crdc,district,5605690,Sheridan County School District #1,Black or African American,Students suspended out of school,0,
+us-wy-ed-crdc,district,5605690,Sheridan County School District #1,Black or African American,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
+us-wy-ed-crdc,district,5605690,Sheridan County School District #1,White,Students,1036,
+us-wy-ed-crdc,district,5605690,Sheridan County School District #1,White,Students suspended out of school,9,
+us-wy-ed-crdc,district,5605690,Sheridan County School District #1,White,Suspension rate (%),0.9,
+us-wy-ed-crdc,district,5605690,Sheridan County School District #1,Two or more races,Students,52,
+us-wy-ed-crdc,district,5605690,Sheridan County School District #1,Two or more races,Students suspended out of school,0,
+us-wy-ed-crdc,district,5605690,Sheridan County School District #1,Two or more races,Suspension rate (%),0.0,
+us-wy-ed-crdc,district,5605695,Sheridan County School District #2,All students,Students,3477,
+us-wy-ed-crdc,district,5605695,Sheridan County School District #2,All students,Students suspended out of school,124,
+us-wy-ed-crdc,district,5605695,Sheridan County School District #2,All students,Suspension rate (%),3.6,
+us-wy-ed-crdc,district,5605695,Sheridan County School District #2,Hispanic or Latino,Students,307,
+us-wy-ed-crdc,district,5605695,Sheridan County School District #2,Hispanic or Latino,Students suspended out of school,17,
+us-wy-ed-crdc,district,5605695,Sheridan County School District #2,Hispanic or Latino,Suspension rate (%),5.5,
+us-wy-ed-crdc,district,5605695,Sheridan County School District #2,American Indian or Alaska Native,Students,33,
+us-wy-ed-crdc,district,5605695,Sheridan County School District #2,American Indian or Alaska Native,Students suspended out of school,,1 to 4 students: exact count left out to protect them
+us-wy-ed-crdc,district,5605695,Sheridan County School District #2,American Indian or Alaska Native,Suspension rate (%),,1 to 4 students: exact count left out to protect them
+us-wy-ed-crdc,district,5605695,Sheridan County School District #2,Asian,Students,17,
+us-wy-ed-crdc,district,5605695,Sheridan County School District #2,Asian,Students suspended out of school,0,
+us-wy-ed-crdc,district,5605695,Sheridan County School District #2,Asian,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
+us-wy-ed-crdc,district,5605695,Sheridan County School District #2,Native Hawaiian or Other Pacific Islander,Students,,1 to 4 students: exact count left out to protect them
+us-wy-ed-crdc,district,5605695,Sheridan County School District #2,Native Hawaiian or Other Pacific Islander,Students suspended out of school,0,
+us-wy-ed-crdc,district,5605695,Sheridan County School District #2,Native Hawaiian or Other Pacific Islander,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
+us-wy-ed-crdc,district,5605695,Sheridan County School District #2,Black or African American,Students,10,
+us-wy-ed-crdc,district,5605695,Sheridan County School District #2,Black or African American,Students suspended out of school,,1 to 4 students: exact count left out to protect them
+us-wy-ed-crdc,district,5605695,Sheridan County School District #2,Black or African American,Suspension rate (%),,1 to 4 students: exact count left out to protect them
+us-wy-ed-crdc,district,5605695,Sheridan County School District #2,White,Students,2989,
+us-wy-ed-crdc,district,5605695,Sheridan County School District #2,White,Students suspended out of school,99,
+us-wy-ed-crdc,district,5605695,Sheridan County School District #2,White,Suspension rate (%),3.3,
+us-wy-ed-crdc,district,5605695,Sheridan County School District #2,Two or more races,Students,117,
+us-wy-ed-crdc,district,5605695,Sheridan County School District #2,Two or more races,Students suspended out of school,,1 to 4 students: exact count left out to protect them
+us-wy-ed-crdc,district,5605695,Sheridan County School District #2,Two or more races,Suspension rate (%),,1 to 4 students: exact count left out to protect them
+us-wy-ed-crdc,district,5605680,Sheridan County School District #3,All students,Students,81,
+us-wy-ed-crdc,district,5605680,Sheridan County School District #3,All students,Students suspended out of school,,1 to 4 students: exact count left out to protect them
+us-wy-ed-crdc,district,5605680,Sheridan County School District #3,All students,Suspension rate (%),,1 to 4 students: exact count left out to protect them
+us-wy-ed-crdc,district,5605680,Sheridan County School District #3,Hispanic or Latino,Students,,1 to 4 students: exact count left out to protect them
+us-wy-ed-crdc,district,5605680,Sheridan County School District #3,Hispanic or Latino,Students suspended out of school,0,
+us-wy-ed-crdc,district,5605680,Sheridan County School District #3,Hispanic or Latino,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
+us-wy-ed-crdc,district,5605680,Sheridan County School District #3,White,Students,77,
+us-wy-ed-crdc,district,5605680,Sheridan County School District #3,White,Students suspended out of school,,1 to 4 students: exact count left out to protect them
+us-wy-ed-crdc,district,5605680,Sheridan County School District #3,White,Suspension rate (%),,1 to 4 students: exact count left out to protect them
+us-wy-ed-crdc,district,5604860,Sublette County School District #1,All students,Students,1063,
+us-wy-ed-crdc,district,5604860,Sublette County School District #1,All students,Students suspended out of school,22,
+us-wy-ed-crdc,district,5604860,Sublette County School District #1,All students,Suspension rate (%),2.1,
+us-wy-ed-crdc,district,5604860,Sublette County School District #1,Hispanic or Latino,Students,144,
+us-wy-ed-crdc,district,5604860,Sublette County School District #1,Hispanic or Latino,Students suspended out of school,6,
+us-wy-ed-crdc,district,5604860,Sublette County School District #1,Hispanic or Latino,Suspension rate (%),4.2,
+us-wy-ed-crdc,district,5604860,Sublette County School District #1,American Indian or Alaska Native,Students,8,
+us-wy-ed-crdc,district,5604860,Sublette County School District #1,American Indian or Alaska Native,Students suspended out of school,0,
+us-wy-ed-crdc,district,5604860,Sublette County School District #1,American Indian or Alaska Native,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
+us-wy-ed-crdc,district,5604860,Sublette County School District #1,Asian,Students,6,
+us-wy-ed-crdc,district,5604860,Sublette County School District #1,Asian,Students suspended out of school,0,
+us-wy-ed-crdc,district,5604860,Sublette County School District #1,Asian,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
+us-wy-ed-crdc,district,5604860,Sublette County School District #1,Black or African American,Students,,1 to 4 students: exact count left out to protect them
+us-wy-ed-crdc,district,5604860,Sublette County School District #1,Black or African American,Students suspended out of school,0,
+us-wy-ed-crdc,district,5604860,Sublette County School District #1,Black or African American,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
+us-wy-ed-crdc,district,5604860,Sublette County School District #1,White,Students,883,
+us-wy-ed-crdc,district,5604860,Sublette County School District #1,White,Students suspended out of school,16,
+us-wy-ed-crdc,district,5604860,Sublette County School District #1,White,Suspension rate (%),1.8,
+us-wy-ed-crdc,district,5604860,Sublette County School District #1,Two or more races,Students,21,
+us-wy-ed-crdc,district,5604860,Sublette County School District #1,Two or more races,Students suspended out of school,0,
+us-wy-ed-crdc,district,5604860,Sublette County School District #1,Two or more races,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
+us-wy-ed-crdc,district,5601260,Sublette County School District #9,All students,Students,441,
+us-wy-ed-crdc,district,5601260,Sublette County School District #9,All students,Students suspended out of school,13,
+us-wy-ed-crdc,district,5601260,Sublette County School District #9,All students,Suspension rate (%),2.9,
+us-wy-ed-crdc,district,5601260,Sublette County School District #9,Hispanic or Latino,Students,60,
+us-wy-ed-crdc,district,5601260,Sublette County School District #9,Hispanic or Latino,Students suspended out of school,,1 to 4 students: exact count left out to protect them
+us-wy-ed-crdc,district,5601260,Sublette County School District #9,Hispanic or Latino,Suspension rate (%),,1 to 4 students: exact count left out to protect them
+us-wy-ed-crdc,district,5601260,Sublette County School District #9,American Indian or Alaska Native,Students,,1 to 4 students: exact count left out to protect them
+us-wy-ed-crdc,district,5601260,Sublette County School District #9,American Indian or Alaska Native,Students suspended out of school,0,
+us-wy-ed-crdc,district,5601260,Sublette County School District #9,American Indian or Alaska Native,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
+us-wy-ed-crdc,district,5601260,Sublette County School District #9,Asian,Students,,1 to 4 students: exact count left out to protect them
+us-wy-ed-crdc,district,5601260,Sublette County School District #9,Asian,Students suspended out of school,0,
+us-wy-ed-crdc,district,5601260,Sublette County School District #9,Asian,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
+us-wy-ed-crdc,district,5601260,Sublette County School District #9,Native Hawaiian or Other Pacific Islander,Students,,1 to 4 students: exact count left out to protect them
+us-wy-ed-crdc,district,5601260,Sublette County School District #9,Native Hawaiian or Other Pacific Islander,Students suspended out of school,0,
+us-wy-ed-crdc,district,5601260,Sublette County School District #9,Native Hawaiian or Other Pacific Islander,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
+us-wy-ed-crdc,district,5601260,Sublette County School District #9,White,Students,366,
+us-wy-ed-crdc,district,5601260,Sublette County School District #9,White,Students suspended out of school,12,
+us-wy-ed-crdc,district,5601260,Sublette County School District #9,White,Suspension rate (%),3.3,
+us-wy-ed-crdc,district,5601260,Sublette County School District #9,Two or more races,Students,9,
+us-wy-ed-crdc,district,5601260,Sublette County School District #9,Two or more races,Students suspended out of school,0,
+us-wy-ed-crdc,district,5601260,Sublette County School District #9,Two or more races,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
+us-wy-ed-crdc,district,5605302,Sweetwater County School District #1,All students,Students,4774,
+us-wy-ed-crdc,district,5605302,Sweetwater County School District #1,All students,Students suspended out of school,157,
+us-wy-ed-crdc,district,5605302,Sweetwater County School District #1,All students,Suspension rate (%),3.3,
+us-wy-ed-crdc,district,5605302,Sweetwater County School District #1,Hispanic or Latino,Students,1281,
+us-wy-ed-crdc,district,5605302,Sweetwater County School District #1,Hispanic or Latino,Students suspended out of school,41,
+us-wy-ed-crdc,district,5605302,Sweetwater County School District #1,Hispanic or Latino,Suspension rate (%),3.2,
+us-wy-ed-crdc,district,5605302,Sweetwater County School District #1,American Indian or Alaska Native,Students,12,
+us-wy-ed-crdc,district,5605302,Sweetwater County School District #1,American Indian or Alaska Native,Students suspended out of school,,1 to 4 students: exact count left out to protect them
+us-wy-ed-crdc,district,5605302,Sweetwater County School District #1,American Indian or Alaska Native,Suspension rate (%),,1 to 4 students: exact count left out to protect them
+us-wy-ed-crdc,district,5605302,Sweetwater County School District #1,Asian,Students,28,
+us-wy-ed-crdc,district,5605302,Sweetwater County School District #1,Asian,Students suspended out of school,0,
+us-wy-ed-crdc,district,5605302,Sweetwater County School District #1,Asian,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
+us-wy-ed-crdc,district,5605302,Sweetwater County School District #1,Native Hawaiian or Other Pacific Islander,Students,6,
+us-wy-ed-crdc,district,5605302,Sweetwater County School District #1,Native Hawaiian or Other Pacific Islander,Students suspended out of school,0,
+us-wy-ed-crdc,district,5605302,Sweetwater County School District #1,Native Hawaiian or Other Pacific Islander,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
+us-wy-ed-crdc,district,5605302,Sweetwater County School District #1,Black or African American,Students,39,
+us-wy-ed-crdc,district,5605302,Sweetwater County School District #1,Black or African American,Students suspended out of school,0,
+us-wy-ed-crdc,district,5605302,Sweetwater County School District #1,Black or African American,Suspension rate (%),0.0,
+us-wy-ed-crdc,district,5605302,Sweetwater County School District #1,White,Students,3199,
+us-wy-ed-crdc,district,5605302,Sweetwater County School District #1,White,Students suspended out of school,107,
+us-wy-ed-crdc,district,5605302,Sweetwater County School District #1,White,Suspension rate (%),3.3,
+us-wy-ed-crdc,district,5605302,Sweetwater County School District #1,Two or more races,Students,209,
+us-wy-ed-crdc,district,5605302,Sweetwater County School District #1,Two or more races,Students suspended out of school,8,
+us-wy-ed-crdc,district,5605302,Sweetwater County School District #1,Two or more races,Suspension rate (%),3.8,
+us-wy-ed-crdc,district,5605762,Sweetwater County School District #2,All students,Students,2328,
+us-wy-ed-crdc,district,5605762,Sweetwater County School District #2,All students,Students suspended out of school,111,
+us-wy-ed-crdc,district,5605762,Sweetwater County School District #2,All students,Suspension rate (%),4.8,
+us-wy-ed-crdc,district,5605762,Sweetwater County School District #2,Hispanic or Latino,Students,346,
+us-wy-ed-crdc,district,5605762,Sweetwater County School District #2,Hispanic or Latino,Students suspended out of school,7,
+us-wy-ed-crdc,district,5605762,Sweetwater County School District #2,Hispanic or Latino,Suspension rate (%),2.0,
+us-wy-ed-crdc,district,5605762,Sweetwater County School District #2,American Indian or Alaska Native,Students,10,
+us-wy-ed-crdc,district,5605762,Sweetwater County School District #2,American Indian or Alaska Native,Students suspended out of school,,1 to 4 students: exact count left out to protect them
+us-wy-ed-crdc,district,5605762,Sweetwater County School District #2,American Indian or Alaska Native,Suspension rate (%),,1 to 4 students: exact count left out to protect them
+us-wy-ed-crdc,district,5605762,Sweetwater County School District #2,Asian,Students,5,
+us-wy-ed-crdc,district,5605762,Sweetwater County School District #2,Asian,Students suspended out of school,0,
+us-wy-ed-crdc,district,5605762,Sweetwater County School District #2,Asian,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
+us-wy-ed-crdc,district,5605762,Sweetwater County School District #2,Native Hawaiian or Other Pacific Islander,Students,5,
+us-wy-ed-crdc,district,5605762,Sweetwater County School District #2,Native Hawaiian or Other Pacific Islander,Students suspended out of school,0,
+us-wy-ed-crdc,district,5605762,Sweetwater County School District #2,Native Hawaiian or Other Pacific Islander,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
+us-wy-ed-crdc,district,5605762,Sweetwater County School District #2,Black or African American,Students,7,
+us-wy-ed-crdc,district,5605762,Sweetwater County School District #2,Black or African American,Students suspended out of school,0,
+us-wy-ed-crdc,district,5605762,Sweetwater County School District #2,Black or African American,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
+us-wy-ed-crdc,district,5605762,Sweetwater County School District #2,White,Students,1877,
+us-wy-ed-crdc,district,5605762,Sweetwater County School District #2,White,Students suspended out of school,100,
+us-wy-ed-crdc,district,5605762,Sweetwater County School District #2,White,Suspension rate (%),5.3,
+us-wy-ed-crdc,district,5605762,Sweetwater County School District #2,Two or more races,Students,78,
+us-wy-ed-crdc,district,5605762,Sweetwater County School District #2,Two or more races,Students suspended out of school,,1 to 4 students: exact count left out to protect them
+us-wy-ed-crdc,district,5605762,Sweetwater County School District #2,Two or more races,Suspension rate (%),,1 to 4 students: exact count left out to protect them
+us-wy-ed-crdc,district,5605830,Teton County School District #1,All students,Students,2820,
+us-wy-ed-crdc,district,5605830,Teton County School District #1,All students,Students suspended out of school,50,
+us-wy-ed-crdc,district,5605830,Teton County School District #1,All students,Suspension rate (%),1.8,
+us-wy-ed-crdc,district,5605830,Teton County School District #1,Hispanic or Latino,Students,928,
+us-wy-ed-crdc,district,5605830,Teton County School District #1,Hispanic or Latino,Students suspended out of school,29,
+us-wy-ed-crdc,district,5605830,Teton County School District #1,Hispanic or Latino,Suspension rate (%),3.1,
+us-wy-ed-crdc,district,5605830,Teton County School District #1,American Indian or Alaska Native,Students,8,
+us-wy-ed-crdc,district,5605830,Teton County School District #1,American Indian or Alaska Native,Students suspended out of school,0,
+us-wy-ed-crdc,district,5605830,Teton County School District #1,American Indian or Alaska Native,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
+us-wy-ed-crdc,district,5605830,Teton County School District #1,Asian,Students,24,
+us-wy-ed-crdc,district,5605830,Teton County School District #1,Asian,Students suspended out of school,,1 to 4 students: exact count left out to protect them
+us-wy-ed-crdc,district,5605830,Teton County School District #1,Asian,Suspension rate (%),,1 to 4 students: exact count left out to protect them
+us-wy-ed-crdc,district,5605830,Teton County School District #1,Native Hawaiian or Other Pacific Islander,Students,,1 to 4 students: exact count left out to protect them
+us-wy-ed-crdc,district,5605830,Teton County School District #1,Native Hawaiian or Other Pacific Islander,Students suspended out of school,0,
+us-wy-ed-crdc,district,5605830,Teton County School District #1,Native Hawaiian or Other Pacific Islander,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
+us-wy-ed-crdc,district,5605830,Teton County School District #1,Black or African American,Students,,1 to 4 students: exact count left out to protect them
+us-wy-ed-crdc,district,5605830,Teton County School District #1,Black or African American,Students suspended out of school,0,
+us-wy-ed-crdc,district,5605830,Teton County School District #1,Black or African American,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
+us-wy-ed-crdc,district,5605830,Teton County School District #1,White,Students,1762,
+us-wy-ed-crdc,district,5605830,Teton County School District #1,White,Students suspended out of school,20,
+us-wy-ed-crdc,district,5605830,Teton County School District #1,White,Suspension rate (%),1.1,
+us-wy-ed-crdc,district,5605830,Teton County School District #1,Two or more races,Students,94,
+us-wy-ed-crdc,district,5605830,Teton County School District #1,Two or more races,Students suspended out of school,0,
+us-wy-ed-crdc,district,5605830,Teton County School District #1,Two or more races,Suspension rate (%),0.0,
+us-wy-ed-crdc,district,5602760,Uinta County School District #1,All students,Students,2546,
+us-wy-ed-crdc,district,5602760,Uinta County School District #1,All students,Students suspended out of school,55,
+us-wy-ed-crdc,district,5602760,Uinta County School District #1,All students,Suspension rate (%),2.2,
+us-wy-ed-crdc,district,5602760,Uinta County School District #1,Hispanic or Latino,Students,382,
+us-wy-ed-crdc,district,5602760,Uinta County School District #1,Hispanic or Latino,Students suspended out of school,10,
+us-wy-ed-crdc,district,5602760,Uinta County School District #1,Hispanic or Latino,Suspension rate (%),2.6,
+us-wy-ed-crdc,district,5602760,Uinta County School District #1,American Indian or Alaska Native,Students,7,
+us-wy-ed-crdc,district,5602760,Uinta County School District #1,American Indian or Alaska Native,Students suspended out of school,0,
+us-wy-ed-crdc,district,5602760,Uinta County School District #1,American Indian or Alaska Native,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
+us-wy-ed-crdc,district,5602760,Uinta County School District #1,Asian,Students,11,
+us-wy-ed-crdc,district,5602760,Uinta County School District #1,Asian,Students suspended out of school,0,
+us-wy-ed-crdc,district,5602760,Uinta County School District #1,Asian,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
+us-wy-ed-crdc,district,5602760,Uinta County School District #1,Native Hawaiian or Other Pacific Islander,Students,,1 to 4 students: exact count left out to protect them
+us-wy-ed-crdc,district,5602760,Uinta County School District #1,Native Hawaiian or Other Pacific Islander,Students suspended out of school,0,
+us-wy-ed-crdc,district,5602760,Uinta County School District #1,Native Hawaiian or Other Pacific Islander,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
+us-wy-ed-crdc,district,5602760,Uinta County School District #1,Black or African American,Students,11,
+us-wy-ed-crdc,district,5602760,Uinta County School District #1,Black or African American,Students suspended out of school,0,
+us-wy-ed-crdc,district,5602760,Uinta County School District #1,Black or African American,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
+us-wy-ed-crdc,district,5602760,Uinta County School District #1,White,Students,2057,
+us-wy-ed-crdc,district,5602760,Uinta County School District #1,White,Students suspended out of school,45,
+us-wy-ed-crdc,district,5602760,Uinta County School District #1,White,Suspension rate (%),2.2,
+us-wy-ed-crdc,district,5602760,Uinta County School District #1,Two or more races,Students,75,
+us-wy-ed-crdc,district,5602760,Uinta County School District #1,Two or more races,Students suspended out of school,0,
+us-wy-ed-crdc,district,5602760,Uinta County School District #1,Two or more races,Suspension rate (%),0.0,
+us-wy-ed-crdc,district,5604500,Uinta County School District #4,All students,Students,716,
+us-wy-ed-crdc,district,5604500,Uinta County School District #4,All students,Students suspended out of school,12,
+us-wy-ed-crdc,district,5604500,Uinta County School District #4,All students,Suspension rate (%),1.7,
+us-wy-ed-crdc,district,5604500,Uinta County School District #4,Hispanic or Latino,Students,34,
+us-wy-ed-crdc,district,5604500,Uinta County School District #4,Hispanic or Latino,Students suspended out of school,0,
+us-wy-ed-crdc,district,5604500,Uinta County School District #4,Hispanic or Latino,Suspension rate (%),0.0,
+us-wy-ed-crdc,district,5604500,Uinta County School District #4,Native Hawaiian or Other Pacific Islander,Students,5,
+us-wy-ed-crdc,district,5604500,Uinta County School District #4,Native Hawaiian or Other Pacific Islander,Students suspended out of school,0,
+us-wy-ed-crdc,district,5604500,Uinta County School District #4,Native Hawaiian or Other Pacific Islander,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
+us-wy-ed-crdc,district,5604500,Uinta County School District #4,Black or African American,Students,,1 to 4 students: exact count left out to protect them
+us-wy-ed-crdc,district,5604500,Uinta County School District #4,Black or African American,Students suspended out of school,0,
+us-wy-ed-crdc,district,5604500,Uinta County School District #4,Black or African American,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
+us-wy-ed-crdc,district,5604500,Uinta County School District #4,White,Students,659,
+us-wy-ed-crdc,district,5604500,Uinta County School District #4,White,Students suspended out of school,12,
+us-wy-ed-crdc,district,5604500,Uinta County School District #4,White,Suspension rate (%),1.8,
+us-wy-ed-crdc,district,5604500,Uinta County School District #4,Two or more races,Students,15,
+us-wy-ed-crdc,district,5604500,Uinta County School District #4,Two or more races,Students suspended out of school,0,
+us-wy-ed-crdc,district,5604500,Uinta County School District #4,Two or more races,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
+us-wy-ed-crdc,district,5604260,Uinta County School District #6,All students,Students,724,
+us-wy-ed-crdc,district,5604260,Uinta County School District #6,All students,Students suspended out of school,,1 to 4 students: exact count left out to protect them
+us-wy-ed-crdc,district,5604260,Uinta County School District #6,All students,Suspension rate (%),,1 to 4 students: exact count left out to protect them
+us-wy-ed-crdc,district,5604260,Uinta County School District #6,Hispanic or Latino,Students,34,
+us-wy-ed-crdc,district,5604260,Uinta County School District #6,Hispanic or Latino,Students suspended out of school,0,
+us-wy-ed-crdc,district,5604260,Uinta County School District #6,Hispanic or Latino,Suspension rate (%),0.0,
+us-wy-ed-crdc,district,5604260,Uinta County School District #6,American Indian or Alaska Native,Students,5,
+us-wy-ed-crdc,district,5604260,Uinta County School District #6,American Indian or Alaska Native,Students suspended out of school,0,
+us-wy-ed-crdc,district,5604260,Uinta County School District #6,American Indian or Alaska Native,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
+us-wy-ed-crdc,district,5604260,Uinta County School District #6,Asian,Students,,1 to 4 students: exact count left out to protect them
+us-wy-ed-crdc,district,5604260,Uinta County School District #6,Asian,Students suspended out of school,0,
+us-wy-ed-crdc,district,5604260,Uinta County School District #6,Asian,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
+us-wy-ed-crdc,district,5604260,Uinta County School District #6,Native Hawaiian or Other Pacific Islander,Students,,1 to 4 students: exact count left out to protect them
+us-wy-ed-crdc,district,5604260,Uinta County School District #6,Native Hawaiian or Other Pacific Islander,Students suspended out of school,0,
+us-wy-ed-crdc,district,5604260,Uinta County School District #6,Native Hawaiian or Other Pacific Islander,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
+us-wy-ed-crdc,district,5604260,Uinta County School District #6,Black or African American,Students,6,
+us-wy-ed-crdc,district,5604260,Uinta County School District #6,Black or African American,Students suspended out of school,0,
+us-wy-ed-crdc,district,5604260,Uinta County School District #6,Black or African American,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
+us-wy-ed-crdc,district,5604260,Uinta County School District #6,White,Students,671,
+us-wy-ed-crdc,district,5604260,Uinta County School District #6,White,Students suspended out of school,,1 to 4 students: exact count left out to protect them
+us-wy-ed-crdc,district,5604260,Uinta County School District #6,White,Suspension rate (%),,1 to 4 students: exact count left out to protect them
+us-wy-ed-crdc,district,5680258,WYOMING CLASSICAL ACADEMY,All students,Students,218,
+us-wy-ed-crdc,district,5680258,WYOMING CLASSICAL ACADEMY,All students,Students suspended out of school,28,
+us-wy-ed-crdc,district,5680258,WYOMING CLASSICAL ACADEMY,All students,Suspension rate (%),12.8,
+us-wy-ed-crdc,district,5680258,WYOMING CLASSICAL ACADEMY,Hispanic or Latino,Students,27,
+us-wy-ed-crdc,district,5680258,WYOMING CLASSICAL ACADEMY,Hispanic or Latino,Students suspended out of school,,1 to 4 students: exact count left out to protect them
+us-wy-ed-crdc,district,5680258,WYOMING CLASSICAL ACADEMY,Hispanic or Latino,Suspension rate (%),,1 to 4 students: exact count left out to protect them
+us-wy-ed-crdc,district,5680258,WYOMING CLASSICAL ACADEMY,American Indian or Alaska Native,Students,,1 to 4 students: exact count left out to protect them
+us-wy-ed-crdc,district,5680258,WYOMING CLASSICAL ACADEMY,American Indian or Alaska Native,Students suspended out of school,0,
+us-wy-ed-crdc,district,5680258,WYOMING CLASSICAL ACADEMY,American Indian or Alaska Native,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
+us-wy-ed-crdc,district,5680258,WYOMING CLASSICAL ACADEMY,Native Hawaiian or Other Pacific Islander,Students,,1 to 4 students: exact count left out to protect them
+us-wy-ed-crdc,district,5680258,WYOMING CLASSICAL ACADEMY,Native Hawaiian or Other Pacific Islander,Students suspended out of school,,1 to 4 students: exact count left out to protect them
+us-wy-ed-crdc,district,5680258,WYOMING CLASSICAL ACADEMY,Native Hawaiian or Other Pacific Islander,Suspension rate (%),,1 to 4 students: exact count left out to protect them
+us-wy-ed-crdc,district,5680258,WYOMING CLASSICAL ACADEMY,Black or African American,Students,,1 to 4 students: exact count left out to protect them
+us-wy-ed-crdc,district,5680258,WYOMING CLASSICAL ACADEMY,Black or African American,Students suspended out of school,0,
+us-wy-ed-crdc,district,5680258,WYOMING CLASSICAL ACADEMY,Black or African American,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
+us-wy-ed-crdc,district,5680258,WYOMING CLASSICAL ACADEMY,White,Students,172,
+us-wy-ed-crdc,district,5680258,WYOMING CLASSICAL ACADEMY,White,Students suspended out of school,25,
+us-wy-ed-crdc,district,5680258,WYOMING CLASSICAL ACADEMY,White,Suspension rate (%),14.5,
+us-wy-ed-crdc,district,5680258,WYOMING CLASSICAL ACADEMY,Two or more races,Students,14,
+us-wy-ed-crdc,district,5680258,WYOMING CLASSICAL ACADEMY,Two or more races,Students suspended out of school,,1 to 4 students: exact count left out to protect them
+us-wy-ed-crdc,district,5680258,WYOMING CLASSICAL ACADEMY,Two or more races,Suspension rate (%),,1 to 4 students: exact count left out to protect them
+us-wy-ed-crdc,district,5606240,Washakie County School District #1,All students,Students,1092,
+us-wy-ed-crdc,district,5606240,Washakie County School District #1,All students,Students suspended out of school,29,
+us-wy-ed-crdc,district,5606240,Washakie County School District #1,All students,Suspension rate (%),2.7,
+us-wy-ed-crdc,district,5606240,Washakie County School District #1,Hispanic or Latino,Students,272,
+us-wy-ed-crdc,district,5606240,Washakie County School District #1,Hispanic or Latino,Students suspended out of school,7,
+us-wy-ed-crdc,district,5606240,Washakie County School District #1,Hispanic or Latino,Suspension rate (%),2.6,
+us-wy-ed-crdc,district,5606240,Washakie County School District #1,American Indian or Alaska Native,Students,9,
+us-wy-ed-crdc,district,5606240,Washakie County School District #1,American Indian or Alaska Native,Students suspended out of school,,1 to 4 students: exact count left out to protect them
+us-wy-ed-crdc,district,5606240,Washakie County School District #1,American Indian or Alaska Native,Suspension rate (%),,1 to 4 students: exact count left out to protect them
+us-wy-ed-crdc,district,5606240,Washakie County School District #1,Asian,Students,,1 to 4 students: exact count left out to protect them
+us-wy-ed-crdc,district,5606240,Washakie County School District #1,Asian,Students suspended out of school,0,
+us-wy-ed-crdc,district,5606240,Washakie County School District #1,Asian,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
+us-wy-ed-crdc,district,5606240,Washakie County School District #1,Black or African American,Students,,1 to 4 students: exact count left out to protect them
+us-wy-ed-crdc,district,5606240,Washakie County School District #1,Black or African American,Students suspended out of school,,1 to 4 students: exact count left out to protect them
+us-wy-ed-crdc,district,5606240,Washakie County School District #1,Black or African American,Suspension rate (%),,1 to 4 students: exact count left out to protect them
+us-wy-ed-crdc,district,5606240,Washakie County School District #1,White,Students,777,
+us-wy-ed-crdc,district,5606240,Washakie County School District #1,White,Students suspended out of school,19,
+us-wy-ed-crdc,district,5606240,Washakie County School District #1,White,Suspension rate (%),2.4,
+us-wy-ed-crdc,district,5606240,Washakie County School District #1,Two or more races,Students,29,
+us-wy-ed-crdc,district,5606240,Washakie County School District #1,Two or more races,Students suspended out of school,,1 to 4 students: exact count left out to protect them
+us-wy-ed-crdc,district,5606240,Washakie County School District #1,Two or more races,Suspension rate (%),,1 to 4 students: exact count left out to protect them
+us-wy-ed-crdc,district,5605820,Washakie County School District #2,All students,Students,103,
+us-wy-ed-crdc,district,5605820,Washakie County School District #2,All students,Students suspended out of school,0,
+us-wy-ed-crdc,district,5605820,Washakie County School District #2,All students,Suspension rate (%),0.0,
+us-wy-ed-crdc,district,5605820,Washakie County School District #2,American Indian or Alaska Native,Students,,1 to 4 students: exact count left out to protect them
+us-wy-ed-crdc,district,5605820,Washakie County School District #2,American Indian or Alaska Native,Students suspended out of school,0,
+us-wy-ed-crdc,district,5605820,Washakie County School District #2,American Indian or Alaska Native,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
+us-wy-ed-crdc,district,5605820,Washakie County School District #2,Asian,Students,,1 to 4 students: exact count left out to protect them
+us-wy-ed-crdc,district,5605820,Washakie County School District #2,Asian,Students suspended out of school,0,
+us-wy-ed-crdc,district,5605820,Washakie County School District #2,Asian,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
+us-wy-ed-crdc,district,5605820,Washakie County School District #2,White,Students,100,
+us-wy-ed-crdc,district,5605820,Washakie County School District #2,White,Students suspended out of school,0,
+us-wy-ed-crdc,district,5605820,Washakie County School District #2,White,Suspension rate (%),0.0,
+us-wy-ed-crdc,district,5604830,Weston County School District #1,All students,Students,802,
+us-wy-ed-crdc,district,5604830,Weston County School District #1,All students,Students suspended out of school,17,
+us-wy-ed-crdc,district,5604830,Weston County School District #1,All students,Suspension rate (%),2.1,
+us-wy-ed-crdc,district,5604830,Weston County School District #1,Hispanic or Latino,Students,20,
+us-wy-ed-crdc,district,5604830,Weston County School District #1,Hispanic or Latino,Students suspended out of school,,1 to 4 students: exact count left out to protect them
+us-wy-ed-crdc,district,5604830,Weston County School District #1,Hispanic or Latino,Suspension rate (%),,1 to 4 students: exact count left out to protect them
+us-wy-ed-crdc,district,5604830,Weston County School District #1,American Indian or Alaska Native,Students,20,
+us-wy-ed-crdc,district,5604830,Weston County School District #1,American Indian or Alaska Native,Students suspended out of school,0,
+us-wy-ed-crdc,district,5604830,Weston County School District #1,American Indian or Alaska Native,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
+us-wy-ed-crdc,district,5604830,Weston County School District #1,Asian,Students,5,
+us-wy-ed-crdc,district,5604830,Weston County School District #1,Asian,Students suspended out of school,0,
+us-wy-ed-crdc,district,5604830,Weston County School District #1,Asian,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
+us-wy-ed-crdc,district,5604830,Weston County School District #1,Black or African American,Students,6,
+us-wy-ed-crdc,district,5604830,Weston County School District #1,Black or African American,Students suspended out of school,,1 to 4 students: exact count left out to protect them
+us-wy-ed-crdc,district,5604830,Weston County School District #1,Black or African American,Suspension rate (%),,1 to 4 students: exact count left out to protect them
+us-wy-ed-crdc,district,5604830,Weston County School District #1,White,Students,747,
+us-wy-ed-crdc,district,5604830,Weston County School District #1,White,Students suspended out of school,15,
+us-wy-ed-crdc,district,5604830,Weston County School District #1,White,Suspension rate (%),2.0,
+us-wy-ed-crdc,district,5604830,Weston County School District #1,Two or more races,Students,,1 to 4 students: exact count left out to protect them
+us-wy-ed-crdc,district,5604830,Weston County School District #1,Two or more races,Students suspended out of school,0,
+us-wy-ed-crdc,district,5604830,Weston County School District #1,Two or more races,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
+us-wy-ed-crdc,district,5606090,Weston County School District #7,All students,Students,1024,
+us-wy-ed-crdc,district,5606090,Weston County School District #7,All students,Students suspended out of school,,1 to 4 students: exact count left out to protect them
+us-wy-ed-crdc,district,5606090,Weston County School District #7,All students,Suspension rate (%),,1 to 4 students: exact count left out to protect them
+us-wy-ed-crdc,district,5606090,Weston County School District #7,Hispanic or Latino,Students,23,
+us-wy-ed-crdc,district,5606090,Weston County School District #7,Hispanic or Latino,Students suspended out of school,0,
+us-wy-ed-crdc,district,5606090,Weston County School District #7,Hispanic or Latino,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
+us-wy-ed-crdc,district,5606090,Weston County School District #7,American Indian or Alaska Native,Students,10,
+us-wy-ed-crdc,district,5606090,Weston County School District #7,American Indian or Alaska Native,Students suspended out of school,0,
+us-wy-ed-crdc,district,5606090,Weston County School District #7,American Indian or Alaska Native,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
+us-wy-ed-crdc,district,5606090,Weston County School District #7,Asian,Students,,1 to 4 students: exact count left out to protect them
+us-wy-ed-crdc,district,5606090,Weston County School District #7,Asian,Students suspended out of school,0,
+us-wy-ed-crdc,district,5606090,Weston County School District #7,Asian,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
+us-wy-ed-crdc,district,5606090,Weston County School District #7,Native Hawaiian or Other Pacific Islander,Students,,1 to 4 students: exact count left out to protect them
+us-wy-ed-crdc,district,5606090,Weston County School District #7,Native Hawaiian or Other Pacific Islander,Students suspended out of school,0,
+us-wy-ed-crdc,district,5606090,Weston County School District #7,Native Hawaiian or Other Pacific Islander,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
+us-wy-ed-crdc,district,5606090,Weston County School District #7,Black or African American,Students,,1 to 4 students: exact count left out to protect them
+us-wy-ed-crdc,district,5606090,Weston County School District #7,Black or African American,Students suspended out of school,0,
+us-wy-ed-crdc,district,5606090,Weston County School District #7,Black or African American,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
+us-wy-ed-crdc,district,5606090,Weston County School District #7,White,Students,955,
+us-wy-ed-crdc,district,5606090,Weston County School District #7,White,Students suspended out of school,,1 to 4 students: exact count left out to protect them
+us-wy-ed-crdc,district,5606090,Weston County School District #7,White,Suspension rate (%),,1 to 4 students: exact count left out to protect them
+us-wy-ed-crdc,district,5606090,Weston County School District #7,Two or more races,Students,28,
+us-wy-ed-crdc,district,5606090,Weston County School District #7,Two or more races,Students suspended out of school,0,
+us-wy-ed-crdc,district,5606090,Weston County School District #7,Two or more races,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
+us-wy-ed-crdc,district,5680251,Wyoming Department of Family Services,All students,Students,61,
+us-wy-ed-crdc,district,5680251,Wyoming Department of Family Services,All students,Students suspended out of school,0,
+us-wy-ed-crdc,district,5680251,Wyoming Department of Family Services,All students,Suspension rate (%),0.0,
+us-wy-ed-crdc,district,5680251,Wyoming Department of Family Services,Hispanic or Latino,Students,8,
+us-wy-ed-crdc,district,5680251,Wyoming Department of Family Services,Hispanic or Latino,Students suspended out of school,0,
+us-wy-ed-crdc,district,5680251,Wyoming Department of Family Services,Hispanic or Latino,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
+us-wy-ed-crdc,district,5680251,Wyoming Department of Family Services,American Indian or Alaska Native,Students,5,
+us-wy-ed-crdc,district,5680251,Wyoming Department of Family Services,American Indian or Alaska Native,Students suspended out of school,0,
+us-wy-ed-crdc,district,5680251,Wyoming Department of Family Services,American Indian or Alaska Native,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
+us-wy-ed-crdc,district,5680251,Wyoming Department of Family Services,Native Hawaiian or Other Pacific Islander,Students,,1 to 4 students: exact count left out to protect them
+us-wy-ed-crdc,district,5680251,Wyoming Department of Family Services,Native Hawaiian or Other Pacific Islander,Students suspended out of school,0,
+us-wy-ed-crdc,district,5680251,Wyoming Department of Family Services,Native Hawaiian or Other Pacific Islander,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
+us-wy-ed-crdc,district,5680251,Wyoming Department of Family Services,Black or African American,Students,,1 to 4 students: exact count left out to protect them
+us-wy-ed-crdc,district,5680251,Wyoming Department of Family Services,Black or African American,Students suspended out of school,0,
+us-wy-ed-crdc,district,5680251,Wyoming Department of Family Services,Black or African American,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
+us-wy-ed-crdc,district,5680251,Wyoming Department of Family Services,White,Students,44,
+us-wy-ed-crdc,district,5680251,Wyoming Department of Family Services,White,Students suspended out of school,0,
+us-wy-ed-crdc,district,5680251,Wyoming Department of Family Services,White,Suspension rate (%),0.0,
+us-wy-ed-crdc,district,5680252,Youth Emergency Services Inc. - Administration Office,All students,Students,80,
+us-wy-ed-crdc,district,5680252,Youth Emergency Services Inc. - Administration Office,All students,Students suspended out of school,0,
+us-wy-ed-crdc,district,5680252,Youth Emergency Services Inc. - Administration Office,All students,Suspension rate (%),0.0,
+us-wy-ed-crdc,district,5680252,Youth Emergency Services Inc. - Administration Office,Hispanic or Latino,Students,12,
+us-wy-ed-crdc,district,5680252,Youth Emergency Services Inc. - Administration Office,Hispanic or Latino,Students suspended out of school,0,
+us-wy-ed-crdc,district,5680252,Youth Emergency Services Inc. - Administration Office,Hispanic or Latino,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
+us-wy-ed-crdc,district,5680252,Youth Emergency Services Inc. - Administration Office,Native Hawaiian or Other Pacific Islander,Students,,1 to 4 students: exact count left out to protect them
+us-wy-ed-crdc,district,5680252,Youth Emergency Services Inc. - Administration Office,Native Hawaiian or Other Pacific Islander,Students suspended out of school,0,
+us-wy-ed-crdc,district,5680252,Youth Emergency Services Inc. - Administration Office,Native Hawaiian or Other Pacific Islander,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
+us-wy-ed-crdc,district,5680252,Youth Emergency Services Inc. - Administration Office,Black or African American,Students,,1 to 4 students: exact count left out to protect them
+us-wy-ed-crdc,district,5680252,Youth Emergency Services Inc. - Administration Office,Black or African American,Students suspended out of school,0,
+us-wy-ed-crdc,district,5680252,Youth Emergency Services Inc. - Administration Office,Black or African American,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
+us-wy-ed-crdc,district,5680252,Youth Emergency Services Inc. - Administration Office,White,Students,64,
+us-wy-ed-crdc,district,5680252,Youth Emergency Services Inc. - Administration Office,White,Students suspended out of school,0,
+us-wy-ed-crdc,district,5680252,Youth Emergency Services Inc. - Administration Office,White,Suspension rate (%),0.0,

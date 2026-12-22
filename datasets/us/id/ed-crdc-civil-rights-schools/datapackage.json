@@ -1,7 +1,7 @@
 {
   "name": "us-id-ed-crdc",
-  "title": "Idaho schools: discipline, advanced courses and staffing by race and ethnicity (Civil Rights Data Collection, 2023-24)",
-  "description": "For every Idaho public school: suspensions, expulsions, arrests, chronic absence, advanced courses, gifted programs and English learner services, each broken down by race, ethnicity, sex, disability and English learner status. Collected by the U.S. Department of Education's Office for Civil Rights.",
+  "title": "Idaho students suspended from school by race and ethnicity, by district (Civil Rights Data Collection, 2023-24)",
+  "description": "How many students of each race and ethnicity were suspended out of school in Idaho and each of its school districts, and the share that is of all their students. Collected by the U.S. Department of Education's Office for Civil Rights. The owner's files also cover expulsions, arrests, advanced courses and more, down to each school.",
   "homepage": "https://corpusinitiative.com/datasets/us/id/ed-crdc-civil-rights-schools/",
   "licenses": [
     {
@@ -16,7 +16,7 @@
       "path": "https://civilrightsdata.ed.gov/"
     }
   ],
-  "citation": "U.S. Department of Education, Office for Civil Rights. Civil Rights Data Collection, 2023-24, Idaho. Retrieved [date of retrieval] from https://civilrightsdata.ed.gov/data. Accessed via the Corpus Initiative, ID us-id-ed-crdc.",
+  "citation": "U.S. Department of Education, Office for Civil Rights. Civil Rights Data Collection, 2023-24, Idaho. Retrieved 2026-12-22 from https://civilrightsdata.ed.gov/data. Accessed via the Corpus Initiative, ID us-id-ed-crdc.",
   "keywords": [
     "Idaho",
     "schools",
@@ -26,5 +26,12 @@
     "race",
     "ethnicity"
   ],
-  "resources": []
+  "resources": [
+    {
+      "name": "suspensions",
+      "path": "data/suspensions.csv",
+      "mediatype": "text/csv",
+      "description": "One row per place, group and measure: students, students suspended out of school, and the suspension rate."
+    }
+  ]
 }

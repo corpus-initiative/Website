@@ -1,0 +1,11 @@
+{
+  "retrieved": "2026-12-22",
+  "source_request": "https://www.nass.usda.gov/sites/default/files/publications/agcensus/2022/Online_Resources/Race,_Ethnicity_and_Gender_Profiles/Wyoming/",
+  "files": [
+    {
+      "path": "data/farmers.csv",
+      "sha256": "abe71c00fdabc46c5ebea0267dd40ee77904cbb646fbce9b470f69f673409fa2",
+      "bytes": 38305
+    }
+  ]
+}

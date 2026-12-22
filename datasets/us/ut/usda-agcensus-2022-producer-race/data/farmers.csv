@@ -1,0 +1,341 @@
+corpus_source_id,level,geoid,place,group,measure,value,note
+us-ut-usda-agcensus-2022-race,state,49,Utah,All farms,Farms,17386,
+us-ut-usda-agcensus-2022-race,state,49,Utah,All farms,Land in farms (acres),10494923,
+us-ut-usda-agcensus-2022-race,state,49,Utah,All farms,Farm products sold (dollars),2341598000,
+us-ut-usda-agcensus-2022-race,state,49,Utah,All farms,Net cash farm income (dollars),535651000,
+us-ut-usda-agcensus-2022-race,state,49,Utah,American Indian or Alaska Native,Farms,752,
+us-ut-usda-agcensus-2022-race,state,49,Utah,American Indian or Alaska Native,Land in farms (acres),3970742,
+us-ut-usda-agcensus-2022-race,state,49,Utah,American Indian or Alaska Native,Farm products sold (dollars),15910000,
+us-ut-usda-agcensus-2022-race,state,49,Utah,American Indian or Alaska Native,Net cash farm income (dollars),-159000,
+us-ut-usda-agcensus-2022-race,state,49,Utah,American Indian or Alaska Native,Producers,1177,
+us-ut-usda-agcensus-2022-race,state,49,Utah,Asian,Farms,105,
+us-ut-usda-agcensus-2022-race,state,49,Utah,Asian,Land in farms (acres),8884,
+us-ut-usda-agcensus-2022-race,state,49,Utah,Asian,Farm products sold (dollars),6704000,
+us-ut-usda-agcensus-2022-race,state,49,Utah,Asian,Net cash farm income (dollars),-788000,
+us-ut-usda-agcensus-2022-race,state,49,Utah,Asian,Producers,114,
+us-ut-usda-agcensus-2022-race,state,49,Utah,Black or African American,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-ut-usda-agcensus-2022-race,state,49,Utah,Native Hawaiian or Other Pacific Islander,Farms,61,
+us-ut-usda-agcensus-2022-race,state,49,Utah,Native Hawaiian or Other Pacific Islander,Land in farms (acres),6606,
+us-ut-usda-agcensus-2022-race,state,49,Utah,Native Hawaiian or Other Pacific Islander,Farm products sold (dollars),1851000,
+us-ut-usda-agcensus-2022-race,state,49,Utah,Native Hawaiian or Other Pacific Islander,Net cash farm income (dollars),-84000,
+us-ut-usda-agcensus-2022-race,state,49,Utah,Native Hawaiian or Other Pacific Islander,Producers,69,
+us-ut-usda-agcensus-2022-race,state,49,Utah,White,Farms,16780,
+us-ut-usda-agcensus-2022-race,state,49,Utah,White,Land in farms (acres),6579168,
+us-ut-usda-agcensus-2022-race,state,49,Utah,White,Farm products sold (dollars),2336657000,
+us-ut-usda-agcensus-2022-race,state,49,Utah,White,Net cash farm income (dollars),538280000,
+us-ut-usda-agcensus-2022-race,state,49,Utah,White,Producers,32041,
+us-ut-usda-agcensus-2022-race,state,49,Utah,"Hispanic, Latino, or Spanish",Farms,453,
+us-ut-usda-agcensus-2022-race,state,49,Utah,"Hispanic, Latino, or Spanish",Land in farms (acres),223520,
+us-ut-usda-agcensus-2022-race,state,49,Utah,"Hispanic, Latino, or Spanish",Farm products sold (dollars),83346000,
+us-ut-usda-agcensus-2022-race,state,49,Utah,"Hispanic, Latino, or Spanish",Net cash farm income (dollars),11100000,
+us-ut-usda-agcensus-2022-race,state,49,Utah,"Hispanic, Latino, or Spanish",Producers,527,
+us-ut-usda-agcensus-2022-race,county,49001,Beaver County,All farms,Farms,267,
+us-ut-usda-agcensus-2022-race,county,49001,Beaver County,All farms,Land in farms (acres),119496,
+us-ut-usda-agcensus-2022-race,county,49001,Beaver County,All farms,Farm products sold (dollars),271748000,
+us-ut-usda-agcensus-2022-race,county,49001,Beaver County,All farms,Net cash farm income (dollars),29725000,
+us-ut-usda-agcensus-2022-race,county,49001,Beaver County,American Indian or Alaska Native,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-ut-usda-agcensus-2022-race,county,49001,Beaver County,Asian,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-ut-usda-agcensus-2022-race,county,49001,Beaver County,Black or African American,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-ut-usda-agcensus-2022-race,county,49001,Beaver County,Native Hawaiian or Other Pacific Islander,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-ut-usda-agcensus-2022-race,county,49001,Beaver County,White,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-ut-usda-agcensus-2022-race,county,49001,Beaver County,"Hispanic, Latino, or Spanish",Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-ut-usda-agcensus-2022-race,county,49003,Box Elder County,All farms,Farms,1248,
+us-ut-usda-agcensus-2022-race,county,49003,Box Elder County,All farms,Land in farms (acres),1176650,
+us-ut-usda-agcensus-2022-race,county,49003,Box Elder County,All farms,Farm products sold (dollars),195082000,
+us-ut-usda-agcensus-2022-race,county,49003,Box Elder County,All farms,Net cash farm income (dollars),44769000,
+us-ut-usda-agcensus-2022-race,county,49003,Box Elder County,American Indian or Alaska Native,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-ut-usda-agcensus-2022-race,county,49003,Box Elder County,Asian,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-ut-usda-agcensus-2022-race,county,49003,Box Elder County,Black or African American,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-ut-usda-agcensus-2022-race,county,49003,Box Elder County,Native Hawaiian or Other Pacific Islander,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-ut-usda-agcensus-2022-race,county,49003,Box Elder County,White,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-ut-usda-agcensus-2022-race,county,49003,Box Elder County,"Hispanic, Latino, or Spanish",Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-ut-usda-agcensus-2022-race,county,49005,Cache County,All farms,Farms,1378,
+us-ut-usda-agcensus-2022-race,county,49005,Cache County,All farms,Land in farms (acres),269909,
+us-ut-usda-agcensus-2022-race,county,49005,Cache County,All farms,Farm products sold (dollars),188607000,
+us-ut-usda-agcensus-2022-race,county,49005,Cache County,All farms,Net cash farm income (dollars),48065000,
+us-ut-usda-agcensus-2022-race,county,49005,Cache County,American Indian or Alaska Native,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-ut-usda-agcensus-2022-race,county,49005,Cache County,Asian,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-ut-usda-agcensus-2022-race,county,49005,Cache County,Black or African American,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-ut-usda-agcensus-2022-race,county,49005,Cache County,Native Hawaiian or Other Pacific Islander,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-ut-usda-agcensus-2022-race,county,49005,Cache County,White,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-ut-usda-agcensus-2022-race,county,49005,Cache County,"Hispanic, Latino, or Spanish",Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-ut-usda-agcensus-2022-race,county,49007,Carbon County,All farms,Farms,330,
+us-ut-usda-agcensus-2022-race,county,49007,Carbon County,All farms,Land in farms (acres),204872,
+us-ut-usda-agcensus-2022-race,county,49007,Carbon County,All farms,Farm products sold (dollars),10269000,
+us-ut-usda-agcensus-2022-race,county,49007,Carbon County,All farms,Net cash farm income (dollars),-303000,
+us-ut-usda-agcensus-2022-race,county,49007,Carbon County,American Indian or Alaska Native,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-ut-usda-agcensus-2022-race,county,49007,Carbon County,Asian,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-ut-usda-agcensus-2022-race,county,49007,Carbon County,Black or African American,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-ut-usda-agcensus-2022-race,county,49007,Carbon County,Native Hawaiian or Other Pacific Islander,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-ut-usda-agcensus-2022-race,county,49007,Carbon County,White,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-ut-usda-agcensus-2022-race,county,49007,Carbon County,"Hispanic, Latino, or Spanish",Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-ut-usda-agcensus-2022-race,county,49009,Daggett County,All farms,Farms,49,
+us-ut-usda-agcensus-2022-race,county,49009,Daggett County,All farms,Land in farms (acres),15397,
+us-ut-usda-agcensus-2022-race,county,49009,Daggett County,All farms,Farm products sold (dollars),2657000,
+us-ut-usda-agcensus-2022-race,county,49009,Daggett County,All farms,Net cash farm income (dollars),1037000,
+us-ut-usda-agcensus-2022-race,county,49009,Daggett County,American Indian or Alaska Native,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-ut-usda-agcensus-2022-race,county,49009,Daggett County,Asian,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-ut-usda-agcensus-2022-race,county,49009,Daggett County,Black or African American,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-ut-usda-agcensus-2022-race,county,49009,Daggett County,Native Hawaiian or Other Pacific Islander,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-ut-usda-agcensus-2022-race,county,49009,Daggett County,White,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-ut-usda-agcensus-2022-race,county,49009,Daggett County,"Hispanic, Latino, or Spanish",Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-ut-usda-agcensus-2022-race,county,49011,Davis County,All farms,Farms,380,
+us-ut-usda-agcensus-2022-race,county,49011,Davis County,All farms,Land in farms (acres),48690,
+us-ut-usda-agcensus-2022-race,county,49011,Davis County,All farms,Farm products sold (dollars),26857000,
+us-ut-usda-agcensus-2022-race,county,49011,Davis County,All farms,Net cash farm income (dollars),6998000,
+us-ut-usda-agcensus-2022-race,county,49011,Davis County,American Indian or Alaska Native,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-ut-usda-agcensus-2022-race,county,49011,Davis County,Asian,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-ut-usda-agcensus-2022-race,county,49011,Davis County,Black or African American,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-ut-usda-agcensus-2022-race,county,49011,Davis County,Native Hawaiian or Other Pacific Islander,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-ut-usda-agcensus-2022-race,county,49011,Davis County,White,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-ut-usda-agcensus-2022-race,county,49011,Davis County,"Hispanic, Latino, or Spanish",Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-ut-usda-agcensus-2022-race,county,49013,Duchesne County,All farms,Farms,898,
+us-ut-usda-agcensus-2022-race,county,49013,Duchesne County,All farms,Land in farms (acres),1055301,
+us-ut-usda-agcensus-2022-race,county,49013,Duchesne County,All farms,Farm products sold (dollars),66460000,
+us-ut-usda-agcensus-2022-race,county,49013,Duchesne County,All farms,Net cash farm income (dollars),10895000,
+us-ut-usda-agcensus-2022-race,county,49013,Duchesne County,American Indian or Alaska Native,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-ut-usda-agcensus-2022-race,county,49013,Duchesne County,Asian,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-ut-usda-agcensus-2022-race,county,49013,Duchesne County,Black or African American,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-ut-usda-agcensus-2022-race,county,49013,Duchesne County,Native Hawaiian or Other Pacific Islander,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-ut-usda-agcensus-2022-race,county,49013,Duchesne County,White,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-ut-usda-agcensus-2022-race,county,49013,Duchesne County,"Hispanic, Latino, or Spanish",Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-ut-usda-agcensus-2022-race,county,49015,Emery County,All farms,Farms,483,
+us-ut-usda-agcensus-2022-race,county,49015,Emery County,All farms,Land in farms (acres),118424,
+us-ut-usda-agcensus-2022-race,county,49015,Emery County,All farms,Farm products sold (dollars),20342000,
+us-ut-usda-agcensus-2022-race,county,49015,Emery County,All farms,Net cash farm income (dollars),5708000,
+us-ut-usda-agcensus-2022-race,county,49015,Emery County,American Indian or Alaska Native,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-ut-usda-agcensus-2022-race,county,49015,Emery County,Asian,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-ut-usda-agcensus-2022-race,county,49015,Emery County,Black or African American,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-ut-usda-agcensus-2022-race,county,49015,Emery County,Native Hawaiian or Other Pacific Islander,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-ut-usda-agcensus-2022-race,county,49015,Emery County,White,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-ut-usda-agcensus-2022-race,county,49015,Emery County,"Hispanic, Latino, or Spanish",Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-ut-usda-agcensus-2022-race,county,49017,Garfield County,All farms,Farms,297,
+us-ut-usda-agcensus-2022-race,county,49017,Garfield County,All farms,Land in farms (acres),85397,
+us-ut-usda-agcensus-2022-race,county,49017,Garfield County,All farms,Farm products sold (dollars),26015000,
+us-ut-usda-agcensus-2022-race,county,49017,Garfield County,All farms,Net cash farm income (dollars),7983000,
+us-ut-usda-agcensus-2022-race,county,49017,Garfield County,American Indian or Alaska Native,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-ut-usda-agcensus-2022-race,county,49017,Garfield County,Asian,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-ut-usda-agcensus-2022-race,county,49017,Garfield County,Black or African American,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-ut-usda-agcensus-2022-race,county,49017,Garfield County,Native Hawaiian or Other Pacific Islander,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-ut-usda-agcensus-2022-race,county,49017,Garfield County,White,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-ut-usda-agcensus-2022-race,county,49017,Garfield County,"Hispanic, Latino, or Spanish",Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-ut-usda-agcensus-2022-race,county,49019,Grand County,All farms,Farms,78,
+us-ut-usda-agcensus-2022-race,county,49019,Grand County,All farms,Land in farms (acres),230381,
+us-ut-usda-agcensus-2022-race,county,49019,Grand County,All farms,Farm products sold (dollars),5860000,
+us-ut-usda-agcensus-2022-race,county,49019,Grand County,All farms,Net cash farm income (dollars),-1125000,
+us-ut-usda-agcensus-2022-race,county,49019,Grand County,American Indian or Alaska Native,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-ut-usda-agcensus-2022-race,county,49019,Grand County,Asian,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-ut-usda-agcensus-2022-race,county,49019,Grand County,Black or African American,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-ut-usda-agcensus-2022-race,county,49019,Grand County,Native Hawaiian or Other Pacific Islander,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-ut-usda-agcensus-2022-race,county,49019,Grand County,White,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-ut-usda-agcensus-2022-race,county,49019,Grand County,"Hispanic, Latino, or Spanish",Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-ut-usda-agcensus-2022-race,county,49021,Iron County,All farms,Farms,542,
+us-ut-usda-agcensus-2022-race,county,49021,Iron County,All farms,Land in farms (acres),475348,
+us-ut-usda-agcensus-2022-race,county,49021,Iron County,All farms,Farm products sold (dollars),248649000,
+us-ut-usda-agcensus-2022-race,county,49021,Iron County,All farms,Net cash farm income (dollars),80025000,
+us-ut-usda-agcensus-2022-race,county,49021,Iron County,American Indian or Alaska Native,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-ut-usda-agcensus-2022-race,county,49021,Iron County,Asian,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-ut-usda-agcensus-2022-race,county,49021,Iron County,Black or African American,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-ut-usda-agcensus-2022-race,county,49021,Iron County,Native Hawaiian or Other Pacific Islander,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-ut-usda-agcensus-2022-race,county,49021,Iron County,White,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-ut-usda-agcensus-2022-race,county,49021,Iron County,"Hispanic, Latino, or Spanish",Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-ut-usda-agcensus-2022-race,county,49023,Juab County,All farms,Farms,297,
+us-ut-usda-agcensus-2022-race,county,49023,Juab County,All farms,Land in farms (acres),246735,
+us-ut-usda-agcensus-2022-race,county,49023,Juab County,All farms,Farm products sold (dollars),58046000,
+us-ut-usda-agcensus-2022-race,county,49023,Juab County,All farms,Net cash farm income (dollars),15793000,
+us-ut-usda-agcensus-2022-race,county,49023,Juab County,American Indian or Alaska Native,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-ut-usda-agcensus-2022-race,county,49023,Juab County,Asian,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-ut-usda-agcensus-2022-race,county,49023,Juab County,Black or African American,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-ut-usda-agcensus-2022-race,county,49023,Juab County,Native Hawaiian or Other Pacific Islander,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-ut-usda-agcensus-2022-race,county,49023,Juab County,White,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-ut-usda-agcensus-2022-race,county,49023,Juab County,"Hispanic, Latino, or Spanish",Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-ut-usda-agcensus-2022-race,county,49025,Kane County,All farms,Farms,189,
+us-ut-usda-agcensus-2022-race,county,49025,Kane County,All farms,Land in farms (acres),125662,
+us-ut-usda-agcensus-2022-race,county,49025,Kane County,All farms,Farm products sold (dollars),5552000,
+us-ut-usda-agcensus-2022-race,county,49025,Kane County,All farms,Net cash farm income (dollars),1560000,
+us-ut-usda-agcensus-2022-race,county,49025,Kane County,American Indian or Alaska Native,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-ut-usda-agcensus-2022-race,county,49025,Kane County,Asian,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-ut-usda-agcensus-2022-race,county,49025,Kane County,Black or African American,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-ut-usda-agcensus-2022-race,county,49025,Kane County,Native Hawaiian or Other Pacific Islander,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-ut-usda-agcensus-2022-race,county,49025,Kane County,White,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-ut-usda-agcensus-2022-race,county,49025,Kane County,"Hispanic, Latino, or Spanish",Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-ut-usda-agcensus-2022-race,county,49027,Millard County,All farms,Farms,519,
+us-ut-usda-agcensus-2022-race,county,49027,Millard County,All farms,Land in farms (acres),384052,
+us-ut-usda-agcensus-2022-race,county,49027,Millard County,All farms,Farm products sold (dollars),266724000,
+us-ut-usda-agcensus-2022-race,county,49027,Millard County,All farms,Net cash farm income (dollars),88299000,
+us-ut-usda-agcensus-2022-race,county,49027,Millard County,American Indian or Alaska Native,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-ut-usda-agcensus-2022-race,county,49027,Millard County,Asian,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-ut-usda-agcensus-2022-race,county,49027,Millard County,Black or African American,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-ut-usda-agcensus-2022-race,county,49027,Millard County,Native Hawaiian or Other Pacific Islander,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-ut-usda-agcensus-2022-race,county,49027,Millard County,White,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-ut-usda-agcensus-2022-race,county,49027,Millard County,"Hispanic, Latino, or Spanish",Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-ut-usda-agcensus-2022-race,county,49029,Morgan County,All farms,Farms,363,
+us-ut-usda-agcensus-2022-race,county,49029,Morgan County,All farms,Land in farms (acres),225858,
+us-ut-usda-agcensus-2022-race,county,49029,Morgan County,All farms,Farm products sold (dollars),17223000,
+us-ut-usda-agcensus-2022-race,county,49029,Morgan County,All farms,Net cash farm income (dollars),-662000,
+us-ut-usda-agcensus-2022-race,county,49029,Morgan County,American Indian or Alaska Native,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-ut-usda-agcensus-2022-race,county,49029,Morgan County,Asian,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-ut-usda-agcensus-2022-race,county,49029,Morgan County,Black or African American,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-ut-usda-agcensus-2022-race,county,49029,Morgan County,Native Hawaiian or Other Pacific Islander,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-ut-usda-agcensus-2022-race,county,49029,Morgan County,White,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-ut-usda-agcensus-2022-race,county,49029,Morgan County,"Hispanic, Latino, or Spanish",Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-ut-usda-agcensus-2022-race,county,49031,Piute County,All farms,Farms,108,
+us-ut-usda-agcensus-2022-race,county,49031,Piute County,All farms,Land in farms (acres),46033,
+us-ut-usda-agcensus-2022-race,county,49031,Piute County,All farms,Farm products sold (dollars),38853000,
+us-ut-usda-agcensus-2022-race,county,49031,Piute County,All farms,Net cash farm income (dollars),14780000,
+us-ut-usda-agcensus-2022-race,county,49031,Piute County,American Indian or Alaska Native,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-ut-usda-agcensus-2022-race,county,49031,Piute County,Asian,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-ut-usda-agcensus-2022-race,county,49031,Piute County,Black or African American,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-ut-usda-agcensus-2022-race,county,49031,Piute County,Native Hawaiian or Other Pacific Islander,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-ut-usda-agcensus-2022-race,county,49031,Piute County,White,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-ut-usda-agcensus-2022-race,county,49031,Piute County,"Hispanic, Latino, or Spanish",Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-ut-usda-agcensus-2022-race,county,49033,Rich County,All farms,Farms,145,
+us-ut-usda-agcensus-2022-race,county,49033,Rich County,All farms,Land in farms (acres),362184,
+us-ut-usda-agcensus-2022-race,county,49033,Rich County,All farms,Farm products sold (dollars),34412000,
+us-ut-usda-agcensus-2022-race,county,49033,Rich County,All farms,Net cash farm income (dollars),16548000,
+us-ut-usda-agcensus-2022-race,county,49033,Rich County,American Indian or Alaska Native,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-ut-usda-agcensus-2022-race,county,49033,Rich County,Asian,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-ut-usda-agcensus-2022-race,county,49033,Rich County,Black or African American,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-ut-usda-agcensus-2022-race,county,49033,Rich County,Native Hawaiian or Other Pacific Islander,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-ut-usda-agcensus-2022-race,county,49033,Rich County,White,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-ut-usda-agcensus-2022-race,county,49033,Rich County,"Hispanic, Latino, or Spanish",Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-ut-usda-agcensus-2022-race,county,49035,Salt Lake County,All farms,Farms,393,
+us-ut-usda-agcensus-2022-race,county,49035,Salt Lake County,All farms,Land in farms (acres),49566,
+us-ut-usda-agcensus-2022-race,county,49035,Salt Lake County,All farms,Farm products sold (dollars),17870000,
+us-ut-usda-agcensus-2022-race,county,49035,Salt Lake County,All farms,Net cash farm income (dollars),-599000,
+us-ut-usda-agcensus-2022-race,county,49035,Salt Lake County,American Indian or Alaska Native,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-ut-usda-agcensus-2022-race,county,49035,Salt Lake County,Asian,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-ut-usda-agcensus-2022-race,county,49035,Salt Lake County,Black or African American,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-ut-usda-agcensus-2022-race,county,49035,Salt Lake County,Native Hawaiian or Other Pacific Islander,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-ut-usda-agcensus-2022-race,county,49035,Salt Lake County,White,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-ut-usda-agcensus-2022-race,county,49035,Salt Lake County,"Hispanic, Latino, or Spanish",Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-ut-usda-agcensus-2022-race,county,49037,San Juan County,All farms,Farms,760,
+us-ut-usda-agcensus-2022-race,county,49037,San Juan County,All farms,Land in farms (acres),1667744,
+us-ut-usda-agcensus-2022-race,county,49037,San Juan County,All farms,Farm products sold (dollars),22143000,
+us-ut-usda-agcensus-2022-race,county,49037,San Juan County,All farms,Net cash farm income (dollars),-3431000,
+us-ut-usda-agcensus-2022-race,county,49037,San Juan County,American Indian or Alaska Native,Farms,507,
+us-ut-usda-agcensus-2022-race,county,49037,San Juan County,American Indian or Alaska Native,Land in farms (acres),,Withheld by the owner to protect individual farms
+us-ut-usda-agcensus-2022-race,county,49037,San Juan County,American Indian or Alaska Native,Farm products sold (dollars),1527000,
+us-ut-usda-agcensus-2022-race,county,49037,San Juan County,American Indian or Alaska Native,Net cash farm income (dollars),-3514000,
+us-ut-usda-agcensus-2022-race,county,49037,San Juan County,American Indian or Alaska Native,Producers,870,
+us-ut-usda-agcensus-2022-race,county,49037,San Juan County,Asian,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-ut-usda-agcensus-2022-race,county,49037,San Juan County,Black or African American,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-ut-usda-agcensus-2022-race,county,49037,San Juan County,Native Hawaiian or Other Pacific Islander,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-ut-usda-agcensus-2022-race,county,49037,San Juan County,White,Farms,254,
+us-ut-usda-agcensus-2022-race,county,49037,San Juan County,White,Land in farms (acres),,Withheld by the owner to protect individual farms
+us-ut-usda-agcensus-2022-race,county,49037,San Juan County,White,Farm products sold (dollars),20663000,
+us-ut-usda-agcensus-2022-race,county,49037,San Juan County,White,Net cash farm income (dollars),134000,
+us-ut-usda-agcensus-2022-race,county,49037,San Juan County,White,Producers,476,
+us-ut-usda-agcensus-2022-race,county,49037,San Juan County,"Hispanic, Latino, or Spanish",Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-ut-usda-agcensus-2022-race,county,49039,Sanpete County,All farms,Farms,941,
+us-ut-usda-agcensus-2022-race,county,49039,Sanpete County,All farms,Land in farms (acres),277113,
+us-ut-usda-agcensus-2022-race,county,49039,Sanpete County,All farms,Farm products sold (dollars),208849000,
+us-ut-usda-agcensus-2022-race,county,49039,Sanpete County,All farms,Net cash farm income (dollars),65643000,
+us-ut-usda-agcensus-2022-race,county,49039,Sanpete County,American Indian or Alaska Native,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-ut-usda-agcensus-2022-race,county,49039,Sanpete County,Asian,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-ut-usda-agcensus-2022-race,county,49039,Sanpete County,Black or African American,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-ut-usda-agcensus-2022-race,county,49039,Sanpete County,Native Hawaiian or Other Pacific Islander,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-ut-usda-agcensus-2022-race,county,49039,Sanpete County,White,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-ut-usda-agcensus-2022-race,county,49039,Sanpete County,"Hispanic, Latino, or Spanish",Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-ut-usda-agcensus-2022-race,county,49041,Sevier County,All farms,Farms,642,
+us-ut-usda-agcensus-2022-race,county,49041,Sevier County,All farms,Land in farms (acres),115336,
+us-ut-usda-agcensus-2022-race,county,49041,Sevier County,All farms,Farm products sold (dollars),83003000,
+us-ut-usda-agcensus-2022-race,county,49041,Sevier County,All farms,Net cash farm income (dollars),23027000,
+us-ut-usda-agcensus-2022-race,county,49041,Sevier County,American Indian or Alaska Native,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-ut-usda-agcensus-2022-race,county,49041,Sevier County,Asian,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-ut-usda-agcensus-2022-race,county,49041,Sevier County,Black or African American,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-ut-usda-agcensus-2022-race,county,49041,Sevier County,Native Hawaiian or Other Pacific Islander,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-ut-usda-agcensus-2022-race,county,49041,Sevier County,White,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-ut-usda-agcensus-2022-race,county,49041,Sevier County,"Hispanic, Latino, or Spanish",Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-ut-usda-agcensus-2022-race,county,49043,Summit County,All farms,Farms,760,
+us-ut-usda-agcensus-2022-race,county,49043,Summit County,All farms,Land in farms (acres),398230,
+us-ut-usda-agcensus-2022-race,county,49043,Summit County,All farms,Farm products sold (dollars),29626000,
+us-ut-usda-agcensus-2022-race,county,49043,Summit County,All farms,Net cash farm income (dollars),2592000,
+us-ut-usda-agcensus-2022-race,county,49043,Summit County,American Indian or Alaska Native,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-ut-usda-agcensus-2022-race,county,49043,Summit County,Asian,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-ut-usda-agcensus-2022-race,county,49043,Summit County,Black or African American,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-ut-usda-agcensus-2022-race,county,49043,Summit County,Native Hawaiian or Other Pacific Islander,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-ut-usda-agcensus-2022-race,county,49043,Summit County,White,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-ut-usda-agcensus-2022-race,county,49043,Summit County,"Hispanic, Latino, or Spanish",Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-ut-usda-agcensus-2022-race,county,49045,Tooele County,All farms,Farms,558,
+us-ut-usda-agcensus-2022-race,county,49045,Tooele County,All farms,Land in farms (acres),311828,
+us-ut-usda-agcensus-2022-race,county,49045,Tooele County,All farms,Farm products sold (dollars),66918000,
+us-ut-usda-agcensus-2022-race,county,49045,Tooele County,All farms,Net cash farm income (dollars),19749000,
+us-ut-usda-agcensus-2022-race,county,49045,Tooele County,American Indian or Alaska Native,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-ut-usda-agcensus-2022-race,county,49045,Tooele County,Asian,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-ut-usda-agcensus-2022-race,county,49045,Tooele County,Black or African American,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-ut-usda-agcensus-2022-race,county,49045,Tooele County,Native Hawaiian or Other Pacific Islander,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-ut-usda-agcensus-2022-race,county,49045,Tooele County,White,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-ut-usda-agcensus-2022-race,county,49045,Tooele County,"Hispanic, Latino, or Spanish",Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-ut-usda-agcensus-2022-race,county,49047,Uintah County,All farms,Farms,1023,
+us-ut-usda-agcensus-2022-race,county,49047,Uintah County,All farms,Land in farms (acres),1866195,
+us-ut-usda-agcensus-2022-race,county,49047,Uintah County,All farms,Farm products sold (dollars),62926000,
+us-ut-usda-agcensus-2022-race,county,49047,Uintah County,All farms,Net cash farm income (dollars),18309000,
+us-ut-usda-agcensus-2022-race,county,49047,Uintah County,American Indian or Alaska Native,Farms,44,
+us-ut-usda-agcensus-2022-race,county,49047,Uintah County,American Indian or Alaska Native,Land in farms (acres),,Withheld by the owner to protect individual farms
+us-ut-usda-agcensus-2022-race,county,49047,Uintah County,American Indian or Alaska Native,Farm products sold (dollars),934000,
+us-ut-usda-agcensus-2022-race,county,49047,Uintah County,American Indian or Alaska Native,Net cash farm income (dollars),113000,
+us-ut-usda-agcensus-2022-race,county,49047,Uintah County,American Indian or Alaska Native,Producers,63,
+us-ut-usda-agcensus-2022-race,county,49047,Uintah County,Asian,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-ut-usda-agcensus-2022-race,county,49047,Uintah County,Black or African American,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-ut-usda-agcensus-2022-race,county,49047,Uintah County,Native Hawaiian or Other Pacific Islander,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-ut-usda-agcensus-2022-race,county,49047,Uintah County,White,Farms,991,
+us-ut-usda-agcensus-2022-race,county,49047,Uintah County,White,Land in farms (acres),,Withheld by the owner to protect individual farms
+us-ut-usda-agcensus-2022-race,county,49047,Uintah County,White,Farm products sold (dollars),62542000,
+us-ut-usda-agcensus-2022-race,county,49047,Uintah County,White,Net cash farm income (dollars),18364000,
+us-ut-usda-agcensus-2022-race,county,49047,Uintah County,White,Producers,1829,
+us-ut-usda-agcensus-2022-race,county,49047,Uintah County,"Hispanic, Latino, or Spanish",Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-ut-usda-agcensus-2022-race,county,49049,Utah County,All farms,Farms,2322,
+us-ut-usda-agcensus-2022-race,county,49049,Utah County,All farms,Land in farms (acres),296042,
+us-ut-usda-agcensus-2022-race,county,49049,Utah County,All farms,Farm products sold (dollars),258470000,
+us-ut-usda-agcensus-2022-race,county,49049,Utah County,All farms,Net cash farm income (dollars),27547000,
+us-ut-usda-agcensus-2022-race,county,49049,Utah County,American Indian or Alaska Native,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-ut-usda-agcensus-2022-race,county,49049,Utah County,Asian,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-ut-usda-agcensus-2022-race,county,49049,Utah County,Black or African American,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-ut-usda-agcensus-2022-race,county,49049,Utah County,Native Hawaiian or Other Pacific Islander,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-ut-usda-agcensus-2022-race,county,49049,Utah County,White,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-ut-usda-agcensus-2022-race,county,49049,Utah County,"Hispanic, Latino, or Spanish",Farms,48,
+us-ut-usda-agcensus-2022-race,county,49049,Utah County,"Hispanic, Latino, or Spanish",Land in farms (acres),2275,
+us-ut-usda-agcensus-2022-race,county,49049,Utah County,"Hispanic, Latino, or Spanish",Farm products sold (dollars),2544000,
+us-ut-usda-agcensus-2022-race,county,49049,Utah County,"Hispanic, Latino, or Spanish",Net cash farm income (dollars),422000,
+us-ut-usda-agcensus-2022-race,county,49049,Utah County,"Hispanic, Latino, or Spanish",Producers,51,
+us-ut-usda-agcensus-2022-race,county,49051,Wasatch County,All farms,Farms,537,
+us-ut-usda-agcensus-2022-race,county,49051,Wasatch County,All farms,Land in farms (acres),103438,
+us-ut-usda-agcensus-2022-race,county,49051,Wasatch County,All farms,Farm products sold (dollars),14125000,
+us-ut-usda-agcensus-2022-race,county,49051,Wasatch County,All farms,Net cash farm income (dollars),-80000,
+us-ut-usda-agcensus-2022-race,county,49051,Wasatch County,American Indian or Alaska Native,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-ut-usda-agcensus-2022-race,county,49051,Wasatch County,Asian,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-ut-usda-agcensus-2022-race,county,49051,Wasatch County,Black or African American,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-ut-usda-agcensus-2022-race,county,49051,Wasatch County,Native Hawaiian or Other Pacific Islander,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-ut-usda-agcensus-2022-race,county,49051,Wasatch County,White,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-ut-usda-agcensus-2022-race,county,49051,Wasatch County,"Hispanic, Latino, or Spanish",Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-ut-usda-agcensus-2022-race,county,49053,Washington County,All farms,Farms,553,
+us-ut-usda-agcensus-2022-race,county,49053,Washington County,All farms,Land in farms (acres),105541,
+us-ut-usda-agcensus-2022-race,county,49053,Washington County,All farms,Farm products sold (dollars),18217000,
+us-ut-usda-agcensus-2022-race,county,49053,Washington County,All farms,Net cash farm income (dollars),-2911000,
+us-ut-usda-agcensus-2022-race,county,49053,Washington County,American Indian or Alaska Native,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-ut-usda-agcensus-2022-race,county,49053,Washington County,Asian,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-ut-usda-agcensus-2022-race,county,49053,Washington County,Black or African American,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-ut-usda-agcensus-2022-race,county,49053,Washington County,Native Hawaiian or Other Pacific Islander,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-ut-usda-agcensus-2022-race,county,49053,Washington County,White,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-ut-usda-agcensus-2022-race,county,49053,Washington County,"Hispanic, Latino, or Spanish",Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-ut-usda-agcensus-2022-race,county,49055,Wayne County,All farms,Farms,160,
+us-ut-usda-agcensus-2022-race,county,49055,Wayne County,All farms,Land in farms (acres),34813,
+us-ut-usda-agcensus-2022-race,county,49055,Wayne County,All farms,Farm products sold (dollars),16150000,
+us-ut-usda-agcensus-2022-race,county,49055,Wayne County,All farms,Net cash farm income (dollars),5906000,
+us-ut-usda-agcensus-2022-race,county,49055,Wayne County,American Indian or Alaska Native,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-ut-usda-agcensus-2022-race,county,49055,Wayne County,Asian,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-ut-usda-agcensus-2022-race,county,49055,Wayne County,Black or African American,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-ut-usda-agcensus-2022-race,county,49055,Wayne County,Native Hawaiian or Other Pacific Islander,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-ut-usda-agcensus-2022-race,county,49055,Wayne County,White,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-ut-usda-agcensus-2022-race,county,49055,Wayne County,"Hispanic, Latino, or Spanish",Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-ut-usda-agcensus-2022-race,county,49057,Weber County,All farms,Farms,1166,
+us-ut-usda-agcensus-2022-race,county,49057,Weber County,All farms,Land in farms (acres),78688,
+us-ut-usda-agcensus-2022-race,county,49057,Weber County,All farms,Farm products sold (dollars),59945000,
+us-ut-usda-agcensus-2022-race,county,49057,Weber County,All farms,Net cash farm income (dollars),9802000,
+us-ut-usda-agcensus-2022-race,county,49057,Weber County,American Indian or Alaska Native,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-ut-usda-agcensus-2022-race,county,49057,Weber County,Asian,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-ut-usda-agcensus-2022-race,county,49057,Weber County,Black or African American,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-ut-usda-agcensus-2022-race,county,49057,Weber County,Native Hawaiian or Other Pacific Islander,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-ut-usda-agcensus-2022-race,county,49057,Weber County,White,Farms,,"The owner does not publish this group here, usually because there are too few farms"
+us-ut-usda-agcensus-2022-race,county,49057,Weber County,"Hispanic, Latino, or Spanish",Farms,,"The owner does not publish this group here, usually because there are too few farms"

@@ -658,7 +658,7 @@
     },
     {
       "id": "us-ut-ed-crdc",
-      "title": "Utah schools: discipline, advanced courses and staffing by race and ethnicity (Civil Rights Data Collection, 2023-24)",
+      "title": "Utah students suspended from school by race and ethnicity, by district (Civil Rights Data Collection, 2023-24)",
       "owner": "U.S. Department of Education, Office for Civil Rights",
       "layers": [
         "education",
@@ -678,26 +678,25 @@
       "place": "Utah",
       "levels": [
         "state",
-        "district",
-        "school"
+        "district"
       ],
       "time": "2023-2024",
       "published": "2026-08",
-      "pulled": "",
-      "checked": "2026-12-18",
+      "pulled": "2026-12-22",
+      "checked": "2026-12-22",
       "license": "LicenseRef-US-Government-Public-Domain",
       "license_url": "https://www.ed.gov/laws-and-policy/civil-rights-laws/civil-rights-data-collection-crdc/civil-rights-data/civil-rights-data-collection-crdc-2021-22-school-year",
       "redistribution": "allowed",
-      "mode": "link-only",
-      "status": "seeded",
+      "mode": "mirror",
+      "status": "mirrored",
       "source_url": "https://civilrightsdata.ed.gov/",
       "page": "https://corpusinitiative.com/datasets/us/ut/ed-crdc-civil-rights-schools/",
       "path": "datasets/us/ut/ed-crdc-civil-rights-schools",
-      "citation": "U.S. Department of Education, Office for Civil Rights. Civil Rights Data Collection, 2023-24, Utah. Retrieved [date of retrieval] from https://civilrightsdata.ed.gov/data. Accessed via the Corpus Initiative, ID us-ut-ed-crdc."
+      "citation": "U.S. Department of Education, Office for Civil Rights. Civil Rights Data Collection, 2023-24, Utah. Retrieved 2026-12-22 from https://civilrightsdata.ed.gov/data. Accessed via the Corpus Initiative, ID us-ut-ed-crdc."
     },
     {
       "id": "us-ut-fbi-hate-crime",
-      "title": "Utah hate crime incidents by bias motivation (FBI Hate Crime Statistics)",
+      "title": "Utah hate crime incidents by bias, 1992 to 2025 (FBI Hate Crime Statistics)",
       "owner": "Federal Bureau of Investigation, Uniform Crime Reporting Program",
       "layers": [
         "civic",
@@ -715,22 +714,21 @@
       "region": "US-UT",
       "place": "Utah",
       "levels": [
-        "state",
-        "agency"
+        "state"
       ],
-      "time": "1996-2025",
+      "time": "1992-2025",
       "published": "2026-08",
-      "pulled": "",
-      "checked": "2026-12-18",
+      "pulled": "2026-12-22",
+      "checked": "2026-12-22",
       "license": "LicenseRef-US-Government-Public-Domain",
       "license_url": "https://catalog.data.gov/dataset/hate-crime-statistics",
       "redistribution": "allowed",
-      "mode": "link-only",
-      "status": "seeded",
+      "mode": "mirror",
+      "status": "mirrored",
       "source_url": "https://catalog.data.gov/dataset/hate-crime-statistics",
       "page": "https://corpusinitiative.com/datasets/us/ut/fbi-hate-crime-statistics/",
       "path": "datasets/us/ut/fbi-hate-crime-statistics",
-      "citation": "Federal Bureau of Investigation. Hate Crime Statistics, Utah, {year}. Uniform Crime Reporting Program. Retrieved [date of retrieval] from https://cde.ucr.cjis.gov/. Accessed via the Corpus Initiative, ID us-ut-fbi-hate-crime."
+      "citation": "Federal Bureau of Investigation. Hate Crime Statistics, Utah, 1991 to 2025. Uniform Crime Reporting Program. Retrieved 2026-12-22 from https://cde.ucr.cjis.gov/. Accessed via the Corpus Initiative, ID us-ut-fbi-hate-crime."
     },
     {
       "id": "us-ut-ffiec-hmda",
@@ -951,7 +949,7 @@
     },
     {
       "id": "us-ut-usda-agcensus-2022-race",
-      "title": "Utah farmers and ranchers by race, ethnicity and sex (2022 Census of Agriculture)",
+      "title": "Utah farms and farmers by race and ethnicity, by county (2022 Census of Agriculture)",
       "owner": "USDA National Agricultural Statistics Service",
       "layers": [
         "economic",
@@ -974,17 +972,17 @@
       ],
       "time": "2022-2022",
       "published": "2024-02",
-      "pulled": "",
-      "checked": "2026-12-17",
+      "pulled": "2026-12-22",
+      "checked": "2026-12-22",
       "license": "LicenseRef-US-Government-Public-Domain",
       "license_url": "https://usda.gov/policies-and-links",
       "redistribution": "allowed",
-      "mode": "link-only",
-      "status": "seeded",
+      "mode": "mirror",
+      "status": "mirrored",
       "source_url": "https://www.nass.usda.gov/Publications/AgCensus/2022/",
       "page": "https://corpusinitiative.com/datasets/us/ut/usda-agcensus-2022-producer-race/",
       "path": "datasets/us/ut/usda-agcensus-2022-producer-race",
-      "citation": "U.S. Department of Agriculture, National Agricultural Statistics Service. 2022 Census of Agriculture, Race, Ethnicity and Gender Profiles: Utah. Retrieved [date of retrieval] from https://www.nass.usda.gov/Publications/AgCensus/2022/. Accessed via the Corpus Initiative, ID us-ut-usda-agcensus-2022-race."
+      "citation": "U.S. Department of Agriculture, National Agricultural Statistics Service. 2022 Census of Agriculture, Race, Ethnicity and Gender Profiles: Utah. Retrieved 2026-12-22 from https://www.nass.usda.gov/Publications/AgCensus/2022/. Accessed via the Corpus Initiative, ID us-ut-usda-agcensus-2022-race."
     },
     {
       "id": "us-az-census-2020-pl-p2",
@@ -1643,7 +1641,7 @@
     },
     {
       "id": "us-az-ed-crdc",
-      "title": "Arizona schools: discipline, advanced courses and staffing by race and ethnicity (Civil Rights Data Collection, 2023-24)",
+      "title": "Arizona students suspended from school by race and ethnicity, by district (Civil Rights Data Collection, 2023-24)",
       "owner": "U.S. Department of Education, Office for Civil Rights",
       "layers": [
         "education",
@@ -1663,26 +1661,25 @@
       "place": "Arizona",
       "levels": [
         "state",
-        "district",
-        "school"
+        "district"
       ],
       "time": "2023-2024",
       "published": "2026-08",
-      "pulled": "",
-      "checked": "2026-12-19",
+      "pulled": "2026-12-22",
+      "checked": "2026-12-22",
       "license": "LicenseRef-US-Government-Public-Domain",
       "license_url": "https://www.ed.gov/laws-and-policy/civil-rights-laws/civil-rights-data-collection-crdc/civil-rights-data/civil-rights-data-collection-crdc-2021-22-school-year",
       "redistribution": "allowed",
-      "mode": "link-only",
-      "status": "seeded",
+      "mode": "mirror",
+      "status": "mirrored",
       "source_url": "https://civilrightsdata.ed.gov/",
       "page": "https://corpusinitiative.com/datasets/us/az/ed-crdc-civil-rights-schools/",
       "path": "datasets/us/az/ed-crdc-civil-rights-schools",
-      "citation": "U.S. Department of Education, Office for Civil Rights. Civil Rights Data Collection, 2023-24, Arizona. Retrieved [date of retrieval] from https://civilrightsdata.ed.gov/data. Accessed via the Corpus Initiative, ID us-az-ed-crdc."
+      "citation": "U.S. Department of Education, Office for Civil Rights. Civil Rights Data Collection, 2023-24, Arizona. Retrieved 2026-12-22 from https://civilrightsdata.ed.gov/data. Accessed via the Corpus Initiative, ID us-az-ed-crdc."
     },
     {
       "id": "us-az-fbi-hate-crime",
-      "title": "Arizona hate crime incidents by bias motivation (FBI Hate Crime Statistics)",
+      "title": "Arizona hate crime incidents by bias, 1991 to 2025 (FBI Hate Crime Statistics)",
       "owner": "Federal Bureau of Investigation, Uniform Crime Reporting Program",
       "layers": [
         "civic",
@@ -1700,22 +1697,21 @@
       "region": "US-AZ",
       "place": "Arizona",
       "levels": [
-        "state",
-        "agency"
+        "state"
       ],
-      "time": "1996-2025",
+      "time": "1991-2025",
       "published": "2026-08",
-      "pulled": "",
-      "checked": "2026-12-19",
+      "pulled": "2026-12-22",
+      "checked": "2026-12-22",
       "license": "LicenseRef-US-Government-Public-Domain",
       "license_url": "https://catalog.data.gov/dataset/hate-crime-statistics",
       "redistribution": "allowed",
-      "mode": "link-only",
-      "status": "seeded",
+      "mode": "mirror",
+      "status": "mirrored",
       "source_url": "https://catalog.data.gov/dataset/hate-crime-statistics",
       "page": "https://corpusinitiative.com/datasets/us/az/fbi-hate-crime-statistics/",
       "path": "datasets/us/az/fbi-hate-crime-statistics",
-      "citation": "Federal Bureau of Investigation. Hate Crime Statistics, Arizona, {year}. Uniform Crime Reporting Program. Retrieved [date of retrieval] from https://cde.ucr.cjis.gov/. Accessed via the Corpus Initiative, ID us-az-fbi-hate-crime."
+      "citation": "Federal Bureau of Investigation. Hate Crime Statistics, Arizona, 1991 to 2025. Uniform Crime Reporting Program. Retrieved 2026-12-22 from https://cde.ucr.cjis.gov/. Accessed via the Corpus Initiative, ID us-az-fbi-hate-crime."
     },
     {
       "id": "us-az-ffiec-hmda",
@@ -1831,7 +1827,7 @@
     },
     {
       "id": "us-az-usda-agcensus-2022-race",
-      "title": "Arizona farmers and ranchers by race, ethnicity and sex (2022 Census of Agriculture)",
+      "title": "Arizona farms and farmers by race and ethnicity, by county (2022 Census of Agriculture)",
       "owner": "USDA National Agricultural Statistics Service",
       "layers": [
         "economic",
@@ -1854,17 +1850,17 @@
       ],
       "time": "2022-2022",
       "published": "2024-02",
-      "pulled": "",
-      "checked": "2026-12-19",
+      "pulled": "2026-12-22",
+      "checked": "2026-12-22",
       "license": "LicenseRef-US-Government-Public-Domain",
       "license_url": "https://usda.gov/policies-and-links",
       "redistribution": "allowed",
-      "mode": "link-only",
-      "status": "seeded",
+      "mode": "mirror",
+      "status": "mirrored",
       "source_url": "https://www.nass.usda.gov/Publications/AgCensus/2022/",
       "page": "https://corpusinitiative.com/datasets/us/az/usda-agcensus-2022-producer-race/",
       "path": "datasets/us/az/usda-agcensus-2022-producer-race",
-      "citation": "U.S. Department of Agriculture, National Agricultural Statistics Service. 2022 Census of Agriculture, Race, Ethnicity and Gender Profiles: Arizona. Retrieved [date of retrieval] from https://www.nass.usda.gov/Publications/AgCensus/2022/. Accessed via the Corpus Initiative, ID us-az-usda-agcensus-2022-race."
+      "citation": "U.S. Department of Agriculture, National Agricultural Statistics Service. 2022 Census of Agriculture, Race, Ethnicity and Gender Profiles: Arizona. Retrieved 2026-12-22 from https://www.nass.usda.gov/Publications/AgCensus/2022/. Accessed via the Corpus Initiative, ID us-az-usda-agcensus-2022-race."
     },
     {
       "id": "us-co-census-2020-pl-p2",
@@ -2523,7 +2519,7 @@
     },
     {
       "id": "us-co-ed-crdc",
-      "title": "Colorado schools: discipline, advanced courses and staffing by race and ethnicity (Civil Rights Data Collection, 2023-24)",
+      "title": "Colorado students suspended from school by race and ethnicity, by district (Civil Rights Data Collection, 2023-24)",
       "owner": "U.S. Department of Education, Office for Civil Rights",
       "layers": [
         "education",
@@ -2543,26 +2539,25 @@
       "place": "Colorado",
       "levels": [
         "state",
-        "district",
-        "school"
+        "district"
       ],
       "time": "2023-2024",
       "published": "2026-08",
-      "pulled": "",
-      "checked": "2026-12-19",
+      "pulled": "2026-12-22",
+      "checked": "2026-12-22",
       "license": "LicenseRef-US-Government-Public-Domain",
       "license_url": "https://www.ed.gov/laws-and-policy/civil-rights-laws/civil-rights-data-collection-crdc/civil-rights-data/civil-rights-data-collection-crdc-2021-22-school-year",
       "redistribution": "allowed",
-      "mode": "link-only",
-      "status": "seeded",
+      "mode": "mirror",
+      "status": "mirrored",
       "source_url": "https://civilrightsdata.ed.gov/",
       "page": "https://corpusinitiative.com/datasets/us/co/ed-crdc-civil-rights-schools/",
       "path": "datasets/us/co/ed-crdc-civil-rights-schools",
-      "citation": "U.S. Department of Education, Office for Civil Rights. Civil Rights Data Collection, 2023-24, Colorado. Retrieved [date of retrieval] from https://civilrightsdata.ed.gov/data. Accessed via the Corpus Initiative, ID us-co-ed-crdc."
+      "citation": "U.S. Department of Education, Office for Civil Rights. Civil Rights Data Collection, 2023-24, Colorado. Retrieved 2026-12-22 from https://civilrightsdata.ed.gov/data. Accessed via the Corpus Initiative, ID us-co-ed-crdc."
     },
     {
       "id": "us-co-fbi-hate-crime",
-      "title": "Colorado hate crime incidents by bias motivation (FBI Hate Crime Statistics)",
+      "title": "Colorado hate crime incidents by bias, 1991 to 2025 (FBI Hate Crime Statistics)",
       "owner": "Federal Bureau of Investigation, Uniform Crime Reporting Program",
       "layers": [
         "civic",
@@ -2580,22 +2575,21 @@
       "region": "US-CO",
       "place": "Colorado",
       "levels": [
-        "state",
-        "agency"
+        "state"
       ],
-      "time": "1996-2025",
+      "time": "1991-2025",
       "published": "2026-08",
-      "pulled": "",
-      "checked": "2026-12-19",
+      "pulled": "2026-12-22",
+      "checked": "2026-12-22",
       "license": "LicenseRef-US-Government-Public-Domain",
       "license_url": "https://catalog.data.gov/dataset/hate-crime-statistics",
       "redistribution": "allowed",
-      "mode": "link-only",
-      "status": "seeded",
+      "mode": "mirror",
+      "status": "mirrored",
       "source_url": "https://catalog.data.gov/dataset/hate-crime-statistics",
       "page": "https://corpusinitiative.com/datasets/us/co/fbi-hate-crime-statistics/",
       "path": "datasets/us/co/fbi-hate-crime-statistics",
-      "citation": "Federal Bureau of Investigation. Hate Crime Statistics, Colorado, {year}. Uniform Crime Reporting Program. Retrieved [date of retrieval] from https://cde.ucr.cjis.gov/. Accessed via the Corpus Initiative, ID us-co-fbi-hate-crime."
+      "citation": "Federal Bureau of Investigation. Hate Crime Statistics, Colorado, 1991 to 2025. Uniform Crime Reporting Program. Retrieved 2026-12-22 from https://cde.ucr.cjis.gov/. Accessed via the Corpus Initiative, ID us-co-fbi-hate-crime."
     },
     {
       "id": "us-co-ffiec-hmda",
@@ -2711,7 +2705,7 @@
     },
     {
       "id": "us-co-usda-agcensus-2022-race",
-      "title": "Colorado farmers and ranchers by race, ethnicity and sex (2022 Census of Agriculture)",
+      "title": "Colorado farms and farmers by race and ethnicity, by county (2022 Census of Agriculture)",
       "owner": "USDA National Agricultural Statistics Service",
       "layers": [
         "economic",
@@ -2734,17 +2728,17 @@
       ],
       "time": "2022-2022",
       "published": "2024-02",
-      "pulled": "",
-      "checked": "2026-12-19",
+      "pulled": "2026-12-22",
+      "checked": "2026-12-22",
       "license": "LicenseRef-US-Government-Public-Domain",
       "license_url": "https://usda.gov/policies-and-links",
       "redistribution": "allowed",
-      "mode": "link-only",
-      "status": "seeded",
+      "mode": "mirror",
+      "status": "mirrored",
       "source_url": "https://www.nass.usda.gov/Publications/AgCensus/2022/",
       "page": "https://corpusinitiative.com/datasets/us/co/usda-agcensus-2022-producer-race/",
       "path": "datasets/us/co/usda-agcensus-2022-producer-race",
-      "citation": "U.S. Department of Agriculture, National Agricultural Statistics Service. 2022 Census of Agriculture, Race, Ethnicity and Gender Profiles: Colorado. Retrieved [date of retrieval] from https://www.nass.usda.gov/Publications/AgCensus/2022/. Accessed via the Corpus Initiative, ID us-co-usda-agcensus-2022-race."
+      "citation": "U.S. Department of Agriculture, National Agricultural Statistics Service. 2022 Census of Agriculture, Race, Ethnicity and Gender Profiles: Colorado. Retrieved 2026-12-22 from https://www.nass.usda.gov/Publications/AgCensus/2022/. Accessed via the Corpus Initiative, ID us-co-usda-agcensus-2022-race."
     },
     {
       "id": "us-id-census-2020-pl-p2",
@@ -3403,7 +3397,7 @@
     },
     {
       "id": "us-id-ed-crdc",
-      "title": "Idaho schools: discipline, advanced courses and staffing by race and ethnicity (Civil Rights Data Collection, 2023-24)",
+      "title": "Idaho students suspended from school by race and ethnicity, by district (Civil Rights Data Collection, 2023-24)",
       "owner": "U.S. Department of Education, Office for Civil Rights",
       "layers": [
         "education",
@@ -3423,26 +3417,25 @@
       "place": "Idaho",
       "levels": [
         "state",
-        "district",
-        "school"
+        "district"
       ],
       "time": "2023-2024",
       "published": "2026-08",
-      "pulled": "",
-      "checked": "2026-12-19",
+      "pulled": "2026-12-22",
+      "checked": "2026-12-22",
       "license": "LicenseRef-US-Government-Public-Domain",
       "license_url": "https://www.ed.gov/laws-and-policy/civil-rights-laws/civil-rights-data-collection-crdc/civil-rights-data/civil-rights-data-collection-crdc-2021-22-school-year",
       "redistribution": "allowed",
-      "mode": "link-only",
-      "status": "seeded",
+      "mode": "mirror",
+      "status": "mirrored",
       "source_url": "https://civilrightsdata.ed.gov/",
       "page": "https://corpusinitiative.com/datasets/us/id/ed-crdc-civil-rights-schools/",
       "path": "datasets/us/id/ed-crdc-civil-rights-schools",
-      "citation": "U.S. Department of Education, Office for Civil Rights. Civil Rights Data Collection, 2023-24, Idaho. Retrieved [date of retrieval] from https://civilrightsdata.ed.gov/data. Accessed via the Corpus Initiative, ID us-id-ed-crdc."
+      "citation": "U.S. Department of Education, Office for Civil Rights. Civil Rights Data Collection, 2023-24, Idaho. Retrieved 2026-12-22 from https://civilrightsdata.ed.gov/data. Accessed via the Corpus Initiative, ID us-id-ed-crdc."
     },
     {
       "id": "us-id-fbi-hate-crime",
-      "title": "Idaho hate crime incidents by bias motivation (FBI Hate Crime Statistics)",
+      "title": "Idaho hate crime incidents by bias, 1991 to 2025 (FBI Hate Crime Statistics)",
       "owner": "Federal Bureau of Investigation, Uniform Crime Reporting Program",
       "layers": [
         "civic",
@@ -3460,22 +3453,21 @@
       "region": "US-ID",
       "place": "Idaho",
       "levels": [
-        "state",
-        "agency"
+        "state"
       ],
-      "time": "1996-2025",
+      "time": "1991-2025",
       "published": "2026-08",
-      "pulled": "",
-      "checked": "2026-12-19",
+      "pulled": "2026-12-22",
+      "checked": "2026-12-22",
       "license": "LicenseRef-US-Government-Public-Domain",
       "license_url": "https://catalog.data.gov/dataset/hate-crime-statistics",
       "redistribution": "allowed",
-      "mode": "link-only",
-      "status": "seeded",
+      "mode": "mirror",
+      "status": "mirrored",
       "source_url": "https://catalog.data.gov/dataset/hate-crime-statistics",
       "page": "https://corpusinitiative.com/datasets/us/id/fbi-hate-crime-statistics/",
       "path": "datasets/us/id/fbi-hate-crime-statistics",
-      "citation": "Federal Bureau of Investigation. Hate Crime Statistics, Idaho, {year}. Uniform Crime Reporting Program. Retrieved [date of retrieval] from https://cde.ucr.cjis.gov/. Accessed via the Corpus Initiative, ID us-id-fbi-hate-crime."
+      "citation": "Federal Bureau of Investigation. Hate Crime Statistics, Idaho, 1991 to 2025. Uniform Crime Reporting Program. Retrieved 2026-12-22 from https://cde.ucr.cjis.gov/. Accessed via the Corpus Initiative, ID us-id-fbi-hate-crime."
     },
     {
       "id": "us-id-ffiec-hmda",
@@ -3591,7 +3583,7 @@
     },
     {
       "id": "us-id-usda-agcensus-2022-race",
-      "title": "Idaho farmers and ranchers by race, ethnicity and sex (2022 Census of Agriculture)",
+      "title": "Idaho farms and farmers by race and ethnicity, by county (2022 Census of Agriculture)",
       "owner": "USDA National Agricultural Statistics Service",
       "layers": [
         "economic",
@@ -3614,17 +3606,17 @@
       ],
       "time": "2022-2022",
       "published": "2024-02",
-      "pulled": "",
-      "checked": "2026-12-19",
+      "pulled": "2026-12-22",
+      "checked": "2026-12-22",
       "license": "LicenseRef-US-Government-Public-Domain",
       "license_url": "https://usda.gov/policies-and-links",
       "redistribution": "allowed",
-      "mode": "link-only",
-      "status": "seeded",
+      "mode": "mirror",
+      "status": "mirrored",
       "source_url": "https://www.nass.usda.gov/Publications/AgCensus/2022/",
       "page": "https://corpusinitiative.com/datasets/us/id/usda-agcensus-2022-producer-race/",
       "path": "datasets/us/id/usda-agcensus-2022-producer-race",
-      "citation": "U.S. Department of Agriculture, National Agricultural Statistics Service. 2022 Census of Agriculture, Race, Ethnicity and Gender Profiles: Idaho. Retrieved [date of retrieval] from https://www.nass.usda.gov/Publications/AgCensus/2022/. Accessed via the Corpus Initiative, ID us-id-usda-agcensus-2022-race."
+      "citation": "U.S. Department of Agriculture, National Agricultural Statistics Service. 2022 Census of Agriculture, Race, Ethnicity and Gender Profiles: Idaho. Retrieved 2026-12-22 from https://www.nass.usda.gov/Publications/AgCensus/2022/. Accessed via the Corpus Initiative, ID us-id-usda-agcensus-2022-race."
     },
     {
       "id": "us-wy-census-2020-pl-p2",
@@ -4283,7 +4275,7 @@
     },
     {
       "id": "us-wy-ed-crdc",
-      "title": "Wyoming schools: discipline, advanced courses and staffing by race and ethnicity (Civil Rights Data Collection, 2023-24)",
+      "title": "Wyoming students suspended from school by race and ethnicity, by district (Civil Rights Data Collection, 2023-24)",
       "owner": "U.S. Department of Education, Office for Civil Rights",
       "layers": [
         "education",
@@ -4303,26 +4295,25 @@
       "place": "Wyoming",
       "levels": [
         "state",
-        "district",
-        "school"
+        "district"
       ],
       "time": "2023-2024",
       "published": "2026-08",
-      "pulled": "",
-      "checked": "2026-12-19",
+      "pulled": "2026-12-22",
+      "checked": "2026-12-22",
       "license": "LicenseRef-US-Government-Public-Domain",
       "license_url": "https://www.ed.gov/laws-and-policy/civil-rights-laws/civil-rights-data-collection-crdc/civil-rights-data/civil-rights-data-collection-crdc-2021-22-school-year",
       "redistribution": "allowed",
-      "mode": "link-only",
-      "status": "seeded",
+      "mode": "mirror",
+      "status": "mirrored",
       "source_url": "https://civilrightsdata.ed.gov/",
       "page": "https://corpusinitiative.com/datasets/us/wy/ed-crdc-civil-rights-schools/",
       "path": "datasets/us/wy/ed-crdc-civil-rights-schools",
-      "citation": "U.S. Department of Education, Office for Civil Rights. Civil Rights Data Collection, 2023-24, Wyoming. Retrieved [date of retrieval] from https://civilrightsdata.ed.gov/data. Accessed via the Corpus Initiative, ID us-wy-ed-crdc."
+      "citation": "U.S. Department of Education, Office for Civil Rights. Civil Rights Data Collection, 2023-24, Wyoming. Retrieved 2026-12-22 from https://civilrightsdata.ed.gov/data. Accessed via the Corpus Initiative, ID us-wy-ed-crdc."
     },
     {
       "id": "us-wy-fbi-hate-crime",
-      "title": "Wyoming hate crime incidents by bias motivation (FBI Hate Crime Statistics)",
+      "title": "Wyoming hate crime incidents by bias, 1992 to 2025 (FBI Hate Crime Statistics)",
       "owner": "Federal Bureau of Investigation, Uniform Crime Reporting Program",
       "layers": [
         "civic",
@@ -4340,22 +4331,21 @@
       "region": "US-WY",
       "place": "Wyoming",
       "levels": [
-        "state",
-        "agency"
+        "state"
       ],
-      "time": "1996-2025",
+      "time": "1992-2025",
       "published": "2026-08",
-      "pulled": "",
-      "checked": "2026-12-19",
+      "pulled": "2026-12-22",
+      "checked": "2026-12-22",
       "license": "LicenseRef-US-Government-Public-Domain",
       "license_url": "https://catalog.data.gov/dataset/hate-crime-statistics",
       "redistribution": "allowed",
-      "mode": "link-only",
-      "status": "seeded",
+      "mode": "mirror",
+      "status": "mirrored",
       "source_url": "https://catalog.data.gov/dataset/hate-crime-statistics",
       "page": "https://corpusinitiative.com/datasets/us/wy/fbi-hate-crime-statistics/",
       "path": "datasets/us/wy/fbi-hate-crime-statistics",
-      "citation": "Federal Bureau of Investigation. Hate Crime Statistics, Wyoming, {year}. Uniform Crime Reporting Program. Retrieved [date of retrieval] from https://cde.ucr.cjis.gov/. Accessed via the Corpus Initiative, ID us-wy-fbi-hate-crime."
+      "citation": "Federal Bureau of Investigation. Hate Crime Statistics, Wyoming, 1991 to 2025. Uniform Crime Reporting Program. Retrieved 2026-12-22 from https://cde.ucr.cjis.gov/. Accessed via the Corpus Initiative, ID us-wy-fbi-hate-crime."
     },
     {
       "id": "us-wy-ffiec-hmda",
@@ -4471,7 +4461,7 @@
     },
     {
       "id": "us-wy-usda-agcensus-2022-race",
-      "title": "Wyoming farmers and ranchers by race, ethnicity and sex (2022 Census of Agriculture)",
+      "title": "Wyoming farms and farmers by race and ethnicity, by county (2022 Census of Agriculture)",
       "owner": "USDA National Agricultural Statistics Service",
       "layers": [
         "economic",
@@ -4494,17 +4484,17 @@
       ],
       "time": "2022-2022",
       "published": "2024-02",
-      "pulled": "",
-      "checked": "2026-12-19",
+      "pulled": "2026-12-22",
+      "checked": "2026-12-22",
       "license": "LicenseRef-US-Government-Public-Domain",
       "license_url": "https://usda.gov/policies-and-links",
       "redistribution": "allowed",
-      "mode": "link-only",
-      "status": "seeded",
+      "mode": "mirror",
+      "status": "mirrored",
       "source_url": "https://www.nass.usda.gov/Publications/AgCensus/2022/",
       "page": "https://corpusinitiative.com/datasets/us/wy/usda-agcensus-2022-producer-race/",
       "path": "datasets/us/wy/usda-agcensus-2022-producer-race",
-      "citation": "U.S. Department of Agriculture, National Agricultural Statistics Service. 2022 Census of Agriculture, Race, Ethnicity and Gender Profiles: Wyoming. Retrieved [date of retrieval] from https://www.nass.usda.gov/Publications/AgCensus/2022/. Accessed via the Corpus Initiative, ID us-wy-usda-agcensus-2022-race."
+      "citation": "U.S. Department of Agriculture, National Agricultural Statistics Service. 2022 Census of Agriculture, Race, Ethnicity and Gender Profiles: Wyoming. Retrieved 2026-12-22 from https://www.nass.usda.gov/Publications/AgCensus/2022/. Accessed via the Corpus Initiative, ID us-wy-usda-agcensus-2022-race."
     }
   ]
 }

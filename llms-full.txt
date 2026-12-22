@@ -1600,8 +1600,8 @@ Machine-readable versions: `source.yaml` (master), `dataset.jsonld` (schema.org 
 ---
 
 ---
-pretty_name: 'Utah schools: discipline, advanced courses and staffing by race and
-  ethnicity (Civil Rights Data Collection, 2023-24)'
+pretty_name: Utah students suspended from school by race and ethnicity, by district
+  (Civil Rights Data Collection, 2023-24)
 license: other
 tags:
 - education
@@ -1621,13 +1621,13 @@ license_name: licenseref-us-government-public-domain
 license_link: https://www.ed.gov/laws-and-policy/civil-rights-laws/civil-rights-data-collection-crdc/civil-rights-data/civil-rights-data-collection-crdc-2021-22-school-year
 ---
 
-# Utah schools: discipline, advanced courses and staffing by race and ethnicity (Civil Rights Data Collection, 2023-24)
+# Utah students suspended from school by race and ethnicity, by district (Civil Rights Data Collection, 2023-24)
 
 **Corpus ID:** `us-ut-ed-crdc`  
-**Status:** seeded  
-**Data date:** Covers 2023 to 2024 · published 2026-08 · link checked 2026-12-18
+**Status:** mirrored  
+**Data date:** Covers 2023 to 2024 · published 2026-08 · copy pulled 2026-12-22
 
-For every Utah public school: suspensions, expulsions, arrests, chronic absence, advanced courses, gifted programs and English learner services, each broken down by race, ethnicity, sex, disability and English learner status. Collected by the U.S. Department of Education's Office for Civil Rights.
+How many students of each race and ethnicity were suspended out of school in Utah and each of its school districts, and the share that is of all their students. Collected by the U.S. Department of Education's Office for Civil Rights. The owner's files also cover expulsions, arrests, advanced courses and more, down to each school.
 
 ## Who owns this data
 
@@ -1636,7 +1636,7 @@ For every Utah public school: suspensions, expulsions, arrests, chronic absence,
 ## How to cite it
 
 ```
-U.S. Department of Education, Office for Civil Rights. Civil Rights Data Collection, 2023-24, Utah. Retrieved [date of retrieval] from https://civilrightsdata.ed.gov/data. Accessed via the Corpus Initiative, ID us-ut-ed-crdc.
+U.S. Department of Education, Office for Civil Rights. Civil Rights Data Collection, 2023-24, Utah. Retrieved 2026-12-22 from https://civilrightsdata.ed.gov/data. Accessed via the Corpus Initiative, ID us-ut-ed-crdc.
 ```
 
 ## License
@@ -1649,29 +1649,36 @@ Owner's terms, as checked: "The 2021-22 public-use data file, User's Manual and 
 
 - Layers: education, civic
 - Communities: hispanic-latino, american-indian-alaska-native, native-hawaiian-pacific-islander, black-african-american, asian, multiracial, white-non-hispanic, english-learners
-- Place: Utah (US-UT), at state, district, school level
+- Place: Utah (US-UT), at state, district level
 - Time: 2023 to 2024 (CRDC 2023-24 school year, posted without announcement around late August 2026 (Education Week, Sept 2, 2026))
 
 ## How old is this data
 
 - Period the data covers: 2023 to 2024
 - Published by the owner: 2026-08
-- Link last checked: 2026-12-18 (we hold no copy)
+- Our copy pulled: 2026-12-22
 - Owner updates it: every two years
 
 ## Get the data
 
-Link-only. The data stays with the owner: https://civilrightsdata.ed.gov/data
+We keep a copy here, pulled by `tools/fetch_crdc_suspensions.py`. Every row carries `corpus_source_id`.
+
+- `data/suspensions.csv`: One row per place, group and measure: students, students suspended out of school, and the suspension rate.
+
+Original: https://civilrightsdata.ed.gov/data
 
 ## Read before using
 
+- A higher suspension rate does not prove unfair treatment by itself. These figures do not say why students were suspended.
+- Counts students with at least one out-of-school suspension, with or without a disability. Schools are added up by the Corpus Initiative.
+- The owner makes small random changes to student counts to protect privacy (described in its 2021-22 manual), so figures can be off by a few students.
+- Students reported as nonbinary are not in these figures. The owner withheld those counts for 2023-24.
+- To protect students, district counts of 1 to 4 are left blank with a note, there is no rate under 30 students, and figures for single schools are not copied here.
 - Use only the public-use file. The restricted-use file needs an NCES license and will never be in the corpus.
-- Small counts are altered to protect student privacy; read the Data Notes.
-- Linked, not copied yet. Free to copy (public domain); a fetch script will mirror it into data/.
 
 ## Verification
 
-Checked 2026-12-18 by Claude (agent): Read the ED 2021-22 CRDC page: public-use file free to download; restricted file separate. Federal work. 2023-24 release confirmed by an ED spokesperson to Education Week (Sept 2, 2026).
+Checked 2026-12-22 by Claude (agent): Pulled the 2023-24 public-use file and added schools up to districts and states. The same count for the whole country gives 2.53 million suspended students, 5% of all, matching the 2.5 million and 5% reported by NPR and K-12 Dive. No published state total was found to compare with.
 
 Machine-readable versions: `source.yaml` (master), `dataset.jsonld` (schema.org / Croissant), `datapackage.json` (Frictionless).
 
@@ -1679,7 +1686,7 @@ Machine-readable versions: `source.yaml` (master), `dataset.jsonld` (schema.org 
 ---
 
 ---
-pretty_name: Utah hate crime incidents by bias motivation (FBI Hate Crime Statistics)
+pretty_name: Utah hate crime incidents by bias, 1992 to 2025 (FBI Hate Crime Statistics)
 license: other
 tags:
 - civic
@@ -1698,13 +1705,13 @@ license_name: licenseref-us-government-public-domain
 license_link: https://catalog.data.gov/dataset/hate-crime-statistics
 ---
 
-# Utah hate crime incidents by bias motivation (FBI Hate Crime Statistics)
+# Utah hate crime incidents by bias, 1992 to 2025 (FBI Hate Crime Statistics)
 
 **Corpus ID:** `us-ut-fbi-hate-crime`  
-**Status:** seeded  
-**Data date:** Covers 1996 to 2025 · published 2026-08 · link checked 2026-12-18
+**Status:** mirrored  
+**Data date:** Covers 1992 to 2025 · published 2026-08 · copy pulled 2026-12-22
 
-Hate crime incidents reported by Utah law enforcement agencies, by bias motivation (such as anti-Black, anti-Hispanic, anti-Asian, anti-American Indian, anti-Arab, anti-Jewish), offense type and agency.
+Hate crime incidents reported by Utah law enforcement each year, by the bias behind them (such as anti-Black, anti-Hispanic, anti-Asian, anti-American Indian, anti-Arab, anti-Jewish), counted from the FBI's incident file.
 
 ## Who owns this data
 
@@ -1713,7 +1720,7 @@ Hate crime incidents reported by Utah law enforcement agencies, by bias motivati
 ## How to cite it
 
 ```
-Federal Bureau of Investigation. Hate Crime Statistics, Utah, {year}. Uniform Crime Reporting Program. Retrieved [date of retrieval] from https://cde.ucr.cjis.gov/. Accessed via the Corpus Initiative, ID us-ut-fbi-hate-crime.
+Federal Bureau of Investigation. Hate Crime Statistics, Utah, 1991 to 2025. Uniform Crime Reporting Program. Retrieved 2026-12-22 from https://cde.ucr.cjis.gov/. Accessed via the Corpus Initiative, ID us-ut-fbi-hate-crime.
 ```
 
 ## License
@@ -1726,29 +1733,35 @@ Owner's terms, as checked: "data.gov record (publisher: Federal Bureau of Invest
 
 - Layers: civic, social
 - Communities: hispanic-latino, american-indian-alaska-native, native-hawaiian-pacific-islander, black-african-american, asian, multiracial, white-non-hispanic
-- Place: Utah (US-UT), at state, agency level
-- Time: 1996 to 2025 (FBI Hate Crime Statistics, 2025 data (released August 2026, per news coverage Aug 17-18, 2026))
+- Place: Utah (US-UT), at state level
+- Time: 1992 to 2025 (FBI Hate Crime Statistics, 2025 data (released August 2026, per news coverage Aug 17-18, 2026))
 
 ## How old is this data
 
-- Period the data covers: 1996 to 2025
+- Period the data covers: 1992 to 2025
 - Published by the owner: 2026-08
-- Link last checked: 2026-12-18 (we hold no copy)
+- Our copy pulled: 2026-12-22
 - Owner updates it: yearly
 
 ## Get the data
 
-Link-only. The data stays with the owner: https://cde.ucr.cjis.gov/LATEST/webapp/#/pages/downloads
+We keep a copy here, pulled by `tools/fetch_fbi_hate_crime.py`. Every row carries `corpus_source_id`.
+
+- `data/hate_crimes.csv`: One row per year and bias, with the number of incidents reported in the state.
+
+Original: https://cde.ucr.cjis.gov/LATEST/webapp/#/pages/downloads
 
 ## Read before using
 
-- Counts depend on which agencies report each year; a rise or fall can reflect reporting, not crime.
+- Many hate crimes are never reported, and which agencies report changes from year to year. A rise or fall can reflect reporting, not crime, and a low count does not mean a group is safe.
+- An incident with more than one bias counts under each of them, so the biases can add up to more than all incidents.
 - Describes the bias of offenders against a group, not the size of the group.
-- Linked, not copied yet. Free to copy (public domain); a fetch script will mirror it into data/.
+- The FBI updates past years as late reports arrive, so earlier years can differ from its first published reports.
+- Counted by the Corpus Initiative from the FBI's file. Single incidents are not copied here.
 
 ## Verification
 
-Checked 2026-12-18 by Claude (agent): Read the data.gov record: explicit U.S. public domain license, publisher FBI.
+Checked 2026-12-22 by Claude (agent): Read the data.gov record (public domain label). Counted the FBI incident file and checked that its 2025 total for the whole country, 10,881 incidents, equals the figure in the FBI's 2025 summary report.
 
 Machine-readable versions: `source.yaml` (master), `dataset.jsonld` (schema.org / Croissant), `datapackage.json` (Frictionless).
 
@@ -2243,8 +2256,8 @@ Machine-readable versions: `source.yaml` (master), `dataset.jsonld` (schema.org 
 ---
 
 ---
-pretty_name: Utah farmers and ranchers by race, ethnicity and sex (2022 Census of
-  Agriculture)
+pretty_name: Utah farms and farmers by race and ethnicity, by county (2022 Census
+  of Agriculture)
 license: other
 tags:
 - economic
@@ -2263,13 +2276,13 @@ license_name: licenseref-us-government-public-domain
 license_link: https://usda.gov/policies-and-links
 ---
 
-# Utah farmers and ranchers by race, ethnicity and sex (2022 Census of Agriculture)
+# Utah farms and farmers by race and ethnicity, by county (2022 Census of Agriculture)
 
 **Corpus ID:** `us-ut-usda-agcensus-2022-race`  
-**Status:** seeded  
-**Data date:** Covers 2022 · published 2024-02 · link checked 2026-12-17
+**Status:** mirrored  
+**Data date:** Covers 2022 · published 2024-02 · copy pulled 2026-12-22
 
-Number of Utah farm producers and farms, land and sales, for American Indian or Alaska Native, Asian, Black, Native Hawaiian or Pacific Islander, Hispanic, multiracial and white producers, statewide and for each county, from USDA's 2022 Census of Agriculture race, ethnicity and gender profiles.
+How many farms in Utah and each of its counties are run by producers of each race and ethnicity, with their land, sales and income, from USDA's 2022 Census of Agriculture race, ethnicity and gender profiles.
 
 ## Who owns this data
 
@@ -2278,7 +2291,7 @@ Number of Utah farm producers and farms, land and sales, for American Indian or 
 ## How to cite it
 
 ```
-U.S. Department of Agriculture, National Agricultural Statistics Service. 2022 Census of Agriculture, Race, Ethnicity and Gender Profiles: Utah. Retrieved [date of retrieval] from https://www.nass.usda.gov/Publications/AgCensus/2022/. Accessed via the Corpus Initiative, ID us-ut-usda-agcensus-2022-race.
+U.S. Department of Agriculture, National Agricultural Statistics Service. 2022 Census of Agriculture, Race, Ethnicity and Gender Profiles: Utah. Retrieved 2026-12-22 from https://www.nass.usda.gov/Publications/AgCensus/2022/. Accessed via the Corpus Initiative, ID us-ut-usda-agcensus-2022-race.
 ```
 
 ## License
@@ -2298,22 +2311,28 @@ Owner's terms, as checked: "Most information presented on the USDA Web site is c
 
 - Period the data covers: 2022
 - Published by the owner: 2024-02
-- Link last checked: 2026-12-17 (we hold no copy)
+- Our copy pulled: 2026-12-22
 - Owner updates it: every five years (2027 next)
 
 ## Get the data
 
-Link-only. The data stays with the owner: https://nass.usda.gov/Publications/AgCensus/2022/Online_Resources/Race,_Ethnicity_and_Gender_Profiles/Utah/cpd49000.pdf
+We keep a copy here, pulled by `tools/fetch_usda_farmers.py`. Every row carries `corpus_source_id`.
+
+- `data/farmers.csv`: One row per place, group and measure: farms, producers, land, products sold and net cash income.
+
+Original: https://www.nass.usda.gov/publications/agcensus/2022/online-resources/race-ethnicity-and-gender-profiles/utah
 
 ## Read before using
 
 - Do not use USDA logos. Data is public domain; logos are not.
-- Counts in small counties may be withheld to avoid disclosing individual farms.
-- Linked, not copied yet. Free to copy (public domain); a fetch script will mirror it into data/.
+- A farm with producers of more than one group counts in each of them, and race is alone or in combination with other races. Do not add the groups together.
+- In many counties USDA publishes no figures for a group, usually because there are too few farms. Those rows are blank with a note.
+- Money and land figures cover the whole farm, not only the share of the producers in that group.
+- Read from the PDF profiles by the Corpus Initiative.
 
 ## Verification
 
-Checked 2026-12-17 by Claude (agent): Read USDA's copyright statement (public domain, credit requested) and found the Utah state and county profiles on nass.usda.gov.
+Checked 2026-12-22 by Claude (agent): Read the USDA public domain statement. Read the figures from the state and county PDF profiles and checked that county farms add up to the state total (in Colorado, to less, because six counties have no figures).
 
 Machine-readable versions: `source.yaml` (master), `dataset.jsonld` (schema.org / Croissant), `datapackage.json` (Frictionless).
 
@@ -3922,8 +3941,8 @@ Machine-readable versions: `source.yaml` (master), `dataset.jsonld` (schema.org 
 ---
 
 ---
-pretty_name: 'Arizona schools: discipline, advanced courses and staffing by race and
-  ethnicity (Civil Rights Data Collection, 2023-24)'
+pretty_name: Arizona students suspended from school by race and ethnicity, by district
+  (Civil Rights Data Collection, 2023-24)
 license: other
 tags:
 - education
@@ -3943,13 +3962,13 @@ license_name: licenseref-us-government-public-domain
 license_link: https://www.ed.gov/laws-and-policy/civil-rights-laws/civil-rights-data-collection-crdc/civil-rights-data/civil-rights-data-collection-crdc-2021-22-school-year
 ---
 
-# Arizona schools: discipline, advanced courses and staffing by race and ethnicity (Civil Rights Data Collection, 2023-24)
+# Arizona students suspended from school by race and ethnicity, by district (Civil Rights Data Collection, 2023-24)
 
 **Corpus ID:** `us-az-ed-crdc`  
-**Status:** seeded  
-**Data date:** Covers 2023 to 2024 · published 2026-08 · link checked 2026-12-19
+**Status:** mirrored  
+**Data date:** Covers 2023 to 2024 · published 2026-08 · copy pulled 2026-12-22
 
-For every Arizona public school: suspensions, expulsions, arrests, chronic absence, advanced courses, gifted programs and English learner services, each broken down by race, ethnicity, sex, disability and English learner status. Collected by the U.S. Department of Education's Office for Civil Rights.
+How many students of each race and ethnicity were suspended out of school in Arizona and each of its school districts, and the share that is of all their students. Collected by the U.S. Department of Education's Office for Civil Rights. The owner's files also cover expulsions, arrests, advanced courses and more, down to each school.
 
 ## Who owns this data
 
@@ -3958,7 +3977,7 @@ For every Arizona public school: suspensions, expulsions, arrests, chronic absen
 ## How to cite it
 
 ```
-U.S. Department of Education, Office for Civil Rights. Civil Rights Data Collection, 2023-24, Arizona. Retrieved [date of retrieval] from https://civilrightsdata.ed.gov/data. Accessed via the Corpus Initiative, ID us-az-ed-crdc.
+U.S. Department of Education, Office for Civil Rights. Civil Rights Data Collection, 2023-24, Arizona. Retrieved 2026-12-22 from https://civilrightsdata.ed.gov/data. Accessed via the Corpus Initiative, ID us-az-ed-crdc.
 ```
 
 ## License
@@ -3971,29 +3990,36 @@ Owner's terms, as checked: "The 2021-22 public-use data file, User's Manual and 
 
 - Layers: education, civic
 - Communities: hispanic-latino, american-indian-alaska-native, native-hawaiian-pacific-islander, black-african-american, asian, multiracial, white-non-hispanic, english-learners
-- Place: Arizona (US-AZ), at state, district, school level
+- Place: Arizona (US-AZ), at state, district level
 - Time: 2023 to 2024 (CRDC 2023-24 school year, posted without announcement around late August 2026 (Education Week, Sept 2, 2026))
 
 ## How old is this data
 
 - Period the data covers: 2023 to 2024
 - Published by the owner: 2026-08
-- Link last checked: 2026-12-19 (we hold no copy)
+- Our copy pulled: 2026-12-22
 - Owner updates it: every two years
 
 ## Get the data
 
-Link-only. The data stays with the owner: https://civilrightsdata.ed.gov/data
+We keep a copy here, pulled by `tools/fetch_crdc_suspensions.py`. Every row carries `corpus_source_id`.
+
+- `data/suspensions.csv`: One row per place, group and measure: students, students suspended out of school, and the suspension rate.
+
+Original: https://civilrightsdata.ed.gov/data
 
 ## Read before using
 
+- A higher suspension rate does not prove unfair treatment by itself. These figures do not say why students were suspended.
+- Counts students with at least one out-of-school suspension, with or without a disability. Schools are added up by the Corpus Initiative.
+- The owner makes small random changes to student counts to protect privacy (described in its 2021-22 manual), so figures can be off by a few students.
+- Students reported as nonbinary are not in these figures. The owner withheld those counts for 2023-24.
+- To protect students, district counts of 1 to 4 are left blank with a note, there is no rate under 30 students, and figures for single schools are not copied here.
 - Use only the public-use file. The restricted-use file needs an NCES license and will never be in the corpus.
-- Small counts are altered to protect student privacy; read the Data Notes.
-- Linked, not copied yet. Free to copy (public domain); a fetch script will mirror it into data/.
 
 ## Verification
 
-Checked 2026-12-19 by Claude (agent): Copied on 2026-12-19 from the matching Utah card: same national source, owner and license. The data stays with the owner; use the owner's tool and filter to Arizona.
+Checked 2026-12-22 by Claude (agent): Pulled the 2023-24 public-use file and added schools up to districts and states. The same count for the whole country gives 2.53 million suspended students, 5% of all, matching the 2.5 million and 5% reported by NPR and K-12 Dive. No published state total was found to compare with.
 
 Machine-readable versions: `source.yaml` (master), `dataset.jsonld` (schema.org / Croissant), `datapackage.json` (Frictionless).
 
@@ -4001,7 +4027,7 @@ Machine-readable versions: `source.yaml` (master), `dataset.jsonld` (schema.org 
 ---
 
 ---
-pretty_name: Arizona hate crime incidents by bias motivation (FBI Hate Crime Statistics)
+pretty_name: Arizona hate crime incidents by bias, 1991 to 2025 (FBI Hate Crime Statistics)
 license: other
 tags:
 - civic
@@ -4020,13 +4046,13 @@ license_name: licenseref-us-government-public-domain
 license_link: https://catalog.data.gov/dataset/hate-crime-statistics
 ---
 
-# Arizona hate crime incidents by bias motivation (FBI Hate Crime Statistics)
+# Arizona hate crime incidents by bias, 1991 to 2025 (FBI Hate Crime Statistics)
 
 **Corpus ID:** `us-az-fbi-hate-crime`  
-**Status:** seeded  
-**Data date:** Covers 1996 to 2025 · published 2026-08 · link checked 2026-12-19
+**Status:** mirrored  
+**Data date:** Covers 1991 to 2025 · published 2026-08 · copy pulled 2026-12-22
 
-Hate crime incidents reported by Arizona law enforcement agencies, by bias motivation (such as anti-Black, anti-Hispanic, anti-Asian, anti-American Indian, anti-Arab, anti-Jewish), offense type and agency.
+Hate crime incidents reported by Arizona law enforcement each year, by the bias behind them (such as anti-Black, anti-Hispanic, anti-Asian, anti-American Indian, anti-Arab, anti-Jewish), counted from the FBI's incident file.
 
 ## Who owns this data
 
@@ -4035,7 +4061,7 @@ Hate crime incidents reported by Arizona law enforcement agencies, by bias motiv
 ## How to cite it
 
 ```
-Federal Bureau of Investigation. Hate Crime Statistics, Arizona, {year}. Uniform Crime Reporting Program. Retrieved [date of retrieval] from https://cde.ucr.cjis.gov/. Accessed via the Corpus Initiative, ID us-az-fbi-hate-crime.
+Federal Bureau of Investigation. Hate Crime Statistics, Arizona, 1991 to 2025. Uniform Crime Reporting Program. Retrieved 2026-12-22 from https://cde.ucr.cjis.gov/. Accessed via the Corpus Initiative, ID us-az-fbi-hate-crime.
 ```
 
 ## License
@@ -4048,29 +4074,35 @@ Owner's terms, as checked: "data.gov record (publisher: Federal Bureau of Invest
 
 - Layers: civic, social
 - Communities: hispanic-latino, american-indian-alaska-native, native-hawaiian-pacific-islander, black-african-american, asian, multiracial, white-non-hispanic
-- Place: Arizona (US-AZ), at state, agency level
-- Time: 1996 to 2025 (FBI Hate Crime Statistics, 2025 data (released August 2026, per news coverage Aug 17-18, 2026))
+- Place: Arizona (US-AZ), at state level
+- Time: 1991 to 2025 (FBI Hate Crime Statistics, 2025 data (released August 2026, per news coverage Aug 17-18, 2026))
 
 ## How old is this data
 
-- Period the data covers: 1996 to 2025
+- Period the data covers: 1991 to 2025
 - Published by the owner: 2026-08
-- Link last checked: 2026-12-19 (we hold no copy)
+- Our copy pulled: 2026-12-22
 - Owner updates it: yearly
 
 ## Get the data
 
-Link-only. The data stays with the owner: https://cde.ucr.cjis.gov/LATEST/webapp/#/pages/downloads
+We keep a copy here, pulled by `tools/fetch_fbi_hate_crime.py`. Every row carries `corpus_source_id`.
+
+- `data/hate_crimes.csv`: One row per year and bias, with the number of incidents reported in the state.
+
+Original: https://cde.ucr.cjis.gov/LATEST/webapp/#/pages/downloads
 
 ## Read before using
 
-- Counts depend on which agencies report each year; a rise or fall can reflect reporting, not crime.
+- Many hate crimes are never reported, and which agencies report changes from year to year. A rise or fall can reflect reporting, not crime, and a low count does not mean a group is safe.
+- An incident with more than one bias counts under each of them, so the biases can add up to more than all incidents.
 - Describes the bias of offenders against a group, not the size of the group.
-- Linked, not copied yet. Free to copy (public domain); a fetch script will mirror it into data/.
+- The FBI updates past years as late reports arrive, so earlier years can differ from its first published reports.
+- Counted by the Corpus Initiative from the FBI's file. Single incidents are not copied here.
 
 ## Verification
 
-Checked 2026-12-19 by Claude (agent): Copied on 2026-12-19 from the matching Utah card: same national source, owner and license. The data stays with the owner; use the owner's tool and filter to Arizona.
+Checked 2026-12-22 by Claude (agent): Read the data.gov record (public domain label). Counted the FBI incident file and checked that its 2025 total for the whole country, 10,881 incidents, equals the figure in the FBI's 2025 summary report.
 
 Machine-readable versions: `source.yaml` (master), `dataset.jsonld` (schema.org / Croissant), `datapackage.json` (Frictionless).
 
@@ -4325,7 +4357,7 @@ Machine-readable versions: `source.yaml` (master), `dataset.jsonld` (schema.org 
 ---
 
 ---
-pretty_name: Arizona farmers and ranchers by race, ethnicity and sex (2022 Census
+pretty_name: Arizona farms and farmers by race and ethnicity, by county (2022 Census
   of Agriculture)
 license: other
 tags:
@@ -4345,13 +4377,13 @@ license_name: licenseref-us-government-public-domain
 license_link: https://usda.gov/policies-and-links
 ---
 
-# Arizona farmers and ranchers by race, ethnicity and sex (2022 Census of Agriculture)
+# Arizona farms and farmers by race and ethnicity, by county (2022 Census of Agriculture)
 
 **Corpus ID:** `us-az-usda-agcensus-2022-race`  
-**Status:** seeded  
-**Data date:** Covers 2022 · published 2024-02 · link checked 2026-12-19
+**Status:** mirrored  
+**Data date:** Covers 2022 · published 2024-02 · copy pulled 2026-12-22
 
-Number of Arizona farm producers and farms, land and sales, for American Indian or Alaska Native, Asian, Black, Native Hawaiian or Pacific Islander, Hispanic, multiracial and white producers, statewide and for each county, from USDA's 2022 Census of Agriculture race, ethnicity and gender profiles.
+How many farms in Arizona and each of its counties are run by producers of each race and ethnicity, with their land, sales and income, from USDA's 2022 Census of Agriculture race, ethnicity and gender profiles.
 
 ## Who owns this data
 
@@ -4360,7 +4392,7 @@ Number of Arizona farm producers and farms, land and sales, for American Indian 
 ## How to cite it
 
 ```
-U.S. Department of Agriculture, National Agricultural Statistics Service. 2022 Census of Agriculture, Race, Ethnicity and Gender Profiles: Arizona. Retrieved [date of retrieval] from https://www.nass.usda.gov/Publications/AgCensus/2022/. Accessed via the Corpus Initiative, ID us-az-usda-agcensus-2022-race.
+U.S. Department of Agriculture, National Agricultural Statistics Service. 2022 Census of Agriculture, Race, Ethnicity and Gender Profiles: Arizona. Retrieved 2026-12-22 from https://www.nass.usda.gov/Publications/AgCensus/2022/. Accessed via the Corpus Initiative, ID us-az-usda-agcensus-2022-race.
 ```
 
 ## License
@@ -4380,22 +4412,28 @@ Owner's terms, as checked: "Most information presented on the USDA Web site is c
 
 - Period the data covers: 2022
 - Published by the owner: 2024-02
-- Link last checked: 2026-12-19 (we hold no copy)
+- Our copy pulled: 2026-12-22
 - Owner updates it: every five years (2027 next)
 
 ## Get the data
 
-Link-only. The data stays with the owner: https://nass.usda.gov/Publications/AgCensus/2022/Online_Resources/Race,_Ethnicity_and_Gender_Profiles/Arizona/cpd04000.pdf
+We keep a copy here, pulled by `tools/fetch_usda_farmers.py`. Every row carries `corpus_source_id`.
+
+- `data/farmers.csv`: One row per place, group and measure: farms, producers, land, products sold and net cash income.
+
+Original: https://www.nass.usda.gov/publications/agcensus/2022/online-resources/race-ethnicity-and-gender-profiles/arizona
 
 ## Read before using
 
 - Do not use USDA logos. Data is public domain; logos are not.
-- Counts in small counties may be withheld to avoid disclosing individual farms.
-- Linked, not copied yet. Free to copy (public domain); a fetch script will mirror it into data/.
+- A farm with producers of more than one group counts in each of them, and race is alone or in combination with other races. Do not add the groups together.
+- In many counties USDA publishes no figures for a group, usually because there are too few farms. Those rows are blank with a note.
+- Money and land figures cover the whole farm, not only the share of the producers in that group.
+- Read from the PDF profiles by the Corpus Initiative.
 
 ## Verification
 
-Checked 2026-12-19 by Claude (agent): Copied on 2026-12-19 from the matching Utah card: same national source, owner and license. The data stays with the owner; use the owner's tool and filter to Arizona.
+Checked 2026-12-22 by Claude (agent): Read the USDA public domain statement. Read the figures from the state and county PDF profiles and checked that county farms add up to the state total (in Colorado, to less, because six counties have no figures).
 
 Machine-readable versions: `source.yaml` (master), `dataset.jsonld` (schema.org / Croissant), `datapackage.json` (Frictionless).
 
@@ -6004,8 +6042,8 @@ Machine-readable versions: `source.yaml` (master), `dataset.jsonld` (schema.org 
 ---
 
 ---
-pretty_name: 'Colorado schools: discipline, advanced courses and staffing by race
-  and ethnicity (Civil Rights Data Collection, 2023-24)'
+pretty_name: Colorado students suspended from school by race and ethnicity, by district
+  (Civil Rights Data Collection, 2023-24)
 license: other
 tags:
 - education
@@ -6025,13 +6063,13 @@ license_name: licenseref-us-government-public-domain
 license_link: https://www.ed.gov/laws-and-policy/civil-rights-laws/civil-rights-data-collection-crdc/civil-rights-data/civil-rights-data-collection-crdc-2021-22-school-year
 ---
 
-# Colorado schools: discipline, advanced courses and staffing by race and ethnicity (Civil Rights Data Collection, 2023-24)
+# Colorado students suspended from school by race and ethnicity, by district (Civil Rights Data Collection, 2023-24)
 
 **Corpus ID:** `us-co-ed-crdc`  
-**Status:** seeded  
-**Data date:** Covers 2023 to 2024 · published 2026-08 · link checked 2026-12-19
+**Status:** mirrored  
+**Data date:** Covers 2023 to 2024 · published 2026-08 · copy pulled 2026-12-22
 
-For every Colorado public school: suspensions, expulsions, arrests, chronic absence, advanced courses, gifted programs and English learner services, each broken down by race, ethnicity, sex, disability and English learner status. Collected by the U.S. Department of Education's Office for Civil Rights.
+How many students of each race and ethnicity were suspended out of school in Colorado and each of its school districts, and the share that is of all their students. Collected by the U.S. Department of Education's Office for Civil Rights. The owner's files also cover expulsions, arrests, advanced courses and more, down to each school.
 
 ## Who owns this data
 
@@ -6040,7 +6078,7 @@ For every Colorado public school: suspensions, expulsions, arrests, chronic abse
 ## How to cite it
 
 ```
-U.S. Department of Education, Office for Civil Rights. Civil Rights Data Collection, 2023-24, Colorado. Retrieved [date of retrieval] from https://civilrightsdata.ed.gov/data. Accessed via the Corpus Initiative, ID us-co-ed-crdc.
+U.S. Department of Education, Office for Civil Rights. Civil Rights Data Collection, 2023-24, Colorado. Retrieved 2026-12-22 from https://civilrightsdata.ed.gov/data. Accessed via the Corpus Initiative, ID us-co-ed-crdc.
 ```
 
 ## License
@@ -6053,29 +6091,36 @@ Owner's terms, as checked: "The 2021-22 public-use data file, User's Manual and 
 
 - Layers: education, civic
 - Communities: hispanic-latino, american-indian-alaska-native, native-hawaiian-pacific-islander, black-african-american, asian, multiracial, white-non-hispanic, english-learners
-- Place: Colorado (US-CO), at state, district, school level
+- Place: Colorado (US-CO), at state, district level
 - Time: 2023 to 2024 (CRDC 2023-24 school year, posted without announcement around late August 2026 (Education Week, Sept 2, 2026))
 
 ## How old is this data
 
 - Period the data covers: 2023 to 2024
 - Published by the owner: 2026-08
-- Link last checked: 2026-12-19 (we hold no copy)
+- Our copy pulled: 2026-12-22
 - Owner updates it: every two years
 
 ## Get the data
 
-Link-only. The data stays with the owner: https://civilrightsdata.ed.gov/data
+We keep a copy here, pulled by `tools/fetch_crdc_suspensions.py`. Every row carries `corpus_source_id`.
+
+- `data/suspensions.csv`: One row per place, group and measure: students, students suspended out of school, and the suspension rate.
+
+Original: https://civilrightsdata.ed.gov/data
 
 ## Read before using
 
+- A higher suspension rate does not prove unfair treatment by itself. These figures do not say why students were suspended.
+- Counts students with at least one out-of-school suspension, with or without a disability. Schools are added up by the Corpus Initiative.
+- The owner makes small random changes to student counts to protect privacy (described in its 2021-22 manual), so figures can be off by a few students.
+- Students reported as nonbinary are not in these figures. The owner withheld those counts for 2023-24.
+- To protect students, district counts of 1 to 4 are left blank with a note, there is no rate under 30 students, and figures for single schools are not copied here.
 - Use only the public-use file. The restricted-use file needs an NCES license and will never be in the corpus.
-- Small counts are altered to protect student privacy; read the Data Notes.
-- Linked, not copied yet. Free to copy (public domain); a fetch script will mirror it into data/.
 
 ## Verification
 
-Checked 2026-12-19 by Claude (agent): Copied on 2026-12-19 from the matching Utah card: same national source, owner and license. The data stays with the owner; use the owner's tool and filter to Colorado.
+Checked 2026-12-22 by Claude (agent): Pulled the 2023-24 public-use file and added schools up to districts and states. The same count for the whole country gives 2.53 million suspended students, 5% of all, matching the 2.5 million and 5% reported by NPR and K-12 Dive. No published state total was found to compare with.
 
 Machine-readable versions: `source.yaml` (master), `dataset.jsonld` (schema.org / Croissant), `datapackage.json` (Frictionless).
 
@@ -6083,7 +6128,7 @@ Machine-readable versions: `source.yaml` (master), `dataset.jsonld` (schema.org 
 ---
 
 ---
-pretty_name: Colorado hate crime incidents by bias motivation (FBI Hate Crime Statistics)
+pretty_name: Colorado hate crime incidents by bias, 1991 to 2025 (FBI Hate Crime Statistics)
 license: other
 tags:
 - civic
@@ -6102,13 +6147,13 @@ license_name: licenseref-us-government-public-domain
 license_link: https://catalog.data.gov/dataset/hate-crime-statistics
 ---
 
-# Colorado hate crime incidents by bias motivation (FBI Hate Crime Statistics)
+# Colorado hate crime incidents by bias, 1991 to 2025 (FBI Hate Crime Statistics)
 
 **Corpus ID:** `us-co-fbi-hate-crime`  
-**Status:** seeded  
-**Data date:** Covers 1996 to 2025 · published 2026-08 · link checked 2026-12-19
+**Status:** mirrored  
+**Data date:** Covers 1991 to 2025 · published 2026-08 · copy pulled 2026-12-22
 
-Hate crime incidents reported by Colorado law enforcement agencies, by bias motivation (such as anti-Black, anti-Hispanic, anti-Asian, anti-American Indian, anti-Arab, anti-Jewish), offense type and agency.
+Hate crime incidents reported by Colorado law enforcement each year, by the bias behind them (such as anti-Black, anti-Hispanic, anti-Asian, anti-American Indian, anti-Arab, anti-Jewish), counted from the FBI's incident file.
 
 ## Who owns this data
 
@@ -6117,7 +6162,7 @@ Hate crime incidents reported by Colorado law enforcement agencies, by bias moti
 ## How to cite it
 
 ```
-Federal Bureau of Investigation. Hate Crime Statistics, Colorado, {year}. Uniform Crime Reporting Program. Retrieved [date of retrieval] from https://cde.ucr.cjis.gov/. Accessed via the Corpus Initiative, ID us-co-fbi-hate-crime.
+Federal Bureau of Investigation. Hate Crime Statistics, Colorado, 1991 to 2025. Uniform Crime Reporting Program. Retrieved 2026-12-22 from https://cde.ucr.cjis.gov/. Accessed via the Corpus Initiative, ID us-co-fbi-hate-crime.
 ```
 
 ## License
@@ -6130,29 +6175,35 @@ Owner's terms, as checked: "data.gov record (publisher: Federal Bureau of Invest
 
 - Layers: civic, social
 - Communities: hispanic-latino, american-indian-alaska-native, native-hawaiian-pacific-islander, black-african-american, asian, multiracial, white-non-hispanic
-- Place: Colorado (US-CO), at state, agency level
-- Time: 1996 to 2025 (FBI Hate Crime Statistics, 2025 data (released August 2026, per news coverage Aug 17-18, 2026))
+- Place: Colorado (US-CO), at state level
+- Time: 1991 to 2025 (FBI Hate Crime Statistics, 2025 data (released August 2026, per news coverage Aug 17-18, 2026))
 
 ## How old is this data
 
-- Period the data covers: 1996 to 2025
+- Period the data covers: 1991 to 2025
 - Published by the owner: 2026-08
-- Link last checked: 2026-12-19 (we hold no copy)
+- Our copy pulled: 2026-12-22
 - Owner updates it: yearly
 
 ## Get the data
 
-Link-only. The data stays with the owner: https://cde.ucr.cjis.gov/LATEST/webapp/#/pages/downloads
+We keep a copy here, pulled by `tools/fetch_fbi_hate_crime.py`. Every row carries `corpus_source_id`.
+
+- `data/hate_crimes.csv`: One row per year and bias, with the number of incidents reported in the state.
+
+Original: https://cde.ucr.cjis.gov/LATEST/webapp/#/pages/downloads
 
 ## Read before using
 
-- Counts depend on which agencies report each year; a rise or fall can reflect reporting, not crime.
+- Many hate crimes are never reported, and which agencies report changes from year to year. A rise or fall can reflect reporting, not crime, and a low count does not mean a group is safe.
+- An incident with more than one bias counts under each of them, so the biases can add up to more than all incidents.
 - Describes the bias of offenders against a group, not the size of the group.
-- Linked, not copied yet. Free to copy (public domain); a fetch script will mirror it into data/.
+- The FBI updates past years as late reports arrive, so earlier years can differ from its first published reports.
+- Counted by the Corpus Initiative from the FBI's file. Single incidents are not copied here.
 
 ## Verification
 
-Checked 2026-12-19 by Claude (agent): Copied on 2026-12-19 from the matching Utah card: same national source, owner and license. The data stays with the owner; use the owner's tool and filter to Colorado.
+Checked 2026-12-22 by Claude (agent): Read the data.gov record (public domain label). Counted the FBI incident file and checked that its 2025 total for the whole country, 10,881 incidents, equals the figure in the FBI's 2025 summary report.
 
 Machine-readable versions: `source.yaml` (master), `dataset.jsonld` (schema.org / Croissant), `datapackage.json` (Frictionless).
 
@@ -6407,7 +6458,7 @@ Machine-readable versions: `source.yaml` (master), `dataset.jsonld` (schema.org 
 ---
 
 ---
-pretty_name: Colorado farmers and ranchers by race, ethnicity and sex (2022 Census
+pretty_name: Colorado farms and farmers by race and ethnicity, by county (2022 Census
   of Agriculture)
 license: other
 tags:
@@ -6427,13 +6478,13 @@ license_name: licenseref-us-government-public-domain
 license_link: https://usda.gov/policies-and-links
 ---
 
-# Colorado farmers and ranchers by race, ethnicity and sex (2022 Census of Agriculture)
+# Colorado farms and farmers by race and ethnicity, by county (2022 Census of Agriculture)
 
 **Corpus ID:** `us-co-usda-agcensus-2022-race`  
-**Status:** seeded  
-**Data date:** Covers 2022 · published 2024-02 · link checked 2026-12-19
+**Status:** mirrored  
+**Data date:** Covers 2022 · published 2024-02 · copy pulled 2026-12-22
 
-Number of Colorado farm producers and farms, land and sales, for American Indian or Alaska Native, Asian, Black, Native Hawaiian or Pacific Islander, Hispanic, multiracial and white producers, statewide and for each county, from USDA's 2022 Census of Agriculture race, ethnicity and gender profiles.
+How many farms in Colorado and each of its counties are run by producers of each race and ethnicity, with their land, sales and income, from USDA's 2022 Census of Agriculture race, ethnicity and gender profiles.
 
 ## Who owns this data
 
@@ -6442,7 +6493,7 @@ Number of Colorado farm producers and farms, land and sales, for American Indian
 ## How to cite it
 
 ```
-U.S. Department of Agriculture, National Agricultural Statistics Service. 2022 Census of Agriculture, Race, Ethnicity and Gender Profiles: Colorado. Retrieved [date of retrieval] from https://www.nass.usda.gov/Publications/AgCensus/2022/. Accessed via the Corpus Initiative, ID us-co-usda-agcensus-2022-race.
+U.S. Department of Agriculture, National Agricultural Statistics Service. 2022 Census of Agriculture, Race, Ethnicity and Gender Profiles: Colorado. Retrieved 2026-12-22 from https://www.nass.usda.gov/Publications/AgCensus/2022/. Accessed via the Corpus Initiative, ID us-co-usda-agcensus-2022-race.
 ```
 
 ## License
@@ -6462,22 +6513,28 @@ Owner's terms, as checked: "Most information presented on the USDA Web site is c
 
 - Period the data covers: 2022
 - Published by the owner: 2024-02
-- Link last checked: 2026-12-19 (we hold no copy)
+- Our copy pulled: 2026-12-22
 - Owner updates it: every five years (2027 next)
 
 ## Get the data
 
-Link-only. The data stays with the owner: https://nass.usda.gov/Publications/AgCensus/2022/Online_Resources/Race,_Ethnicity_and_Gender_Profiles/Colorado/cpd08000.pdf
+We keep a copy here, pulled by `tools/fetch_usda_farmers.py`. Every row carries `corpus_source_id`.
+
+- `data/farmers.csv`: One row per place, group and measure: farms, producers, land, products sold and net cash income.
+
+Original: https://www.nass.usda.gov/publications/agcensus/2022/online-resources/race-ethnicity-and-gender-profiles/colorado
 
 ## Read before using
 
 - Do not use USDA logos. Data is public domain; logos are not.
-- Counts in small counties may be withheld to avoid disclosing individual farms.
-- Linked, not copied yet. Free to copy (public domain); a fetch script will mirror it into data/.
+- A farm with producers of more than one group counts in each of them, and race is alone or in combination with other races. Do not add the groups together.
+- In many counties USDA publishes no figures for a group, usually because there are too few farms. Those rows are blank with a note.
+- Money and land figures cover the whole farm, not only the share of the producers in that group.
+- Read from the PDF profiles by the Corpus Initiative.
 
 ## Verification
 
-Checked 2026-12-19 by Claude (agent): Copied on 2026-12-19 from the matching Utah card: same national source, owner and license. The data stays with the owner; use the owner's tool and filter to Colorado.
+Checked 2026-12-22 by Claude (agent): Read the USDA public domain statement. Read the figures from the state and county PDF profiles and checked that county farms add up to the state total (in Colorado, to less, because six counties have no figures).
 
 Machine-readable versions: `source.yaml` (master), `dataset.jsonld` (schema.org / Croissant), `datapackage.json` (Frictionless).
 
@@ -8086,8 +8143,8 @@ Machine-readable versions: `source.yaml` (master), `dataset.jsonld` (schema.org 
 ---
 
 ---
-pretty_name: 'Idaho schools: discipline, advanced courses and staffing by race and
-  ethnicity (Civil Rights Data Collection, 2023-24)'
+pretty_name: Idaho students suspended from school by race and ethnicity, by district
+  (Civil Rights Data Collection, 2023-24)
 license: other
 tags:
 - education
@@ -8107,13 +8164,13 @@ license_name: licenseref-us-government-public-domain
 license_link: https://www.ed.gov/laws-and-policy/civil-rights-laws/civil-rights-data-collection-crdc/civil-rights-data/civil-rights-data-collection-crdc-2021-22-school-year
 ---
 
-# Idaho schools: discipline, advanced courses and staffing by race and ethnicity (Civil Rights Data Collection, 2023-24)
+# Idaho students suspended from school by race and ethnicity, by district (Civil Rights Data Collection, 2023-24)
 
 **Corpus ID:** `us-id-ed-crdc`  
-**Status:** seeded  
-**Data date:** Covers 2023 to 2024 · published 2026-08 · link checked 2026-12-19
+**Status:** mirrored  
+**Data date:** Covers 2023 to 2024 · published 2026-08 · copy pulled 2026-12-22
 
-For every Idaho public school: suspensions, expulsions, arrests, chronic absence, advanced courses, gifted programs and English learner services, each broken down by race, ethnicity, sex, disability and English learner status. Collected by the U.S. Department of Education's Office for Civil Rights.
+How many students of each race and ethnicity were suspended out of school in Idaho and each of its school districts, and the share that is of all their students. Collected by the U.S. Department of Education's Office for Civil Rights. The owner's files also cover expulsions, arrests, advanced courses and more, down to each school.
 
 ## Who owns this data
 
@@ -8122,7 +8179,7 @@ For every Idaho public school: suspensions, expulsions, arrests, chronic absence
 ## How to cite it
 
 ```
-U.S. Department of Education, Office for Civil Rights. Civil Rights Data Collection, 2023-24, Idaho. Retrieved [date of retrieval] from https://civilrightsdata.ed.gov/data. Accessed via the Corpus Initiative, ID us-id-ed-crdc.
+U.S. Department of Education, Office for Civil Rights. Civil Rights Data Collection, 2023-24, Idaho. Retrieved 2026-12-22 from https://civilrightsdata.ed.gov/data. Accessed via the Corpus Initiative, ID us-id-ed-crdc.
 ```
 
 ## License
@@ -8135,29 +8192,36 @@ Owner's terms, as checked: "The 2021-22 public-use data file, User's Manual and 
 
 - Layers: education, civic
 - Communities: hispanic-latino, american-indian-alaska-native, native-hawaiian-pacific-islander, black-african-american, asian, multiracial, white-non-hispanic, english-learners
-- Place: Idaho (US-ID), at state, district, school level
+- Place: Idaho (US-ID), at state, district level
 - Time: 2023 to 2024 (CRDC 2023-24 school year, posted without announcement around late August 2026 (Education Week, Sept 2, 2026))
 
 ## How old is this data
 
 - Period the data covers: 2023 to 2024
 - Published by the owner: 2026-08
-- Link last checked: 2026-12-19 (we hold no copy)
+- Our copy pulled: 2026-12-22
 - Owner updates it: every two years
 
 ## Get the data
 
-Link-only. The data stays with the owner: https://civilrightsdata.ed.gov/data
+We keep a copy here, pulled by `tools/fetch_crdc_suspensions.py`. Every row carries `corpus_source_id`.
+
+- `data/suspensions.csv`: One row per place, group and measure: students, students suspended out of school, and the suspension rate.
+
+Original: https://civilrightsdata.ed.gov/data
 
 ## Read before using
 
+- A higher suspension rate does not prove unfair treatment by itself. These figures do not say why students were suspended.
+- Counts students with at least one out-of-school suspension, with or without a disability. Schools are added up by the Corpus Initiative.
+- The owner makes small random changes to student counts to protect privacy (described in its 2021-22 manual), so figures can be off by a few students.
+- Students reported as nonbinary are not in these figures. The owner withheld those counts for 2023-24.
+- To protect students, district counts of 1 to 4 are left blank with a note, there is no rate under 30 students, and figures for single schools are not copied here.
 - Use only the public-use file. The restricted-use file needs an NCES license and will never be in the corpus.
-- Small counts are altered to protect student privacy; read the Data Notes.
-- Linked, not copied yet. Free to copy (public domain); a fetch script will mirror it into data/.
 
 ## Verification
 
-Checked 2026-12-19 by Claude (agent): Copied on 2026-12-19 from the matching Utah card: same national source, owner and license. The data stays with the owner; use the owner's tool and filter to Idaho.
+Checked 2026-12-22 by Claude (agent): Pulled the 2023-24 public-use file and added schools up to districts and states. The same count for the whole country gives 2.53 million suspended students, 5% of all, matching the 2.5 million and 5% reported by NPR and K-12 Dive. No published state total was found to compare with.
 
 Machine-readable versions: `source.yaml` (master), `dataset.jsonld` (schema.org / Croissant), `datapackage.json` (Frictionless).
 
@@ -8165,7 +8229,7 @@ Machine-readable versions: `source.yaml` (master), `dataset.jsonld` (schema.org 
 ---
 
 ---
-pretty_name: Idaho hate crime incidents by bias motivation (FBI Hate Crime Statistics)
+pretty_name: Idaho hate crime incidents by bias, 1991 to 2025 (FBI Hate Crime Statistics)
 license: other
 tags:
 - civic
@@ -8184,13 +8248,13 @@ license_name: licenseref-us-government-public-domain
 license_link: https://catalog.data.gov/dataset/hate-crime-statistics
 ---
 
-# Idaho hate crime incidents by bias motivation (FBI Hate Crime Statistics)
+# Idaho hate crime incidents by bias, 1991 to 2025 (FBI Hate Crime Statistics)
 
 **Corpus ID:** `us-id-fbi-hate-crime`  
-**Status:** seeded  
-**Data date:** Covers 1996 to 2025 · published 2026-08 · link checked 2026-12-19
+**Status:** mirrored  
+**Data date:** Covers 1991 to 2025 · published 2026-08 · copy pulled 2026-12-22
 
-Hate crime incidents reported by Idaho law enforcement agencies, by bias motivation (such as anti-Black, anti-Hispanic, anti-Asian, anti-American Indian, anti-Arab, anti-Jewish), offense type and agency.
+Hate crime incidents reported by Idaho law enforcement each year, by the bias behind them (such as anti-Black, anti-Hispanic, anti-Asian, anti-American Indian, anti-Arab, anti-Jewish), counted from the FBI's incident file.
 
 ## Who owns this data
 
@@ -8199,7 +8263,7 @@ Hate crime incidents reported by Idaho law enforcement agencies, by bias motivat
 ## How to cite it
 
 ```
-Federal Bureau of Investigation. Hate Crime Statistics, Idaho, {year}. Uniform Crime Reporting Program. Retrieved [date of retrieval] from https://cde.ucr.cjis.gov/. Accessed via the Corpus Initiative, ID us-id-fbi-hate-crime.
+Federal Bureau of Investigation. Hate Crime Statistics, Idaho, 1991 to 2025. Uniform Crime Reporting Program. Retrieved 2026-12-22 from https://cde.ucr.cjis.gov/. Accessed via the Corpus Initiative, ID us-id-fbi-hate-crime.
 ```
 
 ## License
@@ -8212,29 +8276,35 @@ Owner's terms, as checked: "data.gov record (publisher: Federal Bureau of Invest
 
 - Layers: civic, social
 - Communities: hispanic-latino, american-indian-alaska-native, native-hawaiian-pacific-islander, black-african-american, asian, multiracial, white-non-hispanic
-- Place: Idaho (US-ID), at state, agency level
-- Time: 1996 to 2025 (FBI Hate Crime Statistics, 2025 data (released August 2026, per news coverage Aug 17-18, 2026))
+- Place: Idaho (US-ID), at state level
+- Time: 1991 to 2025 (FBI Hate Crime Statistics, 2025 data (released August 2026, per news coverage Aug 17-18, 2026))
 
 ## How old is this data
 
-- Period the data covers: 1996 to 2025
+- Period the data covers: 1991 to 2025
 - Published by the owner: 2026-08
-- Link last checked: 2026-12-19 (we hold no copy)
+- Our copy pulled: 2026-12-22
 - Owner updates it: yearly
 
 ## Get the data
 
-Link-only. The data stays with the owner: https://cde.ucr.cjis.gov/LATEST/webapp/#/pages/downloads
+We keep a copy here, pulled by `tools/fetch_fbi_hate_crime.py`. Every row carries `corpus_source_id`.
+
+- `data/hate_crimes.csv`: One row per year and bias, with the number of incidents reported in the state.
+
+Original: https://cde.ucr.cjis.gov/LATEST/webapp/#/pages/downloads
 
 ## Read before using
 
-- Counts depend on which agencies report each year; a rise or fall can reflect reporting, not crime.
+- Many hate crimes are never reported, and which agencies report changes from year to year. A rise or fall can reflect reporting, not crime, and a low count does not mean a group is safe.
+- An incident with more than one bias counts under each of them, so the biases can add up to more than all incidents.
 - Describes the bias of offenders against a group, not the size of the group.
-- Linked, not copied yet. Free to copy (public domain); a fetch script will mirror it into data/.
+- The FBI updates past years as late reports arrive, so earlier years can differ from its first published reports.
+- Counted by the Corpus Initiative from the FBI's file. Single incidents are not copied here.
 
 ## Verification
 
-Checked 2026-12-19 by Claude (agent): Copied on 2026-12-19 from the matching Utah card: same national source, owner and license. The data stays with the owner; use the owner's tool and filter to Idaho.
+Checked 2026-12-22 by Claude (agent): Read the data.gov record (public domain label). Counted the FBI incident file and checked that its 2025 total for the whole country, 10,881 incidents, equals the figure in the FBI's 2025 summary report.
 
 Machine-readable versions: `source.yaml` (master), `dataset.jsonld` (schema.org / Croissant), `datapackage.json` (Frictionless).
 
@@ -8489,8 +8559,8 @@ Machine-readable versions: `source.yaml` (master), `dataset.jsonld` (schema.org 
 ---
 
 ---
-pretty_name: Idaho farmers and ranchers by race, ethnicity and sex (2022 Census of
-  Agriculture)
+pretty_name: Idaho farms and farmers by race and ethnicity, by county (2022 Census
+  of Agriculture)
 license: other
 tags:
 - economic
@@ -8509,13 +8579,13 @@ license_name: licenseref-us-government-public-domain
 license_link: https://usda.gov/policies-and-links
 ---
 
-# Idaho farmers and ranchers by race, ethnicity and sex (2022 Census of Agriculture)
+# Idaho farms and farmers by race and ethnicity, by county (2022 Census of Agriculture)
 
 **Corpus ID:** `us-id-usda-agcensus-2022-race`  
-**Status:** seeded  
-**Data date:** Covers 2022 · published 2024-02 · link checked 2026-12-19
+**Status:** mirrored  
+**Data date:** Covers 2022 · published 2024-02 · copy pulled 2026-12-22
 
-Number of Idaho farm producers and farms, land and sales, for American Indian or Alaska Native, Asian, Black, Native Hawaiian or Pacific Islander, Hispanic, multiracial and white producers, statewide and for each county, from USDA's 2022 Census of Agriculture race, ethnicity and gender profiles.
+How many farms in Idaho and each of its counties are run by producers of each race and ethnicity, with their land, sales and income, from USDA's 2022 Census of Agriculture race, ethnicity and gender profiles.
 
 ## Who owns this data
 
@@ -8524,7 +8594,7 @@ Number of Idaho farm producers and farms, land and sales, for American Indian or
 ## How to cite it
 
 ```
-U.S. Department of Agriculture, National Agricultural Statistics Service. 2022 Census of Agriculture, Race, Ethnicity and Gender Profiles: Idaho. Retrieved [date of retrieval] from https://www.nass.usda.gov/Publications/AgCensus/2022/. Accessed via the Corpus Initiative, ID us-id-usda-agcensus-2022-race.
+U.S. Department of Agriculture, National Agricultural Statistics Service. 2022 Census of Agriculture, Race, Ethnicity and Gender Profiles: Idaho. Retrieved 2026-12-22 from https://www.nass.usda.gov/Publications/AgCensus/2022/. Accessed via the Corpus Initiative, ID us-id-usda-agcensus-2022-race.
 ```
 
 ## License
@@ -8544,22 +8614,28 @@ Owner's terms, as checked: "Most information presented on the USDA Web site is c
 
 - Period the data covers: 2022
 - Published by the owner: 2024-02
-- Link last checked: 2026-12-19 (we hold no copy)
+- Our copy pulled: 2026-12-22
 - Owner updates it: every five years (2027 next)
 
 ## Get the data
 
-Link-only. The data stays with the owner: https://nass.usda.gov/Publications/AgCensus/2022/Online_Resources/Race,_Ethnicity_and_Gender_Profiles/Idaho/cpd16000.pdf
+We keep a copy here, pulled by `tools/fetch_usda_farmers.py`. Every row carries `corpus_source_id`.
+
+- `data/farmers.csv`: One row per place, group and measure: farms, producers, land, products sold and net cash income.
+
+Original: https://www.nass.usda.gov/publications/agcensus/2022/online-resources/race-ethnicity-and-gender-profiles/idaho
 
 ## Read before using
 
 - Do not use USDA logos. Data is public domain; logos are not.
-- Counts in small counties may be withheld to avoid disclosing individual farms.
-- Linked, not copied yet. Free to copy (public domain); a fetch script will mirror it into data/.
+- A farm with producers of more than one group counts in each of them, and race is alone or in combination with other races. Do not add the groups together.
+- In many counties USDA publishes no figures for a group, usually because there are too few farms. Those rows are blank with a note.
+- Money and land figures cover the whole farm, not only the share of the producers in that group.
+- Read from the PDF profiles by the Corpus Initiative.
 
 ## Verification
 
-Checked 2026-12-19 by Claude (agent): Copied on 2026-12-19 from the matching Utah card: same national source, owner and license. The data stays with the owner; use the owner's tool and filter to Idaho.
+Checked 2026-12-22 by Claude (agent): Read the USDA public domain statement. Read the figures from the state and county PDF profiles and checked that county farms add up to the state total (in Colorado, to less, because six counties have no figures).
 
 Machine-readable versions: `source.yaml` (master), `dataset.jsonld` (schema.org / Croissant), `datapackage.json` (Frictionless).
 
@@ -10168,8 +10244,8 @@ Machine-readable versions: `source.yaml` (master), `dataset.jsonld` (schema.org 
 ---
 
 ---
-pretty_name: 'Wyoming schools: discipline, advanced courses and staffing by race and
-  ethnicity (Civil Rights Data Collection, 2023-24)'
+pretty_name: Wyoming students suspended from school by race and ethnicity, by district
+  (Civil Rights Data Collection, 2023-24)
 license: other
 tags:
 - education
@@ -10189,13 +10265,13 @@ license_name: licenseref-us-government-public-domain
 license_link: https://www.ed.gov/laws-and-policy/civil-rights-laws/civil-rights-data-collection-crdc/civil-rights-data/civil-rights-data-collection-crdc-2021-22-school-year
 ---
 
-# Wyoming schools: discipline, advanced courses and staffing by race and ethnicity (Civil Rights Data Collection, 2023-24)
+# Wyoming students suspended from school by race and ethnicity, by district (Civil Rights Data Collection, 2023-24)
 
 **Corpus ID:** `us-wy-ed-crdc`  
-**Status:** seeded  
-**Data date:** Covers 2023 to 2024 · published 2026-08 · link checked 2026-12-19
+**Status:** mirrored  
+**Data date:** Covers 2023 to 2024 · published 2026-08 · copy pulled 2026-12-22
 
-For every Wyoming public school: suspensions, expulsions, arrests, chronic absence, advanced courses, gifted programs and English learner services, each broken down by race, ethnicity, sex, disability and English learner status. Collected by the U.S. Department of Education's Office for Civil Rights.
+How many students of each race and ethnicity were suspended out of school in Wyoming and each of its school districts, and the share that is of all their students. Collected by the U.S. Department of Education's Office for Civil Rights. The owner's files also cover expulsions, arrests, advanced courses and more, down to each school.
 
 ## Who owns this data
 
@@ -10204,7 +10280,7 @@ For every Wyoming public school: suspensions, expulsions, arrests, chronic absen
 ## How to cite it
 
 ```
-U.S. Department of Education, Office for Civil Rights. Civil Rights Data Collection, 2023-24, Wyoming. Retrieved [date of retrieval] from https://civilrightsdata.ed.gov/data. Accessed via the Corpus Initiative, ID us-wy-ed-crdc.
+U.S. Department of Education, Office for Civil Rights. Civil Rights Data Collection, 2023-24, Wyoming. Retrieved 2026-12-22 from https://civilrightsdata.ed.gov/data. Accessed via the Corpus Initiative, ID us-wy-ed-crdc.
 ```
 
 ## License
@@ -10217,29 +10293,36 @@ Owner's terms, as checked: "The 2021-22 public-use data file, User's Manual and 
 
 - Layers: education, civic
 - Communities: hispanic-latino, american-indian-alaska-native, native-hawaiian-pacific-islander, black-african-american, asian, multiracial, white-non-hispanic, english-learners
-- Place: Wyoming (US-WY), at state, district, school level
+- Place: Wyoming (US-WY), at state, district level
 - Time: 2023 to 2024 (CRDC 2023-24 school year, posted without announcement around late August 2026 (Education Week, Sept 2, 2026))
 
 ## How old is this data
 
 - Period the data covers: 2023 to 2024
 - Published by the owner: 2026-08
-- Link last checked: 2026-12-19 (we hold no copy)
+- Our copy pulled: 2026-12-22
 - Owner updates it: every two years
 
 ## Get the data
 
-Link-only. The data stays with the owner: https://civilrightsdata.ed.gov/data
+We keep a copy here, pulled by `tools/fetch_crdc_suspensions.py`. Every row carries `corpus_source_id`.
+
+- `data/suspensions.csv`: One row per place, group and measure: students, students suspended out of school, and the suspension rate.
+
+Original: https://civilrightsdata.ed.gov/data
 
 ## Read before using
 
+- A higher suspension rate does not prove unfair treatment by itself. These figures do not say why students were suspended.
+- Counts students with at least one out-of-school suspension, with or without a disability. Schools are added up by the Corpus Initiative.
+- The owner makes small random changes to student counts to protect privacy (described in its 2021-22 manual), so figures can be off by a few students.
+- Students reported as nonbinary are not in these figures. The owner withheld those counts for 2023-24.
+- To protect students, district counts of 1 to 4 are left blank with a note, there is no rate under 30 students, and figures for single schools are not copied here.
 - Use only the public-use file. The restricted-use file needs an NCES license and will never be in the corpus.
-- Small counts are altered to protect student privacy; read the Data Notes.
-- Linked, not copied yet. Free to copy (public domain); a fetch script will mirror it into data/.
 
 ## Verification
 
-Checked 2026-12-19 by Claude (agent): Copied on 2026-12-19 from the matching Utah card: same national source, owner and license. The data stays with the owner; use the owner's tool and filter to Wyoming.
+Checked 2026-12-22 by Claude (agent): Pulled the 2023-24 public-use file and added schools up to districts and states. The same count for the whole country gives 2.53 million suspended students, 5% of all, matching the 2.5 million and 5% reported by NPR and K-12 Dive. No published state total was found to compare with.
 
 Machine-readable versions: `source.yaml` (master), `dataset.jsonld` (schema.org / Croissant), `datapackage.json` (Frictionless).
 
@@ -10247,7 +10330,7 @@ Machine-readable versions: `source.yaml` (master), `dataset.jsonld` (schema.org 
 ---
 
 ---
-pretty_name: Wyoming hate crime incidents by bias motivation (FBI Hate Crime Statistics)
+pretty_name: Wyoming hate crime incidents by bias, 1992 to 2025 (FBI Hate Crime Statistics)
 license: other
 tags:
 - civic
@@ -10266,13 +10349,13 @@ license_name: licenseref-us-government-public-domain
 license_link: https://catalog.data.gov/dataset/hate-crime-statistics
 ---
 
-# Wyoming hate crime incidents by bias motivation (FBI Hate Crime Statistics)
+# Wyoming hate crime incidents by bias, 1992 to 2025 (FBI Hate Crime Statistics)
 
 **Corpus ID:** `us-wy-fbi-hate-crime`  
-**Status:** seeded  
-**Data date:** Covers 1996 to 2025 · published 2026-08 · link checked 2026-12-19
+**Status:** mirrored  
+**Data date:** Covers 1992 to 2025 · published 2026-08 · copy pulled 2026-12-22
 
-Hate crime incidents reported by Wyoming law enforcement agencies, by bias motivation (such as anti-Black, anti-Hispanic, anti-Asian, anti-American Indian, anti-Arab, anti-Jewish), offense type and agency.
+Hate crime incidents reported by Wyoming law enforcement each year, by the bias behind them (such as anti-Black, anti-Hispanic, anti-Asian, anti-American Indian, anti-Arab, anti-Jewish), counted from the FBI's incident file.
 
 ## Who owns this data
 
@@ -10281,7 +10364,7 @@ Hate crime incidents reported by Wyoming law enforcement agencies, by bias motiv
 ## How to cite it
 
 ```
-Federal Bureau of Investigation. Hate Crime Statistics, Wyoming, {year}. Uniform Crime Reporting Program. Retrieved [date of retrieval] from https://cde.ucr.cjis.gov/. Accessed via the Corpus Initiative, ID us-wy-fbi-hate-crime.
+Federal Bureau of Investigation. Hate Crime Statistics, Wyoming, 1991 to 2025. Uniform Crime Reporting Program. Retrieved 2026-12-22 from https://cde.ucr.cjis.gov/. Accessed via the Corpus Initiative, ID us-wy-fbi-hate-crime.
 ```
 
 ## License
@@ -10294,29 +10377,35 @@ Owner's terms, as checked: "data.gov record (publisher: Federal Bureau of Invest
 
 - Layers: civic, social
 - Communities: hispanic-latino, american-indian-alaska-native, native-hawaiian-pacific-islander, black-african-american, asian, multiracial, white-non-hispanic
-- Place: Wyoming (US-WY), at state, agency level
-- Time: 1996 to 2025 (FBI Hate Crime Statistics, 2025 data (released August 2026, per news coverage Aug 17-18, 2026))
+- Place: Wyoming (US-WY), at state level
+- Time: 1992 to 2025 (FBI Hate Crime Statistics, 2025 data (released August 2026, per news coverage Aug 17-18, 2026))
 
 ## How old is this data
 
-- Period the data covers: 1996 to 2025
+- Period the data covers: 1992 to 2025
 - Published by the owner: 2026-08
-- Link last checked: 2026-12-19 (we hold no copy)
+- Our copy pulled: 2026-12-22
 - Owner updates it: yearly
 
 ## Get the data
 
-Link-only. The data stays with the owner: https://cde.ucr.cjis.gov/LATEST/webapp/#/pages/downloads
+We keep a copy here, pulled by `tools/fetch_fbi_hate_crime.py`. Every row carries `corpus_source_id`.
+
+- `data/hate_crimes.csv`: One row per year and bias, with the number of incidents reported in the state.
+
+Original: https://cde.ucr.cjis.gov/LATEST/webapp/#/pages/downloads
 
 ## Read before using
 
-- Counts depend on which agencies report each year; a rise or fall can reflect reporting, not crime.
+- Many hate crimes are never reported, and which agencies report changes from year to year. A rise or fall can reflect reporting, not crime, and a low count does not mean a group is safe.
+- An incident with more than one bias counts under each of them, so the biases can add up to more than all incidents.
 - Describes the bias of offenders against a group, not the size of the group.
-- Linked, not copied yet. Free to copy (public domain); a fetch script will mirror it into data/.
+- The FBI updates past years as late reports arrive, so earlier years can differ from its first published reports.
+- Counted by the Corpus Initiative from the FBI's file. Single incidents are not copied here.
 
 ## Verification
 
-Checked 2026-12-19 by Claude (agent): Copied on 2026-12-19 from the matching Utah card: same national source, owner and license. The data stays with the owner; use the owner's tool and filter to Wyoming.
+Checked 2026-12-22 by Claude (agent): Read the data.gov record (public domain label). Counted the FBI incident file and checked that its 2025 total for the whole country, 10,881 incidents, equals the figure in the FBI's 2025 summary report.
 
 Machine-readable versions: `source.yaml` (master), `dataset.jsonld` (schema.org / Croissant), `datapackage.json` (Frictionless).
 
@@ -10571,7 +10660,7 @@ Machine-readable versions: `source.yaml` (master), `dataset.jsonld` (schema.org 
 ---
 
 ---
-pretty_name: Wyoming farmers and ranchers by race, ethnicity and sex (2022 Census
+pretty_name: Wyoming farms and farmers by race and ethnicity, by county (2022 Census
   of Agriculture)
 license: other
 tags:
@@ -10591,13 +10680,13 @@ license_name: licenseref-us-government-public-domain
 license_link: https://usda.gov/policies-and-links
 ---
 
-# Wyoming farmers and ranchers by race, ethnicity and sex (2022 Census of Agriculture)
+# Wyoming farms and farmers by race and ethnicity, by county (2022 Census of Agriculture)
 
 **Corpus ID:** `us-wy-usda-agcensus-2022-race`  
-**Status:** seeded  
-**Data date:** Covers 2022 · published 2024-02 · link checked 2026-12-19
+**Status:** mirrored  
+**Data date:** Covers 2022 · published 2024-02 · copy pulled 2026-12-22
 
-Number of Wyoming farm producers and farms, land and sales, for American Indian or Alaska Native, Asian, Black, Native Hawaiian or Pacific Islander, Hispanic, multiracial and white producers, statewide and for each county, from USDA's 2022 Census of Agriculture race, ethnicity and gender profiles.
+How many farms in Wyoming and each of its counties are run by producers of each race and ethnicity, with their land, sales and income, from USDA's 2022 Census of Agriculture race, ethnicity and gender profiles.
 
 ## Who owns this data
 
@@ -10606,7 +10695,7 @@ Number of Wyoming farm producers and farms, land and sales, for American Indian 
 ## How to cite it
 
 ```
-U.S. Department of Agriculture, National Agricultural Statistics Service. 2022 Census of Agriculture, Race, Ethnicity and Gender Profiles: Wyoming. Retrieved [date of retrieval] from https://www.nass.usda.gov/Publications/AgCensus/2022/. Accessed via the Corpus Initiative, ID us-wy-usda-agcensus-2022-race.
+U.S. Department of Agriculture, National Agricultural Statistics Service. 2022 Census of Agriculture, Race, Ethnicity and Gender Profiles: Wyoming. Retrieved 2026-12-22 from https://www.nass.usda.gov/Publications/AgCensus/2022/. Accessed via the Corpus Initiative, ID us-wy-usda-agcensus-2022-race.
 ```
 
 ## License
@@ -10626,21 +10715,27 @@ Owner's terms, as checked: "Most information presented on the USDA Web site is c
 
 - Period the data covers: 2022
 - Published by the owner: 2024-02
-- Link last checked: 2026-12-19 (we hold no copy)
+- Our copy pulled: 2026-12-22
 - Owner updates it: every five years (2027 next)
 
 ## Get the data
 
-Link-only. The data stays with the owner: https://nass.usda.gov/Publications/AgCensus/2022/Online_Resources/Race,_Ethnicity_and_Gender_Profiles/Wyoming/cpd56000.pdf
+We keep a copy here, pulled by `tools/fetch_usda_farmers.py`. Every row carries `corpus_source_id`.
+
+- `data/farmers.csv`: One row per place, group and measure: farms, producers, land, products sold and net cash income.
+
+Original: https://www.nass.usda.gov/publications/agcensus/2022/online-resources/race-ethnicity-and-gender-profiles/wyoming
 
 ## Read before using
 
 - Do not use USDA logos. Data is public domain; logos are not.
-- Counts in small counties may be withheld to avoid disclosing individual farms.
-- Linked, not copied yet. Free to copy (public domain); a fetch script will mirror it into data/.
+- A farm with producers of more than one group counts in each of them, and race is alone or in combination with other races. Do not add the groups together.
+- In many counties USDA publishes no figures for a group, usually because there are too few farms. Those rows are blank with a note.
+- Money and land figures cover the whole farm, not only the share of the producers in that group.
+- Read from the PDF profiles by the Corpus Initiative.
 
 ## Verification
 
-Checked 2026-12-19 by Claude (agent): Copied on 2026-12-19 from the matching Utah card: same national source, owner and license. The data stays with the owner; use the owner's tool and filter to Wyoming.
+Checked 2026-12-22 by Claude (agent): Read the USDA public domain statement. Read the figures from the state and county PDF profiles and checked that county farms add up to the state total (in Colorado, to less, because six counties have no figures).
 
 Machine-readable versions: `source.yaml` (master), `dataset.jsonld` (schema.org / Croissant), `datapackage.json` (Frictionless).

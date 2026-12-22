@@ -1,5 +1,5 @@
 ---
-pretty_name: Utah hate crime incidents by bias motivation (FBI Hate Crime Statistics)
+pretty_name: Utah hate crime incidents by bias, 1992 to 2025 (FBI Hate Crime Statistics)
 license: other
 tags:
 - civic
@@ -18,13 +18,13 @@ license_name: licenseref-us-government-public-domain
 license_link: https://catalog.data.gov/dataset/hate-crime-statistics
 ---
 
-# Utah hate crime incidents by bias motivation (FBI Hate Crime Statistics)
+# Utah hate crime incidents by bias, 1992 to 2025 (FBI Hate Crime Statistics)
 
 **Corpus ID:** `us-ut-fbi-hate-crime`  
-**Status:** seeded  
-**Data date:** Covers 1996 to 2025 · published 2026-08 · link checked 2026-12-18
+**Status:** mirrored  
+**Data date:** Covers 1992 to 2025 · published 2026-08 · copy pulled 2026-12-22
 
-Hate crime incidents reported by Utah law enforcement agencies, by bias motivation (such as anti-Black, anti-Hispanic, anti-Asian, anti-American Indian, anti-Arab, anti-Jewish), offense type and agency.
+Hate crime incidents reported by Utah law enforcement each year, by the bias behind them (such as anti-Black, anti-Hispanic, anti-Asian, anti-American Indian, anti-Arab, anti-Jewish), counted from the FBI's incident file.
 
 ## Who owns this data
 
@@ -33,7 +33,7 @@ Hate crime incidents reported by Utah law enforcement agencies, by bias motivati
 ## How to cite it
 
 ```
-Federal Bureau of Investigation. Hate Crime Statistics, Utah, {year}. Uniform Crime Reporting Program. Retrieved [date of retrieval] from https://cde.ucr.cjis.gov/. Accessed via the Corpus Initiative, ID us-ut-fbi-hate-crime.
+Federal Bureau of Investigation. Hate Crime Statistics, Utah, 1991 to 2025. Uniform Crime Reporting Program. Retrieved 2026-12-22 from https://cde.ucr.cjis.gov/. Accessed via the Corpus Initiative, ID us-ut-fbi-hate-crime.
 ```
 
 ## License
@@ -46,28 +46,34 @@ Owner's terms, as checked: "data.gov record (publisher: Federal Bureau of Invest
 
 - Layers: civic, social
 - Communities: hispanic-latino, american-indian-alaska-native, native-hawaiian-pacific-islander, black-african-american, asian, multiracial, white-non-hispanic
-- Place: Utah (US-UT), at state, agency level
-- Time: 1996 to 2025 (FBI Hate Crime Statistics, 2025 data (released August 2026, per news coverage Aug 17-18, 2026))
+- Place: Utah (US-UT), at state level
+- Time: 1992 to 2025 (FBI Hate Crime Statistics, 2025 data (released August 2026, per news coverage Aug 17-18, 2026))
 
 ## How old is this data
 
-- Period the data covers: 1996 to 2025
+- Period the data covers: 1992 to 2025
 - Published by the owner: 2026-08
-- Link last checked: 2026-12-18 (we hold no copy)
+- Our copy pulled: 2026-12-22
 - Owner updates it: yearly
 
 ## Get the data
 
-Link-only. The data stays with the owner: https://cde.ucr.cjis.gov/LATEST/webapp/#/pages/downloads
+We keep a copy here, pulled by `tools/fetch_fbi_hate_crime.py`. Every row carries `corpus_source_id`.
+
+- `data/hate_crimes.csv`: One row per year and bias, with the number of incidents reported in the state.
+
+Original: https://cde.ucr.cjis.gov/LATEST/webapp/#/pages/downloads
 
 ## Read before using
 
-- Counts depend on which agencies report each year; a rise or fall can reflect reporting, not crime.
+- Many hate crimes are never reported, and which agencies report changes from year to year. A rise or fall can reflect reporting, not crime, and a low count does not mean a group is safe.
+- An incident with more than one bias counts under each of them, so the biases can add up to more than all incidents.
 - Describes the bias of offenders against a group, not the size of the group.
-- Linked, not copied yet. Free to copy (public domain); a fetch script will mirror it into data/.
+- The FBI updates past years as late reports arrive, so earlier years can differ from its first published reports.
+- Counted by the Corpus Initiative from the FBI's file. Single incidents are not copied here.
 
 ## Verification
 
-Checked 2026-12-18 by Claude (agent): Read the data.gov record: explicit U.S. public domain license, publisher FBI.
+Checked 2026-12-22 by Claude (agent): Read the data.gov record (public domain label). Counted the FBI incident file and checked that its 2025 total for the whole country, 10,881 incidents, equals the figure in the FBI's 2025 summary report.
 
 Machine-readable versions: `source.yaml` (master), `dataset.jsonld` (schema.org / Croissant), `datapackage.json` (Frictionless).

@@ -1,0 +1,11 @@
+{
+  "retrieved": "2026-12-22",
+  "source_request": "https://www.nass.usda.gov/sites/default/files/publications/agcensus/2022/Online_Resources/Race,_Ethnicity_and_Gender_Profiles/Utah/",
+  "files": [
+    {
+      "path": "data/farmers.csv",
+      "sha256": "8d6ccd87607649e9599fd6e7793043043ca23abec5ec14529aa332ef47474479",
+      "bytes": 46810
+    }
+  ]
+}

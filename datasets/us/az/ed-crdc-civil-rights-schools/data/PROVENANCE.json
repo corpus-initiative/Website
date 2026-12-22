@@ -1,0 +1,11 @@
+{
+  "retrieved": "2026-12-22",
+  "source_request": "https://civilrightsdata.ed.gov/assets/ocr/docs/2023-24-crdc-data.zip",
+  "files": [
+    {
+      "path": "data/suspensions.csv",
+      "sha256": "1284623d6780aa0a8db3dd536179dd2224a9a4cfc6cb2663331cbda7ca8f99e8",
+      "bytes": 1651678
+    }
+  ]
+}

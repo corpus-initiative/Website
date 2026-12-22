@@ -1,0 +1,11 @@
+{
+  "retrieved": "2026-12-22",
+  "source_request": "https://www.nass.usda.gov/sites/default/files/publications/agcensus/2022/Online_Resources/Race,_Ethnicity_and_Gender_Profiles/Idaho/",
+  "files": [
+    {
+      "path": "data/farmers.csv",
+      "sha256": "b8923be8f11fc41243c4bf4052658bef0bf39cfbad859b13cf4b0bc89e7ea117",
+      "bytes": 73684
+    }
+  ]
+}

@@ -1,8 +1,8 @@
 id: us-az-ed-crdc
-title: 'Arizona schools: discipline, advanced courses and staffing by race and ethnicity (Civil Rights Data Collection, 2023-24)'
-description: 'For every Arizona public school: suspensions, expulsions, arrests, chronic absence, advanced courses, gifted
-  programs and English learner services, each broken down by race, ethnicity, sex, disability and English learner status.
-  Collected by the U.S. Department of Education''s Office for Civil Rights.'
+title: Arizona students suspended from school by race and ethnicity, by district (Civil Rights Data Collection, 2023-24)
+description: How many students of each race and ethnicity were suspended out of school in Arizona and each of its school districts, and the share that
+  is of all their students. Collected by the U.S. Department of Education's Office for Civil Rights. The owner's files also cover
+  expulsions, arrests, advanced courses and more, down to each school.
 layers:
 - education
 - civic
@@ -22,7 +22,6 @@ geography:
   levels:
   - state
   - district
-  - school
 time:
   start: '2023'
   end: '2024'
@@ -42,17 +41,27 @@ license:
   terms_quote: The 2021-22 public-use data file, User's Manual and Data Notes are published for download at civilrightsdata.ed.gov/data;
     only the separate restricted-use file needs an NCES license.
 distribution:
-  mode: link-only
+  mode: mirror
   access_url: https://civilrightsdata.ed.gov/data
+  fetch_script: tools/fetch_crdc_suspensions.py
+  files:
+  - path: data/suspensions.csv
+    format: text/csv
+    description: 'One row per place, group and measure: students, students suspended out of school, and the suspension rate.'
 source_url: https://civilrightsdata.ed.gov/
 citation:
   text: U.S. Department of Education, Office for Civil Rights. Civil Rights Data Collection, 2023-24, Arizona. Retrieved {retrieved}
     from https://civilrightsdata.ed.gov/data
-  retrieved: null
+  retrieved: "2026-12-22"
 caveats:
+- A higher suspension rate does not prove unfair treatment by itself. These figures do not say why students were suspended.
+- Counts students with at least one out-of-school suspension, with or without a disability. Schools are added up by the Corpus Initiative.
+- The owner makes small random changes to student counts to protect privacy (described in its 2021-22 manual), so figures can be off by a
+  few students.
+- Students reported as nonbinary are not in these figures. The owner withheld those counts for 2023-24.
+- To protect students, district counts of 1 to 4 are left blank with a note, there is no rate under 30 students, and figures for single
+  schools are not copied here.
 - Use only the public-use file. The restricted-use file needs an NCES license and will never be in the corpus.
-- Small counts are altered to protect student privacy; read the Data Notes.
-- Linked, not copied yet. Free to copy (public domain); a fetch script will mirror it into data/.
 keywords:
 - Arizona
 - schools
@@ -61,9 +70,10 @@ keywords:
 - advanced placement
 - race
 - ethnicity
-status: seeded
+status: mirrored
 checked:
-  date: '2026-12-19'
+  date: '2026-12-22'
   by: Claude (agent)
-  what: 'Copied on 2026-12-19 from the matching Utah card: same national source, owner and license. The data stays with the
-    owner; use the owner''s tool and filter to Arizona.'
+  what: Pulled the 2023-24 public-use file and added schools up to districts and states. The same
+    count for the whole country gives 2.53 million suspended students, 5% of all, matching the 2.5 million and 5% reported by NPR and K-12 Dive.
+    No published state total was found to compare with.

@@ -1,8 +1,7 @@
 id: us-ut-usda-agcensus-2022-race
-title: Utah farmers and ranchers by race, ethnicity and sex (2022 Census of Agriculture)
-description: Number of Utah farm producers and farms, land and sales, for American Indian or Alaska Native, Asian, Black,
-  Native Hawaiian or Pacific Islander, Hispanic, multiracial and white producers, statewide and for each county, from USDA's
-  2022 Census of Agriculture race, ethnicity and gender profiles.
+title: Utah farms and farmers by race and ethnicity, by county (2022 Census of Agriculture)
+description: How many farms in Utah and each of its counties are run by producers of each race and ethnicity, with their land, sales and
+  income, from USDA's 2022 Census of Agriculture race, ethnicity and gender profiles.
 layers:
 - economic
 - cultural
@@ -41,17 +40,25 @@ license:
     may be freely distributed or copied, but use of appropriate byline/photo/image credits is requested. Cite as U.S. Department
     of Agriculture.
 distribution:
-  mode: link-only
-  access_url: https://nass.usda.gov/Publications/AgCensus/2022/Online_Resources/Race,_Ethnicity_and_Gender_Profiles/Utah/cpd49000.pdf
+  mode: mirror
+  access_url: https://www.nass.usda.gov/publications/agcensus/2022/online-resources/race-ethnicity-and-gender-profiles/utah
+  fetch_script: tools/fetch_usda_farmers.py
+  files:
+  - path: data/farmers.csv
+    format: text/csv
+    description: 'One row per place, group and measure: farms, producers, land, products sold and net cash income.'
 source_url: https://www.nass.usda.gov/Publications/AgCensus/2022/
 citation:
   text: 'U.S. Department of Agriculture, National Agricultural Statistics Service. 2022 Census of Agriculture, Race, Ethnicity
     and Gender Profiles: Utah. Retrieved {retrieved} from https://www.nass.usda.gov/Publications/AgCensus/2022/'
-  retrieved: null
+  retrieved: "2026-12-22"
 caveats:
 - Do not use USDA logos. Data is public domain; logos are not.
-- Counts in small counties may be withheld to avoid disclosing individual farms.
-- Linked, not copied yet. Free to copy (public domain); a fetch script will mirror it into data/.
+- A farm with producers of more than one group counts in each of them, and race is alone or in combination with other races. Do not add the
+  groups together.
+- In many counties USDA publishes no figures for a group, usually because there are too few farms. Those rows are blank with a note.
+- Money and land figures cover the whole farm, not only the share of the producers in that group.
+- Read from the PDF profiles by the Corpus Initiative.
 keywords:
 - Utah
 - agriculture
@@ -60,9 +67,9 @@ keywords:
 - Census of Agriculture
 - race
 - ethnicity
-status: seeded
+status: mirrored
 checked:
-  date: '2026-12-17'
+  date: '2026-12-22'
   by: Claude (agent)
-  what: Read USDA's copyright statement (public domain, credit requested) and found the Utah state and county profiles on
-    nass.usda.gov.
+  what: Read the USDA public domain statement. Read the figures from the state and county PDF profiles and checked that county farms add up
+    to the state total (in Colorado, to less, because six counties have no figures).

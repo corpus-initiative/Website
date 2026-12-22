@@ -1,0 +1,11 @@
+{
+  "retrieved": "2026-12-22",
+  "source_request": "https://cde.ucr.cjis.gov/LATEST/s3/signedurl?key=additional-datasets/hate-crime/hate_crime.zip",
+  "files": [
+    {
+      "path": "data/hate_crimes.csv",
+      "sha256": "8d8a2b678ee4455e08d8551f59efd3c824972afb568e7ff1c2887b4130881ea5",
+      "bytes": 15328
+    }
+  ]
+}

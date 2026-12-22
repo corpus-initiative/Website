@@ -7,8 +7,8 @@
   "@type": "Dataset",
   "@id": "https://corpusinitiative.com/datasets/us/az/usda-agcensus-2022-producer-race/",
   "identifier": "us-az-usda-agcensus-2022-race",
-  "name": "Arizona farmers and ranchers by race, ethnicity and sex (2022 Census of Agriculture)",
-  "description": "Number of Arizona farm producers and farms, land and sales, for American Indian or Alaska Native, Asian, Black, Native Hawaiian or Pacific Islander, Hispanic, multiracial and white producers, statewide and for each county, from USDA's 2022 Census of Agriculture race, ethnicity and gender profiles.",
+  "name": "Arizona farms and farmers by race and ethnicity, by county (2022 Census of Agriculture)",
+  "description": "How many farms in Arizona and each of its counties are run by producers of each race and ethnicity, with their land, sales and income, from USDA's 2022 Census of Agriculture race, ethnicity and gender profiles.",
   "url": "https://corpusinitiative.com/datasets/us/az/usda-agcensus-2022-producer-race/",
   "sameAs": "https://www.nass.usda.gov/Publications/AgCensus/2022/",
   "isBasedOn": "https://www.nass.usda.gov/Publications/AgCensus/2022/",
@@ -27,8 +27,8 @@
     "url": "https://corpusinitiative.com"
   },
   "license": "https://usda.gov/policies-and-links",
-  "citation": "U.S. Department of Agriculture, National Agricultural Statistics Service. 2022 Census of Agriculture, Race, Ethnicity and Gender Profiles: Arizona. Retrieved [date of retrieval] from https://www.nass.usda.gov/Publications/AgCensus/2022/. Accessed via the Corpus Initiative, ID us-az-usda-agcensus-2022-race.",
-  "creditText": "U.S. Department of Agriculture, National Agricultural Statistics Service. 2022 Census of Agriculture, Race, Ethnicity and Gender Profiles: Arizona. Retrieved [date of retrieval] from https://www.nass.usda.gov/Publications/AgCensus/2022/. Accessed via the Corpus Initiative, ID us-az-usda-agcensus-2022-race.",
+  "citation": "U.S. Department of Agriculture, National Agricultural Statistics Service. 2022 Census of Agriculture, Race, Ethnicity and Gender Profiles: Arizona. Retrieved 2026-12-22 from https://www.nass.usda.gov/Publications/AgCensus/2022/. Accessed via the Corpus Initiative, ID us-az-usda-agcensus-2022-race.",
+  "creditText": "U.S. Department of Agriculture, National Agricultural Statistics Service. 2022 Census of Agriculture, Race, Ethnicity and Gender Profiles: Arizona. Retrieved 2026-12-22 from https://www.nass.usda.gov/Publications/AgCensus/2022/. Accessed via the Corpus Initiative, ID us-az-usda-agcensus-2022-race.",
   "keywords": [
     "Arizona",
     "agriculture",
@@ -54,15 +54,15 @@
   },
   "temporalCoverage": "2022/2022",
   "datePublished": "2024-02",
+  "dateModified": "2026-12-22",
   "isAccessibleForFree": true,
   "dct:conformsTo": "http://mlcommons.org/croissant/1.0",
-  "cr:citeAs": "U.S. Department of Agriculture, National Agricultural Statistics Service. 2022 Census of Agriculture, Race, Ethnicity and Gender Profiles: Arizona. Retrieved [date of retrieval] from https://www.nass.usda.gov/Publications/AgCensus/2022/. Accessed via the Corpus Initiative, ID us-az-usda-agcensus-2022-race.",
+  "cr:citeAs": "U.S. Department of Agriculture, National Agricultural Statistics Service. 2022 Census of Agriculture, Race, Ethnicity and Gender Profiles: Arizona. Retrieved 2026-12-22 from https://www.nass.usda.gov/Publications/AgCensus/2022/. Accessed via the Corpus Initiative, ID us-az-usda-agcensus-2022-race.",
   "distribution": [
     {
       "@type": "DataDownload",
-      "contentUrl": "https://nass.usda.gov/Publications/AgCensus/2022/Online_Resources/Race,_Ethnicity_and_Gender_Profiles/Arizona/cpd04000.pdf",
-      "encodingFormat": "text/html",
-      "description": "Hosted by the owner (link-only)"
+      "contentUrl": "https://corpusinitiative.com/datasets/us/az/usda-agcensus-2022-producer-race/data/farmers.csv",
+      "encodingFormat": "text/csv"
     }
   ]
 }

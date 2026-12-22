@@ -1,0 +1,16 @@
+{
+  "retrieved": "2026-12-19",
+  "source_request": "https://api.census.gov/data/2024/acs/acs5?get=NAME%2Cgroup%28B08105B%29&for=county%3A%2A&in=state%3A56 | https://api.census.gov/data/2024/acs/acs5?get=NAME%2Cgroup%28B08105C%29&for=county%3A%2A&in=state%3A56 | https://api.census.gov/data/2024/acs/acs5?get=NAME%2Cgroup%28B08105D%29&for=county%3A%2A&in=state%3A56 | https://api.census.gov/data/2024/acs/acs5?get=NAME%2Cgroup%28B08105E%29&for=county%3A%2A&in=state%3A56 | https://api.census.gov/data/2024/acs/acs5?get=NAME%2Cgroup%28B08105F%29&for=county%3A%2A&in=state%3A56 | https://api.census.gov/data/2024/acs/acs5?get=NAME%2Cgroup%28B08105G%29&for=county%3A%2A&in=state%3A56 | https://api.census.gov/data/2024/acs/acs5?get=NAME%2Cgroup%28B08105H%29&for=county%3A%2A&in=state%3A56 | https://api.census.gov/data/2024/acs/acs5?get=NAME%2Cgroup%28B08105I%29&for=county%3A%2A&in=state%3A56",
+  "files": [
+    {
+      "path": "data/census.csv",
+      "sha256": "d5cef51914cd97a836f16c55e0e82e1bdedfb67f6ea9201f620aee8738ace1a0",
+      "bytes": 217385
+    },
+    {
+      "path": "data/totals.csv",
+      "sha256": "9e00ac972b746d0a8c7224493e7942d83619a6fc95a618c74c397f6b603d853b",
+      "bytes": 8780
+    }
+  ]
+}

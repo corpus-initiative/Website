@@ -1,0 +1,81 @@
+corpus_source_id,level,geoid,place,table,variable,label,group,estimate,margin_of_error
+us-id-census-acs5-c27001-2024,state,16,Idaho,C27001B,C27001B_001E,Estimate!!Total:,Black or African American alone,14138,784
+us-id-census-acs5-c27001-2024,state,16,Idaho,C27001B,C27001B_002E,Estimate!!Total:!!Under 19 years:,Black or African American alone,4711,524
+us-id-census-acs5-c27001-2024,state,16,Idaho,C27001B,C27001B_003E,Estimate!!Total:!!Under 19 years:!!With health insurance coverage,Black or African American alone,4189,513
+us-id-census-acs5-c27001-2024,state,16,Idaho,C27001B,C27001B_004E,Estimate!!Total:!!Under 19 years:!!No health insurance coverage,Black or African American alone,522,365
+us-id-census-acs5-c27001-2024,state,16,Idaho,C27001B,C27001B_005E,Estimate!!Total:!!19 to 64 years:,Black or African American alone,8723,559
+us-id-census-acs5-c27001-2024,state,16,Idaho,C27001B,C27001B_006E,Estimate!!Total:!!19 to 64 years:!!With health insurance coverage,Black or African American alone,7441,593
+us-id-census-acs5-c27001-2024,state,16,Idaho,C27001B,C27001B_007E,Estimate!!Total:!!19 to 64 years:!!No health insurance coverage,Black or African American alone,1282,409
+us-id-census-acs5-c27001-2024,state,16,Idaho,C27001B,C27001B_008E,Estimate!!Total:!!65 years and over:,Black or African American alone,704,189
+us-id-census-acs5-c27001-2024,state,16,Idaho,C27001B,C27001B_009E,Estimate!!Total:!!65 years and over:!!With health insurance coverage,Black or African American alone,704,189
+us-id-census-acs5-c27001-2024,state,16,Idaho,C27001B,C27001B_010E,Estimate!!Total:!!65 years and over:!!No health insurance coverage,Black or African American alone,0,142
+us-id-census-acs5-c27001-2024,state,16,Idaho,C27001C,C27001C_001E,Estimate!!Total:,American Indian and Alaska Native alone,21603,1306
+us-id-census-acs5-c27001-2024,state,16,Idaho,C27001C,C27001C_002E,Estimate!!Total:!!Under 19 years:,American Indian and Alaska Native alone,5758,610
+us-id-census-acs5-c27001-2024,state,16,Idaho,C27001C,C27001C_003E,Estimate!!Total:!!Under 19 years:!!With health insurance coverage,American Indian and Alaska Native alone,4717,564
+us-id-census-acs5-c27001-2024,state,16,Idaho,C27001C,C27001C_004E,Estimate!!Total:!!Under 19 years:!!No health insurance coverage,American Indian and Alaska Native alone,1041,265
+us-id-census-acs5-c27001-2024,state,16,Idaho,C27001C,C27001C_005E,Estimate!!Total:!!19 to 64 years:,American Indian and Alaska Native alone,13897,946
+us-id-census-acs5-c27001-2024,state,16,Idaho,C27001C,C27001C_006E,Estimate!!Total:!!19 to 64 years:!!With health insurance coverage,American Indian and Alaska Native alone,10181,808
+us-id-census-acs5-c27001-2024,state,16,Idaho,C27001C,C27001C_007E,Estimate!!Total:!!19 to 64 years:!!No health insurance coverage,American Indian and Alaska Native alone,3716,480
+us-id-census-acs5-c27001-2024,state,16,Idaho,C27001C,C27001C_008E,Estimate!!Total:!!65 years and over:,American Indian and Alaska Native alone,1948,242
+us-id-census-acs5-c27001-2024,state,16,Idaho,C27001C,C27001C_009E,Estimate!!Total:!!65 years and over:!!With health insurance coverage,American Indian and Alaska Native alone,1907,242
+us-id-census-acs5-c27001-2024,state,16,Idaho,C27001C,C27001C_010E,Estimate!!Total:!!65 years and over:!!No health insurance coverage,American Indian and Alaska Native alone,41,131
+us-id-census-acs5-c27001-2024,state,16,Idaho,C27001D,C27001D_001E,Estimate!!Total:,Asian alone,26141,1006
+us-id-census-acs5-c27001-2024,state,16,Idaho,C27001D,C27001D_002E,Estimate!!Total:!!Under 19 years:,Asian alone,4899,492
+us-id-census-acs5-c27001-2024,state,16,Idaho,C27001D,C27001D_003E,Estimate!!Total:!!Under 19 years:!!With health insurance coverage,Asian alone,4640,499
+us-id-census-acs5-c27001-2024,state,16,Idaho,C27001D,C27001D_004E,Estimate!!Total:!!Under 19 years:!!No health insurance coverage,Asian alone,259,201
+us-id-census-acs5-c27001-2024,state,16,Idaho,C27001D,C27001D_005E,Estimate!!Total:!!19 to 64 years:,Asian alone,17893,781
+us-id-census-acs5-c27001-2024,state,16,Idaho,C27001D,C27001D_006E,Estimate!!Total:!!19 to 64 years:!!With health insurance coverage,Asian alone,16211,780
+us-id-census-acs5-c27001-2024,state,16,Idaho,C27001D,C27001D_007E,Estimate!!Total:!!19 to 64 years:!!No health insurance coverage,Asian alone,1682,347
+us-id-census-acs5-c27001-2024,state,16,Idaho,C27001D,C27001D_008E,Estimate!!Total:!!65 years and over:,Asian alone,3349,252
+us-id-census-acs5-c27001-2024,state,16,Idaho,C27001D,C27001D_009E,Estimate!!Total:!!65 years and over:!!With health insurance coverage,Asian alone,3194,258
+us-id-census-acs5-c27001-2024,state,16,Idaho,C27001D,C27001D_010E,Estimate!!Total:!!65 years and over:!!No health insurance coverage,Asian alone,155,154
+us-id-census-acs5-c27001-2024,state,16,Idaho,C27001E,C27001E_001E,Estimate!!Total:,Native Hawaiian and Other Pacific Islander alone,3145,504
+us-id-census-acs5-c27001-2024,state,16,Idaho,C27001E,C27001E_002E,Estimate!!Total:!!Under 19 years:,Native Hawaiian and Other Pacific Islander alone,1057,300
+us-id-census-acs5-c27001-2024,state,16,Idaho,C27001E,C27001E_003E,Estimate!!Total:!!Under 19 years:!!With health insurance coverage,Native Hawaiian and Other Pacific Islander alone,945,285
+us-id-census-acs5-c27001-2024,state,16,Idaho,C27001E,C27001E_004E,Estimate!!Total:!!Under 19 years:!!No health insurance coverage,Native Hawaiian and Other Pacific Islander alone,112,170
+us-id-census-acs5-c27001-2024,state,16,Idaho,C27001E,C27001E_005E,Estimate!!Total:!!19 to 64 years:,Native Hawaiian and Other Pacific Islander alone,1778,298
+us-id-census-acs5-c27001-2024,state,16,Idaho,C27001E,C27001E_006E,Estimate!!Total:!!19 to 64 years:!!With health insurance coverage,Native Hawaiian and Other Pacific Islander alone,1373,291
+us-id-census-acs5-c27001-2024,state,16,Idaho,C27001E,C27001E_007E,Estimate!!Total:!!19 to 64 years:!!No health insurance coverage,Native Hawaiian and Other Pacific Islander alone,405,218
+us-id-census-acs5-c27001-2024,state,16,Idaho,C27001E,C27001E_008E,Estimate!!Total:!!65 years and over:,Native Hawaiian and Other Pacific Islander alone,310,154
+us-id-census-acs5-c27001-2024,state,16,Idaho,C27001E,C27001E_009E,Estimate!!Total:!!65 years and over:!!With health insurance coverage,Native Hawaiian and Other Pacific Islander alone,310,154
+us-id-census-acs5-c27001-2024,state,16,Idaho,C27001E,C27001E_010E,Estimate!!Total:!!65 years and over:!!No health insurance coverage,Native Hawaiian and Other Pacific Islander alone,0,142
+us-id-census-acs5-c27001-2024,state,16,Idaho,C27001F,C27001F_001E,Estimate!!Total:,Some other race alone,98458,3910
+us-id-census-acs5-c27001-2024,state,16,Idaho,C27001F,C27001F_002E,Estimate!!Total:!!Under 19 years:,Some other race alone,28741,2040
+us-id-census-acs5-c27001-2024,state,16,Idaho,C27001F,C27001F_003E,Estimate!!Total:!!Under 19 years:!!With health insurance coverage,Some other race alone,24628,1925
+us-id-census-acs5-c27001-2024,state,16,Idaho,C27001F,C27001F_004E,Estimate!!Total:!!Under 19 years:!!No health insurance coverage,Some other race alone,4113,722
+us-id-census-acs5-c27001-2024,state,16,Idaho,C27001F,C27001F_005E,Estimate!!Total:!!19 to 64 years:,Some other race alone,62800,2365
+us-id-census-acs5-c27001-2024,state,16,Idaho,C27001F,C27001F_006E,Estimate!!Total:!!19 to 64 years:!!With health insurance coverage,Some other race alone,44326,1954
+us-id-census-acs5-c27001-2024,state,16,Idaho,C27001F,C27001F_007E,Estimate!!Total:!!19 to 64 years:!!No health insurance coverage,Some other race alone,18474,1427
+us-id-census-acs5-c27001-2024,state,16,Idaho,C27001F,C27001F_008E,Estimate!!Total:!!65 years and over:,Some other race alone,6917,659
+us-id-census-acs5-c27001-2024,state,16,Idaho,C27001F,C27001F_009E,Estimate!!Total:!!65 years and over:!!With health insurance coverage,Some other race alone,6508,658
+us-id-census-acs5-c27001-2024,state,16,Idaho,C27001F,C27001F_010E,Estimate!!Total:!!65 years and over:!!No health insurance coverage,Some other race alone,409,214
+us-id-census-acs5-c27001-2024,state,16,Idaho,C27001G,C27001G_001E,Estimate!!Total:,Two or more races,185754,4575
+us-id-census-acs5-c27001-2024,state,16,Idaho,C27001G,C27001G_002E,Estimate!!Total:!!Under 19 years:,Two or more races,71441,2459
+us-id-census-acs5-c27001-2024,state,16,Idaho,C27001G,C27001G_003E,Estimate!!Total:!!Under 19 years:!!With health insurance coverage,Two or more races,65787,2368
+us-id-census-acs5-c27001-2024,state,16,Idaho,C27001G,C27001G_004E,Estimate!!Total:!!Under 19 years:!!No health insurance coverage,Two or more races,5654,867
+us-id-census-acs5-c27001-2024,state,16,Idaho,C27001G,C27001G_005E,Estimate!!Total:!!19 to 64 years:,Two or more races,99042,2818
+us-id-census-acs5-c27001-2024,state,16,Idaho,C27001G,C27001G_006E,Estimate!!Total:!!19 to 64 years:!!With health insurance coverage,Two or more races,79995,2520
+us-id-census-acs5-c27001-2024,state,16,Idaho,C27001G,C27001G_007E,Estimate!!Total:!!19 to 64 years:!!No health insurance coverage,Two or more races,19047,1517
+us-id-census-acs5-c27001-2024,state,16,Idaho,C27001G,C27001G_008E,Estimate!!Total:!!65 years and over:,Two or more races,15271,1001
+us-id-census-acs5-c27001-2024,state,16,Idaho,C27001G,C27001G_009E,Estimate!!Total:!!65 years and over:!!With health insurance coverage,Two or more races,15063,991
+us-id-census-acs5-c27001-2024,state,16,Idaho,C27001G,C27001G_010E,Estimate!!Total:!!65 years and over:!!No health insurance coverage,Two or more races,208,174
+us-id-census-acs5-c27001-2024,state,16,Idaho,C27001H,C27001H_001E,Estimate!!Total:,"White alone, not Hispanic or Latino",1498709,2930
+us-id-census-acs5-c27001-2024,state,16,Idaho,C27001H,C27001H_002E,Estimate!!Total:!!Under 19 years:,"White alone, not Hispanic or Latino",355237,1710
+us-id-census-acs5-c27001-2024,state,16,Idaho,C27001H,C27001H_003E,Estimate!!Total:!!Under 19 years:!!With health insurance coverage,"White alone, not Hispanic or Latino",335089,2281
+us-id-census-acs5-c27001-2024,state,16,Idaho,C27001H,C27001H_004E,Estimate!!Total:!!Under 19 years:!!No health insurance coverage,"White alone, not Hispanic or Latino",20148,1622
+us-id-census-acs5-c27001-2024,state,16,Idaho,C27001H,C27001H_005E,Estimate!!Total:!!19 to 64 years:,"White alone, not Hispanic or Latino",854097,2182
+us-id-census-acs5-c27001-2024,state,16,Idaho,C27001H,C27001H_006E,Estimate!!Total:!!19 to 64 years:!!With health insurance coverage,"White alone, not Hispanic or Latino",766312,3368
+us-id-census-acs5-c27001-2024,state,16,Idaho,C27001H,C27001H_007E,Estimate!!Total:!!19 to 64 years:!!No health insurance coverage,"White alone, not Hispanic or Latino",87785,2950
+us-id-census-acs5-c27001-2024,state,16,Idaho,C27001H,C27001H_008E,Estimate!!Total:!!65 years and over:,"White alone, not Hispanic or Latino",289375,893
+us-id-census-acs5-c27001-2024,state,16,Idaho,C27001H,C27001H_009E,Estimate!!Total:!!65 years and over:!!With health insurance coverage,"White alone, not Hispanic or Latino",288630,911
+us-id-census-acs5-c27001-2024,state,16,Idaho,C27001H,C27001H_010E,Estimate!!Total:!!65 years and over:!!No health insurance coverage,"White alone, not Hispanic or Latino",745,190
+us-id-census-acs5-c27001-2024,state,16,Idaho,C27001I,C27001I_001E,Estimate!!Total:,Hispanic or Latino,260735,439
+us-id-census-acs5-c27001-2024,state,16,Idaho,C27001I,C27001I_002E,Estimate!!Total:!!Under 19 years:,Hispanic or Latino,97320,509
+us-id-census-acs5-c27001-2024,state,16,Idaho,C27001I,C27001I_003E,Estimate!!Total:!!Under 19 years:!!With health insurance coverage,Hispanic or Latino,86842,1153
+us-id-census-acs5-c27001-2024,state,16,Idaho,C27001I,C27001I_004E,Estimate!!Total:!!Under 19 years:!!No health insurance coverage,Hispanic or Latino,10478,1081
+us-id-census-acs5-c27001-2024,state,16,Idaho,C27001I,C27001I_005E,Estimate!!Total:!!19 to 64 years:,Hispanic or Latino,148763,713
+us-id-census-acs5-c27001-2024,state,16,Idaho,C27001I,C27001I_006E,Estimate!!Total:!!19 to 64 years:!!With health insurance coverage,Hispanic or Latino,110912,1772
+us-id-census-acs5-c27001-2024,state,16,Idaho,C27001I,C27001I_007E,Estimate!!Total:!!19 to 64 years:!!No health insurance coverage,Hispanic or Latino,37851,1734
+us-id-census-acs5-c27001-2024,state,16,Idaho,C27001I,C27001I_008E,Estimate!!Total:!!65 years and over:,Hispanic or Latino,14652,381
+us-id-census-acs5-c27001-2024,state,16,Idaho,C27001I,C27001I_009E,Estimate!!Total:!!65 years and over:!!With health insurance coverage,Hispanic or Latino,13755,494
+us-id-census-acs5-c27001-2024,state,16,Idaho,C27001I,C27001I_010E,Estimate!!Total:!!65 years and over:!!No health insurance coverage,Hispanic or Latino,897,350

@@ -1,0 +1,81 @@
+corpus_source_id,level,geoid,place,table,variable,label,group,estimate,margin_of_error
+us-wy-census-acs5-b18101-race-2024,state,56,Wyoming,B18101B,B18101B_001E,Estimate!!Total:,Black or African American alone,4813,480
+us-wy-census-acs5-b18101-race-2024,state,56,Wyoming,B18101B,B18101B_002E,Estimate!!Total:!!Under 18 years:,Black or African American alone,1256,265
+us-wy-census-acs5-b18101-race-2024,state,56,Wyoming,B18101B,B18101B_003E,Estimate!!Total:!!Under 18 years:!!With a disability,Black or African American alone,66,118
+us-wy-census-acs5-b18101-race-2024,state,56,Wyoming,B18101B,B18101B_004E,Estimate!!Total:!!Under 18 years:!!No disability,Black or African American alone,1190,251
+us-wy-census-acs5-b18101-race-2024,state,56,Wyoming,B18101B,B18101B_005E,Estimate!!Total:!!18 to 64 years:,Black or African American alone,3353,394
+us-wy-census-acs5-b18101-race-2024,state,56,Wyoming,B18101B,B18101B_006E,Estimate!!Total:!!18 to 64 years:!!With a disability,Black or African American alone,434,183
+us-wy-census-acs5-b18101-race-2024,state,56,Wyoming,B18101B,B18101B_007E,Estimate!!Total:!!18 to 64 years:!!No disability,Black or African American alone,2919,414
+us-wy-census-acs5-b18101-race-2024,state,56,Wyoming,B18101B,B18101B_008E,Estimate!!Total:!!65 years and over:,Black or African American alone,204,117
+us-wy-census-acs5-b18101-race-2024,state,56,Wyoming,B18101B,B18101B_009E,Estimate!!Total:!!65 years and over:!!With a disability,Black or African American alone,11,107
+us-wy-census-acs5-b18101-race-2024,state,56,Wyoming,B18101B,B18101B_010E,Estimate!!Total:!!65 years and over:!!No disability,Black or African American alone,193,119
+us-wy-census-acs5-b18101-race-2024,state,56,Wyoming,B18101C,B18101C_001E,Estimate!!Total:,American Indian and Alaska Native alone,10830,759
+us-wy-census-acs5-b18101-race-2024,state,56,Wyoming,B18101C,B18101C_002E,Estimate!!Total:!!Under 18 years:,American Indian and Alaska Native alone,3175,387
+us-wy-census-acs5-b18101-race-2024,state,56,Wyoming,B18101C,B18101C_003E,Estimate!!Total:!!Under 18 years:!!With a disability,American Indian and Alaska Native alone,88,108
+us-wy-census-acs5-b18101-race-2024,state,56,Wyoming,B18101C,B18101C_004E,Estimate!!Total:!!Under 18 years:!!No disability,American Indian and Alaska Native alone,3087,386
+us-wy-census-acs5-b18101-race-2024,state,56,Wyoming,B18101C,B18101C_005E,Estimate!!Total:!!18 to 64 years:,American Indian and Alaska Native alone,6648,500
+us-wy-census-acs5-b18101-race-2024,state,56,Wyoming,B18101C,B18101C_006E,Estimate!!Total:!!18 to 64 years:!!With a disability,American Indian and Alaska Native alone,892,179
+us-wy-census-acs5-b18101-race-2024,state,56,Wyoming,B18101C,B18101C_007E,Estimate!!Total:!!18 to 64 years:!!No disability,American Indian and Alaska Native alone,5756,496
+us-wy-census-acs5-b18101-race-2024,state,56,Wyoming,B18101C,B18101C_008E,Estimate!!Total:!!65 years and over:,American Indian and Alaska Native alone,1007,168
+us-wy-census-acs5-b18101-race-2024,state,56,Wyoming,B18101C,B18101C_009E,Estimate!!Total:!!65 years and over:!!With a disability,American Indian and Alaska Native alone,390,106
+us-wy-census-acs5-b18101-race-2024,state,56,Wyoming,B18101C,B18101C_010E,Estimate!!Total:!!65 years and over:!!No disability,American Indian and Alaska Native alone,617,160
+us-wy-census-acs5-b18101-race-2024,state,56,Wyoming,B18101D,B18101D_001E,Estimate!!Total:,Asian alone,4594,421
+us-wy-census-acs5-b18101-race-2024,state,56,Wyoming,B18101D,B18101D_002E,Estimate!!Total:!!Under 18 years:,Asian alone,802,192
+us-wy-census-acs5-b18101-race-2024,state,56,Wyoming,B18101D,B18101D_003E,Estimate!!Total:!!Under 18 years:!!With a disability,Asian alone,222,169
+us-wy-census-acs5-b18101-race-2024,state,56,Wyoming,B18101D,B18101D_004E,Estimate!!Total:!!Under 18 years:!!No disability,Asian alone,580,142
+us-wy-census-acs5-b18101-race-2024,state,56,Wyoming,B18101D,B18101D_005E,Estimate!!Total:!!18 to 64 years:,Asian alone,3265,384
+us-wy-census-acs5-b18101-race-2024,state,56,Wyoming,B18101D,B18101D_006E,Estimate!!Total:!!18 to 64 years:!!With a disability,Asian alone,86,101
+us-wy-census-acs5-b18101-race-2024,state,56,Wyoming,B18101D,B18101D_007E,Estimate!!Total:!!18 to 64 years:!!No disability,Asian alone,3179,384
+us-wy-census-acs5-b18101-race-2024,state,56,Wyoming,B18101D,B18101D_008E,Estimate!!Total:!!65 years and over:,Asian alone,527,167
+us-wy-census-acs5-b18101-race-2024,state,56,Wyoming,B18101D,B18101D_009E,Estimate!!Total:!!65 years and over:!!With a disability,Asian alone,152,137
+us-wy-census-acs5-b18101-race-2024,state,56,Wyoming,B18101D,B18101D_010E,Estimate!!Total:!!65 years and over:!!No disability,Asian alone,375,142
+us-wy-census-acs5-b18101-race-2024,state,56,Wyoming,B18101E,B18101E_001E,Estimate!!Total:,Native Hawaiian and Other Pacific Islander alone,419,178
+us-wy-census-acs5-b18101-race-2024,state,56,Wyoming,B18101E,B18101E_002E,Estimate!!Total:!!Under 18 years:,Native Hawaiian and Other Pacific Islander alone,11,104
+us-wy-census-acs5-b18101-race-2024,state,56,Wyoming,B18101E,B18101E_003E,Estimate!!Total:!!Under 18 years:!!With a disability,Native Hawaiian and Other Pacific Islander alone,0,109
+us-wy-census-acs5-b18101-race-2024,state,56,Wyoming,B18101E,B18101E_004E,Estimate!!Total:!!Under 18 years:!!No disability,Native Hawaiian and Other Pacific Islander alone,11,104
+us-wy-census-acs5-b18101-race-2024,state,56,Wyoming,B18101E,B18101E_005E,Estimate!!Total:!!18 to 64 years:,Native Hawaiian and Other Pacific Islander alone,314,173
+us-wy-census-acs5-b18101-race-2024,state,56,Wyoming,B18101E,B18101E_006E,Estimate!!Total:!!18 to 64 years:!!With a disability,Native Hawaiian and Other Pacific Islander alone,33,108
+us-wy-census-acs5-b18101-race-2024,state,56,Wyoming,B18101E,B18101E_007E,Estimate!!Total:!!18 to 64 years:!!No disability,Native Hawaiian and Other Pacific Islander alone,281,171
+us-wy-census-acs5-b18101-race-2024,state,56,Wyoming,B18101E,B18101E_008E,Estimate!!Total:!!65 years and over:,Native Hawaiian and Other Pacific Islander alone,94,111
+us-wy-census-acs5-b18101-race-2024,state,56,Wyoming,B18101E,B18101E_009E,Estimate!!Total:!!65 years and over:!!With a disability,Native Hawaiian and Other Pacific Islander alone,6,107
+us-wy-census-acs5-b18101-race-2024,state,56,Wyoming,B18101E,B18101E_010E,Estimate!!Total:!!65 years and over:!!No disability,Native Hawaiian and Other Pacific Islander alone,88,110
+us-wy-census-acs5-b18101-race-2024,state,56,Wyoming,B18101F,B18101F_001E,Estimate!!Total:,Some other race alone,20366,1702
+us-wy-census-acs5-b18101-race-2024,state,56,Wyoming,B18101F,B18101F_002E,Estimate!!Total:!!Under 18 years:,Some other race alone,5861,904
+us-wy-census-acs5-b18101-race-2024,state,56,Wyoming,B18101F,B18101F_003E,Estimate!!Total:!!Under 18 years:!!With a disability,Some other race alone,353,166
+us-wy-census-acs5-b18101-race-2024,state,56,Wyoming,B18101F,B18101F_004E,Estimate!!Total:!!Under 18 years:!!No disability,Some other race alone,5508,857
+us-wy-census-acs5-b18101-race-2024,state,56,Wyoming,B18101F,B18101F_005E,Estimate!!Total:!!18 to 64 years:,Some other race alone,12593,1045
+us-wy-census-acs5-b18101-race-2024,state,56,Wyoming,B18101F,B18101F_006E,Estimate!!Total:!!18 to 64 years:!!With a disability,Some other race alone,1328,312
+us-wy-census-acs5-b18101-race-2024,state,56,Wyoming,B18101F,B18101F_007E,Estimate!!Total:!!18 to 64 years:!!No disability,Some other race alone,11265,999
+us-wy-census-acs5-b18101-race-2024,state,56,Wyoming,B18101F,B18101F_008E,Estimate!!Total:!!65 years and over:,Some other race alone,1912,302
+us-wy-census-acs5-b18101-race-2024,state,56,Wyoming,B18101F,B18101F_009E,Estimate!!Total:!!65 years and over:!!With a disability,Some other race alone,632,173
+us-wy-census-acs5-b18101-race-2024,state,56,Wyoming,B18101F,B18101F_010E,Estimate!!Total:!!65 years and over:!!No disability,Some other race alone,1280,245
+us-wy-census-acs5-b18101-race-2024,state,56,Wyoming,B18101G,B18101G_001E,Estimate!!Total:,Two or more races,47063,2030
+us-wy-census-acs5-b18101-race-2024,state,56,Wyoming,B18101G,B18101G_002E,Estimate!!Total:!!Under 18 years:,Two or more races,16731,1149
+us-wy-census-acs5-b18101-race-2024,state,56,Wyoming,B18101G,B18101G_003E,Estimate!!Total:!!Under 18 years:!!With a disability,Two or more races,1074,271
+us-wy-census-acs5-b18101-race-2024,state,56,Wyoming,B18101G,B18101G_004E,Estimate!!Total:!!Under 18 years:!!No disability,Two or more races,15657,1075
+us-wy-census-acs5-b18101-race-2024,state,56,Wyoming,B18101G,B18101G_005E,Estimate!!Total:!!18 to 64 years:,Two or more races,25364,1268
+us-wy-census-acs5-b18101-race-2024,state,56,Wyoming,B18101G,B18101G_006E,Estimate!!Total:!!18 to 64 years:!!With a disability,Two or more races,3390,451
+us-wy-census-acs5-b18101-race-2024,state,56,Wyoming,B18101G,B18101G_007E,Estimate!!Total:!!18 to 64 years:!!No disability,Two or more races,21974,1171
+us-wy-census-acs5-b18101-race-2024,state,56,Wyoming,B18101G,B18101G_008E,Estimate!!Total:!!65 years and over:,Two or more races,4968,472
+us-wy-census-acs5-b18101-race-2024,state,56,Wyoming,B18101G,B18101G_009E,Estimate!!Total:!!65 years and over:!!With a disability,Two or more races,1749,315
+us-wy-census-acs5-b18101-race-2024,state,56,Wyoming,B18101G,B18101G_010E,Estimate!!Total:!!65 years and over:!!No disability,Two or more races,3219,392
+us-wy-census-acs5-b18101-race-2024,state,56,Wyoming,B18101H,B18101H_001E,Estimate!!Total:,"White alone, not Hispanic or Latino",465904,1453
+us-wy-census-acs5-b18101-race-2024,state,56,Wyoming,B18101H,B18101H_002E,Estimate!!Total:!!Under 18 years:,"White alone, not Hispanic or Latino",96323,716
+us-wy-census-acs5-b18101-race-2024,state,56,Wyoming,B18101H,B18101H_003E,Estimate!!Total:!!Under 18 years:!!With a disability,"White alone, not Hispanic or Latino",3918,473
+us-wy-census-acs5-b18101-race-2024,state,56,Wyoming,B18101H,B18101H_004E,Estimate!!Total:!!Under 18 years:!!No disability,"White alone, not Hispanic or Latino",92405,840
+us-wy-census-acs5-b18101-race-2024,state,56,Wyoming,B18101H,B18101H_005E,Estimate!!Total:!!18 to 64 years:,"White alone, not Hispanic or Latino",273869,940
+us-wy-census-acs5-b18101-race-2024,state,56,Wyoming,B18101H,B18101H_006E,Estimate!!Total:!!18 to 64 years:!!With a disability,"White alone, not Hispanic or Latino",30564,1356
+us-wy-census-acs5-b18101-race-2024,state,56,Wyoming,B18101H,B18101H_007E,Estimate!!Total:!!18 to 64 years:!!No disability,"White alone, not Hispanic or Latino",243305,1600
+us-wy-census-acs5-b18101-race-2024,state,56,Wyoming,B18101H,B18101H_008E,Estimate!!Total:!!65 years and over:,"White alone, not Hispanic or Latino",95712,332
+us-wy-census-acs5-b18101-race-2024,state,56,Wyoming,B18101H,B18101H_009E,Estimate!!Total:!!65 years and over:!!With a disability,"White alone, not Hispanic or Latino",33572,1106
+us-wy-census-acs5-b18101-race-2024,state,56,Wyoming,B18101H,B18101H_010E,Estimate!!Total:!!65 years and over:!!No disability,"White alone, not Hispanic or Latino",62140,1129
+us-wy-census-acs5-b18101-race-2024,state,56,Wyoming,B18101I,B18101I_001E,Estimate!!Total:,Hispanic or Latino,60834,321
+us-wy-census-acs5-b18101-race-2024,state,56,Wyoming,B18101I,B18101I_002E,Estimate!!Total:!!Under 18 years:,Hispanic or Latino,20936,229
+us-wy-census-acs5-b18101-race-2024,state,56,Wyoming,B18101I,B18101I_003E,Estimate!!Total:!!Under 18 years:!!With a disability,Hispanic or Latino,1281,287
+us-wy-census-acs5-b18101-race-2024,state,56,Wyoming,B18101I,B18101I_004E,Estimate!!Total:!!Under 18 years:!!No disability,Hispanic or Latino,19655,364
+us-wy-census-acs5-b18101-race-2024,state,56,Wyoming,B18101I,B18101I_005E,Estimate!!Total:!!18 to 64 years:,Hispanic or Latino,34681,401
+us-wy-census-acs5-b18101-race-2024,state,56,Wyoming,B18101I,B18101I_006E,Estimate!!Total:!!18 to 64 years:!!With a disability,Hispanic or Latino,3411,462
+us-wy-census-acs5-b18101-race-2024,state,56,Wyoming,B18101I,B18101I_007E,Estimate!!Total:!!18 to 64 years:!!No disability,Hispanic or Latino,31270,590
+us-wy-census-acs5-b18101-race-2024,state,56,Wyoming,B18101I,B18101I_008E,Estimate!!Total:!!65 years and over:,Hispanic or Latino,5217,272
+us-wy-census-acs5-b18101-race-2024,state,56,Wyoming,B18101I,B18101I_009E,Estimate!!Total:!!65 years and over:!!With a disability,Hispanic or Latino,1813,269
+us-wy-census-acs5-b18101-race-2024,state,56,Wyoming,B18101I,B18101I_010E,Estimate!!Total:!!65 years and over:!!No disability,Hispanic or Latino,3404,302

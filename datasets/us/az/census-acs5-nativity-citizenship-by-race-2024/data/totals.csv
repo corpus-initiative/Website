@@ -1,0 +1,185 @@
+corpus_source_id,level,geoid,place,table,variable,label,group,estimate,margin_of_error
+us-az-census-acs5-b05003-race-2024,state,04,Arizona,B05003B,B05003B_001E,Estimate!!Total:,Black or African American alone,339563,4090
+us-az-census-acs5-b05003-race-2024,state,04,Arizona,B05003B,B05003B_002E,Estimate!!Total:!!Male:,Black or African American alone,177206,2365
+us-az-census-acs5-b05003-race-2024,state,04,Arizona,B05003B,B05003B_003E,Estimate!!Total:!!Male:!!Under 18 years:,Black or African American alone,42380,1650
+us-az-census-acs5-b05003-race-2024,state,04,Arizona,B05003B,B05003B_004E,Estimate!!Total:!!Male:!!Under 18 years:!!Native,Black or African American alone,39076,1651
+us-az-census-acs5-b05003-race-2024,state,04,Arizona,B05003B,B05003B_005E,Estimate!!Total:!!Male:!!Under 18 years:!!Foreign-born:,Black or African American alone,3304,758
+us-az-census-acs5-b05003-race-2024,state,04,Arizona,B05003B,B05003B_006E,Estimate!!Total:!!Male:!!Under 18 years:!!Foreign-born:!!Naturalized U.S. citizen,Black or African American alone,1166,546
+us-az-census-acs5-b05003-race-2024,state,04,Arizona,B05003B,B05003B_007E,Estimate!!Total:!!Male:!!Under 18 years:!!Foreign-born:!!Not a U.S. citizen,Black or African American alone,2138,629
+us-az-census-acs5-b05003-race-2024,state,04,Arizona,B05003B,B05003B_008E,Estimate!!Total:!!Male:!!18 years and over:,Black or African American alone,134826,1594
+us-az-census-acs5-b05003-race-2024,state,04,Arizona,B05003B,B05003B_009E,Estimate!!Total:!!Male:!!18 years and over:!!Native,Black or African American alone,116138,1926
+us-az-census-acs5-b05003-race-2024,state,04,Arizona,B05003B,B05003B_010E,Estimate!!Total:!!Male:!!18 years and over:!!Foreign-born:,Black or African American alone,18688,1316
+us-az-census-acs5-b05003-race-2024,state,04,Arizona,B05003B,B05003B_011E,Estimate!!Total:!!Male:!!18 years and over:!!Foreign-born:!!Naturalized U.S. citizen,Black or African American alone,10740,951
+us-az-census-acs5-b05003-race-2024,state,04,Arizona,B05003B,B05003B_012E,Estimate!!Total:!!Male:!!18 years and over:!!Foreign-born:!!Not a U.S. citizen,Black or African American alone,7948,951
+us-az-census-acs5-b05003-race-2024,state,04,Arizona,B05003B,B05003B_013E,Estimate!!Total:!!Female:,Black or African American alone,162357,2552
+us-az-census-acs5-b05003-race-2024,state,04,Arizona,B05003B,B05003B_014E,Estimate!!Total:!!Female:!!Under 18 years:,Black or African American alone,41668,1651
+us-az-census-acs5-b05003-race-2024,state,04,Arizona,B05003B,B05003B_015E,Estimate!!Total:!!Female:!!Under 18 years:!!Native,Black or African American alone,38845,1697
+us-az-census-acs5-b05003-race-2024,state,04,Arizona,B05003B,B05003B_016E,Estimate!!Total:!!Female:!!Under 18 years:!!Foreign-born:,Black or African American alone,2823,643
+us-az-census-acs5-b05003-race-2024,state,04,Arizona,B05003B,B05003B_017E,Estimate!!Total:!!Female:!!Under 18 years:!!Foreign-born:!!Naturalized U.S. citizen,Black or African American alone,992,476
+us-az-census-acs5-b05003-race-2024,state,04,Arizona,B05003B,B05003B_018E,Estimate!!Total:!!Female:!!Under 18 years:!!Foreign-born:!!Not a U.S. citizen,Black or African American alone,1831,523
+us-az-census-acs5-b05003-race-2024,state,04,Arizona,B05003B,B05003B_019E,Estimate!!Total:!!Female:!!18 years and over:,Black or African American alone,120689,1731
+us-az-census-acs5-b05003-race-2024,state,04,Arizona,B05003B,B05003B_020E,Estimate!!Total:!!Female:!!18 years and over:!!Native,Black or African American alone,102710,2228
+us-az-census-acs5-b05003-race-2024,state,04,Arizona,B05003B,B05003B_021E,Estimate!!Total:!!Female:!!18 years and over:!!Foreign-born:,Black or African American alone,17979,1653
+us-az-census-acs5-b05003-race-2024,state,04,Arizona,B05003B,B05003B_022E,Estimate!!Total:!!Female:!!18 years and over:!!Foreign-born:!!Naturalized U.S. citizen,Black or African American alone,11750,1221
+us-az-census-acs5-b05003-race-2024,state,04,Arizona,B05003B,B05003B_023E,Estimate!!Total:!!Female:!!18 years and over:!!Foreign-born:!!Not a U.S. citizen,Black or African American alone,6229,1043
+us-az-census-acs5-b05003-race-2024,state,04,Arizona,B05003C,B05003C_001E,Estimate!!Total:,American Indian and Alaska Native alone,294139,4190
+us-az-census-acs5-b05003-race-2024,state,04,Arizona,B05003C,B05003C_002E,Estimate!!Total:!!Male:,American Indian and Alaska Native alone,142668,2264
+us-az-census-acs5-b05003-race-2024,state,04,Arizona,B05003C,B05003C_003E,Estimate!!Total:!!Male:!!Under 18 years:,American Indian and Alaska Native alone,38723,1144
+us-az-census-acs5-b05003-race-2024,state,04,Arizona,B05003C,B05003C_004E,Estimate!!Total:!!Male:!!Under 18 years:!!Native,American Indian and Alaska Native alone,38704,1142
+us-az-census-acs5-b05003-race-2024,state,04,Arizona,B05003C,B05003C_005E,Estimate!!Total:!!Male:!!Under 18 years:!!Foreign-born:,American Indian and Alaska Native alone,19,119
+us-az-census-acs5-b05003-race-2024,state,04,Arizona,B05003C,B05003C_006E,Estimate!!Total:!!Male:!!Under 18 years:!!Foreign-born:!!Naturalized U.S. citizen,American Indian and Alaska Native alone,12,118
+us-az-census-acs5-b05003-race-2024,state,04,Arizona,B05003C,B05003C_007E,Estimate!!Total:!!Male:!!Under 18 years:!!Foreign-born:!!Not a U.S. citizen,American Indian and Alaska Native alone,7,117
+us-az-census-acs5-b05003-race-2024,state,04,Arizona,B05003C,B05003C_008E,Estimate!!Total:!!Male:!!18 years and over:,American Indian and Alaska Native alone,103945,1758
+us-az-census-acs5-b05003-race-2024,state,04,Arizona,B05003C,B05003C_009E,Estimate!!Total:!!Male:!!18 years and over:!!Native,American Indian and Alaska Native alone,98959,1599
+us-az-census-acs5-b05003-race-2024,state,04,Arizona,B05003C,B05003C_010E,Estimate!!Total:!!Male:!!18 years and over:!!Foreign-born:,American Indian and Alaska Native alone,4986,689
+us-az-census-acs5-b05003-race-2024,state,04,Arizona,B05003C,B05003C_011E,Estimate!!Total:!!Male:!!18 years and over:!!Foreign-born:!!Naturalized U.S. citizen,American Indian and Alaska Native alone,1797,385
+us-az-census-acs5-b05003-race-2024,state,04,Arizona,B05003C,B05003C_012E,Estimate!!Total:!!Male:!!18 years and over:!!Foreign-born:!!Not a U.S. citizen,American Indian and Alaska Native alone,3189,554
+us-az-census-acs5-b05003-race-2024,state,04,Arizona,B05003C,B05003C_013E,Estimate!!Total:!!Female:,American Indian and Alaska Native alone,151471,2665
+us-az-census-acs5-b05003-race-2024,state,04,Arizona,B05003C,B05003C_014E,Estimate!!Total:!!Female:!!Under 18 years:,American Indian and Alaska Native alone,38039,1304
+us-az-census-acs5-b05003-race-2024,state,04,Arizona,B05003C,B05003C_015E,Estimate!!Total:!!Female:!!Under 18 years:!!Native,American Indian and Alaska Native alone,37934,1288
+us-az-census-acs5-b05003-race-2024,state,04,Arizona,B05003C,B05003C_016E,Estimate!!Total:!!Female:!!Under 18 years:!!Foreign-born:,American Indian and Alaska Native alone,105,139
+us-az-census-acs5-b05003-race-2024,state,04,Arizona,B05003C,B05003C_017E,Estimate!!Total:!!Female:!!Under 18 years:!!Foreign-born:!!Naturalized U.S. citizen,American Indian and Alaska Native alone,76,133
+us-az-census-acs5-b05003-race-2024,state,04,Arizona,B05003C,B05003C_018E,Estimate!!Total:!!Female:!!Under 18 years:!!Foreign-born:!!Not a U.S. citizen,American Indian and Alaska Native alone,29,123
+us-az-census-acs5-b05003-race-2024,state,04,Arizona,B05003C,B05003C_019E,Estimate!!Total:!!Female:!!18 years and over:,American Indian and Alaska Native alone,113432,1928
+us-az-census-acs5-b05003-race-2024,state,04,Arizona,B05003C,B05003C_020E,Estimate!!Total:!!Female:!!18 years and over:!!Native,American Indian and Alaska Native alone,108079,1750
+us-az-census-acs5-b05003-race-2024,state,04,Arizona,B05003C,B05003C_021E,Estimate!!Total:!!Female:!!18 years and over:!!Foreign-born:,American Indian and Alaska Native alone,5353,750
+us-az-census-acs5-b05003-race-2024,state,04,Arizona,B05003C,B05003C_022E,Estimate!!Total:!!Female:!!18 years and over:!!Foreign-born:!!Naturalized U.S. citizen,American Indian and Alaska Native alone,2139,402
+us-az-census-acs5-b05003-race-2024,state,04,Arizona,B05003C,B05003C_023E,Estimate!!Total:!!Female:!!18 years and over:!!Foreign-born:!!Not a U.S. citizen,American Indian and Alaska Native alone,3214,541
+us-az-census-acs5-b05003-race-2024,state,04,Arizona,B05003D,B05003D_001E,Estimate!!Total:,Asian alone,264019,3005
+us-az-census-acs5-b05003-race-2024,state,04,Arizona,B05003D,B05003D_002E,Estimate!!Total:!!Male:,Asian alone,123975,1815
+us-az-census-acs5-b05003-race-2024,state,04,Arizona,B05003D,B05003D_003E,Estimate!!Total:!!Male:!!Under 18 years:,Asian alone,23175,945
+us-az-census-acs5-b05003-race-2024,state,04,Arizona,B05003D,B05003D_004E,Estimate!!Total:!!Male:!!Under 18 years:!!Native,Asian alone,18731,951
+us-az-census-acs5-b05003-race-2024,state,04,Arizona,B05003D,B05003D_005E,Estimate!!Total:!!Male:!!Under 18 years:!!Foreign-born:,Asian alone,4444,526
+us-az-census-acs5-b05003-race-2024,state,04,Arizona,B05003D,B05003D_006E,Estimate!!Total:!!Male:!!Under 18 years:!!Foreign-born:!!Naturalized U.S. citizen,Asian alone,1217,306
+us-az-census-acs5-b05003-race-2024,state,04,Arizona,B05003D,B05003D_007E,Estimate!!Total:!!Male:!!Under 18 years:!!Foreign-born:!!Not a U.S. citizen,Asian alone,3227,431
+us-az-census-acs5-b05003-race-2024,state,04,Arizona,B05003D,B05003D_008E,Estimate!!Total:!!Male:!!18 years and over:,Asian alone,100800,1415
+us-az-census-acs5-b05003-race-2024,state,04,Arizona,B05003D,B05003D_009E,Estimate!!Total:!!Male:!!18 years and over:!!Native,Asian alone,28168,1286
+us-az-census-acs5-b05003-race-2024,state,04,Arizona,B05003D,B05003D_010E,Estimate!!Total:!!Male:!!18 years and over:!!Foreign-born:,Asian alone,72632,1740
+us-az-census-acs5-b05003-race-2024,state,04,Arizona,B05003D,B05003D_011E,Estimate!!Total:!!Male:!!18 years and over:!!Foreign-born:!!Naturalized U.S. citizen,Asian alone,40272,1396
+us-az-census-acs5-b05003-race-2024,state,04,Arizona,B05003D,B05003D_012E,Estimate!!Total:!!Male:!!18 years and over:!!Foreign-born:!!Not a U.S. citizen,Asian alone,32360,1773
+us-az-census-acs5-b05003-race-2024,state,04,Arizona,B05003D,B05003D_013E,Estimate!!Total:!!Female:,Asian alone,140044,1826
+us-az-census-acs5-b05003-race-2024,state,04,Arizona,B05003D,B05003D_014E,Estimate!!Total:!!Female:!!Under 18 years:,Asian alone,23669,866
+us-az-census-acs5-b05003-race-2024,state,04,Arizona,B05003D,B05003D_015E,Estimate!!Total:!!Female:!!Under 18 years:!!Native,Asian alone,18277,919
+us-az-census-acs5-b05003-race-2024,state,04,Arizona,B05003D,B05003D_016E,Estimate!!Total:!!Female:!!Under 18 years:!!Foreign-born:,Asian alone,5392,654
+us-az-census-acs5-b05003-race-2024,state,04,Arizona,B05003D,B05003D_017E,Estimate!!Total:!!Female:!!Under 18 years:!!Foreign-born:!!Naturalized U.S. citizen,Asian alone,1691,375
+us-az-census-acs5-b05003-race-2024,state,04,Arizona,B05003D,B05003D_018E,Estimate!!Total:!!Female:!!Under 18 years:!!Foreign-born:!!Not a U.S. citizen,Asian alone,3701,555
+us-az-census-acs5-b05003-race-2024,state,04,Arizona,B05003D,B05003D_019E,Estimate!!Total:!!Female:!!18 years and over:,Asian alone,116375,1482
+us-az-census-acs5-b05003-race-2024,state,04,Arizona,B05003D,B05003D_020E,Estimate!!Total:!!Female:!!18 years and over:!!Native,Asian alone,27099,1399
+us-az-census-acs5-b05003-race-2024,state,04,Arizona,B05003D,B05003D_021E,Estimate!!Total:!!Female:!!18 years and over:!!Foreign-born:,Asian alone,89276,1763
+us-az-census-acs5-b05003-race-2024,state,04,Arizona,B05003D,B05003D_022E,Estimate!!Total:!!Female:!!18 years and over:!!Foreign-born:!!Naturalized U.S. citizen,Asian alone,54420,1443
+us-az-census-acs5-b05003-race-2024,state,04,Arizona,B05003D,B05003D_023E,Estimate!!Total:!!Female:!!18 years and over:!!Foreign-born:!!Not a U.S. citizen,Asian alone,34856,1692
+us-az-census-acs5-b05003-race-2024,state,04,Arizona,B05003E,B05003E_001E,Estimate!!Total:,Native Hawaiian and Other Pacific Islander alone,14394,974
+us-az-census-acs5-b05003-race-2024,state,04,Arizona,B05003E,B05003E_002E,Estimate!!Total:!!Male:,Native Hawaiian and Other Pacific Islander alone,7845,660
+us-az-census-acs5-b05003-race-2024,state,04,Arizona,B05003E,B05003E_003E,Estimate!!Total:!!Male:!!Under 18 years:,Native Hawaiian and Other Pacific Islander alone,1801,391
+us-az-census-acs5-b05003-race-2024,state,04,Arizona,B05003E,B05003E_004E,Estimate!!Total:!!Male:!!Under 18 years:!!Native,Native Hawaiian and Other Pacific Islander alone,1790,390
+us-az-census-acs5-b05003-race-2024,state,04,Arizona,B05003E,B05003E_005E,Estimate!!Total:!!Male:!!Under 18 years:!!Foreign-born:,Native Hawaiian and Other Pacific Islander alone,11,119
+us-az-census-acs5-b05003-race-2024,state,04,Arizona,B05003E,B05003E_006E,Estimate!!Total:!!Male:!!Under 18 years:!!Foreign-born:!!Naturalized U.S. citizen,Native Hawaiian and Other Pacific Islander alone,11,119
+us-az-census-acs5-b05003-race-2024,state,04,Arizona,B05003E,B05003E_007E,Estimate!!Total:!!Male:!!Under 18 years:!!Foreign-born:!!Not a U.S. citizen,Native Hawaiian and Other Pacific Islander alone,0,121
+us-az-census-acs5-b05003-race-2024,state,04,Arizona,B05003E,B05003E_008E,Estimate!!Total:!!Male:!!18 years and over:,Native Hawaiian and Other Pacific Islander alone,6044,434
+us-az-census-acs5-b05003-race-2024,state,04,Arizona,B05003E,B05003E_009E,Estimate!!Total:!!Male:!!18 years and over:!!Native,Native Hawaiian and Other Pacific Islander alone,5273,458
+us-az-census-acs5-b05003-race-2024,state,04,Arizona,B05003E,B05003E_010E,Estimate!!Total:!!Male:!!18 years and over:!!Foreign-born:,Native Hawaiian and Other Pacific Islander alone,771,241
+us-az-census-acs5-b05003-race-2024,state,04,Arizona,B05003E,B05003E_011E,Estimate!!Total:!!Male:!!18 years and over:!!Foreign-born:!!Naturalized U.S. citizen,Native Hawaiian and Other Pacific Islander alone,328,155
+us-az-census-acs5-b05003-race-2024,state,04,Arizona,B05003E,B05003E_012E,Estimate!!Total:!!Male:!!18 years and over:!!Foreign-born:!!Not a U.S. citizen,Native Hawaiian and Other Pacific Islander alone,443,211
+us-az-census-acs5-b05003-race-2024,state,04,Arizona,B05003E,B05003E_013E,Estimate!!Total:!!Female:,Native Hawaiian and Other Pacific Islander alone,6549,558
+us-az-census-acs5-b05003-race-2024,state,04,Arizona,B05003E,B05003E_014E,Estimate!!Total:!!Female:!!Under 18 years:,Native Hawaiian and Other Pacific Islander alone,1527,296
+us-az-census-acs5-b05003-race-2024,state,04,Arizona,B05003E,B05003E_015E,Estimate!!Total:!!Female:!!Under 18 years:!!Native,Native Hawaiian and Other Pacific Islander alone,1410,292
+us-az-census-acs5-b05003-race-2024,state,04,Arizona,B05003E,B05003E_016E,Estimate!!Total:!!Female:!!Under 18 years:!!Foreign-born:,Native Hawaiian and Other Pacific Islander alone,117,132
+us-az-census-acs5-b05003-race-2024,state,04,Arizona,B05003E,B05003E_017E,Estimate!!Total:!!Female:!!Under 18 years:!!Foreign-born:!!Naturalized U.S. citizen,Native Hawaiian and Other Pacific Islander alone,11,119
+us-az-census-acs5-b05003-race-2024,state,04,Arizona,B05003E,B05003E_018E,Estimate!!Total:!!Female:!!Under 18 years:!!Foreign-born:!!Not a U.S. citizen,Native Hawaiian and Other Pacific Islander alone,106,130
+us-az-census-acs5-b05003-race-2024,state,04,Arizona,B05003E,B05003E_019E,Estimate!!Total:!!Female:!!18 years and over:,Native Hawaiian and Other Pacific Islander alone,5022,421
+us-az-census-acs5-b05003-race-2024,state,04,Arizona,B05003E,B05003E_020E,Estimate!!Total:!!Female:!!18 years and over:!!Native,Native Hawaiian and Other Pacific Islander alone,4173,464
+us-az-census-acs5-b05003-race-2024,state,04,Arizona,B05003E,B05003E_021E,Estimate!!Total:!!Female:!!18 years and over:!!Foreign-born:,Native Hawaiian and Other Pacific Islander alone,849,257
+us-az-census-acs5-b05003-race-2024,state,04,Arizona,B05003E,B05003E_022E,Estimate!!Total:!!Female:!!18 years and over:!!Foreign-born:!!Naturalized U.S. citizen,Native Hawaiian and Other Pacific Islander alone,367,175
+us-az-census-acs5-b05003-race-2024,state,04,Arizona,B05003E,B05003E_023E,Estimate!!Total:!!Female:!!18 years and over:!!Foreign-born:!!Not a U.S. citizen,Native Hawaiian and Other Pacific Islander alone,482,218
+us-az-census-acs5-b05003-race-2024,state,04,Arizona,B05003F,B05003F_001E,Estimate!!Total:,Some other race alone,670859,10815
+us-az-census-acs5-b05003-race-2024,state,04,Arizona,B05003F,B05003F_002E,Estimate!!Total:!!Male:,Some other race alone,339208,5848
+us-az-census-acs5-b05003-race-2024,state,04,Arizona,B05003F,B05003F_003E,Estimate!!Total:!!Male:!!Under 18 years:,Some other race alone,84431,2885
+us-az-census-acs5-b05003-race-2024,state,04,Arizona,B05003F,B05003F_004E,Estimate!!Total:!!Male:!!Under 18 years:!!Native,Some other race alone,80569,2796
+us-az-census-acs5-b05003-race-2024,state,04,Arizona,B05003F,B05003F_005E,Estimate!!Total:!!Male:!!Under 18 years:!!Foreign-born:,Some other race alone,3862,692
+us-az-census-acs5-b05003-race-2024,state,04,Arizona,B05003F,B05003F_006E,Estimate!!Total:!!Male:!!Under 18 years:!!Foreign-born:!!Naturalized U.S. citizen,Some other race alone,707,288
+us-az-census-acs5-b05003-race-2024,state,04,Arizona,B05003F,B05003F_007E,Estimate!!Total:!!Male:!!Under 18 years:!!Foreign-born:!!Not a U.S. citizen,Some other race alone,3155,628
+us-az-census-acs5-b05003-race-2024,state,04,Arizona,B05003F,B05003F_008E,Estimate!!Total:!!Male:!!18 years and over:,Some other race alone,254777,4303
+us-az-census-acs5-b05003-race-2024,state,04,Arizona,B05003F,B05003F_009E,Estimate!!Total:!!Male:!!18 years and over:!!Native,Some other race alone,163410,3682
+us-az-census-acs5-b05003-race-2024,state,04,Arizona,B05003F,B05003F_010E,Estimate!!Total:!!Male:!!18 years and over:!!Foreign-born:,Some other race alone,91367,2657
+us-az-census-acs5-b05003-race-2024,state,04,Arizona,B05003F,B05003F_011E,Estimate!!Total:!!Male:!!18 years and over:!!Foreign-born:!!Naturalized U.S. citizen,Some other race alone,35156,1775
+us-az-census-acs5-b05003-race-2024,state,04,Arizona,B05003F,B05003F_012E,Estimate!!Total:!!Male:!!18 years and over:!!Foreign-born:!!Not a U.S. citizen,Some other race alone,56211,2311
+us-az-census-acs5-b05003-race-2024,state,04,Arizona,B05003F,B05003F_013E,Estimate!!Total:!!Female:,Some other race alone,331651,6501
+us-az-census-acs5-b05003-race-2024,state,04,Arizona,B05003F,B05003F_014E,Estimate!!Total:!!Female:!!Under 18 years:,Some other race alone,84826,3107
+us-az-census-acs5-b05003-race-2024,state,04,Arizona,B05003F,B05003F_015E,Estimate!!Total:!!Female:!!Under 18 years:!!Native,Some other race alone,81213,3006
+us-az-census-acs5-b05003-race-2024,state,04,Arizona,B05003F,B05003F_016E,Estimate!!Total:!!Female:!!Under 18 years:!!Foreign-born:,Some other race alone,3613,664
+us-az-census-acs5-b05003-race-2024,state,04,Arizona,B05003F,B05003F_017E,Estimate!!Total:!!Female:!!Under 18 years:!!Foreign-born:!!Naturalized U.S. citizen,Some other race alone,875,330
+us-az-census-acs5-b05003-race-2024,state,04,Arizona,B05003F,B05003F_018E,Estimate!!Total:!!Female:!!Under 18 years:!!Foreign-born:!!Not a U.S. citizen,Some other race alone,2738,598
+us-az-census-acs5-b05003-race-2024,state,04,Arizona,B05003F,B05003F_019E,Estimate!!Total:!!Female:!!18 years and over:,Some other race alone,246825,4556
+us-az-census-acs5-b05003-race-2024,state,04,Arizona,B05003F,B05003F_020E,Estimate!!Total:!!Female:!!18 years and over:!!Native,Some other race alone,155447,3514
+us-az-census-acs5-b05003-race-2024,state,04,Arizona,B05003F,B05003F_021E,Estimate!!Total:!!Female:!!18 years and over:!!Foreign-born:,Some other race alone,91378,2765
+us-az-census-acs5-b05003-race-2024,state,04,Arizona,B05003F,B05003F_022E,Estimate!!Total:!!Female:!!18 years and over:!!Foreign-born:!!Naturalized U.S. citizen,Some other race alone,39576,1839
+us-az-census-acs5-b05003-race-2024,state,04,Arizona,B05003F,B05003F_023E,Estimate!!Total:!!Female:!!18 years and over:!!Foreign-born:!!Not a U.S. citizen,Some other race alone,51802,2098
+us-az-census-acs5-b05003-race-2024,state,04,Arizona,B05003G,B05003G_001E,Estimate!!Total:,Two or more races,1441985,12778
+us-az-census-acs5-b05003-race-2024,state,04,Arizona,B05003G,B05003G_002E,Estimate!!Total:!!Male:,Two or more races,728283,7320
+us-az-census-acs5-b05003-race-2024,state,04,Arizona,B05003G,B05003G_003E,Estimate!!Total:!!Male:!!Under 18 years:,Two or more races,238672,3976
+us-az-census-acs5-b05003-race-2024,state,04,Arizona,B05003G,B05003G_004E,Estimate!!Total:!!Male:!!Under 18 years:!!Native,Two or more races,231227,4060
+us-az-census-acs5-b05003-race-2024,state,04,Arizona,B05003G,B05003G_005E,Estimate!!Total:!!Male:!!Under 18 years:!!Foreign-born:,Two or more races,7445,977
+us-az-census-acs5-b05003-race-2024,state,04,Arizona,B05003G,B05003G_006E,Estimate!!Total:!!Male:!!Under 18 years:!!Foreign-born:!!Naturalized U.S. citizen,Two or more races,1180,408
+us-az-census-acs5-b05003-race-2024,state,04,Arizona,B05003G,B05003G_007E,Estimate!!Total:!!Male:!!Under 18 years:!!Foreign-born:!!Not a U.S. citizen,Two or more races,6265,959
+us-az-census-acs5-b05003-race-2024,state,04,Arizona,B05003G,B05003G_008E,Estimate!!Total:!!Male:!!18 years and over:,Two or more races,489611,5505
+us-az-census-acs5-b05003-race-2024,state,04,Arizona,B05003G,B05003G_009E,Estimate!!Total:!!Male:!!18 years and over:!!Native,Two or more races,342364,5127
+us-az-census-acs5-b05003-race-2024,state,04,Arizona,B05003G,B05003G_010E,Estimate!!Total:!!Male:!!18 years and over:!!Foreign-born:,Two or more races,147247,3690
+us-az-census-acs5-b05003-race-2024,state,04,Arizona,B05003G,B05003G_011E,Estimate!!Total:!!Male:!!18 years and over:!!Foreign-born:!!Naturalized U.S. citizen,Two or more races,57788,2296
+us-az-census-acs5-b05003-race-2024,state,04,Arizona,B05003G,B05003G_012E,Estimate!!Total:!!Male:!!18 years and over:!!Foreign-born:!!Not a U.S. citizen,Two or more races,89459,3370
+us-az-census-acs5-b05003-race-2024,state,04,Arizona,B05003G,B05003G_013E,Estimate!!Total:!!Female:,Two or more races,713702,7797
+us-az-census-acs5-b05003-race-2024,state,04,Arizona,B05003G,B05003G_014E,Estimate!!Total:!!Female:!!Under 18 years:,Two or more races,225514,3962
+us-az-census-acs5-b05003-race-2024,state,04,Arizona,B05003G,B05003G_015E,Estimate!!Total:!!Female:!!Under 18 years:!!Native,Two or more races,219483,3960
+us-az-census-acs5-b05003-race-2024,state,04,Arizona,B05003G,B05003G_016E,Estimate!!Total:!!Female:!!Under 18 years:!!Foreign-born:,Two or more races,6031,857
+us-az-census-acs5-b05003-race-2024,state,04,Arizona,B05003G,B05003G_017E,Estimate!!Total:!!Female:!!Under 18 years:!!Foreign-born:!!Naturalized U.S. citizen,Two or more races,794,284
+us-az-census-acs5-b05003-race-2024,state,04,Arizona,B05003G,B05003G_018E,Estimate!!Total:!!Female:!!Under 18 years:!!Foreign-born:!!Not a U.S. citizen,Two or more races,5237,826
+us-az-census-acs5-b05003-race-2024,state,04,Arizona,B05003G,B05003G_019E,Estimate!!Total:!!Female:!!18 years and over:,Two or more races,488188,5353
+us-az-census-acs5-b05003-race-2024,state,04,Arizona,B05003G,B05003G_020E,Estimate!!Total:!!Female:!!18 years and over:!!Native,Two or more races,328243,4516
+us-az-census-acs5-b05003-race-2024,state,04,Arizona,B05003G,B05003G_021E,Estimate!!Total:!!Female:!!18 years and over:!!Foreign-born:,Two or more races,159945,3652
+us-az-census-acs5-b05003-race-2024,state,04,Arizona,B05003G,B05003G_022E,Estimate!!Total:!!Female:!!18 years and over:!!Foreign-born:!!Naturalized U.S. citizen,Two or more races,68865,2319
+us-az-census-acs5-b05003-race-2024,state,04,Arizona,B05003G,B05003G_023E,Estimate!!Total:!!Female:!!18 years and over:!!Foreign-born:!!Not a U.S. citizen,Two or more races,91080,3055
+us-az-census-acs5-b05003-race-2024,state,04,Arizona,B05003H,B05003H_001E,Estimate!!Total:,"White alone, not Hispanic or Latino",3879594,3406
+us-az-census-acs5-b05003-race-2024,state,04,Arizona,B05003H,B05003H_002E,Estimate!!Total:!!Male:,"White alone, not Hispanic or Latino",1927931,1976
+us-az-census-acs5-b05003-race-2024,state,04,Arizona,B05003H,B05003H_003E,Estimate!!Total:!!Male:!!Under 18 years:,"White alone, not Hispanic or Latino",303656,916
+us-az-census-acs5-b05003-race-2024,state,04,Arizona,B05003H,B05003H_004E,Estimate!!Total:!!Male:!!Under 18 years:!!Native,"White alone, not Hispanic or Latino",301657,1063
+us-az-census-acs5-b05003-race-2024,state,04,Arizona,B05003H,B05003H_005E,Estimate!!Total:!!Male:!!Under 18 years:!!Foreign-born:,"White alone, not Hispanic or Latino",1999,540
+us-az-census-acs5-b05003-race-2024,state,04,Arizona,B05003H,B05003H_006E,Estimate!!Total:!!Male:!!Under 18 years:!!Foreign-born:!!Naturalized U.S. citizen,"White alone, not Hispanic or Latino",848,311
+us-az-census-acs5-b05003-race-2024,state,04,Arizona,B05003H,B05003H_007E,Estimate!!Total:!!Male:!!Under 18 years:!!Foreign-born:!!Not a U.S. citizen,"White alone, not Hispanic or Latino",1151,397
+us-az-census-acs5-b05003-race-2024,state,04,Arizona,B05003H,B05003H_008E,Estimate!!Total:!!Male:!!18 years and over:,"White alone, not Hispanic or Latino",1624275,1561
+us-az-census-acs5-b05003-race-2024,state,04,Arizona,B05003H,B05003H_009E,Estimate!!Total:!!Male:!!18 years and over:!!Native,"White alone, not Hispanic or Latino",1550717,2926
+us-az-census-acs5-b05003-race-2024,state,04,Arizona,B05003H,B05003H_010E,Estimate!!Total:!!Male:!!18 years and over:!!Foreign-born:,"White alone, not Hispanic or Latino",73558,2409
+us-az-census-acs5-b05003-race-2024,state,04,Arizona,B05003H,B05003H_011E,Estimate!!Total:!!Male:!!18 years and over:!!Foreign-born:!!Naturalized U.S. citizen,"White alone, not Hispanic or Latino",48013,1874
+us-az-census-acs5-b05003-race-2024,state,04,Arizona,B05003H,B05003H_012E,Estimate!!Total:!!Male:!!18 years and over:!!Foreign-born:!!Not a U.S. citizen,"White alone, not Hispanic or Latino",25545,1479
+us-az-census-acs5-b05003-race-2024,state,04,Arizona,B05003H,B05003H_013E,Estimate!!Total:!!Female:,"White alone, not Hispanic or Latino",1951663,2010
+us-az-census-acs5-b05003-race-2024,state,04,Arizona,B05003H,B05003H_014E,Estimate!!Total:!!Female:!!Under 18 years:,"White alone, not Hispanic or Latino",287846,1097
+us-az-census-acs5-b05003-race-2024,state,04,Arizona,B05003H,B05003H_015E,Estimate!!Total:!!Female:!!Under 18 years:!!Native,"White alone, not Hispanic or Latino",285640,1281
+us-az-census-acs5-b05003-race-2024,state,04,Arizona,B05003H,B05003H_016E,Estimate!!Total:!!Female:!!Under 18 years:!!Foreign-born:,"White alone, not Hispanic or Latino",2206,682
+us-az-census-acs5-b05003-race-2024,state,04,Arizona,B05003H,B05003H_017E,Estimate!!Total:!!Female:!!Under 18 years:!!Foreign-born:!!Naturalized U.S. citizen,"White alone, not Hispanic or Latino",845,265
+us-az-census-acs5-b05003-race-2024,state,04,Arizona,B05003H,B05003H_018E,Estimate!!Total:!!Female:!!Under 18 years:!!Foreign-born:!!Not a U.S. citizen,"White alone, not Hispanic or Latino",1361,672
+us-az-census-acs5-b05003-race-2024,state,04,Arizona,B05003H,B05003H_019E,Estimate!!Total:!!Female:!!18 years and over:,"White alone, not Hispanic or Latino",1663817,1507
+us-az-census-acs5-b05003-race-2024,state,04,Arizona,B05003H,B05003H_020E,Estimate!!Total:!!Female:!!18 years and over:!!Native,"White alone, not Hispanic or Latino",1582001,2975
+us-az-census-acs5-b05003-race-2024,state,04,Arizona,B05003H,B05003H_021E,Estimate!!Total:!!Female:!!18 years and over:!!Foreign-born:,"White alone, not Hispanic or Latino",81816,2433
+us-az-census-acs5-b05003-race-2024,state,04,Arizona,B05003H,B05003H_022E,Estimate!!Total:!!Female:!!18 years and over:!!Foreign-born:!!Naturalized U.S. citizen,"White alone, not Hispanic or Latino",56053,1846
+us-az-census-acs5-b05003-race-2024,state,04,Arizona,B05003H,B05003H_023E,Estimate!!Total:!!Female:!!18 years and over:!!Foreign-born:!!Not a U.S. citizen,"White alone, not Hispanic or Latino",25763,1473
+us-az-census-acs5-b05003-race-2024,state,04,Arizona,B05003I,B05003I_001E,Estimate!!Total:,Hispanic or Latino,2313806,
+us-az-census-acs5-b05003-race-2024,state,04,Arizona,B05003I,B05003I_002E,Estimate!!Total:!!Male:,Hispanic or Latino,1166926,101
+us-az-census-acs5-b05003-race-2024,state,04,Arizona,B05003I,B05003I_003E,Estimate!!Total:!!Male:!!Under 18 years:,Hispanic or Latino,356645,102
+us-az-census-acs5-b05003-race-2024,state,04,Arizona,B05003I,B05003I_004E,Estimate!!Total:!!Male:!!Under 18 years:!!Native,Hispanic or Latino,344165,1359
+us-az-census-acs5-b05003-race-2024,state,04,Arizona,B05003I,B05003I_005E,Estimate!!Total:!!Male:!!Under 18 years:!!Foreign-born:,Hispanic or Latino,12480,1357
+us-az-census-acs5-b05003-race-2024,state,04,Arizona,B05003I,B05003I_006E,Estimate!!Total:!!Male:!!Under 18 years:!!Foreign-born:!!Naturalized U.S. citizen,Hispanic or Latino,2090,494
+us-az-census-acs5-b05003-race-2024,state,04,Arizona,B05003I,B05003I_007E,Estimate!!Total:!!Male:!!Under 18 years:!!Foreign-born:!!Not a U.S. citizen,Hispanic or Latino,10390,1306
+us-az-census-acs5-b05003-race-2024,state,04,Arizona,B05003I,B05003I_008E,Estimate!!Total:!!Male:!!18 years and over:,Hispanic or Latino,810281,
+us-az-census-acs5-b05003-race-2024,state,04,Arizona,B05003I,B05003I_009E,Estimate!!Total:!!Male:!!18 years and over:!!Native,Hispanic or Latino,546126,3979
+us-az-census-acs5-b05003-race-2024,state,04,Arizona,B05003I,B05003I_010E,Estimate!!Total:!!Male:!!18 years and over:!!Foreign-born:,Hispanic or Latino,264155,3979
+us-az-census-acs5-b05003-race-2024,state,04,Arizona,B05003I,B05003I_011E,Estimate!!Total:!!Male:!!18 years and over:!!Foreign-born:!!Naturalized U.S. citizen,Hispanic or Latino,102396,2907
+us-az-census-acs5-b05003-race-2024,state,04,Arizona,B05003I,B05003I_012E,Estimate!!Total:!!Male:!!18 years and over:!!Foreign-born:!!Not a U.S. citizen,Hispanic or Latino,161759,3976
+us-az-census-acs5-b05003-race-2024,state,04,Arizona,B05003I,B05003I_013E,Estimate!!Total:!!Female:,Hispanic or Latino,1146880,101
+us-az-census-acs5-b05003-race-2024,state,04,Arizona,B05003I,B05003I_014E,Estimate!!Total:!!Female:!!Under 18 years:,Hispanic or Latino,340759,101
+us-az-census-acs5-b05003-race-2024,state,04,Arizona,B05003I,B05003I_015E,Estimate!!Total:!!Female:!!Under 18 years:!!Native,Hispanic or Latino,330235,1152
+us-az-census-acs5-b05003-race-2024,state,04,Arizona,B05003I,B05003I_016E,Estimate!!Total:!!Female:!!Under 18 years:!!Foreign-born:,Hispanic or Latino,10524,1149
+us-az-census-acs5-b05003-race-2024,state,04,Arizona,B05003I,B05003I_017E,Estimate!!Total:!!Female:!!Under 18 years:!!Foreign-born:!!Naturalized U.S. citizen,Hispanic or Latino,1868,433
+us-az-census-acs5-b05003-race-2024,state,04,Arizona,B05003I,B05003I_018E,Estimate!!Total:!!Female:!!Under 18 years:!!Foreign-born:!!Not a U.S. citizen,Hispanic or Latino,8656,1064
+us-az-census-acs5-b05003-race-2024,state,04,Arizona,B05003I,B05003I_019E,Estimate!!Total:!!Female:!!18 years and over:,Hispanic or Latino,806121,
+us-az-census-acs5-b05003-race-2024,state,04,Arizona,B05003I,B05003I_020E,Estimate!!Total:!!Female:!!18 years and over:!!Native,Hispanic or Latino,529024,4075
+us-az-census-acs5-b05003-race-2024,state,04,Arizona,B05003I,B05003I_021E,Estimate!!Total:!!Female:!!18 years and over:!!Foreign-born:,Hispanic or Latino,277097,4075
+us-az-census-acs5-b05003-race-2024,state,04,Arizona,B05003I,B05003I_022E,Estimate!!Total:!!Female:!!18 years and over:!!Foreign-born:!!Naturalized U.S. citizen,Hispanic or Latino,118665,2988
+us-az-census-acs5-b05003-race-2024,state,04,Arizona,B05003I,B05003I_023E,Estimate!!Total:!!Female:!!18 years and over:!!Foreign-born:!!Not a U.S. citizen,Hispanic or Latino,158432,3646

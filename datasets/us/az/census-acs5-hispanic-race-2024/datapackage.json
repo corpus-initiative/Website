@@ -1,0 +1,45 @@
+{
+  "name": "us-az-census-acs5-b03002-2024",
+  "title": "Arizona counties: Hispanic or Latino origin by race (ACS 5-year, 2020-2024)",
+  "description": "Population of each Arizona county by race and Hispanic or Latino origin, from the U.S. Census Bureau's American Community Survey 5-year estimates, table B03002. The base layer for counting Arizona's Latino, Native American, Pacific Islander, Black and Asian communities at county level.",
+  "homepage": "https://corpusinitiative.com/datasets/us/az/census-acs5-hispanic-race-2024/",
+  "licenses": [
+    {
+      "name": "LicenseRef-US-Government-Public-Domain",
+      "path": "https://census.gov/data/developers/terms-of-service.html",
+      "title": "U.S. federal government work, public domain (17 U.S.C. 105)"
+    }
+  ],
+  "sources": [
+    {
+      "title": "U.S. Census Bureau",
+      "path": "https://www.census.gov/programs-surveys/acs"
+    }
+  ],
+  "citation": "U.S. Census Bureau. (2026). Hispanic or Latino Origin by Race (Table B03002), American Community Survey 5-Year Estimates 2020-2024, Arizona counties. Retrieved 2026-12-19 via the Census Bureau Data API. Accessed via the Corpus Initiative, ID us-az-census-acs5-b03002-2024.",
+  "keywords": [
+    "Arizona",
+    "race",
+    "ethnicity",
+    "Hispanic",
+    "Latino",
+    "Native American",
+    "Pacific Islander",
+    "county",
+    "ACS"
+  ],
+  "resources": [
+    {
+      "name": "census",
+      "path": "data/census.csv",
+      "mediatype": "text/csv",
+      "description": "One row per county and variable, with label, estimate, margin of error and corpus_source_id."
+    },
+    {
+      "name": "totals",
+      "path": "data/totals.csv",
+      "mediatype": "text/csv",
+      "description": "State totals (and county totals for tract files), added up by the Corpus Initiative from census.csv. Margins of error for sums are approximate."
+    }
+  ]
+}

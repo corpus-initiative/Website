@@ -1,0 +1,217 @@
+corpus_source_id,level,geoid,place,table,variable,label,group,estimate,margin_of_error
+us-ut-census-acs5-c23002-race-2024,state,49,Utah,C23002B,C23002B_001E,Estimate!!Total:,Black or African American alone,29225,1096
+us-ut-census-acs5-c23002-race-2024,state,49,Utah,C23002B,C23002B_002E,Estimate!!Total:!!Male:,Black or African American alone,17157,725
+us-ut-census-acs5-c23002-race-2024,state,49,Utah,C23002B,C23002B_003E,Estimate!!Total:!!Male:!!16 to 64 years:,Black or African American alone,16125,726
+us-ut-census-acs5-c23002-race-2024,state,49,Utah,C23002B,C23002B_004E,Estimate!!Total:!!Male:!!16 to 64 years:!!In labor force:,Black or African American alone,13217,665
+us-ut-census-acs5-c23002-race-2024,state,49,Utah,C23002B,C23002B_005E,Estimate!!Total:!!Male:!!16 to 64 years:!!In labor force:!!In Armed Forces,Black or African American alone,274,183
+us-ut-census-acs5-c23002-race-2024,state,49,Utah,C23002B,C23002B_006E,Estimate!!Total:!!Male:!!16 to 64 years:!!In labor force:!!Civilian:,Black or African American alone,12943,666
+us-ut-census-acs5-c23002-race-2024,state,49,Utah,C23002B,C23002B_007E,Estimate!!Total:!!Male:!!16 to 64 years:!!In labor force:!!Civilian:!!Employed,Black or African American alone,12168,655
+us-ut-census-acs5-c23002-race-2024,state,49,Utah,C23002B,C23002B_008E,Estimate!!Total:!!Male:!!16 to 64 years:!!In labor force:!!Civilian:!!Unemployed,Black or African American alone,775,285
+us-ut-census-acs5-c23002-race-2024,state,49,Utah,C23002B,C23002B_009E,Estimate!!Total:!!Male:!!16 to 64 years:!!Not in labor force,Black or African American alone,2908,394
+us-ut-census-acs5-c23002-race-2024,state,49,Utah,C23002B,C23002B_010E,Estimate!!Total:!!Male:!!65 years and over:,Black or African American alone,1032,136
+us-ut-census-acs5-c23002-race-2024,state,49,Utah,C23002B,C23002B_011E,Estimate!!Total:!!Male:!!65 years and over:!!In labor force:,Black or African American alone,332,161
+us-ut-census-acs5-c23002-race-2024,state,49,Utah,C23002B,C23002B_012E,Estimate!!Total:!!Male:!!65 years and over:!!In labor force:!!Employed,Black or African American alone,323,159
+us-ut-census-acs5-c23002-race-2024,state,49,Utah,C23002B,C23002B_013E,Estimate!!Total:!!Male:!!65 years and over:!!In labor force:!!Unemployed,Black or African American alone,9,126
+us-ut-census-acs5-c23002-race-2024,state,49,Utah,C23002B,C23002B_014E,Estimate!!Total:!!Male:!!65 years and over:!!Not in labor force,Black or African American alone,700,170
+us-ut-census-acs5-c23002-race-2024,state,49,Utah,C23002B,C23002B_015E,Estimate!!Total:!!Female:,Black or African American alone,12068,663
+us-ut-census-acs5-c23002-race-2024,state,49,Utah,C23002B,C23002B_016E,Estimate!!Total:!!Female:!!16 to 64 years:,Black or African American alone,11315,659
+us-ut-census-acs5-c23002-race-2024,state,49,Utah,C23002B,C23002B_017E,Estimate!!Total:!!Female:!!16 to 64 years:!!In labor force:,Black or African American alone,8201,663
+us-ut-census-acs5-c23002-race-2024,state,49,Utah,C23002B,C23002B_018E,Estimate!!Total:!!Female:!!16 to 64 years:!!In labor force:!!In Armed Forces,Black or African American alone,122,146
+us-ut-census-acs5-c23002-race-2024,state,49,Utah,C23002B,C23002B_019E,Estimate!!Total:!!Female:!!16 to 64 years:!!In labor force:!!Civilian:,Black or African American alone,8079,662
+us-ut-census-acs5-c23002-race-2024,state,49,Utah,C23002B,C23002B_020E,Estimate!!Total:!!Female:!!16 to 64 years:!!In labor force:!!Civilian:!!Employed,Black or African American alone,7576,654
+us-ut-census-acs5-c23002-race-2024,state,49,Utah,C23002B,C23002B_021E,Estimate!!Total:!!Female:!!16 to 64 years:!!In labor force:!!Civilian:!!Unemployed,Black or African American alone,503,186
+us-ut-census-acs5-c23002-race-2024,state,49,Utah,C23002B,C23002B_022E,Estimate!!Total:!!Female:!!16 to 64 years:!!Not in labor force,Black or African American alone,3114,423
+us-ut-census-acs5-c23002-race-2024,state,49,Utah,C23002B,C23002B_023E,Estimate!!Total:!!Female:!!65 years and over:,Black or African American alone,753,150
+us-ut-census-acs5-c23002-race-2024,state,49,Utah,C23002B,C23002B_024E,Estimate!!Total:!!Female:!!65 years and over:!!In labor force:,Black or African American alone,160,143
+us-ut-census-acs5-c23002-race-2024,state,49,Utah,C23002B,C23002B_025E,Estimate!!Total:!!Female:!!65 years and over:!!In labor force:!!Employed,Black or African American alone,160,143
+us-ut-census-acs5-c23002-race-2024,state,49,Utah,C23002B,C23002B_026E,Estimate!!Total:!!Female:!!65 years and over:!!In labor force:!!Unemployed,Black or African American alone,0,129
+us-ut-census-acs5-c23002-race-2024,state,49,Utah,C23002B,C23002B_027E,Estimate!!Total:!!Female:!!65 years and over:!!Not in labor force,Black or African American alone,593,148
+us-ut-census-acs5-c23002-race-2024,state,49,Utah,C23002C,C23002C_001E,Estimate!!Total:,American Indian and Alaska Native alone,28173,1631
+us-ut-census-acs5-c23002-race-2024,state,49,Utah,C23002C,C23002C_002E,Estimate!!Total:!!Male:,American Indian and Alaska Native alone,14292,974
+us-ut-census-acs5-c23002-race-2024,state,49,Utah,C23002C,C23002C_003E,Estimate!!Total:!!Male:!!16 to 64 years:,American Indian and Alaska Native alone,13110,973
+us-ut-census-acs5-c23002-race-2024,state,49,Utah,C23002C,C23002C_004E,Estimate!!Total:!!Male:!!16 to 64 years:!!In labor force:,American Indian and Alaska Native alone,10222,952
+us-ut-census-acs5-c23002-race-2024,state,49,Utah,C23002C,C23002C_005E,Estimate!!Total:!!Male:!!16 to 64 years:!!In labor force:!!In Armed Forces,American Indian and Alaska Native alone,46,130
+us-ut-census-acs5-c23002-race-2024,state,49,Utah,C23002C,C23002C_006E,Estimate!!Total:!!Male:!!16 to 64 years:!!In labor force:!!Civilian:,American Indian and Alaska Native alone,10176,951
+us-ut-census-acs5-c23002-race-2024,state,49,Utah,C23002C,C23002C_007E,Estimate!!Total:!!Male:!!16 to 64 years:!!In labor force:!!Civilian:!!Employed,American Indian and Alaska Native alone,9275,868
+us-ut-census-acs5-c23002-race-2024,state,49,Utah,C23002C,C23002C_008E,Estimate!!Total:!!Male:!!16 to 64 years:!!In labor force:!!Civilian:!!Unemployed,American Indian and Alaska Native alone,901,267
+us-ut-census-acs5-c23002-race-2024,state,49,Utah,C23002C,C23002C_009E,Estimate!!Total:!!Male:!!16 to 64 years:!!Not in labor force,American Indian and Alaska Native alone,2888,353
+us-ut-census-acs5-c23002-race-2024,state,49,Utah,C23002C,C23002C_010E,Estimate!!Total:!!Male:!!65 years and over:,American Indian and Alaska Native alone,1182,178
+us-ut-census-acs5-c23002-race-2024,state,49,Utah,C23002C,C23002C_011E,Estimate!!Total:!!Male:!!65 years and over:!!In labor force:,American Indian and Alaska Native alone,303,145
+us-ut-census-acs5-c23002-race-2024,state,49,Utah,C23002C,C23002C_012E,Estimate!!Total:!!Male:!!65 years and over:!!In labor force:!!Employed,American Indian and Alaska Native alone,251,136
+us-ut-census-acs5-c23002-race-2024,state,49,Utah,C23002C,C23002C_013E,Estimate!!Total:!!Male:!!65 years and over:!!In labor force:!!Unemployed,American Indian and Alaska Native alone,52,135
+us-ut-census-acs5-c23002-race-2024,state,49,Utah,C23002C,C23002C_014E,Estimate!!Total:!!Male:!!65 years and over:!!Not in labor force,American Indian and Alaska Native alone,879,186
+us-ut-census-acs5-c23002-race-2024,state,49,Utah,C23002C,C23002C_015E,Estimate!!Total:!!Female:,American Indian and Alaska Native alone,13881,921
+us-ut-census-acs5-c23002-race-2024,state,49,Utah,C23002C,C23002C_016E,Estimate!!Total:!!Female:!!16 to 64 years:,American Indian and Alaska Native alone,12071,864
+us-ut-census-acs5-c23002-race-2024,state,49,Utah,C23002C,C23002C_017E,Estimate!!Total:!!Female:!!16 to 64 years:!!In labor force:,American Indian and Alaska Native alone,8366,707
+us-ut-census-acs5-c23002-race-2024,state,49,Utah,C23002C,C23002C_018E,Estimate!!Total:!!Female:!!16 to 64 years:!!In labor force:!!In Armed Forces,American Indian and Alaska Native alone,20,124
+us-ut-census-acs5-c23002-race-2024,state,49,Utah,C23002C,C23002C_019E,Estimate!!Total:!!Female:!!16 to 64 years:!!In labor force:!!Civilian:,American Indian and Alaska Native alone,8346,706
+us-ut-census-acs5-c23002-race-2024,state,49,Utah,C23002C,C23002C_020E,Estimate!!Total:!!Female:!!16 to 64 years:!!In labor force:!!Civilian:!!Employed,American Indian and Alaska Native alone,7777,674
+us-ut-census-acs5-c23002-race-2024,state,49,Utah,C23002C,C23002C_021E,Estimate!!Total:!!Female:!!16 to 64 years:!!In labor force:!!Civilian:!!Unemployed,American Indian and Alaska Native alone,569,180
+us-ut-census-acs5-c23002-race-2024,state,49,Utah,C23002C,C23002C_022E,Estimate!!Total:!!Female:!!16 to 64 years:!!Not in labor force,American Indian and Alaska Native alone,3705,419
+us-ut-census-acs5-c23002-race-2024,state,49,Utah,C23002C,C23002C_023E,Estimate!!Total:!!Female:!!65 years and over:,American Indian and Alaska Native alone,1810,280
+us-ut-census-acs5-c23002-race-2024,state,49,Utah,C23002C,C23002C_024E,Estimate!!Total:!!Female:!!65 years and over:!!In labor force:,American Indian and Alaska Native alone,301,159
+us-ut-census-acs5-c23002-race-2024,state,49,Utah,C23002C,C23002C_025E,Estimate!!Total:!!Female:!!65 years and over:!!In labor force:!!Employed,American Indian and Alaska Native alone,301,159
+us-ut-census-acs5-c23002-race-2024,state,49,Utah,C23002C,C23002C_026E,Estimate!!Total:!!Female:!!65 years and over:!!In labor force:!!Unemployed,American Indian and Alaska Native alone,0,129
+us-ut-census-acs5-c23002-race-2024,state,49,Utah,C23002C,C23002C_027E,Estimate!!Total:!!Female:!!65 years and over:!!Not in labor force,American Indian and Alaska Native alone,1509,257
+us-ut-census-acs5-c23002-race-2024,state,49,Utah,C23002D,C23002D_001E,Estimate!!Total:,Asian alone,70135,1399
+us-ut-census-acs5-c23002-race-2024,state,49,Utah,C23002D,C23002D_002E,Estimate!!Total:!!Male:,Asian alone,31876,919
+us-ut-census-acs5-c23002-race-2024,state,49,Utah,C23002D,C23002D_003E,Estimate!!Total:!!Male:!!16 to 64 years:,Asian alone,28284,901
+us-ut-census-acs5-c23002-race-2024,state,49,Utah,C23002D,C23002D_004E,Estimate!!Total:!!Male:!!16 to 64 years:!!In labor force:,Asian alone,24132,912
+us-ut-census-acs5-c23002-race-2024,state,49,Utah,C23002D,C23002D_005E,Estimate!!Total:!!Male:!!16 to 64 years:!!In labor force:!!In Armed Forces,Asian alone,94,139
+us-ut-census-acs5-c23002-race-2024,state,49,Utah,C23002D,C23002D_006E,Estimate!!Total:!!Male:!!16 to 64 years:!!In labor force:!!Civilian:,Asian alone,24038,921
+us-ut-census-acs5-c23002-race-2024,state,49,Utah,C23002D,C23002D_007E,Estimate!!Total:!!Male:!!16 to 64 years:!!In labor force:!!Civilian:!!Employed,Asian alone,23112,945
+us-ut-census-acs5-c23002-race-2024,state,49,Utah,C23002D,C23002D_008E,Estimate!!Total:!!Male:!!16 to 64 years:!!In labor force:!!Civilian:!!Unemployed,Asian alone,926,260
+us-ut-census-acs5-c23002-race-2024,state,49,Utah,C23002D,C23002D_009E,Estimate!!Total:!!Male:!!16 to 64 years:!!Not in labor force,Asian alone,4152,460
+us-ut-census-acs5-c23002-race-2024,state,49,Utah,C23002D,C23002D_010E,Estimate!!Total:!!Male:!!65 years and over:,Asian alone,3592,202
+us-ut-census-acs5-c23002-race-2024,state,49,Utah,C23002D,C23002D_011E,Estimate!!Total:!!Male:!!65 years and over:!!In labor force:,Asian alone,1109,232
+us-ut-census-acs5-c23002-race-2024,state,49,Utah,C23002D,C23002D_012E,Estimate!!Total:!!Male:!!65 years and over:!!In labor force:!!Employed,Asian alone,1040,222
+us-ut-census-acs5-c23002-race-2024,state,49,Utah,C23002D,C23002D_013E,Estimate!!Total:!!Male:!!65 years and over:!!In labor force:!!Unemployed,Asian alone,69,136
+us-ut-census-acs5-c23002-race-2024,state,49,Utah,C23002D,C23002D_014E,Estimate!!Total:!!Male:!!65 years and over:!!Not in labor force,Asian alone,2483,242
+us-ut-census-acs5-c23002-race-2024,state,49,Utah,C23002D,C23002D_015E,Estimate!!Total:!!Female:,Asian alone,38259,920
+us-ut-census-acs5-c23002-race-2024,state,49,Utah,C23002D,C23002D_016E,Estimate!!Total:!!Female:!!16 to 64 years:,Asian alone,33245,907
+us-ut-census-acs5-c23002-race-2024,state,49,Utah,C23002D,C23002D_017E,Estimate!!Total:!!Female:!!16 to 64 years:!!In labor force:,Asian alone,24714,888
+us-ut-census-acs5-c23002-race-2024,state,49,Utah,C23002D,C23002D_018E,Estimate!!Total:!!Female:!!16 to 64 years:!!In labor force:!!In Armed Forces,Asian alone,22,125
+us-ut-census-acs5-c23002-race-2024,state,49,Utah,C23002D,C23002D_019E,Estimate!!Total:!!Female:!!16 to 64 years:!!In labor force:!!Civilian:,Asian alone,24692,884
+us-ut-census-acs5-c23002-race-2024,state,49,Utah,C23002D,C23002D_020E,Estimate!!Total:!!Female:!!16 to 64 years:!!In labor force:!!Civilian:!!Employed,Asian alone,23642,890
+us-ut-census-acs5-c23002-race-2024,state,49,Utah,C23002D,C23002D_021E,Estimate!!Total:!!Female:!!16 to 64 years:!!In labor force:!!Civilian:!!Unemployed,Asian alone,1050,302
+us-ut-census-acs5-c23002-race-2024,state,49,Utah,C23002D,C23002D_022E,Estimate!!Total:!!Female:!!16 to 64 years:!!Not in labor force,Asian alone,8531,642
+us-ut-census-acs5-c23002-race-2024,state,49,Utah,C23002D,C23002D_023E,Estimate!!Total:!!Female:!!65 years and over:,Asian alone,5014,226
+us-ut-census-acs5-c23002-race-2024,state,49,Utah,C23002D,C23002D_024E,Estimate!!Total:!!Female:!!65 years and over:!!In labor force:,Asian alone,736,207
+us-ut-census-acs5-c23002-race-2024,state,49,Utah,C23002D,C23002D_025E,Estimate!!Total:!!Female:!!65 years and over:!!In labor force:!!Employed,Asian alone,728,205
+us-ut-census-acs5-c23002-race-2024,state,49,Utah,C23002D,C23002D_026E,Estimate!!Total:!!Female:!!65 years and over:!!In labor force:!!Unemployed,Asian alone,8,126
+us-ut-census-acs5-c23002-race-2024,state,49,Utah,C23002D,C23002D_027E,Estimate!!Total:!!Female:!!65 years and over:!!Not in labor force,Asian alone,4278,273
+us-ut-census-acs5-c23002-race-2024,state,49,Utah,C23002E,C23002E_001E,Estimate!!Total:,Native Hawaiian and Other Pacific Islander alone,23222,860
+us-ut-census-acs5-c23002-race-2024,state,49,Utah,C23002E,C23002E_002E,Estimate!!Total:!!Male:,Native Hawaiian and Other Pacific Islander alone,12199,509
+us-ut-census-acs5-c23002-race-2024,state,49,Utah,C23002E,C23002E_003E,Estimate!!Total:!!Male:!!16 to 64 years:,Native Hawaiian and Other Pacific Islander alone,11073,506
+us-ut-census-acs5-c23002-race-2024,state,49,Utah,C23002E,C23002E_004E,Estimate!!Total:!!Male:!!16 to 64 years:!!In labor force:,Native Hawaiian and Other Pacific Islander alone,9196,537
+us-ut-census-acs5-c23002-race-2024,state,49,Utah,C23002E,C23002E_005E,Estimate!!Total:!!Male:!!16 to 64 years:!!In labor force:!!In Armed Forces,Native Hawaiian and Other Pacific Islander alone,240,173
+us-ut-census-acs5-c23002-race-2024,state,49,Utah,C23002E,C23002E_006E,Estimate!!Total:!!Male:!!16 to 64 years:!!In labor force:!!Civilian:,Native Hawaiian and Other Pacific Islander alone,8956,529
+us-ut-census-acs5-c23002-race-2024,state,49,Utah,C23002E,C23002E_007E,Estimate!!Total:!!Male:!!16 to 64 years:!!In labor force:!!Civilian:!!Employed,Native Hawaiian and Other Pacific Islander alone,8608,525
+us-ut-census-acs5-c23002-race-2024,state,49,Utah,C23002E,C23002E_008E,Estimate!!Total:!!Male:!!16 to 64 years:!!In labor force:!!Civilian:!!Unemployed,Native Hawaiian and Other Pacific Islander alone,348,183
+us-ut-census-acs5-c23002-race-2024,state,49,Utah,C23002E,C23002E_009E,Estimate!!Total:!!Male:!!16 to 64 years:!!Not in labor force,Native Hawaiian and Other Pacific Islander alone,1877,307
+us-ut-census-acs5-c23002-race-2024,state,49,Utah,C23002E,C23002E_010E,Estimate!!Total:!!Male:!!65 years and over:,Native Hawaiian and Other Pacific Islander alone,1126,153
+us-ut-census-acs5-c23002-race-2024,state,49,Utah,C23002E,C23002E_011E,Estimate!!Total:!!Male:!!65 years and over:!!In labor force:,Native Hawaiian and Other Pacific Islander alone,152,164
+us-ut-census-acs5-c23002-race-2024,state,49,Utah,C23002E,C23002E_012E,Estimate!!Total:!!Male:!!65 years and over:!!In labor force:!!Employed,Native Hawaiian and Other Pacific Islander alone,152,164
+us-ut-census-acs5-c23002-race-2024,state,49,Utah,C23002E,C23002E_013E,Estimate!!Total:!!Male:!!65 years and over:!!In labor force:!!Unemployed,Native Hawaiian and Other Pacific Islander alone,0,129
+us-ut-census-acs5-c23002-race-2024,state,49,Utah,C23002E,C23002E_014E,Estimate!!Total:!!Male:!!65 years and over:!!Not in labor force,Native Hawaiian and Other Pacific Islander alone,974,188
+us-ut-census-acs5-c23002-race-2024,state,49,Utah,C23002E,C23002E_015E,Estimate!!Total:!!Female:,Native Hawaiian and Other Pacific Islander alone,11023,567
+us-ut-census-acs5-c23002-race-2024,state,49,Utah,C23002E,C23002E_016E,Estimate!!Total:!!Female:!!16 to 64 years:,Native Hawaiian and Other Pacific Islander alone,9896,572
+us-ut-census-acs5-c23002-race-2024,state,49,Utah,C23002E,C23002E_017E,Estimate!!Total:!!Female:!!16 to 64 years:!!In labor force:,Native Hawaiian and Other Pacific Islander alone,6713,524
+us-ut-census-acs5-c23002-race-2024,state,49,Utah,C23002E,C23002E_018E,Estimate!!Total:!!Female:!!16 to 64 years:!!In labor force:!!In Armed Forces,Native Hawaiian and Other Pacific Islander alone,0,129
+us-ut-census-acs5-c23002-race-2024,state,49,Utah,C23002E,C23002E_019E,Estimate!!Total:!!Female:!!16 to 64 years:!!In labor force:!!Civilian:,Native Hawaiian and Other Pacific Islander alone,6713,524
+us-ut-census-acs5-c23002-race-2024,state,49,Utah,C23002E,C23002E_020E,Estimate!!Total:!!Female:!!16 to 64 years:!!In labor force:!!Civilian:!!Employed,Native Hawaiian and Other Pacific Islander alone,6110,539
+us-ut-census-acs5-c23002-race-2024,state,49,Utah,C23002E,C23002E_021E,Estimate!!Total:!!Female:!!16 to 64 years:!!In labor force:!!Civilian:!!Unemployed,Native Hawaiian and Other Pacific Islander alone,603,265
+us-ut-census-acs5-c23002-race-2024,state,49,Utah,C23002E,C23002E_022E,Estimate!!Total:!!Female:!!16 to 64 years:!!Not in labor force,Native Hawaiian and Other Pacific Islander alone,3183,392
+us-ut-census-acs5-c23002-race-2024,state,49,Utah,C23002E,C23002E_023E,Estimate!!Total:!!Female:!!65 years and over:,Native Hawaiian and Other Pacific Islander alone,1127,171
+us-ut-census-acs5-c23002-race-2024,state,49,Utah,C23002E,C23002E_024E,Estimate!!Total:!!Female:!!65 years and over:!!In labor force:,Native Hawaiian and Other Pacific Islander alone,238,174
+us-ut-census-acs5-c23002-race-2024,state,49,Utah,C23002E,C23002E_025E,Estimate!!Total:!!Female:!!65 years and over:!!In labor force:!!Employed,Native Hawaiian and Other Pacific Islander alone,238,174
+us-ut-census-acs5-c23002-race-2024,state,49,Utah,C23002E,C23002E_026E,Estimate!!Total:!!Female:!!65 years and over:!!In labor force:!!Unemployed,Native Hawaiian and Other Pacific Islander alone,0,129
+us-ut-census-acs5-c23002-race-2024,state,49,Utah,C23002E,C23002E_027E,Estimate!!Total:!!Female:!!65 years and over:!!Not in labor force,Native Hawaiian and Other Pacific Islander alone,889,191
+us-ut-census-acs5-c23002-race-2024,state,49,Utah,C23002F,C23002F_001E,Estimate!!Total:,Some other race alone,150122,3723
+us-ut-census-acs5-c23002-race-2024,state,49,Utah,C23002F,C23002F_002E,Estimate!!Total:!!Male:,Some other race alone,78463,2207
+us-ut-census-acs5-c23002-race-2024,state,49,Utah,C23002F,C23002F_003E,Estimate!!Total:!!Male:!!16 to 64 years:,Some other race alone,73729,2143
+us-ut-census-acs5-c23002-race-2024,state,49,Utah,C23002F,C23002F_004E,Estimate!!Total:!!Male:!!16 to 64 years:!!In labor force:,Some other race alone,63915,2032
+us-ut-census-acs5-c23002-race-2024,state,49,Utah,C23002F,C23002F_005E,Estimate!!Total:!!Male:!!16 to 64 years:!!In labor force:!!In Armed Forces,Some other race alone,237,154
+us-ut-census-acs5-c23002-race-2024,state,49,Utah,C23002F,C23002F_006E,Estimate!!Total:!!Male:!!16 to 64 years:!!In labor force:!!Civilian:,Some other race alone,63678,2016
+us-ut-census-acs5-c23002-race-2024,state,49,Utah,C23002F,C23002F_007E,Estimate!!Total:!!Male:!!16 to 64 years:!!In labor force:!!Civilian:!!Employed,Some other race alone,61419,1973
+us-ut-census-acs5-c23002-race-2024,state,49,Utah,C23002F,C23002F_008E,Estimate!!Total:!!Male:!!16 to 64 years:!!In labor force:!!Civilian:!!Unemployed,Some other race alone,2259,426
+us-ut-census-acs5-c23002-race-2024,state,49,Utah,C23002F,C23002F_009E,Estimate!!Total:!!Male:!!16 to 64 years:!!Not in labor force,Some other race alone,9814,831
+us-ut-census-acs5-c23002-race-2024,state,49,Utah,C23002F,C23002F_010E,Estimate!!Total:!!Male:!!65 years and over:,Some other race alone,4734,478
+us-ut-census-acs5-c23002-race-2024,state,49,Utah,C23002F,C23002F_011E,Estimate!!Total:!!Male:!!65 years and over:!!In labor force:,Some other race alone,1673,291
+us-ut-census-acs5-c23002-race-2024,state,49,Utah,C23002F,C23002F_012E,Estimate!!Total:!!Male:!!65 years and over:!!In labor force:!!Employed,Some other race alone,1650,290
+us-ut-census-acs5-c23002-race-2024,state,49,Utah,C23002F,C23002F_013E,Estimate!!Total:!!Male:!!65 years and over:!!In labor force:!!Unemployed,Some other race alone,23,129
+us-ut-census-acs5-c23002-race-2024,state,49,Utah,C23002F,C23002F_014E,Estimate!!Total:!!Male:!!65 years and over:!!Not in labor force,Some other race alone,3061,434
+us-ut-census-acs5-c23002-race-2024,state,49,Utah,C23002F,C23002F_015E,Estimate!!Total:!!Female:,Some other race alone,71659,2139
+us-ut-census-acs5-c23002-race-2024,state,49,Utah,C23002F,C23002F_016E,Estimate!!Total:!!Female:!!16 to 64 years:,Some other race alone,66548,2140
+us-ut-census-acs5-c23002-race-2024,state,49,Utah,C23002F,C23002F_017E,Estimate!!Total:!!Female:!!16 to 64 years:!!In labor force:,Some other race alone,46973,1733
+us-ut-census-acs5-c23002-race-2024,state,49,Utah,C23002F,C23002F_018E,Estimate!!Total:!!Female:!!16 to 64 years:!!In labor force:!!In Armed Forces,Some other race alone,122,150
+us-ut-census-acs5-c23002-race-2024,state,49,Utah,C23002F,C23002F_019E,Estimate!!Total:!!Female:!!16 to 64 years:!!In labor force:!!Civilian:,Some other race alone,46851,1725
+us-ut-census-acs5-c23002-race-2024,state,49,Utah,C23002F,C23002F_020E,Estimate!!Total:!!Female:!!16 to 64 years:!!In labor force:!!Civilian:!!Employed,Some other race alone,43696,1726
+us-ut-census-acs5-c23002-race-2024,state,49,Utah,C23002F,C23002F_021E,Estimate!!Total:!!Female:!!16 to 64 years:!!In labor force:!!Civilian:!!Unemployed,Some other race alone,3155,637
+us-ut-census-acs5-c23002-race-2024,state,49,Utah,C23002F,C23002F_022E,Estimate!!Total:!!Female:!!16 to 64 years:!!Not in labor force,Some other race alone,19575,1201
+us-ut-census-acs5-c23002-race-2024,state,49,Utah,C23002F,C23002F_023E,Estimate!!Total:!!Female:!!65 years and over:,Some other race alone,5111,512
+us-ut-census-acs5-c23002-race-2024,state,49,Utah,C23002F,C23002F_024E,Estimate!!Total:!!Female:!!65 years and over:!!In labor force:,Some other race alone,1074,273
+us-ut-census-acs5-c23002-race-2024,state,49,Utah,C23002F,C23002F_025E,Estimate!!Total:!!Female:!!65 years and over:!!In labor force:!!Employed,Some other race alone,1068,273
+us-ut-census-acs5-c23002-race-2024,state,49,Utah,C23002F,C23002F_026E,Estimate!!Total:!!Female:!!65 years and over:!!In labor force:!!Unemployed,Some other race alone,6,126
+us-ut-census-acs5-c23002-race-2024,state,49,Utah,C23002F,C23002F_027E,Estimate!!Total:!!Female:!!65 years and over:!!Not in labor force,Some other race alone,4037,456
+us-ut-census-acs5-c23002-race-2024,state,49,Utah,C23002G,C23002G_001E,Estimate!!Total:,Two or more races,211439,4231
+us-ut-census-acs5-c23002-race-2024,state,49,Utah,C23002G,C23002G_002E,Estimate!!Total:!!Male:,Two or more races,107635,2693
+us-ut-census-acs5-c23002-race-2024,state,49,Utah,C23002G,C23002G_003E,Estimate!!Total:!!Male:!!16 to 64 years:,Two or more races,99377,2636
+us-ut-census-acs5-c23002-race-2024,state,49,Utah,C23002G,C23002G_004E,Estimate!!Total:!!Male:!!16 to 64 years:!!In labor force:,Two or more races,84254,2419
+us-ut-census-acs5-c23002-race-2024,state,49,Utah,C23002G,C23002G_005E,Estimate!!Total:!!Male:!!16 to 64 years:!!In labor force:!!In Armed Forces,Two or more races,502,178
+us-ut-census-acs5-c23002-race-2024,state,49,Utah,C23002G,C23002G_006E,Estimate!!Total:!!Male:!!16 to 64 years:!!In labor force:!!Civilian:,Two or more races,83752,2420
+us-ut-census-acs5-c23002-race-2024,state,49,Utah,C23002G,C23002G_007E,Estimate!!Total:!!Male:!!16 to 64 years:!!In labor force:!!Civilian:!!Employed,Two or more races,80096,2368
+us-ut-census-acs5-c23002-race-2024,state,49,Utah,C23002G,C23002G_008E,Estimate!!Total:!!Male:!!16 to 64 years:!!In labor force:!!Civilian:!!Unemployed,Two or more races,3656,530
+us-ut-census-acs5-c23002-race-2024,state,49,Utah,C23002G,C23002G_009E,Estimate!!Total:!!Male:!!16 to 64 years:!!Not in labor force,Two or more races,15123,984
+us-ut-census-acs5-c23002-race-2024,state,49,Utah,C23002G,C23002G_010E,Estimate!!Total:!!Male:!!65 years and over:,Two or more races,8258,565
+us-ut-census-acs5-c23002-race-2024,state,49,Utah,C23002G,C23002G_011E,Estimate!!Total:!!Male:!!65 years and over:!!In labor force:,Two or more races,2810,371
+us-ut-census-acs5-c23002-race-2024,state,49,Utah,C23002G,C23002G_012E,Estimate!!Total:!!Male:!!65 years and over:!!In labor force:!!Employed,Two or more races,2728,373
+us-ut-census-acs5-c23002-race-2024,state,49,Utah,C23002G,C23002G_013E,Estimate!!Total:!!Male:!!65 years and over:!!In labor force:!!Unemployed,Two or more races,82,133
+us-ut-census-acs5-c23002-race-2024,state,49,Utah,C23002G,C23002G_014E,Estimate!!Total:!!Male:!!65 years and over:!!Not in labor force,Two or more races,5448,547
+us-ut-census-acs5-c23002-race-2024,state,49,Utah,C23002G,C23002G_015E,Estimate!!Total:!!Female:,Two or more races,103804,2531
+us-ut-census-acs5-c23002-race-2024,state,49,Utah,C23002G,C23002G_016E,Estimate!!Total:!!Female:!!16 to 64 years:,Two or more races,93990,2456
+us-ut-census-acs5-c23002-race-2024,state,49,Utah,C23002G,C23002G_017E,Estimate!!Total:!!Female:!!16 to 64 years:!!In labor force:,Two or more races,69411,2136
+us-ut-census-acs5-c23002-race-2024,state,49,Utah,C23002G,C23002G_018E,Estimate!!Total:!!Female:!!16 to 64 years:!!In labor force:!!In Armed Forces,Two or more races,107,133
+us-ut-census-acs5-c23002-race-2024,state,49,Utah,C23002G,C23002G_019E,Estimate!!Total:!!Female:!!16 to 64 years:!!In labor force:!!Civilian:,Two or more races,69304,2135
+us-ut-census-acs5-c23002-race-2024,state,49,Utah,C23002G,C23002G_020E,Estimate!!Total:!!Female:!!16 to 64 years:!!In labor force:!!Civilian:!!Employed,Two or more races,65472,2059
+us-ut-census-acs5-c23002-race-2024,state,49,Utah,C23002G,C23002G_021E,Estimate!!Total:!!Female:!!16 to 64 years:!!In labor force:!!Civilian:!!Unemployed,Two or more races,3832,553
+us-ut-census-acs5-c23002-race-2024,state,49,Utah,C23002G,C23002G_022E,Estimate!!Total:!!Female:!!16 to 64 years:!!Not in labor force,Two or more races,24579,1225
+us-ut-census-acs5-c23002-race-2024,state,49,Utah,C23002G,C23002G_023E,Estimate!!Total:!!Female:!!65 years and over:,Two or more races,9814,631
+us-ut-census-acs5-c23002-race-2024,state,49,Utah,C23002G,C23002G_024E,Estimate!!Total:!!Female:!!65 years and over:!!In labor force:,Two or more races,1729,349
+us-ut-census-acs5-c23002-race-2024,state,49,Utah,C23002G,C23002G_025E,Estimate!!Total:!!Female:!!65 years and over:!!In labor force:!!Employed,Two or more races,1711,348
+us-ut-census-acs5-c23002-race-2024,state,49,Utah,C23002G,C23002G_026E,Estimate!!Total:!!Female:!!65 years and over:!!In labor force:!!Unemployed,Two or more races,18,125
+us-ut-census-acs5-c23002-race-2024,state,49,Utah,C23002G,C23002G_027E,Estimate!!Total:!!Female:!!65 years and over:!!Not in labor force,Two or more races,8085,586
+us-ut-census-acs5-c23002-race-2024,state,49,Utah,C23002H,C23002H_001E,Estimate!!Total:,"White alone, not Hispanic or Latino",1963924,2454
+us-ut-census-acs5-c23002-race-2024,state,49,Utah,C23002H,C23002H_002E,Estimate!!Total:!!Male:,"White alone, not Hispanic or Latino",985444,1493
+us-ut-census-acs5-c23002-race-2024,state,49,Utah,C23002H,C23002H_003E,Estimate!!Total:!!Male:!!16 to 64 years:,"White alone, not Hispanic or Latino",817913,1446
+us-ut-census-acs5-c23002-race-2024,state,49,Utah,C23002H,C23002H_004E,Estimate!!Total:!!Male:!!16 to 64 years:!!In labor force:,"White alone, not Hispanic or Latino",698705,2711
+us-ut-census-acs5-c23002-race-2024,state,49,Utah,C23002H,C23002H_005E,Estimate!!Total:!!Male:!!16 to 64 years:!!In labor force:!!In Armed Forces,"White alone, not Hispanic or Latino",4006,514
+us-ut-census-acs5-c23002-race-2024,state,49,Utah,C23002H,C23002H_006E,Estimate!!Total:!!Male:!!16 to 64 years:!!In labor force:!!Civilian:,"White alone, not Hispanic or Latino",694699,2779
+us-ut-census-acs5-c23002-race-2024,state,49,Utah,C23002H,C23002H_007E,Estimate!!Total:!!Male:!!16 to 64 years:!!In labor force:!!Civilian:!!Employed,"White alone, not Hispanic or Latino",671933,2909
+us-ut-census-acs5-c23002-race-2024,state,49,Utah,C23002H,C23002H_008E,Estimate!!Total:!!Male:!!16 to 64 years:!!In labor force:!!Civilian:!!Unemployed,"White alone, not Hispanic or Latino",22766,1306
+us-ut-census-acs5-c23002-race-2024,state,49,Utah,C23002H,C23002H_009E,Estimate!!Total:!!Male:!!16 to 64 years:!!Not in labor force,"White alone, not Hispanic or Latino",119208,2561
+us-ut-census-acs5-c23002-race-2024,state,49,Utah,C23002H,C23002H_010E,Estimate!!Total:!!Male:!!65 years and over:,"White alone, not Hispanic or Latino",167531,287
+us-ut-census-acs5-c23002-race-2024,state,49,Utah,C23002H,C23002H_011E,Estimate!!Total:!!Male:!!65 years and over:!!In labor force:,"White alone, not Hispanic or Latino",43267,1397
+us-ut-census-acs5-c23002-race-2024,state,49,Utah,C23002H,C23002H_012E,Estimate!!Total:!!Male:!!65 years and over:!!In labor force:!!Employed,"White alone, not Hispanic or Latino",42144,1379
+us-ut-census-acs5-c23002-race-2024,state,49,Utah,C23002H,C23002H_013E,Estimate!!Total:!!Male:!!65 years and over:!!In labor force:!!Unemployed,"White alone, not Hispanic or Latino",1123,340
+us-ut-census-acs5-c23002-race-2024,state,49,Utah,C23002H,C23002H_014E,Estimate!!Total:!!Male:!!65 years and over:!!Not in labor force,"White alone, not Hispanic or Latino",124264,1412
+us-ut-census-acs5-c23002-race-2024,state,49,Utah,C23002H,C23002H_015E,Estimate!!Total:!!Female:,"White alone, not Hispanic or Latino",978480,1402
+us-ut-census-acs5-c23002-race-2024,state,49,Utah,C23002H,C23002H_016E,Estimate!!Total:!!Female:!!16 to 64 years:,"White alone, not Hispanic or Latino",792884,1321
+us-ut-census-acs5-c23002-race-2024,state,49,Utah,C23002H,C23002H_017E,Estimate!!Total:!!Female:!!16 to 64 years:!!In labor force:,"White alone, not Hispanic or Latino",569907,3082
+us-ut-census-acs5-c23002-race-2024,state,49,Utah,C23002H,C23002H_018E,Estimate!!Total:!!Female:!!16 to 64 years:!!In labor force:!!In Armed Forces,"White alone, not Hispanic or Latino",658,278
+us-ut-census-acs5-c23002-race-2024,state,49,Utah,C23002H,C23002H_019E,Estimate!!Total:!!Female:!!16 to 64 years:!!In labor force:!!Civilian:,"White alone, not Hispanic or Latino",569249,3090
+us-ut-census-acs5-c23002-race-2024,state,49,Utah,C23002H,C23002H_020E,Estimate!!Total:!!Female:!!16 to 64 years:!!In labor force:!!Civilian:!!Employed,"White alone, not Hispanic or Latino",551351,3245
+us-ut-census-acs5-c23002-race-2024,state,49,Utah,C23002H,C23002H_021E,Estimate!!Total:!!Female:!!16 to 64 years:!!In labor force:!!Civilian:!!Unemployed,"White alone, not Hispanic or Latino",17898,1070
+us-ut-census-acs5-c23002-race-2024,state,49,Utah,C23002H,C23002H_022E,Estimate!!Total:!!Female:!!16 to 64 years:!!Not in labor force,"White alone, not Hispanic or Latino",222977,2937
+us-ut-census-acs5-c23002-race-2024,state,49,Utah,C23002H,C23002H_023E,Estimate!!Total:!!Female:!!65 years and over:,"White alone, not Hispanic or Latino",185596,305
+us-ut-census-acs5-c23002-race-2024,state,49,Utah,C23002H,C23002H_024E,Estimate!!Total:!!Female:!!65 years and over:!!In labor force:,"White alone, not Hispanic or Latino",27683,1049
+us-ut-census-acs5-c23002-race-2024,state,49,Utah,C23002H,C23002H_025E,Estimate!!Total:!!Female:!!65 years and over:!!In labor force:!!Employed,"White alone, not Hispanic or Latino",27084,1049
+us-ut-census-acs5-c23002-race-2024,state,49,Utah,C23002H,C23002H_026E,Estimate!!Total:!!Female:!!65 years and over:!!In labor force:!!Unemployed,"White alone, not Hispanic or Latino",599,177
+us-ut-census-acs5-c23002-race-2024,state,49,Utah,C23002H,C23002H_027E,Estimate!!Total:!!Female:!!65 years and over:!!Not in labor force,"White alone, not Hispanic or Latino",157913,1079
+us-ut-census-acs5-c23002-race-2024,state,49,Utah,C23002I,C23002I_001E,Estimate!!Total:,Hispanic or Latino,370552,769
+us-ut-census-acs5-c23002-race-2024,state,49,Utah,C23002I,C23002I_002E,Estimate!!Total:!!Male:,Hispanic or Latino,191082,604
+us-ut-census-acs5-c23002-race-2024,state,49,Utah,C23002I,C23002I_003E,Estimate!!Total:!!Male:!!16 to 64 years:,Hispanic or Latino,178061,614
+us-ut-census-acs5-c23002-race-2024,state,49,Utah,C23002I,C23002I_004E,Estimate!!Total:!!Male:!!16 to 64 years:!!In labor force:,Hispanic or Latino,153078,1208
+us-ut-census-acs5-c23002-race-2024,state,49,Utah,C23002I,C23002I_005E,Estimate!!Total:!!Male:!!16 to 64 years:!!In labor force:!!In Armed Forces,Hispanic or Latino,914,239
+us-ut-census-acs5-c23002-race-2024,state,49,Utah,C23002I,C23002I_006E,Estimate!!Total:!!Male:!!16 to 64 years:!!In labor force:!!Civilian:,Hispanic or Latino,152164,1220
+us-ut-census-acs5-c23002-race-2024,state,49,Utah,C23002I,C23002I_007E,Estimate!!Total:!!Male:!!16 to 64 years:!!In labor force:!!Civilian:!!Employed,Hispanic or Latino,146616,1327
+us-ut-census-acs5-c23002-race-2024,state,49,Utah,C23002I,C23002I_008E,Estimate!!Total:!!Male:!!16 to 64 years:!!In labor force:!!Civilian:!!Unemployed,Hispanic or Latino,5548,692
+us-ut-census-acs5-c23002-race-2024,state,49,Utah,C23002I,C23002I_009E,Estimate!!Total:!!Male:!!16 to 64 years:!!Not in labor force,Hispanic or Latino,24983,1201
+us-ut-census-acs5-c23002-race-2024,state,49,Utah,C23002I,C23002I_010E,Estimate!!Total:!!Male:!!65 years and over:,Hispanic or Latino,13021,204
+us-ut-census-acs5-c23002-race-2024,state,49,Utah,C23002I,C23002I_011E,Estimate!!Total:!!Male:!!65 years and over:!!In labor force:,Hispanic or Latino,4764,452
+us-ut-census-acs5-c23002-race-2024,state,49,Utah,C23002I,C23002I_012E,Estimate!!Total:!!Male:!!65 years and over:!!In labor force:!!Employed,Hispanic or Latino,4674,458
+us-ut-census-acs5-c23002-race-2024,state,49,Utah,C23002I,C23002I_013E,Estimate!!Total:!!Male:!!65 years and over:!!In labor force:!!Unemployed,Hispanic or Latino,90,137
+us-ut-census-acs5-c23002-race-2024,state,49,Utah,C23002I,C23002I_014E,Estimate!!Total:!!Male:!!65 years and over:!!Not in labor force,Hispanic or Latino,8257,472
+us-ut-census-acs5-c23002-race-2024,state,49,Utah,C23002I,C23002I_015E,Estimate!!Total:!!Female:,Hispanic or Latino,179470,596
+us-ut-census-acs5-c23002-race-2024,state,49,Utah,C23002I,C23002I_016E,Estimate!!Total:!!Female:!!16 to 64 years:,Hispanic or Latino,164725,613
+us-ut-census-acs5-c23002-race-2024,state,49,Utah,C23002I,C23002I_017E,Estimate!!Total:!!Female:!!16 to 64 years:!!In labor force:,Hispanic or Latino,118986,1601
+us-ut-census-acs5-c23002-race-2024,state,49,Utah,C23002I,C23002I_018E,Estimate!!Total:!!Female:!!16 to 64 years:!!In labor force:!!In Armed Forces,Hispanic or Latino,216,152
+us-ut-census-acs5-c23002-race-2024,state,49,Utah,C23002I,C23002I_019E,Estimate!!Total:!!Female:!!16 to 64 years:!!In labor force:!!Civilian:,Hispanic or Latino,118770,1600
+us-ut-census-acs5-c23002-race-2024,state,49,Utah,C23002I,C23002I_020E,Estimate!!Total:!!Female:!!16 to 64 years:!!In labor force:!!Civilian:!!Employed,Hispanic or Latino,111795,1694
+us-ut-census-acs5-c23002-race-2024,state,49,Utah,C23002I,C23002I_021E,Estimate!!Total:!!Female:!!16 to 64 years:!!In labor force:!!Civilian:!!Unemployed,Hispanic or Latino,6975,806
+us-ut-census-acs5-c23002-race-2024,state,49,Utah,C23002I,C23002I_022E,Estimate!!Total:!!Female:!!16 to 64 years:!!Not in labor force,Hispanic or Latino,45739,1648
+us-ut-census-acs5-c23002-race-2024,state,49,Utah,C23002I,C23002I_023E,Estimate!!Total:!!Female:!!65 years and over:,Hispanic or Latino,14745,169
+us-ut-census-acs5-c23002-race-2024,state,49,Utah,C23002I,C23002I_024E,Estimate!!Total:!!Female:!!65 years and over:!!In labor force:,Hispanic or Latino,2491,350
+us-ut-census-acs5-c23002-race-2024,state,49,Utah,C23002I,C23002I_025E,Estimate!!Total:!!Female:!!65 years and over:!!In labor force:!!Employed,Hispanic or Latino,2475,348
+us-ut-census-acs5-c23002-race-2024,state,49,Utah,C23002I,C23002I_026E,Estimate!!Total:!!Female:!!65 years and over:!!In labor force:!!Unemployed,Hispanic or Latino,16,123
+us-ut-census-acs5-c23002-race-2024,state,49,Utah,C23002I,C23002I_027E,Estimate!!Total:!!Female:!!65 years and over:!!Not in labor force,Hispanic or Latino,12254,373

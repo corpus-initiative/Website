@@ -1,0 +1,50 @@
+id: us-ut-ibisph-health-insurance
+title: "Utah health insurance coverage by race and ethnicity (IBIS-PH indicator)"
+description: >
+  Utah Department of Health and Human Services indicator report on the share of
+  Utahns without health insurance, with breakdowns by race (American Indian/Alaska
+  Native, Asian, Black, Pacific Islander, White), Hispanic origin, local health
+  district and small area. Built from Utah BRFSS, ACS and the Utah Healthcare Access Survey.
+layers: [health]
+groups: [hispanic-latino, american-indian-alaska-native, native-hawaiian-pacific-islander, black-african-american, asian, white-non-hispanic]
+geography:
+  country: US
+  region: US-UT
+  region_name: Utah
+  levels: [state, local-health-district, utah-small-area]
+time:
+  start: "2008"
+  end: "2020"
+  published: '2025-02-06'
+  vintage: "Page content updated 6 Feb 2025"
+  update_frequency: irregular
+owner:
+  name: Utah Department of Health and Human Services, IBIS-PH
+  group: "Utah Department of Health and Human Services"
+  parent: State of Utah
+  url: https://ibis.utah.gov/ibisph-view/
+  contact_url: https://ibis.utah.gov/ibisph-view/about/ContactInformation.html
+license:
+  spdx: LicenseRef-Utah-IBISPH-Reproduce-With-Citation
+  name: "IBIS-PH content usage: may be reproduced without permission, with citation"
+  url: https://ibis.utah.gov/ibisph-view/about/ContentUsage.html
+  redistribution: allowed
+  required_notice: "Retrieved {retrieved} from the Utah Department of Health and Human Services, Indicator-Based Information System for Public Health website: https://ibis.utah.gov/ibisph-view/"
+  terms_quote: "The information published on this website may be reproduced without permission."
+distribution:
+  mode: link-only
+  access_url: https://ibis.utah.gov/ibisph-view/report/phom/complete/HlthIns.html
+source_url: https://ibis.utah.gov/ibisph-view/report/phom/complete/HlthIns.html
+citation:
+  text: "Utah Department of Health and Human Services. Health Insurance Coverage, Complete Indicator Profile. Retrieved {retrieved} from the Utah Department of Health and Human Services, Indicator-Based Information System for Public Health website: https://ibis.utah.gov/ibisph-view/"
+  retrieved: null
+caveats:
+  - "Most breakdown tables are 2019-2020. Data are not current; check for a newer IBIS query before using."
+  - "Link-only for now: IBIS-PH allows reproduction, but the tables live in web pages and query tools, not a clean download. Mirroring needs a manual export or an IBIS query module pull."
+  - "Race rates are age-adjusted. Small groups have wide confidence intervals."
+keywords: [Utah, health insurance, uninsured, race, ethnicity, BRFSS, health equity]
+status: seeded
+checked:
+  date: "2026-12-17"
+  by: Claude (agent)
+  what: "Read IBIS-PH Content Usage page (reuse quote above) and the HlthIns complete profile (sources, years, breakdowns)."

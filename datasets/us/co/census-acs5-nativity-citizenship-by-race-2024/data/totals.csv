@@ -1,0 +1,185 @@
+corpus_source_id,level,geoid,place,table,variable,label,group,estimate,margin_of_error
+us-co-census-acs5-b05003-race-2024,state,08,Colorado,B05003B,B05003B_001E,Estimate!!Total:,Black or African American alone,237409,3546
+us-co-census-acs5-b05003-race-2024,state,08,Colorado,B05003B,B05003B_002E,Estimate!!Total:!!Male:,Black or African American alone,125380,2144
+us-co-census-acs5-b05003-race-2024,state,08,Colorado,B05003B,B05003B_003E,Estimate!!Total:!!Male:!!Under 18 years:,Black or African American alone,28099,1279
+us-co-census-acs5-b05003-race-2024,state,08,Colorado,B05003B,B05003B_004E,Estimate!!Total:!!Male:!!Under 18 years:!!Native,Black or African American alone,25519,1266
+us-co-census-acs5-b05003-race-2024,state,08,Colorado,B05003B,B05003B_005E,Estimate!!Total:!!Male:!!Under 18 years:!!Foreign-born:,Black or African American alone,2580,650
+us-co-census-acs5-b05003-race-2024,state,08,Colorado,B05003B,B05003B_006E,Estimate!!Total:!!Male:!!Under 18 years:!!Foreign-born:!!Naturalized U.S. citizen,Black or African American alone,1089,376
+us-co-census-acs5-b05003-race-2024,state,08,Colorado,B05003B,B05003B_007E,Estimate!!Total:!!Male:!!Under 18 years:!!Foreign-born:!!Not a U.S. citizen,Black or African American alone,1491,532
+us-co-census-acs5-b05003-race-2024,state,08,Colorado,B05003B,B05003B_008E,Estimate!!Total:!!Male:!!18 years and over:,Black or African American alone,97281,1613
+us-co-census-acs5-b05003-race-2024,state,08,Colorado,B05003B,B05003B_009E,Estimate!!Total:!!Male:!!18 years and over:!!Native,Black or African American alone,77893,1872
+us-co-census-acs5-b05003-race-2024,state,08,Colorado,B05003B,B05003B_010E,Estimate!!Total:!!Male:!!18 years and over:!!Foreign-born:,Black or African American alone,19388,1328
+us-co-census-acs5-b05003-race-2024,state,08,Colorado,B05003B,B05003B_011E,Estimate!!Total:!!Male:!!18 years and over:!!Foreign-born:!!Naturalized U.S. citizen,Black or African American alone,11964,958
+us-co-census-acs5-b05003-race-2024,state,08,Colorado,B05003B,B05003B_012E,Estimate!!Total:!!Male:!!18 years and over:!!Foreign-born:!!Not a U.S. citizen,Black or African American alone,7424,1065
+us-co-census-acs5-b05003-race-2024,state,08,Colorado,B05003B,B05003B_013E,Estimate!!Total:!!Female:,Black or African American alone,112029,2107
+us-co-census-acs5-b05003-race-2024,state,08,Colorado,B05003B,B05003B_014E,Estimate!!Total:!!Female:!!Under 18 years:,Black or African American alone,28428,1308
+us-co-census-acs5-b05003-race-2024,state,08,Colorado,B05003B,B05003B_015E,Estimate!!Total:!!Female:!!Under 18 years:!!Native,Black or African American alone,25748,1281
+us-co-census-acs5-b05003-race-2024,state,08,Colorado,B05003B,B05003B_016E,Estimate!!Total:!!Female:!!Under 18 years:!!Foreign-born:,Black or African American alone,2680,540
+us-co-census-acs5-b05003-race-2024,state,08,Colorado,B05003B,B05003B_017E,Estimate!!Total:!!Female:!!Under 18 years:!!Foreign-born:!!Naturalized U.S. citizen,Black or African American alone,1228,384
+us-co-census-acs5-b05003-race-2024,state,08,Colorado,B05003B,B05003B_018E,Estimate!!Total:!!Female:!!Under 18 years:!!Foreign-born:!!Not a U.S. citizen,Black or African American alone,1452,430
+us-co-census-acs5-b05003-race-2024,state,08,Colorado,B05003B,B05003B_019E,Estimate!!Total:!!Female:!!18 years and over:,Black or African American alone,83601,1427
+us-co-census-acs5-b05003-race-2024,state,08,Colorado,B05003B,B05003B_020E,Estimate!!Total:!!Female:!!18 years and over:!!Native,Black or African American alone,66756,1594
+us-co-census-acs5-b05003-race-2024,state,08,Colorado,B05003B,B05003B_021E,Estimate!!Total:!!Female:!!18 years and over:!!Foreign-born:,Black or African American alone,16845,1237
+us-co-census-acs5-b05003-race-2024,state,08,Colorado,B05003B,B05003B_022E,Estimate!!Total:!!Female:!!18 years and over:!!Foreign-born:!!Naturalized U.S. citizen,Black or African American alone,10339,974
+us-co-census-acs5-b05003-race-2024,state,08,Colorado,B05003B,B05003B_023E,Estimate!!Total:!!Female:!!18 years and over:!!Foreign-born:!!Not a U.S. citizen,Black or African American alone,6506,800
+us-co-census-acs5-b05003-race-2024,state,08,Colorado,B05003C,B05003C_001E,Estimate!!Total:,American Indian and Alaska Native alone,61616,2942
+us-co-census-acs5-b05003-race-2024,state,08,Colorado,B05003C,B05003C_002E,Estimate!!Total:!!Male:,American Indian and Alaska Native alone,32299,1778
+us-co-census-acs5-b05003-race-2024,state,08,Colorado,B05003C,B05003C_003E,Estimate!!Total:!!Male:!!Under 18 years:,American Indian and Alaska Native alone,7616,880
+us-co-census-acs5-b05003-race-2024,state,08,Colorado,B05003C,B05003C_004E,Estimate!!Total:!!Male:!!Under 18 years:!!Native,American Indian and Alaska Native alone,7345,871
+us-co-census-acs5-b05003-race-2024,state,08,Colorado,B05003C,B05003C_005E,Estimate!!Total:!!Male:!!Under 18 years:!!Foreign-born:,American Indian and Alaska Native alone,271,231
+us-co-census-acs5-b05003-race-2024,state,08,Colorado,B05003C,B05003C_006E,Estimate!!Total:!!Male:!!Under 18 years:!!Foreign-born:!!Naturalized U.S. citizen,American Indian and Alaska Native alone,81,189
+us-co-census-acs5-b05003-race-2024,state,08,Colorado,B05003C,B05003C_007E,Estimate!!Total:!!Male:!!Under 18 years:!!Foreign-born:!!Not a U.S. citizen,American Indian and Alaska Native alone,190,228
+us-co-census-acs5-b05003-race-2024,state,08,Colorado,B05003C,B05003C_008E,Estimate!!Total:!!Male:!!18 years and over:,American Indian and Alaska Native alone,24683,1331
+us-co-census-acs5-b05003-race-2024,state,08,Colorado,B05003C,B05003C_009E,Estimate!!Total:!!Male:!!18 years and over:!!Native,American Indian and Alaska Native alone,20490,1084
+us-co-census-acs5-b05003-race-2024,state,08,Colorado,B05003C,B05003C_010E,Estimate!!Total:!!Male:!!18 years and over:!!Foreign-born:,American Indian and Alaska Native alone,4193,716
+us-co-census-acs5-b05003-race-2024,state,08,Colorado,B05003C,B05003C_011E,Estimate!!Total:!!Male:!!18 years and over:!!Foreign-born:!!Naturalized U.S. citizen,American Indian and Alaska Native alone,1179,308
+us-co-census-acs5-b05003-race-2024,state,08,Colorado,B05003C,B05003C_012E,Estimate!!Total:!!Male:!!18 years and over:!!Foreign-born:!!Not a U.S. citizen,American Indian and Alaska Native alone,3014,633
+us-co-census-acs5-b05003-race-2024,state,08,Colorado,B05003C,B05003C_013E,Estimate!!Total:!!Female:,American Indian and Alaska Native alone,29317,1603
+us-co-census-acs5-b05003-race-2024,state,08,Colorado,B05003C,B05003C_014E,Estimate!!Total:!!Female:!!Under 18 years:,American Indian and Alaska Native alone,6610,780
+us-co-census-acs5-b05003-race-2024,state,08,Colorado,B05003C,B05003C_015E,Estimate!!Total:!!Female:!!Under 18 years:!!Native,American Indian and Alaska Native alone,6523,778
+us-co-census-acs5-b05003-race-2024,state,08,Colorado,B05003C,B05003C_016E,Estimate!!Total:!!Female:!!Under 18 years:!!Foreign-born:,American Indian and Alaska Native alone,87,218
+us-co-census-acs5-b05003-race-2024,state,08,Colorado,B05003C,B05003C_017E,Estimate!!Total:!!Female:!!Under 18 years:!!Foreign-born:!!Naturalized U.S. citizen,American Indian and Alaska Native alone,0,189
+us-co-census-acs5-b05003-race-2024,state,08,Colorado,B05003C,B05003C_018E,Estimate!!Total:!!Female:!!Under 18 years:!!Foreign-born:!!Not a U.S. citizen,American Indian and Alaska Native alone,87,218
+us-co-census-acs5-b05003-race-2024,state,08,Colorado,B05003C,B05003C_019E,Estimate!!Total:!!Female:!!18 years and over:,American Indian and Alaska Native alone,22707,1157
+us-co-census-acs5-b05003-race-2024,state,08,Colorado,B05003C,B05003C_020E,Estimate!!Total:!!Female:!!18 years and over:!!Native,American Indian and Alaska Native alone,19283,1051
+us-co-census-acs5-b05003-race-2024,state,08,Colorado,B05003C,B05003C_021E,Estimate!!Total:!!Female:!!18 years and over:!!Foreign-born:,American Indian and Alaska Native alone,3424,514
+us-co-census-acs5-b05003-race-2024,state,08,Colorado,B05003C,B05003C_022E,Estimate!!Total:!!Female:!!18 years and over:!!Foreign-born:!!Naturalized U.S. citizen,American Indian and Alaska Native alone,1399,318
+us-co-census-acs5-b05003-race-2024,state,08,Colorado,B05003C,B05003C_023E,Estimate!!Total:!!Female:!!18 years and over:!!Foreign-born:!!Not a U.S. citizen,American Indian and Alaska Native alone,2025,424
+us-co-census-acs5-b05003-race-2024,state,08,Colorado,B05003D,B05003D_001E,Estimate!!Total:,Asian alone,192697,2501
+us-co-census-acs5-b05003-race-2024,state,08,Colorado,B05003D,B05003D_002E,Estimate!!Total:!!Male:,Asian alone,89116,1509
+us-co-census-acs5-b05003-race-2024,state,08,Colorado,B05003D,B05003D_003E,Estimate!!Total:!!Male:!!Under 18 years:,Asian alone,17130,858
+us-co-census-acs5-b05003-race-2024,state,08,Colorado,B05003D,B05003D_004E,Estimate!!Total:!!Male:!!Under 18 years:!!Native,Asian alone,13370,845
+us-co-census-acs5-b05003-race-2024,state,08,Colorado,B05003D,B05003D_005E,Estimate!!Total:!!Male:!!Under 18 years:!!Foreign-born:,Asian alone,3760,497
+us-co-census-acs5-b05003-race-2024,state,08,Colorado,B05003D,B05003D_006E,Estimate!!Total:!!Male:!!Under 18 years:!!Foreign-born:!!Naturalized U.S. citizen,Asian alone,1378,297
+us-co-census-acs5-b05003-race-2024,state,08,Colorado,B05003D,B05003D_007E,Estimate!!Total:!!Male:!!Under 18 years:!!Foreign-born:!!Not a U.S. citizen,Asian alone,2382,438
+us-co-census-acs5-b05003-race-2024,state,08,Colorado,B05003D,B05003D_008E,Estimate!!Total:!!Male:!!18 years and over:,Asian alone,71986,1113
+us-co-census-acs5-b05003-race-2024,state,08,Colorado,B05003D,B05003D_009E,Estimate!!Total:!!Male:!!18 years and over:!!Native,Asian alone,23092,1148
+us-co-census-acs5-b05003-race-2024,state,08,Colorado,B05003D,B05003D_010E,Estimate!!Total:!!Male:!!18 years and over:!!Foreign-born:,Asian alone,48894,1250
+us-co-census-acs5-b05003-race-2024,state,08,Colorado,B05003D,B05003D_011E,Estimate!!Total:!!Male:!!18 years and over:!!Foreign-born:!!Naturalized U.S. citizen,Asian alone,29105,1039
+us-co-census-acs5-b05003-race-2024,state,08,Colorado,B05003D,B05003D_012E,Estimate!!Total:!!Male:!!18 years and over:!!Foreign-born:!!Not a U.S. citizen,Asian alone,19789,1030
+us-co-census-acs5-b05003-race-2024,state,08,Colorado,B05003D,B05003D_013E,Estimate!!Total:!!Female:,Asian alone,103581,1587
+us-co-census-acs5-b05003-race-2024,state,08,Colorado,B05003D,B05003D_014E,Estimate!!Total:!!Female:!!Under 18 years:,Asian alone,17523,908
+us-co-census-acs5-b05003-race-2024,state,08,Colorado,B05003D,B05003D_015E,Estimate!!Total:!!Female:!!Under 18 years:!!Native,Asian alone,13603,883
+us-co-census-acs5-b05003-race-2024,state,08,Colorado,B05003D,B05003D_016E,Estimate!!Total:!!Female:!!Under 18 years:!!Foreign-born:,Asian alone,3920,495
+us-co-census-acs5-b05003-race-2024,state,08,Colorado,B05003D,B05003D_017E,Estimate!!Total:!!Female:!!Under 18 years:!!Foreign-born:!!Naturalized U.S. citizen,Asian alone,1836,355
+us-co-census-acs5-b05003-race-2024,state,08,Colorado,B05003D,B05003D_018E,Estimate!!Total:!!Female:!!Under 18 years:!!Foreign-born:!!Not a U.S. citizen,Asian alone,2084,430
+us-co-census-acs5-b05003-race-2024,state,08,Colorado,B05003D,B05003D_019E,Estimate!!Total:!!Female:!!18 years and over:,Asian alone,86058,1180
+us-co-census-acs5-b05003-race-2024,state,08,Colorado,B05003D,B05003D_020E,Estimate!!Total:!!Female:!!18 years and over:!!Native,Asian alone,23800,1045
+us-co-census-acs5-b05003-race-2024,state,08,Colorado,B05003D,B05003D_021E,Estimate!!Total:!!Female:!!18 years and over:!!Foreign-born:,Asian alone,62258,1259
+us-co-census-acs5-b05003-race-2024,state,08,Colorado,B05003D,B05003D_022E,Estimate!!Total:!!Female:!!18 years and over:!!Foreign-born:!!Naturalized U.S. citizen,Asian alone,40133,1212
+us-co-census-acs5-b05003-race-2024,state,08,Colorado,B05003D,B05003D_023E,Estimate!!Total:!!Female:!!18 years and over:!!Foreign-born:!!Not a U.S. citizen,Asian alone,22125,1053
+us-co-census-acs5-b05003-race-2024,state,08,Colorado,B05003E,B05003E_001E,Estimate!!Total:,Native Hawaiian and Other Pacific Islander alone,8887,767
+us-co-census-acs5-b05003-race-2024,state,08,Colorado,B05003E,B05003E_002E,Estimate!!Total:!!Male:,Native Hawaiian and Other Pacific Islander alone,4662,545
+us-co-census-acs5-b05003-race-2024,state,08,Colorado,B05003E,B05003E_003E,Estimate!!Total:!!Male:!!Under 18 years:,Native Hawaiian and Other Pacific Islander alone,867,278
+us-co-census-acs5-b05003-race-2024,state,08,Colorado,B05003E,B05003E_004E,Estimate!!Total:!!Male:!!Under 18 years:!!Native,Native Hawaiian and Other Pacific Islander alone,790,267
+us-co-census-acs5-b05003-race-2024,state,08,Colorado,B05003E,B05003E_005E,Estimate!!Total:!!Male:!!Under 18 years:!!Foreign-born:,Native Hawaiian and Other Pacific Islander alone,77,207
+us-co-census-acs5-b05003-race-2024,state,08,Colorado,B05003E,B05003E_006E,Estimate!!Total:!!Male:!!Under 18 years:!!Foreign-born:!!Naturalized U.S. citizen,Native Hawaiian and Other Pacific Islander alone,0,189
+us-co-census-acs5-b05003-race-2024,state,08,Colorado,B05003E,B05003E_007E,Estimate!!Total:!!Male:!!Under 18 years:!!Foreign-born:!!Not a U.S. citizen,Native Hawaiian and Other Pacific Islander alone,77,207
+us-co-census-acs5-b05003-race-2024,state,08,Colorado,B05003E,B05003E_008E,Estimate!!Total:!!Male:!!18 years and over:,Native Hawaiian and Other Pacific Islander alone,3795,533
+us-co-census-acs5-b05003-race-2024,state,08,Colorado,B05003E,B05003E_009E,Estimate!!Total:!!Male:!!18 years and over:!!Native,Native Hawaiian and Other Pacific Islander alone,2952,525
+us-co-census-acs5-b05003-race-2024,state,08,Colorado,B05003E,B05003E_010E,Estimate!!Total:!!Male:!!18 years and over:!!Foreign-born:,Native Hawaiian and Other Pacific Islander alone,843,287
+us-co-census-acs5-b05003-race-2024,state,08,Colorado,B05003E,B05003E_011E,Estimate!!Total:!!Male:!!18 years and over:!!Foreign-born:!!Naturalized U.S. citizen,Native Hawaiian and Other Pacific Islander alone,124,189
+us-co-census-acs5-b05003-race-2024,state,08,Colorado,B05003E,B05003E_012E,Estimate!!Total:!!Male:!!18 years and over:!!Foreign-born:!!Not a U.S. citizen,Native Hawaiian and Other Pacific Islander alone,719,278
+us-co-census-acs5-b05003-race-2024,state,08,Colorado,B05003E,B05003E_013E,Estimate!!Total:!!Female:,Native Hawaiian and Other Pacific Islander alone,4225,512
+us-co-census-acs5-b05003-race-2024,state,08,Colorado,B05003E,B05003E_014E,Estimate!!Total:!!Female:!!Under 18 years:,Native Hawaiian and Other Pacific Islander alone,1012,304
+us-co-census-acs5-b05003-race-2024,state,08,Colorado,B05003E,B05003E_015E,Estimate!!Total:!!Female:!!Under 18 years:!!Native,Native Hawaiian and Other Pacific Islander alone,960,300
+us-co-census-acs5-b05003-race-2024,state,08,Colorado,B05003E,B05003E_016E,Estimate!!Total:!!Female:!!Under 18 years:!!Foreign-born:,Native Hawaiian and Other Pacific Islander alone,52,190
+us-co-census-acs5-b05003-race-2024,state,08,Colorado,B05003E,B05003E_017E,Estimate!!Total:!!Female:!!Under 18 years:!!Foreign-born:!!Naturalized U.S. citizen,Native Hawaiian and Other Pacific Islander alone,0,189
+us-co-census-acs5-b05003-race-2024,state,08,Colorado,B05003E,B05003E_018E,Estimate!!Total:!!Female:!!Under 18 years:!!Foreign-born:!!Not a U.S. citizen,Native Hawaiian and Other Pacific Islander alone,52,190
+us-co-census-acs5-b05003-race-2024,state,08,Colorado,B05003E,B05003E_019E,Estimate!!Total:!!Female:!!18 years and over:,Native Hawaiian and Other Pacific Islander alone,3213,417
+us-co-census-acs5-b05003-race-2024,state,08,Colorado,B05003E,B05003E_020E,Estimate!!Total:!!Female:!!18 years and over:!!Native,Native Hawaiian and Other Pacific Islander alone,2625,405
+us-co-census-acs5-b05003-race-2024,state,08,Colorado,B05003E,B05003E_021E,Estimate!!Total:!!Female:!!18 years and over:!!Foreign-born:,Native Hawaiian and Other Pacific Islander alone,588,224
+us-co-census-acs5-b05003-race-2024,state,08,Colorado,B05003E,B05003E_022E,Estimate!!Total:!!Female:!!18 years and over:!!Foreign-born:!!Naturalized U.S. citizen,Native Hawaiian and Other Pacific Islander alone,249,201
+us-co-census-acs5-b05003-race-2024,state,08,Colorado,B05003E,B05003E_023E,Estimate!!Total:!!Female:!!18 years and over:!!Foreign-born:!!Not a U.S. citizen,Native Hawaiian and Other Pacific Islander alone,339,196
+us-co-census-acs5-b05003-race-2024,state,08,Colorado,B05003F,B05003F_001E,Estimate!!Total:,Some other race alone,354592,8152
+us-co-census-acs5-b05003-race-2024,state,08,Colorado,B05003F,B05003F_002E,Estimate!!Total:!!Male:,Some other race alone,185138,4727
+us-co-census-acs5-b05003-race-2024,state,08,Colorado,B05003F,B05003F_003E,Estimate!!Total:!!Male:!!Under 18 years:,Some other race alone,45561,2159
+us-co-census-acs5-b05003-race-2024,state,08,Colorado,B05003F,B05003F_004E,Estimate!!Total:!!Male:!!Under 18 years:!!Native,Some other race alone,41679,2036
+us-co-census-acs5-b05003-race-2024,state,08,Colorado,B05003F,B05003F_005E,Estimate!!Total:!!Male:!!Under 18 years:!!Foreign-born:,Some other race alone,3882,723
+us-co-census-acs5-b05003-race-2024,state,08,Colorado,B05003F,B05003F_006E,Estimate!!Total:!!Male:!!Under 18 years:!!Foreign-born:!!Naturalized U.S. citizen,Some other race alone,836,377
+us-co-census-acs5-b05003-race-2024,state,08,Colorado,B05003F,B05003F_007E,Estimate!!Total:!!Male:!!Under 18 years:!!Foreign-born:!!Not a U.S. citizen,Some other race alone,3046,663
+us-co-census-acs5-b05003-race-2024,state,08,Colorado,B05003F,B05003F_008E,Estimate!!Total:!!Male:!!18 years and over:,Some other race alone,139577,3558
+us-co-census-acs5-b05003-race-2024,state,08,Colorado,B05003F,B05003F_009E,Estimate!!Total:!!Male:!!18 years and over:!!Native,Some other race alone,84627,2609
+us-co-census-acs5-b05003-race-2024,state,08,Colorado,B05003F,B05003F_010E,Estimate!!Total:!!Male:!!18 years and over:!!Foreign-born:,Some other race alone,54950,2524
+us-co-census-acs5-b05003-race-2024,state,08,Colorado,B05003F,B05003F_011E,Estimate!!Total:!!Male:!!18 years and over:!!Foreign-born:!!Naturalized U.S. citizen,Some other race alone,16991,1282
+us-co-census-acs5-b05003-race-2024,state,08,Colorado,B05003F,B05003F_012E,Estimate!!Total:!!Male:!!18 years and over:!!Foreign-born:!!Not a U.S. citizen,Some other race alone,37959,2172
+us-co-census-acs5-b05003-race-2024,state,08,Colorado,B05003F,B05003F_013E,Estimate!!Total:!!Female:,Some other race alone,169454,4430
+us-co-census-acs5-b05003-race-2024,state,08,Colorado,B05003F,B05003F_014E,Estimate!!Total:!!Female:!!Under 18 years:,Some other race alone,44429,2211
+us-co-census-acs5-b05003-race-2024,state,08,Colorado,B05003F,B05003F_015E,Estimate!!Total:!!Female:!!Under 18 years:!!Native,Some other race alone,41106,2049
+us-co-census-acs5-b05003-race-2024,state,08,Colorado,B05003F,B05003F_016E,Estimate!!Total:!!Female:!!Under 18 years:!!Foreign-born:,Some other race alone,3323,905
+us-co-census-acs5-b05003-race-2024,state,08,Colorado,B05003F,B05003F_017E,Estimate!!Total:!!Female:!!Under 18 years:!!Foreign-born:!!Naturalized U.S. citizen,Some other race alone,715,353
+us-co-census-acs5-b05003-race-2024,state,08,Colorado,B05003F,B05003F_018E,Estimate!!Total:!!Female:!!Under 18 years:!!Foreign-born:!!Not a U.S. citizen,Some other race alone,2608,847
+us-co-census-acs5-b05003-race-2024,state,08,Colorado,B05003F,B05003F_019E,Estimate!!Total:!!Female:!!18 years and over:,Some other race alone,125025,3224
+us-co-census-acs5-b05003-race-2024,state,08,Colorado,B05003F,B05003F_020E,Estimate!!Total:!!Female:!!18 years and over:!!Native,Some other race alone,77197,2498
+us-co-census-acs5-b05003-race-2024,state,08,Colorado,B05003F,B05003F_021E,Estimate!!Total:!!Female:!!18 years and over:!!Foreign-born:,Some other race alone,47828,2237
+us-co-census-acs5-b05003-race-2024,state,08,Colorado,B05003F,B05003F_022E,Estimate!!Total:!!Female:!!18 years and over:!!Foreign-born:!!Naturalized U.S. citizen,Some other race alone,16814,1239
+us-co-census-acs5-b05003-race-2024,state,08,Colorado,B05003F,B05003F_023E,Estimate!!Total:!!Female:!!18 years and over:!!Foreign-born:!!Not a U.S. citizen,Some other race alone,31014,1825
+us-co-census-acs5-b05003-race-2024,state,08,Colorado,B05003G,B05003G_001E,Estimate!!Total:,Two or more races,873228,10156
+us-co-census-acs5-b05003-race-2024,state,08,Colorado,B05003G,B05003G_002E,Estimate!!Total:!!Male:,Two or more races,448440,5945
+us-co-census-acs5-b05003-race-2024,state,08,Colorado,B05003G,B05003G_003E,Estimate!!Total:!!Male:!!Under 18 years:,Two or more races,146346,3180
+us-co-census-acs5-b05003-race-2024,state,08,Colorado,B05003G,B05003G_004E,Estimate!!Total:!!Male:!!Under 18 years:!!Native,Two or more races,140997,3167
+us-co-census-acs5-b05003-race-2024,state,08,Colorado,B05003G,B05003G_005E,Estimate!!Total:!!Male:!!Under 18 years:!!Foreign-born:,Two or more races,5349,918
+us-co-census-acs5-b05003-race-2024,state,08,Colorado,B05003G,B05003G_006E,Estimate!!Total:!!Male:!!Under 18 years:!!Foreign-born:!!Naturalized U.S. citizen,Two or more races,788,438
+us-co-census-acs5-b05003-race-2024,state,08,Colorado,B05003G,B05003G_007E,Estimate!!Total:!!Male:!!Under 18 years:!!Foreign-born:!!Not a U.S. citizen,Two or more races,4561,793
+us-co-census-acs5-b05003-race-2024,state,08,Colorado,B05003G,B05003G_008E,Estimate!!Total:!!Male:!!18 years and over:,Two or more races,302094,4363
+us-co-census-acs5-b05003-race-2024,state,08,Colorado,B05003G,B05003G_009E,Estimate!!Total:!!Male:!!18 years and over:!!Native,Two or more races,228411,3884
+us-co-census-acs5-b05003-race-2024,state,08,Colorado,B05003G,B05003G_010E,Estimate!!Total:!!Male:!!18 years and over:!!Foreign-born:,Two or more races,73683,2960
+us-co-census-acs5-b05003-race-2024,state,08,Colorado,B05003G,B05003G_011E,Estimate!!Total:!!Male:!!18 years and over:!!Foreign-born:!!Naturalized U.S. citizen,Two or more races,24423,1588
+us-co-census-acs5-b05003-race-2024,state,08,Colorado,B05003G,B05003G_012E,Estimate!!Total:!!Male:!!18 years and over:!!Foreign-born:!!Not a U.S. citizen,Two or more races,49260,2527
+us-co-census-acs5-b05003-race-2024,state,08,Colorado,B05003G,B05003G_013E,Estimate!!Total:!!Female:,Two or more races,424788,5826
+us-co-census-acs5-b05003-race-2024,state,08,Colorado,B05003G,B05003G_014E,Estimate!!Total:!!Female:!!Under 18 years:,Two or more races,139093,3135
+us-co-census-acs5-b05003-race-2024,state,08,Colorado,B05003G,B05003G_015E,Estimate!!Total:!!Female:!!Under 18 years:!!Native,Two or more races,134612,3136
+us-co-census-acs5-b05003-race-2024,state,08,Colorado,B05003G,B05003G_016E,Estimate!!Total:!!Female:!!Under 18 years:!!Foreign-born:,Two or more races,4481,830
+us-co-census-acs5-b05003-race-2024,state,08,Colorado,B05003G,B05003G_017E,Estimate!!Total:!!Female:!!Under 18 years:!!Foreign-born:!!Naturalized U.S. citizen,Two or more races,616,338
+us-co-census-acs5-b05003-race-2024,state,08,Colorado,B05003G,B05003G_018E,Estimate!!Total:!!Female:!!Under 18 years:!!Foreign-born:!!Not a U.S. citizen,Two or more races,3865,772
+us-co-census-acs5-b05003-race-2024,state,08,Colorado,B05003G,B05003G_019E,Estimate!!Total:!!Female:!!18 years and over:,Two or more races,285695,4053
+us-co-census-acs5-b05003-race-2024,state,08,Colorado,B05003G,B05003G_020E,Estimate!!Total:!!Female:!!18 years and over:!!Native,Two or more races,219079,3623
+us-co-census-acs5-b05003-race-2024,state,08,Colorado,B05003G,B05003G_021E,Estimate!!Total:!!Female:!!18 years and over:!!Foreign-born:,Two or more races,66616,2342
+us-co-census-acs5-b05003-race-2024,state,08,Colorado,B05003G,B05003G_022E,Estimate!!Total:!!Female:!!18 years and over:!!Foreign-born:!!Naturalized U.S. citizen,Two or more races,25134,1423
+us-co-census-acs5-b05003-race-2024,state,08,Colorado,B05003G,B05003G_023E,Estimate!!Total:!!Female:!!18 years and over:!!Foreign-born:!!Not a U.S. citizen,Two or more races,41482,2002
+us-co-census-acs5-b05003-race-2024,state,08,Colorado,B05003H,B05003H_001E,Estimate!!Total:,"White alone, not Hispanic or Latino",3797912,3826
+us-co-census-acs5-b05003-race-2024,state,08,Colorado,B05003H,B05003H_002E,Estimate!!Total:!!Male:,"White alone, not Hispanic or Latino",1918355,2437
+us-co-census-acs5-b05003-race-2024,state,08,Colorado,B05003H,B05003H_003E,Estimate!!Total:!!Male:!!Under 18 years:,"White alone, not Hispanic or Latino",326889,1362
+us-co-census-acs5-b05003-race-2024,state,08,Colorado,B05003H,B05003H_004E,Estimate!!Total:!!Male:!!Under 18 years:!!Native,"White alone, not Hispanic or Latino",324900,1447
+us-co-census-acs5-b05003-race-2024,state,08,Colorado,B05003H,B05003H_005E,Estimate!!Total:!!Male:!!Under 18 years:!!Foreign-born:,"White alone, not Hispanic or Latino",1989,485
+us-co-census-acs5-b05003-race-2024,state,08,Colorado,B05003H,B05003H_006E,Estimate!!Total:!!Male:!!Under 18 years:!!Foreign-born:!!Naturalized U.S. citizen,"White alone, not Hispanic or Latino",463,211
+us-co-census-acs5-b05003-race-2024,state,08,Colorado,B05003H,B05003H_007E,Estimate!!Total:!!Male:!!Under 18 years:!!Foreign-born:!!Not a U.S. citizen,"White alone, not Hispanic or Latino",1526,465
+us-co-census-acs5-b05003-race-2024,state,08,Colorado,B05003H,B05003H_008E,Estimate!!Total:!!Male:!!18 years and over:,"White alone, not Hispanic or Latino",1591466,1705
+us-co-census-acs5-b05003-race-2024,state,08,Colorado,B05003H,B05003H_009E,Estimate!!Total:!!Male:!!18 years and over:!!Native,"White alone, not Hispanic or Latino",1541102,2580
+us-co-census-acs5-b05003-race-2024,state,08,Colorado,B05003H,B05003H_010E,Estimate!!Total:!!Male:!!18 years and over:!!Foreign-born:,"White alone, not Hispanic or Latino",50364,1936
+us-co-census-acs5-b05003-race-2024,state,08,Colorado,B05003H,B05003H_011E,Estimate!!Total:!!Male:!!18 years and over:!!Foreign-born:!!Naturalized U.S. citizen,"White alone, not Hispanic or Latino",33028,1512
+us-co-census-acs5-b05003-race-2024,state,08,Colorado,B05003H,B05003H_012E,Estimate!!Total:!!Male:!!18 years and over:!!Foreign-born:!!Not a U.S. citizen,"White alone, not Hispanic or Latino",17336,1163
+us-co-census-acs5-b05003-race-2024,state,08,Colorado,B05003H,B05003H_013E,Estimate!!Total:!!Female:,"White alone, not Hispanic or Latino",1879557,2069
+us-co-census-acs5-b05003-race-2024,state,08,Colorado,B05003H,B05003H_014E,Estimate!!Total:!!Female:!!Under 18 years:,"White alone, not Hispanic or Latino",309485,1035
+us-co-census-acs5-b05003-race-2024,state,08,Colorado,B05003H,B05003H_015E,Estimate!!Total:!!Female:!!Under 18 years:!!Native,"White alone, not Hispanic or Latino",307440,1111
+us-co-census-acs5-b05003-race-2024,state,08,Colorado,B05003H,B05003H_016E,Estimate!!Total:!!Female:!!Under 18 years:!!Foreign-born:,"White alone, not Hispanic or Latino",2045,443
+us-co-census-acs5-b05003-race-2024,state,08,Colorado,B05003H,B05003H_017E,Estimate!!Total:!!Female:!!Under 18 years:!!Foreign-born:!!Naturalized U.S. citizen,"White alone, not Hispanic or Latino",407,207
+us-co-census-acs5-b05003-race-2024,state,08,Colorado,B05003H,B05003H_018E,Estimate!!Total:!!Female:!!Under 18 years:!!Foreign-born:!!Not a U.S. citizen,"White alone, not Hispanic or Latino",1638,423
+us-co-census-acs5-b05003-race-2024,state,08,Colorado,B05003H,B05003H_019E,Estimate!!Total:!!Female:!!18 years and over:,"White alone, not Hispanic or Latino",1570072,1643
+us-co-census-acs5-b05003-race-2024,state,08,Colorado,B05003H,B05003H_020E,Estimate!!Total:!!Female:!!18 years and over:!!Native,"White alone, not Hispanic or Latino",1511236,2560
+us-co-census-acs5-b05003-race-2024,state,08,Colorado,B05003H,B05003H_021E,Estimate!!Total:!!Female:!!18 years and over:!!Foreign-born:,"White alone, not Hispanic or Latino",58836,1960
+us-co-census-acs5-b05003-race-2024,state,08,Colorado,B05003H,B05003H_022E,Estimate!!Total:!!Female:!!18 years and over:!!Foreign-born:!!Naturalized U.S. citizen,"White alone, not Hispanic or Latino",41564,1678
+us-co-census-acs5-b05003-race-2024,state,08,Colorado,B05003H,B05003H_023E,Estimate!!Total:!!Female:!!18 years and over:!!Foreign-born:!!Not a U.S. citizen,"White alone, not Hispanic or Latino",17272,1056
+us-co-census-acs5-b05003-race-2024,state,08,Colorado,B05003I,B05003I_001E,Estimate!!Total:,Hispanic or Latino,1320937,559
+us-co-census-acs5-b05003-race-2024,state,08,Colorado,B05003I,B05003I_002E,Estimate!!Total:!!Male:,Hispanic or Latino,675228,698
+us-co-census-acs5-b05003-race-2024,state,08,Colorado,B05003I,B05003I_003E,Estimate!!Total:!!Male:!!Under 18 years:,Hispanic or Latino,207238,680
+us-co-census-acs5-b05003-race-2024,state,08,Colorado,B05003I,B05003I_004E,Estimate!!Total:!!Male:!!Under 18 years:!!Native,Hispanic or Latino,197437,1354
+us-co-census-acs5-b05003-race-2024,state,08,Colorado,B05003I,B05003I_005E,Estimate!!Total:!!Male:!!Under 18 years:!!Foreign-born:,Hispanic or Latino,9801,1182
+us-co-census-acs5-b05003-race-2024,state,08,Colorado,B05003I,B05003I_006E,Estimate!!Total:!!Male:!!Under 18 years:!!Foreign-born:!!Naturalized U.S. citizen,Hispanic or Latino,1844,558
+us-co-census-acs5-b05003-race-2024,state,08,Colorado,B05003I,B05003I_007E,Estimate!!Total:!!Male:!!Under 18 years:!!Foreign-born:!!Not a U.S. citizen,Hispanic or Latino,7957,1038
+us-co-census-acs5-b05003-race-2024,state,08,Colorado,B05003I,B05003I_008E,Estimate!!Total:!!Male:!!18 years and over:,Hispanic or Latino,467990,455
+us-co-census-acs5-b05003-race-2024,state,08,Colorado,B05003I,B05003I_009E,Estimate!!Total:!!Male:!!18 years and over:!!Native,Hispanic or Latino,326025,3053
+us-co-census-acs5-b05003-race-2024,state,08,Colorado,B05003I,B05003I_010E,Estimate!!Total:!!Male:!!18 years and over:!!Foreign-born:,Hispanic or Latino,141965,3040
+us-co-census-acs5-b05003-race-2024,state,08,Colorado,B05003I,B05003I_011E,Estimate!!Total:!!Male:!!18 years and over:!!Foreign-born:!!Naturalized U.S. citizen,Hispanic or Latino,44119,1912
+us-co-census-acs5-b05003-race-2024,state,08,Colorado,B05003I,B05003I_012E,Estimate!!Total:!!Male:!!18 years and over:!!Foreign-born:!!Not a U.S. citizen,Hispanic or Latino,97846,2825
+us-co-census-acs5-b05003-race-2024,state,08,Colorado,B05003I,B05003I_013E,Estimate!!Total:!!Female:,Hispanic or Latino,645709,686
+us-co-census-acs5-b05003-race-2024,state,08,Colorado,B05003I,B05003I_014E,Estimate!!Total:!!Female:!!Under 18 years:,Hispanic or Latino,196965,575
+us-co-census-acs5-b05003-race-2024,state,08,Colorado,B05003I,B05003I_015E,Estimate!!Total:!!Female:!!Under 18 years:!!Native,Hispanic or Latino,189103,1270
+us-co-census-acs5-b05003-race-2024,state,08,Colorado,B05003I,B05003I_016E,Estimate!!Total:!!Female:!!Under 18 years:!!Foreign-born:,Hispanic or Latino,7862,1184
+us-co-census-acs5-b05003-race-2024,state,08,Colorado,B05003I,B05003I_017E,Estimate!!Total:!!Female:!!Under 18 years:!!Foreign-born:!!Naturalized U.S. citizen,Hispanic or Latino,1155,467
+us-co-census-acs5-b05003-race-2024,state,08,Colorado,B05003I,B05003I_018E,Estimate!!Total:!!Female:!!Under 18 years:!!Foreign-born:!!Not a U.S. citizen,Hispanic or Latino,6707,1119
+us-co-census-acs5-b05003-race-2024,state,08,Colorado,B05003I,B05003I_019E,Estimate!!Total:!!Female:!!18 years and over:,Hispanic or Latino,448744,350
+us-co-census-acs5-b05003-race-2024,state,08,Colorado,B05003I,B05003I_020E,Estimate!!Total:!!Female:!!18 years and over:!!Native,Hispanic or Latino,322649,2819
+us-co-census-acs5-b05003-race-2024,state,08,Colorado,B05003I,B05003I_021E,Estimate!!Total:!!Female:!!18 years and over:!!Foreign-born:,Hispanic or Latino,126095,2817
+us-co-census-acs5-b05003-race-2024,state,08,Colorado,B05003I,B05003I_022E,Estimate!!Total:!!Female:!!18 years and over:!!Foreign-born:!!Naturalized U.S. citizen,Hispanic or Latino,46197,1922
+us-co-census-acs5-b05003-race-2024,state,08,Colorado,B05003I,B05003I_023E,Estimate!!Total:!!Female:!!18 years and over:!!Foreign-born:!!Not a U.S. citizen,Hispanic or Latino,79898,2425

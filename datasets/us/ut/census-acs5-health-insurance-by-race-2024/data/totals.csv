@@ -1,0 +1,81 @@
+corpus_source_id,level,geoid,place,table,variable,label,group,estimate,margin_of_error
+us-ut-census-acs5-c27001-2024,state,49,Utah,C27001B,C27001B_001E,Estimate!!Total:,Black or African American alone,38214,1767
+us-ut-census-acs5-c27001-2024,state,49,Utah,C27001B,C27001B_002E,Estimate!!Total:!!Under 19 years:,Black or African American alone,12515,1114
+us-ut-census-acs5-c27001-2024,state,49,Utah,C27001B,C27001B_003E,Estimate!!Total:!!Under 19 years:!!With health insurance coverage,Black or African American alone,11474,1152
+us-ut-census-acs5-c27001-2024,state,49,Utah,C27001B,C27001B_004E,Estimate!!Total:!!Under 19 years:!!No health insurance coverage,Black or African American alone,1041,452
+us-ut-census-acs5-c27001-2024,state,49,Utah,C27001B,C27001B_005E,Estimate!!Total:!!19 to 64 years:,Black or African American alone,23953,1026
+us-ut-census-acs5-c27001-2024,state,49,Utah,C27001B,C27001B_006E,Estimate!!Total:!!19 to 64 years:!!With health insurance coverage,Black or African American alone,20224,949
+us-ut-census-acs5-c27001-2024,state,49,Utah,C27001B,C27001B_007E,Estimate!!Total:!!19 to 64 years:!!No health insurance coverage,Black or African American alone,3729,618
+us-ut-census-acs5-c27001-2024,state,49,Utah,C27001B,C27001B_008E,Estimate!!Total:!!65 years and over:,Black or African American alone,1746,177
+us-ut-census-acs5-c27001-2024,state,49,Utah,C27001B,C27001B_009E,Estimate!!Total:!!65 years and over:!!With health insurance coverage,Black or African American alone,1737,180
+us-ut-census-acs5-c27001-2024,state,49,Utah,C27001B,C27001B_010E,Estimate!!Total:!!65 years and over:!!No health insurance coverage,Black or African American alone,9,122
+us-ut-census-acs5-c27001-2024,state,49,Utah,C27001C,C27001C_001E,Estimate!!Total:,American Indian and Alaska Native alone,33378,1885
+us-ut-census-acs5-c27001-2024,state,49,Utah,C27001C,C27001C_002E,Estimate!!Total:!!Under 19 years:,American Indian and Alaska Native alone,7623,720
+us-ut-census-acs5-c27001-2024,state,49,Utah,C27001C,C27001C_003E,Estimate!!Total:!!Under 19 years:!!With health insurance coverage,American Indian and Alaska Native alone,6369,659
+us-ut-census-acs5-c27001-2024,state,49,Utah,C27001C,C27001C_004E,Estimate!!Total:!!Under 19 years:!!No health insurance coverage,American Indian and Alaska Native alone,1254,305
+us-ut-census-acs5-c27001-2024,state,49,Utah,C27001C,C27001C_005E,Estimate!!Total:!!19 to 64 years:,American Indian and Alaska Native alone,22819,1484
+us-ut-census-acs5-c27001-2024,state,49,Utah,C27001C,C27001C_006E,Estimate!!Total:!!19 to 64 years:!!With health insurance coverage,American Indian and Alaska Native alone,16717,1068
+us-ut-census-acs5-c27001-2024,state,49,Utah,C27001C,C27001C_007E,Estimate!!Total:!!19 to 64 years:!!No health insurance coverage,American Indian and Alaska Native alone,6102,920
+us-ut-census-acs5-c27001-2024,state,49,Utah,C27001C,C27001C_008E,Estimate!!Total:!!65 years and over:,American Indian and Alaska Native alone,2936,345
+us-ut-census-acs5-c27001-2024,state,49,Utah,C27001C,C27001C_009E,Estimate!!Total:!!65 years and over:!!With health insurance coverage,American Indian and Alaska Native alone,2841,343
+us-ut-census-acs5-c27001-2024,state,49,Utah,C27001C,C27001C_010E,Estimate!!Total:!!65 years and over:!!No health insurance coverage,American Indian and Alaska Native alone,95,136
+us-ut-census-acs5-c27001-2024,state,49,Utah,C27001D,C27001D_001E,Estimate!!Total:,Asian alone,82709,1908
+us-ut-census-acs5-c27001-2024,state,49,Utah,C27001D,C27001D_002E,Estimate!!Total:!!Under 19 years:,Asian alone,16064,1034
+us-ut-census-acs5-c27001-2024,state,49,Utah,C27001D,C27001D_003E,Estimate!!Total:!!Under 19 years:!!With health insurance coverage,Asian alone,15067,976
+us-ut-census-acs5-c27001-2024,state,49,Utah,C27001D,C27001D_004E,Estimate!!Total:!!Under 19 years:!!No health insurance coverage,Asian alone,997,360
+us-ut-census-acs5-c27001-2024,state,49,Utah,C27001D,C27001D_005E,Estimate!!Total:!!19 to 64 years:,Asian alone,58065,1308
+us-ut-census-acs5-c27001-2024,state,49,Utah,C27001D,C27001D_006E,Estimate!!Total:!!19 to 64 years:!!With health insurance coverage,Asian alone,52606,1400
+us-ut-census-acs5-c27001-2024,state,49,Utah,C27001D,C27001D_007E,Estimate!!Total:!!19 to 64 years:!!No health insurance coverage,Asian alone,5459,849
+us-ut-census-acs5-c27001-2024,state,49,Utah,C27001D,C27001D_008E,Estimate!!Total:!!65 years and over:,Asian alone,8580,285
+us-ut-census-acs5-c27001-2024,state,49,Utah,C27001D,C27001D_009E,Estimate!!Total:!!65 years and over:!!With health insurance coverage,Asian alone,8256,316
+us-ut-census-acs5-c27001-2024,state,49,Utah,C27001D,C27001D_010E,Estimate!!Total:!!65 years and over:!!No health insurance coverage,Asian alone,324,188
+us-ut-census-acs5-c27001-2024,state,49,Utah,C27001E,C27001E_001E,Estimate!!Total:,Native Hawaiian and Other Pacific Islander alone,31205,1406
+us-ut-census-acs5-c27001-2024,state,49,Utah,C27001E,C27001E_002E,Estimate!!Total:!!Under 19 years:,Native Hawaiian and Other Pacific Islander alone,10076,967
+us-ut-census-acs5-c27001-2024,state,49,Utah,C27001E,C27001E_003E,Estimate!!Total:!!Under 19 years:!!With health insurance coverage,Native Hawaiian and Other Pacific Islander alone,8613,970
+us-ut-census-acs5-c27001-2024,state,49,Utah,C27001E,C27001E_004E,Estimate!!Total:!!Under 19 years:!!No health insurance coverage,Native Hawaiian and Other Pacific Islander alone,1463,497
+us-ut-census-acs5-c27001-2024,state,49,Utah,C27001E,C27001E_005E,Estimate!!Total:!!19 to 64 years:,Native Hawaiian and Other Pacific Islander alone,18885,755
+us-ut-census-acs5-c27001-2024,state,49,Utah,C27001E,C27001E_006E,Estimate!!Total:!!19 to 64 years:!!With health insurance coverage,Native Hawaiian and Other Pacific Islander alone,16010,893
+us-ut-census-acs5-c27001-2024,state,49,Utah,C27001E,C27001E_007E,Estimate!!Total:!!19 to 64 years:!!No health insurance coverage,Native Hawaiian and Other Pacific Islander alone,2875,546
+us-ut-census-acs5-c27001-2024,state,49,Utah,C27001E,C27001E_008E,Estimate!!Total:!!65 years and over:,Native Hawaiian and Other Pacific Islander alone,2244,214
+us-ut-census-acs5-c27001-2024,state,49,Utah,C27001E,C27001E_009E,Estimate!!Total:!!65 years and over:!!With health insurance coverage,Native Hawaiian and Other Pacific Islander alone,2017,267
+us-ut-census-acs5-c27001-2024,state,49,Utah,C27001E,C27001E_010E,Estimate!!Total:!!65 years and over:!!No health insurance coverage,Native Hawaiian and Other Pacific Islander alone,227,200
+us-ut-census-acs5-c27001-2024,state,49,Utah,C27001F,C27001F_001E,Estimate!!Total:,Some other race alone,201985,5209
+us-ut-census-acs5-c27001-2024,state,49,Utah,C27001F,C27001F_002E,Estimate!!Total:!!Under 19 years:,Some other race alone,65472,3004
+us-ut-census-acs5-c27001-2024,state,49,Utah,C27001F,C27001F_003E,Estimate!!Total:!!Under 19 years:!!With health insurance coverage,Some other race alone,51725,2928
+us-ut-census-acs5-c27001-2024,state,49,Utah,C27001F,C27001F_004E,Estimate!!Total:!!Under 19 years:!!No health insurance coverage,Some other race alone,13747,1561
+us-ut-census-acs5-c27001-2024,state,49,Utah,C27001F,C27001F_005E,Estimate!!Total:!!19 to 64 years:,Some other race alone,126717,3360
+us-ut-census-acs5-c27001-2024,state,49,Utah,C27001F,C27001F_006E,Estimate!!Total:!!19 to 64 years:!!With health insurance coverage,Some other race alone,83810,3069
+us-ut-census-acs5-c27001-2024,state,49,Utah,C27001F,C27001F_007E,Estimate!!Total:!!19 to 64 years:!!No health insurance coverage,Some other race alone,42907,2542
+us-ut-census-acs5-c27001-2024,state,49,Utah,C27001F,C27001F_008E,Estimate!!Total:!!65 years and over:,Some other race alone,9796,764
+us-ut-census-acs5-c27001-2024,state,49,Utah,C27001F,C27001F_009E,Estimate!!Total:!!65 years and over:!!With health insurance coverage,Some other race alone,9176,779
+us-ut-census-acs5-c27001-2024,state,49,Utah,C27001F,C27001F_010E,Estimate!!Total:!!65 years and over:!!No health insurance coverage,Some other race alone,620,231
+us-ut-census-acs5-c27001-2024,state,49,Utah,C27001G,C27001G_001E,Estimate!!Total:,Two or more races,326679,6251
+us-ut-census-acs5-c27001-2024,state,49,Utah,C27001G,C27001G_002E,Estimate!!Total:!!Under 19 years:,Two or more races,136739,3718
+us-ut-census-acs5-c27001-2024,state,49,Utah,C27001G,C27001G_003E,Estimate!!Total:!!Under 19 years:!!With health insurance coverage,Two or more races,126388,3536
+us-ut-census-acs5-c27001-2024,state,49,Utah,C27001G,C27001G_004E,Estimate!!Total:!!Under 19 years:!!No health insurance coverage,Two or more races,10351,1084
+us-ut-census-acs5-c27001-2024,state,49,Utah,C27001G,C27001G_005E,Estimate!!Total:!!19 to 64 years:,Two or more races,171945,3651
+us-ut-census-acs5-c27001-2024,state,49,Utah,C27001G,C27001G_006E,Estimate!!Total:!!19 to 64 years:!!With health insurance coverage,Two or more races,141723,3457
+us-ut-census-acs5-c27001-2024,state,49,Utah,C27001G,C27001G_007E,Estimate!!Total:!!19 to 64 years:!!No health insurance coverage,Two or more races,30222,2040
+us-ut-census-acs5-c27001-2024,state,49,Utah,C27001G,C27001G_008E,Estimate!!Total:!!65 years and over:,Two or more races,17995,925
+us-ut-census-acs5-c27001-2024,state,49,Utah,C27001G,C27001G_009E,Estimate!!Total:!!65 years and over:!!With health insurance coverage,Two or more races,17311,939
+us-ut-census-acs5-c27001-2024,state,49,Utah,C27001G,C27001G_010E,Estimate!!Total:!!65 years and over:!!No health insurance coverage,Two or more races,684,267
+us-ut-census-acs5-c27001-2024,state,49,Utah,C27001H,C27001H_001E,Estimate!!Total:,"White alone, not Hispanic or Latino",2516682,3006
+us-ut-census-acs5-c27001-2024,state,49,Utah,C27001H,C27001H_002E,Estimate!!Total:!!Under 19 years:,"White alone, not Hispanic or Latino",693769,1975
+us-ut-census-acs5-c27001-2024,state,49,Utah,C27001H,C27001H_003E,Estimate!!Total:!!Under 19 years:!!With health insurance coverage,"White alone, not Hispanic or Latino",662877,2698
+us-ut-census-acs5-c27001-2024,state,49,Utah,C27001H,C27001H_004E,Estimate!!Total:!!Under 19 years:!!No health insurance coverage,"White alone, not Hispanic or Latino",30892,2025
+us-ut-census-acs5-c27001-2024,state,49,Utah,C27001H,C27001H_005E,Estimate!!Total:!!19 to 64 years:,"White alone, not Hispanic or Latino",1474787,2109
+us-ut-census-acs5-c27001-2024,state,49,Utah,C27001H,C27001H_006E,Estimate!!Total:!!19 to 64 years:!!With health insurance coverage,"White alone, not Hispanic or Latino",1369207,3650
+us-ut-census-acs5-c27001-2024,state,49,Utah,C27001H,C27001H_007E,Estimate!!Total:!!19 to 64 years:!!No health insurance coverage,"White alone, not Hispanic or Latino",105580,3069
+us-ut-census-acs5-c27001-2024,state,49,Utah,C27001H,C27001H_008E,Estimate!!Total:!!65 years and over:,"White alone, not Hispanic or Latino",348126,581
+us-ut-census-acs5-c27001-2024,state,49,Utah,C27001H,C27001H_009E,Estimate!!Total:!!65 years and over:!!With health insurance coverage,"White alone, not Hispanic or Latino",347068,634
+us-ut-census-acs5-c27001-2024,state,49,Utah,C27001H,C27001H_010E,Estimate!!Total:!!65 years and over:!!No health insurance coverage,"White alone, not Hispanic or Latino",1058,298
+us-ut-census-acs5-c27001-2024,state,49,Utah,C27001I,C27001I_001E,Estimate!!Total:,Hispanic or Latino,535212,429
+us-ut-census-acs5-c27001-2024,state,49,Utah,C27001I,C27001I_002E,Estimate!!Total:!!Under 19 years:,Hispanic or Latino,199682,653
+us-ut-census-acs5-c27001-2024,state,49,Utah,C27001I,C27001I_003E,Estimate!!Total:!!Under 19 years:!!With health insurance coverage,Hispanic or Latino,170692,2133
+us-ut-census-acs5-c27001-2024,state,49,Utah,C27001I,C27001I_004E,Estimate!!Total:!!Under 19 years:!!No health insurance coverage,Hispanic or Latino,28990,2083
+us-ut-census-acs5-c27001-2024,state,49,Utah,C27001I,C27001I_005E,Estimate!!Total:!!19 to 64 years:,Hispanic or Latino,307877,807
+us-ut-census-acs5-c27001-2024,state,49,Utah,C27001I,C27001I_006E,Estimate!!Total:!!19 to 64 years:!!With health insurance coverage,Hispanic or Latino,222362,3604
+us-ut-census-acs5-c27001-2024,state,49,Utah,C27001I,C27001I_007E,Estimate!!Total:!!19 to 64 years:!!No health insurance coverage,Hispanic or Latino,85515,3570
+us-ut-census-acs5-c27001-2024,state,49,Utah,C27001I,C27001I_008E,Estimate!!Total:!!65 years and over:,Hispanic or Latino,27653,276
+us-ut-census-acs5-c27001-2024,state,49,Utah,C27001I,C27001I_009E,Estimate!!Total:!!65 years and over:!!With health insurance coverage,Hispanic or Latino,26280,425
+us-ut-census-acs5-c27001-2024,state,49,Utah,C27001I,C27001I_010E,Estimate!!Total:!!65 years and over:!!No health insurance coverage,Hispanic or Latino,1373,346

@@ -1,0 +1,81 @@
+corpus_source_id,level,geoid,place,table,variable,label,group,estimate,margin_of_error
+us-az-census-acs5-b18101-race-2024,state,04,Arizona,B18101B,B18101B_001E,Estimate!!Total:,Black or African American alone,325939,4166
+us-az-census-acs5-b18101-race-2024,state,04,Arizona,B18101B,B18101B_002E,Estimate!!Total:!!Under 18 years:,Black or African American alone,83699,2542
+us-az-census-acs5-b18101-race-2024,state,04,Arizona,B18101B,B18101B_003E,Estimate!!Total:!!Under 18 years:!!With a disability,Black or African American alone,4521,796
+us-az-census-acs5-b18101-race-2024,state,04,Arizona,B18101B,B18101B_004E,Estimate!!Total:!!Under 18 years:!!No disability,Black or African American alone,79178,2659
+us-az-census-acs5-b18101-race-2024,state,04,Arizona,B18101B,B18101B_005E,Estimate!!Total:!!18 to 64 years:,Black or African American alone,207890,2532
+us-az-census-acs5-b18101-race-2024,state,04,Arizona,B18101B,B18101B_006E,Estimate!!Total:!!18 to 64 years:!!With a disability,Black or African American alone,24366,1363
+us-az-census-acs5-b18101-race-2024,state,04,Arizona,B18101B,B18101B_007E,Estimate!!Total:!!18 to 64 years:!!No disability,Black or African American alone,183524,2645
+us-az-census-acs5-b18101-race-2024,state,04,Arizona,B18101B,B18101B_008E,Estimate!!Total:!!65 years and over:,Black or African American alone,34350,646
+us-az-census-acs5-b18101-race-2024,state,04,Arizona,B18101B,B18101B_009E,Estimate!!Total:!!65 years and over:!!With a disability,Black or African American alone,11347,746
+us-az-census-acs5-b18101-race-2024,state,04,Arizona,B18101B,B18101B_010E,Estimate!!Total:!!65 years and over:!!No disability,Black or African American alone,23003,793
+us-az-census-acs5-b18101-race-2024,state,04,Arizona,B18101C,B18101C_001E,Estimate!!Total:,American Indian and Alaska Native alone,287267,4271
+us-az-census-acs5-b18101-race-2024,state,04,Arizona,B18101C,B18101C_002E,Estimate!!Total:!!Under 18 years:,American Indian and Alaska Native alone,76626,1999
+us-az-census-acs5-b18101-race-2024,state,04,Arizona,B18101C,B18101C_003E,Estimate!!Total:!!Under 18 years:!!With a disability,American Indian and Alaska Native alone,3989,499
+us-az-census-acs5-b18101-race-2024,state,04,Arizona,B18101C,B18101C_004E,Estimate!!Total:!!Under 18 years:!!No disability,American Indian and Alaska Native alone,72637,1893
+us-az-census-acs5-b18101-race-2024,state,04,Arizona,B18101C,B18101C_005E,Estimate!!Total:!!18 to 64 years:,American Indian and Alaska Native alone,180023,2760
+us-az-census-acs5-b18101-race-2024,state,04,Arizona,B18101C,B18101C_006E,Estimate!!Total:!!18 to 64 years:!!With a disability,American Indian and Alaska Native alone,25107,1322
+us-az-census-acs5-b18101-race-2024,state,04,Arizona,B18101C,B18101C_007E,Estimate!!Total:!!18 to 64 years:!!No disability,American Indian and Alaska Native alone,154916,2626
+us-az-census-acs5-b18101-race-2024,state,04,Arizona,B18101C,B18101C_008E,Estimate!!Total:!!65 years and over:,American Indian and Alaska Native alone,30618,731
+us-az-census-acs5-b18101-race-2024,state,04,Arizona,B18101C,B18101C_009E,Estimate!!Total:!!65 years and over:!!With a disability,American Indian and Alaska Native alone,15201,704
+us-az-census-acs5-b18101-race-2024,state,04,Arizona,B18101C,B18101C_010E,Estimate!!Total:!!65 years and over:!!No disability,American Indian and Alaska Native alone,15417,623
+us-az-census-acs5-b18101-race-2024,state,04,Arizona,B18101D,B18101D_001E,Estimate!!Total:,Asian alone,262312,3051
+us-az-census-acs5-b18101-race-2024,state,04,Arizona,B18101D,B18101D_002E,Estimate!!Total:!!Under 18 years:,Asian alone,46823,1404
+us-az-census-acs5-b18101-race-2024,state,04,Arizona,B18101D,B18101D_003E,Estimate!!Total:!!Under 18 years:!!With a disability,Asian alone,1395,308
+us-az-census-acs5-b18101-race-2024,state,04,Arizona,B18101D,B18101D_004E,Estimate!!Total:!!Under 18 years:!!No disability,Asian alone,45428,1374
+us-az-census-acs5-b18101-race-2024,state,04,Arizona,B18101D,B18101D_005E,Estimate!!Total:!!18 to 64 years:,Asian alone,181064,2260
+us-az-census-acs5-b18101-race-2024,state,04,Arizona,B18101D,B18101D_006E,Estimate!!Total:!!18 to 64 years:!!With a disability,Asian alone,10212,887
+us-az-census-acs5-b18101-race-2024,state,04,Arizona,B18101D,B18101D_007E,Estimate!!Total:!!18 to 64 years:!!No disability,Asian alone,170852,2327
+us-az-census-acs5-b18101-race-2024,state,04,Arizona,B18101D,B18101D_008E,Estimate!!Total:!!65 years and over:,Asian alone,34425,553
+us-az-census-acs5-b18101-race-2024,state,04,Arizona,B18101D,B18101D_009E,Estimate!!Total:!!65 years and over:!!With a disability,Asian alone,9451,751
+us-az-census-acs5-b18101-race-2024,state,04,Arizona,B18101D,B18101D_010E,Estimate!!Total:!!65 years and over:!!No disability,Asian alone,24974,876
+us-az-census-acs5-b18101-race-2024,state,04,Arizona,B18101E,B18101E_001E,Estimate!!Total:,Native Hawaiian and Other Pacific Islander alone,13617,992
+us-az-census-acs5-b18101-race-2024,state,04,Arizona,B18101E,B18101E_002E,Estimate!!Total:!!Under 18 years:,Native Hawaiian and Other Pacific Islander alone,3319,539
+us-az-census-acs5-b18101-race-2024,state,04,Arizona,B18101E,B18101E_003E,Estimate!!Total:!!Under 18 years:!!With a disability,Native Hawaiian and Other Pacific Islander alone,94,138
+us-az-census-acs5-b18101-race-2024,state,04,Arizona,B18101E,B18101E_004E,Estimate!!Total:!!Under 18 years:!!No disability,Native Hawaiian and Other Pacific Islander alone,3225,554
+us-az-census-acs5-b18101-race-2024,state,04,Arizona,B18101E,B18101E_005E,Estimate!!Total:!!18 to 64 years:,Native Hawaiian and Other Pacific Islander alone,9023,638
+us-az-census-acs5-b18101-race-2024,state,04,Arizona,B18101E,B18101E_006E,Estimate!!Total:!!18 to 64 years:!!With a disability,Native Hawaiian and Other Pacific Islander alone,863,295
+us-az-census-acs5-b18101-race-2024,state,04,Arizona,B18101E,B18101E_007E,Estimate!!Total:!!18 to 64 years:!!No disability,Native Hawaiian and Other Pacific Islander alone,8160,663
+us-az-census-acs5-b18101-race-2024,state,04,Arizona,B18101E,B18101E_008E,Estimate!!Total:!!65 years and over:,Native Hawaiian and Other Pacific Islander alone,1275,200
+us-az-census-acs5-b18101-race-2024,state,04,Arizona,B18101E,B18101E_009E,Estimate!!Total:!!65 years and over:!!With a disability,Native Hawaiian and Other Pacific Islander alone,405,148
+us-az-census-acs5-b18101-race-2024,state,04,Arizona,B18101E,B18101E_010E,Estimate!!Total:!!65 years and over:!!No disability,Native Hawaiian and Other Pacific Islander alone,870,209
+us-az-census-acs5-b18101-race-2024,state,04,Arizona,B18101F,B18101F_001E,Estimate!!Total:,Some other race alone,655484,10785
+us-az-census-acs5-b18101-race-2024,state,04,Arizona,B18101F,B18101F_002E,Estimate!!Total:!!Under 18 years:,Some other race alone,168967,4953
+us-az-census-acs5-b18101-race-2024,state,04,Arizona,B18101F,B18101F_003E,Estimate!!Total:!!Under 18 years:!!With a disability,Some other race alone,8657,858
+us-az-census-acs5-b18101-race-2024,state,04,Arizona,B18101F,B18101F_004E,Estimate!!Total:!!Under 18 years:!!No disability,Some other race alone,160310,4797
+us-az-census-acs5-b18101-race-2024,state,04,Arizona,B18101F,B18101F_005E,Estimate!!Total:!!18 to 64 years:,Some other race alone,423778,6957
+us-az-census-acs5-b18101-race-2024,state,04,Arizona,B18101F,B18101F_006E,Estimate!!Total:!!18 to 64 years:!!With a disability,Some other race alone,40752,1934
+us-az-census-acs5-b18101-race-2024,state,04,Arizona,B18101F,B18101F_007E,Estimate!!Total:!!18 to 64 years:!!No disability,Some other race alone,383026,6292
+us-az-census-acs5-b18101-race-2024,state,04,Arizona,B18101F,B18101F_008E,Estimate!!Total:!!65 years and over:,Some other race alone,62739,2342
+us-az-census-acs5-b18101-race-2024,state,04,Arizona,B18101F,B18101F_009E,Estimate!!Total:!!65 years and over:!!With a disability,Some other race alone,20279,1378
+us-az-census-acs5-b18101-race-2024,state,04,Arizona,B18101F,B18101F_010E,Estimate!!Total:!!65 years and over:!!No disability,Some other race alone,42460,2007
+us-az-census-acs5-b18101-race-2024,state,04,Arizona,B18101G,B18101G_001E,Estimate!!Total:,Two or more races,1429130,12772
+us-az-census-acs5-b18101-race-2024,state,04,Arizona,B18101G,B18101G_002E,Estimate!!Total:!!Under 18 years:,Two or more races,463838,6694
+us-az-census-acs5-b18101-race-2024,state,04,Arizona,B18101G,B18101G_003E,Estimate!!Total:!!Under 18 years:!!With a disability,Two or more races,25174,1586
+us-az-census-acs5-b18101-race-2024,state,04,Arizona,B18101G,B18101G_004E,Estimate!!Total:!!Under 18 years:!!No disability,Two or more races,438664,6445
+us-az-census-acs5-b18101-race-2024,state,04,Arizona,B18101G,B18101G_005E,Estimate!!Total:!!18 to 64 years:,Two or more races,848969,8301
+us-az-census-acs5-b18101-race-2024,state,04,Arizona,B18101G,B18101G_006E,Estimate!!Total:!!18 to 64 years:!!With a disability,Two or more races,89853,3244
+us-az-census-acs5-b18101-race-2024,state,04,Arizona,B18101G,B18101G_007E,Estimate!!Total:!!18 to 64 years:!!No disability,Two or more races,759116,7936
+us-az-census-acs5-b18101-race-2024,state,04,Arizona,B18101G,B18101G_008E,Estimate!!Total:!!65 years and over:,Two or more races,116323,2477
+us-az-census-acs5-b18101-race-2024,state,04,Arizona,B18101G,B18101G_009E,Estimate!!Total:!!65 years and over:!!With a disability,Two or more races,41558,1630
+us-az-census-acs5-b18101-race-2024,state,04,Arizona,B18101G,B18101G_010E,Estimate!!Total:!!65 years and over:!!No disability,Two or more races,74765,2018
+us-az-census-acs5-b18101-race-2024,state,04,Arizona,B18101H,B18101H_001E,Estimate!!Total:,"White alone, not Hispanic or Latino",3826800,3714
+us-az-census-acs5-b18101-race-2024,state,04,Arizona,B18101H,B18101H_002E,Estimate!!Total:!!Under 18 years:,"White alone, not Hispanic or Latino",590505,1676
+us-az-census-acs5-b18101-race-2024,state,04,Arizona,B18101H,B18101H_003E,Estimate!!Total:!!Under 18 years:!!With a disability,"White alone, not Hispanic or Latino",28093,1458
+us-az-census-acs5-b18101-race-2024,state,04,Arizona,B18101H,B18101H_004E,Estimate!!Total:!!Under 18 years:!!No disability,"White alone, not Hispanic or Latino",562412,2135
+us-az-census-acs5-b18101-race-2024,state,04,Arizona,B18101H,B18101H_005E,Estimate!!Total:!!18 to 64 years:,"White alone, not Hispanic or Latino",2169330,2460
+us-az-census-acs5-b18101-race-2024,state,04,Arizona,B18101H,B18101H_006E,Estimate!!Total:!!18 to 64 years:!!With a disability,"White alone, not Hispanic or Latino",259052,4674
+us-az-census-acs5-b18101-race-2024,state,04,Arizona,B18101H,B18101H_007E,Estimate!!Total:!!18 to 64 years:!!No disability,"White alone, not Hispanic or Latino",1910278,5243
+us-az-census-acs5-b18101-race-2024,state,04,Arizona,B18101H,B18101H_008E,Estimate!!Total:!!65 years and over:,"White alone, not Hispanic or Latino",1066965,1311
+us-az-census-acs5-b18101-race-2024,state,04,Arizona,B18101H,B18101H_009E,Estimate!!Total:!!65 years and over:!!With a disability,"White alone, not Hispanic or Latino",331486,4098
+us-az-census-acs5-b18101-race-2024,state,04,Arizona,B18101H,B18101H_010E,Estimate!!Total:!!65 years and over:!!No disability,"White alone, not Hispanic or Latino",735479,4304
+us-az-census-acs5-b18101-race-2024,state,04,Arizona,B18101I,B18101I_001E,Estimate!!Total:,Hispanic or Latino,2280794,1492
+us-az-census-acs5-b18101-race-2024,state,04,Arizona,B18101I,B18101I_002E,Estimate!!Total:!!Under 18 years:,Hispanic or Latino,696635,151
+us-az-census-acs5-b18101-race-2024,state,04,Arizona,B18101I,B18101I_003E,Estimate!!Total:!!Under 18 years:!!With a disability,Hispanic or Latino,36680,1929
+us-az-census-acs5-b18101-race-2024,state,04,Arizona,B18101I,B18101I_004E,Estimate!!Total:!!Under 18 years:!!No disability,Hispanic or Latino,659955,1936
+us-az-census-acs5-b18101-race-2024,state,04,Arizona,B18101I,B18101I_005E,Estimate!!Total:!!18 to 64 years:,Hispanic or Latino,1402824,1445
+us-az-census-acs5-b18101-race-2024,state,04,Arizona,B18101I,B18101I_006E,Estimate!!Total:!!18 to 64 years:!!With a disability,Hispanic or Latino,141747,3697
+us-az-census-acs5-b18101-race-2024,state,04,Arizona,B18101I,B18101I_007E,Estimate!!Total:!!18 to 64 years:!!No disability,Hispanic or Latino,1261077,3902
+us-az-census-acs5-b18101-race-2024,state,04,Arizona,B18101I,B18101I_008E,Estimate!!Total:!!65 years and over:,Hispanic or Latino,181335,426
+us-az-census-acs5-b18101-race-2024,state,04,Arizona,B18101I,B18101I_009E,Estimate!!Total:!!65 years and over:!!With a disability,Hispanic or Latino,64022,1776
+us-az-census-acs5-b18101-race-2024,state,04,Arizona,B18101I,B18101I_010E,Estimate!!Total:!!65 years and over:!!No disability,Hispanic or Latino,117313,1808

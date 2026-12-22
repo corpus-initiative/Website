@@ -1,0 +1,30 @@
+{
+  "name": "us-ut-ibisph-health-insurance",
+  "title": "Utah health insurance coverage by race and ethnicity (IBIS-PH indicator)",
+  "description": "Utah Department of Health and Human Services indicator report on the share of Utahns without health insurance, with breakdowns by race (American Indian/Alaska Native, Asian, Black, Pacific Islander, White), Hispanic origin, local health district and small area. Built from Utah BRFSS, ACS and the Utah Healthcare Access Survey.",
+  "homepage": "https://corpusinitiative.com/datasets/us/ut/ibis-ph-health-insurance/",
+  "licenses": [
+    {
+      "name": "LicenseRef-Utah-IBISPH-Reproduce-With-Citation",
+      "path": "https://ibis.utah.gov/ibisph-view/about/ContentUsage.html",
+      "title": "IBIS-PH content usage: may be reproduced without permission, with citation"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Utah Department of Health and Human Services, IBIS-PH",
+      "path": "https://ibis.utah.gov/ibisph-view/report/phom/complete/HlthIns.html"
+    }
+  ],
+  "citation": "Utah Department of Health and Human Services. Health Insurance Coverage, Complete Indicator Profile. Retrieved [date of retrieval] from the Utah Department of Health and Human Services, Indicator-Based Information System for Public Health website: https://ibis.utah.gov/ibisph-view/. Accessed via the Corpus Initiative, ID us-ut-ibisph-health-insurance.",
+  "keywords": [
+    "Utah",
+    "health insurance",
+    "uninsured",
+    "race",
+    "ethnicity",
+    "BRFSS",
+    "health equity"
+  ],
+  "resources": []
+}

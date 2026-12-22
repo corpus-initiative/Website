@@ -1,0 +1,66 @@
+{
+  "@context": {
+    "@vocab": "https://schema.org/",
+    "cr": "http://mlcommons.org/croissant/",
+    "dct": "http://purl.org/dc/terms/"
+  },
+  "@type": "Dataset",
+  "@id": "https://corpusinitiative.com/datasets/us/wy/census-acs5-income-by-race-2024/",
+  "identifier": "us-wy-census-acs5-b19013-2024",
+  "name": "Wyoming counties: median household income by race and Hispanic origin (ACS 5-year, 2020-2024)",
+  "description": "Median household income of each Wyoming county, by race or Hispanic origin of the householder. Each table is repeated for 8 groups: B Black, C American Indian/Alaska Native, D Asian, E Native Hawaiian/Pacific Islander, F Some other race, G Two or more races, H White not Hispanic, I Hispanic or Latino.",
+  "url": "https://corpusinitiative.com/datasets/us/wy/census-acs5-income-by-race-2024/",
+  "sameAs": "https://www.census.gov/programs-surveys/acs",
+  "isBasedOn": "https://www.census.gov/programs-surveys/acs",
+  "creator": {
+    "@type": "Organization",
+    "name": "U.S. Census Bureau",
+    "url": "https://www.census.gov/programs-surveys/acs"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "U.S. Census Bureau"
+  },
+  "provider": {
+    "@type": "Organization",
+    "name": "Corpus Initiative",
+    "url": "https://corpusinitiative.com"
+  },
+  "license": "https://census.gov/data/developers/terms-of-service.html",
+  "citation": "U.S. Census Bureau. (2026). Median Household Income by Race of Householder (Tables B19013B-I), American Community Survey 5-Year Estimates 2020-2024, Wyoming counties. Retrieved 2026-12-19 via the Census Bureau Data API. Accessed via the Corpus Initiative, ID us-wy-census-acs5-b19013-2024.",
+  "creditText": "This product uses the Census Bureau Data API but is not endorsed or certified by the Census Bureau.",
+  "keywords": [
+    "Wyoming",
+    "ACS",
+    "county",
+    "race",
+    "ethnicity",
+    "economic",
+    "economic",
+    "hispanic-latino",
+    "american-indian-alaska-native",
+    "native-hawaiian-pacific-islander",
+    "black-african-american",
+    "asian",
+    "multiracial",
+    "white-non-hispanic"
+  ],
+  "spatialCoverage": {
+    "@type": "Place",
+    "name": "Wyoming",
+    "identifier": "US-WY"
+  },
+  "temporalCoverage": "2020/2024",
+  "datePublished": "2026-01",
+  "dateModified": "2026-12-19",
+  "isAccessibleForFree": true,
+  "dct:conformsTo": "http://mlcommons.org/croissant/1.0",
+  "cr:citeAs": "U.S. Census Bureau. (2026). Median Household Income by Race of Householder (Tables B19013B-I), American Community Survey 5-Year Estimates 2020-2024, Wyoming counties. Retrieved 2026-12-19 via the Census Bureau Data API. Accessed via the Corpus Initiative, ID us-wy-census-acs5-b19013-2024.",
+  "distribution": [
+    {
+      "@type": "DataDownload",
+      "contentUrl": "https://corpusinitiative.com/datasets/us/wy/census-acs5-income-by-race-2024/data/census.csv",
+      "encodingFormat": "text/csv"
+    }
+  ]
+}

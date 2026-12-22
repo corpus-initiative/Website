@@ -1,0 +1,185 @@
+corpus_source_id,level,geoid,place,table,variable,label,group,estimate,margin_of_error
+us-id-census-acs5-b05003-race-2024,state,16,Idaho,B05003B,B05003B_001E,Estimate!!Total:,Black or African American alone,14937,783
+us-id-census-acs5-b05003-race-2024,state,16,Idaho,B05003B,B05003B_002E,Estimate!!Total:!!Male:,Black or African American alone,8488,531
+us-id-census-acs5-b05003-race-2024,state,16,Idaho,B05003B,B05003B_003E,Estimate!!Total:!!Male:!!Under 18 years:,Black or African American alone,2258,311
+us-id-census-acs5-b05003-race-2024,state,16,Idaho,B05003B,B05003B_004E,Estimate!!Total:!!Male:!!Under 18 years:!!Native,Black or African American alone,1796,301
+us-id-census-acs5-b05003-race-2024,state,16,Idaho,B05003B,B05003B_005E,Estimate!!Total:!!Male:!!Under 18 years:!!Foreign-born:,Black or African American alone,462,191
+us-id-census-acs5-b05003-race-2024,state,16,Idaho,B05003B,B05003B_006E,Estimate!!Total:!!Male:!!Under 18 years:!!Foreign-born:!!Naturalized U.S. citizen,Black or African American alone,187,160
+us-id-census-acs5-b05003-race-2024,state,16,Idaho,B05003B,B05003B_007E,Estimate!!Total:!!Male:!!Under 18 years:!!Foreign-born:!!Not a U.S. citizen,Black or African American alone,275,181
+us-id-census-acs5-b05003-race-2024,state,16,Idaho,B05003B,B05003B_008E,Estimate!!Total:!!Male:!!18 years and over:,Black or African American alone,6230,445
+us-id-census-acs5-b05003-race-2024,state,16,Idaho,B05003B,B05003B_009E,Estimate!!Total:!!Male:!!18 years and over:!!Native,Black or African American alone,4547,466
+us-id-census-acs5-b05003-race-2024,state,16,Idaho,B05003B,B05003B_010E,Estimate!!Total:!!Male:!!18 years and over:!!Foreign-born:,Black or African American alone,1683,327
+us-id-census-acs5-b05003-race-2024,state,16,Idaho,B05003B,B05003B_011E,Estimate!!Total:!!Male:!!18 years and over:!!Foreign-born:!!Naturalized U.S. citizen,Black or African American alone,731,218
+us-id-census-acs5-b05003-race-2024,state,16,Idaho,B05003B,B05003B_012E,Estimate!!Total:!!Male:!!18 years and over:!!Foreign-born:!!Not a U.S. citizen,Black or African American alone,952,281
+us-id-census-acs5-b05003-race-2024,state,16,Idaho,B05003B,B05003B_013E,Estimate!!Total:!!Female:,Black or African American alone,6449,501
+us-id-census-acs5-b05003-race-2024,state,16,Idaho,B05003B,B05003B_014E,Estimate!!Total:!!Female:!!Under 18 years:,Black or African American alone,2152,296
+us-id-census-acs5-b05003-race-2024,state,16,Idaho,B05003B,B05003B_015E,Estimate!!Total:!!Female:!!Under 18 years:!!Native,Black or African American alone,1709,343
+us-id-census-acs5-b05003-race-2024,state,16,Idaho,B05003B,B05003B_016E,Estimate!!Total:!!Female:!!Under 18 years:!!Foreign-born:,Black or African American alone,443,220
+us-id-census-acs5-b05003-race-2024,state,16,Idaho,B05003B,B05003B_017E,Estimate!!Total:!!Female:!!Under 18 years:!!Foreign-born:!!Naturalized U.S. citizen,Black or African American alone,120,149
+us-id-census-acs5-b05003-race-2024,state,16,Idaho,B05003B,B05003B_018E,Estimate!!Total:!!Female:!!Under 18 years:!!Foreign-born:!!Not a U.S. citizen,Black or African American alone,323,213
+us-id-census-acs5-b05003-race-2024,state,16,Idaho,B05003B,B05003B_019E,Estimate!!Total:!!Female:!!18 years and over:,Black or African American alone,4297,395
+us-id-census-acs5-b05003-race-2024,state,16,Idaho,B05003B,B05003B_020E,Estimate!!Total:!!Female:!!18 years and over:!!Native,Black or African American alone,2831,441
+us-id-census-acs5-b05003-race-2024,state,16,Idaho,B05003B,B05003B_021E,Estimate!!Total:!!Female:!!18 years and over:!!Foreign-born:,Black or African American alone,1466,319
+us-id-census-acs5-b05003-race-2024,state,16,Idaho,B05003B,B05003B_022E,Estimate!!Total:!!Female:!!18 years and over:!!Foreign-born:!!Naturalized U.S. citizen,Black or African American alone,530,252
+us-id-census-acs5-b05003-race-2024,state,16,Idaho,B05003B,B05003B_023E,Estimate!!Total:!!Female:!!18 years and over:!!Foreign-born:!!Not a U.S. citizen,Black or African American alone,936,267
+us-id-census-acs5-b05003-race-2024,state,16,Idaho,B05003C,B05003C_001E,Estimate!!Total:,American Indian and Alaska Native alone,22338,1308
+us-id-census-acs5-b05003-race-2024,state,16,Idaho,B05003C,B05003C_002E,Estimate!!Total:!!Male:,American Indian and Alaska Native alone,11818,838
+us-id-census-acs5-b05003-race-2024,state,16,Idaho,B05003C,B05003C_003E,Estimate!!Total:!!Male:!!Under 18 years:,American Indian and Alaska Native alone,2761,350
+us-id-census-acs5-b05003-race-2024,state,16,Idaho,B05003C,B05003C_004E,Estimate!!Total:!!Male:!!Under 18 years:!!Native,American Indian and Alaska Native alone,2746,350
+us-id-census-acs5-b05003-race-2024,state,16,Idaho,B05003C,B05003C_005E,Estimate!!Total:!!Male:!!Under 18 years:!!Foreign-born:,American Indian and Alaska Native alone,15,141
+us-id-census-acs5-b05003-race-2024,state,16,Idaho,B05003C,B05003C_006E,Estimate!!Total:!!Male:!!Under 18 years:!!Foreign-born:!!Naturalized U.S. citizen,American Indian and Alaska Native alone,0,142
+us-id-census-acs5-b05003-race-2024,state,16,Idaho,B05003C,B05003C_007E,Estimate!!Total:!!Male:!!Under 18 years:!!Foreign-born:!!Not a U.S. citizen,American Indian and Alaska Native alone,15,141
+us-id-census-acs5-b05003-race-2024,state,16,Idaho,B05003C,B05003C_008E,Estimate!!Total:!!Male:!!18 years and over:,American Indian and Alaska Native alone,9057,701
+us-id-census-acs5-b05003-race-2024,state,16,Idaho,B05003C,B05003C_009E,Estimate!!Total:!!Male:!!18 years and over:!!Native,American Indian and Alaska Native alone,7207,529
+us-id-census-acs5-b05003-race-2024,state,16,Idaho,B05003C,B05003C_010E,Estimate!!Total:!!Male:!!18 years and over:!!Foreign-born:,American Indian and Alaska Native alone,1850,482
+us-id-census-acs5-b05003-race-2024,state,16,Idaho,B05003C,B05003C_011E,Estimate!!Total:!!Male:!!18 years and over:!!Foreign-born:!!Naturalized U.S. citizen,American Indian and Alaska Native alone,817,327
+us-id-census-acs5-b05003-race-2024,state,16,Idaho,B05003C,B05003C_012E,Estimate!!Total:!!Male:!!18 years and over:!!Foreign-born:!!Not a U.S. citizen,American Indian and Alaska Native alone,1033,354
+us-id-census-acs5-b05003-race-2024,state,16,Idaho,B05003C,B05003C_013E,Estimate!!Total:!!Female:,American Indian and Alaska Native alone,10520,773
+us-id-census-acs5-b05003-race-2024,state,16,Idaho,B05003C,B05003C_014E,Estimate!!Total:!!Female:!!Under 18 years:,American Indian and Alaska Native alone,2619,404
+us-id-census-acs5-b05003-race-2024,state,16,Idaho,B05003C,B05003C_015E,Estimate!!Total:!!Female:!!Under 18 years:!!Native,American Indian and Alaska Native alone,2599,404
+us-id-census-acs5-b05003-race-2024,state,16,Idaho,B05003C,B05003C_016E,Estimate!!Total:!!Female:!!Under 18 years:!!Foreign-born:,American Indian and Alaska Native alone,20,143
+us-id-census-acs5-b05003-race-2024,state,16,Idaho,B05003C,B05003C_017E,Estimate!!Total:!!Female:!!Under 18 years:!!Foreign-born:!!Naturalized U.S. citizen,American Indian and Alaska Native alone,0,142
+us-id-census-acs5-b05003-race-2024,state,16,Idaho,B05003C,B05003C_018E,Estimate!!Total:!!Female:!!Under 18 years:!!Foreign-born:!!Not a U.S. citizen,American Indian and Alaska Native alone,20,143
+us-id-census-acs5-b05003-race-2024,state,16,Idaho,B05003C,B05003C_019E,Estimate!!Total:!!Female:!!18 years and over:,American Indian and Alaska Native alone,7901,559
+us-id-census-acs5-b05003-race-2024,state,16,Idaho,B05003C,B05003C_020E,Estimate!!Total:!!Female:!!18 years and over:!!Native,American Indian and Alaska Native alone,6965,505
+us-id-census-acs5-b05003-race-2024,state,16,Idaho,B05003C,B05003C_021E,Estimate!!Total:!!Female:!!18 years and over:!!Foreign-born:,American Indian and Alaska Native alone,936,254
+us-id-census-acs5-b05003-race-2024,state,16,Idaho,B05003C,B05003C_022E,Estimate!!Total:!!Female:!!18 years and over:!!Foreign-born:!!Naturalized U.S. citizen,American Indian and Alaska Native alone,542,227
+us-id-census-acs5-b05003-race-2024,state,16,Idaho,B05003C,B05003C_023E,Estimate!!Total:!!Female:!!18 years and over:!!Foreign-born:!!Not a U.S. citizen,American Indian and Alaska Native alone,394,170
+us-id-census-acs5-b05003-race-2024,state,16,Idaho,B05003D,B05003D_001E,Estimate!!Total:,Asian alone,26432,1013
+us-id-census-acs5-b05003-race-2024,state,16,Idaho,B05003D,B05003D_002E,Estimate!!Total:!!Male:,Asian alone,11505,661
+us-id-census-acs5-b05003-race-2024,state,16,Idaho,B05003D,B05003D_003E,Estimate!!Total:!!Male:!!Under 18 years:,Asian alone,2239,292
+us-id-census-acs5-b05003-race-2024,state,16,Idaho,B05003D,B05003D_004E,Estimate!!Total:!!Male:!!Under 18 years:!!Native,Asian alone,1496,258
+us-id-census-acs5-b05003-race-2024,state,16,Idaho,B05003D,B05003D_005E,Estimate!!Total:!!Male:!!Under 18 years:!!Foreign-born:,Asian alone,743,197
+us-id-census-acs5-b05003-race-2024,state,16,Idaho,B05003D,B05003D_006E,Estimate!!Total:!!Male:!!Under 18 years:!!Foreign-born:!!Naturalized U.S. citizen,Asian alone,116,161
+us-id-census-acs5-b05003-race-2024,state,16,Idaho,B05003D,B05003D_007E,Estimate!!Total:!!Male:!!Under 18 years:!!Foreign-born:!!Not a U.S. citizen,Asian alone,627,184
+us-id-census-acs5-b05003-race-2024,state,16,Idaho,B05003D,B05003D_008E,Estimate!!Total:!!Male:!!18 years and over:,Asian alone,9266,580
+us-id-census-acs5-b05003-race-2024,state,16,Idaho,B05003D,B05003D_009E,Estimate!!Total:!!Male:!!18 years and over:!!Native,Asian alone,3306,429
+us-id-census-acs5-b05003-race-2024,state,16,Idaho,B05003D,B05003D_010E,Estimate!!Total:!!Male:!!18 years and over:!!Foreign-born:,Asian alone,5960,524
+us-id-census-acs5-b05003-race-2024,state,16,Idaho,B05003D,B05003D_011E,Estimate!!Total:!!Male:!!18 years and over:!!Foreign-born:!!Naturalized U.S. citizen,Asian alone,3011,388
+us-id-census-acs5-b05003-race-2024,state,16,Idaho,B05003D,B05003D_012E,Estimate!!Total:!!Male:!!18 years and over:!!Foreign-born:!!Not a U.S. citizen,Asian alone,2949,383
+us-id-census-acs5-b05003-race-2024,state,16,Idaho,B05003D,B05003D_013E,Estimate!!Total:!!Female:,Asian alone,14927,658
+us-id-census-acs5-b05003-race-2024,state,16,Idaho,B05003D,B05003D_014E,Estimate!!Total:!!Female:!!Under 18 years:,Asian alone,2309,327
+us-id-census-acs5-b05003-race-2024,state,16,Idaho,B05003D,B05003D_015E,Estimate!!Total:!!Female:!!Under 18 years:!!Native,Asian alone,1592,297
+us-id-census-acs5-b05003-race-2024,state,16,Idaho,B05003D,B05003D_016E,Estimate!!Total:!!Female:!!Under 18 years:!!Foreign-born:,Asian alone,717,230
+us-id-census-acs5-b05003-race-2024,state,16,Idaho,B05003D,B05003D_017E,Estimate!!Total:!!Female:!!Under 18 years:!!Foreign-born:!!Naturalized U.S. citizen,Asian alone,392,195
+us-id-census-acs5-b05003-race-2024,state,16,Idaho,B05003D,B05003D_018E,Estimate!!Total:!!Female:!!Under 18 years:!!Foreign-born:!!Not a U.S. citizen,Asian alone,325,184
+us-id-census-acs5-b05003-race-2024,state,16,Idaho,B05003D,B05003D_019E,Estimate!!Total:!!Female:!!18 years and over:,Asian alone,12618,536
+us-id-census-acs5-b05003-race-2024,state,16,Idaho,B05003D,B05003D_020E,Estimate!!Total:!!Female:!!18 years and over:!!Native,Asian alone,2963,380
+us-id-census-acs5-b05003-race-2024,state,16,Idaho,B05003D,B05003D_021E,Estimate!!Total:!!Female:!!18 years and over:!!Foreign-born:,Asian alone,9655,513
+us-id-census-acs5-b05003-race-2024,state,16,Idaho,B05003D,B05003D_022E,Estimate!!Total:!!Female:!!18 years and over:!!Foreign-born:!!Naturalized U.S. citizen,Asian alone,5787,436
+us-id-census-acs5-b05003-race-2024,state,16,Idaho,B05003D,B05003D_023E,Estimate!!Total:!!Female:!!18 years and over:!!Foreign-born:!!Not a U.S. citizen,Asian alone,3868,441
+us-id-census-acs5-b05003-race-2024,state,16,Idaho,B05003E,B05003E_001E,Estimate!!Total:,Native Hawaiian and Other Pacific Islander alone,3233,504
+us-id-census-acs5-b05003-race-2024,state,16,Idaho,B05003E,B05003E_002E,Estimate!!Total:!!Male:,Native Hawaiian and Other Pacific Islander alone,1629,283
+us-id-census-acs5-b05003-race-2024,state,16,Idaho,B05003E,B05003E_003E,Estimate!!Total:!!Male:!!Under 18 years:,Native Hawaiian and Other Pacific Islander alone,502,187
+us-id-census-acs5-b05003-race-2024,state,16,Idaho,B05003E,B05003E_004E,Estimate!!Total:!!Male:!!Under 18 years:!!Native,Native Hawaiian and Other Pacific Islander alone,490,188
+us-id-census-acs5-b05003-race-2024,state,16,Idaho,B05003E,B05003E_005E,Estimate!!Total:!!Male:!!Under 18 years:!!Foreign-born:,Native Hawaiian and Other Pacific Islander alone,12,137
+us-id-census-acs5-b05003-race-2024,state,16,Idaho,B05003E,B05003E_006E,Estimate!!Total:!!Male:!!Under 18 years:!!Foreign-born:!!Naturalized U.S. citizen,Native Hawaiian and Other Pacific Islander alone,5,140
+us-id-census-acs5-b05003-race-2024,state,16,Idaho,B05003E,B05003E_007E,Estimate!!Total:!!Male:!!Under 18 years:!!Foreign-born:!!Not a U.S. citizen,Native Hawaiian and Other Pacific Islander alone,7,140
+us-id-census-acs5-b05003-race-2024,state,16,Idaho,B05003E,B05003E_008E,Estimate!!Total:!!Male:!!18 years and over:,Native Hawaiian and Other Pacific Islander alone,1127,240
+us-id-census-acs5-b05003-race-2024,state,16,Idaho,B05003E,B05003E_009E,Estimate!!Total:!!Male:!!18 years and over:!!Native,Native Hawaiian and Other Pacific Islander alone,822,235
+us-id-census-acs5-b05003-race-2024,state,16,Idaho,B05003E,B05003E_010E,Estimate!!Total:!!Male:!!18 years and over:!!Foreign-born:,Native Hawaiian and Other Pacific Islander alone,305,164
+us-id-census-acs5-b05003-race-2024,state,16,Idaho,B05003E,B05003E_011E,Estimate!!Total:!!Male:!!18 years and over:!!Foreign-born:!!Naturalized U.S. citizen,Native Hawaiian and Other Pacific Islander alone,100,151
+us-id-census-acs5-b05003-race-2024,state,16,Idaho,B05003E,B05003E_012E,Estimate!!Total:!!Male:!!18 years and over:!!Foreign-born:!!Not a U.S. citizen,Native Hawaiian and Other Pacific Islander alone,205,153
+us-id-census-acs5-b05003-race-2024,state,16,Idaho,B05003E,B05003E_013E,Estimate!!Total:!!Female:,Native Hawaiian and Other Pacific Islander alone,1604,353
+us-id-census-acs5-b05003-race-2024,state,16,Idaho,B05003E,B05003E_014E,Estimate!!Total:!!Female:!!Under 18 years:,Native Hawaiian and Other Pacific Islander alone,433,183
+us-id-census-acs5-b05003-race-2024,state,16,Idaho,B05003E,B05003E_015E,Estimate!!Total:!!Female:!!Under 18 years:!!Native,Native Hawaiian and Other Pacific Islander alone,428,183
+us-id-census-acs5-b05003-race-2024,state,16,Idaho,B05003E,B05003E_016E,Estimate!!Total:!!Female:!!Under 18 years:!!Foreign-born:,Native Hawaiian and Other Pacific Islander alone,5,139
+us-id-census-acs5-b05003-race-2024,state,16,Idaho,B05003E,B05003E_017E,Estimate!!Total:!!Female:!!Under 18 years:!!Foreign-born:!!Naturalized U.S. citizen,Native Hawaiian and Other Pacific Islander alone,0,142
+us-id-census-acs5-b05003-race-2024,state,16,Idaho,B05003E,B05003E_018E,Estimate!!Total:!!Female:!!Under 18 years:!!Foreign-born:!!Not a U.S. citizen,Native Hawaiian and Other Pacific Islander alone,5,139
+us-id-census-acs5-b05003-race-2024,state,16,Idaho,B05003E,B05003E_019E,Estimate!!Total:!!Female:!!18 years and over:,Native Hawaiian and Other Pacific Islander alone,1171,286
+us-id-census-acs5-b05003-race-2024,state,16,Idaho,B05003E,B05003E_020E,Estimate!!Total:!!Female:!!18 years and over:!!Native,Native Hawaiian and Other Pacific Islander alone,1019,281
+us-id-census-acs5-b05003-race-2024,state,16,Idaho,B05003E,B05003E_021E,Estimate!!Total:!!Female:!!18 years and over:!!Foreign-born:,Native Hawaiian and Other Pacific Islander alone,152,149
+us-id-census-acs5-b05003-race-2024,state,16,Idaho,B05003E,B05003E_022E,Estimate!!Total:!!Female:!!18 years and over:!!Foreign-born:!!Naturalized U.S. citizen,Native Hawaiian and Other Pacific Islander alone,89,144
+us-id-census-acs5-b05003-race-2024,state,16,Idaho,B05003E,B05003E_023E,Estimate!!Total:!!Female:!!18 years and over:!!Foreign-born:!!Not a U.S. citizen,Native Hawaiian and Other Pacific Islander alone,63,135
+us-id-census-acs5-b05003-race-2024,state,16,Idaho,B05003F,B05003F_001E,Estimate!!Total:,Some other race alone,99211,3900
+us-id-census-acs5-b05003-race-2024,state,16,Idaho,B05003F,B05003F_002E,Estimate!!Total:!!Male:,Some other race alone,52892,2229
+us-id-census-acs5-b05003-race-2024,state,16,Idaho,B05003F,B05003F_003E,Estimate!!Total:!!Male:!!Under 18 years:,Some other race alone,13681,1151
+us-id-census-acs5-b05003-race-2024,state,16,Idaho,B05003F,B05003F_004E,Estimate!!Total:!!Male:!!Under 18 years:!!Native,Some other race alone,12886,1104
+us-id-census-acs5-b05003-race-2024,state,16,Idaho,B05003F,B05003F_005E,Estimate!!Total:!!Male:!!Under 18 years:!!Foreign-born:,Some other race alone,795,293
+us-id-census-acs5-b05003-race-2024,state,16,Idaho,B05003F,B05003F_006E,Estimate!!Total:!!Male:!!Under 18 years:!!Foreign-born:!!Naturalized U.S. citizen,Some other race alone,174,182
+us-id-census-acs5-b05003-race-2024,state,16,Idaho,B05003F,B05003F_007E,Estimate!!Total:!!Male:!!Under 18 years:!!Foreign-born:!!Not a U.S. citizen,Some other race alone,621,270
+us-id-census-acs5-b05003-race-2024,state,16,Idaho,B05003F,B05003F_008E,Estimate!!Total:!!Male:!!18 years and over:,Some other race alone,39211,1553
+us-id-census-acs5-b05003-race-2024,state,16,Idaho,B05003F,B05003F_009E,Estimate!!Total:!!Male:!!18 years and over:!!Native,Some other race alone,21254,1248
+us-id-census-acs5-b05003-race-2024,state,16,Idaho,B05003F,B05003F_010E,Estimate!!Total:!!Male:!!18 years and over:!!Foreign-born:,Some other race alone,17957,1127
+us-id-census-acs5-b05003-race-2024,state,16,Idaho,B05003F,B05003F_011E,Estimate!!Total:!!Male:!!18 years and over:!!Foreign-born:!!Naturalized U.S. citizen,Some other race alone,5523,611
+us-id-census-acs5-b05003-race-2024,state,16,Idaho,B05003F,B05003F_012E,Estimate!!Total:!!Male:!!18 years and over:!!Foreign-born:!!Not a U.S. citizen,Some other race alone,12434,1016
+us-id-census-acs5-b05003-race-2024,state,16,Idaho,B05003F,B05003F_013E,Estimate!!Total:!!Female:,Some other race alone,46319,2155
+us-id-census-acs5-b05003-race-2024,state,16,Idaho,B05003F,B05003F_014E,Estimate!!Total:!!Female:!!Under 18 years:,Some other race alone,12782,1043
+us-id-census-acs5-b05003-race-2024,state,16,Idaho,B05003F,B05003F_015E,Estimate!!Total:!!Female:!!Under 18 years:!!Native,Some other race alone,12144,1012
+us-id-census-acs5-b05003-race-2024,state,16,Idaho,B05003F,B05003F_016E,Estimate!!Total:!!Female:!!Under 18 years:!!Foreign-born:,Some other race alone,638,248
+us-id-census-acs5-b05003-race-2024,state,16,Idaho,B05003F,B05003F_017E,Estimate!!Total:!!Female:!!Under 18 years:!!Foreign-born:!!Naturalized U.S. citizen,Some other race alone,205,169
+us-id-census-acs5-b05003-race-2024,state,16,Idaho,B05003F,B05003F_018E,Estimate!!Total:!!Female:!!Under 18 years:!!Foreign-born:!!Not a U.S. citizen,Some other race alone,433,223
+us-id-census-acs5-b05003-race-2024,state,16,Idaho,B05003F,B05003F_019E,Estimate!!Total:!!Female:!!18 years and over:,Some other race alone,33537,1517
+us-id-census-acs5-b05003-race-2024,state,16,Idaho,B05003F,B05003F_020E,Estimate!!Total:!!Female:!!18 years and over:!!Native,Some other race alone,20527,1334
+us-id-census-acs5-b05003-race-2024,state,16,Idaho,B05003F,B05003F_021E,Estimate!!Total:!!Female:!!18 years and over:!!Foreign-born:,Some other race alone,13010,912
+us-id-census-acs5-b05003-race-2024,state,16,Idaho,B05003F,B05003F_022E,Estimate!!Total:!!Female:!!18 years and over:!!Foreign-born:!!Naturalized U.S. citizen,Some other race alone,4669,591
+us-id-census-acs5-b05003-race-2024,state,16,Idaho,B05003F,B05003F_023E,Estimate!!Total:!!Female:!!18 years and over:!!Foreign-born:!!Not a U.S. citizen,Some other race alone,8341,805
+us-id-census-acs5-b05003-race-2024,state,16,Idaho,B05003G,B05003G_001E,Estimate!!Total:,Two or more races,188204,4590
+us-id-census-acs5-b05003-race-2024,state,16,Idaho,B05003G,B05003G_002E,Estimate!!Total:!!Male:,Two or more races,95533,2738
+us-id-census-acs5-b05003-race-2024,state,16,Idaho,B05003G,B05003G_003E,Estimate!!Total:!!Male:!!Under 18 years:,Two or more races,35198,1539
+us-id-census-acs5-b05003-race-2024,state,16,Idaho,B05003G,B05003G_004E,Estimate!!Total:!!Male:!!Under 18 years:!!Native,Two or more races,34202,1515
+us-id-census-acs5-b05003-race-2024,state,16,Idaho,B05003G,B05003G_005E,Estimate!!Total:!!Male:!!Under 18 years:!!Foreign-born:,Two or more races,996,337
+us-id-census-acs5-b05003-race-2024,state,16,Idaho,B05003G,B05003G_006E,Estimate!!Total:!!Male:!!Under 18 years:!!Foreign-born:!!Naturalized U.S. citizen,Two or more races,174,174
+us-id-census-acs5-b05003-race-2024,state,16,Idaho,B05003G,B05003G_007E,Estimate!!Total:!!Male:!!Under 18 years:!!Foreign-born:!!Not a U.S. citizen,Two or more races,822,318
+us-id-census-acs5-b05003-race-2024,state,16,Idaho,B05003G,B05003G_008E,Estimate!!Total:!!Male:!!18 years and over:,Two or more races,60335,1856
+us-id-census-acs5-b05003-race-2024,state,16,Idaho,B05003G,B05003G_009E,Estimate!!Total:!!Male:!!18 years and over:!!Native,Two or more races,47481,1639
+us-id-census-acs5-b05003-race-2024,state,16,Idaho,B05003G,B05003G_010E,Estimate!!Total:!!Male:!!18 years and over:!!Foreign-born:,Two or more races,12854,1055
+us-id-census-acs5-b05003-race-2024,state,16,Idaho,B05003G,B05003G_011E,Estimate!!Total:!!Male:!!18 years and over:!!Foreign-born:!!Naturalized U.S. citizen,Two or more races,5170,631
+us-id-census-acs5-b05003-race-2024,state,16,Idaho,B05003G,B05003G_012E,Estimate!!Total:!!Male:!!18 years and over:!!Foreign-born:!!Not a U.S. citizen,Two or more races,7684,834
+us-id-census-acs5-b05003-race-2024,state,16,Idaho,B05003G,B05003G_013E,Estimate!!Total:!!Female:,Two or more races,92671,2614
+us-id-census-acs5-b05003-race-2024,state,16,Idaho,B05003G,B05003G_014E,Estimate!!Total:!!Female:!!Under 18 years:,Two or more races,33047,1436
+us-id-census-acs5-b05003-race-2024,state,16,Idaho,B05003G,B05003G_015E,Estimate!!Total:!!Female:!!Under 18 years:!!Native,Two or more races,32140,1395
+us-id-census-acs5-b05003-race-2024,state,16,Idaho,B05003G,B05003G_016E,Estimate!!Total:!!Female:!!Under 18 years:!!Foreign-born:,Two or more races,907,343
+us-id-census-acs5-b05003-race-2024,state,16,Idaho,B05003G,B05003G_017E,Estimate!!Total:!!Female:!!Under 18 years:!!Foreign-born:!!Naturalized U.S. citizen,Two or more races,174,208
+us-id-census-acs5-b05003-race-2024,state,16,Idaho,B05003G,B05003G_018E,Estimate!!Total:!!Female:!!Under 18 years:!!Foreign-born:!!Not a U.S. citizen,Two or more races,733,305
+us-id-census-acs5-b05003-race-2024,state,16,Idaho,B05003G,B05003G_019E,Estimate!!Total:!!Female:!!18 years and over:,Two or more races,59624,1783
+us-id-census-acs5-b05003-race-2024,state,16,Idaho,B05003G,B05003G_020E,Estimate!!Total:!!Female:!!18 years and over:!!Native,Two or more races,48521,1600
+us-id-census-acs5-b05003-race-2024,state,16,Idaho,B05003G,B05003G_021E,Estimate!!Total:!!Female:!!18 years and over:!!Foreign-born:,Two or more races,11103,891
+us-id-census-acs5-b05003-race-2024,state,16,Idaho,B05003G,B05003G_022E,Estimate!!Total:!!Female:!!18 years and over:!!Foreign-born:!!Naturalized U.S. citizen,Two or more races,4997,565
+us-id-census-acs5-b05003-race-2024,state,16,Idaho,B05003G,B05003G_023E,Estimate!!Total:!!Female:!!18 years and over:!!Foreign-born:!!Not a U.S. citizen,Two or more races,6106,702
+us-id-census-acs5-b05003-race-2024,state,16,Idaho,B05003H,B05003H_001E,Estimate!!Total:,"White alone, not Hispanic or Latino",1519424,2849
+us-id-census-acs5-b05003-race-2024,state,16,Idaho,B05003H,B05003H_002E,Estimate!!Total:!!Male:,"White alone, not Hispanic or Latino",762091,1579
+us-id-census-acs5-b05003-race-2024,state,16,Idaho,B05003H,B05003H_003E,Estimate!!Total:!!Male:!!Under 18 years:,"White alone, not Hispanic or Latino",170504,762
+us-id-census-acs5-b05003-race-2024,state,16,Idaho,B05003H,B05003H_004E,Estimate!!Total:!!Male:!!Under 18 years:!!Native,"White alone, not Hispanic or Latino",169896,792
+us-id-census-acs5-b05003-race-2024,state,16,Idaho,B05003H,B05003H_005E,Estimate!!Total:!!Male:!!Under 18 years:!!Foreign-born:,"White alone, not Hispanic or Latino",608,235
+us-id-census-acs5-b05003-race-2024,state,16,Idaho,B05003H,B05003H_006E,Estimate!!Total:!!Male:!!Under 18 years:!!Foreign-born:!!Naturalized U.S. citizen,"White alone, not Hispanic or Latino",177,159
+us-id-census-acs5-b05003-race-2024,state,16,Idaho,B05003H,B05003H_007E,Estimate!!Total:!!Male:!!Under 18 years:!!Foreign-born:!!Not a U.S. citizen,"White alone, not Hispanic or Latino",431,215
+us-id-census-acs5-b05003-race-2024,state,16,Idaho,B05003H,B05003H_008E,Estimate!!Total:!!Male:!!18 years and over:,"White alone, not Hispanic or Latino",591587,1153
+us-id-census-acs5-b05003-race-2024,state,16,Idaho,B05003H,B05003H_009E,Estimate!!Total:!!Male:!!18 years and over:!!Native,"White alone, not Hispanic or Latino",580776,1462
+us-id-census-acs5-b05003-race-2024,state,16,Idaho,B05003H,B05003H_010E,Estimate!!Total:!!Male:!!18 years and over:!!Foreign-born:,"White alone, not Hispanic or Latino",10811,939
+us-id-census-acs5-b05003-race-2024,state,16,Idaho,B05003H,B05003H_011E,Estimate!!Total:!!Male:!!18 years and over:!!Foreign-born:!!Naturalized U.S. citizen,"White alone, not Hispanic or Latino",7319,743
+us-id-census-acs5-b05003-race-2024,state,16,Idaho,B05003H,B05003H_012E,Estimate!!Total:!!Male:!!18 years and over:!!Foreign-born:!!Not a U.S. citizen,"White alone, not Hispanic or Latino",3492,503
+us-id-census-acs5-b05003-race-2024,state,16,Idaho,B05003H,B05003H_013E,Estimate!!Total:!!Female:,"White alone, not Hispanic or Latino",757333,1728
+us-id-census-acs5-b05003-race-2024,state,16,Idaho,B05003H,B05003H_014E,Estimate!!Total:!!Female:!!Under 18 years:,"White alone, not Hispanic or Latino",160931,734
+us-id-census-acs5-b05003-race-2024,state,16,Idaho,B05003H,B05003H_015E,Estimate!!Total:!!Female:!!Under 18 years:!!Native,"White alone, not Hispanic or Latino",160263,762
+us-id-census-acs5-b05003-race-2024,state,16,Idaho,B05003H,B05003H_016E,Estimate!!Total:!!Female:!!Under 18 years:!!Foreign-born:,"White alone, not Hispanic or Latino",668,246
+us-id-census-acs5-b05003-race-2024,state,16,Idaho,B05003H,B05003H_017E,Estimate!!Total:!!Female:!!Under 18 years:!!Foreign-born:!!Naturalized U.S. citizen,"White alone, not Hispanic or Latino",99,147
+us-id-census-acs5-b05003-race-2024,state,16,Idaho,B05003H,B05003H_018E,Estimate!!Total:!!Female:!!Under 18 years:!!Foreign-born:!!Not a U.S. citizen,"White alone, not Hispanic or Latino",569,237
+us-id-census-acs5-b05003-race-2024,state,16,Idaho,B05003H,B05003H_019E,Estimate!!Total:!!Female:!!18 years and over:,"White alone, not Hispanic or Latino",596402,1332
+us-id-census-acs5-b05003-race-2024,state,16,Idaho,B05003H,B05003H_020E,Estimate!!Total:!!Female:!!18 years and over:!!Native,"White alone, not Hispanic or Latino",582643,1691
+us-id-census-acs5-b05003-race-2024,state,16,Idaho,B05003H,B05003H_021E,Estimate!!Total:!!Female:!!18 years and over:!!Foreign-born:,"White alone, not Hispanic or Latino",13759,1174
+us-id-census-acs5-b05003-race-2024,state,16,Idaho,B05003H,B05003H_022E,Estimate!!Total:!!Female:!!18 years and over:!!Foreign-born:!!Naturalized U.S. citizen,"White alone, not Hispanic or Latino",9090,797
+us-id-census-acs5-b05003-race-2024,state,16,Idaho,B05003H,B05003H_023E,Estimate!!Total:!!Female:!!18 years and over:!!Foreign-born:!!Not a U.S. citizen,"White alone, not Hispanic or Latino",4669,865
+us-id-census-acs5-b05003-race-2024,state,16,Idaho,B05003I,B05003I_001E,Estimate!!Total:,Hispanic or Latino,263935,170
+us-id-census-acs5-b05003-race-2024,state,16,Idaho,B05003I,B05003I_002E,Estimate!!Total:!!Male:,Hispanic or Latino,136050,486
+us-id-census-acs5-b05003-race-2024,state,16,Idaho,B05003I,B05003I_003E,Estimate!!Total:!!Male:!!Under 18 years:,Hispanic or Latino,46683,364
+us-id-census-acs5-b05003-race-2024,state,16,Idaho,B05003I,B05003I_004E,Estimate!!Total:!!Male:!!Under 18 years:!!Native,Hispanic or Latino,44943,533
+us-id-census-acs5-b05003-race-2024,state,16,Idaho,B05003I,B05003I_005E,Estimate!!Total:!!Male:!!Under 18 years:!!Foreign-born:,Hispanic or Latino,1740,416
+us-id-census-acs5-b05003-race-2024,state,16,Idaho,B05003I,B05003I_006E,Estimate!!Total:!!Male:!!Under 18 years:!!Foreign-born:!!Naturalized U.S. citizen,Hispanic or Latino,337,209
+us-id-census-acs5-b05003-race-2024,state,16,Idaho,B05003I,B05003I_007E,Estimate!!Total:!!Male:!!Under 18 years:!!Foreign-born:!!Not a U.S. citizen,Hispanic or Latino,1403,385
+us-id-census-acs5-b05003-race-2024,state,16,Idaho,B05003I,B05003I_008E,Estimate!!Total:!!Male:!!18 years and over:,Hispanic or Latino,89367,324
+us-id-census-acs5-b05003-race-2024,state,16,Idaho,B05003I,B05003I_009E,Estimate!!Total:!!Male:!!18 years and over:!!Native,Hispanic or Latino,54680,1229
+us-id-census-acs5-b05003-race-2024,state,16,Idaho,B05003I,B05003I_010E,Estimate!!Total:!!Male:!!18 years and over:!!Foreign-born:,Hispanic or Latino,34687,1243
+us-id-census-acs5-b05003-race-2024,state,16,Idaho,B05003I,B05003I_011E,Estimate!!Total:!!Male:!!18 years and over:!!Foreign-born:!!Naturalized U.S. citizen,Hispanic or Latino,11953,861
+us-id-census-acs5-b05003-race-2024,state,16,Idaho,B05003I,B05003I_012E,Estimate!!Total:!!Male:!!18 years and over:!!Foreign-born:!!Not a U.S. citizen,Hispanic or Latino,22734,1172
+us-id-census-acs5-b05003-race-2024,state,16,Idaho,B05003I,B05003I_013E,Estimate!!Total:!!Female:,Hispanic or Latino,127885,482
+us-id-census-acs5-b05003-race-2024,state,16,Idaho,B05003I,B05003I_014E,Estimate!!Total:!!Female:!!Under 18 years:,Hispanic or Latino,45364,365
+us-id-census-acs5-b05003-race-2024,state,16,Idaho,B05003I,B05003I_015E,Estimate!!Total:!!Female:!!Under 18 years:!!Native,Hispanic or Latino,43838,524
+us-id-census-acs5-b05003-race-2024,state,16,Idaho,B05003I,B05003I_016E,Estimate!!Total:!!Female:!!Under 18 years:!!Foreign-born:,Hispanic or Latino,1526,404
+us-id-census-acs5-b05003-race-2024,state,16,Idaho,B05003I,B05003I_017E,Estimate!!Total:!!Female:!!Under 18 years:!!Foreign-born:!!Naturalized U.S. citizen,Hispanic or Latino,327,221
+us-id-census-acs5-b05003-race-2024,state,16,Idaho,B05003I,B05003I_018E,Estimate!!Total:!!Female:!!Under 18 years:!!Foreign-born:!!Not a U.S. citizen,Hispanic or Latino,1199,362
+us-id-census-acs5-b05003-race-2024,state,16,Idaho,B05003I,B05003I_019E,Estimate!!Total:!!Female:!!18 years and over:,Hispanic or Latino,82521,308
+us-id-census-acs5-b05003-race-2024,state,16,Idaho,B05003I,B05003I_020E,Estimate!!Total:!!Female:!!18 years and over:!!Native,Hispanic or Latino,55799,1111
+us-id-census-acs5-b05003-race-2024,state,16,Idaho,B05003I,B05003I_021E,Estimate!!Total:!!Female:!!18 years and over:!!Foreign-born:,Hispanic or Latino,26722,1091
+us-id-census-acs5-b05003-race-2024,state,16,Idaho,B05003I,B05003I_022E,Estimate!!Total:!!Female:!!18 years and over:!!Foreign-born:!!Naturalized U.S. citizen,Hispanic or Latino,10639,803
+us-id-census-acs5-b05003-race-2024,state,16,Idaho,B05003I,B05003I_023E,Estimate!!Total:!!Female:!!18 years and over:!!Foreign-born:!!Not a U.S. citizen,Hispanic or Latino,16083,1017

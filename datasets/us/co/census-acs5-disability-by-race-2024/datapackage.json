@@ -1,0 +1,42 @@
+{
+  "name": "us-co-census-acs5-b18101-race-2024",
+  "title": "Colorado counties: disability status by race and Hispanic origin (ACS 5-year, 2020-2024)",
+  "description": "People with and without a disability in each Colorado county, by age band, for each race and for Hispanic or Latino. Each table is repeated for 8 groups: B Black, C American Indian/Alaska Native, D Asian, E Native Hawaiian/Pacific Islander, F Some other race, G Two or more races, H White not Hispanic, I Hispanic or Latino.",
+  "homepage": "https://corpusinitiative.com/datasets/us/co/census-acs5-disability-by-race-2024/",
+  "licenses": [
+    {
+      "name": "LicenseRef-US-Government-Public-Domain",
+      "path": "https://census.gov/data/developers/terms-of-service.html",
+      "title": "U.S. federal government work, public domain (17 U.S.C. 105)"
+    }
+  ],
+  "sources": [
+    {
+      "title": "U.S. Census Bureau",
+      "path": "https://www.census.gov/programs-surveys/acs"
+    }
+  ],
+  "citation": "U.S. Census Bureau. (2026). Age by Disability Status, by Race (Tables B18101B-I), American Community Survey 5-Year Estimates 2020-2024, Colorado counties. Retrieved 2026-12-19 via the Census Bureau Data API. Accessed via the Corpus Initiative, ID us-co-census-acs5-b18101-race-2024.",
+  "keywords": [
+    "Colorado",
+    "ACS",
+    "county",
+    "disability",
+    "race",
+    "ethnicity"
+  ],
+  "resources": [
+    {
+      "name": "census",
+      "path": "data/census.csv",
+      "mediatype": "text/csv",
+      "description": "One row per county and variable, with label, estimate, margin of error and corpus_source_id."
+    },
+    {
+      "name": "totals",
+      "path": "data/totals.csv",
+      "mediatype": "text/csv",
+      "description": "State totals (and county totals for tract files), added up by the Corpus Initiative from census.csv. Margins of error for sums are approximate."
+    }
+  ]
+}

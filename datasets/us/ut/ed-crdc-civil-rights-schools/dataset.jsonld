@@ -1,0 +1,69 @@
+{
+  "@context": {
+    "@vocab": "https://schema.org/",
+    "cr": "http://mlcommons.org/croissant/",
+    "dct": "http://purl.org/dc/terms/"
+  },
+  "@type": "Dataset",
+  "@id": "https://corpusinitiative.com/datasets/us/ut/ed-crdc-civil-rights-schools/",
+  "identifier": "us-ut-ed-crdc",
+  "name": "Utah schools: discipline, advanced courses and staffing by race and ethnicity (Civil Rights Data Collection, 2023-24)",
+  "description": "For every Utah public school: suspensions, expulsions, arrests, chronic absence, advanced courses, gifted programs and English learner services, each broken down by race, ethnicity, sex, disability and English learner status. Collected by the U.S. Department of Education's Office for Civil Rights.",
+  "url": "https://corpusinitiative.com/datasets/us/ut/ed-crdc-civil-rights-schools/",
+  "sameAs": "https://civilrightsdata.ed.gov/",
+  "isBasedOn": "https://civilrightsdata.ed.gov/",
+  "creator": {
+    "@type": "Organization",
+    "name": "U.S. Department of Education, Office for Civil Rights",
+    "url": "https://civilrightsdata.ed.gov/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "U.S. Department of Education, Office for Civil Rights"
+  },
+  "provider": {
+    "@type": "Organization",
+    "name": "Corpus Initiative",
+    "url": "https://corpusinitiative.com"
+  },
+  "license": "https://www.ed.gov/laws-and-policy/civil-rights-laws/civil-rights-data-collection-crdc/civil-rights-data/civil-rights-data-collection-crdc-2021-22-school-year",
+  "citation": "U.S. Department of Education, Office for Civil Rights. Civil Rights Data Collection, 2023-24, Utah. Retrieved [date of retrieval] from https://civilrightsdata.ed.gov/data. Accessed via the Corpus Initiative, ID us-ut-ed-crdc.",
+  "creditText": "U.S. Department of Education, Office for Civil Rights. Civil Rights Data Collection, 2023-24, Utah. Retrieved [date of retrieval] from https://civilrightsdata.ed.gov/data. Accessed via the Corpus Initiative, ID us-ut-ed-crdc.",
+  "keywords": [
+    "Utah",
+    "schools",
+    "discipline",
+    "civil rights",
+    "advanced placement",
+    "race",
+    "ethnicity",
+    "education",
+    "civic",
+    "hispanic-latino",
+    "american-indian-alaska-native",
+    "native-hawaiian-pacific-islander",
+    "black-african-american",
+    "asian",
+    "multiracial",
+    "white-non-hispanic",
+    "english-learners"
+  ],
+  "spatialCoverage": {
+    "@type": "Place",
+    "name": "Utah",
+    "identifier": "US-UT"
+  },
+  "temporalCoverage": "2023/2024",
+  "datePublished": "2026-08",
+  "isAccessibleForFree": true,
+  "dct:conformsTo": "http://mlcommons.org/croissant/1.0",
+  "cr:citeAs": "U.S. Department of Education, Office for Civil Rights. Civil Rights Data Collection, 2023-24, Utah. Retrieved [date of retrieval] from https://civilrightsdata.ed.gov/data. Accessed via the Corpus Initiative, ID us-ut-ed-crdc.",
+  "distribution": [
+    {
+      "@type": "DataDownload",
+      "contentUrl": "https://civilrightsdata.ed.gov/data",
+      "encodingFormat": "text/html",
+      "description": "Hosted by the owner (link-only)"
+    }
+  ]
+}

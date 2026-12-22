@@ -1,0 +1,39 @@
+corpus_source_id,level,geoid,place,table,variable,label,group,estimate,margin_of_error
+us-az-census-acs5-c16001-2024,state,04,Arizona,C16001,C16001_001E,Estimate!!Total:,,6981320,302
+us-az-census-acs5-c16001-2024,state,04,Arizona,C16001,C16001_002E,Estimate!!Total:!!Speak only English,,5184054,11469
+us-az-census-acs5-c16001-2024,state,04,Arizona,C16001,C16001_003E,Estimate!!Total:!!Spanish:,,1344168,9851
+us-az-census-acs5-c16001-2024,state,04,Arizona,C16001,C16001_004E,"Estimate!!Total:!!Spanish:!!Speak English ""very well""",,907585,8901
+us-az-census-acs5-c16001-2024,state,04,Arizona,C16001,C16001_005E,"Estimate!!Total:!!Spanish:!!Speak English less than ""very well""",,436583,6573
+us-az-census-acs5-c16001-2024,state,04,Arizona,C16001,C16001_006E,"Estimate!!Total:!!French, Haitian, or Cajun:",,20312,1707
+us-az-census-acs5-c16001-2024,state,04,Arizona,C16001,C16001_007E,"Estimate!!Total:!!French, Haitian, or Cajun:!!Speak English ""very well""",,17010,1577
+us-az-census-acs5-c16001-2024,state,04,Arizona,C16001,C16001_008E,"Estimate!!Total:!!French, Haitian, or Cajun:!!Speak English less than ""very well""",,3302,567
+us-az-census-acs5-c16001-2024,state,04,Arizona,C16001,C16001_009E,Estimate!!Total:!!German or other West Germanic languages:,,20831,1504
+us-az-census-acs5-c16001-2024,state,04,Arizona,C16001,C16001_010E,"Estimate!!Total:!!German or other West Germanic languages:!!Speak English ""very well""",,18510,1382
+us-az-census-acs5-c16001-2024,state,04,Arizona,C16001,C16001_011E,"Estimate!!Total:!!German or other West Germanic languages:!!Speak English less than ""very well""",,2321,390
+us-az-census-acs5-c16001-2024,state,04,Arizona,C16001,C16001_012E,"Estimate!!Total:!!Russian, Polish, or other Slavic languages:",,26437,2020
+us-az-census-acs5-c16001-2024,state,04,Arizona,C16001,C16001_013E,"Estimate!!Total:!!Russian, Polish, or other Slavic languages:!!Speak English ""very well""",,19770,1715
+us-az-census-acs5-c16001-2024,state,04,Arizona,C16001,C16001_014E,"Estimate!!Total:!!Russian, Polish, or other Slavic languages:!!Speak English less than ""very well""",,6667,795
+us-az-census-acs5-c16001-2024,state,04,Arizona,C16001,C16001_015E,Estimate!!Total:!!Other Indo-European languages:,,74063,3448
+us-az-census-acs5-c16001-2024,state,04,Arizona,C16001,C16001_016E,"Estimate!!Total:!!Other Indo-European languages:!!Speak English ""very well""",,56456,2785
+us-az-census-acs5-c16001-2024,state,04,Arizona,C16001,C16001_017E,"Estimate!!Total:!!Other Indo-European languages:!!Speak English less than ""very well""",,17607,1730
+us-az-census-acs5-c16001-2024,state,04,Arizona,C16001,C16001_018E,Estimate!!Total:!!Korean:,,12752,1413
+us-az-census-acs5-c16001-2024,state,04,Arizona,C16001,C16001_019E,"Estimate!!Total:!!Korean:!!Speak English ""very well""",,7370,1116
+us-az-census-acs5-c16001-2024,state,04,Arizona,C16001,C16001_020E,"Estimate!!Total:!!Korean:!!Speak English less than ""very well""",,5382,765
+us-az-census-acs5-c16001-2024,state,04,Arizona,C16001,C16001_021E,"Estimate!!Total:!!Chinese (incl. Mandarin, Cantonese):",,35131,2291
+us-az-census-acs5-c16001-2024,state,04,Arizona,C16001,C16001_022E,"Estimate!!Total:!!Chinese (incl. Mandarin, Cantonese):!!Speak English ""very well""",,18547,1457
+us-az-census-acs5-c16001-2024,state,04,Arizona,C16001,C16001_023E,"Estimate!!Total:!!Chinese (incl. Mandarin, Cantonese):!!Speak English less than ""very well""",,16584,1492
+us-az-census-acs5-c16001-2024,state,04,Arizona,C16001,C16001_024E,Estimate!!Total:!!Vietnamese:,,24178,1737
+us-az-census-acs5-c16001-2024,state,04,Arizona,C16001,C16001_025E,"Estimate!!Total:!!Vietnamese:!!Speak English ""very well""",,11558,1107
+us-az-census-acs5-c16001-2024,state,04,Arizona,C16001,C16001_026E,"Estimate!!Total:!!Vietnamese:!!Speak English less than ""very well""",,12620,1069
+us-az-census-acs5-c16001-2024,state,04,Arizona,C16001,C16001_027E,Estimate!!Total:!!Tagalog (incl. Filipino):,,28866,1966
+us-az-census-acs5-c16001-2024,state,04,Arizona,C16001,C16001_028E,"Estimate!!Total:!!Tagalog (incl. Filipino):!!Speak English ""very well""",,21831,1618
+us-az-census-acs5-c16001-2024,state,04,Arizona,C16001,C16001_029E,"Estimate!!Total:!!Tagalog (incl. Filipino):!!Speak English less than ""very well""",,7035,765
+us-az-census-acs5-c16001-2024,state,04,Arizona,C16001,C16001_030E,Estimate!!Total:!!Other Asian and Pacific Island languages:,,49984,2958
+us-az-census-acs5-c16001-2024,state,04,Arizona,C16001,C16001_031E,"Estimate!!Total:!!Other Asian and Pacific Island languages:!!Speak English ""very well""",,36274,2313
+us-az-census-acs5-c16001-2024,state,04,Arizona,C16001,C16001_032E,"Estimate!!Total:!!Other Asian and Pacific Island languages:!!Speak English less than ""very well""",,13710,1267
+us-az-census-acs5-c16001-2024,state,04,Arizona,C16001,C16001_033E,Estimate!!Total:!!Arabic:,,25085,2300
+us-az-census-acs5-c16001-2024,state,04,Arizona,C16001,C16001_034E,"Estimate!!Total:!!Arabic:!!Speak English ""very well""",,17050,1705
+us-az-census-acs5-c16001-2024,state,04,Arizona,C16001,C16001_035E,"Estimate!!Total:!!Arabic:!!Speak English less than ""very well""",,8035,1045
+us-az-census-acs5-c16001-2024,state,04,Arizona,C16001,C16001_036E,Estimate!!Total:!!Other and unspecified languages:,,135459,3411
+us-az-census-acs5-c16001-2024,state,04,Arizona,C16001,C16001_037E,"Estimate!!Total:!!Other and unspecified languages:!!Speak English ""very well""",,103685,2911
+us-az-census-acs5-c16001-2024,state,04,Arizona,C16001,C16001_038E,"Estimate!!Total:!!Other and unspecified languages:!!Speak English less than ""very well""",,31774,1798

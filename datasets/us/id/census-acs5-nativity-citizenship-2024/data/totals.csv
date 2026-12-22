@@ -1,0 +1,7 @@
+corpus_source_id,level,geoid,place,table,variable,label,group,estimate,margin_of_error
+us-id-census-acs5-b05001-2024,state,16,Idaho,B05001,B05001_001E,Estimate!!Total:,,1934262,209
+us-id-census-acs5-b05001-2024,state,16,Idaho,B05001,B05001_002E,"Estimate!!Total:!!U.S. citizen, born in the United States",,1799473,3235
+us-id-census-acs5-b05001-2024,state,16,Idaho,B05001,B05001_003E,"Estimate!!Total:!!U.S. citizen, born in Puerto Rico or U.S. Island Areas",,2425,494
+us-id-census-acs5-b05001-2024,state,16,Idaho,B05001,B05001_004E,"Estimate!!Total:!!U.S. citizen, born abroad of American parent(s)",,17515,1260
+us-id-census-acs5-b05001-2024,state,16,Idaho,B05001,B05001_005E,Estimate!!Total:!!U.S. citizen by naturalization,,52548,2131
+us-id-census-acs5-b05001-2024,state,16,Idaho,B05001,B05001_006E,Estimate!!Total:!!Not a U.S. citizen,,62301,2531

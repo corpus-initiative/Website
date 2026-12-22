@@ -1,0 +1,67 @@
+id: us-ut-ibisph-race-ethnicity-population
+title: Racial and ethnic composition of Utah's population (IBIS-PH indicator)
+description: Utah DHHS indicator on the number and share of each racial and ethnic group, statewide, by local health
+  district and by Utah small area, built from Census population estimates, the 2000-2020 Censuses and the ACS.
+layers:
+- social
+- health
+groups:
+- hispanic-latino
+- american-indian-alaska-native
+- native-hawaiian-pacific-islander
+- black-african-american
+- asian
+- multiracial
+- white-non-hispanic
+geography:
+  country: US
+  region: US-UT
+  region_name: Utah
+  levels:
+  - state
+  - local-health-district
+  - utah-small-area
+time:
+  start: '2000'
+  end: '2022'
+  published: '2025-02-06'
+  vintage: Page content updated 6 Feb 2025
+  update_frequency: irregular
+owner:
+  name: Utah Department of Health and Human Services, IBIS-PH
+  group: "Utah Department of Health and Human Services"
+  parent: State of Utah
+  url: https://ibis.utah.gov/ibisph-view/
+  contact_url: https://ibis.utah.gov/ibisph-view/about/ContactInformation.html
+license:
+  spdx: LicenseRef-Utah-IBISPH-Reproduce-With-Citation
+  name: 'IBIS-PH content usage: may be reproduced without permission, with citation'
+  url: https://ibis.utah.gov/ibisph-view/about/ContentUsage.html
+  redistribution: allowed
+  required_notice: 'Retrieved {retrieved} from the Utah Department of Health and Human Services, Indicator-Based
+    Information System for Public Health website: https://ibis.utah.gov/ibisph-view/'
+  terms_quote: The information published on this website may be reproduced without permission.
+distribution:
+  mode: link-only
+  access_url: https://ibis.utah.gov/ibisph-view/indicator/complete_profile/RacEthPop.html
+source_url: https://ibis.utah.gov/ibisph-view/indicator/complete_profile/RacEthPop.html
+citation:
+  text: 'Utah Department of Health and Human Services. Utah Population Characteristics: Racial and Ethnic Composition
+    of the Population, Complete Indicator Report. Retrieved {retrieved} from the Utah Department of Health and Human
+    Services, Indicator-Based Information System for Public Health website: https://ibis.utah.gov/ibisph-view/'
+  retrieved: null
+caveats:
+- Reuse is allowed, so this can become a mirror once we export the tables from the IBIS query module.
+- Small-area detail by race comes from ACS 2018-2022 and carries survey error.
+keywords:
+- Utah
+- race
+- ethnicity
+- population
+- small area
+- health district
+status: seeded
+checked:
+  date: '2026-12-17'
+  by: Claude (agent)
+  what: Read the RacEthPop complete profile (sources, years, geographies) and the IBIS-PH content usage terms.

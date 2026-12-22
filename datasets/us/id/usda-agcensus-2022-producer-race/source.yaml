@@ -1,0 +1,68 @@
+id: us-id-usda-agcensus-2022-race
+title: Idaho farmers and ranchers by race, ethnicity and sex (2022 Census of Agriculture)
+description: Number of Idaho farm producers and farms, land and sales, for American Indian or Alaska Native, Asian, Black,
+  Native Hawaiian or Pacific Islander, Hispanic, multiracial and white producers, statewide and for each county, from USDA's
+  2022 Census of Agriculture race, ethnicity and gender profiles.
+layers:
+- economic
+- cultural
+groups:
+- hispanic-latino
+- american-indian-alaska-native
+- native-hawaiian-pacific-islander
+- black-african-american
+- asian
+- multiracial
+- white-non-hispanic
+geography:
+  country: US
+  region: US-ID
+  region_name: Idaho
+  levels:
+  - state
+  - county
+time:
+  start: '2022'
+  end: '2022'
+  published: 2024-02
+  vintage: 2022 Census of Agriculture (published February 2024)
+  update_frequency: every five years (2027 next)
+owner:
+  name: USDA National Agricultural Statistics Service
+  group: U.S. Department of Agriculture
+  parent: U.S. Department of Agriculture
+  url: https://www.nass.usda.gov/AgCensus/
+license:
+  spdx: LicenseRef-US-Government-Public-Domain
+  name: USDA public domain information
+  url: https://usda.gov/policies-and-links
+  redistribution: allowed
+  terms_quote: Most information presented on the USDA Web site is considered public domain information. Public domain information
+    may be freely distributed or copied, but use of appropriate byline/photo/image credits is requested. Cite as U.S. Department
+    of Agriculture.
+distribution:
+  mode: link-only
+  access_url: https://nass.usda.gov/Publications/AgCensus/2022/Online_Resources/Race,_Ethnicity_and_Gender_Profiles/Idaho/cpd16000.pdf
+source_url: https://www.nass.usda.gov/Publications/AgCensus/2022/
+citation:
+  text: 'U.S. Department of Agriculture, National Agricultural Statistics Service. 2022 Census of Agriculture, Race, Ethnicity
+    and Gender Profiles: Idaho. Retrieved {retrieved} from https://www.nass.usda.gov/Publications/AgCensus/2022/'
+  retrieved: null
+caveats:
+- Do not use USDA logos. Data is public domain; logos are not.
+- Counts in small counties may be withheld to avoid disclosing individual farms.
+- Linked, not copied yet. Free to copy (public domain); a fetch script will mirror it into data/.
+keywords:
+- Idaho
+- agriculture
+- farmers
+- ranchers
+- Census of Agriculture
+- race
+- ethnicity
+status: seeded
+checked:
+  date: '2026-12-19'
+  by: Claude (agent)
+  what: 'Copied on 2026-12-19 from the matching Utah card: same national source, owner and license. The data stays with the
+    owner; use the owner''s tool and filter to Idaho.'

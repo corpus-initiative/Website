@@ -1,0 +1,121 @@
+corpus_source_id,level,geoid,place,table,variable,label,group,estimate,margin_of_error
+us-wy-census-acs5-c21001-race-2024,state,56,Wyoming,C21001B,C21001B_001E,Estimate!!Total:,Black or African American alone,3702,394
+us-wy-census-acs5-c21001-race-2024,state,56,Wyoming,C21001B,C21001B_002E,Estimate!!Total:!!Male:,Black or African American alone,2327,356
+us-wy-census-acs5-c21001-race-2024,state,56,Wyoming,C21001B,C21001B_003E,Estimate!!Total:!!Male:!!18 to 64 years:,Black or African American alone,2207,362
+us-wy-census-acs5-c21001-race-2024,state,56,Wyoming,C21001B,C21001B_004E,Estimate!!Total:!!Male:!!18 to 64 years:!!Veteran,Black or African American alone,497,206
+us-wy-census-acs5-c21001-race-2024,state,56,Wyoming,C21001B,C21001B_005E,Estimate!!Total:!!Male:!!18 to 64 years:!!Nonveteran,Black or African American alone,1710,309
+us-wy-census-acs5-c21001-race-2024,state,56,Wyoming,C21001B,C21001B_006E,Estimate!!Total:!!Male:!!65 years and over:,Black or African American alone,120,108
+us-wy-census-acs5-c21001-race-2024,state,56,Wyoming,C21001B,C21001B_007E,Estimate!!Total:!!Male:!!65 years and over:!!Veteran,Black or African American alone,94,112
+us-wy-census-acs5-c21001-race-2024,state,56,Wyoming,C21001B,C21001B_008E,Estimate!!Total:!!Male:!!65 years and over:!!Nonveteran,Black or African American alone,26,100
+us-wy-census-acs5-c21001-race-2024,state,56,Wyoming,C21001B,C21001B_009E,Estimate!!Total:!!Female:,Black or African American alone,1375,219
+us-wy-census-acs5-c21001-race-2024,state,56,Wyoming,C21001B,C21001B_010E,Estimate!!Total:!!Female:!!18 to 64 years:,Black or African American alone,1284,214
+us-wy-census-acs5-c21001-race-2024,state,56,Wyoming,C21001B,C21001B_011E,Estimate!!Total:!!Female:!!18 to 64 years:!!Veteran,Black or African American alone,42,107
+us-wy-census-acs5-c21001-race-2024,state,56,Wyoming,C21001B,C21001B_012E,Estimate!!Total:!!Female:!!18 to 64 years:!!Nonveteran,Black or African American alone,1242,217
+us-wy-census-acs5-c21001-race-2024,state,56,Wyoming,C21001B,C21001B_013E,Estimate!!Total:!!Female:!!65 years and over:,Black or African American alone,91,110
+us-wy-census-acs5-c21001-race-2024,state,56,Wyoming,C21001B,C21001B_014E,Estimate!!Total:!!Female:!!65 years and over:!!Veteran,Black or African American alone,0,109
+us-wy-census-acs5-c21001-race-2024,state,56,Wyoming,C21001B,C21001B_015E,Estimate!!Total:!!Female:!!65 years and over:!!Nonveteran,Black or African American alone,91,110
+us-wy-census-acs5-c21001-race-2024,state,56,Wyoming,C21001C,C21001C_001E,Estimate!!Total:,American Indian and Alaska Native alone,8022,569
+us-wy-census-acs5-c21001-race-2024,state,56,Wyoming,C21001C,C21001C_002E,Estimate!!Total:!!Male:,American Indian and Alaska Native alone,3918,415
+us-wy-census-acs5-c21001-race-2024,state,56,Wyoming,C21001C,C21001C_003E,Estimate!!Total:!!Male:!!18 to 64 years:,American Indian and Alaska Native alone,3504,410
+us-wy-census-acs5-c21001-race-2024,state,56,Wyoming,C21001C,C21001C_004E,Estimate!!Total:!!Male:!!18 to 64 years:!!Veteran,American Indian and Alaska Native alone,155,116
+us-wy-census-acs5-c21001-race-2024,state,56,Wyoming,C21001C,C21001C_005E,Estimate!!Total:!!Male:!!18 to 64 years:!!Nonveteran,American Indian and Alaska Native alone,3349,402
+us-wy-census-acs5-c21001-race-2024,state,56,Wyoming,C21001C,C21001C_006E,Estimate!!Total:!!Male:!!65 years and over:,American Indian and Alaska Native alone,414,94
+us-wy-census-acs5-c21001-race-2024,state,56,Wyoming,C21001C,C21001C_007E,Estimate!!Total:!!Male:!!65 years and over:!!Veteran,American Indian and Alaska Native alone,109,105
+us-wy-census-acs5-c21001-race-2024,state,56,Wyoming,C21001C,C21001C_008E,Estimate!!Total:!!Male:!!65 years and over:!!Nonveteran,American Indian and Alaska Native alone,305,95
+us-wy-census-acs5-c21001-race-2024,state,56,Wyoming,C21001C,C21001C_009E,Estimate!!Total:!!Female:,American Indian and Alaska Native alone,4104,306
+us-wy-census-acs5-c21001-race-2024,state,56,Wyoming,C21001C,C21001C_010E,Estimate!!Total:!!Female:!!18 to 64 years:,American Indian and Alaska Native alone,3453,274
+us-wy-census-acs5-c21001-race-2024,state,56,Wyoming,C21001C,C21001C_011E,Estimate!!Total:!!Female:!!18 to 64 years:!!Veteran,American Indian and Alaska Native alone,34,108
+us-wy-census-acs5-c21001-race-2024,state,56,Wyoming,C21001C,C21001C_012E,Estimate!!Total:!!Female:!!18 to 64 years:!!Nonveteran,American Indian and Alaska Native alone,3419,274
+us-wy-census-acs5-c21001-race-2024,state,56,Wyoming,C21001C,C21001C_013E,Estimate!!Total:!!Female:!!65 years and over:,American Indian and Alaska Native alone,651,145
+us-wy-census-acs5-c21001-race-2024,state,56,Wyoming,C21001C,C21001C_014E,Estimate!!Total:!!Female:!!65 years and over:!!Veteran,American Indian and Alaska Native alone,14,105
+us-wy-census-acs5-c21001-race-2024,state,56,Wyoming,C21001C,C21001C_015E,Estimate!!Total:!!Female:!!65 years and over:!!Nonveteran,American Indian and Alaska Native alone,637,145
+us-wy-census-acs5-c21001-race-2024,state,56,Wyoming,C21001D,C21001D_001E,Estimate!!Total:,Asian alone,3834,376
+us-wy-census-acs5-c21001-race-2024,state,56,Wyoming,C21001D,C21001D_002E,Estimate!!Total:!!Male:,Asian alone,1416,266
+us-wy-census-acs5-c21001-race-2024,state,56,Wyoming,C21001D,C21001D_003E,Estimate!!Total:!!Male:!!18 to 64 years:,Asian alone,1224,259
+us-wy-census-acs5-c21001-race-2024,state,56,Wyoming,C21001D,C21001D_004E,Estimate!!Total:!!Male:!!18 to 64 years:!!Veteran,Asian alone,107,136
+us-wy-census-acs5-c21001-race-2024,state,56,Wyoming,C21001D,C21001D_005E,Estimate!!Total:!!Male:!!18 to 64 years:!!Nonveteran,Asian alone,1117,268
+us-wy-census-acs5-c21001-race-2024,state,56,Wyoming,C21001D,C21001D_006E,Estimate!!Total:!!Male:!!65 years and over:,Asian alone,192,122
+us-wy-census-acs5-c21001-race-2024,state,56,Wyoming,C21001D,C21001D_007E,Estimate!!Total:!!Male:!!65 years and over:!!Veteran,Asian alone,8,102
+us-wy-census-acs5-c21001-race-2024,state,56,Wyoming,C21001D,C21001D_008E,Estimate!!Total:!!Male:!!65 years and over:!!Nonveteran,Asian alone,184,126
+us-wy-census-acs5-c21001-race-2024,state,56,Wyoming,C21001D,C21001D_009E,Estimate!!Total:!!Female:,Asian alone,2418,274
+us-wy-census-acs5-c21001-race-2024,state,56,Wyoming,C21001D,C21001D_010E,Estimate!!Total:!!Female:!!18 to 64 years:,Asian alone,2055,270
+us-wy-census-acs5-c21001-race-2024,state,56,Wyoming,C21001D,C21001D_011E,Estimate!!Total:!!Female:!!18 to 64 years:!!Veteran,Asian alone,57,135
+us-wy-census-acs5-c21001-race-2024,state,56,Wyoming,C21001D,C21001D_012E,Estimate!!Total:!!Female:!!18 to 64 years:!!Nonveteran,Asian alone,1998,275
+us-wy-census-acs5-c21001-race-2024,state,56,Wyoming,C21001D,C21001D_013E,Estimate!!Total:!!Female:!!65 years and over:,Asian alone,363,146
+us-wy-census-acs5-c21001-race-2024,state,56,Wyoming,C21001D,C21001D_014E,Estimate!!Total:!!Female:!!65 years and over:!!Veteran,Asian alone,0,109
+us-wy-census-acs5-c21001-race-2024,state,56,Wyoming,C21001D,C21001D_015E,Estimate!!Total:!!Female:!!65 years and over:!!Nonveteran,Asian alone,363,146
+us-wy-census-acs5-c21001-race-2024,state,56,Wyoming,C21001E,C21001E_001E,Estimate!!Total:,Native Hawaiian and Other Pacific Islander alone,442,177
+us-wy-census-acs5-c21001-race-2024,state,56,Wyoming,C21001E,C21001E_002E,Estimate!!Total:!!Male:,Native Hawaiian and Other Pacific Islander alone,224,160
+us-wy-census-acs5-c21001-race-2024,state,56,Wyoming,C21001E,C21001E_003E,Estimate!!Total:!!Male:!!18 to 64 years:,Native Hawaiian and Other Pacific Islander alone,218,160
+us-wy-census-acs5-c21001-race-2024,state,56,Wyoming,C21001E,C21001E_004E,Estimate!!Total:!!Male:!!18 to 64 years:!!Veteran,Native Hawaiian and Other Pacific Islander alone,24,112
+us-wy-census-acs5-c21001-race-2024,state,56,Wyoming,C21001E,C21001E_005E,Estimate!!Total:!!Male:!!18 to 64 years:!!Nonveteran,Native Hawaiian and Other Pacific Islander alone,194,157
+us-wy-census-acs5-c21001-race-2024,state,56,Wyoming,C21001E,C21001E_006E,Estimate!!Total:!!Male:!!65 years and over:,Native Hawaiian and Other Pacific Islander alone,6,107
+us-wy-census-acs5-c21001-race-2024,state,56,Wyoming,C21001E,C21001E_007E,Estimate!!Total:!!Male:!!65 years and over:!!Veteran,Native Hawaiian and Other Pacific Islander alone,6,107
+us-wy-census-acs5-c21001-race-2024,state,56,Wyoming,C21001E,C21001E_008E,Estimate!!Total:!!Male:!!65 years and over:!!Nonveteran,Native Hawaiian and Other Pacific Islander alone,0,109
+us-wy-census-acs5-c21001-race-2024,state,56,Wyoming,C21001E,C21001E_009E,Estimate!!Total:!!Female:,Native Hawaiian and Other Pacific Islander alone,218,128
+us-wy-census-acs5-c21001-race-2024,state,56,Wyoming,C21001E,C21001E_010E,Estimate!!Total:!!Female:!!18 to 64 years:,Native Hawaiian and Other Pacific Islander alone,109,113
+us-wy-census-acs5-c21001-race-2024,state,56,Wyoming,C21001E,C21001E_011E,Estimate!!Total:!!Female:!!18 to 64 years:!!Veteran,Native Hawaiian and Other Pacific Islander alone,0,109
+us-wy-census-acs5-c21001-race-2024,state,56,Wyoming,C21001E,C21001E_012E,Estimate!!Total:!!Female:!!18 to 64 years:!!Nonveteran,Native Hawaiian and Other Pacific Islander alone,109,113
+us-wy-census-acs5-c21001-race-2024,state,56,Wyoming,C21001E,C21001E_013E,Estimate!!Total:!!Female:!!65 years and over:,Native Hawaiian and Other Pacific Islander alone,109,113
+us-wy-census-acs5-c21001-race-2024,state,56,Wyoming,C21001E,C21001E_014E,Estimate!!Total:!!Female:!!65 years and over:!!Veteran,Native Hawaiian and Other Pacific Islander alone,0,109
+us-wy-census-acs5-c21001-race-2024,state,56,Wyoming,C21001E,C21001E_015E,Estimate!!Total:!!Female:!!65 years and over:!!Nonveteran,Native Hawaiian and Other Pacific Islander alone,109,113
+us-wy-census-acs5-c21001-race-2024,state,56,Wyoming,C21001F,C21001F_001E,Estimate!!Total:,Some other race alone,14663,1086
+us-wy-census-acs5-c21001-race-2024,state,56,Wyoming,C21001F,C21001F_002E,Estimate!!Total:!!Male:,Some other race alone,8347,714
+us-wy-census-acs5-c21001-race-2024,state,56,Wyoming,C21001F,C21001F_003E,Estimate!!Total:!!Male:!!18 to 64 years:,Some other race alone,7350,686
+us-wy-census-acs5-c21001-race-2024,state,56,Wyoming,C21001F,C21001F_004E,Estimate!!Total:!!Male:!!18 to 64 years:!!Veteran,Some other race alone,408,155
+us-wy-census-acs5-c21001-race-2024,state,56,Wyoming,C21001F,C21001F_005E,Estimate!!Total:!!Male:!!18 to 64 years:!!Nonveteran,Some other race alone,6942,671
+us-wy-census-acs5-c21001-race-2024,state,56,Wyoming,C21001F,C21001F_006E,Estimate!!Total:!!Male:!!65 years and over:,Some other race alone,997,198
+us-wy-census-acs5-c21001-race-2024,state,56,Wyoming,C21001F,C21001F_007E,Estimate!!Total:!!Male:!!65 years and over:!!Veteran,Some other race alone,211,108
+us-wy-census-acs5-c21001-race-2024,state,56,Wyoming,C21001F,C21001F_008E,Estimate!!Total:!!Male:!!65 years and over:!!Nonveteran,Some other race alone,786,179
+us-wy-census-acs5-c21001-race-2024,state,56,Wyoming,C21001F,C21001F_009E,Estimate!!Total:!!Female:,Some other race alone,6316,582
+us-wy-census-acs5-c21001-race-2024,state,56,Wyoming,C21001F,C21001F_010E,Estimate!!Total:!!Female:!!18 to 64 years:,Some other race alone,5388,559
+us-wy-census-acs5-c21001-race-2024,state,56,Wyoming,C21001F,C21001F_011E,Estimate!!Total:!!Female:!!18 to 64 years:!!Veteran,Some other race alone,8,100
+us-wy-census-acs5-c21001-race-2024,state,56,Wyoming,C21001F,C21001F_012E,Estimate!!Total:!!Female:!!18 to 64 years:!!Nonveteran,Some other race alone,5380,559
+us-wy-census-acs5-c21001-race-2024,state,56,Wyoming,C21001F,C21001F_013E,Estimate!!Total:!!Female:!!65 years and over:,Some other race alone,928,189
+us-wy-census-acs5-c21001-race-2024,state,56,Wyoming,C21001F,C21001F_014E,Estimate!!Total:!!Female:!!65 years and over:!!Veteran,Some other race alone,53,117
+us-wy-census-acs5-c21001-race-2024,state,56,Wyoming,C21001F,C21001F_015E,Estimate!!Total:!!Female:!!65 years and over:!!Nonveteran,Some other race alone,875,181
+us-wy-census-acs5-c21001-race-2024,state,56,Wyoming,C21001G,C21001G_001E,Estimate!!Total:,Two or more races,30730,1368
+us-wy-census-acs5-c21001-race-2024,state,56,Wyoming,C21001G,C21001G_002E,Estimate!!Total:!!Male:,Two or more races,15240,850
+us-wy-census-acs5-c21001-race-2024,state,56,Wyoming,C21001G,C21001G_003E,Estimate!!Total:!!Male:!!18 to 64 years:,Two or more races,12962,803
+us-wy-census-acs5-c21001-race-2024,state,56,Wyoming,C21001G,C21001G_004E,Estimate!!Total:!!Male:!!18 to 64 years:!!Veteran,Two or more races,1105,237
+us-wy-census-acs5-c21001-race-2024,state,56,Wyoming,C21001G,C21001G_005E,Estimate!!Total:!!Male:!!18 to 64 years:!!Nonveteran,Two or more races,11857,790
+us-wy-census-acs5-c21001-race-2024,state,56,Wyoming,C21001G,C21001G_006E,Estimate!!Total:!!Male:!!65 years and over:,Two or more races,2278,275
+us-wy-census-acs5-c21001-race-2024,state,56,Wyoming,C21001G,C21001G_007E,Estimate!!Total:!!Male:!!65 years and over:!!Veteran,Two or more races,667,168
+us-wy-census-acs5-c21001-race-2024,state,56,Wyoming,C21001G,C21001G_008E,Estimate!!Total:!!Male:!!65 years and over:!!Nonveteran,Two or more races,1611,259
+us-wy-census-acs5-c21001-race-2024,state,56,Wyoming,C21001G,C21001G_009E,Estimate!!Total:!!Female:,Two or more races,15490,827
+us-wy-census-acs5-c21001-race-2024,state,56,Wyoming,C21001G,C21001G_010E,Estimate!!Total:!!Female:!!18 to 64 years:,Two or more races,12731,758
+us-wy-census-acs5-c21001-race-2024,state,56,Wyoming,C21001G,C21001G_011E,Estimate!!Total:!!Female:!!18 to 64 years:!!Veteran,Two or more races,415,177
+us-wy-census-acs5-c21001-race-2024,state,56,Wyoming,C21001G,C21001G_012E,Estimate!!Total:!!Female:!!18 to 64 years:!!Nonveteran,Two or more races,12316,749
+us-wy-census-acs5-c21001-race-2024,state,56,Wyoming,C21001G,C21001G_013E,Estimate!!Total:!!Female:!!65 years and over:,Two or more races,2759,351
+us-wy-census-acs5-c21001-race-2024,state,56,Wyoming,C21001G,C21001G_014E,Estimate!!Total:!!Female:!!65 years and over:!!Veteran,Two or more races,36,108
+us-wy-census-acs5-c21001-race-2024,state,56,Wyoming,C21001G,C21001G_015E,Estimate!!Total:!!Female:!!65 years and over:!!Nonveteran,Two or more races,2723,350
+us-wy-census-acs5-c21001-race-2024,state,56,Wyoming,C21001H,C21001H_001E,Estimate!!Total:,"White alone, not Hispanic or Latino",374488,953
+us-wy-census-acs5-c21001-race-2024,state,56,Wyoming,C21001H,C21001H_002E,Estimate!!Total:!!Male:,"White alone, not Hispanic or Latino",189799,642
+us-wy-census-acs5-c21001-race-2024,state,56,Wyoming,C21001H,C21001H_003E,Estimate!!Total:!!Male:!!18 to 64 years:,"White alone, not Hispanic or Latino",141827,610
+us-wy-census-acs5-c21001-race-2024,state,56,Wyoming,C21001H,C21001H_004E,Estimate!!Total:!!Male:!!18 to 64 years:!!Veteran,"White alone, not Hispanic or Latino",13883,849
+us-wy-census-acs5-c21001-race-2024,state,56,Wyoming,C21001H,C21001H_005E,Estimate!!Total:!!Male:!!18 to 64 years:!!Nonveteran,"White alone, not Hispanic or Latino",127944,1014
+us-wy-census-acs5-c21001-race-2024,state,56,Wyoming,C21001H,C21001H_006E,Estimate!!Total:!!Male:!!65 years and over:,"White alone, not Hispanic or Latino",47972,197
+us-wy-census-acs5-c21001-race-2024,state,56,Wyoming,C21001H,C21001H_007E,Estimate!!Total:!!Male:!!65 years and over:!!Veteran,"White alone, not Hispanic or Latino",17680,758
+us-wy-census-acs5-c21001-race-2024,state,56,Wyoming,C21001H,C21001H_008E,Estimate!!Total:!!Male:!!65 years and over:!!Nonveteran,"White alone, not Hispanic or Latino",30292,763
+us-wy-census-acs5-c21001-race-2024,state,56,Wyoming,C21001H,C21001H_009E,Estimate!!Total:!!Female:,"White alone, not Hispanic or Latino",184689,510
+us-wy-census-acs5-c21001-race-2024,state,56,Wyoming,C21001H,C21001H_010E,Estimate!!Total:!!Female:!!18 to 64 years:,"White alone, not Hispanic or Latino",134586,489
+us-wy-census-acs5-c21001-race-2024,state,56,Wyoming,C21001H,C21001H_011E,Estimate!!Total:!!Female:!!18 to 64 years:!!Veteran,"White alone, not Hispanic or Latino",2897,485
+us-wy-census-acs5-c21001-race-2024,state,56,Wyoming,C21001H,C21001H_012E,Estimate!!Total:!!Female:!!18 to 64 years:!!Nonveteran,"White alone, not Hispanic or Latino",131689,683
+us-wy-census-acs5-c21001-race-2024,state,56,Wyoming,C21001H,C21001H_013E,Estimate!!Total:!!Female:!!65 years and over:,"White alone, not Hispanic or Latino",50103,196
+us-wy-census-acs5-c21001-race-2024,state,56,Wyoming,C21001H,C21001H_014E,Estimate!!Total:!!Female:!!65 years and over:!!Veteran,"White alone, not Hispanic or Latino",980,233
+us-wy-census-acs5-c21001-race-2024,state,56,Wyoming,C21001H,C21001H_015E,Estimate!!Total:!!Female:!!65 years and over:!!Nonveteran,"White alone, not Hispanic or Latino",49123,299
+us-wy-census-acs5-c21001-race-2024,state,56,Wyoming,C21001I,C21001I_001E,Estimate!!Total:,Hispanic or Latino,40530,291
+us-wy-census-acs5-c21001-race-2024,state,56,Wyoming,C21001I,C21001I_002E,Estimate!!Total:!!Male:,Hispanic or Latino,20967,340
+us-wy-census-acs5-c21001-race-2024,state,56,Wyoming,C21001I,C21001I_003E,Estimate!!Total:!!Male:!!18 to 64 years:,Hispanic or Latino,18390,330
+us-wy-census-acs5-c21001-race-2024,state,56,Wyoming,C21001I,C21001I_004E,Estimate!!Total:!!Male:!!18 to 64 years:!!Veteran,Hispanic or Latino,1065,251
+us-wy-census-acs5-c21001-race-2024,state,56,Wyoming,C21001I,C21001I_005E,Estimate!!Total:!!Male:!!18 to 64 years:!!Nonveteran,Hispanic or Latino,17325,419
+us-wy-census-acs5-c21001-race-2024,state,56,Wyoming,C21001I,C21001I_006E,Estimate!!Total:!!Male:!!65 years and over:,Hispanic or Latino,2577,197
+us-wy-census-acs5-c21001-race-2024,state,56,Wyoming,C21001I,C21001I_007E,Estimate!!Total:!!Male:!!65 years and over:!!Veteran,Hispanic or Latino,705,169
+us-wy-census-acs5-c21001-race-2024,state,56,Wyoming,C21001I,C21001I_008E,Estimate!!Total:!!Male:!!65 years and over:!!Nonveteran,Hispanic or Latino,1872,229
+us-wy-census-acs5-c21001-race-2024,state,56,Wyoming,C21001I,C21001I_009E,Estimate!!Total:!!Female:,Hispanic or Latino,19563,215
+us-wy-census-acs5-c21001-race-2024,state,56,Wyoming,C21001I,C21001I_010E,Estimate!!Total:!!Female:!!18 to 64 years:,Hispanic or Latino,16835,241
+us-wy-census-acs5-c21001-race-2024,state,56,Wyoming,C21001I,C21001I_011E,Estimate!!Total:!!Female:!!18 to 64 years:!!Veteran,Hispanic or Latino,193,119
+us-wy-census-acs5-c21001-race-2024,state,56,Wyoming,C21001I,C21001I_012E,Estimate!!Total:!!Female:!!18 to 64 years:!!Nonveteran,Hispanic or Latino,16642,255
+us-wy-census-acs5-c21001-race-2024,state,56,Wyoming,C21001I,C21001I_013E,Estimate!!Total:!!Female:!!65 years and over:,Hispanic or Latino,2728,204
+us-wy-census-acs5-c21001-race-2024,state,56,Wyoming,C21001I,C21001I_014E,Estimate!!Total:!!Female:!!65 years and over:!!Veteran,Hispanic or Latino,76,123
+us-wy-census-acs5-c21001-race-2024,state,56,Wyoming,C21001I,C21001I_015E,Estimate!!Total:!!Female:!!65 years and over:!!Nonveteran,Hispanic or Latino,2652,218

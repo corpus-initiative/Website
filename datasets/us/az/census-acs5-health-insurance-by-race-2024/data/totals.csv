@@ -1,0 +1,81 @@
+corpus_source_id,level,geoid,place,table,variable,label,group,estimate,margin_of_error
+us-az-census-acs5-c27001-2024,state,04,Arizona,C27001B,C27001B_001E,Estimate!!Total:,Black or African American alone,325939,4166
+us-az-census-acs5-c27001-2024,state,04,Arizona,C27001B,C27001B_002E,Estimate!!Total:!!Under 19 years:,Black or African American alone,89192,2663
+us-az-census-acs5-c27001-2024,state,04,Arizona,C27001B,C27001B_003E,Estimate!!Total:!!Under 19 years:!!With health insurance coverage,Black or African American alone,80992,2650
+us-az-census-acs5-c27001-2024,state,04,Arizona,C27001B,C27001B_004E,Estimate!!Total:!!Under 19 years:!!No health insurance coverage,Black or African American alone,8200,1302
+us-az-census-acs5-c27001-2024,state,04,Arizona,C27001B,C27001B_005E,Estimate!!Total:!!19 to 64 years:,Black or African American alone,202397,2457
+us-az-census-acs5-c27001-2024,state,04,Arizona,C27001B,C27001B_006E,Estimate!!Total:!!19 to 64 years:!!With health insurance coverage,Black or African American alone,174972,2840
+us-az-census-acs5-c27001-2024,state,04,Arizona,C27001B,C27001B_007E,Estimate!!Total:!!19 to 64 years:!!No health insurance coverage,Black or African American alone,27425,1903
+us-az-census-acs5-c27001-2024,state,04,Arizona,C27001B,C27001B_008E,Estimate!!Total:!!65 years and over:,Black or African American alone,34350,646
+us-az-census-acs5-c27001-2024,state,04,Arizona,C27001B,C27001B_009E,Estimate!!Total:!!65 years and over:!!With health insurance coverage,Black or African American alone,33912,670
+us-az-census-acs5-c27001-2024,state,04,Arizona,C27001B,C27001B_010E,Estimate!!Total:!!65 years and over:!!No health insurance coverage,Black or African American alone,438,196
+us-az-census-acs5-c27001-2024,state,04,Arizona,C27001C,C27001C_001E,Estimate!!Total:,American Indian and Alaska Native alone,287267,4271
+us-az-census-acs5-c27001-2024,state,04,Arizona,C27001C,C27001C_002E,Estimate!!Total:!!Under 19 years:,American Indian and Alaska Native alone,81457,2115
+us-az-census-acs5-c27001-2024,state,04,Arizona,C27001C,C27001C_003E,Estimate!!Total:!!Under 19 years:!!With health insurance coverage,American Indian and Alaska Native alone,66542,2140
+us-az-census-acs5-c27001-2024,state,04,Arizona,C27001C,C27001C_004E,Estimate!!Total:!!Under 19 years:!!No health insurance coverage,American Indian and Alaska Native alone,14915,1338
+us-az-census-acs5-c27001-2024,state,04,Arizona,C27001C,C27001C_005E,Estimate!!Total:!!19 to 64 years:,American Indian and Alaska Native alone,175192,2690
+us-az-census-acs5-c27001-2024,state,04,Arizona,C27001C,C27001C_006E,Estimate!!Total:!!19 to 64 years:!!With health insurance coverage,American Indian and Alaska Native alone,130419,2652
+us-az-census-acs5-c27001-2024,state,04,Arizona,C27001C,C27001C_007E,Estimate!!Total:!!19 to 64 years:!!No health insurance coverage,American Indian and Alaska Native alone,44773,1925
+us-az-census-acs5-c27001-2024,state,04,Arizona,C27001C,C27001C_008E,Estimate!!Total:!!65 years and over:,American Indian and Alaska Native alone,30618,731
+us-az-census-acs5-c27001-2024,state,04,Arizona,C27001C,C27001C_009E,Estimate!!Total:!!65 years and over:!!With health insurance coverage,American Indian and Alaska Native alone,29666,744
+us-az-census-acs5-c27001-2024,state,04,Arizona,C27001C,C27001C_010E,Estimate!!Total:!!65 years and over:!!No health insurance coverage,American Indian and Alaska Native alone,952,209
+us-az-census-acs5-c27001-2024,state,04,Arizona,C27001D,C27001D_001E,Estimate!!Total:,Asian alone,262312,3051
+us-az-census-acs5-c27001-2024,state,04,Arizona,C27001D,C27001D_002E,Estimate!!Total:!!Under 19 years:,Asian alone,49835,1432
+us-az-census-acs5-c27001-2024,state,04,Arizona,C27001D,C27001D_003E,Estimate!!Total:!!Under 19 years:!!With health insurance coverage,Asian alone,47417,1452
+us-az-census-acs5-c27001-2024,state,04,Arizona,C27001D,C27001D_004E,Estimate!!Total:!!Under 19 years:!!No health insurance coverage,Asian alone,2418,489
+us-az-census-acs5-c27001-2024,state,04,Arizona,C27001D,C27001D_005E,Estimate!!Total:!!19 to 64 years:,Asian alone,178052,2251
+us-az-census-acs5-c27001-2024,state,04,Arizona,C27001D,C27001D_006E,Estimate!!Total:!!19 to 64 years:!!With health insurance coverage,Asian alone,165458,2418
+us-az-census-acs5-c27001-2024,state,04,Arizona,C27001D,C27001D_007E,Estimate!!Total:!!19 to 64 years:!!No health insurance coverage,Asian alone,12594,1053
+us-az-census-acs5-c27001-2024,state,04,Arizona,C27001D,C27001D_008E,Estimate!!Total:!!65 years and over:,Asian alone,34425,553
+us-az-census-acs5-c27001-2024,state,04,Arizona,C27001D,C27001D_009E,Estimate!!Total:!!65 years and over:!!With health insurance coverage,Asian alone,33253,633
+us-az-census-acs5-c27001-2024,state,04,Arizona,C27001D,C27001D_010E,Estimate!!Total:!!65 years and over:!!No health insurance coverage,Asian alone,1172,452
+us-az-census-acs5-c27001-2024,state,04,Arizona,C27001E,C27001E_001E,Estimate!!Total:,Native Hawaiian and Other Pacific Islander alone,13617,992
+us-az-census-acs5-c27001-2024,state,04,Arizona,C27001E,C27001E_002E,Estimate!!Total:!!Under 19 years:,Native Hawaiian and Other Pacific Islander alone,3644,576
+us-az-census-acs5-c27001-2024,state,04,Arizona,C27001E,C27001E_003E,Estimate!!Total:!!Under 19 years:!!With health insurance coverage,Native Hawaiian and Other Pacific Islander alone,3148,548
+us-az-census-acs5-c27001-2024,state,04,Arizona,C27001E,C27001E_004E,Estimate!!Total:!!Under 19 years:!!No health insurance coverage,Native Hawaiian and Other Pacific Islander alone,496,260
+us-az-census-acs5-c27001-2024,state,04,Arizona,C27001E,C27001E_005E,Estimate!!Total:!!19 to 64 years:,Native Hawaiian and Other Pacific Islander alone,8698,630
+us-az-census-acs5-c27001-2024,state,04,Arizona,C27001E,C27001E_006E,Estimate!!Total:!!19 to 64 years:!!With health insurance coverage,Native Hawaiian and Other Pacific Islander alone,7139,572
+us-az-census-acs5-c27001-2024,state,04,Arizona,C27001E,C27001E_007E,Estimate!!Total:!!19 to 64 years:!!No health insurance coverage,Native Hawaiian and Other Pacific Islander alone,1559,379
+us-az-census-acs5-c27001-2024,state,04,Arizona,C27001E,C27001E_008E,Estimate!!Total:!!65 years and over:,Native Hawaiian and Other Pacific Islander alone,1275,200
+us-az-census-acs5-c27001-2024,state,04,Arizona,C27001E,C27001E_009E,Estimate!!Total:!!65 years and over:!!With health insurance coverage,Native Hawaiian and Other Pacific Islander alone,1173,191
+us-az-census-acs5-c27001-2024,state,04,Arizona,C27001E,C27001E_010E,Estimate!!Total:!!65 years and over:!!No health insurance coverage,Native Hawaiian and Other Pacific Islander alone,102,141
+us-az-census-acs5-c27001-2024,state,04,Arizona,C27001F,C27001F_001E,Estimate!!Total:,Some other race alone,655484,10785
+us-az-census-acs5-c27001-2024,state,04,Arizona,C27001F,C27001F_002E,Estimate!!Total:!!Under 19 years:,Some other race alone,180895,5120
+us-az-census-acs5-c27001-2024,state,04,Arizona,C27001F,C27001F_003E,Estimate!!Total:!!Under 19 years:!!With health insurance coverage,Some other race alone,158881,5116
+us-az-census-acs5-c27001-2024,state,04,Arizona,C27001F,C27001F_004E,Estimate!!Total:!!Under 19 years:!!No health insurance coverage,Some other race alone,22014,1640
+us-az-census-acs5-c27001-2024,state,04,Arizona,C27001F,C27001F_005E,Estimate!!Total:!!19 to 64 years:,Some other race alone,411850,6840
+us-az-census-acs5-c27001-2024,state,04,Arizona,C27001F,C27001F_006E,Estimate!!Total:!!19 to 64 years:!!With health insurance coverage,Some other race alone,311406,5833
+us-az-census-acs5-c27001-2024,state,04,Arizona,C27001F,C27001F_007E,Estimate!!Total:!!19 to 64 years:!!No health insurance coverage,Some other race alone,100444,3566
+us-az-census-acs5-c27001-2024,state,04,Arizona,C27001F,C27001F_008E,Estimate!!Total:!!65 years and over:,Some other race alone,62739,2342
+us-az-census-acs5-c27001-2024,state,04,Arizona,C27001F,C27001F_009E,Estimate!!Total:!!65 years and over:!!With health insurance coverage,Some other race alone,60411,2277
+us-az-census-acs5-c27001-2024,state,04,Arizona,C27001F,C27001F_010E,Estimate!!Total:!!65 years and over:!!No health insurance coverage,Some other race alone,2328,569
+us-az-census-acs5-c27001-2024,state,04,Arizona,C27001G,C27001G_001E,Estimate!!Total:,Two or more races,1429130,12772
+us-az-census-acs5-c27001-2024,state,04,Arizona,C27001G,C27001G_002E,Estimate!!Total:!!Under 19 years:,Two or more races,489970,7025
+us-az-census-acs5-c27001-2024,state,04,Arizona,C27001G,C27001G_003E,Estimate!!Total:!!Under 19 years:!!With health insurance coverage,Two or more races,441096,6841
+us-az-census-acs5-c27001-2024,state,04,Arizona,C27001G,C27001G_004E,Estimate!!Total:!!Under 19 years:!!No health insurance coverage,Two or more races,48874,2750
+us-az-census-acs5-c27001-2024,state,04,Arizona,C27001G,C27001G_005E,Estimate!!Total:!!19 to 64 years:,Two or more races,822837,8001
+us-az-census-acs5-c27001-2024,state,04,Arizona,C27001G,C27001G_006E,Estimate!!Total:!!19 to 64 years:!!With health insurance coverage,Two or more races,640556,7405
+us-az-census-acs5-c27001-2024,state,04,Arizona,C27001G,C27001G_007E,Estimate!!Total:!!19 to 64 years:!!No health insurance coverage,Two or more races,182281,5930
+us-az-census-acs5-c27001-2024,state,04,Arizona,C27001G,C27001G_008E,Estimate!!Total:!!65 years and over:,Two or more races,116323,2477
+us-az-census-acs5-c27001-2024,state,04,Arizona,C27001G,C27001G_009E,Estimate!!Total:!!65 years and over:!!With health insurance coverage,Two or more races,113169,2388
+us-az-census-acs5-c27001-2024,state,04,Arizona,C27001G,C27001G_010E,Estimate!!Total:!!65 years and over:!!No health insurance coverage,Two or more races,3154,651
+us-az-census-acs5-c27001-2024,state,04,Arizona,C27001H,C27001H_001E,Estimate!!Total:,"White alone, not Hispanic or Latino",3826800,3714
+us-az-census-acs5-c27001-2024,state,04,Arizona,C27001H,C27001H_002E,Estimate!!Total:!!Under 19 years:,"White alone, not Hispanic or Latino",630705,2184
+us-az-census-acs5-c27001-2024,state,04,Arizona,C27001H,C27001H_003E,Estimate!!Total:!!Under 19 years:!!With health insurance coverage,"White alone, not Hispanic or Latino",590914,3075
+us-az-census-acs5-c27001-2024,state,04,Arizona,C27001H,C27001H_004E,Estimate!!Total:!!Under 19 years:!!No health insurance coverage,"White alone, not Hispanic or Latino",39791,2356
+us-az-census-acs5-c27001-2024,state,04,Arizona,C27001H,C27001H_005E,Estimate!!Total:!!19 to 64 years:,"White alone, not Hispanic or Latino",2129130,2582
+us-az-census-acs5-c27001-2024,state,04,Arizona,C27001H,C27001H_006E,Estimate!!Total:!!19 to 64 years:!!With health insurance coverage,"White alone, not Hispanic or Latino",1941945,4895
+us-az-census-acs5-c27001-2024,state,04,Arizona,C27001H,C27001H_007E,Estimate!!Total:!!19 to 64 years:!!No health insurance coverage,"White alone, not Hispanic or Latino",187185,4306
+us-az-census-acs5-c27001-2024,state,04,Arizona,C27001H,C27001H_008E,Estimate!!Total:!!65 years and over:,"White alone, not Hispanic or Latino",1066965,1311
+us-az-census-acs5-c27001-2024,state,04,Arizona,C27001H,C27001H_009E,Estimate!!Total:!!65 years and over:!!With health insurance coverage,"White alone, not Hispanic or Latino",1062553,1506
+us-az-census-acs5-c27001-2024,state,04,Arizona,C27001H,C27001H_010E,Estimate!!Total:!!65 years and over:!!No health insurance coverage,"White alone, not Hispanic or Latino",4412,751
+us-az-census-acs5-c27001-2024,state,04,Arizona,C27001I,C27001I_001E,Estimate!!Total:,Hispanic or Latino,2280794,1492
+us-az-census-acs5-c27001-2024,state,04,Arizona,C27001I,C27001I_002E,Estimate!!Total:!!Under 19 years:,Hispanic or Latino,739925,1410
+us-az-census-acs5-c27001-2024,state,04,Arizona,C27001I,C27001I_003E,Estimate!!Total:!!Under 19 years:!!With health insurance coverage,Hispanic or Latino,660219,3494
+us-az-census-acs5-c27001-2024,state,04,Arizona,C27001I,C27001I_004E,Estimate!!Total:!!Under 19 years:!!No health insurance coverage,Hispanic or Latino,79706,3080
+us-az-census-acs5-c27001-2024,state,04,Arizona,C27001I,C27001I_005E,Estimate!!Total:!!19 to 64 years:,Hispanic or Latino,1359534,2032
+us-az-census-acs5-c27001-2024,state,04,Arizona,C27001I,C27001I_006E,Estimate!!Total:!!19 to 64 years:!!With health insurance coverage,Hispanic or Latino,1042371,5826
+us-az-census-acs5-c27001-2024,state,04,Arizona,C27001I,C27001I_007E,Estimate!!Total:!!19 to 64 years:!!No health insurance coverage,Hispanic or Latino,317163,6077
+us-az-census-acs5-c27001-2024,state,04,Arizona,C27001I,C27001I_008E,Estimate!!Total:!!65 years and over:,Hispanic or Latino,181335,426
+us-az-census-acs5-c27001-2024,state,04,Arizona,C27001I,C27001I_009E,Estimate!!Total:!!65 years and over:!!With health insurance coverage,Hispanic or Latino,175826,897
+us-az-census-acs5-c27001-2024,state,04,Arizona,C27001I,C27001I_010E,Estimate!!Total:!!65 years and over:!!No health insurance coverage,Hispanic or Latino,5509,788

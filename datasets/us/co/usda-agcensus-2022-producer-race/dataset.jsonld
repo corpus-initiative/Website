@@ -1,0 +1,68 @@
+{
+  "@context": {
+    "@vocab": "https://schema.org/",
+    "cr": "http://mlcommons.org/croissant/",
+    "dct": "http://purl.org/dc/terms/"
+  },
+  "@type": "Dataset",
+  "@id": "https://corpusinitiative.com/datasets/us/co/usda-agcensus-2022-producer-race/",
+  "identifier": "us-co-usda-agcensus-2022-race",
+  "name": "Colorado farmers and ranchers by race, ethnicity and sex (2022 Census of Agriculture)",
+  "description": "Number of Colorado farm producers and farms, land and sales, for American Indian or Alaska Native, Asian, Black, Native Hawaiian or Pacific Islander, Hispanic, multiracial and white producers, statewide and for each county, from USDA's 2022 Census of Agriculture race, ethnicity and gender profiles.",
+  "url": "https://corpusinitiative.com/datasets/us/co/usda-agcensus-2022-producer-race/",
+  "sameAs": "https://www.nass.usda.gov/Publications/AgCensus/2022/",
+  "isBasedOn": "https://www.nass.usda.gov/Publications/AgCensus/2022/",
+  "creator": {
+    "@type": "Organization",
+    "name": "USDA National Agricultural Statistics Service",
+    "url": "https://www.nass.usda.gov/AgCensus/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "USDA National Agricultural Statistics Service"
+  },
+  "provider": {
+    "@type": "Organization",
+    "name": "Corpus Initiative",
+    "url": "https://corpusinitiative.com"
+  },
+  "license": "https://usda.gov/policies-and-links",
+  "citation": "U.S. Department of Agriculture, National Agricultural Statistics Service. 2022 Census of Agriculture, Race, Ethnicity and Gender Profiles: Colorado. Retrieved [date of retrieval] from https://www.nass.usda.gov/Publications/AgCensus/2022/. Accessed via the Corpus Initiative, ID us-co-usda-agcensus-2022-race.",
+  "creditText": "U.S. Department of Agriculture, National Agricultural Statistics Service. 2022 Census of Agriculture, Race, Ethnicity and Gender Profiles: Colorado. Retrieved [date of retrieval] from https://www.nass.usda.gov/Publications/AgCensus/2022/. Accessed via the Corpus Initiative, ID us-co-usda-agcensus-2022-race.",
+  "keywords": [
+    "Colorado",
+    "agriculture",
+    "farmers",
+    "ranchers",
+    "Census of Agriculture",
+    "race",
+    "ethnicity",
+    "economic",
+    "cultural",
+    "hispanic-latino",
+    "american-indian-alaska-native",
+    "native-hawaiian-pacific-islander",
+    "black-african-american",
+    "asian",
+    "multiracial",
+    "white-non-hispanic"
+  ],
+  "spatialCoverage": {
+    "@type": "Place",
+    "name": "Colorado",
+    "identifier": "US-CO"
+  },
+  "temporalCoverage": "2022/2022",
+  "datePublished": "2024-02",
+  "isAccessibleForFree": true,
+  "dct:conformsTo": "http://mlcommons.org/croissant/1.0",
+  "cr:citeAs": "U.S. Department of Agriculture, National Agricultural Statistics Service. 2022 Census of Agriculture, Race, Ethnicity and Gender Profiles: Colorado. Retrieved [date of retrieval] from https://www.nass.usda.gov/Publications/AgCensus/2022/. Accessed via the Corpus Initiative, ID us-co-usda-agcensus-2022-race.",
+  "distribution": [
+    {
+      "@type": "DataDownload",
+      "contentUrl": "https://nass.usda.gov/Publications/AgCensus/2022/Online_Resources/Race,_Ethnicity_and_Gender_Profiles/Colorado/cpd08000.pdf",
+      "encodingFormat": "text/html",
+      "description": "Hosted by the owner (link-only)"
+    }
+  ]
+}

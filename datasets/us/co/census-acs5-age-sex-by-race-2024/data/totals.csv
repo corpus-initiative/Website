@@ -1,0 +1,249 @@
+corpus_source_id,level,geoid,place,table,variable,label,group,estimate,margin_of_error
+us-co-census-acs5-b01001-race-2024,state,08,Colorado,B01001B,B01001B_001E,Estimate!!Total:,Black or African American alone,237409,3546
+us-co-census-acs5-b01001-race-2024,state,08,Colorado,B01001B,B01001B_002E,Estimate!!Total:!!Male:,Black or African American alone,125380,2144
+us-co-census-acs5-b01001-race-2024,state,08,Colorado,B01001B,B01001B_003E,Estimate!!Total:!!Male:!!Under 5 years,Black or African American alone,7472,682
+us-co-census-acs5-b01001-race-2024,state,08,Colorado,B01001B,B01001B_004E,Estimate!!Total:!!Male:!!5 to 9 years,Black or African American alone,7449,796
+us-co-census-acs5-b01001-race-2024,state,08,Colorado,B01001B,B01001B_005E,Estimate!!Total:!!Male:!!10 to 14 years,Black or African American alone,8209,793
+us-co-census-acs5-b01001-race-2024,state,08,Colorado,B01001B,B01001B_006E,Estimate!!Total:!!Male:!!15 to 17 years,Black or African American alone,4969,402
+us-co-census-acs5-b01001-race-2024,state,08,Colorado,B01001B,B01001B_007E,Estimate!!Total:!!Male:!!18 and 19 years,Black or African American alone,3544,425
+us-co-census-acs5-b01001-race-2024,state,08,Colorado,B01001B,B01001B_008E,Estimate!!Total:!!Male:!!20 to 24 years,Black or African American alone,9869,609
+us-co-census-acs5-b01001-race-2024,state,08,Colorado,B01001B,B01001B_009E,Estimate!!Total:!!Male:!!25 to 29 years,Black or African American alone,11407,739
+us-co-census-acs5-b01001-race-2024,state,08,Colorado,B01001B,B01001B_010E,Estimate!!Total:!!Male:!!30 to 34 years,Black or African American alone,13263,646
+us-co-census-acs5-b01001-race-2024,state,08,Colorado,B01001B,B01001B_011E,Estimate!!Total:!!Male:!!35 to 44 years,Black or African American alone,19642,686
+us-co-census-acs5-b01001-race-2024,state,08,Colorado,B01001B,B01001B_012E,Estimate!!Total:!!Male:!!45 to 54 years,Black or African American alone,15058,562
+us-co-census-acs5-b01001-race-2024,state,08,Colorado,B01001B,B01001B_013E,Estimate!!Total:!!Male:!!55 to 64 years,Black or African American alone,13156,379
+us-co-census-acs5-b01001-race-2024,state,08,Colorado,B01001B,B01001B_014E,Estimate!!Total:!!Male:!!65 to 74 years,Black or African American alone,8028,276
+us-co-census-acs5-b01001-race-2024,state,08,Colorado,B01001B,B01001B_015E,Estimate!!Total:!!Male:!!75 to 84 years,Black or African American alone,2758,251
+us-co-census-acs5-b01001-race-2024,state,08,Colorado,B01001B,B01001B_016E,Estimate!!Total:!!Male:!!85 years and over,Black or African American alone,556,228
+us-co-census-acs5-b01001-race-2024,state,08,Colorado,B01001B,B01001B_017E,Estimate!!Total:!!Female:,Black or African American alone,112029,2107
+us-co-census-acs5-b01001-race-2024,state,08,Colorado,B01001B,B01001B_018E,Estimate!!Total:!!Female:!!Under 5 years,Black or African American alone,7447,687
+us-co-census-acs5-b01001-race-2024,state,08,Colorado,B01001B,B01001B_019E,Estimate!!Total:!!Female:!!5 to 9 years,Black or African American alone,7163,863
+us-co-census-acs5-b01001-race-2024,state,08,Colorado,B01001B,B01001B_020E,Estimate!!Total:!!Female:!!10 to 14 years,Black or African American alone,9352,801
+us-co-census-acs5-b01001-race-2024,state,08,Colorado,B01001B,B01001B_021E,Estimate!!Total:!!Female:!!15 to 17 years,Black or African American alone,4466,443
+us-co-census-acs5-b01001-race-2024,state,08,Colorado,B01001B,B01001B_022E,Estimate!!Total:!!Female:!!18 and 19 years,Black or African American alone,2998,353
+us-co-census-acs5-b01001-race-2024,state,08,Colorado,B01001B,B01001B_023E,Estimate!!Total:!!Female:!!20 to 24 years,Black or African American alone,8268,588
+us-co-census-acs5-b01001-race-2024,state,08,Colorado,B01001B,B01001B_024E,Estimate!!Total:!!Female:!!25 to 29 years,Black or African American alone,9662,614
+us-co-census-acs5-b01001-race-2024,state,08,Colorado,B01001B,B01001B_025E,Estimate!!Total:!!Female:!!30 to 34 years,Black or African American alone,9390,479
+us-co-census-acs5-b01001-race-2024,state,08,Colorado,B01001B,B01001B_026E,Estimate!!Total:!!Female:!!35 to 44 years,Black or African American alone,15891,621
+us-co-census-acs5-b01001-race-2024,state,08,Colorado,B01001B,B01001B_027E,Estimate!!Total:!!Female:!!45 to 54 years,Black or African American alone,12706,497
+us-co-census-acs5-b01001-race-2024,state,08,Colorado,B01001B,B01001B_028E,Estimate!!Total:!!Female:!!55 to 64 years,Black or African American alone,11438,468
+us-co-census-acs5-b01001-race-2024,state,08,Colorado,B01001B,B01001B_029E,Estimate!!Total:!!Female:!!65 to 74 years,Black or African American alone,8328,267
+us-co-census-acs5-b01001-race-2024,state,08,Colorado,B01001B,B01001B_030E,Estimate!!Total:!!Female:!!75 to 84 years,Black or African American alone,3740,302
+us-co-census-acs5-b01001-race-2024,state,08,Colorado,B01001B,B01001B_031E,Estimate!!Total:!!Female:!!85 years and over,Black or African American alone,1180,295
+us-co-census-acs5-b01001-race-2024,state,08,Colorado,B01001C,B01001C_001E,Estimate!!Total:,American Indian and Alaska Native alone,61616,2942
+us-co-census-acs5-b01001-race-2024,state,08,Colorado,B01001C,B01001C_002E,Estimate!!Total:!!Male:,American Indian and Alaska Native alone,32299,1778
+us-co-census-acs5-b01001-race-2024,state,08,Colorado,B01001C,B01001C_003E,Estimate!!Total:!!Male:!!Under 5 years,American Indian and Alaska Native alone,2048,455
+us-co-census-acs5-b01001-race-2024,state,08,Colorado,B01001C,B01001C_004E,Estimate!!Total:!!Male:!!5 to 9 years,American Indian and Alaska Native alone,2013,388
+us-co-census-acs5-b01001-race-2024,state,08,Colorado,B01001C,B01001C_005E,Estimate!!Total:!!Male:!!10 to 14 years,American Indian and Alaska Native alone,1963,395
+us-co-census-acs5-b01001-race-2024,state,08,Colorado,B01001C,B01001C_006E,Estimate!!Total:!!Male:!!15 to 17 years,American Indian and Alaska Native alone,1592,362
+us-co-census-acs5-b01001-race-2024,state,08,Colorado,B01001C,B01001C_007E,Estimate!!Total:!!Male:!!18 and 19 years,American Indian and Alaska Native alone,1248,303
+us-co-census-acs5-b01001-race-2024,state,08,Colorado,B01001C,B01001C_008E,Estimate!!Total:!!Male:!!20 to 24 years,American Indian and Alaska Native alone,2229,403
+us-co-census-acs5-b01001-race-2024,state,08,Colorado,B01001C,B01001C_009E,Estimate!!Total:!!Male:!!25 to 29 years,American Indian and Alaska Native alone,3192,507
+us-co-census-acs5-b01001-race-2024,state,08,Colorado,B01001C,B01001C_010E,Estimate!!Total:!!Male:!!30 to 34 years,American Indian and Alaska Native alone,3105,498
+us-co-census-acs5-b01001-race-2024,state,08,Colorado,B01001C,B01001C_011E,Estimate!!Total:!!Male:!!35 to 44 years,American Indian and Alaska Native alone,4848,559
+us-co-census-acs5-b01001-race-2024,state,08,Colorado,B01001C,B01001C_012E,Estimate!!Total:!!Male:!!45 to 54 years,American Indian and Alaska Native alone,3966,500
+us-co-census-acs5-b01001-race-2024,state,08,Colorado,B01001C,B01001C_013E,Estimate!!Total:!!Male:!!55 to 64 years,American Indian and Alaska Native alone,3245,412
+us-co-census-acs5-b01001-race-2024,state,08,Colorado,B01001C,B01001C_014E,Estimate!!Total:!!Male:!!65 to 74 years,American Indian and Alaska Native alone,1897,295
+us-co-census-acs5-b01001-race-2024,state,08,Colorado,B01001C,B01001C_015E,Estimate!!Total:!!Male:!!75 to 84 years,American Indian and Alaska Native alone,795,219
+us-co-census-acs5-b01001-race-2024,state,08,Colorado,B01001C,B01001C_016E,Estimate!!Total:!!Male:!!85 years and over,American Indian and Alaska Native alone,158,179
+us-co-census-acs5-b01001-race-2024,state,08,Colorado,B01001C,B01001C_017E,Estimate!!Total:!!Female:,American Indian and Alaska Native alone,29317,1603
+us-co-census-acs5-b01001-race-2024,state,08,Colorado,B01001C,B01001C_018E,Estimate!!Total:!!Female:!!Under 5 years,American Indian and Alaska Native alone,1261,343
+us-co-census-acs5-b01001-race-2024,state,08,Colorado,B01001C,B01001C_019E,Estimate!!Total:!!Female:!!5 to 9 years,American Indian and Alaska Native alone,1636,357
+us-co-census-acs5-b01001-race-2024,state,08,Colorado,B01001C,B01001C_020E,Estimate!!Total:!!Female:!!10 to 14 years,American Indian and Alaska Native alone,2630,467
+us-co-census-acs5-b01001-race-2024,state,08,Colorado,B01001C,B01001C_021E,Estimate!!Total:!!Female:!!15 to 17 years,American Indian and Alaska Native alone,1083,279
+us-co-census-acs5-b01001-race-2024,state,08,Colorado,B01001C,B01001C_022E,Estimate!!Total:!!Female:!!18 and 19 years,American Indian and Alaska Native alone,1190,304
+us-co-census-acs5-b01001-race-2024,state,08,Colorado,B01001C,B01001C_023E,Estimate!!Total:!!Female:!!20 to 24 years,American Indian and Alaska Native alone,1880,375
+us-co-census-acs5-b01001-race-2024,state,08,Colorado,B01001C,B01001C_024E,Estimate!!Total:!!Female:!!25 to 29 years,American Indian and Alaska Native alone,2112,362
+us-co-census-acs5-b01001-race-2024,state,08,Colorado,B01001C,B01001C_025E,Estimate!!Total:!!Female:!!30 to 34 years,American Indian and Alaska Native alone,2421,393
+us-co-census-acs5-b01001-race-2024,state,08,Colorado,B01001C,B01001C_026E,Estimate!!Total:!!Female:!!35 to 44 years,American Indian and Alaska Native alone,4843,525
+us-co-census-acs5-b01001-race-2024,state,08,Colorado,B01001C,B01001C_027E,Estimate!!Total:!!Female:!!45 to 54 years,American Indian and Alaska Native alone,3522,462
+us-co-census-acs5-b01001-race-2024,state,08,Colorado,B01001C,B01001C_028E,Estimate!!Total:!!Female:!!55 to 64 years,American Indian and Alaska Native alone,3501,450
+us-co-census-acs5-b01001-race-2024,state,08,Colorado,B01001C,B01001C_029E,Estimate!!Total:!!Female:!!65 to 74 years,American Indian and Alaska Native alone,2355,288
+us-co-census-acs5-b01001-race-2024,state,08,Colorado,B01001C,B01001C_030E,Estimate!!Total:!!Female:!!75 to 84 years,American Indian and Alaska Native alone,626,222
+us-co-census-acs5-b01001-race-2024,state,08,Colorado,B01001C,B01001C_031E,Estimate!!Total:!!Female:!!85 years and over,American Indian and Alaska Native alone,257,188
+us-co-census-acs5-b01001-race-2024,state,08,Colorado,B01001D,B01001D_001E,Estimate!!Total:,Asian alone,192697,2501
+us-co-census-acs5-b01001-race-2024,state,08,Colorado,B01001D,B01001D_002E,Estimate!!Total:!!Male:,Asian alone,89116,1509
+us-co-census-acs5-b01001-race-2024,state,08,Colorado,B01001D,B01001D_003E,Estimate!!Total:!!Male:!!Under 5 years,Asian alone,4978,485
+us-co-census-acs5-b01001-race-2024,state,08,Colorado,B01001D,B01001D_004E,Estimate!!Total:!!Male:!!5 to 9 years,Asian alone,4175,482
+us-co-census-acs5-b01001-race-2024,state,08,Colorado,B01001D,B01001D_005E,Estimate!!Total:!!Male:!!10 to 14 years,Asian alone,4884,504
+us-co-census-acs5-b01001-race-2024,state,08,Colorado,B01001D,B01001D_006E,Estimate!!Total:!!Male:!!15 to 17 years,Asian alone,3093,296
+us-co-census-acs5-b01001-race-2024,state,08,Colorado,B01001D,B01001D_007E,Estimate!!Total:!!Male:!!18 and 19 years,Asian alone,2511,305
+us-co-census-acs5-b01001-race-2024,state,08,Colorado,B01001D,B01001D_008E,Estimate!!Total:!!Male:!!20 to 24 years,Asian alone,6740,473
+us-co-census-acs5-b01001-race-2024,state,08,Colorado,B01001D,B01001D_009E,Estimate!!Total:!!Male:!!25 to 29 years,Asian alone,7921,432
+us-co-census-acs5-b01001-race-2024,state,08,Colorado,B01001D,B01001D_010E,Estimate!!Total:!!Male:!!30 to 34 years,Asian alone,9041,453
+us-co-census-acs5-b01001-race-2024,state,08,Colorado,B01001D,B01001D_011E,Estimate!!Total:!!Male:!!35 to 44 years,Asian alone,16279,535
+us-co-census-acs5-b01001-race-2024,state,08,Colorado,B01001D,B01001D_012E,Estimate!!Total:!!Male:!!45 to 54 years,Asian alone,12084,445
+us-co-census-acs5-b01001-race-2024,state,08,Colorado,B01001D,B01001D_013E,Estimate!!Total:!!Male:!!55 to 64 years,Asian alone,8593,337
+us-co-census-acs5-b01001-race-2024,state,08,Colorado,B01001D,B01001D_014E,Estimate!!Total:!!Male:!!65 to 74 years,Asian alone,5271,298
+us-co-census-acs5-b01001-race-2024,state,08,Colorado,B01001D,B01001D_015E,Estimate!!Total:!!Male:!!75 to 84 years,Asian alone,2815,259
+us-co-census-acs5-b01001-race-2024,state,08,Colorado,B01001D,B01001D_016E,Estimate!!Total:!!Male:!!85 years and over,Asian alone,731,227
+us-co-census-acs5-b01001-race-2024,state,08,Colorado,B01001D,B01001D_017E,Estimate!!Total:!!Female:,Asian alone,103581,1587
+us-co-census-acs5-b01001-race-2024,state,08,Colorado,B01001D,B01001D_018E,Estimate!!Total:!!Female:!!Under 5 years,Asian alone,4672,537
+us-co-census-acs5-b01001-race-2024,state,08,Colorado,B01001D,B01001D_019E,Estimate!!Total:!!Female:!!5 to 9 years,Asian alone,4482,513
+us-co-census-acs5-b01001-race-2024,state,08,Colorado,B01001D,B01001D_020E,Estimate!!Total:!!Female:!!10 to 14 years,Asian alone,5168,523
+us-co-census-acs5-b01001-race-2024,state,08,Colorado,B01001D,B01001D_021E,Estimate!!Total:!!Female:!!15 to 17 years,Asian alone,3201,312
+us-co-census-acs5-b01001-race-2024,state,08,Colorado,B01001D,B01001D_022E,Estimate!!Total:!!Female:!!18 and 19 years,Asian alone,2194,270
+us-co-census-acs5-b01001-race-2024,state,08,Colorado,B01001D,B01001D_023E,Estimate!!Total:!!Female:!!20 to 24 years,Asian alone,6956,438
+us-co-census-acs5-b01001-race-2024,state,08,Colorado,B01001D,B01001D_024E,Estimate!!Total:!!Female:!!25 to 29 years,Asian alone,8221,453
+us-co-census-acs5-b01001-race-2024,state,08,Colorado,B01001D,B01001D_025E,Estimate!!Total:!!Female:!!30 to 34 years,Asian alone,9742,412
+us-co-census-acs5-b01001-race-2024,state,08,Colorado,B01001D,B01001D_026E,Estimate!!Total:!!Female:!!35 to 44 years,Asian alone,19207,603
+us-co-census-acs5-b01001-race-2024,state,08,Colorado,B01001D,B01001D_027E,Estimate!!Total:!!Female:!!45 to 54 years,Asian alone,15580,436
+us-co-census-acs5-b01001-race-2024,state,08,Colorado,B01001D,B01001D_028E,Estimate!!Total:!!Female:!!55 to 64 years,Asian alone,11017,367
+us-co-census-acs5-b01001-race-2024,state,08,Colorado,B01001D,B01001D_029E,Estimate!!Total:!!Female:!!65 to 74 years,Asian alone,7912,295
+us-co-census-acs5-b01001-race-2024,state,08,Colorado,B01001D,B01001D_030E,Estimate!!Total:!!Female:!!75 to 84 years,Asian alone,3949,302
+us-co-census-acs5-b01001-race-2024,state,08,Colorado,B01001D,B01001D_031E,Estimate!!Total:!!Female:!!85 years and over,Asian alone,1280,287
+us-co-census-acs5-b01001-race-2024,state,08,Colorado,B01001E,B01001E_001E,Estimate!!Total:,Native Hawaiian and Other Pacific Islander alone,8887,767
+us-co-census-acs5-b01001-race-2024,state,08,Colorado,B01001E,B01001E_002E,Estimate!!Total:!!Male:,Native Hawaiian and Other Pacific Islander alone,4662,545
+us-co-census-acs5-b01001-race-2024,state,08,Colorado,B01001E,B01001E_003E,Estimate!!Total:!!Male:!!Under 5 years,Native Hawaiian and Other Pacific Islander alone,324,246
+us-co-census-acs5-b01001-race-2024,state,08,Colorado,B01001E,B01001E_004E,Estimate!!Total:!!Male:!!5 to 9 years,Native Hawaiian and Other Pacific Islander alone,227,202
+us-co-census-acs5-b01001-race-2024,state,08,Colorado,B01001E,B01001E_005E,Estimate!!Total:!!Male:!!10 to 14 years,Native Hawaiian and Other Pacific Islander alone,171,193
+us-co-census-acs5-b01001-race-2024,state,08,Colorado,B01001E,B01001E_006E,Estimate!!Total:!!Male:!!15 to 17 years,Native Hawaiian and Other Pacific Islander alone,145,187
+us-co-census-acs5-b01001-race-2024,state,08,Colorado,B01001E,B01001E_007E,Estimate!!Total:!!Male:!!18 and 19 years,Native Hawaiian and Other Pacific Islander alone,227,191
+us-co-census-acs5-b01001-race-2024,state,08,Colorado,B01001E,B01001E_008E,Estimate!!Total:!!Male:!!20 to 24 years,Native Hawaiian and Other Pacific Islander alone,414,223
+us-co-census-acs5-b01001-race-2024,state,08,Colorado,B01001E,B01001E_009E,Estimate!!Total:!!Male:!!25 to 29 years,Native Hawaiian and Other Pacific Islander alone,529,371
+us-co-census-acs5-b01001-race-2024,state,08,Colorado,B01001E,B01001E_010E,Estimate!!Total:!!Male:!!30 to 34 years,Native Hawaiian and Other Pacific Islander alone,503,234
+us-co-census-acs5-b01001-race-2024,state,08,Colorado,B01001E,B01001E_011E,Estimate!!Total:!!Male:!!35 to 44 years,Native Hawaiian and Other Pacific Islander alone,835,267
+us-co-census-acs5-b01001-race-2024,state,08,Colorado,B01001E,B01001E_012E,Estimate!!Total:!!Male:!!45 to 54 years,Native Hawaiian and Other Pacific Islander alone,471,229
+us-co-census-acs5-b01001-race-2024,state,08,Colorado,B01001E,B01001E_013E,Estimate!!Total:!!Male:!!55 to 64 years,Native Hawaiian and Other Pacific Islander alone,568,264
+us-co-census-acs5-b01001-race-2024,state,08,Colorado,B01001E,B01001E_014E,Estimate!!Total:!!Male:!!65 to 74 years,Native Hawaiian and Other Pacific Islander alone,150,201
+us-co-census-acs5-b01001-race-2024,state,08,Colorado,B01001E,B01001E_015E,Estimate!!Total:!!Male:!!75 to 84 years,Native Hawaiian and Other Pacific Islander alone,40,187
+us-co-census-acs5-b01001-race-2024,state,08,Colorado,B01001E,B01001E_016E,Estimate!!Total:!!Male:!!85 years and over,Native Hawaiian and Other Pacific Islander alone,58,190
+us-co-census-acs5-b01001-race-2024,state,08,Colorado,B01001E,B01001E_017E,Estimate!!Total:!!Female:,Native Hawaiian and Other Pacific Islander alone,4225,512
+us-co-census-acs5-b01001-race-2024,state,08,Colorado,B01001E,B01001E_018E,Estimate!!Total:!!Female:!!Under 5 years,Native Hawaiian and Other Pacific Islander alone,137,189
+us-co-census-acs5-b01001-race-2024,state,08,Colorado,B01001E,B01001E_019E,Estimate!!Total:!!Female:!!5 to 9 years,Native Hawaiian and Other Pacific Islander alone,209,197
+us-co-census-acs5-b01001-race-2024,state,08,Colorado,B01001E,B01001E_020E,Estimate!!Total:!!Female:!!10 to 14 years,Native Hawaiian and Other Pacific Islander alone,501,248
+us-co-census-acs5-b01001-race-2024,state,08,Colorado,B01001E,B01001E_021E,Estimate!!Total:!!Female:!!15 to 17 years,Native Hawaiian and Other Pacific Islander alone,165,200
+us-co-census-acs5-b01001-race-2024,state,08,Colorado,B01001E,B01001E_022E,Estimate!!Total:!!Female:!!18 and 19 years,Native Hawaiian and Other Pacific Islander alone,92,191
+us-co-census-acs5-b01001-race-2024,state,08,Colorado,B01001E,B01001E_023E,Estimate!!Total:!!Female:!!20 to 24 years,Native Hawaiian and Other Pacific Islander alone,472,222
+us-co-census-acs5-b01001-race-2024,state,08,Colorado,B01001E,B01001E_024E,Estimate!!Total:!!Female:!!25 to 29 years,Native Hawaiian and Other Pacific Islander alone,321,207
+us-co-census-acs5-b01001-race-2024,state,08,Colorado,B01001E,B01001E_025E,Estimate!!Total:!!Female:!!30 to 34 years,Native Hawaiian and Other Pacific Islander alone,307,204
+us-co-census-acs5-b01001-race-2024,state,08,Colorado,B01001E,B01001E_026E,Estimate!!Total:!!Female:!!35 to 44 years,Native Hawaiian and Other Pacific Islander alone,311,199
+us-co-census-acs5-b01001-race-2024,state,08,Colorado,B01001E,B01001E_027E,Estimate!!Total:!!Female:!!45 to 54 years,Native Hawaiian and Other Pacific Islander alone,624,239
+us-co-census-acs5-b01001-race-2024,state,08,Colorado,B01001E,B01001E_028E,Estimate!!Total:!!Female:!!55 to 64 years,Native Hawaiian and Other Pacific Islander alone,234,184
+us-co-census-acs5-b01001-race-2024,state,08,Colorado,B01001E,B01001E_029E,Estimate!!Total:!!Female:!!65 to 74 years,Native Hawaiian and Other Pacific Islander alone,526,226
+us-co-census-acs5-b01001-race-2024,state,08,Colorado,B01001E,B01001E_030E,Estimate!!Total:!!Female:!!75 to 84 years,Native Hawaiian and Other Pacific Islander alone,326,240
+us-co-census-acs5-b01001-race-2024,state,08,Colorado,B01001E,B01001E_031E,Estimate!!Total:!!Female:!!85 years and over,Native Hawaiian and Other Pacific Islander alone,0,189
+us-co-census-acs5-b01001-race-2024,state,08,Colorado,B01001F,B01001F_001E,Estimate!!Total:,Some other race alone,354592,8152
+us-co-census-acs5-b01001-race-2024,state,08,Colorado,B01001F,B01001F_002E,Estimate!!Total:!!Male:,Some other race alone,185138,4727
+us-co-census-acs5-b01001-race-2024,state,08,Colorado,B01001F,B01001F_003E,Estimate!!Total:!!Male:!!Under 5 years,Some other race alone,10429,1049
+us-co-census-acs5-b01001-race-2024,state,08,Colorado,B01001F,B01001F_004E,Estimate!!Total:!!Male:!!5 to 9 years,Some other race alone,11108,926
+us-co-census-acs5-b01001-race-2024,state,08,Colorado,B01001F,B01001F_005E,Estimate!!Total:!!Male:!!10 to 14 years,Some other race alone,14476,1190
+us-co-census-acs5-b01001-race-2024,state,08,Colorado,B01001F,B01001F_006E,Estimate!!Total:!!Male:!!15 to 17 years,Some other race alone,9548,772
+us-co-census-acs5-b01001-race-2024,state,08,Colorado,B01001F,B01001F_007E,Estimate!!Total:!!Male:!!18 and 19 years,Some other race alone,6271,702
+us-co-census-acs5-b01001-race-2024,state,08,Colorado,B01001F,B01001F_008E,Estimate!!Total:!!Male:!!20 to 24 years,Some other race alone,14707,1050
+us-co-census-acs5-b01001-race-2024,state,08,Colorado,B01001F,B01001F_009E,Estimate!!Total:!!Male:!!25 to 29 years,Some other race alone,15979,1033
+us-co-census-acs5-b01001-race-2024,state,08,Colorado,B01001F,B01001F_010E,Estimate!!Total:!!Male:!!30 to 34 years,Some other race alone,15634,1053
+us-co-census-acs5-b01001-race-2024,state,08,Colorado,B01001F,B01001F_011E,Estimate!!Total:!!Male:!!35 to 44 years,Some other race alone,30263,1499
+us-co-census-acs5-b01001-race-2024,state,08,Colorado,B01001F,B01001F_012E,Estimate!!Total:!!Male:!!45 to 54 years,Some other race alone,24571,1292
+us-co-census-acs5-b01001-race-2024,state,08,Colorado,B01001F,B01001F_013E,Estimate!!Total:!!Male:!!55 to 64 years,Some other race alone,16563,1012
+us-co-census-acs5-b01001-race-2024,state,08,Colorado,B01001F,B01001F_014E,Estimate!!Total:!!Male:!!65 to 74 years,Some other race alone,10688,754
+us-co-census-acs5-b01001-race-2024,state,08,Colorado,B01001F,B01001F_015E,Estimate!!Total:!!Male:!!75 to 84 years,Some other race alone,3784,516
+us-co-census-acs5-b01001-race-2024,state,08,Colorado,B01001F,B01001F_016E,Estimate!!Total:!!Male:!!85 years and over,Some other race alone,1117,286
+us-co-census-acs5-b01001-race-2024,state,08,Colorado,B01001F,B01001F_017E,Estimate!!Total:!!Female:,Some other race alone,169454,4430
+us-co-census-acs5-b01001-race-2024,state,08,Colorado,B01001F,B01001F_018E,Estimate!!Total:!!Female:!!Under 5 years,Some other race alone,10942,1035
+us-co-census-acs5-b01001-race-2024,state,08,Colorado,B01001F,B01001F_019E,Estimate!!Total:!!Female:!!5 to 9 years,Some other race alone,11164,1022
+us-co-census-acs5-b01001-race-2024,state,08,Colorado,B01001F,B01001F_020E,Estimate!!Total:!!Female:!!10 to 14 years,Some other race alone,13494,1006
+us-co-census-acs5-b01001-race-2024,state,08,Colorado,B01001F,B01001F_021E,Estimate!!Total:!!Female:!!15 to 17 years,Some other race alone,8829,791
+us-co-census-acs5-b01001-race-2024,state,08,Colorado,B01001F,B01001F_022E,Estimate!!Total:!!Female:!!18 and 19 years,Some other race alone,5195,557
+us-co-census-acs5-b01001-race-2024,state,08,Colorado,B01001F,B01001F_023E,Estimate!!Total:!!Female:!!20 to 24 years,Some other race alone,14044,1086
+us-co-census-acs5-b01001-race-2024,state,08,Colorado,B01001F,B01001F_024E,Estimate!!Total:!!Female:!!25 to 29 years,Some other race alone,13963,1022
+us-co-census-acs5-b01001-race-2024,state,08,Colorado,B01001F,B01001F_025E,Estimate!!Total:!!Female:!!30 to 34 years,Some other race alone,12654,893
+us-co-census-acs5-b01001-race-2024,state,08,Colorado,B01001F,B01001F_026E,Estimate!!Total:!!Female:!!35 to 44 years,Some other race alone,24413,1275
+us-co-census-acs5-b01001-race-2024,state,08,Colorado,B01001F,B01001F_027E,Estimate!!Total:!!Female:!!45 to 54 years,Some other race alone,20360,1129
+us-co-census-acs5-b01001-race-2024,state,08,Colorado,B01001F,B01001F_028E,Estimate!!Total:!!Female:!!55 to 64 years,Some other race alone,15382,912
+us-co-census-acs5-b01001-race-2024,state,08,Colorado,B01001F,B01001F_029E,Estimate!!Total:!!Female:!!65 to 74 years,Some other race alone,12146,823
+us-co-census-acs5-b01001-race-2024,state,08,Colorado,B01001F,B01001F_030E,Estimate!!Total:!!Female:!!75 to 84 years,Some other race alone,5260,520
+us-co-census-acs5-b01001-race-2024,state,08,Colorado,B01001F,B01001F_031E,Estimate!!Total:!!Female:!!85 years and over,Some other race alone,1608,320
+us-co-census-acs5-b01001-race-2024,state,08,Colorado,B01001G,B01001G_001E,Estimate!!Total:,Two or more races,873228,10156
+us-co-census-acs5-b01001-race-2024,state,08,Colorado,B01001G,B01001G_002E,Estimate!!Total:!!Male:,Two or more races,448440,5945
+us-co-census-acs5-b01001-race-2024,state,08,Colorado,B01001G,B01001G_003E,Estimate!!Total:!!Male:!!Under 5 years,Two or more races,40699,1564
+us-co-census-acs5-b01001-race-2024,state,08,Colorado,B01001G,B01001G_004E,Estimate!!Total:!!Male:!!5 to 9 years,Two or more races,38652,1652
+us-co-census-acs5-b01001-race-2024,state,08,Colorado,B01001G,B01001G_005E,Estimate!!Total:!!Male:!!10 to 14 years,Two or more races,42645,1728
+us-co-census-acs5-b01001-race-2024,state,08,Colorado,B01001G,B01001G_006E,Estimate!!Total:!!Male:!!15 to 17 years,Two or more races,24350,1137
+us-co-census-acs5-b01001-race-2024,state,08,Colorado,B01001G,B01001G_007E,Estimate!!Total:!!Male:!!18 and 19 years,Two or more races,15050,897
+us-co-census-acs5-b01001-race-2024,state,08,Colorado,B01001G,B01001G_008E,Estimate!!Total:!!Male:!!20 to 24 years,Two or more races,35061,1395
+us-co-census-acs5-b01001-race-2024,state,08,Colorado,B01001G,B01001G_009E,Estimate!!Total:!!Male:!!25 to 29 years,Two or more races,36392,1614
+us-co-census-acs5-b01001-race-2024,state,08,Colorado,B01001G,B01001G_010E,Estimate!!Total:!!Male:!!30 to 34 years,Two or more races,34874,1358
+us-co-census-acs5-b01001-race-2024,state,08,Colorado,B01001G,B01001G_011E,Estimate!!Total:!!Male:!!35 to 44 years,Two or more races,66413,1973
+us-co-census-acs5-b01001-race-2024,state,08,Colorado,B01001G,B01001G_012E,Estimate!!Total:!!Male:!!45 to 54 years,Two or more races,49073,1641
+us-co-census-acs5-b01001-race-2024,state,08,Colorado,B01001G,B01001G_013E,Estimate!!Total:!!Male:!!55 to 64 years,Two or more races,35805,1244
+us-co-census-acs5-b01001-race-2024,state,08,Colorado,B01001G,B01001G_014E,Estimate!!Total:!!Male:!!65 to 74 years,Two or more races,20242,940
+us-co-census-acs5-b01001-race-2024,state,08,Colorado,B01001G,B01001G_015E,Estimate!!Total:!!Male:!!75 to 84 years,Two or more races,7371,607
+us-co-census-acs5-b01001-race-2024,state,08,Colorado,B01001G,B01001G_016E,Estimate!!Total:!!Male:!!85 years and over,Two or more races,1813,305
+us-co-census-acs5-b01001-race-2024,state,08,Colorado,B01001G,B01001G_017E,Estimate!!Total:!!Female:,Two or more races,424788,5826
+us-co-census-acs5-b01001-race-2024,state,08,Colorado,B01001G,B01001G_018E,Estimate!!Total:!!Female:!!Under 5 years,Two or more races,38804,1545
+us-co-census-acs5-b01001-race-2024,state,08,Colorado,B01001G,B01001G_019E,Estimate!!Total:!!Female:!!5 to 9 years,Two or more races,35673,1596
+us-co-census-acs5-b01001-race-2024,state,08,Colorado,B01001G,B01001G_020E,Estimate!!Total:!!Female:!!10 to 14 years,Two or more races,40078,1626
+us-co-census-acs5-b01001-race-2024,state,08,Colorado,B01001G,B01001G_021E,Estimate!!Total:!!Female:!!15 to 17 years,Two or more races,24538,1037
+us-co-census-acs5-b01001-race-2024,state,08,Colorado,B01001G,B01001G_022E,Estimate!!Total:!!Female:!!18 and 19 years,Two or more races,13798,748
+us-co-census-acs5-b01001-race-2024,state,08,Colorado,B01001G,B01001G_023E,Estimate!!Total:!!Female:!!20 to 24 years,Two or more races,32233,1375
+us-co-census-acs5-b01001-race-2024,state,08,Colorado,B01001G,B01001G_024E,Estimate!!Total:!!Female:!!25 to 29 years,Two or more races,32186,1378
+us-co-census-acs5-b01001-race-2024,state,08,Colorado,B01001G,B01001G_025E,Estimate!!Total:!!Female:!!30 to 34 years,Two or more races,31964,1290
+us-co-census-acs5-b01001-race-2024,state,08,Colorado,B01001G,B01001G_026E,Estimate!!Total:!!Female:!!35 to 44 years,Two or more races,58825,1816
+us-co-census-acs5-b01001-race-2024,state,08,Colorado,B01001G,B01001G_027E,Estimate!!Total:!!Female:!!45 to 54 years,Two or more races,46333,1411
+us-co-census-acs5-b01001-race-2024,state,08,Colorado,B01001G,B01001G_028E,Estimate!!Total:!!Female:!!55 to 64 years,Two or more races,36786,1285
+us-co-census-acs5-b01001-race-2024,state,08,Colorado,B01001G,B01001G_029E,Estimate!!Total:!!Female:!!65 to 74 years,Two or more races,21130,936
+us-co-census-acs5-b01001-race-2024,state,08,Colorado,B01001G,B01001G_030E,Estimate!!Total:!!Female:!!75 to 84 years,Two or more races,9363,717
+us-co-census-acs5-b01001-race-2024,state,08,Colorado,B01001G,B01001G_031E,Estimate!!Total:!!Female:!!85 years and over,Two or more races,3077,438
+us-co-census-acs5-b01001-race-2024,state,08,Colorado,B01001H,B01001H_001E,Estimate!!Total:,"White alone, not Hispanic or Latino",3797912,3826
+us-co-census-acs5-b01001-race-2024,state,08,Colorado,B01001H,B01001H_002E,Estimate!!Total:!!Male:,"White alone, not Hispanic or Latino",1918355,2437
+us-co-census-acs5-b01001-race-2024,state,08,Colorado,B01001H,B01001H_003E,Estimate!!Total:!!Male:!!Under 5 years,"White alone, not Hispanic or Latino",76549,490
+us-co-census-acs5-b01001-race-2024,state,08,Colorado,B01001H,B01001H_004E,Estimate!!Total:!!Male:!!5 to 9 years,"White alone, not Hispanic or Latino",90467,1804
+us-co-census-acs5-b01001-race-2024,state,08,Colorado,B01001H,B01001H_005E,Estimate!!Total:!!Male:!!10 to 14 years,"White alone, not Hispanic or Latino",97456,1771
+us-co-census-acs5-b01001-race-2024,state,08,Colorado,B01001H,B01001H_006E,Estimate!!Total:!!Male:!!15 to 17 years,"White alone, not Hispanic or Latino",62417,513
+us-co-census-acs5-b01001-race-2024,state,08,Colorado,B01001H,B01001H_007E,Estimate!!Total:!!Male:!!18 and 19 years,"White alone, not Hispanic or Latino",44907,396
+us-co-census-acs5-b01001-race-2024,state,08,Colorado,B01001H,B01001H_008E,Estimate!!Total:!!Male:!!20 to 24 years,"White alone, not Hispanic or Latino",114989,652
+us-co-census-acs5-b01001-race-2024,state,08,Colorado,B01001H,B01001H_009E,Estimate!!Total:!!Male:!!25 to 29 years,"White alone, not Hispanic or Latino",142638,709
+us-co-census-acs5-b01001-race-2024,state,08,Colorado,B01001H,B01001H_010E,Estimate!!Total:!!Male:!!30 to 34 years,"White alone, not Hispanic or Latino",157165,533
+us-co-census-acs5-b01001-race-2024,state,08,Colorado,B01001H,B01001H_011E,Estimate!!Total:!!Male:!!35 to 44 years,"White alone, not Hispanic or Latino",284692,821
+us-co-census-acs5-b01001-race-2024,state,08,Colorado,B01001H,B01001H_012E,Estimate!!Total:!!Male:!!45 to 54 years,"White alone, not Hispanic or Latino",247096,733
+us-co-census-acs5-b01001-race-2024,state,08,Colorado,B01001H,B01001H_013E,Estimate!!Total:!!Male:!!55 to 64 years,"White alone, not Hispanic or Latino",253960,722
+us-co-census-acs5-b01001-race-2024,state,08,Colorado,B01001H,B01001H_014E,Estimate!!Total:!!Male:!!65 to 74 years,"White alone, not Hispanic or Latino",219650,474
+us-co-census-acs5-b01001-race-2024,state,08,Colorado,B01001H,B01001H_015E,Estimate!!Total:!!Male:!!75 to 84 years,"White alone, not Hispanic or Latino",94708,1139
+us-co-census-acs5-b01001-race-2024,state,08,Colorado,B01001H,B01001H_016E,Estimate!!Total:!!Male:!!85 years and over,"White alone, not Hispanic or Latino",31661,1112
+us-co-census-acs5-b01001-race-2024,state,08,Colorado,B01001H,B01001H_017E,Estimate!!Total:!!Female:,"White alone, not Hispanic or Latino",1879557,2069
+us-co-census-acs5-b01001-race-2024,state,08,Colorado,B01001H,B01001H_018E,Estimate!!Total:!!Female:!!Under 5 years,"White alone, not Hispanic or Latino",73169,448
+us-co-census-acs5-b01001-race-2024,state,08,Colorado,B01001H,B01001H_019E,Estimate!!Total:!!Female:!!5 to 9 years,"White alone, not Hispanic or Latino",85986,1759
+us-co-census-acs5-b01001-race-2024,state,08,Colorado,B01001H,B01001H_020E,Estimate!!Total:!!Female:!!10 to 14 years,"White alone, not Hispanic or Latino",92372,1755
+us-co-census-acs5-b01001-race-2024,state,08,Colorado,B01001H,B01001H_021E,Estimate!!Total:!!Female:!!15 to 17 years,"White alone, not Hispanic or Latino",57958,432
+us-co-census-acs5-b01001-race-2024,state,08,Colorado,B01001H,B01001H_022E,Estimate!!Total:!!Female:!!18 and 19 years,"White alone, not Hispanic or Latino",40441,476
+us-co-census-acs5-b01001-race-2024,state,08,Colorado,B01001H,B01001H_023E,Estimate!!Total:!!Female:!!20 to 24 years,"White alone, not Hispanic or Latino",104208,571
+us-co-census-acs5-b01001-race-2024,state,08,Colorado,B01001H,B01001H_024E,Estimate!!Total:!!Female:!!25 to 29 years,"White alone, not Hispanic or Latino",131825,571
+us-co-census-acs5-b01001-race-2024,state,08,Colorado,B01001H,B01001H_025E,Estimate!!Total:!!Female:!!30 to 34 years,"White alone, not Hispanic or Latino",143674,537
+us-co-census-acs5-b01001-race-2024,state,08,Colorado,B01001H,B01001H_026E,Estimate!!Total:!!Female:!!35 to 44 years,"White alone, not Hispanic or Latino",264457,739
+us-co-census-acs5-b01001-race-2024,state,08,Colorado,B01001H,B01001H_027E,Estimate!!Total:!!Female:!!45 to 54 years,"White alone, not Hispanic or Latino",230741,625
+us-co-census-acs5-b01001-race-2024,state,08,Colorado,B01001H,B01001H_028E,Estimate!!Total:!!Female:!!55 to 64 years,"White alone, not Hispanic or Latino",258575,679
+us-co-census-acs5-b01001-race-2024,state,08,Colorado,B01001H,B01001H_029E,Estimate!!Total:!!Female:!!65 to 74 years,"White alone, not Hispanic or Latino",234739,584
+us-co-census-acs5-b01001-race-2024,state,08,Colorado,B01001H,B01001H_030E,Estimate!!Total:!!Female:!!75 to 84 years,"White alone, not Hispanic or Latino",113867,1413
+us-co-census-acs5-b01001-race-2024,state,08,Colorado,B01001H,B01001H_031E,Estimate!!Total:!!Female:!!85 years and over,"White alone, not Hispanic or Latino",47545,1384
+us-co-census-acs5-b01001-race-2024,state,08,Colorado,B01001I,B01001I_001E,Estimate!!Total:,Hispanic or Latino,1320937,559
+us-co-census-acs5-b01001-race-2024,state,08,Colorado,B01001I,B01001I_002E,Estimate!!Total:!!Male:,Hispanic or Latino,675228,698
+us-co-census-acs5-b01001-race-2024,state,08,Colorado,B01001I,B01001I_003E,Estimate!!Total:!!Male:!!Under 5 years,Hispanic or Latino,56365,378
+us-co-census-acs5-b01001-race-2024,state,08,Colorado,B01001I,B01001I_004E,Estimate!!Total:!!Male:!!5 to 9 years,Hispanic or Latino,51714,1551
+us-co-census-acs5-b01001-race-2024,state,08,Colorado,B01001I,B01001I_005E,Estimate!!Total:!!Male:!!10 to 14 years,Hispanic or Latino,61443,1546
+us-co-census-acs5-b01001-race-2024,state,08,Colorado,B01001I,B01001I_006E,Estimate!!Total:!!Male:!!15 to 17 years,Hispanic or Latino,37716,542
+us-co-census-acs5-b01001-race-2024,state,08,Colorado,B01001I,B01001I_007E,Estimate!!Total:!!Male:!!18 and 19 years,Hispanic or Latino,24174,509
+us-co-census-acs5-b01001-race-2024,state,08,Colorado,B01001I,B01001I_008E,Estimate!!Total:!!Male:!!20 to 24 years,Hispanic or Latino,56628,438
+us-co-census-acs5-b01001-race-2024,state,08,Colorado,B01001I,B01001I_009E,Estimate!!Total:!!Male:!!25 to 29 years,Hispanic or Latino,57467,531
+us-co-census-acs5-b01001-race-2024,state,08,Colorado,B01001I,B01001I_010E,Estimate!!Total:!!Male:!!30 to 34 years,Hispanic or Latino,55202,430
+us-co-census-acs5-b01001-race-2024,state,08,Colorado,B01001I,B01001I_011E,Estimate!!Total:!!Male:!!35 to 44 years,Hispanic or Latino,101928,667
+us-co-census-acs5-b01001-race-2024,state,08,Colorado,B01001I,B01001I_012E,Estimate!!Total:!!Male:!!45 to 54 years,Hispanic or Latino,75095,596
+us-co-census-acs5-b01001-race-2024,state,08,Colorado,B01001I,B01001I_013E,Estimate!!Total:!!Male:!!55 to 64 years,Hispanic or Latino,52249,434
+us-co-census-acs5-b01001-race-2024,state,08,Colorado,B01001I,B01001I_014E,Estimate!!Total:!!Male:!!65 to 74 years,Hispanic or Latino,30149,333
+us-co-census-acs5-b01001-race-2024,state,08,Colorado,B01001I,B01001I_015E,Estimate!!Total:!!Male:!!75 to 84 years,Hispanic or Latino,11742,535
+us-co-census-acs5-b01001-race-2024,state,08,Colorado,B01001I,B01001I_016E,Estimate!!Total:!!Male:!!85 years and over,Hispanic or Latino,3356,420
+us-co-census-acs5-b01001-race-2024,state,08,Colorado,B01001I,B01001I_017E,Estimate!!Total:!!Female:,Hispanic or Latino,645709,686
+us-co-census-acs5-b01001-race-2024,state,08,Colorado,B01001I,B01001I_018E,Estimate!!Total:!!Female:!!Under 5 years,Hispanic or Latino,53912,375
+us-co-census-acs5-b01001-race-2024,state,08,Colorado,B01001I,B01001I_019E,Estimate!!Total:!!Female:!!5 to 9 years,Hispanic or Latino,51722,1488
+us-co-census-acs5-b01001-race-2024,state,08,Colorado,B01001I,B01001I_020E,Estimate!!Total:!!Female:!!10 to 14 years,Hispanic or Latino,56633,1491
+us-co-census-acs5-b01001-race-2024,state,08,Colorado,B01001I,B01001I_021E,Estimate!!Total:!!Female:!!15 to 17 years,Hispanic or Latino,34698,394
+us-co-census-acs5-b01001-race-2024,state,08,Colorado,B01001I,B01001I_022E,Estimate!!Total:!!Female:!!18 and 19 years,Hispanic or Latino,22234,340
+us-co-census-acs5-b01001-race-2024,state,08,Colorado,B01001I,B01001I_023E,Estimate!!Total:!!Female:!!20 to 24 years,Hispanic or Latino,54296,468
+us-co-census-acs5-b01001-race-2024,state,08,Colorado,B01001I,B01001I_024E,Estimate!!Total:!!Female:!!25 to 29 years,Hispanic or Latino,52185,431
+us-co-census-acs5-b01001-race-2024,state,08,Colorado,B01001I,B01001I_025E,Estimate!!Total:!!Female:!!30 to 34 years,Hispanic or Latino,49986,347
+us-co-census-acs5-b01001-race-2024,state,08,Colorado,B01001I,B01001I_026E,Estimate!!Total:!!Female:!!35 to 44 years,Hispanic or Latino,91236,556
+us-co-census-acs5-b01001-race-2024,state,08,Colorado,B01001I,B01001I_027E,Estimate!!Total:!!Female:!!45 to 54 years,Hispanic or Latino,71895,508
+us-co-census-acs5-b01001-race-2024,state,08,Colorado,B01001I,B01001I_028E,Estimate!!Total:!!Female:!!55 to 64 years,Hispanic or Latino,53529,388
+us-co-census-acs5-b01001-race-2024,state,08,Colorado,B01001I,B01001I_029E,Estimate!!Total:!!Female:!!65 to 74 years,Hispanic or Latino,32755,323
+us-co-census-acs5-b01001-race-2024,state,08,Colorado,B01001I,B01001I_030E,Estimate!!Total:!!Female:!!75 to 84 years,Hispanic or Latino,15690,611
+us-co-census-acs5-b01001-race-2024,state,08,Colorado,B01001I,B01001I_031E,Estimate!!Total:!!Female:!!85 years and over,Hispanic or Latino,4938,524

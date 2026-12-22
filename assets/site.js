@@ -26,8 +26,18 @@
     const tip = $('#maptip'), bars = $('#mapbars'), max = $('#mapmax'), head = $('#maphead');
     const fmt = v => (v >= 10 ? v.toFixed(0) : v.toFixed(1)) + '%';
     let g = D.groups[0].key;
+    const story = $('#mapstory');
+    const tell = grp => { $('h2', story).textContent = grp.title; $('p', story).textContent = grp.text; };
+    // Keep room for the longest story, so the buttons do not jump when the text changes
+    const fit = () => {
+      story.style.minHeight = '';
+      const tallest = Math.max(...D.groups.map(x => { tell(x); return story.offsetHeight; }));
+      story.style.minHeight = tallest + 'px';
+      tell(D.groups.find(x => x.key === g));
+    };
     const draw = () => {
       const grp = D.groups.find(x => x.key === g);
+      tell(grp);
       const vals = D.counties.map(c => c.share[g]);
       const top = Math.max(...vals);
       $$('path', svg).forEach(p => {
@@ -60,7 +70,10 @@
       tip.textContent = `${c.name} County: ${fmt(c.share[g])} ${grp.label}, of ${c.pop.toLocaleString('en-US')} residents (2020 Census).`;
     };
     $$('path', svg).forEach(p => { p.addEventListener('pointerenter', () => show(p)); p.addEventListener('click', () => show(p)); p.addEventListener('focus', () => show(p)); });
-    draw();
+    draw(); fit();
+    if (document.fonts && document.fonts.ready) document.fonts.ready.then(fit);
+    let width = innerWidth;
+    addEventListener('resize', () => { if (innerWidth !== width) { width = innerWidth; fit(); } });
   }
 
   // Catalog filters on the data page. Looks the controls up fresh on every change and hides cards

@@ -1,0 +1,42 @@
+{
+  "name": "us-az-census-acs5-c27001-2024",
+  "title": "Arizona counties: health insurance coverage by race and Hispanic origin (ACS 5-year, 2020-2024)",
+  "description": "People with and without health insurance in each Arizona county, by age and race or Hispanic origin. Each table is repeated for 8 groups: B Black, C American Indian/Alaska Native, D Asian, E Native Hawaiian/Pacific Islander, F Some other race, G Two or more races, H White not Hispanic, I Hispanic or Latino.",
+  "homepage": "https://corpusinitiative.com/datasets/us/az/census-acs5-health-insurance-by-race-2024/",
+  "licenses": [
+    {
+      "name": "LicenseRef-US-Government-Public-Domain",
+      "path": "https://census.gov/data/developers/terms-of-service.html",
+      "title": "U.S. federal government work, public domain (17 U.S.C. 105)"
+    }
+  ],
+  "sources": [
+    {
+      "title": "U.S. Census Bureau",
+      "path": "https://www.census.gov/programs-surveys/acs"
+    }
+  ],
+  "citation": "U.S. Census Bureau. (2026). Health Insurance Coverage Status by Age, by Race (Tables C27001B-I), American Community Survey 5-Year Estimates 2020-2024, Arizona counties. Retrieved 2026-12-19 via the Census Bureau Data API. Accessed via the Corpus Initiative, ID us-az-census-acs5-c27001-2024.",
+  "keywords": [
+    "Arizona",
+    "ACS",
+    "county",
+    "race",
+    "ethnicity",
+    "health"
+  ],
+  "resources": [
+    {
+      "name": "census",
+      "path": "data/census.csv",
+      "mediatype": "text/csv",
+      "description": "One row per county and variable, with label, estimate, margin of error and corpus_source_id."
+    },
+    {
+      "name": "totals",
+      "path": "data/totals.csv",
+      "mediatype": "text/csv",
+      "description": "State totals (and county totals for tract files), added up by the Corpus Initiative from census.csv. Margins of error for sums are approximate."
+    }
+  ]
+}

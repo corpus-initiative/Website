@@ -1,0 +1,16 @@
+{
+  "retrieved": "2026-12-19",
+  "source_request": "https://api.census.gov/data/2024/acs/acs5?get=NAME%2Cgroup%28B02015%29&for=county%3A%2A&in=state%3A49 | https://api.census.gov/data/2024/acs/acs5?get=NAME%2Cgroup%28B02018%29&for=county%3A%2A&in=state%3A49",
+  "files": [
+    {
+      "path": "data/census.csv",
+      "sha256": "d4e7c4f79eab942e5f38022cbd1bf7467ffc0c0084d3cbc69bdf68e4fddd9038",
+      "bytes": 286869
+    },
+    {
+      "path": "data/totals.csv",
+      "sha256": "e6149cefad382f442f244c56b99fb69e4e798649446d522158bf552a5f6c1d18",
+      "bytes": 9146
+    }
+  ]
+}

@@ -1,0 +1,473 @@
+corpus_source_id,level,geoid,place,table,variable,label,group,estimate,margin_of_error
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001B,B17001B_001E,Estimate!!Total:,Black or African American alone,4790,477
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001B,B17001B_002E,Estimate!!Total:!!Income in the past 12 months below poverty level:,Black or African American alone,1648,453
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001B,B17001B_003E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:,Black or African American alone,882,320
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001B,B17001B_004E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!Under 5 years,Black or African American alone,22,103
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001B,B17001B_005E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!5 years,Black or African American alone,0,109
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001B,B17001B_006E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!6 to 11 years,Black or African American alone,201,199
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001B,B17001B_007E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!12 to 14 years,Black or African American alone,39,115
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001B,B17001B_008E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!15 years,Black or African American alone,6,105
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001B,B17001B_009E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!16 and 17 years,Black or African American alone,0,109
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001B,B17001B_010E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!18 to 24 years,Black or African American alone,68,110
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001B,B17001B_011E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!25 to 34 years,Black or African American alone,335,242
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001B,B17001B_012E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!35 to 44 years,Black or African American alone,95,136
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001B,B17001B_013E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!45 to 54 years,Black or African American alone,88,127
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001B,B17001B_014E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!55 to 64 years,Black or African American alone,6,108
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001B,B17001B_015E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!65 to 74 years,Black or African American alone,10,106
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001B,B17001B_016E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!75 years and over,Black or African American alone,12,106
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001B,B17001B_017E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:,Black or African American alone,766,275
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001B,B17001B_018E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!Under 5 years,Black or African American alone,133,159
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001B,B17001B_019E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!5 years,Black or African American alone,17,103
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001B,B17001B_020E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!6 to 11 years,Black or African American alone,59,117
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001B,B17001B_021E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!12 to 14 years,Black or African American alone,7,105
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001B,B17001B_022E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!15 years,Black or African American alone,39,114
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001B,B17001B_023E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!16 and 17 years,Black or African American alone,6,105
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001B,B17001B_024E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!18 to 24 years,Black or African American alone,128,143
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001B,B17001B_025E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!25 to 34 years,Black or African American alone,139,124
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001B,B17001B_026E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!35 to 44 years,Black or African American alone,86,120
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001B,B17001B_027E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!45 to 54 years,Black or African American alone,78,131
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001B,B17001B_028E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!55 to 64 years,Black or African American alone,74,118
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001B,B17001B_029E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!65 to 74 years,Black or African American alone,0,109
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001B,B17001B_030E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!75 years and over,Black or African American alone,0,109
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001B,B17001B_031E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:,Black or African American alone,3142,480
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001B,B17001B_032E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:,Black or African American alone,1905,392
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001B,B17001B_033E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!Under 5 years,Black or African American alone,19,107
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001B,B17001B_034E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!5 years,Black or African American alone,22,114
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001B,B17001B_035E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!6 to 11 years,Black or African American alone,87,115
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001B,B17001B_036E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!12 to 14 years,Black or African American alone,132,157
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001B,B17001B_037E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!15 years,Black or African American alone,34,117
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001B,B17001B_038E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!16 and 17 years,Black or African American alone,30,106
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001B,B17001B_039E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!18 to 24 years,Black or African American alone,370,254
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001B,B17001B_040E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!25 to 34 years,Black or African American alone,243,151
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001B,B17001B_041E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!35 to 44 years,Black or African American alone,284,141
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001B,B17001B_042E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!45 to 54 years,Black or African American alone,305,168
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001B,B17001B_043E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!55 to 64 years,Black or African American alone,284,141
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001B,B17001B_044E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!65 to 74 years,Black or African American alone,66,100
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001B,B17001B_045E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!75 years and over,Black or African American alone,29,109
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001B,B17001B_046E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:,Black or African American alone,1237,267
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001B,B17001B_047E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!Under 5 years,Black or African American alone,76,121
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001B,B17001B_048E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!5 years,Black or African American alone,0,109
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001B,B17001B_049E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!6 to 11 years,Black or African American alone,117,112
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001B,B17001B_050E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!12 to 14 years,Black or African American alone,96,105
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001B,B17001B_051E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!15 years,Black or African American alone,14,104
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001B,B17001B_052E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!16 and 17 years,Black or African American alone,83,128
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001B,B17001B_053E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!18 to 24 years,Black or African American alone,58,110
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001B,B17001B_054E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!25 to 34 years,Black or African American alone,231,141
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001B,B17001B_055E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!35 to 44 years,Black or African American alone,116,114
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001B,B17001B_056E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!45 to 54 years,Black or African American alone,152,119
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001B,B17001B_057E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!55 to 64 years,Black or African American alone,207,162
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001B,B17001B_058E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!65 to 74 years,Black or African American alone,63,110
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001B,B17001B_059E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!75 years and over,Black or African American alone,24,104
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001C,B17001C_001E,Estimate!!Total:,American Indian and Alaska Native alone,10678,756
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001C,B17001C_002E,Estimate!!Total:!!Income in the past 12 months below poverty level:,American Indian and Alaska Native alone,2451,509
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001C,B17001C_003E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:,American Indian and Alaska Native alone,1135,275
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001C,B17001C_004E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!Under 5 years,American Indian and Alaska Native alone,79,107
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001C,B17001C_005E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!5 years,American Indian and Alaska Native alone,43,108
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001C,B17001C_006E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!6 to 11 years,American Indian and Alaska Native alone,98,123
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001C,B17001C_007E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!12 to 14 years,American Indian and Alaska Native alone,95,118
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001C,B17001C_008E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!15 years,American Indian and Alaska Native alone,32,108
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001C,B17001C_009E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!16 and 17 years,American Indian and Alaska Native alone,122,129
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001C,B17001C_010E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!18 to 24 years,American Indian and Alaska Native alone,94,108
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001C,B17001C_011E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!25 to 34 years,American Indian and Alaska Native alone,117,111
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001C,B17001C_012E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!35 to 44 years,American Indian and Alaska Native alone,136,127
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001C,B17001C_013E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!45 to 54 years,American Indian and Alaska Native alone,114,106
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001C,B17001C_014E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!55 to 64 years,American Indian and Alaska Native alone,165,128
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001C,B17001C_015E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!65 to 74 years,American Indian and Alaska Native alone,30,103
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001C,B17001C_016E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!75 years and over,American Indian and Alaska Native alone,10,106
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001C,B17001C_017E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:,American Indian and Alaska Native alone,1316,303
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001C,B17001C_018E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!Under 5 years,American Indian and Alaska Native alone,150,133
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001C,B17001C_019E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!5 years,American Indian and Alaska Native alone,26,108
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001C,B17001C_020E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!6 to 11 years,American Indian and Alaska Native alone,177,130
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001C,B17001C_021E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!12 to 14 years,American Indian and Alaska Native alone,55,109
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001C,B17001C_022E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!15 years,American Indian and Alaska Native alone,10,106
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001C,B17001C_023E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!16 and 17 years,American Indian and Alaska Native alone,53,105
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001C,B17001C_024E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!18 to 24 years,American Indian and Alaska Native alone,123,109
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001C,B17001C_025E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!25 to 34 years,American Indian and Alaska Native alone,186,120
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001C,B17001C_026E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!35 to 44 years,American Indian and Alaska Native alone,249,139
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001C,B17001C_027E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!45 to 54 years,American Indian and Alaska Native alone,126,110
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001C,B17001C_028E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!55 to 64 years,American Indian and Alaska Native alone,65,103
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001C,B17001C_029E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!65 to 74 years,American Indian and Alaska Native alone,72,96
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001C,B17001C_030E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!75 years and over,American Indian and Alaska Native alone,24,102
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001C,B17001C_031E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:,American Indian and Alaska Native alone,8227,662
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001C,B17001C_032E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:,American Indian and Alaska Native alone,4047,434
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001C,B17001C_033E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!Under 5 years,American Indian and Alaska Native alone,221,111
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001C,B17001C_034E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!5 years,American Indian and Alaska Native alone,47,111
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001C,B17001C_035E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!6 to 11 years,American Indian and Alaska Native alone,371,138
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001C,B17001C_036E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!12 to 14 years,American Indian and Alaska Native alone,217,130
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001C,B17001C_037E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!15 years,American Indian and Alaska Native alone,79,108
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001C,B17001C_038E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!16 and 17 years,American Indian and Alaska Native alone,115,109
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001C,B17001C_039E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!18 to 24 years,American Indian and Alaska Native alone,601,162
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001C,B17001C_040E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!25 to 34 years,American Indian and Alaska Native alone,678,173
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001C,B17001C_041E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!35 to 44 years,American Indian and Alaska Native alone,559,156
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001C,B17001C_042E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!45 to 54 years,American Indian and Alaska Native alone,369,127
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001C,B17001C_043E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!55 to 64 years,American Indian and Alaska Native alone,439,131
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001C,B17001C_044E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!65 to 74 years,American Indian and Alaska Native alone,232,93
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001C,B17001C_045E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!75 years and over,American Indian and Alaska Native alone,119,106
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001C,B17001C_046E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:,American Indian and Alaska Native alone,4180,362
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001C,B17001C_047E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!Under 5 years,American Indian and Alaska Native alone,189,130
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001C,B17001C_048E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!5 years,American Indian and Alaska Native alone,36,105
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001C,B17001C_049E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!6 to 11 years,American Indian and Alaska Native alone,457,133
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001C,B17001C_050E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!12 to 14 years,American Indian and Alaska Native alone,200,116
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001C,B17001C_051E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!15 years,American Indian and Alaska Native alone,35,107
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001C,B17001C_052E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!16 and 17 years,American Indian and Alaska Native alone,193,105
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001C,B17001C_053E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!18 to 24 years,American Indian and Alaska Native alone,358,118
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001C,B17001C_054E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!25 to 34 years,American Indian and Alaska Native alone,734,176
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001C,B17001C_055E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!35 to 44 years,American Indian and Alaska Native alone,522,147
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001C,B17001C_056E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!45 to 54 years,American Indian and Alaska Native alone,440,112
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001C,B17001C_057E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!55 to 64 years,American Indian and Alaska Native alone,496,125
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001C,B17001C_058E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!65 to 74 years,American Indian and Alaska Native alone,308,104
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001C,B17001C_059E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!75 years and over,American Indian and Alaska Native alone,212,147
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001D,B17001D_001E,Estimate!!Total:,Asian alone,4591,428
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001D,B17001D_002E,Estimate!!Total:!!Income in the past 12 months below poverty level:,Asian alone,579,242
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001D,B17001D_003E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:,Asian alone,201,147
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001D,B17001D_004E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!Under 5 years,Asian alone,0,109
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001D,B17001D_005E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!5 years,Asian alone,0,109
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001D,B17001D_006E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!6 to 11 years,Asian alone,13,106
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001D,B17001D_007E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!12 to 14 years,Asian alone,0,109
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001D,B17001D_008E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!15 years,Asian alone,0,109
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001D,B17001D_009E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!16 and 17 years,Asian alone,0,109
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001D,B17001D_010E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!18 to 24 years,Asian alone,86,136
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001D,B17001D_011E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!25 to 34 years,Asian alone,22,109
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001D,B17001D_012E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!35 to 44 years,Asian alone,10,106
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001D,B17001D_013E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!45 to 54 years,Asian alone,0,109
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001D,B17001D_014E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!55 to 64 years,Asian alone,55,113
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001D,B17001D_015E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!65 to 74 years,Asian alone,15,102
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001D,B17001D_016E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!75 years and over,Asian alone,0,109
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001D,B17001D_017E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:,Asian alone,378,179
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001D,B17001D_018E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!Under 5 years,Asian alone,12,106
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001D,B17001D_019E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!5 years,Asian alone,8,105
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001D,B17001D_020E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!6 to 11 years,Asian alone,16,109
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001D,B17001D_021E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!12 to 14 years,Asian alone,0,109
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001D,B17001D_022E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!15 years,Asian alone,10,107
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001D,B17001D_023E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!16 and 17 years,Asian alone,0,109
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001D,B17001D_024E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!18 to 24 years,Asian alone,109,125
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001D,B17001D_025E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!25 to 34 years,Asian alone,58,116
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001D,B17001D_026E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!35 to 44 years,Asian alone,23,102
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001D,B17001D_027E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!45 to 54 years,Asian alone,27,107
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001D,B17001D_028E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!55 to 64 years,Asian alone,97,132
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001D,B17001D_029E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!65 to 74 years,Asian alone,6,106
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001D,B17001D_030E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!75 years and over,Asian alone,12,106
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001D,B17001D_031E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:,Asian alone,4012,400
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001D,B17001D_032E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:,Asian alone,1541,278
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001D,B17001D_033E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!Under 5 years,Asian alone,55,107
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001D,B17001D_034E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!5 years,Asian alone,0,109
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001D,B17001D_035E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!6 to 11 years,Asian alone,94,116
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001D,B17001D_036E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!12 to 14 years,Asian alone,59,105
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001D,B17001D_037E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!15 years,Asian alone,11,106
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001D,B17001D_038E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!16 and 17 years,Asian alone,20,114
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001D,B17001D_039E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!18 to 24 years,Asian alone,124,119
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001D,B17001D_040E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!25 to 34 years,Asian alone,546,230
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001D,B17001D_041E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!35 to 44 years,Asian alone,221,137
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001D,B17001D_042E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!45 to 54 years,Asian alone,164,127
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001D,B17001D_043E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!55 to 64 years,Asian alone,94,109
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001D,B17001D_044E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!65 to 74 years,Asian alone,138,115
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001D,B17001D_045E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!75 years and over,Asian alone,15,108
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001D,B17001D_046E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:,Asian alone,2471,300
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001D,B17001D_047E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!Under 5 years,Asian alone,37,110
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001D,B17001D_048E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!5 years,Asian alone,0,109
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001D,B17001D_049E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!6 to 11 years,Asian alone,331,177
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001D,B17001D_050E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!12 to 14 years,Asian alone,51,105
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001D,B17001D_051E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!15 years,Asian alone,7,106
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001D,B17001D_052E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!16 and 17 years,Asian alone,40,112
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001D,B17001D_053E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!18 to 24 years,Asian alone,87,108
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001D,B17001D_054E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!25 to 34 years,Asian alone,313,157
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001D,B17001D_055E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!35 to 44 years,Asian alone,659,206
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001D,B17001D_056E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!45 to 54 years,Asian alone,332,131
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001D,B17001D_057E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!55 to 64 years,Asian alone,273,119
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001D,B17001D_058E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!65 to 74 years,Asian alone,192,118
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001D,B17001D_059E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!75 years and over,Asian alone,149,134
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001E,B17001E_001E,Estimate!!Total:,Native Hawaiian and Other Pacific Islander alone,434,179
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001E,B17001E_002E,Estimate!!Total:!!Income in the past 12 months below poverty level:,Native Hawaiian and Other Pacific Islander alone,45,116
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001E,B17001E_003E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:,Native Hawaiian and Other Pacific Islander alone,13,103
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001E,B17001E_004E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!Under 5 years,Native Hawaiian and Other Pacific Islander alone,0,109
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001E,B17001E_005E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!5 years,Native Hawaiian and Other Pacific Islander alone,10,107
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001E,B17001E_006E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!6 to 11 years,Native Hawaiian and Other Pacific Islander alone,0,109
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001E,B17001E_007E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!12 to 14 years,Native Hawaiian and Other Pacific Islander alone,0,109
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001E,B17001E_008E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!15 years,Native Hawaiian and Other Pacific Islander alone,0,109
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001E,B17001E_009E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!16 and 17 years,Native Hawaiian and Other Pacific Islander alone,0,109
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001E,B17001E_010E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!18 to 24 years,Native Hawaiian and Other Pacific Islander alone,3,101
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001E,B17001E_011E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!25 to 34 years,Native Hawaiian and Other Pacific Islander alone,0,109
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001E,B17001E_012E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!35 to 44 years,Native Hawaiian and Other Pacific Islander alone,0,109
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001E,B17001E_013E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!45 to 54 years,Native Hawaiian and Other Pacific Islander alone,0,109
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001E,B17001E_014E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!55 to 64 years,Native Hawaiian and Other Pacific Islander alone,0,109
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001E,B17001E_015E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!65 to 74 years,Native Hawaiian and Other Pacific Islander alone,0,109
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001E,B17001E_016E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!75 years and over,Native Hawaiian and Other Pacific Islander alone,0,109
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001E,B17001E_017E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:,Native Hawaiian and Other Pacific Islander alone,32,118
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001E,B17001E_018E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!Under 5 years,Native Hawaiian and Other Pacific Islander alone,0,109
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001E,B17001E_019E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!5 years,Native Hawaiian and Other Pacific Islander alone,0,109
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001E,B17001E_020E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!6 to 11 years,Native Hawaiian and Other Pacific Islander alone,0,109
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001E,B17001E_021E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!12 to 14 years,Native Hawaiian and Other Pacific Islander alone,0,109
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001E,B17001E_022E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!15 years,Native Hawaiian and Other Pacific Islander alone,0,109
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001E,B17001E_023E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!16 and 17 years,Native Hawaiian and Other Pacific Islander alone,0,109
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001E,B17001E_024E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!18 to 24 years,Native Hawaiian and Other Pacific Islander alone,32,118
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001E,B17001E_025E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!25 to 34 years,Native Hawaiian and Other Pacific Islander alone,0,109
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001E,B17001E_026E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!35 to 44 years,Native Hawaiian and Other Pacific Islander alone,0,109
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001E,B17001E_027E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!45 to 54 years,Native Hawaiian and Other Pacific Islander alone,0,109
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001E,B17001E_028E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!55 to 64 years,Native Hawaiian and Other Pacific Islander alone,0,109
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001E,B17001E_029E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!65 to 74 years,Native Hawaiian and Other Pacific Islander alone,0,109
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001E,B17001E_030E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!75 years and over,Native Hawaiian and Other Pacific Islander alone,0,109
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001E,B17001E_031E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:,Native Hawaiian and Other Pacific Islander alone,389,174
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001E,B17001E_032E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:,Native Hawaiian and Other Pacific Islander alone,226,167
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001E,B17001E_033E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!Under 5 years,Native Hawaiian and Other Pacific Islander alone,0,109
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001E,B17001E_034E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!5 years,Native Hawaiian and Other Pacific Islander alone,0,109
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001E,B17001E_035E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!6 to 11 years,Native Hawaiian and Other Pacific Islander alone,0,109
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001E,B17001E_036E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!12 to 14 years,Native Hawaiian and Other Pacific Islander alone,0,109
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001E,B17001E_037E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!15 years,Native Hawaiian and Other Pacific Islander alone,0,109
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001E,B17001E_038E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!16 and 17 years,Native Hawaiian and Other Pacific Islander alone,0,109
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001E,B17001E_039E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!18 to 24 years,Native Hawaiian and Other Pacific Islander alone,49,112
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001E,B17001E_040E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!25 to 34 years,Native Hawaiian and Other Pacific Islander alone,127,156
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001E,B17001E_041E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!35 to 44 years,Native Hawaiian and Other Pacific Islander alone,21,110
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001E,B17001E_042E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!45 to 54 years,Native Hawaiian and Other Pacific Islander alone,18,106
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001E,B17001E_043E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!55 to 64 years,Native Hawaiian and Other Pacific Islander alone,5,103
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001E,B17001E_044E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!65 to 74 years,Native Hawaiian and Other Pacific Islander alone,6,107
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001E,B17001E_045E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!75 years and over,Native Hawaiian and Other Pacific Islander alone,0,109
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001E,B17001E_046E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:,Native Hawaiian and Other Pacific Islander alone,163,120
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001E,B17001E_047E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!Under 5 years,Native Hawaiian and Other Pacific Islander alone,1,105
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001E,B17001E_048E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!5 years,Native Hawaiian and Other Pacific Islander alone,0,109
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001E,B17001E_049E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!6 to 11 years,Native Hawaiian and Other Pacific Islander alone,0,109
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001E,B17001E_050E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!12 to 14 years,Native Hawaiian and Other Pacific Islander alone,0,109
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001E,B17001E_051E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!15 years,Native Hawaiian and Other Pacific Islander alone,0,109
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001E,B17001E_052E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!16 and 17 years,Native Hawaiian and Other Pacific Islander alone,0,109
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001E,B17001E_053E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!18 to 24 years,Native Hawaiian and Other Pacific Islander alone,0,109
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001E,B17001E_054E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!25 to 34 years,Native Hawaiian and Other Pacific Islander alone,35,105
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001E,B17001E_055E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!35 to 44 years,Native Hawaiian and Other Pacific Islander alone,17,108
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001E,B17001E_056E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!45 to 54 years,Native Hawaiian and Other Pacific Islander alone,1,105
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001E,B17001E_057E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!55 to 64 years,Native Hawaiian and Other Pacific Islander alone,21,107
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001E,B17001E_058E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!65 to 74 years,Native Hawaiian and Other Pacific Islander alone,88,110
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001E,B17001E_059E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!75 years and over,Native Hawaiian and Other Pacific Islander alone,0,109
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001F,B17001F_001E,Estimate!!Total:,Some other race alone,20271,1704
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001F,B17001F_002E,Estimate!!Total:!!Income in the past 12 months below poverty level:,Some other race alone,3247,731
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001F,B17001F_003E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:,Some other race alone,1893,500
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001F,B17001F_004E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!Under 5 years,Some other race alone,137,186
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001F,B17001F_005E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!5 years,Some other race alone,84,127
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001F,B17001F_006E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!6 to 11 years,Some other race alone,339,177
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001F,B17001F_007E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!12 to 14 years,Some other race alone,77,111
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001F,B17001F_008E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!15 years,Some other race alone,7,106
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001F,B17001F_009E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!16 and 17 years,Some other race alone,24,109
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001F,B17001F_010E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!18 to 24 years,Some other race alone,343,235
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001F,B17001F_011E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!25 to 34 years,Some other race alone,114,117
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001F,B17001F_012E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!35 to 44 years,Some other race alone,287,161
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001F,B17001F_013E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!45 to 54 years,Some other race alone,136,133
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001F,B17001F_014E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!55 to 64 years,Some other race alone,213,130
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001F,B17001F_015E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!65 to 74 years,Some other race alone,101,115
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001F,B17001F_016E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!75 years and over,Some other race alone,31,107
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001F,B17001F_017E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:,Some other race alone,1354,356
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001F,B17001F_018E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!Under 5 years,Some other race alone,111,131
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001F,B17001F_019E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!5 years,Some other race alone,23,115
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001F,B17001F_020E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!6 to 11 years,Some other race alone,149,118
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001F,B17001F_021E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!12 to 14 years,Some other race alone,111,111
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001F,B17001F_022E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!15 years,Some other race alone,23,109
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001F,B17001F_023E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!16 and 17 years,Some other race alone,41,109
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001F,B17001F_024E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!18 to 24 years,Some other race alone,275,158
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001F,B17001F_025E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!25 to 34 years,Some other race alone,157,122
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001F,B17001F_026E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!35 to 44 years,Some other race alone,98,116
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001F,B17001F_027E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!45 to 54 years,Some other race alone,70,107
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001F,B17001F_028E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!55 to 64 years,Some other race alone,190,127
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001F,B17001F_029E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!65 to 74 years,Some other race alone,42,107
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001F,B17001F_030E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!75 years and over,Some other race alone,64,110
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001F,B17001F_031E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:,Some other race alone,17024,1629
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001F,B17001F_032E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:,Some other race alone,9462,965
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001F,B17001F_033E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!Under 5 years,Some other race alone,606,222
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001F,B17001F_034E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!5 years,Some other race alone,36,107
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001F,B17001F_035E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!6 to 11 years,Some other race alone,958,304
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001F,B17001F_036E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!12 to 14 years,Some other race alone,497,235
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001F,B17001F_037E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!15 years,Some other race alone,235,131
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001F,B17001F_038E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!16 and 17 years,Some other race alone,146,111
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001F,B17001F_039E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!18 to 24 years,Some other race alone,612,231
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001F,B17001F_040E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!25 to 34 years,Some other race alone,1549,331
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001F,B17001F_041E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!35 to 44 years,Some other race alone,1751,335
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001F,B17001F_042E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!45 to 54 years,Some other race alone,1288,312
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001F,B17001F_043E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!55 to 64 years,Some other race alone,931,253
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001F,B17001F_044E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!65 to 74 years,Some other race alone,540,154
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001F,B17001F_045E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!75 years and over,Some other race alone,313,138
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001F,B17001F_046E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:,Some other race alone,7562,902
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001F,B17001F_047E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!Under 5 years,Some other race alone,478,215
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001F,B17001F_048E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!5 years,Some other race alone,97,112
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001F,B17001F_049E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!6 to 11 years,Some other race alone,601,219
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001F,B17001F_050E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!12 to 14 years,Some other race alone,621,257
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001F,B17001F_051E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!15 years,Some other race alone,163,137
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001F,B17001F_052E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!16 and 17 years,Some other race alone,251,137
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001F,B17001F_053E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!18 to 24 years,Some other race alone,633,193
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001F,B17001F_054E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!25 to 34 years,Some other race alone,1328,307
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001F,B17001F_055E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!35 to 44 years,Some other race alone,1240,307
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001F,B17001F_056E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!45 to 54 years,Some other race alone,625,196
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001F,B17001F_057E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!55 to 64 years,Some other race alone,704,186
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001F,B17001F_058E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!65 to 74 years,Some other race alone,569,165
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001F,B17001F_059E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!75 years and over,Some other race alone,252,117
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001G,B17001G_001E,Estimate!!Total:,Two or more races,47002,2035
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001G,B17001G_002E,Estimate!!Total:!!Income in the past 12 months below poverty level:,Two or more races,4089,559
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001G,B17001G_003E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:,Two or more races,1885,379
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001G,B17001G_004E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!Under 5 years,Two or more races,294,151
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001G,B17001G_005E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!5 years,Two or more races,14,102
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001G,B17001G_006E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!6 to 11 years,Two or more races,177,132
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001G,B17001G_007E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!12 to 14 years,Two or more races,162,141
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001G,B17001G_008E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!15 years,Two or more races,12,102
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001G,B17001G_009E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!16 and 17 years,Two or more races,179,153
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001G,B17001G_010E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!18 to 24 years,Two or more races,275,149
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001G,B17001G_011E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!25 to 34 years,Two or more races,282,211
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001G,B17001G_012E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!35 to 44 years,Two or more races,89,107
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001G,B17001G_013E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!45 to 54 years,Two or more races,185,143
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001G,B17001G_014E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!55 to 64 years,Two or more races,129,112
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001G,B17001G_015E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!65 to 74 years,Two or more races,33,98
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001G,B17001G_016E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!75 years and over,Two or more races,54,113
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001G,B17001G_017E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:,Two or more races,2204,367
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001G,B17001G_018E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!Under 5 years,Two or more races,375,157
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001G,B17001G_019E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!5 years,Two or more races,126,124
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001G,B17001G_020E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!6 to 11 years,Two or more races,233,129
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001G,B17001G_021E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!12 to 14 years,Two or more races,55,114
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001G,B17001G_022E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!15 years,Two or more races,7,107
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001G,B17001G_023E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!16 and 17 years,Two or more races,34,103
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001G,B17001G_024E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!18 to 24 years,Two or more races,319,135
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001G,B17001G_025E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!25 to 34 years,Two or more races,255,132
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001G,B17001G_026E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!35 to 44 years,Two or more races,143,89
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001G,B17001G_027E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!45 to 54 years,Two or more races,101,101
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001G,B17001G_028E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!55 to 64 years,Two or more races,313,164
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001G,B17001G_029E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!65 to 74 years,Two or more races,160,131
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001G,B17001G_030E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!75 years and over,Two or more races,83,100
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001G,B17001G_031E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:,Two or more races,42913,1983
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001G,B17001G_032E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:,Two or more races,21538,1190
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001G,B17001G_033E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!Under 5 years,Two or more races,1690,332
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001G,B17001G_034E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!5 years,Two or more races,539,184
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001G,B17001G_035E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!6 to 11 years,Two or more races,2463,379
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001G,B17001G_036E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!12 to 14 years,Two or more races,1441,278
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001G,B17001G_037E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!15 years,Two or more races,513,162
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001G,B17001G_038E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!16 and 17 years,Two or more races,867,250
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001G,B17001G_039E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!18 to 24 years,Two or more races,2046,326
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001G,B17001G_040E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!25 to 34 years,Two or more races,3195,464
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001G,B17001G_041E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!35 to 44 years,Two or more races,2839,391
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001G,B17001G_042E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!45 to 54 years,Two or more races,2171,346
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001G,B17001G_043E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!55 to 64 years,Two or more races,1623,273
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001G,B17001G_044E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!65 to 74 years,Two or more races,1518,243
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001G,B17001G_045E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!75 years and over,Two or more races,633,172
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001G,B17001G_046E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:,Two or more races,21375,1163
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001G,B17001G_047E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!Under 5 years,Two or more races,2025,338
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001G,B17001G_048E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!5 years,Two or more races,364,140
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001G,B17001G_049E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!6 to 11 years,Two or more races,2525,382
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001G,B17001G_050E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!12 to 14 years,Two or more races,1130,245
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001G,B17001G_051E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!15 years,Two or more races,657,285
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001G,B17001G_052E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!16 and 17 years,Two or more races,709,182
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001G,B17001G_053E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!18 to 24 years,Two or more races,1725,310
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001G,B17001G_054E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!25 to 34 years,Two or more races,2684,384
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001G,B17001G_055E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!35 to 44 years,Two or more races,2774,384
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001G,B17001G_056E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!45 to 54 years,Two or more races,2059,308
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001G,B17001G_057E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!55 to 64 years,Two or more races,2236,295
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001G,B17001G_058E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!65 to 74 years,Two or more races,1463,280
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001G,B17001G_059E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!75 years and over,Two or more races,1024,229
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001H,B17001H_001E,Estimate!!Total:,"White alone, not Hispanic or Latino",463430,1434
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001H,B17001H_002E,Estimate!!Total:!!Income in the past 12 months below poverty level:,"White alone, not Hispanic or Latino",45571,2395
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001H,B17001H_003E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:,"White alone, not Hispanic or Latino",20467,1344
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001H,B17001H_004E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!Under 5 years,"White alone, not Hispanic or Latino",1385,290
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001H,B17001H_005E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!5 years,"White alone, not Hispanic or Latino",209,140
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001H,B17001H_006E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!6 to 11 years,"White alone, not Hispanic or Latino",1826,377
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001H,B17001H_007E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!12 to 14 years,"White alone, not Hispanic or Latino",846,241
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001H,B17001H_008E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!15 years,"White alone, not Hispanic or Latino",359,160
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001H,B17001H_009E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!16 and 17 years,"White alone, not Hispanic or Latino",358,157
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001H,B17001H_010E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!18 to 24 years,"White alone, not Hispanic or Latino",3428,478
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001H,B17001H_011E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!25 to 34 years,"White alone, not Hispanic or Latino",2477,461
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001H,B17001H_012E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!35 to 44 years,"White alone, not Hispanic or Latino",1884,341
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001H,B17001H_013E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!45 to 54 years,"White alone, not Hispanic or Latino",1532,328
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001H,B17001H_014E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!55 to 64 years,"White alone, not Hispanic or Latino",2768,398
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001H,B17001H_015E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!65 to 74 years,"White alone, not Hispanic or Latino",2120,341
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001H,B17001H_016E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!75 years and over,"White alone, not Hispanic or Latino",1275,240
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001H,B17001H_017E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:,"White alone, not Hispanic or Latino",25104,1510
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001H,B17001H_018E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!Under 5 years,"White alone, not Hispanic or Latino",1747,414
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001H,B17001H_019E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!5 years,"White alone, not Hispanic or Latino",301,164
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001H,B17001H_020E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!6 to 11 years,"White alone, not Hispanic or Latino",1464,310
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001H,B17001H_021E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!12 to 14 years,"White alone, not Hispanic or Latino",993,270
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001H,B17001H_022E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!15 years,"White alone, not Hispanic or Latino",298,188
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001H,B17001H_023E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!16 and 17 years,"White alone, not Hispanic or Latino",352,148
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001H,B17001H_024E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!18 to 24 years,"White alone, not Hispanic or Latino",4911,503
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001H,B17001H_025E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!25 to 34 years,"White alone, not Hispanic or Latino",3296,442
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001H,B17001H_026E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!35 to 44 years,"White alone, not Hispanic or Latino",2294,361
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001H,B17001H_027E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!45 to 54 years,"White alone, not Hispanic or Latino",1930,329
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001H,B17001H_028E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!55 to 64 years,"White alone, not Hispanic or Latino",3179,412
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001H,B17001H_029E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!65 to 74 years,"White alone, not Hispanic or Latino",2306,370
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001H,B17001H_030E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!75 years and over,"White alone, not Hispanic or Latino",2033,310
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001H,B17001H_031E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:,"White alone, not Hispanic or Latino",417859,2732
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001H,B17001H_032E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:,"White alone, not Hispanic or Latino",215861,1551
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001H,B17001H_033E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!Under 5 years,"White alone, not Hispanic or Latino",10063,335
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001H,B17001H_034E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!5 years,"White alone, not Hispanic or Latino",2278,377
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001H,B17001H_035E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!6 to 11 years,"White alone, not Hispanic or Latino",14561,731
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001H,B17001H_036E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!12 to 14 years,"White alone, not Hispanic or Latino",8686,655
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001H,B17001H_037E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!15 years,"White alone, not Hispanic or Latino",3318,391
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001H,B17001H_038E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!16 and 17 years,"White alone, not Hispanic or Latino",5474,418
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001H,B17001H_039E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!18 to 24 years,"White alone, not Hispanic or Latino",15610,534
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001H,B17001H_040E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!25 to 34 years,"White alone, not Hispanic or Latino",26275,523
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001H,B17001H_041E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!35 to 44 years,"White alone, not Hispanic or Latino",30033,491
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001H,B17001H_042E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!45 to 54 years,"White alone, not Hispanic or Latino",26699,401
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001H,B17001H_043E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!55 to 64 years,"White alone, not Hispanic or Latino",29212,452
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001H,B17001H_044E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!65 to 74 years,"White alone, not Hispanic or Latino",28364,379
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001H,B17001H_045E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!75 years and over,"White alone, not Hispanic or Latino",15288,279
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001H,B17001H_046E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:,"White alone, not Hispanic or Latino",201998,1689
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001H,B17001H_047E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!Under 5 years,"White alone, not Hispanic or Latino",8883,460
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001H,B17001H_048E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!5 years,"White alone, not Hispanic or Latino",2166,348
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001H,B17001H_049E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!6 to 11 years,"White alone, not Hispanic or Latino",14112,649
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001H,B17001H_050E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!12 to 14 years,"White alone, not Hispanic or Latino",7637,556
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001H,B17001H_051E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!15 years,"White alone, not Hispanic or Latino",2719,365
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001H,B17001H_052E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!16 and 17 years,"White alone, not Hispanic or Latino",5285,383
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001H,B17001H_053E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!18 to 24 years,"White alone, not Hispanic or Latino",12253,537
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001H,B17001H_054E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!25 to 34 years,"White alone, not Hispanic or Latino",24321,492
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001H,B17001H_055E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!35 to 44 years,"White alone, not Hispanic or Latino",28150,446
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001H,B17001H_056E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!45 to 54 years,"White alone, not Hispanic or Latino",23891,392
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001H,B17001H_057E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!55 to 64 years,"White alone, not Hispanic or Latino",28255,463
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001H,B17001H_058E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!65 to 74 years,"White alone, not Hispanic or Latino",27355,388
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001H,B17001H_059E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!75 years and over,"White alone, not Hispanic or Latino",16971,335
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001I,B17001I_001E,Estimate!!Total:,Hispanic or Latino,60589,322
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001I,B17001I_002E,Estimate!!Total:!!Income in the past 12 months below poverty level:,Hispanic or Latino,7573,1087
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001I,B17001I_003E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:,Hispanic or Latino,3570,658
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001I,B17001I_004E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!Under 5 years,Hispanic or Latino,366,217
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001I,B17001I_005E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!5 years,Hispanic or Latino,100,128
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001I,B17001I_006E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!6 to 11 years,Hispanic or Latino,471,191
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001I,B17001I_007E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!12 to 14 years,Hispanic or Latino,178,124
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001I,B17001I_008E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!15 years,Hispanic or Latino,23,98
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001I,B17001I_009E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!16 and 17 years,Hispanic or Latino,168,162
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001I,B17001I_010E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!18 to 24 years,Hispanic or Latino,457,233
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001I,B17001I_011E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!25 to 34 years,Hispanic or Latino,459,203
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001I,B17001I_012E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!35 to 44 years,Hispanic or Latino,457,182
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001I,B17001I_013E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!45 to 54 years,Hispanic or Latino,378,228
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001I,B17001I_014E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!55 to 64 years,Hispanic or Latino,293,163
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001I,B17001I_015E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!65 to 74 years,Hispanic or Latino,122,104
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001I,B17001I_016E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!75 years and over,Hispanic or Latino,98,116
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001I,B17001I_017E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:,Hispanic or Latino,4003,614
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001I,B17001I_018E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!Under 5 years,Hispanic or Latino,459,194
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001I,B17001I_019E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!5 years,Hispanic or Latino,88,125
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001I,B17001I_020E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!6 to 11 years,Hispanic or Latino,626,219
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001I,B17001I_021E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!12 to 14 years,Hispanic or Latino,159,115
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001I,B17001I_022E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!15 years,Hispanic or Latino,55,110
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001I,B17001I_023E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!16 and 17 years,Hispanic or Latino,66,102
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001I,B17001I_024E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!18 to 24 years,Hispanic or Latino,640,210
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001I,B17001I_025E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!25 to 34 years,Hispanic or Latino,697,194
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001I,B17001I_026E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!35 to 44 years,Hispanic or Latino,310,139
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001I,B17001I_027E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!45 to 54 years,Hispanic or Latino,354,208
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001I,B17001I_028E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!55 to 64 years,Hispanic or Latino,348,139
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001I,B17001I_029E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!65 to 74 years,Hispanic or Latino,107,110
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001I,B17001I_030E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!75 years and over,Hispanic or Latino,94,105
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001I,B17001I_031E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:,Hispanic or Latino,53016,1104
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001I,B17001I_032E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:,Hispanic or Latino,28114,768
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001I,B17001I_033E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!Under 5 years,Hispanic or Latino,2529,307
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001I,B17001I_034E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!5 years,Hispanic or Latino,554,196
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001I,B17001I_035E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!6 to 11 years,Hispanic or Latino,3069,378
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001I,B17001I_036E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!12 to 14 years,Hispanic or Latino,1881,352
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001I,B17001I_037E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!15 years,Hispanic or Latino,760,182
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001I,B17001I_038E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!16 and 17 years,Hispanic or Latino,999,237
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001I,B17001I_039E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!18 to 24 years,Hispanic or Latino,2741,338
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001I,B17001I_040E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!25 to 34 years,Hispanic or Latino,4376,414
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001I,B17001I_041E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!35 to 44 years,Hispanic or Latino,4315,354
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001I,B17001I_042E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!45 to 54 years,Hispanic or Latino,2671,302
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001I,B17001I_043E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!55 to 64 years,Hispanic or Latino,1924,220
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001I,B17001I_044E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!65 to 74 years,Hispanic or Latino,1511,198
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001I,B17001I_045E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!75 years and over,Hispanic or Latino,784,189
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001I,B17001I_046E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:,Hispanic or Latino,24902,686
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001I,B17001I_047E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!Under 5 years,Hispanic or Latino,2237,244
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001I,B17001I_048E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!5 years,Hispanic or Latino,382,147
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001I,B17001I_049E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!6 to 11 years,Hispanic or Latino,2754,331
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001I,B17001I_050E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!12 to 14 years,Hispanic or Latino,1484,325
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001I,B17001I_051E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!15 years,Hispanic or Latino,605,267
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001I,B17001I_052E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!16 and 17 years,Hispanic or Latino,719,178
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001I,B17001I_053E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!18 to 24 years,Hispanic or Latino,2538,280
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001I,B17001I_054E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!25 to 34 years,Hispanic or Latino,3559,330
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001I,B17001I_055E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!35 to 44 years,Hispanic or Latino,3637,329
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001I,B17001I_056E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!45 to 54 years,Hispanic or Latino,2379,308
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001I,B17001I_057E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!55 to 64 years,Hispanic or Latino,2107,213
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001I,B17001I_058E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!65 to 74 years,Hispanic or Latino,1466,211
+us-wy-census-acs5-b17001-2024,state,56,Wyoming,B17001I,B17001I_059E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!75 years and over,Hispanic or Latino,1035,220

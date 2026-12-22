@@ -1,0 +1,43 @@
+{
+  "name": "us-az-census-acs5-b02016-b02019-2024",
+  "title": "Arizona counties: Pacific Islander communities by group (Tongan, Samoan, Native Hawaiian and more) (ACS 5-year, 2020-2024)",
+  "description": "Native Hawaiian and Other Pacific Islander population of each Arizona county by specific group, such as Tongan, Samoan, Native Hawaiian, Chamorro, Fijian and Marshallese. B02016 counts people who are Pacific Islander alone; B02019 also counts people who are Pacific Islander in combination with another race. Arizona has one of the largest Tongan and Samoan communities in the United States.",
+  "homepage": "https://corpusinitiative.com/datasets/us/az/census-acs5-pacific-islander-groups-2024/",
+  "licenses": [
+    {
+      "name": "LicenseRef-US-Government-Public-Domain",
+      "path": "https://census.gov/data/developers/terms-of-service.html",
+      "title": "U.S. federal government work, public domain (17 U.S.C. 105)"
+    }
+  ],
+  "sources": [
+    {
+      "title": "U.S. Census Bureau",
+      "path": "https://www.census.gov/programs-surveys/acs"
+    }
+  ],
+  "citation": "U.S. Census Bureau. (2026). Native Hawaiian and Other Pacific Islander Alone, and Alone or in Any Combination, by Selected Groups (Tables B02016, B02019), American Community Survey 5-Year Estimates 2020-2024, Arizona counties. Retrieved 2026-12-19 via the Census Bureau Data API. Accessed via the Corpus Initiative, ID us-az-census-acs5-b02016-b02019-2024.",
+  "keywords": [
+    "Arizona",
+    "ACS",
+    "county",
+    "Pacific Islander",
+    "Tongan",
+    "Samoan",
+    "Native Hawaiian"
+  ],
+  "resources": [
+    {
+      "name": "census",
+      "path": "data/census.csv",
+      "mediatype": "text/csv",
+      "description": "One row per county and variable, with label, estimate, margin of error and corpus_source_id."
+    },
+    {
+      "name": "totals",
+      "path": "data/totals.csv",
+      "mediatype": "text/csv",
+      "description": "State totals (and county totals for tract files), added up by the Corpus Initiative from census.csv. Margins of error for sums are approximate."
+    }
+  ]
+}

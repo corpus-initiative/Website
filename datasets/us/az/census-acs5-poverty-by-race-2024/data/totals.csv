@@ -1,0 +1,473 @@
+corpus_source_id,level,geoid,place,table,variable,label,group,estimate,margin_of_error
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001B,B17001B_001E,Estimate!!Total:,Black or African American alone,323377,4121
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001B,B17001B_002E,Estimate!!Total:!!Income in the past 12 months below poverty level:,Black or African American alone,56345,3886
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001B,B17001B_003E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:,Black or African American alone,27504,2323
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001B,B17001B_004E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!Under 5 years,Black or African American alone,3053,605
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001B,B17001B_005E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!5 years,Black or African American alone,511,244
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001B,B17001B_006E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!6 to 11 years,Black or African American alone,3773,830
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001B,B17001B_007E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!12 to 14 years,Black or African American alone,1972,514
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001B,B17001B_008E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!15 years,Black or African American alone,694,257
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001B,B17001B_009E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!16 and 17 years,Black or African American alone,1045,347
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001B,B17001B_010E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!18 to 24 years,Black or African American alone,3294,668
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001B,B17001B_011E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!25 to 34 years,Black or African American alone,3194,576
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001B,B17001B_012E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!35 to 44 years,Black or African American alone,3382,615
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001B,B17001B_013E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!45 to 54 years,Black or African American alone,2889,503
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001B,B17001B_014E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!55 to 64 years,Black or African American alone,2177,378
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001B,B17001B_015E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!65 to 74 years,Black or African American alone,1033,286
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001B,B17001B_016E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!75 years and over,Black or African American alone,487,188
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001B,B17001B_017E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:,Black or African American alone,28841,2035
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001B,B17001B_018E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!Under 5 years,Black or African American alone,3041,610
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001B,B17001B_019E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!5 years,Black or African American alone,445,223
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001B,B17001B_020E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!6 to 11 years,Black or African American alone,3189,528
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001B,B17001B_021E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!12 to 14 years,Black or African American alone,1717,471
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001B,B17001B_022E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!15 years,Black or African American alone,311,164
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001B,B17001B_023E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!16 and 17 years,Black or African American alone,1260,358
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001B,B17001B_024E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!18 to 24 years,Black or African American alone,3149,548
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001B,B17001B_025E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!25 to 34 years,Black or African American alone,4046,573
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001B,B17001B_026E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!35 to 44 years,Black or African American alone,2711,441
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001B,B17001B_027E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!45 to 54 years,Black or African American alone,2608,480
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001B,B17001B_028E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!55 to 64 years,Black or African American alone,3230,578
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001B,B17001B_029E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!65 to 74 years,Black or African American alone,1856,396
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001B,B17001B_030E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!75 years and over,Black or African American alone,1278,314
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001B,B17001B_031E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:,Black or African American alone,267032,5162
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001B,B17001B_032E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:,Black or African American alone,137324,3153
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001B,B17001B_033E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!Under 5 years,Black or African American alone,6536,708
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001B,B17001B_034E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!5 years,Black or African American alone,1184,364
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001B,B17001B_035E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!6 to 11 years,Black or African American alone,10790,951
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001B,B17001B_036E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!12 to 14 years,Black or African American alone,5273,649
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001B,B17001B_037E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!15 years,Black or African American alone,2328,358
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001B,B17001B_038E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!16 and 17 years,Black or African American alone,3891,503
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001B,B17001B_039E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!18 to 24 years,Black or African American alone,13751,937
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001B,B17001B_040E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!25 to 34 years,Black or African American alone,26253,1034
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001B,B17001B_041E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!35 to 44 years,Black or African American alone,20239,1019
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001B,B17001B_042E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!45 to 54 years,Black or African American alone,17452,708
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001B,B17001B_043E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!55 to 64 years,Black or African American alone,15252,497
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001B,B17001B_044E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!65 to 74 years,Black or African American alone,9901,412
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001B,B17001B_045E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!75 years and over,Black or African American alone,4474,282
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001B,B17001B_046E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:,Black or African American alone,129708,2836
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001B,B17001B_047E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!Under 5 years,Black or African American alone,7518,747
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001B,B17001B_048E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!5 years,Black or African American alone,1794,429
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001B,B17001B_049E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!6 to 11 years,Black or African American alone,10690,886
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001B,B17001B_050E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!12 to 14 years,Black or African American alone,5703,690
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001B,B17001B_051E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!15 years,Black or African American alone,2064,370
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001B,B17001B_052E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!16 and 17 years,Black or African American alone,2638,455
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001B,B17001B_053E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!18 to 24 years,Black or African American alone,12732,956
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001B,B17001B_054E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!25 to 34 years,Black or African American alone,21025,1038
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001B,B17001B_055E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!35 to 44 years,Black or African American alone,19637,812
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001B,B17001B_056E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!45 to 54 years,Black or African American alone,16822,633
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001B,B17001B_057E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!55 to 64 years,Black or African American alone,13764,586
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001B,B17001B_058E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!65 to 74 years,Black or African American alone,9816,510
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001B,B17001B_059E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!75 years and over,Black or African American alone,5505,358
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001C,B17001C_001E,Estimate!!Total:,American Indian and Alaska Native alone,284316,4240
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001C,B17001C_002E,Estimate!!Total:!!Income in the past 12 months below poverty level:,American Indian and Alaska Native alone,78963,3052
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001C,B17001C_003E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:,American Indian and Alaska Native alone,36312,1554
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001C,B17001C_004E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!Under 5 years,American Indian and Alaska Native alone,3163,382
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001C,B17001C_005E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!5 years,American Indian and Alaska Native alone,675,189
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001C,B17001C_006E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!6 to 11 years,American Indian and Alaska Native alone,5031,512
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001C,B17001C_007E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!12 to 14 years,American Indian and Alaska Native alone,1967,307
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001C,B17001C_008E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!15 years,American Indian and Alaska Native alone,1060,229
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001C,B17001C_009E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!16 and 17 years,American Indian and Alaska Native alone,1218,213
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001C,B17001C_010E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!18 to 24 years,American Indian and Alaska Native alone,3831,458
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001C,B17001C_011E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!25 to 34 years,American Indian and Alaska Native alone,4833,485
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001C,B17001C_012E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!35 to 44 years,American Indian and Alaska Native alone,4256,465
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001C,B17001C_013E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!45 to 54 years,American Indian and Alaska Native alone,3411,360
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001C,B17001C_014E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!55 to 64 years,American Indian and Alaska Native alone,3670,360
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001C,B17001C_015E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!65 to 74 years,American Indian and Alaska Native alone,2204,266
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001C,B17001C_016E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!75 years and over,American Indian and Alaska Native alone,993,169
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001C,B17001C_017E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:,American Indian and Alaska Native alone,42651,1916
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001C,B17001C_018E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!Under 5 years,American Indian and Alaska Native alone,2918,355
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001C,B17001C_019E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!5 years,American Indian and Alaska Native alone,651,167
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001C,B17001C_020E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!6 to 11 years,American Indian and Alaska Native alone,5236,592
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001C,B17001C_021E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!12 to 14 years,American Indian and Alaska Native alone,2362,329
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001C,B17001C_022E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!15 years,American Indian and Alaska Native alone,855,203
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001C,B17001C_023E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!16 and 17 years,American Indian and Alaska Native alone,1373,232
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001C,B17001C_024E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!18 to 24 years,American Indian and Alaska Native alone,4044,453
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001C,B17001C_025E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!25 to 34 years,American Indian and Alaska Native alone,6660,599
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001C,B17001C_026E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!35 to 44 years,American Indian and Alaska Native alone,5137,483
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001C,B17001C_027E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!45 to 54 years,American Indian and Alaska Native alone,3709,413
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001C,B17001C_028E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!55 to 64 years,American Indian and Alaska Native alone,4522,386
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001C,B17001C_029E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!65 to 74 years,American Indian and Alaska Native alone,3063,307
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001C,B17001C_030E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!75 years and over,American Indian and Alaska Native alone,2121,249
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001C,B17001C_031E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:,American Indian and Alaska Native alone,205353,4456
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001C,B17001C_032E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:,American Indian and Alaska Native alone,99494,2419
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001C,B17001C_033E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!Under 5 years,American Indian and Alaska Native alone,5247,554
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001C,B17001C_034E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!5 years,American Indian and Alaska Native alone,1052,238
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001C,B17001C_035E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!6 to 11 years,American Indian and Alaska Native alone,8354,634
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001C,B17001C_036E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!12 to 14 years,American Indian and Alaska Native alone,4612,480
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001C,B17001C_037E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!15 years,American Indian and Alaska Native alone,1609,248
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001C,B17001C_038E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!16 and 17 years,American Indian and Alaska Native alone,3700,389
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001C,B17001C_039E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!18 to 24 years,American Indian and Alaska Native alone,12567,785
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001C,B17001C_040E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!25 to 34 years,American Indian and Alaska Native alone,18425,891
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001C,B17001C_041E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!35 to 44 years,American Indian and Alaska Native alone,13805,781
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001C,B17001C_042E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!45 to 54 years,American Indian and Alaska Native alone,11354,599
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001C,B17001C_043E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!55 to 64 years,American Indian and Alaska Native alone,9527,526
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001C,B17001C_044E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!65 to 74 years,American Indian and Alaska Native alone,6142,418
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001C,B17001C_045E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!75 years and over,American Indian and Alaska Native alone,3100,273
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001C,B17001C_046E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:,American Indian and Alaska Native alone,105859,2686
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001C,B17001C_047E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!Under 5 years,American Indian and Alaska Native alone,5115,575
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001C,B17001C_048E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!5 years,American Indian and Alaska Native alone,896,201
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001C,B17001C_049E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!6 to 11 years,American Indian and Alaska Native alone,7969,663
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001C,B17001C_050E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!12 to 14 years,American Indian and Alaska Native alone,4853,558
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001C,B17001C_051E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!15 years,American Indian and Alaska Native alone,1471,259
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001C,B17001C_052E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!16 and 17 years,American Indian and Alaska Native alone,3393,378
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001C,B17001C_053E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!18 to 24 years,American Indian and Alaska Native alone,11992,707
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001C,B17001C_054E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!25 to 34 years,American Indian and Alaska Native alone,17389,952
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001C,B17001C_055E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!35 to 44 years,American Indian and Alaska Native alone,14823,826
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001C,B17001C_056E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!45 to 54 years,American Indian and Alaska Native alone,13746,597
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001C,B17001C_057E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!55 to 64 years,American Indian and Alaska Native alone,11217,537
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001C,B17001C_058E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!65 to 74 years,American Indian and Alaska Native alone,8224,413
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001C,B17001C_059E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!75 years and over,American Indian and Alaska Native alone,4771,345
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001D,B17001D_001E,Estimate!!Total:,Asian alone,259946,2994
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001D,B17001D_002E,Estimate!!Total:!!Income in the past 12 months below poverty level:,Asian alone,27895,2173
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001D,B17001D_003E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:,Asian alone,13241,1200
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001D,B17001D_004E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!Under 5 years,Asian alone,470,197
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001D,B17001D_005E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!5 years,Asian alone,46,121
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001D,B17001D_006E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!6 to 11 years,Asian alone,682,258
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001D,B17001D_007E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!12 to 14 years,Asian alone,287,157
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001D,B17001D_008E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!15 years,Asian alone,115,136
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001D,B17001D_009E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!16 and 17 years,Asian alone,299,153
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001D,B17001D_010E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!18 to 24 years,Asian alone,4809,685
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001D,B17001D_011E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!25 to 34 years,Asian alone,2834,530
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001D,B17001D_012E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!35 to 44 years,Asian alone,996,253
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001D,B17001D_013E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!45 to 54 years,Asian alone,816,272
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001D,B17001D_014E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!55 to 64 years,Asian alone,649,219
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001D,B17001D_015E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!65 to 74 years,Asian alone,792,292
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001D,B17001D_016E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!75 years and over,Asian alone,446,176
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001D,B17001D_017E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:,Asian alone,14654,1359
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001D,B17001D_018E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!Under 5 years,Asian alone,460,189
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001D,B17001D_019E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!5 years,Asian alone,127,152
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001D,B17001D_020E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!6 to 11 years,Asian alone,1019,310
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001D,B17001D_021E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!12 to 14 years,Asian alone,199,186
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001D,B17001D_022E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!15 years,Asian alone,138,140
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001D,B17001D_023E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!16 and 17 years,Asian alone,250,162
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001D,B17001D_024E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!18 to 24 years,Asian alone,3288,537
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001D,B17001D_025E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!25 to 34 years,Asian alone,2694,517
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001D,B17001D_026E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!35 to 44 years,Asian alone,1467,306
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001D,B17001D_027E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!45 to 54 years,Asian alone,1253,276
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001D,B17001D_028E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!55 to 64 years,Asian alone,1068,251
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001D,B17001D_029E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!65 to 74 years,Asian alone,1488,384
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001D,B17001D_030E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!75 years and over,Asian alone,1203,390
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001D,B17001D_031E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:,Asian alone,232051,3271
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001D,B17001D_032E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:,Asian alone,108433,1935
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001D,B17001D_033E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!Under 5 years,Asian alone,4810,514
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001D,B17001D_034E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!5 years,Asian alone,622,204
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001D,B17001D_035E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!6 to 11 years,Asian alone,7301,681
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001D,B17001D_036E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!12 to 14 years,Asian alone,4060,580
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001D,B17001D_037E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!15 years,Asian alone,1759,322
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001D,B17001D_038E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!16 and 17 years,Asian alone,2579,384
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001D,B17001D_039E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!18 to 24 years,Asian alone,8008,717
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001D,B17001D_040E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!25 to 34 years,Asian alone,17684,768
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001D,B17001D_041E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!35 to 44 years,Asian alone,20716,767
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001D,B17001D_042E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!45 to 54 years,Asian alone,17560,556
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001D,B17001D_043E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!55 to 64 years,Asian alone,10870,438
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001D,B17001D_044E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!65 to 74 years,Asian alone,7870,367
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001D,B17001D_045E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!75 years and over,Asian alone,4594,244
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001D,B17001D_046E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:,Asian alone,123618,2102
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001D,B17001D_047E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!Under 5 years,Asian alone,5031,515
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001D,B17001D_048E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!5 years,Asian alone,1430,431
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001D,B17001D_049E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!6 to 11 years,Asian alone,7529,584
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001D,B17001D_050E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!12 to 14 years,Asian alone,3869,445
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001D,B17001D_051E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!15 years,Asian alone,1172,258
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001D,B17001D_052E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!16 and 17 years,Asian alone,2318,276
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001D,B17001D_053E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!18 to 24 years,Asian alone,7732,634
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001D,B17001D_054E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!25 to 34 years,Asian alone,19179,841
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001D,B17001D_055E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!35 to 44 years,Asian alone,22868,680
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001D,B17001D_056E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!45 to 54 years,Asian alone,19532,563
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001D,B17001D_057E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!55 to 64 years,Asian alone,14926,486
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001D,B17001D_058E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!65 to 74 years,Asian alone,11296,476
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001D,B17001D_059E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!75 years and over,Asian alone,6736,452
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001E,B17001E_001E,Estimate!!Total:,Native Hawaiian and Other Pacific Islander alone,13579,980
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001E,B17001E_002E,Estimate!!Total:!!Income in the past 12 months below poverty level:,Native Hawaiian and Other Pacific Islander alone,1577,412
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001E,B17001E_003E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:,Native Hawaiian and Other Pacific Islander alone,859,296
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001E,B17001E_004E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!Under 5 years,Native Hawaiian and Other Pacific Islander alone,128,139
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001E,B17001E_005E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!5 years,Native Hawaiian and Other Pacific Islander alone,2,117
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001E,B17001E_006E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!6 to 11 years,Native Hawaiian and Other Pacific Islander alone,50,108
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001E,B17001E_007E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!12 to 14 years,Native Hawaiian and Other Pacific Islander alone,0,121
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001E,B17001E_008E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!15 years,Native Hawaiian and Other Pacific Islander alone,0,121
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001E,B17001E_009E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!16 and 17 years,Native Hawaiian and Other Pacific Islander alone,3,117
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001E,B17001E_010E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!18 to 24 years,Native Hawaiian and Other Pacific Islander alone,139,135
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001E,B17001E_011E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!25 to 34 years,Native Hawaiian and Other Pacific Islander alone,123,140
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001E,B17001E_012E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!35 to 44 years,Native Hawaiian and Other Pacific Islander alone,197,230
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001E,B17001E_013E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!45 to 54 years,Native Hawaiian and Other Pacific Islander alone,87,127
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001E,B17001E_014E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!55 to 64 years,Native Hawaiian and Other Pacific Islander alone,34,119
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001E,B17001E_015E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!65 to 74 years,Native Hawaiian and Other Pacific Islander alone,58,125
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001E,B17001E_016E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!75 years and over,Native Hawaiian and Other Pacific Islander alone,38,126
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001E,B17001E_017E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:,Native Hawaiian and Other Pacific Islander alone,718,245
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001E,B17001E_018E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!Under 5 years,Native Hawaiian and Other Pacific Islander alone,25,120
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001E,B17001E_019E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!5 years,Native Hawaiian and Other Pacific Islander alone,35,120
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001E,B17001E_020E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!6 to 11 years,Native Hawaiian and Other Pacific Islander alone,88,118
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001E,B17001E_021E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!12 to 14 years,Native Hawaiian and Other Pacific Islander alone,4,117
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001E,B17001E_022E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!15 years,Native Hawaiian and Other Pacific Islander alone,0,121
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001E,B17001E_023E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!16 and 17 years,Native Hawaiian and Other Pacific Islander alone,0,121
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001E,B17001E_024E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!18 to 24 years,Native Hawaiian and Other Pacific Islander alone,30,122
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001E,B17001E_025E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!25 to 34 years,Native Hawaiian and Other Pacific Islander alone,231,183
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001E,B17001E_026E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!35 to 44 years,Native Hawaiian and Other Pacific Islander alone,108,140
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001E,B17001E_027E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!45 to 54 years,Native Hawaiian and Other Pacific Islander alone,80,144
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001E,B17001E_028E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!55 to 64 years,Native Hawaiian and Other Pacific Islander alone,56,116
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001E,B17001E_029E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!65 to 74 years,Native Hawaiian and Other Pacific Islander alone,55,123
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001E,B17001E_030E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!75 years and over,Native Hawaiian and Other Pacific Islander alone,6,117
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001E,B17001E_031E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:,Native Hawaiian and Other Pacific Islander alone,12002,991
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001E,B17001E_032E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:,Native Hawaiian and Other Pacific Islander alone,6339,652
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001E,B17001E_033E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!Under 5 years,Native Hawaiian and Other Pacific Islander alone,526,242
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001E,B17001E_034E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!5 years,Native Hawaiian and Other Pacific Islander alone,39,127
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001E,B17001E_035E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!6 to 11 years,Native Hawaiian and Other Pacific Islander alone,491,234
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001E,B17001E_036E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!12 to 14 years,Native Hawaiian and Other Pacific Islander alone,259,149
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001E,B17001E_037E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!15 years,Native Hawaiian and Other Pacific Islander alone,143,145
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001E,B17001E_038E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!16 and 17 years,Native Hawaiian and Other Pacific Islander alone,156,171
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001E,B17001E_039E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!18 to 24 years,Native Hawaiian and Other Pacific Islander alone,651,196
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001E,B17001E_040E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!25 to 34 years,Native Hawaiian and Other Pacific Islander alone,1097,234
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001E,B17001E_041E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!35 to 44 years,Native Hawaiian and Other Pacific Islander alone,1103,231
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001E,B17001E_042E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!45 to 54 years,Native Hawaiian and Other Pacific Islander alone,728,207
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001E,B17001E_043E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!55 to 64 years,Native Hawaiian and Other Pacific Islander alone,706,142
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001E,B17001E_044E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!65 to 74 years,Native Hawaiian and Other Pacific Islander alone,343,128
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001E,B17001E_045E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!75 years and over,Native Hawaiian and Other Pacific Islander alone,97,119
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001E,B17001E_046E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:,Native Hawaiian and Other Pacific Islander alone,5663,573
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001E,B17001E_047E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!Under 5 years,Native Hawaiian and Other Pacific Islander alone,310,147
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001E,B17001E_048E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!5 years,Native Hawaiian and Other Pacific Islander alone,74,140
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001E,B17001E_049E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!6 to 11 years,Native Hawaiian and Other Pacific Islander alone,412,149
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001E,B17001E_050E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!12 to 14 years,Native Hawaiian and Other Pacific Islander alone,270,162
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001E,B17001E_051E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!15 years,Native Hawaiian and Other Pacific Islander alone,173,159
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001E,B17001E_052E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!16 and 17 years,Native Hawaiian and Other Pacific Islander alone,131,122
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001E,B17001E_053E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!18 to 24 years,Native Hawaiian and Other Pacific Islander alone,553,160
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001E,B17001E_054E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!25 to 34 years,Native Hawaiian and Other Pacific Islander alone,1153,275
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001E,B17001E_055E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!35 to 44 years,Native Hawaiian and Other Pacific Islander alone,678,201
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001E,B17001E_056E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!45 to 54 years,Native Hawaiian and Other Pacific Islander alone,671,223
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001E,B17001E_057E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!55 to 64 years,Native Hawaiian and Other Pacific Islander alone,560,160
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001E,B17001E_058E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!65 to 74 years,Native Hawaiian and Other Pacific Islander alone,590,155
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001E,B17001E_059E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!75 years and over,Native Hawaiian and Other Pacific Islander alone,88,107
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001F,B17001F_001E,Estimate!!Total:,Some other race alone,649373,10604
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001F,B17001F_002E,Estimate!!Total:!!Income in the past 12 months below poverty level:,Some other race alone,105759,4398
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001F,B17001F_003E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:,Some other race alone,47891,2365
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001F,B17001F_004E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!Under 5 years,Some other race alone,4707,676
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001F,B17001F_005E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!5 years,Some other race alone,806,283
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001F,B17001F_006E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!6 to 11 years,Some other race alone,6688,852
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001F,B17001F_007E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!12 to 14 years,Some other race alone,3258,498
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001F,B17001F_008E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!15 years,Some other race alone,738,212
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001F,B17001F_009E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!16 and 17 years,Some other race alone,1939,433
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001F,B17001F_010E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!18 to 24 years,Some other race alone,4505,601
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001F,B17001F_011E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!25 to 34 years,Some other race alone,6060,660
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001F,B17001F_012E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!35 to 44 years,Some other race alone,6163,698
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001F,B17001F_013E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!45 to 54 years,Some other race alone,4035,515
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001F,B17001F_014E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!55 to 64 years,Some other race alone,3965,555
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001F,B17001F_015E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!65 to 74 years,Some other race alone,3255,578
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001F,B17001F_016E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!75 years and over,Some other race alone,1772,423
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001F,B17001F_017E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:,Some other race alone,57868,2821
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001F,B17001F_018E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!Under 5 years,Some other race alone,4105,634
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001F,B17001F_019E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!5 years,Some other race alone,955,467
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001F,B17001F_020E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!6 to 11 years,Some other race alone,5742,772
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001F,B17001F_021E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!12 to 14 years,Some other race alone,4347,602
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001F,B17001F_022E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!15 years,Some other race alone,1348,344
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001F,B17001F_023E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!16 and 17 years,Some other race alone,2523,437
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001F,B17001F_024E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!18 to 24 years,Some other race alone,7127,841
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001F,B17001F_025E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!25 to 34 years,Some other race alone,8868,794
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001F,B17001F_026E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!35 to 44 years,Some other race alone,7578,785
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001F,B17001F_027E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!45 to 54 years,Some other race alone,4826,590
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001F,B17001F_028E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!55 to 64 years,Some other race alone,4380,501
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001F,B17001F_029E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!65 to 74 years,Some other race alone,3650,684
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001F,B17001F_030E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!75 years and over,Some other race alone,2419,404
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001F,B17001F_031E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:,Some other race alone,543614,9713
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001F,B17001F_032E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:,Some other race alone,275252,5098
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001F,B17001F_033E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!Under 5 years,Some other race alone,14155,1130
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001F,B17001F_034E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!5 years,Some other race alone,3534,522
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001F,B17001F_035E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!6 to 11 years,Some other race alone,22040,1283
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001F,B17001F_036E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!12 to 14 years,Some other race alone,12116,954
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001F,B17001F_037E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!15 years,Some other race alone,4493,563
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001F,B17001F_038E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!16 and 17 years,Some other race alone,8272,751
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001F,B17001F_039E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!18 to 24 years,Some other race alone,34187,1608
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001F,B17001F_040E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!25 to 34 years,Some other race alone,48608,1983
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001F,B17001F_041E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!35 to 44 years,Some other race alone,44194,1683
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001F,B17001F_042E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!45 to 54 years,Some other race alone,34322,1389
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001F,B17001F_043E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!55 to 64 years,Some other race alone,26145,1109
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001F,B17001F_044E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!65 to 74 years,Some other race alone,16217,990
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001F,B17001F_045E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!75 years and over,Some other race alone,6969,653
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001F,B17001F_046E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:,Some other race alone,268362,5948
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001F,B17001F_047E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!Under 5 years,Some other race alone,14756,1167
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001F,B17001F_048E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!5 years,Some other race alone,3233,470
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001F,B17001F_049E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!6 to 11 years,Some other race alone,20118,1417
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001F,B17001F_050E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!12 to 14 years,Some other race alone,13125,1066
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001F,B17001F_051E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!15 years,Some other race alone,3957,556
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001F,B17001F_052E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!16 and 17 years,Some other race alone,8845,813
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001F,B17001F_053E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!18 to 24 years,Some other race alone,29983,1580
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001F,B17001F_054E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!25 to 34 years,Some other race alone,45455,1944
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001F,B17001F_055E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!35 to 44 years,Some other race alone,37997,1512
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001F,B17001F_056E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!45 to 54 years,Some other race alone,35513,1527
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001F,B17001F_057E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!55 to 64 years,Some other race alone,26923,1274
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001F,B17001F_058E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!65 to 74 years,Some other race alone,19088,1110
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001F,B17001F_059E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!75 years and over,Some other race alone,9369,771
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001G,B17001G_001E,Estimate!!Total:,Two or more races,1423647,12744
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001G,B17001G_002E,Estimate!!Total:!!Income in the past 12 months below poverty level:,Two or more races,205431,7444
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001G,B17001G_003E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:,Two or more races,95149,4126
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001G,B17001G_004E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!Under 5 years,Two or more races,11461,1296
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001G,B17001G_005E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!5 years,Two or more races,2859,558
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001G,B17001G_006E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!6 to 11 years,Two or more races,14447,1202
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001G,B17001G_007E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!12 to 14 years,Two or more races,7224,803
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001G,B17001G_008E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!15 years,Two or more races,2340,426
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001G,B17001G_009E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!16 and 17 years,Two or more races,4398,612
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001G,B17001G_010E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!18 to 24 years,Two or more races,11232,1064
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001G,B17001G_011E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!25 to 34 years,Two or more races,10116,968
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001G,B17001G_012E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!35 to 44 years,Two or more races,9156,940
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001G,B17001G_013E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!45 to 54 years,Two or more races,7761,806
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001G,B17001G_014E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!55 to 64 years,Two or more races,6943,691
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001G,B17001G_015E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!65 to 74 years,Two or more races,4596,520
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001G,B17001G_016E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!75 years and over,Two or more races,2616,408
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001G,B17001G_017E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:,Two or more races,110282,4180
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001G,B17001G_018E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!Under 5 years,Two or more races,10275,1019
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001G,B17001G_019E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!5 years,Two or more races,2045,408
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001G,B17001G_020E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!6 to 11 years,Two or more races,11746,999
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001G,B17001G_021E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!12 to 14 years,Two or more races,6577,868
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001G,B17001G_022E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!15 years,Two or more races,2230,414
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001G,B17001G_023E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!16 and 17 years,Two or more races,3622,535
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001G,B17001G_024E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!18 to 24 years,Two or more races,13715,1173
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001G,B17001G_025E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!25 to 34 years,Two or more races,16623,1316
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001G,B17001G_026E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!35 to 44 years,Two or more races,14010,1085
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001G,B17001G_027E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!45 to 54 years,Two or more races,9317,898
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001G,B17001G_028E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!55 to 64 years,Two or more races,8972,860
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001G,B17001G_029E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!65 to 74 years,Two or more races,6826,711
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001G,B17001G_030E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!75 years and over,Two or more races,4324,526
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001G,B17001G_031E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:,Two or more races,1218216,11273
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001G,B17001G_032E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:,Two or more races,620748,6834
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001G,B17001G_033E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!Under 5 years,Two or more races,48880,2034
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001G,B17001G_034E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!5 years,Two or more races,12031,1066
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001G,B17001G_035E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!6 to 11 years,Two or more races,62744,2174
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001G,B17001G_036E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!12 to 14 years,Two or more races,34863,1574
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001G,B17001G_037E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!15 years,Two or more races,11758,853
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001G,B17001G_038E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!16 and 17 years,Two or more races,22187,1095
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001G,B17001G_039E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!18 to 24 years,Two or more races,76221,2358
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001G,B17001G_040E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!25 to 34 years,Two or more races,101403,2661
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001G,B17001G_041E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!35 to 44 years,Two or more races,83599,2389
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001G,B17001G_042E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!45 to 54 years,Two or more races,68879,1798
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001G,B17001G_043E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!55 to 64 years,Two or more races,52874,1625
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001G,B17001G_044E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!65 to 74 years,Two or more races,30354,1242
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001G,B17001G_045E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!75 years and over,Two or more races,14955,733
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001G,B17001G_046E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:,Two or more races,597468,6856
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001G,B17001G_047E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!Under 5 years,Two or more races,47784,2015
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001G,B17001G_048E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!5 years,Two or more races,10030,924
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001G,B17001G_049E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!6 to 11 years,Two or more races,60679,2155
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001G,B17001G_050E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!12 to 14 years,Two or more races,32986,1728
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001G,B17001G_051E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!15 years,Two or more races,13082,1103
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001G,B17001G_052E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!16 and 17 years,Two or more races,21510,1167
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001G,B17001G_053E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!18 to 24 years,Two or more races,64712,2299
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001G,B17001G_054E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!25 to 34 years,Two or more races,88482,2371
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001G,B17001G_055E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!35 to 44 years,Two or more races,77621,1954
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001G,B17001G_056E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!45 to 54 years,Two or more races,72509,1844
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001G,B17001G_057E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!55 to 64 years,Two or more races,55421,1527
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001G,B17001G_058E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!65 to 74 years,Two or more races,33595,1255
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001G,B17001G_059E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!75 years and over,Two or more races,19057,997
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001H,B17001H_001E,Estimate!!Total:,"White alone, not Hispanic or Latino",3802384,3713
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001H,B17001H_002E,Estimate!!Total:!!Income in the past 12 months below poverty level:,"White alone, not Hispanic or Latino",348947,7154
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001H,B17001H_003E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:,"White alone, not Hispanic or Latino",159155,4356
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001H,B17001H_004E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!Under 5 years,"White alone, not Hispanic or Latino",6913,835
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001H,B17001H_005E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!5 years,"White alone, not Hispanic or Latino",1064,293
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001H,B17001H_006E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!6 to 11 years,"White alone, not Hispanic or Latino",9748,1128
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001H,B17001H_007E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!12 to 14 years,"White alone, not Hispanic or Latino",3899,595
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001H,B17001H_008E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!15 years,"White alone, not Hispanic or Latino",1933,468
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001H,B17001H_009E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!16 and 17 years,"White alone, not Hispanic or Latino",3532,570
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001H,B17001H_010E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!18 to 24 years,"White alone, not Hispanic or Latino",21255,1814
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001H,B17001H_011E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!25 to 34 years,"White alone, not Hispanic or Latino",17466,1152
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001H,B17001H_012E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!35 to 44 years,"White alone, not Hispanic or Latino",14370,1203
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001H,B17001H_013E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!45 to 54 years,"White alone, not Hispanic or Latino",15424,1197
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001H,B17001H_014E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!55 to 64 years,"White alone, not Hispanic or Latino",26121,1406
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001H,B17001H_015E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!65 to 74 years,"White alone, not Hispanic or Latino",22038,1222
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001H,B17001H_016E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!75 years and over,"White alone, not Hispanic or Latino",15392,970
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001H,B17001H_017E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:,"White alone, not Hispanic or Latino",189792,4279
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001H,B17001H_018E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!Under 5 years,"White alone, not Hispanic or Latino",7275,894
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001H,B17001H_019E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!5 years,"White alone, not Hispanic or Latino",1315,319
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001H,B17001H_020E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!6 to 11 years,"White alone, not Hispanic or Latino",8734,976
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001H,B17001H_021E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!12 to 14 years,"White alone, not Hispanic or Latino",4004,613
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001H,B17001H_022E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!15 years,"White alone, not Hispanic or Latino",1767,518
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001H,B17001H_023E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!16 and 17 years,"White alone, not Hispanic or Latino",3504,532
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001H,B17001H_024E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!18 to 24 years,"White alone, not Hispanic or Latino",23051,1442
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001H,B17001H_025E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!25 to 34 years,"White alone, not Hispanic or Latino",21370,1191
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001H,B17001H_026E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!35 to 44 years,"White alone, not Hispanic or Latino",18933,1329
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001H,B17001H_027E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!45 to 54 years,"White alone, not Hispanic or Latino",17177,1189
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001H,B17001H_028E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!55 to 64 years,"White alone, not Hispanic or Latino",29127,1453
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001H,B17001H_029E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!65 to 74 years,"White alone, not Hispanic or Latino",25850,1229
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001H,B17001H_030E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!75 years and over,"White alone, not Hispanic or Latino",27685,1314
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001H,B17001H_031E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:,"White alone, not Hispanic or Latino",3453437,7641
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001H,B17001H_032E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:,"White alone, not Hispanic or Latino",1724277,4715
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001H,B17001H_033E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!Under 5 years,"White alone, not Hispanic or Latino",64606,1065
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001H,B17001H_034E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!5 years,"White alone, not Hispanic or Latino",13900,1025
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001H,B17001H_035E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!6 to 11 years,"White alone, not Hispanic or Latino",92929,1924
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001H,B17001H_036E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!12 to 14 years,"White alone, not Hispanic or Latino",47100,1666
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001H,B17001H_037E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!15 years,"White alone, not Hispanic or Latino",17477,1002
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001H,B17001H_038E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!16 and 17 years,"White alone, not Hispanic or Latino",34770,1083
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001H,B17001H_039E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!18 to 24 years,"White alone, not Hispanic or Latino",110062,2001
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001H,B17001H_040E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!25 to 34 years,"White alone, not Hispanic or Latino",210213,1373
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001H,B17001H_041E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!35 to 44 years,"White alone, not Hispanic or Latino",209282,1413
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001H,B17001H_042E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!45 to 54 years,"White alone, not Hispanic or Latino",212334,1388
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001H,B17001H_043E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!55 to 64 years,"White alone, not Hispanic or Latino",248517,1539
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001H,B17001H_044E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!65 to 74 years,"White alone, not Hispanic or Latino",256451,1303
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001H,B17001H_045E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!75 years and over,"White alone, not Hispanic or Latino",206636,1111
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001H,B17001H_046E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:,"White alone, not Hispanic or Latino",1729160,4896
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001H,B17001H_047E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!Under 5 years,"White alone, not Hispanic or Latino",60674,1213
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001H,B17001H_048E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!5 years,"White alone, not Hispanic or Latino",12980,1005
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001H,B17001H_049E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!6 to 11 years,"White alone, not Hispanic or Latino",86429,1971
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001H,B17001H_050E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!12 to 14 years,"White alone, not Hispanic or Latino",47539,1562
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001H,B17001H_051E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!15 years,"White alone, not Hispanic or Latino",15721,879
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001H,B17001H_052E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!16 and 17 years,"White alone, not Hispanic or Latino",32776,1079
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001H,B17001H_053E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!18 to 24 years,"White alone, not Hispanic or Latino",97166,1565
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001H,B17001H_054E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!25 to 34 years,"White alone, not Hispanic or Latino",196501,1253
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001H,B17001H_055E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!35 to 44 years,"White alone, not Hispanic or Latino",198163,1403
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001H,B17001H_056E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!45 to 54 years,"White alone, not Hispanic or Latino",206768,1401
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001H,B17001H_057E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!55 to 64 years,"White alone, not Hispanic or Latino",261530,1592
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001H,B17001H_058E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!65 to 74 years,"White alone, not Hispanic or Latino",285808,1415
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001H,B17001H_059E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!75 years and over,"White alone, not Hispanic or Latino",227105,1460
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001I,B17001I_001E,Estimate!!Total:,Hispanic or Latino,2268431,1882
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001I,B17001I_002E,Estimate!!Total:!!Income in the past 12 months below poverty level:,Hispanic or Latino,362767,9634
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001I,B17001I_003E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:,Hispanic or Latino,164316,5233
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001I,B17001I_004E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!Under 5 years,Hispanic or Latino,20067,1549
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001I,B17001I_005E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!5 years,Hispanic or Latino,4109,622
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001I,B17001I_006E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!6 to 11 years,Hispanic or Latino,25173,1667
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001I,B17001I_007E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!12 to 14 years,Hispanic or Latino,12827,1016
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001I,B17001I_008E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!15 years,Hispanic or Latino,4006,576
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001I,B17001I_009E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!16 and 17 years,Hispanic or Latino,7644,823
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001I,B17001I_010E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!18 to 24 years,Hispanic or Latino,18029,1301
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001I,B17001I_011E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!25 to 34 years,Hispanic or Latino,18785,1281
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001I,B17001I_012E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!35 to 44 years,Hispanic or Latino,16792,1292
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001I,B17001I_013E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!45 to 54 years,Hispanic or Latino,12720,932
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001I,B17001I_014E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!55 to 64 years,Hispanic or Latino,11267,825
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001I,B17001I_015E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!65 to 74 years,Hispanic or Latino,7930,759
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001I,B17001I_016E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!75 years and over,Hispanic or Latino,4967,585
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001I,B17001I_017E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:,Hispanic or Latino,198451,5535
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001I,B17001I_018E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!Under 5 years,Hispanic or Latino,18670,1356
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001I,B17001I_019E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!5 years,Hispanic or Latino,3555,580
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001I,B17001I_020E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!6 to 11 years,Hispanic or Latino,22648,1506
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001I,B17001I_021E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!12 to 14 years,Hispanic or Latino,12619,1028
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001I,B17001I_022E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!15 years,Hispanic or Latino,4520,573
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001I,B17001I_023E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!16 and 17 years,Hispanic or Latino,6887,689
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001I,B17001I_024E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!18 to 24 years,Hispanic or Latino,25671,1569
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001I,B17001I_025E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!25 to 34 years,Hispanic or Latino,31069,1632
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001I,B17001I_026E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!35 to 44 years,Hispanic or Latino,25129,1267
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001I,B17001I_027E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!45 to 54 years,Hispanic or Latino,15625,1016
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001I,B17001I_028E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!55 to 64 years,Hispanic or Latino,14191,963
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001I,B17001I_029E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!65 to 74 years,Hispanic or Latino,10637,893
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001I,B17001I_030E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!75 years and over,Hispanic or Latino,7230,617
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001I,B17001I_031E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:,Hispanic or Latino,1905664,9747
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001I,B17001I_032E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:,Hispanic or Latino,970341,5220
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001I,B17001I_033E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!Under 5 years,Hispanic or Latino,70284,1573
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001I,B17001I_034E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!5 years,Hispanic or Latino,16126,1204
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001I,B17001I_035E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!6 to 11 years,Hispanic or Latino,90681,2088
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001I,B17001I_036E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!12 to 14 years,Hispanic or Latino,48724,1761
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001I,B17001I_037E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!15 years,Hispanic or Latino,18426,1015
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001I,B17001I_038E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!16 and 17 years,Hispanic or Latino,33671,1275
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001I,B17001I_039E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!18 to 24 years,Hispanic or Latino,123436,1356
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001I,B17001I_040E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!25 to 34 years,Hispanic or Latino,167520,1408
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001I,B17001I_041E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!35 to 44 years,Hispanic or Latino,138614,1417
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001I,B17001I_042E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!45 to 54 years,Hispanic or Latino,112866,996
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001I,B17001I_043E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!55 to 64 years,Hispanic or Latino,81573,872
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001I,B17001I_044E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!65 to 74 years,Hispanic or Latino,46272,759
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001I,B17001I_045E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!75 years and over,Hispanic or Latino,22148,618
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001I,B17001I_046E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:,Hispanic or Latino,935323,5649
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001I,B17001I_047E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!Under 5 years,Hispanic or Latino,67913,1363
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001I,B17001I_048E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!5 years,Hispanic or Latino,13637,924
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001I,B17001I_049E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!6 to 11 years,Hispanic or Latino,86949,2102
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001I,B17001I_050E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!12 to 14 years,Hispanic or Latino,48901,1775
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001I,B17001I_051E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!15 years,Hispanic or Latino,17270,1094
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001I,B17001I_052E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!16 and 17 years,Hispanic or Latino,32326,1199
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001I,B17001I_053E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!18 to 24 years,Hispanic or Latino,109075,1603
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001I,B17001I_054E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!25 to 34 years,Hispanic or Latino,148761,1652
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001I,B17001I_055E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!35 to 44 years,Hispanic or Latino,127624,1291
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001I,B17001I_056E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!45 to 54 years,Hispanic or Latino,115283,1017
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001I,B17001I_057E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!55 to 64 years,Hispanic or Latino,85433,970
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001I,B17001I_058E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!65 to 74 years,Hispanic or Latino,51873,923
+us-az-census-acs5-b17001-2024,state,04,Arizona,B17001I,B17001I_059E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!75 years and over,Hispanic or Latino,30278,663

@@ -1,0 +1,217 @@
+corpus_source_id,level,geoid,place,table,variable,label,group,estimate,margin_of_error
+us-id-census-acs5-c23002-race-2024,state,16,Idaho,C23002B,C23002B_001E,Estimate!!Total:,Black or African American alone,10941,621
+us-id-census-acs5-c23002-race-2024,state,16,Idaho,C23002B,C23002B_002E,Estimate!!Total:!!Male:,Black or African American alone,6424,457
+us-id-census-acs5-c23002-race-2024,state,16,Idaho,C23002B,C23002B_003E,Estimate!!Total:!!Male:!!16 to 64 years:,Black or African American alone,5876,438
+us-id-census-acs5-c23002-race-2024,state,16,Idaho,C23002B,C23002B_004E,Estimate!!Total:!!Male:!!16 to 64 years:!!In labor force:,Black or African American alone,4786,438
+us-id-census-acs5-c23002-race-2024,state,16,Idaho,C23002B,C23002B_005E,Estimate!!Total:!!Male:!!16 to 64 years:!!In labor force:!!In Armed Forces,Black or African American alone,331,201
+us-id-census-acs5-c23002-race-2024,state,16,Idaho,C23002B,C23002B_006E,Estimate!!Total:!!Male:!!16 to 64 years:!!In labor force:!!Civilian:,Black or African American alone,4455,430
+us-id-census-acs5-c23002-race-2024,state,16,Idaho,C23002B,C23002B_007E,Estimate!!Total:!!Male:!!16 to 64 years:!!In labor force:!!Civilian:!!Employed,Black or African American alone,4171,398
+us-id-census-acs5-c23002-race-2024,state,16,Idaho,C23002B,C23002B_008E,Estimate!!Total:!!Male:!!16 to 64 years:!!In labor force:!!Civilian:!!Unemployed,Black or African American alone,284,197
+us-id-census-acs5-c23002-race-2024,state,16,Idaho,C23002B,C23002B_009E,Estimate!!Total:!!Male:!!16 to 64 years:!!Not in labor force,Black or African American alone,1090,232
+us-id-census-acs5-c23002-race-2024,state,16,Idaho,C23002B,C23002B_010E,Estimate!!Total:!!Male:!!65 years and over:,Black or African American alone,548,182
+us-id-census-acs5-c23002-race-2024,state,16,Idaho,C23002B,C23002B_011E,Estimate!!Total:!!Male:!!65 years and over:!!In labor force:,Black or African American alone,279,180
+us-id-census-acs5-c23002-race-2024,state,16,Idaho,C23002B,C23002B_012E,Estimate!!Total:!!Male:!!65 years and over:!!In labor force:!!Employed,Black or African American alone,279,180
+us-id-census-acs5-c23002-race-2024,state,16,Idaho,C23002B,C23002B_013E,Estimate!!Total:!!Male:!!65 years and over:!!In labor force:!!Unemployed,Black or African American alone,0,142
+us-id-census-acs5-c23002-race-2024,state,16,Idaho,C23002B,C23002B_014E,Estimate!!Total:!!Male:!!65 years and over:!!Not in labor force,Black or African American alone,269,145
+us-id-census-acs5-c23002-race-2024,state,16,Idaho,C23002B,C23002B_015E,Estimate!!Total:!!Female:,Black or African American alone,4517,408
+us-id-census-acs5-c23002-race-2024,state,16,Idaho,C23002B,C23002B_016E,Estimate!!Total:!!Female:!!16 to 64 years:,Black or African American alone,4335,406
+us-id-census-acs5-c23002-race-2024,state,16,Idaho,C23002B,C23002B_017E,Estimate!!Total:!!Female:!!16 to 64 years:!!In labor force:,Black or African American alone,3204,363
+us-id-census-acs5-c23002-race-2024,state,16,Idaho,C23002B,C23002B_018E,Estimate!!Total:!!Female:!!16 to 64 years:!!In labor force:!!In Armed Forces,Black or African American alone,100,159
+us-id-census-acs5-c23002-race-2024,state,16,Idaho,C23002B,C23002B_019E,Estimate!!Total:!!Female:!!16 to 64 years:!!In labor force:!!Civilian:,Black or African American alone,3104,363
+us-id-census-acs5-c23002-race-2024,state,16,Idaho,C23002B,C23002B_020E,Estimate!!Total:!!Female:!!16 to 64 years:!!In labor force:!!Civilian:!!Employed,Black or African American alone,2989,388
+us-id-census-acs5-c23002-race-2024,state,16,Idaho,C23002B,C23002B_021E,Estimate!!Total:!!Female:!!16 to 64 years:!!In labor force:!!Civilian:!!Unemployed,Black or African American alone,115,179
+us-id-census-acs5-c23002-race-2024,state,16,Idaho,C23002B,C23002B_022E,Estimate!!Total:!!Female:!!16 to 64 years:!!Not in labor force,Black or African American alone,1131,290
+us-id-census-acs5-c23002-race-2024,state,16,Idaho,C23002B,C23002B_023E,Estimate!!Total:!!Female:!!65 years and over:,Black or African American alone,182,131
+us-id-census-acs5-c23002-race-2024,state,16,Idaho,C23002B,C23002B_024E,Estimate!!Total:!!Female:!!65 years and over:!!In labor force:,Black or African American alone,14,139
+us-id-census-acs5-c23002-race-2024,state,16,Idaho,C23002B,C23002B_025E,Estimate!!Total:!!Female:!!65 years and over:!!In labor force:!!Employed,Black or African American alone,14,139
+us-id-census-acs5-c23002-race-2024,state,16,Idaho,C23002B,C23002B_026E,Estimate!!Total:!!Female:!!65 years and over:!!In labor force:!!Unemployed,Black or African American alone,0,142
+us-id-census-acs5-c23002-race-2024,state,16,Idaho,C23002B,C23002B_027E,Estimate!!Total:!!Female:!!65 years and over:!!Not in labor force,Black or African American alone,168,131
+us-id-census-acs5-c23002-race-2024,state,16,Idaho,C23002C,C23002C_001E,Estimate!!Total:,American Indian and Alaska Native alone,17879,1054
+us-id-census-acs5-c23002-race-2024,state,16,Idaho,C23002C,C23002C_002E,Estimate!!Total:!!Male:,American Indian and Alaska Native alone,9519,738
+us-id-census-acs5-c23002-race-2024,state,16,Idaho,C23002C,C23002C_003E,Estimate!!Total:!!Male:!!16 to 64 years:,American Indian and Alaska Native alone,8630,723
+us-id-census-acs5-c23002-race-2024,state,16,Idaho,C23002C,C23002C_004E,Estimate!!Total:!!Male:!!16 to 64 years:!!In labor force:,American Indian and Alaska Native alone,6309,660
+us-id-census-acs5-c23002-race-2024,state,16,Idaho,C23002C,C23002C_005E,Estimate!!Total:!!Male:!!16 to 64 years:!!In labor force:!!In Armed Forces,American Indian and Alaska Native alone,0,142
+us-id-census-acs5-c23002-race-2024,state,16,Idaho,C23002C,C23002C_006E,Estimate!!Total:!!Male:!!16 to 64 years:!!In labor force:!!Civilian:,American Indian and Alaska Native alone,6309,660
+us-id-census-acs5-c23002-race-2024,state,16,Idaho,C23002C,C23002C_007E,Estimate!!Total:!!Male:!!16 to 64 years:!!In labor force:!!Civilian:!!Employed,American Indian and Alaska Native alone,5857,642
+us-id-census-acs5-c23002-race-2024,state,16,Idaho,C23002C,C23002C_008E,Estimate!!Total:!!Male:!!16 to 64 years:!!In labor force:!!Civilian:!!Unemployed,American Indian and Alaska Native alone,452,204
+us-id-census-acs5-c23002-race-2024,state,16,Idaho,C23002C,C23002C_009E,Estimate!!Total:!!Male:!!16 to 64 years:!!Not in labor force,American Indian and Alaska Native alone,2321,330
+us-id-census-acs5-c23002-race-2024,state,16,Idaho,C23002C,C23002C_010E,Estimate!!Total:!!Male:!!65 years and over:,American Indian and Alaska Native alone,889,156
+us-id-census-acs5-c23002-race-2024,state,16,Idaho,C23002C,C23002C_011E,Estimate!!Total:!!Male:!!65 years and over:!!In labor force:,American Indian and Alaska Native alone,244,129
+us-id-census-acs5-c23002-race-2024,state,16,Idaho,C23002C,C23002C_012E,Estimate!!Total:!!Male:!!65 years and over:!!In labor force:!!Employed,American Indian and Alaska Native alone,242,130
+us-id-census-acs5-c23002-race-2024,state,16,Idaho,C23002C,C23002C_013E,Estimate!!Total:!!Male:!!65 years and over:!!In labor force:!!Unemployed,American Indian and Alaska Native alone,2,141
+us-id-census-acs5-c23002-race-2024,state,16,Idaho,C23002C,C23002C_014E,Estimate!!Total:!!Male:!!65 years and over:!!Not in labor force,American Indian and Alaska Native alone,645,147
+us-id-census-acs5-c23002-race-2024,state,16,Idaho,C23002C,C23002C_015E,Estimate!!Total:!!Female:,American Indian and Alaska Native alone,8360,591
+us-id-census-acs5-c23002-race-2024,state,16,Idaho,C23002C,C23002C_016E,Estimate!!Total:!!Female:!!16 to 64 years:,American Indian and Alaska Native alone,7256,562
+us-id-census-acs5-c23002-race-2024,state,16,Idaho,C23002C,C23002C_017E,Estimate!!Total:!!Female:!!16 to 64 years:!!In labor force:,American Indian and Alaska Native alone,4362,450
+us-id-census-acs5-c23002-race-2024,state,16,Idaho,C23002C,C23002C_018E,Estimate!!Total:!!Female:!!16 to 64 years:!!In labor force:!!In Armed Forces,American Indian and Alaska Native alone,0,142
+us-id-census-acs5-c23002-race-2024,state,16,Idaho,C23002C,C23002C_019E,Estimate!!Total:!!Female:!!16 to 64 years:!!In labor force:!!Civilian:,American Indian and Alaska Native alone,4362,450
+us-id-census-acs5-c23002-race-2024,state,16,Idaho,C23002C,C23002C_020E,Estimate!!Total:!!Female:!!16 to 64 years:!!In labor force:!!Civilian:!!Employed,American Indian and Alaska Native alone,4128,435
+us-id-census-acs5-c23002-race-2024,state,16,Idaho,C23002C,C23002C_021E,Estimate!!Total:!!Female:!!16 to 64 years:!!In labor force:!!Civilian:!!Unemployed,American Indian and Alaska Native alone,234,164
+us-id-census-acs5-c23002-race-2024,state,16,Idaho,C23002C,C23002C_022E,Estimate!!Total:!!Female:!!16 to 64 years:!!Not in labor force,American Indian and Alaska Native alone,2894,368
+us-id-census-acs5-c23002-race-2024,state,16,Idaho,C23002C,C23002C_023E,Estimate!!Total:!!Female:!!65 years and over:,American Indian and Alaska Native alone,1104,189
+us-id-census-acs5-c23002-race-2024,state,16,Idaho,C23002C,C23002C_024E,Estimate!!Total:!!Female:!!65 years and over:!!In labor force:,American Indian and Alaska Native alone,279,163
+us-id-census-acs5-c23002-race-2024,state,16,Idaho,C23002C,C23002C_025E,Estimate!!Total:!!Female:!!65 years and over:!!In labor force:!!Employed,American Indian and Alaska Native alone,165,135
+us-id-census-acs5-c23002-race-2024,state,16,Idaho,C23002C,C23002C_026E,Estimate!!Total:!!Female:!!65 years and over:!!In labor force:!!Unemployed,American Indian and Alaska Native alone,114,169
+us-id-census-acs5-c23002-race-2024,state,16,Idaho,C23002C,C23002C_027E,Estimate!!Total:!!Female:!!65 years and over:!!Not in labor force,American Indian and Alaska Native alone,825,159
+us-id-census-acs5-c23002-race-2024,state,16,Idaho,C23002D,C23002D_001E,Estimate!!Total:,Asian alone,22445,844
+us-id-census-acs5-c23002-race-2024,state,16,Idaho,C23002D,C23002D_002E,Estimate!!Total:!!Male:,Asian alone,9522,590
+us-id-census-acs5-c23002-race-2024,state,16,Idaho,C23002D,C23002D_003E,Estimate!!Total:!!Male:!!16 to 64 years:,Asian alone,8219,549
+us-id-census-acs5-c23002-race-2024,state,16,Idaho,C23002D,C23002D_004E,Estimate!!Total:!!Male:!!16 to 64 years:!!In labor force:,Asian alone,6634,498
+us-id-census-acs5-c23002-race-2024,state,16,Idaho,C23002D,C23002D_005E,Estimate!!Total:!!Male:!!16 to 64 years:!!In labor force:!!In Armed Forces,Asian alone,215,173
+us-id-census-acs5-c23002-race-2024,state,16,Idaho,C23002D,C23002D_006E,Estimate!!Total:!!Male:!!16 to 64 years:!!In labor force:!!Civilian:,Asian alone,6419,487
+us-id-census-acs5-c23002-race-2024,state,16,Idaho,C23002D,C23002D_007E,Estimate!!Total:!!Male:!!16 to 64 years:!!In labor force:!!Civilian:!!Employed,Asian alone,6175,485
+us-id-census-acs5-c23002-race-2024,state,16,Idaho,C23002D,C23002D_008E,Estimate!!Total:!!Male:!!16 to 64 years:!!In labor force:!!Civilian:!!Unemployed,Asian alone,244,167
+us-id-census-acs5-c23002-race-2024,state,16,Idaho,C23002D,C23002D_009E,Estimate!!Total:!!Male:!!16 to 64 years:!!Not in labor force,Asian alone,1585,323
+us-id-census-acs5-c23002-race-2024,state,16,Idaho,C23002D,C23002D_010E,Estimate!!Total:!!Male:!!65 years and over:,Asian alone,1303,209
+us-id-census-acs5-c23002-race-2024,state,16,Idaho,C23002D,C23002D_011E,Estimate!!Total:!!Male:!!65 years and over:!!In labor force:,Asian alone,328,154
+us-id-census-acs5-c23002-race-2024,state,16,Idaho,C23002D,C23002D_012E,Estimate!!Total:!!Male:!!65 years and over:!!In labor force:!!Employed,Asian alone,236,152
+us-id-census-acs5-c23002-race-2024,state,16,Idaho,C23002D,C23002D_013E,Estimate!!Total:!!Male:!!65 years and over:!!In labor force:!!Unemployed,Asian alone,92,152
+us-id-census-acs5-c23002-race-2024,state,16,Idaho,C23002D,C23002D_014E,Estimate!!Total:!!Male:!!65 years and over:!!Not in labor force,Asian alone,975,211
+us-id-census-acs5-c23002-race-2024,state,16,Idaho,C23002D,C23002D_015E,Estimate!!Total:!!Female:,Asian alone,12923,548
+us-id-census-acs5-c23002-race-2024,state,16,Idaho,C23002D,C23002D_016E,Estimate!!Total:!!Female:!!16 to 64 years:,Asian alone,10849,536
+us-id-census-acs5-c23002-race-2024,state,16,Idaho,C23002D,C23002D_017E,Estimate!!Total:!!Female:!!16 to 64 years:!!In labor force:,Asian alone,7595,550
+us-id-census-acs5-c23002-race-2024,state,16,Idaho,C23002D,C23002D_018E,Estimate!!Total:!!Female:!!16 to 64 years:!!In labor force:!!In Armed Forces,Asian alone,0,142
+us-id-census-acs5-c23002-race-2024,state,16,Idaho,C23002D,C23002D_019E,Estimate!!Total:!!Female:!!16 to 64 years:!!In labor force:!!Civilian:,Asian alone,7595,550
+us-id-census-acs5-c23002-race-2024,state,16,Idaho,C23002D,C23002D_020E,Estimate!!Total:!!Female:!!16 to 64 years:!!In labor force:!!Civilian:!!Employed,Asian alone,7313,544
+us-id-census-acs5-c23002-race-2024,state,16,Idaho,C23002D,C23002D_021E,Estimate!!Total:!!Female:!!16 to 64 years:!!In labor force:!!Civilian:!!Unemployed,Asian alone,282,169
+us-id-census-acs5-c23002-race-2024,state,16,Idaho,C23002D,C23002D_022E,Estimate!!Total:!!Female:!!16 to 64 years:!!Not in labor force,Asian alone,3254,365
+us-id-census-acs5-c23002-race-2024,state,16,Idaho,C23002D,C23002D_023E,Estimate!!Total:!!Female:!!65 years and over:,Asian alone,2074,180
+us-id-census-acs5-c23002-race-2024,state,16,Idaho,C23002D,C23002D_024E,Estimate!!Total:!!Female:!!65 years and over:!!In labor force:,Asian alone,237,149
+us-id-census-acs5-c23002-race-2024,state,16,Idaho,C23002D,C23002D_025E,Estimate!!Total:!!Female:!!65 years and over:!!In labor force:!!Employed,Asian alone,237,149
+us-id-census-acs5-c23002-race-2024,state,16,Idaho,C23002D,C23002D_026E,Estimate!!Total:!!Female:!!65 years and over:!!In labor force:!!Unemployed,Asian alone,0,142
+us-id-census-acs5-c23002-race-2024,state,16,Idaho,C23002D,C23002D_027E,Estimate!!Total:!!Female:!!65 years and over:!!Not in labor force,Asian alone,1837,184
+us-id-census-acs5-c23002-race-2024,state,16,Idaho,C23002E,C23002E_001E,Estimate!!Total:,Native Hawaiian and Other Pacific Islander alone,2481,415
+us-id-census-acs5-c23002-race-2024,state,16,Idaho,C23002E,C23002E_002E,Estimate!!Total:!!Male:,Native Hawaiian and Other Pacific Islander alone,1219,252
+us-id-census-acs5-c23002-race-2024,state,16,Idaho,C23002E,C23002E_003E,Estimate!!Total:!!Male:!!16 to 64 years:,Native Hawaiian and Other Pacific Islander alone,1025,243
+us-id-census-acs5-c23002-race-2024,state,16,Idaho,C23002E,C23002E_004E,Estimate!!Total:!!Male:!!16 to 64 years:!!In labor force:,Native Hawaiian and Other Pacific Islander alone,845,205
+us-id-census-acs5-c23002-race-2024,state,16,Idaho,C23002E,C23002E_005E,Estimate!!Total:!!Male:!!16 to 64 years:!!In labor force:!!In Armed Forces,Native Hawaiian and Other Pacific Islander alone,4,140
+us-id-census-acs5-c23002-race-2024,state,16,Idaho,C23002E,C23002E_006E,Estimate!!Total:!!Male:!!16 to 64 years:!!In labor force:!!Civilian:,Native Hawaiian and Other Pacific Islander alone,841,205
+us-id-census-acs5-c23002-race-2024,state,16,Idaho,C23002E,C23002E_007E,Estimate!!Total:!!Male:!!16 to 64 years:!!In labor force:!!Civilian:!!Employed,Native Hawaiian and Other Pacific Islander alone,786,203
+us-id-census-acs5-c23002-race-2024,state,16,Idaho,C23002E,C23002E_008E,Estimate!!Total:!!Male:!!16 to 64 years:!!In labor force:!!Civilian:!!Unemployed,Native Hawaiian and Other Pacific Islander alone,55,136
+us-id-census-acs5-c23002-race-2024,state,16,Idaho,C23002E,C23002E_009E,Estimate!!Total:!!Male:!!16 to 64 years:!!Not in labor force,Native Hawaiian and Other Pacific Islander alone,180,176
+us-id-census-acs5-c23002-race-2024,state,16,Idaho,C23002E,C23002E_010E,Estimate!!Total:!!Male:!!65 years and over:,Native Hawaiian and Other Pacific Islander alone,194,145
+us-id-census-acs5-c23002-race-2024,state,16,Idaho,C23002E,C23002E_011E,Estimate!!Total:!!Male:!!65 years and over:!!In labor force:,Native Hawaiian and Other Pacific Islander alone,21,138
+us-id-census-acs5-c23002-race-2024,state,16,Idaho,C23002E,C23002E_012E,Estimate!!Total:!!Male:!!65 years and over:!!In labor force:!!Employed,Native Hawaiian and Other Pacific Islander alone,21,138
+us-id-census-acs5-c23002-race-2024,state,16,Idaho,C23002E,C23002E_013E,Estimate!!Total:!!Male:!!65 years and over:!!In labor force:!!Unemployed,Native Hawaiian and Other Pacific Islander alone,0,142
+us-id-census-acs5-c23002-race-2024,state,16,Idaho,C23002E,C23002E_014E,Estimate!!Total:!!Male:!!65 years and over:!!Not in labor force,Native Hawaiian and Other Pacific Islander alone,173,147
+us-id-census-acs5-c23002-race-2024,state,16,Idaho,C23002E,C23002E_015E,Estimate!!Total:!!Female:,Native Hawaiian and Other Pacific Islander alone,1262,286
+us-id-census-acs5-c23002-race-2024,state,16,Idaho,C23002E,C23002E_016E,Estimate!!Total:!!Female:!!16 to 64 years:,Native Hawaiian and Other Pacific Islander alone,1137,280
+us-id-census-acs5-c23002-race-2024,state,16,Idaho,C23002E,C23002E_017E,Estimate!!Total:!!Female:!!16 to 64 years:!!In labor force:,Native Hawaiian and Other Pacific Islander alone,715,215
+us-id-census-acs5-c23002-race-2024,state,16,Idaho,C23002E,C23002E_018E,Estimate!!Total:!!Female:!!16 to 64 years:!!In labor force:!!In Armed Forces,Native Hawaiian and Other Pacific Islander alone,0,142
+us-id-census-acs5-c23002-race-2024,state,16,Idaho,C23002E,C23002E_019E,Estimate!!Total:!!Female:!!16 to 64 years:!!In labor force:!!Civilian:,Native Hawaiian and Other Pacific Islander alone,715,215
+us-id-census-acs5-c23002-race-2024,state,16,Idaho,C23002E,C23002E_020E,Estimate!!Total:!!Female:!!16 to 64 years:!!In labor force:!!Civilian:!!Employed,Native Hawaiian and Other Pacific Islander alone,578,200
+us-id-census-acs5-c23002-race-2024,state,16,Idaho,C23002E,C23002E_021E,Estimate!!Total:!!Female:!!16 to 64 years:!!In labor force:!!Civilian:!!Unemployed,Native Hawaiian and Other Pacific Islander alone,137,162
+us-id-census-acs5-c23002-race-2024,state,16,Idaho,C23002E,C23002E_022E,Estimate!!Total:!!Female:!!16 to 64 years:!!Not in labor force,Native Hawaiian and Other Pacific Islander alone,422,209
+us-id-census-acs5-c23002-race-2024,state,16,Idaho,C23002E,C23002E_023E,Estimate!!Total:!!Female:!!65 years and over:,Native Hawaiian and Other Pacific Islander alone,125,137
+us-id-census-acs5-c23002-race-2024,state,16,Idaho,C23002E,C23002E_024E,Estimate!!Total:!!Female:!!65 years and over:!!In labor force:,Native Hawaiian and Other Pacific Islander alone,10,139
+us-id-census-acs5-c23002-race-2024,state,16,Idaho,C23002E,C23002E_025E,Estimate!!Total:!!Female:!!65 years and over:!!In labor force:!!Employed,Native Hawaiian and Other Pacific Islander alone,10,139
+us-id-census-acs5-c23002-race-2024,state,16,Idaho,C23002E,C23002E_026E,Estimate!!Total:!!Female:!!65 years and over:!!In labor force:!!Unemployed,Native Hawaiian and Other Pacific Islander alone,0,142
+us-id-census-acs5-c23002-race-2024,state,16,Idaho,C23002E,C23002E_027E,Estimate!!Total:!!Female:!!65 years and over:!!Not in labor force,Native Hawaiian and Other Pacific Islander alone,115,138
+us-id-census-acs5-c23002-race-2024,state,16,Idaho,C23002F,C23002F_001E,Estimate!!Total:,Some other race alone,76322,2754
+us-id-census-acs5-c23002-race-2024,state,16,Idaho,C23002F,C23002F_002E,Estimate!!Total:!!Male:,Some other race alone,41318,1615
+us-id-census-acs5-c23002-race-2024,state,16,Idaho,C23002F,C23002F_003E,Estimate!!Total:!!Male:!!16 to 64 years:,Some other race alone,37615,1525
+us-id-census-acs5-c23002-race-2024,state,16,Idaho,C23002F,C23002F_004E,Estimate!!Total:!!Male:!!16 to 64 years:!!In labor force:,Some other race alone,31353,1423
+us-id-census-acs5-c23002-race-2024,state,16,Idaho,C23002F,C23002F_005E,Estimate!!Total:!!Male:!!16 to 64 years:!!In labor force:!!In Armed Forces,Some other race alone,85,149
+us-id-census-acs5-c23002-race-2024,state,16,Idaho,C23002F,C23002F_006E,Estimate!!Total:!!Male:!!16 to 64 years:!!In labor force:!!Civilian:,Some other race alone,31268,1421
+us-id-census-acs5-c23002-race-2024,state,16,Idaho,C23002F,C23002F_007E,Estimate!!Total:!!Male:!!16 to 64 years:!!In labor force:!!Civilian:!!Employed,Some other race alone,30231,1407
+us-id-census-acs5-c23002-race-2024,state,16,Idaho,C23002F,C23002F_008E,Estimate!!Total:!!Male:!!16 to 64 years:!!In labor force:!!Civilian:!!Unemployed,Some other race alone,1037,278
+us-id-census-acs5-c23002-race-2024,state,16,Idaho,C23002F,C23002F_009E,Estimate!!Total:!!Male:!!16 to 64 years:!!Not in labor force,Some other race alone,6262,726
+us-id-census-acs5-c23002-race-2024,state,16,Idaho,C23002F,C23002F_010E,Estimate!!Total:!!Male:!!65 years and over:,Some other race alone,3703,436
+us-id-census-acs5-c23002-race-2024,state,16,Idaho,C23002F,C23002F_011E,Estimate!!Total:!!Male:!!65 years and over:!!In labor force:,Some other race alone,1253,296
+us-id-census-acs5-c23002-race-2024,state,16,Idaho,C23002F,C23002F_012E,Estimate!!Total:!!Male:!!65 years and over:!!In labor force:!!Employed,Some other race alone,1216,295
+us-id-census-acs5-c23002-race-2024,state,16,Idaho,C23002F,C23002F_013E,Estimate!!Total:!!Male:!!65 years and over:!!In labor force:!!Unemployed,Some other race alone,37,138
+us-id-census-acs5-c23002-race-2024,state,16,Idaho,C23002F,C23002F_014E,Estimate!!Total:!!Male:!!65 years and over:!!Not in labor force,Some other race alone,2450,383
+us-id-census-acs5-c23002-race-2024,state,16,Idaho,C23002F,C23002F_015E,Estimate!!Total:!!Female:,Some other race alone,35004,1578
+us-id-census-acs5-c23002-race-2024,state,16,Idaho,C23002F,C23002F_016E,Estimate!!Total:!!Female:!!16 to 64 years:,Some other race alone,31673,1491
+us-id-census-acs5-c23002-race-2024,state,16,Idaho,C23002F,C23002F_017E,Estimate!!Total:!!Female:!!16 to 64 years:!!In labor force:,Some other race alone,21749,1263
+us-id-census-acs5-c23002-race-2024,state,16,Idaho,C23002F,C23002F_018E,Estimate!!Total:!!Female:!!16 to 64 years:!!In labor force:!!In Armed Forces,Some other race alone,50,143
+us-id-census-acs5-c23002-race-2024,state,16,Idaho,C23002F,C23002F_019E,Estimate!!Total:!!Female:!!16 to 64 years:!!In labor force:!!Civilian:,Some other race alone,21699,1263
+us-id-census-acs5-c23002-race-2024,state,16,Idaho,C23002F,C23002F_020E,Estimate!!Total:!!Female:!!16 to 64 years:!!In labor force:!!Civilian:!!Employed,Some other race alone,20724,1211
+us-id-census-acs5-c23002-race-2024,state,16,Idaho,C23002F,C23002F_021E,Estimate!!Total:!!Female:!!16 to 64 years:!!In labor force:!!Civilian:!!Unemployed,Some other race alone,975,303
+us-id-census-acs5-c23002-race-2024,state,16,Idaho,C23002F,C23002F_022E,Estimate!!Total:!!Female:!!16 to 64 years:!!Not in labor force,Some other race alone,9924,851
+us-id-census-acs5-c23002-race-2024,state,16,Idaho,C23002F,C23002F_023E,Estimate!!Total:!!Female:!!65 years and over:,Some other race alone,3331,423
+us-id-census-acs5-c23002-race-2024,state,16,Idaho,C23002F,C23002F_024E,Estimate!!Total:!!Female:!!65 years and over:!!In labor force:,Some other race alone,419,164
+us-id-census-acs5-c23002-race-2024,state,16,Idaho,C23002F,C23002F_025E,Estimate!!Total:!!Female:!!65 years and over:!!In labor force:!!Employed,Some other race alone,419,164
+us-id-census-acs5-c23002-race-2024,state,16,Idaho,C23002F,C23002F_026E,Estimate!!Total:!!Female:!!65 years and over:!!In labor force:!!Unemployed,Some other race alone,0,142
+us-id-census-acs5-c23002-race-2024,state,16,Idaho,C23002F,C23002F_027E,Estimate!!Total:!!Female:!!65 years and over:!!Not in labor force,Some other race alone,2912,411
+us-id-census-acs5-c23002-race-2024,state,16,Idaho,C23002G,C23002G_001E,Estimate!!Total:,Two or more races,127205,3212
+us-id-census-acs5-c23002-race-2024,state,16,Idaho,C23002G,C23002G_002E,Estimate!!Total:!!Male:,Two or more races,64187,1962
+us-id-census-acs5-c23002-race-2024,state,16,Idaho,C23002G,C23002G_003E,Estimate!!Total:!!Male:!!16 to 64 years:,Two or more races,57039,1872
+us-id-census-acs5-c23002-race-2024,state,16,Idaho,C23002G,C23002G_004E,Estimate!!Total:!!Male:!!16 to 64 years:!!In labor force:,Two or more races,45352,1684
+us-id-census-acs5-c23002-race-2024,state,16,Idaho,C23002G,C23002G_005E,Estimate!!Total:!!Male:!!16 to 64 years:!!In labor force:!!In Armed Forces,Two or more races,389,185
+us-id-census-acs5-c23002-race-2024,state,16,Idaho,C23002G,C23002G_006E,Estimate!!Total:!!Male:!!16 to 64 years:!!In labor force:!!Civilian:,Two or more races,44963,1688
+us-id-census-acs5-c23002-race-2024,state,16,Idaho,C23002G,C23002G_007E,Estimate!!Total:!!Male:!!16 to 64 years:!!In labor force:!!Civilian:!!Employed,Two or more races,42761,1664
+us-id-census-acs5-c23002-race-2024,state,16,Idaho,C23002G,C23002G_008E,Estimate!!Total:!!Male:!!16 to 64 years:!!In labor force:!!Civilian:!!Unemployed,Two or more races,2202,407
+us-id-census-acs5-c23002-race-2024,state,16,Idaho,C23002G,C23002G_009E,Estimate!!Total:!!Male:!!16 to 64 years:!!Not in labor force,Two or more races,11687,909
+us-id-census-acs5-c23002-race-2024,state,16,Idaho,C23002G,C23002G_010E,Estimate!!Total:!!Male:!!65 years and over:,Two or more races,7148,603
+us-id-census-acs5-c23002-race-2024,state,16,Idaho,C23002G,C23002G_011E,Estimate!!Total:!!Male:!!65 years and over:!!In labor force:,Two or more races,1570,306
+us-id-census-acs5-c23002-race-2024,state,16,Idaho,C23002G,C23002G_012E,Estimate!!Total:!!Male:!!65 years and over:!!In labor force:!!Employed,Two or more races,1536,303
+us-id-census-acs5-c23002-race-2024,state,16,Idaho,C23002G,C23002G_013E,Estimate!!Total:!!Male:!!65 years and over:!!In labor force:!!Unemployed,Two or more races,34,135
+us-id-census-acs5-c23002-race-2024,state,16,Idaho,C23002G,C23002G_014E,Estimate!!Total:!!Male:!!65 years and over:!!Not in labor force,Two or more races,5578,546
+us-id-census-acs5-c23002-race-2024,state,16,Idaho,C23002G,C23002G_015E,Estimate!!Total:!!Female:,Two or more races,63018,1856
+us-id-census-acs5-c23002-race-2024,state,16,Idaho,C23002G,C23002G_016E,Estimate!!Total:!!Female:!!16 to 64 years:,Two or more races,54596,1762
+us-id-census-acs5-c23002-race-2024,state,16,Idaho,C23002G,C23002G_017E,Estimate!!Total:!!Female:!!16 to 64 years:!!In labor force:,Two or more races,39513,1565
+us-id-census-acs5-c23002-race-2024,state,16,Idaho,C23002G,C23002G_018E,Estimate!!Total:!!Female:!!16 to 64 years:!!In labor force:!!In Armed Forces,Two or more races,217,185
+us-id-census-acs5-c23002-race-2024,state,16,Idaho,C23002G,C23002G_019E,Estimate!!Total:!!Female:!!16 to 64 years:!!In labor force:!!Civilian:,Two or more races,39296,1562
+us-id-census-acs5-c23002-race-2024,state,16,Idaho,C23002G,C23002G_020E,Estimate!!Total:!!Female:!!16 to 64 years:!!In labor force:!!Civilian:!!Employed,Two or more races,37459,1509
+us-id-census-acs5-c23002-race-2024,state,16,Idaho,C23002G,C23002G_021E,Estimate!!Total:!!Female:!!16 to 64 years:!!In labor force:!!Civilian:!!Unemployed,Two or more races,1837,401
+us-id-census-acs5-c23002-race-2024,state,16,Idaho,C23002G,C23002G_022E,Estimate!!Total:!!Female:!!16 to 64 years:!!Not in labor force,Two or more races,15083,978
+us-id-census-acs5-c23002-race-2024,state,16,Idaho,C23002G,C23002G_023E,Estimate!!Total:!!Female:!!65 years and over:,Two or more races,8422,632
+us-id-census-acs5-c23002-race-2024,state,16,Idaho,C23002G,C23002G_024E,Estimate!!Total:!!Female:!!65 years and over:!!In labor force:,Two or more races,1155,244
+us-id-census-acs5-c23002-race-2024,state,16,Idaho,C23002G,C23002G_025E,Estimate!!Total:!!Female:!!65 years and over:!!In labor force:!!Employed,Two or more races,1105,238
+us-id-census-acs5-c23002-race-2024,state,16,Idaho,C23002G,C23002G_026E,Estimate!!Total:!!Female:!!65 years and over:!!In labor force:!!Unemployed,Two or more races,50,147
+us-id-census-acs5-c23002-race-2024,state,16,Idaho,C23002G,C23002G_027E,Estimate!!Total:!!Female:!!65 years and over:!!Not in labor force,Two or more races,7267,607
+us-id-census-acs5-c23002-race-2024,state,16,Idaho,C23002H,C23002H_001E,Estimate!!Total:,"White alone, not Hispanic or Latino",1229041,2377
+us-id-census-acs5-c23002-race-2024,state,16,Idaho,C23002H,C23002H_002E,Estimate!!Total:!!Male:,"White alone, not Hispanic or Latino",613124,1385
+us-id-census-acs5-c23002-race-2024,state,16,Idaho,C23002H,C23002H_003E,Estimate!!Total:!!Male:!!16 to 64 years:,"White alone, not Hispanic or Latino",471586,1257
+us-id-census-acs5-c23002-race-2024,state,16,Idaho,C23002H,C23002H_004E,Estimate!!Total:!!Male:!!16 to 64 years:!!In labor force:,"White alone, not Hispanic or Latino",381382,2181
+us-id-census-acs5-c23002-race-2024,state,16,Idaho,C23002H,C23002H_005E,Estimate!!Total:!!Male:!!16 to 64 years:!!In labor force:!!In Armed Forces,"White alone, not Hispanic or Latino",3023,399
+us-id-census-acs5-c23002-race-2024,state,16,Idaho,C23002H,C23002H_006E,Estimate!!Total:!!Male:!!16 to 64 years:!!In labor force:!!Civilian:,"White alone, not Hispanic or Latino",378359,2216
+us-id-census-acs5-c23002-race-2024,state,16,Idaho,C23002H,C23002H_007E,Estimate!!Total:!!Male:!!16 to 64 years:!!In labor force:!!Civilian:!!Employed,"White alone, not Hispanic or Latino",363863,2402
+us-id-census-acs5-c23002-race-2024,state,16,Idaho,C23002H,C23002H_008E,Estimate!!Total:!!Male:!!16 to 64 years:!!In labor force:!!Civilian:!!Unemployed,"White alone, not Hispanic or Latino",14496,1097
+us-id-census-acs5-c23002-race-2024,state,16,Idaho,C23002H,C23002H_009E,Estimate!!Total:!!Male:!!16 to 64 years:!!Not in labor force,"White alone, not Hispanic or Latino",90204,2099
+us-id-census-acs5-c23002-race-2024,state,16,Idaho,C23002H,C23002H_010E,Estimate!!Total:!!Male:!!65 years and over:,"White alone, not Hispanic or Latino",141538,487
+us-id-census-acs5-c23002-race-2024,state,16,Idaho,C23002H,C23002H_011E,Estimate!!Total:!!Male:!!65 years and over:!!In labor force:,"White alone, not Hispanic or Latino",28613,1176
+us-id-census-acs5-c23002-race-2024,state,16,Idaho,C23002H,C23002H_012E,Estimate!!Total:!!Male:!!65 years and over:!!In labor force:!!Employed,"White alone, not Hispanic or Latino",27706,1151
+us-id-census-acs5-c23002-race-2024,state,16,Idaho,C23002H,C23002H_013E,Estimate!!Total:!!Male:!!65 years and over:!!In labor force:!!Unemployed,"White alone, not Hispanic or Latino",907,212
+us-id-census-acs5-c23002-race-2024,state,16,Idaho,C23002H,C23002H_014E,Estimate!!Total:!!Male:!!65 years and over:!!Not in labor force,"White alone, not Hispanic or Latino",112925,1223
+us-id-census-acs5-c23002-race-2024,state,16,Idaho,C23002H,C23002H_015E,Estimate!!Total:!!Female:,"White alone, not Hispanic or Latino",615917,1502
+us-id-census-acs5-c23002-race-2024,state,16,Idaho,C23002H,C23002H_016E,Estimate!!Total:!!Female:!!16 to 64 years:,"White alone, not Hispanic or Latino",460639,1377
+us-id-census-acs5-c23002-race-2024,state,16,Idaho,C23002H,C23002H_017E,Estimate!!Total:!!Female:!!16 to 64 years:!!In labor force:,"White alone, not Hispanic or Latino",324526,2550
+us-id-census-acs5-c23002-race-2024,state,16,Idaho,C23002H,C23002H_018E,Estimate!!Total:!!Female:!!16 to 64 years:!!In labor force:!!In Armed Forces,"White alone, not Hispanic or Latino",578,214
+us-id-census-acs5-c23002-race-2024,state,16,Idaho,C23002H,C23002H_019E,Estimate!!Total:!!Female:!!16 to 64 years:!!In labor force:!!Civilian:,"White alone, not Hispanic or Latino",323948,2554
+us-id-census-acs5-c23002-race-2024,state,16,Idaho,C23002H,C23002H_020E,Estimate!!Total:!!Female:!!16 to 64 years:!!In labor force:!!Civilian:!!Employed,"White alone, not Hispanic or Latino",313268,2591
+us-id-census-acs5-c23002-race-2024,state,16,Idaho,C23002H,C23002H_021E,Estimate!!Total:!!Female:!!16 to 64 years:!!In labor force:!!Civilian:!!Unemployed,"White alone, not Hispanic or Latino",10680,984
+us-id-census-acs5-c23002-race-2024,state,16,Idaho,C23002H,C23002H_022E,Estimate!!Total:!!Female:!!16 to 64 years:!!Not in labor force,"White alone, not Hispanic or Latino",136113,2415
+us-id-census-acs5-c23002-race-2024,state,16,Idaho,C23002H,C23002H_023E,Estimate!!Total:!!Female:!!65 years and over:,"White alone, not Hispanic or Latino",155278,508
+us-id-census-acs5-c23002-race-2024,state,16,Idaho,C23002H,C23002H_024E,Estimate!!Total:!!Female:!!65 years and over:!!In labor force:,"White alone, not Hispanic or Latino",20446,993
+us-id-census-acs5-c23002-race-2024,state,16,Idaho,C23002H,C23002H_025E,Estimate!!Total:!!Female:!!65 years and over:!!In labor force:!!Employed,"White alone, not Hispanic or Latino",19896,970
+us-id-census-acs5-c23002-race-2024,state,16,Idaho,C23002H,C23002H_026E,Estimate!!Total:!!Female:!!65 years and over:!!In labor force:!!Unemployed,"White alone, not Hispanic or Latino",550,236
+us-id-census-acs5-c23002-race-2024,state,16,Idaho,C23002H,C23002H_027E,Estimate!!Total:!!Female:!!65 years and over:!!Not in labor force,"White alone, not Hispanic or Latino",134832,1077
+us-id-census-acs5-c23002-race-2024,state,16,Idaho,C23002I,C23002I_001E,Estimate!!Total:,Hispanic or Latino,182200,489
+us-id-census-acs5-c23002-race-2024,state,16,Idaho,C23002I,C23002I_002E,Estimate!!Total:!!Male:,Hispanic or Latino,94968,474
+us-id-census-acs5-c23002-race-2024,state,16,Idaho,C23002I,C23002I_003E,Estimate!!Total:!!Male:!!16 to 64 years:,Hispanic or Latino,87718,504
+us-id-census-acs5-c23002-race-2024,state,16,Idaho,C23002I,C23002I_004E,Estimate!!Total:!!Male:!!16 to 64 years:!!In labor force:,Hispanic or Latino,72501,1018
+us-id-census-acs5-c23002-race-2024,state,16,Idaho,C23002I,C23002I_005E,Estimate!!Total:!!Male:!!16 to 64 years:!!In labor force:!!In Armed Forces,Hispanic or Latino,507,209
+us-id-census-acs5-c23002-race-2024,state,16,Idaho,C23002I,C23002I_006E,Estimate!!Total:!!Male:!!16 to 64 years:!!In labor force:!!Civilian:,Hispanic or Latino,71994,1035
+us-id-census-acs5-c23002-race-2024,state,16,Idaho,C23002I,C23002I_007E,Estimate!!Total:!!Male:!!16 to 64 years:!!In labor force:!!Civilian:!!Employed,Hispanic or Latino,69677,1110
+us-id-census-acs5-c23002-race-2024,state,16,Idaho,C23002I,C23002I_008E,Estimate!!Total:!!Male:!!16 to 64 years:!!In labor force:!!Civilian:!!Unemployed,Hispanic or Latino,2317,410
+us-id-census-acs5-c23002-race-2024,state,16,Idaho,C23002I,C23002I_009E,Estimate!!Total:!!Male:!!16 to 64 years:!!Not in labor force,Hispanic or Latino,15217,965
+us-id-census-acs5-c23002-race-2024,state,16,Idaho,C23002I,C23002I_010E,Estimate!!Total:!!Male:!!65 years and over:,Hispanic or Latino,7250,249
+us-id-census-acs5-c23002-race-2024,state,16,Idaho,C23002I,C23002I_011E,Estimate!!Total:!!Male:!!65 years and over:!!In labor force:,Hispanic or Latino,2539,330
+us-id-census-acs5-c23002-race-2024,state,16,Idaho,C23002I,C23002I_012E,Estimate!!Total:!!Male:!!65 years and over:!!In labor force:!!Employed,Hispanic or Latino,2458,327
+us-id-census-acs5-c23002-race-2024,state,16,Idaho,C23002I,C23002I_013E,Estimate!!Total:!!Male:!!65 years and over:!!In labor force:!!Unemployed,Hispanic or Latino,81,136
+us-id-census-acs5-c23002-race-2024,state,16,Idaho,C23002I,C23002I_014E,Estimate!!Total:!!Male:!!65 years and over:!!Not in labor force,Hispanic or Latino,4711,352
+us-id-census-acs5-c23002-race-2024,state,16,Idaho,C23002I,C23002I_015E,Estimate!!Total:!!Female:,Hispanic or Latino,87232,504
+us-id-census-acs5-c23002-race-2024,state,16,Idaho,C23002I,C23002I_016E,Estimate!!Total:!!Female:!!16 to 64 years:,Hispanic or Latino,79524,516
+us-id-census-acs5-c23002-race-2024,state,16,Idaho,C23002I,C23002I_017E,Estimate!!Total:!!Female:!!16 to 64 years:!!In labor force:,Hispanic or Latino,55372,1154
+us-id-census-acs5-c23002-race-2024,state,16,Idaho,C23002I,C23002I_018E,Estimate!!Total:!!Female:!!16 to 64 years:!!In labor force:!!In Armed Forces,Hispanic or Latino,230,176
+us-id-census-acs5-c23002-race-2024,state,16,Idaho,C23002I,C23002I_019E,Estimate!!Total:!!Female:!!16 to 64 years:!!In labor force:!!Civilian:,Hispanic or Latino,55142,1155
+us-id-census-acs5-c23002-race-2024,state,16,Idaho,C23002I,C23002I_020E,Estimate!!Total:!!Female:!!16 to 64 years:!!In labor force:!!Civilian:!!Employed,Hispanic or Latino,52551,1181
+us-id-census-acs5-c23002-race-2024,state,16,Idaho,C23002I,C23002I_021E,Estimate!!Total:!!Female:!!16 to 64 years:!!In labor force:!!Civilian:!!Unemployed,Hispanic or Latino,2591,421
+us-id-census-acs5-c23002-race-2024,state,16,Idaho,C23002I,C23002I_022E,Estimate!!Total:!!Female:!!16 to 64 years:!!Not in labor force,Hispanic or Latino,24152,1119
+us-id-census-acs5-c23002-race-2024,state,16,Idaho,C23002I,C23002I_023E,Estimate!!Total:!!Female:!!65 years and over:,Hispanic or Latino,7708,236
+us-id-census-acs5-c23002-race-2024,state,16,Idaho,C23002I,C23002I_024E,Estimate!!Total:!!Female:!!65 years and over:!!In labor force:,Hispanic or Latino,1198,281
+us-id-census-acs5-c23002-race-2024,state,16,Idaho,C23002I,C23002I_025E,Estimate!!Total:!!Female:!!65 years and over:!!In labor force:!!Employed,Hispanic or Latino,1075,265
+us-id-census-acs5-c23002-race-2024,state,16,Idaho,C23002I,C23002I_026E,Estimate!!Total:!!Female:!!65 years and over:!!In labor force:!!Unemployed,Hispanic or Latino,123,167
+us-id-census-acs5-c23002-race-2024,state,16,Idaho,C23002I,C23002I_027E,Estimate!!Total:!!Female:!!65 years and over:!!Not in labor force,Hispanic or Latino,6510,321

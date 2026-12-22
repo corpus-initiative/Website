@@ -1,0 +1,81 @@
+id: us-ut-census-acs5-b02016-b02019-2024
+title: 'Utah counties: Pacific Islander communities by group (Tongan, Samoan, Native Hawaiian and more) (ACS 5-year, 2020-2024)'
+description: Native Hawaiian and Other Pacific Islander population of each Utah county by specific group, such as Tongan,
+  Samoan, Native Hawaiian, Chamorro, Fijian and Marshallese. B02016 counts people who are Pacific Islander alone; B02019 also
+  counts people who are Pacific Islander in combination with another race. Utah has one of the largest Tongan and Samoan communities
+  in the United States.
+layers:
+- social
+- cultural
+groups:
+- native-hawaiian-pacific-islander
+geography:
+  country: US
+  region: US-UT
+  region_name: Utah
+  levels:
+  - county
+time:
+  start: '2020'
+  end: '2024'
+  published: '2026-01'
+  vintage: ACS 5-year 2020-2024 (released January 2026)
+  update_frequency: yearly (2021-2025 due January 2027)
+owner:
+  name: U.S. Census Bureau
+  group: U.S. Census Bureau
+  parent: U.S. Department of Commerce
+  url: https://www.census.gov/programs-surveys/acs
+  contact_url: https://www.census.gov/about/contact-us.html
+license:
+  spdx: LicenseRef-US-Government-Public-Domain
+  name: U.S. federal government work, public domain (17 U.S.C. 105)
+  url: https://census.gov/data/developers/terms-of-service.html
+  redistribution: allowed
+  required_notice: This product uses the Census Bureau Data API but is not endorsed or certified by the Census Bureau.
+  terms_quote: 'Services using the API should display: This product uses the Census Bureau Data API but is not endorsed or
+    certified by the Census Bureau.'
+distribution:
+  mode: mirror
+  access_url: https://data.census.gov/
+  api: https://api.census.gov/data/2024/acs/acs5
+  fetch_script: tools/fetch_census.py
+  files:
+  - path: data/census.csv
+    format: text/csv
+    description: One row per county and variable, with label, estimate, margin of error and corpus_source_id.
+source_url: https://www.census.gov/programs-surveys/acs
+methodology_url: https://www.census.gov/programs-surveys/acs/methodology.html
+citation:
+  text: U.S. Census Bureau. (2026). Native Hawaiian and Other Pacific Islander Alone, and Alone or in Any Combination, by
+    Selected Groups (Tables B02016, B02019), American Community Survey 5-Year Estimates 2020-2024, Utah counties. Retrieved
+    {retrieved} via the Census Bureau Data API. Mirrored by the Corpus Initiative as us-ut-census-acs5-b02016-b02019-2024.
+  retrieved: "2026-12-19"
+caveats:
+- ACS figures are survey estimates. Keep the margin of error next to every estimate; small groups in small counties can have
+  errors larger than the estimate.
+- The Census Bureau withholds detailed-group counts in some counties where the group is too small to publish reliably; those
+  cells come back empty.
+keywords:
+- Utah
+- ACS
+- county
+- Pacific Islander
+- Tongan
+- Samoan
+- Native Hawaiian
+status: mirrored
+checked:
+  date: '2026-12-17'
+  by: Claude (agent)
+  what: 'License: Census Bureau API terms (federal public domain, API notice required), same as the other ACS cards. Data
+    pulled by the fetch-census workflow on 2026-12-18; table IDs confirmed by a successful pull.'
+census:
+  dataset: acs/acs5
+  year: '2024'
+  groups:
+  - B02016
+  - B02019
+  for: county:*
+  in: state:49
+  output: data/census.csv

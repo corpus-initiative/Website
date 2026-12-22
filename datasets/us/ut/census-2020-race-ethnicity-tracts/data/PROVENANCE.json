@@ -1,0 +1,16 @@
+{
+  "retrieved": "2026-12-19",
+  "source_request": "https://api.census.gov/data/2020/dec/pl?get=NAME%2Cgroup%28P2%29&for=tract%3A%2A&in=state%3A49&in=county%3A%2A",
+  "files": [
+    {
+      "path": "data/census.csv",
+      "sha256": "3dea8347d4ad841cd05a532b05111523c592e0bdae51d99a27cda640b79c6839",
+      "bytes": 12892702
+    },
+    {
+      "path": "data/totals.csv",
+      "sha256": "c1f012644790012ae5e9b7fe9dab7b2eea45f9ead8ad8adb6bc26cdaee4ae0cc",
+      "bytes": 492641
+    }
+  ]
+}

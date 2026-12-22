@@ -1,0 +1,81 @@
+corpus_source_id,level,geoid,place,table,variable,label,group,estimate,margin_of_error
+us-co-census-acs5-c27001-2024,state,08,Colorado,C27001B,C27001B_001E,Estimate!!Total:,Black or African American alone,226318,3543
+us-co-census-acs5-c27001-2024,state,08,Colorado,C27001B,C27001B_002E,Estimate!!Total:!!Under 19 years:,Black or African American alone,59463,2191
+us-co-census-acs5-c27001-2024,state,08,Colorado,C27001B,C27001B_003E,Estimate!!Total:!!Under 19 years:!!With health insurance coverage,Black or African American alone,56325,2162
+us-co-census-acs5-c27001-2024,state,08,Colorado,C27001B,C27001B_004E,Estimate!!Total:!!Under 19 years:!!No health insurance coverage,Black or African American alone,3138,890
+us-co-census-acs5-c27001-2024,state,08,Colorado,C27001B,C27001B_005E,Estimate!!Total:!!19 to 64 years:,Black or African American alone,143365,2263
+us-co-census-acs5-c27001-2024,state,08,Colorado,C27001B,C27001B_006E,Estimate!!Total:!!19 to 64 years:!!With health insurance coverage,Black or African American alone,126225,2418
+us-co-census-acs5-c27001-2024,state,08,Colorado,C27001B,C27001B_007E,Estimate!!Total:!!19 to 64 years:!!No health insurance coverage,Black or African American alone,17140,1521
+us-co-census-acs5-c27001-2024,state,08,Colorado,C27001B,C27001B_008E,Estimate!!Total:!!65 years and over:,Black or African American alone,23490,455
+us-co-census-acs5-c27001-2024,state,08,Colorado,C27001B,C27001B_009E,Estimate!!Total:!!65 years and over:!!With health insurance coverage,Black or African American alone,23069,504
+us-co-census-acs5-c27001-2024,state,08,Colorado,C27001B,C27001B_010E,Estimate!!Total:!!65 years and over:!!No health insurance coverage,Black or African American alone,421,262
+us-co-census-acs5-c27001-2024,state,08,Colorado,C27001C,C27001C_001E,Estimate!!Total:,American Indian and Alaska Native alone,59600,2921
+us-co-census-acs5-c27001-2024,state,08,Colorado,C27001C,C27001C_002E,Estimate!!Total:!!Under 19 years:,American Indian and Alaska Native alone,15178,1414
+us-co-census-acs5-c27001-2024,state,08,Colorado,C27001C,C27001C_003E,Estimate!!Total:!!Under 19 years:!!With health insurance coverage,American Indian and Alaska Native alone,13844,1338
+us-co-census-acs5-c27001-2024,state,08,Colorado,C27001C,C27001C_004E,Estimate!!Total:!!Under 19 years:!!No health insurance coverage,American Indian and Alaska Native alone,1334,403
+us-co-census-acs5-c27001-2024,state,08,Colorado,C27001C,C27001C_005E,Estimate!!Total:!!19 to 64 years:,American Indian and Alaska Native alone,38474,1915
+us-co-census-acs5-c27001-2024,state,08,Colorado,C27001C,C27001C_006E,Estimate!!Total:!!19 to 64 years:!!With health insurance coverage,American Indian and Alaska Native alone,31407,1662
+us-co-census-acs5-c27001-2024,state,08,Colorado,C27001C,C27001C_007E,Estimate!!Total:!!19 to 64 years:!!No health insurance coverage,American Indian and Alaska Native alone,7067,909
+us-co-census-acs5-c27001-2024,state,08,Colorado,C27001C,C27001C_008E,Estimate!!Total:!!65 years and over:,American Indian and Alaska Native alone,5948,501
+us-co-census-acs5-c27001-2024,state,08,Colorado,C27001C,C27001C_009E,Estimate!!Total:!!65 years and over:!!With health insurance coverage,American Indian and Alaska Native alone,5916,501
+us-co-census-acs5-c27001-2024,state,08,Colorado,C27001C,C27001C_010E,Estimate!!Total:!!65 years and over:!!No health insurance coverage,American Indian and Alaska Native alone,32,183
+us-co-census-acs5-c27001-2024,state,08,Colorado,C27001D,C27001D_001E,Estimate!!Total:,Asian alone,189805,2493
+us-co-census-acs5-c27001-2024,state,08,Colorado,C27001D,C27001D_002E,Estimate!!Total:!!Under 19 years:,Asian alone,36904,1423
+us-co-census-acs5-c27001-2024,state,08,Colorado,C27001D,C27001D_003E,Estimate!!Total:!!Under 19 years:!!With health insurance coverage,Asian alone,35190,1415
+us-co-census-acs5-c27001-2024,state,08,Colorado,C27001D,C27001D_004E,Estimate!!Total:!!Under 19 years:!!No health insurance coverage,Asian alone,1714,432
+us-co-census-acs5-c27001-2024,state,08,Colorado,C27001D,C27001D_005E,Estimate!!Total:!!19 to 64 years:,Asian alone,131338,1666
+us-co-census-acs5-c27001-2024,state,08,Colorado,C27001D,C27001D_006E,Estimate!!Total:!!19 to 64 years:!!With health insurance coverage,Asian alone,119550,1677
+us-co-census-acs5-c27001-2024,state,08,Colorado,C27001D,C27001D_007E,Estimate!!Total:!!19 to 64 years:!!No health insurance coverage,Asian alone,11788,1005
+us-co-census-acs5-c27001-2024,state,08,Colorado,C27001D,C27001D_008E,Estimate!!Total:!!65 years and over:,Asian alone,21563,455
+us-co-census-acs5-c27001-2024,state,08,Colorado,C27001D,C27001D_009E,Estimate!!Total:!!65 years and over:!!With health insurance coverage,Asian alone,20989,474
+us-co-census-acs5-c27001-2024,state,08,Colorado,C27001D,C27001D_010E,Estimate!!Total:!!65 years and over:!!No health insurance coverage,Asian alone,574,266
+us-co-census-acs5-c27001-2024,state,08,Colorado,C27001E,C27001E_001E,Estimate!!Total:,Native Hawaiian and Other Pacific Islander alone,8478,760
+us-co-census-acs5-c27001-2024,state,08,Colorado,C27001E,C27001E_002E,Estimate!!Total:!!Under 19 years:,Native Hawaiian and Other Pacific Islander alone,1978,423
+us-co-census-acs5-c27001-2024,state,08,Colorado,C27001E,C27001E_003E,Estimate!!Total:!!Under 19 years:!!With health insurance coverage,Native Hawaiian and Other Pacific Islander alone,1894,425
+us-co-census-acs5-c27001-2024,state,08,Colorado,C27001E,C27001E_004E,Estimate!!Total:!!Under 19 years:!!No health insurance coverage,Native Hawaiian and Other Pacific Islander alone,84,188
+us-co-census-acs5-c27001-2024,state,08,Colorado,C27001E,C27001E_005E,Estimate!!Total:!!19 to 64 years:,Native Hawaiian and Other Pacific Islander alone,5411,645
+us-co-census-acs5-c27001-2024,state,08,Colorado,C27001E,C27001E_006E,Estimate!!Total:!!19 to 64 years:!!With health insurance coverage,Native Hawaiian and Other Pacific Islander alone,4810,642
+us-co-census-acs5-c27001-2024,state,08,Colorado,C27001E,C27001E_007E,Estimate!!Total:!!19 to 64 years:!!No health insurance coverage,Native Hawaiian and Other Pacific Islander alone,601,251
+us-co-census-acs5-c27001-2024,state,08,Colorado,C27001E,C27001E_008E,Estimate!!Total:!!65 years and over:,Native Hawaiian and Other Pacific Islander alone,1089,283
+us-co-census-acs5-c27001-2024,state,08,Colorado,C27001E,C27001E_009E,Estimate!!Total:!!65 years and over:!!With health insurance coverage,Native Hawaiian and Other Pacific Islander alone,1089,283
+us-co-census-acs5-c27001-2024,state,08,Colorado,C27001E,C27001E_010E,Estimate!!Total:!!65 years and over:!!No health insurance coverage,Native Hawaiian and Other Pacific Islander alone,0,189
+us-co-census-acs5-c27001-2024,state,08,Colorado,C27001F,C27001F_001E,Estimate!!Total:,Some other race alone,351804,8146
+us-co-census-acs5-c27001-2024,state,08,Colorado,C27001F,C27001F_002E,Estimate!!Total:!!Under 19 years:,Some other race alone,95763,3762
+us-co-census-acs5-c27001-2024,state,08,Colorado,C27001F,C27001F_003E,Estimate!!Total:!!Under 19 years:!!With health insurance coverage,Some other race alone,85002,3432
+us-co-census-acs5-c27001-2024,state,08,Colorado,C27001F,C27001F_004E,Estimate!!Total:!!Under 19 years:!!No health insurance coverage,Some other race alone,10761,1581
+us-co-census-acs5-c27001-2024,state,08,Colorado,C27001F,C27001F_005E,Estimate!!Total:!!19 to 64 years:,Some other race alone,221614,5439
+us-co-census-acs5-c27001-2024,state,08,Colorado,C27001F,C27001F_006E,Estimate!!Total:!!19 to 64 years:!!With health insurance coverage,Some other race alone,165232,4382
+us-co-census-acs5-c27001-2024,state,08,Colorado,C27001F,C27001F_007E,Estimate!!Total:!!19 to 64 years:!!No health insurance coverage,Some other race alone,56382,3035
+us-co-census-acs5-c27001-2024,state,08,Colorado,C27001F,C27001F_008E,Estimate!!Total:!!65 years and over:,Some other race alone,34427,1459
+us-co-census-acs5-c27001-2024,state,08,Colorado,C27001F,C27001F_009E,Estimate!!Total:!!65 years and over:!!With health insurance coverage,Some other race alone,32567,1459
+us-co-census-acs5-c27001-2024,state,08,Colorado,C27001F,C27001F_010E,Estimate!!Total:!!65 years and over:!!No health insurance coverage,Some other race alone,1860,518
+us-co-census-acs5-c27001-2024,state,08,Colorado,C27001G,C27001G_001E,Estimate!!Total:,Two or more races,859500,10097
+us-co-census-acs5-c27001-2024,state,08,Colorado,C27001G,C27001G_002E,Estimate!!Total:!!Under 19 years:,Two or more races,299550,5289
+us-co-census-acs5-c27001-2024,state,08,Colorado,C27001G,C27001G_003E,Estimate!!Total:!!Under 19 years:!!With health insurance coverage,Two or more races,278980,5197
+us-co-census-acs5-c27001-2024,state,08,Colorado,C27001G,C27001G_004E,Estimate!!Total:!!Under 19 years:!!No health insurance coverage,Two or more races,20570,1894
+us-co-census-acs5-c27001-2024,state,08,Colorado,C27001G,C27001G_005E,Estimate!!Total:!!19 to 64 years:,Two or more races,498254,6459
+us-co-census-acs5-c27001-2024,state,08,Colorado,C27001G,C27001G_006E,Estimate!!Total:!!19 to 64 years:!!With health insurance coverage,Two or more races,406703,5858
+us-co-census-acs5-c27001-2024,state,08,Colorado,C27001G,C27001G_007E,Estimate!!Total:!!19 to 64 years:!!No health insurance coverage,Two or more races,91551,3687
+us-co-census-acs5-c27001-2024,state,08,Colorado,C27001G,C27001G_008E,Estimate!!Total:!!65 years and over:,Two or more races,61696,1777
+us-co-census-acs5-c27001-2024,state,08,Colorado,C27001G,C27001G_009E,Estimate!!Total:!!65 years and over:!!With health insurance coverage,Two or more races,60351,1772
+us-co-census-acs5-c27001-2024,state,08,Colorado,C27001G,C27001G_010E,Estimate!!Total:!!65 years and over:!!No health insurance coverage,Two or more races,1345,376
+us-co-census-acs5-c27001-2024,state,08,Colorado,C27001H,C27001H_001E,Estimate!!Total:,"White alone, not Hispanic or Latino",3740841,4019
+us-co-census-acs5-c27001-2024,state,08,Colorado,C27001H,C27001H_002E,Estimate!!Total:!!Under 19 years:,"White alone, not Hispanic or Latino",678196,2307
+us-co-census-acs5-c27001-2024,state,08,Colorado,C27001H,C27001H_003E,Estimate!!Total:!!Under 19 years:!!With health insurance coverage,"White alone, not Hispanic or Latino",654583,2707
+us-co-census-acs5-c27001-2024,state,08,Colorado,C27001H,C27001H_004E,Estimate!!Total:!!Under 19 years:!!No health insurance coverage,"White alone, not Hispanic or Latino",23613,1596
+us-co-census-acs5-c27001-2024,state,08,Colorado,C27001H,C27001H_005E,Estimate!!Total:!!19 to 64 years:,"White alone, not Hispanic or Latino",2335895,3148
+us-co-census-acs5-c27001-2024,state,08,Colorado,C27001H,C27001H_006E,Estimate!!Total:!!19 to 64 years:!!With health insurance coverage,"White alone, not Hispanic or Latino",2175933,4703
+us-co-census-acs5-c27001-2024,state,08,Colorado,C27001H,C27001H_007E,Estimate!!Total:!!19 to 64 years:!!No health insurance coverage,"White alone, not Hispanic or Latino",159962,3740
+us-co-census-acs5-c27001-2024,state,08,Colorado,C27001H,C27001H_008E,Estimate!!Total:!!65 years and over:,"White alone, not Hispanic or Latino",726750,1219
+us-co-census-acs5-c27001-2024,state,08,Colorado,C27001H,C27001H_009E,Estimate!!Total:!!65 years and over:!!With health insurance coverage,"White alone, not Hispanic or Latino",724667,1248
+us-co-census-acs5-c27001-2024,state,08,Colorado,C27001H,C27001H_010E,Estimate!!Total:!!65 years and over:!!No health insurance coverage,"White alone, not Hispanic or Latino",2083,354
+us-co-census-acs5-c27001-2024,state,08,Colorado,C27001I,C27001I_001E,Estimate!!Total:,Hispanic or Latino,1299320,1179
+us-co-census-acs5-c27001-2024,state,08,Colorado,C27001I,C27001I_002E,Estimate!!Total:!!Under 19 years:,Hispanic or Latino,426449,1167
+us-co-census-acs5-c27001-2024,state,08,Colorado,C27001I,C27001I_003E,Estimate!!Total:!!Under 19 years:!!With health insurance coverage,Hispanic or Latino,391707,2643
+us-co-census-acs5-c27001-2024,state,08,Colorado,C27001I,C27001I_004E,Estimate!!Total:!!Under 19 years:!!No health insurance coverage,Hispanic or Latino,34742,2413
+us-co-census-acs5-c27001-2024,state,08,Colorado,C27001I,C27001I_005E,Estimate!!Total:!!19 to 64 years:,Hispanic or Latino,775917,1661
+us-co-census-acs5-c27001-2024,state,08,Colorado,C27001I,C27001I_006E,Estimate!!Total:!!19 to 64 years:!!With health insurance coverage,Hispanic or Latino,607966,4642
+us-co-census-acs5-c27001-2024,state,08,Colorado,C27001I,C27001I_007E,Estimate!!Total:!!19 to 64 years:!!No health insurance coverage,Hispanic or Latino,167951,4507
+us-co-census-acs5-c27001-2024,state,08,Colorado,C27001I,C27001I_008E,Estimate!!Total:!!65 years and over:,Hispanic or Latino,96954,702
+us-co-census-acs5-c27001-2024,state,08,Colorado,C27001I,C27001I_009E,Estimate!!Total:!!65 years and over:!!With health insurance coverage,Hispanic or Latino,93672,912
+us-co-census-acs5-c27001-2024,state,08,Colorado,C27001I,C27001I_010E,Estimate!!Total:!!65 years and over:!!No health insurance coverage,Hispanic or Latino,3282,612

@@ -1,0 +1,121 @@
+corpus_source_id,level,geoid,place,table,variable,label,group,estimate,margin_of_error
+us-co-census-acs5-c21001-race-2024,state,08,Colorado,C21001B,C21001B_001E,Estimate!!Total:,Black or African American alone,176050,2342
+us-co-census-acs5-c21001-race-2024,state,08,Colorado,C21001B,C21001B_002E,Estimate!!Total:!!Male:,Black or African American alone,93270,1677
+us-co-census-acs5-c21001-race-2024,state,08,Colorado,C21001B,C21001B_003E,Estimate!!Total:!!Male:!!18 to 64 years:,Black or African American alone,81928,1662
+us-co-census-acs5-c21001-race-2024,state,08,Colorado,C21001B,C21001B_004E,Estimate!!Total:!!Male:!!18 to 64 years:!!Veteran,Black or African American alone,11777,931
+us-co-census-acs5-c21001-race-2024,state,08,Colorado,C21001B,C21001B_005E,Estimate!!Total:!!Male:!!18 to 64 years:!!Nonveteran,Black or African American alone,70151,1743
+us-co-census-acs5-c21001-race-2024,state,08,Colorado,C21001B,C21001B_006E,Estimate!!Total:!!Male:!!65 years and over:,Black or African American alone,11342,301
+us-co-census-acs5-c21001-race-2024,state,08,Colorado,C21001B,C21001B_007E,Estimate!!Total:!!Male:!!65 years and over:!!Veteran,Black or African American alone,4780,466
+us-co-census-acs5-c21001-race-2024,state,08,Colorado,C21001B,C21001B_008E,Estimate!!Total:!!Male:!!65 years and over:!!Nonveteran,Black or African American alone,6562,449
+us-co-census-acs5-c21001-race-2024,state,08,Colorado,C21001B,C21001B_009E,Estimate!!Total:!!Female:,Black or African American alone,82780,1435
+us-co-census-acs5-c21001-race-2024,state,08,Colorado,C21001B,C21001B_010E,Estimate!!Total:!!Female:!!18 to 64 years:,Black or African American alone,69532,1420
+us-co-census-acs5-c21001-race-2024,state,08,Colorado,C21001B,C21001B_011E,Estimate!!Total:!!Female:!!18 to 64 years:!!Veteran,Black or African American alone,2891,459
+us-co-census-acs5-c21001-race-2024,state,08,Colorado,C21001B,C21001B_012E,Estimate!!Total:!!Female:!!18 to 64 years:!!Nonveteran,Black or African American alone,66641,1409
+us-co-census-acs5-c21001-race-2024,state,08,Colorado,C21001B,C21001B_013E,Estimate!!Total:!!Female:!!65 years and over:,Black or African American alone,13248,296
+us-co-census-acs5-c21001-race-2024,state,08,Colorado,C21001B,C21001B_014E,Estimate!!Total:!!Female:!!65 years and over:!!Veteran,Black or African American alone,576,233
+us-co-census-acs5-c21001-race-2024,state,08,Colorado,C21001B,C21001B_015E,Estimate!!Total:!!Female:!!65 years and over:!!Nonveteran,Black or African American alone,12672,338
+us-co-census-acs5-c21001-race-2024,state,08,Colorado,C21001C,C21001C_001E,Estimate!!Total:,American Indian and Alaska Native alone,47062,2061
+us-co-census-acs5-c21001-race-2024,state,08,Colorado,C21001C,C21001C_002E,Estimate!!Total:!!Male:,American Indian and Alaska Native alone,24370,1330
+us-co-census-acs5-c21001-race-2024,state,08,Colorado,C21001C,C21001C_003E,Estimate!!Total:!!Male:!!18 to 64 years:,American Indian and Alaska Native alone,21520,1277
+us-co-census-acs5-c21001-race-2024,state,08,Colorado,C21001C,C21001C_004E,Estimate!!Total:!!Male:!!18 to 64 years:!!Veteran,American Indian and Alaska Native alone,1484,310
+us-co-census-acs5-c21001-race-2024,state,08,Colorado,C21001C,C21001C_005E,Estimate!!Total:!!Male:!!18 to 64 years:!!Nonveteran,American Indian and Alaska Native alone,20036,1213
+us-co-census-acs5-c21001-race-2024,state,08,Colorado,C21001C,C21001C_006E,Estimate!!Total:!!Male:!!65 years and over:,American Indian and Alaska Native alone,2850,341
+us-co-census-acs5-c21001-race-2024,state,08,Colorado,C21001C,C21001C_007E,Estimate!!Total:!!Male:!!65 years and over:!!Veteran,American Indian and Alaska Native alone,1031,240
+us-co-census-acs5-c21001-race-2024,state,08,Colorado,C21001C,C21001C_008E,Estimate!!Total:!!Male:!!65 years and over:!!Nonveteran,American Indian and Alaska Native alone,1819,291
+us-co-census-acs5-c21001-race-2024,state,08,Colorado,C21001C,C21001C_009E,Estimate!!Total:!!Female:,American Indian and Alaska Native alone,22692,1156
+us-co-census-acs5-c21001-race-2024,state,08,Colorado,C21001C,C21001C_010E,Estimate!!Total:!!Female:!!18 to 64 years:,American Indian and Alaska Native alone,19454,1095
+us-co-census-acs5-c21001-race-2024,state,08,Colorado,C21001C,C21001C_011E,Estimate!!Total:!!Female:!!18 to 64 years:!!Veteran,American Indian and Alaska Native alone,435,220
+us-co-census-acs5-c21001-race-2024,state,08,Colorado,C21001C,C21001C_012E,Estimate!!Total:!!Female:!!18 to 64 years:!!Nonveteran,American Indian and Alaska Native alone,19019,1074
+us-co-census-acs5-c21001-race-2024,state,08,Colorado,C21001C,C21001C_013E,Estimate!!Total:!!Female:!!65 years and over:,American Indian and Alaska Native alone,3238,353
+us-co-census-acs5-c21001-race-2024,state,08,Colorado,C21001C,C21001C_014E,Estimate!!Total:!!Female:!!65 years and over:!!Veteran,American Indian and Alaska Native alone,83,174
+us-co-census-acs5-c21001-race-2024,state,08,Colorado,C21001C,C21001C_015E,Estimate!!Total:!!Female:!!65 years and over:!!Nonveteran,American Indian and Alaska Native alone,3155,350
+us-co-census-acs5-c21001-race-2024,state,08,Colorado,C21001D,C21001D_001E,Estimate!!Total:,Asian alone,156021,1743
+us-co-census-acs5-c21001-race-2024,state,08,Colorado,C21001D,C21001D_002E,Estimate!!Total:!!Male:,Asian alone,70434,1114
+us-co-census-acs5-c21001-race-2024,state,08,Colorado,C21001D,C21001D_003E,Estimate!!Total:!!Male:!!18 to 64 years:,Asian alone,61617,1086
+us-co-census-acs5-c21001-race-2024,state,08,Colorado,C21001D,C21001D_004E,Estimate!!Total:!!Male:!!18 to 64 years:!!Veteran,Asian alone,2450,372
+us-co-census-acs5-c21001-race-2024,state,08,Colorado,C21001D,C21001D_005E,Estimate!!Total:!!Male:!!18 to 64 years:!!Nonveteran,Asian alone,59167,1111
+us-co-census-acs5-c21001-race-2024,state,08,Colorado,C21001D,C21001D_006E,Estimate!!Total:!!Male:!!65 years and over:,Asian alone,8817,315
+us-co-census-acs5-c21001-race-2024,state,08,Colorado,C21001D,C21001D_007E,Estimate!!Total:!!Male:!!65 years and over:!!Veteran,Asian alone,1362,300
+us-co-census-acs5-c21001-race-2024,state,08,Colorado,C21001D,C21001D_008E,Estimate!!Total:!!Male:!!65 years and over:!!Nonveteran,Asian alone,7455,364
+us-co-census-acs5-c21001-race-2024,state,08,Colorado,C21001D,C21001D_009E,Estimate!!Total:!!Female:,Asian alone,85587,1171
+us-co-census-acs5-c21001-race-2024,state,08,Colorado,C21001D,C21001D_010E,Estimate!!Total:!!Female:!!18 to 64 years:,Asian alone,72446,1122
+us-co-census-acs5-c21001-race-2024,state,08,Colorado,C21001D,C21001D_011E,Estimate!!Total:!!Female:!!18 to 64 years:!!Veteran,Asian alone,909,299
+us-co-census-acs5-c21001-race-2024,state,08,Colorado,C21001D,C21001D_012E,Estimate!!Total:!!Female:!!18 to 64 years:!!Nonveteran,Asian alone,71537,1110
+us-co-census-acs5-c21001-race-2024,state,08,Colorado,C21001D,C21001D_013E,Estimate!!Total:!!Female:!!65 years and over:,Asian alone,13141,319
+us-co-census-acs5-c21001-race-2024,state,08,Colorado,C21001D,C21001D_014E,Estimate!!Total:!!Female:!!65 years and over:!!Veteran,Asian alone,49,189
+us-co-census-acs5-c21001-race-2024,state,08,Colorado,C21001D,C21001D_015E,Estimate!!Total:!!Female:!!65 years and over:!!Nonveteran,Asian alone,13092,322
+us-co-census-acs5-c21001-race-2024,state,08,Colorado,C21001E,C21001E_001E,Estimate!!Total:,Native Hawaiian and Other Pacific Islander alone,6697,658
+us-co-census-acs5-c21001-race-2024,state,08,Colorado,C21001E,C21001E_002E,Estimate!!Total:!!Male:,Native Hawaiian and Other Pacific Islander alone,3549,529
+us-co-census-acs5-c21001-race-2024,state,08,Colorado,C21001E,C21001E_003E,Estimate!!Total:!!Male:!!18 to 64 years:,Native Hawaiian and Other Pacific Islander alone,3301,524
+us-co-census-acs5-c21001-race-2024,state,08,Colorado,C21001E,C21001E_004E,Estimate!!Total:!!Male:!!18 to 64 years:!!Veteran,Native Hawaiian and Other Pacific Islander alone,531,236
+us-co-census-acs5-c21001-race-2024,state,08,Colorado,C21001E,C21001E_005E,Estimate!!Total:!!Male:!!18 to 64 years:!!Nonveteran,Native Hawaiian and Other Pacific Islander alone,2770,520
+us-co-census-acs5-c21001-race-2024,state,08,Colorado,C21001E,C21001E_006E,Estimate!!Total:!!Male:!!65 years and over:,Native Hawaiian and Other Pacific Islander alone,248,203
+us-co-census-acs5-c21001-race-2024,state,08,Colorado,C21001E,C21001E_007E,Estimate!!Total:!!Male:!!65 years and over:!!Veteran,Native Hawaiian and Other Pacific Islander alone,166,194
+us-co-census-acs5-c21001-race-2024,state,08,Colorado,C21001E,C21001E_008E,Estimate!!Total:!!Male:!!65 years and over:!!Nonveteran,Native Hawaiian and Other Pacific Islander alone,82,194
+us-co-census-acs5-c21001-race-2024,state,08,Colorado,C21001E,C21001E_009E,Estimate!!Total:!!Female:,Native Hawaiian and Other Pacific Islander alone,3148,415
+us-co-census-acs5-c21001-race-2024,state,08,Colorado,C21001E,C21001E_010E,Estimate!!Total:!!Female:!!18 to 64 years:,Native Hawaiian and Other Pacific Islander alone,2296,339
+us-co-census-acs5-c21001-race-2024,state,08,Colorado,C21001E,C21001E_011E,Estimate!!Total:!!Female:!!18 to 64 years:!!Veteran,Native Hawaiian and Other Pacific Islander alone,102,190
+us-co-census-acs5-c21001-race-2024,state,08,Colorado,C21001E,C21001E_012E,Estimate!!Total:!!Female:!!18 to 64 years:!!Nonveteran,Native Hawaiian and Other Pacific Islander alone,2194,331
+us-co-census-acs5-c21001-race-2024,state,08,Colorado,C21001E,C21001E_013E,Estimate!!Total:!!Female:!!65 years and over:,Native Hawaiian and Other Pacific Islander alone,852,271
+us-co-census-acs5-c21001-race-2024,state,08,Colorado,C21001E,C21001E_014E,Estimate!!Total:!!Female:!!65 years and over:!!Veteran,Native Hawaiian and Other Pacific Islander alone,0,189
+us-co-census-acs5-c21001-race-2024,state,08,Colorado,C21001E,C21001E_015E,Estimate!!Total:!!Female:!!65 years and over:!!Nonveteran,Native Hawaiian and Other Pacific Islander alone,852,271
+us-co-census-acs5-c21001-race-2024,state,08,Colorado,C21001F,C21001F_001E,Estimate!!Total:,Some other race alone,262932,5808
+us-co-census-acs5-c21001-race-2024,state,08,Colorado,C21001F,C21001F_002E,Estimate!!Total:!!Male:,Some other race alone,138253,3563
+us-co-census-acs5-c21001-race-2024,state,08,Colorado,C21001F,C21001F_003E,Estimate!!Total:!!Male:!!18 to 64 years:,Some other race alone,122664,3453
+us-co-census-acs5-c21001-race-2024,state,08,Colorado,C21001F,C21001F_004E,Estimate!!Total:!!Male:!!18 to 64 years:!!Veteran,Some other race alone,6589,663
+us-co-census-acs5-c21001-race-2024,state,08,Colorado,C21001F,C21001F_005E,Estimate!!Total:!!Male:!!18 to 64 years:!!Nonveteran,Some other race alone,116075,3369
+us-co-census-acs5-c21001-race-2024,state,08,Colorado,C21001F,C21001F_006E,Estimate!!Total:!!Male:!!65 years and over:,Some other race alone,15589,891
+us-co-census-acs5-c21001-race-2024,state,08,Colorado,C21001F,C21001F_007E,Estimate!!Total:!!Male:!!65 years and over:!!Veteran,Some other race alone,3968,536
+us-co-census-acs5-c21001-race-2024,state,08,Colorado,C21001F,C21001F_008E,Estimate!!Total:!!Male:!!65 years and over:!!Nonveteran,Some other race alone,11621,884
+us-co-census-acs5-c21001-race-2024,state,08,Colorado,C21001F,C21001F_009E,Estimate!!Total:!!Female:,Some other race alone,124679,3217
+us-co-census-acs5-c21001-race-2024,state,08,Colorado,C21001F,C21001F_010E,Estimate!!Total:!!Female:!!18 to 64 years:,Some other race alone,105665,3027
+us-co-census-acs5-c21001-race-2024,state,08,Colorado,C21001F,C21001F_011E,Estimate!!Total:!!Female:!!18 to 64 years:!!Veteran,Some other race alone,1521,348
+us-co-census-acs5-c21001-race-2024,state,08,Colorado,C21001F,C21001F_012E,Estimate!!Total:!!Female:!!18 to 64 years:!!Nonveteran,Some other race alone,104144,3006
+us-co-census-acs5-c21001-race-2024,state,08,Colorado,C21001F,C21001F_013E,Estimate!!Total:!!Female:!!65 years and over:,Some other race alone,19014,969
+us-co-census-acs5-c21001-race-2024,state,08,Colorado,C21001F,C21001F_014E,Estimate!!Total:!!Female:!!65 years and over:!!Veteran,Some other race alone,435,327
+us-co-census-acs5-c21001-race-2024,state,08,Colorado,C21001F,C21001F_015E,Estimate!!Total:!!Female:!!65 years and over:!!Nonveteran,Some other race alone,18579,951
+us-co-census-acs5-c21001-race-2024,state,08,Colorado,C21001G,C21001G_001E,Estimate!!Total:,Two or more races,581595,6962
+us-co-census-acs5-c21001-race-2024,state,08,Colorado,C21001G,C21001G_002E,Estimate!!Total:!!Male:,Two or more races,296764,4361
+us-co-census-acs5-c21001-race-2024,state,08,Colorado,C21001G,C21001G_003E,Estimate!!Total:!!Male:!!18 to 64 years:,Two or more races,267338,4214
+us-co-census-acs5-c21001-race-2024,state,08,Colorado,C21001G,C21001G_004E,Estimate!!Total:!!Male:!!18 to 64 years:!!Veteran,Two or more races,20528,1263
+us-co-census-acs5-c21001-race-2024,state,08,Colorado,C21001G,C21001G_005E,Estimate!!Total:!!Male:!!18 to 64 years:!!Nonveteran,Two or more races,246810,4160
+us-co-census-acs5-c21001-race-2024,state,08,Colorado,C21001G,C21001G_006E,Estimate!!Total:!!Male:!!65 years and over:,Two or more races,29426,1084
+us-co-census-acs5-c21001-race-2024,state,08,Colorado,C21001G,C21001G_007E,Estimate!!Total:!!Male:!!65 years and over:!!Veteran,Two or more races,9452,717
+us-co-census-acs5-c21001-race-2024,state,08,Colorado,C21001G,C21001G_008E,Estimate!!Total:!!Male:!!65 years and over:!!Nonveteran,Two or more races,19974,964
+us-co-census-acs5-c21001-race-2024,state,08,Colorado,C21001G,C21001G_009E,Estimate!!Total:!!Female:,Two or more races,284831,4023
+us-co-census-acs5-c21001-race-2024,state,08,Colorado,C21001G,C21001G_010E,Estimate!!Total:!!Female:!!18 to 64 years:,Two or more races,251261,3767
+us-co-census-acs5-c21001-race-2024,state,08,Colorado,C21001G,C21001G_011E,Estimate!!Total:!!Female:!!18 to 64 years:!!Veteran,Two or more races,4442,577
+us-co-census-acs5-c21001-race-2024,state,08,Colorado,C21001G,C21001G_012E,Estimate!!Total:!!Female:!!18 to 64 years:!!Nonveteran,Two or more races,246819,3791
+us-co-census-acs5-c21001-race-2024,state,08,Colorado,C21001G,C21001G_013E,Estimate!!Total:!!Female:!!65 years and over:,Two or more races,33570,1181
+us-co-census-acs5-c21001-race-2024,state,08,Colorado,C21001G,C21001G_014E,Estimate!!Total:!!Female:!!65 years and over:!!Veteran,Two or more races,694,236
+us-co-census-acs5-c21001-race-2024,state,08,Colorado,C21001G,C21001G_015E,Estimate!!Total:!!Female:!!65 years and over:!!Nonveteran,Two or more races,32876,1174
+us-co-census-acs5-c21001-race-2024,state,08,Colorado,C21001H,C21001H_001E,Estimate!!Total:,"White alone, not Hispanic or Latino",3136025,3057
+us-co-census-acs5-c21001-race-2024,state,08,Colorado,C21001H,C21001H_002E,Estimate!!Total:!!Male:,"White alone, not Hispanic or Latino",1569071,2007
+us-co-census-acs5-c21001-race-2024,state,08,Colorado,C21001H,C21001H_003E,Estimate!!Total:!!Male:!!18 to 64 years:,"White alone, not Hispanic or Latino",1223052,1932
+us-co-census-acs5-c21001-race-2024,state,08,Colorado,C21001H,C21001H_004E,Estimate!!Total:!!Male:!!18 to 64 years:!!Veteran,"White alone, not Hispanic or Latino",112159,2649
+us-co-census-acs5-c21001-race-2024,state,08,Colorado,C21001H,C21001H_005E,Estimate!!Total:!!Male:!!18 to 64 years:!!Nonveteran,"White alone, not Hispanic or Latino",1110893,3147
+us-co-census-acs5-c21001-race-2024,state,08,Colorado,C21001H,C21001H_006E,Estimate!!Total:!!Male:!!65 years and over:,"White alone, not Hispanic or Latino",346019,593
+us-co-census-acs5-c21001-race-2024,state,08,Colorado,C21001H,C21001H_007E,Estimate!!Total:!!Male:!!65 years and over:!!Veteran,"White alone, not Hispanic or Latino",113391,2011
+us-co-census-acs5-c21001-race-2024,state,08,Colorado,C21001H,C21001H_008E,Estimate!!Total:!!Male:!!65 years and over:!!Nonveteran,"White alone, not Hispanic or Latino",232628,2047
+us-co-census-acs5-c21001-race-2024,state,08,Colorado,C21001H,C21001H_009E,Estimate!!Total:!!Female:,"White alone, not Hispanic or Latino",1566954,1693
+us-co-census-acs5-c21001-race-2024,state,08,Colorado,C21001H,C21001H_010E,Estimate!!Total:!!Female:!!18 to 64 years:,"White alone, not Hispanic or Latino",1170803,1539
+us-co-census-acs5-c21001-race-2024,state,08,Colorado,C21001H,C21001H_011E,Estimate!!Total:!!Female:!!18 to 64 years:!!Veteran,"White alone, not Hispanic or Latino",21441,1171
+us-co-census-acs5-c21001-race-2024,state,08,Colorado,C21001H,C21001H_012E,Estimate!!Total:!!Female:!!18 to 64 years:!!Nonveteran,"White alone, not Hispanic or Latino",1149362,1881
+us-co-census-acs5-c21001-race-2024,state,08,Colorado,C21001H,C21001H_013E,Estimate!!Total:!!Female:!!65 years and over:,"White alone, not Hispanic or Latino",396151,709
+us-co-census-acs5-c21001-race-2024,state,08,Colorado,C21001H,C21001H_014E,Estimate!!Total:!!Female:!!65 years and over:!!Veteran,"White alone, not Hispanic or Latino",7788,658
+us-co-census-acs5-c21001-race-2024,state,08,Colorado,C21001H,C21001H_015E,Estimate!!Total:!!Female:!!65 years and over:!!Nonveteran,"White alone, not Hispanic or Latino",388363,956
+us-co-census-acs5-c21001-race-2024,state,08,Colorado,C21001I,C21001I_001E,Estimate!!Total:,Hispanic or Latino,907700,1006
+us-co-census-acs5-c21001-race-2024,state,08,Colorado,C21001I,C21001I_002E,Estimate!!Total:!!Male:,Hispanic or Latino,460280,905
+us-co-census-acs5-c21001-race-2024,state,08,Colorado,C21001I,C21001I_003E,Estimate!!Total:!!Male:!!18 to 64 years:,Hispanic or Latino,415033,962
+us-co-census-acs5-c21001-race-2024,state,08,Colorado,C21001I,C21001I_004E,Estimate!!Total:!!Male:!!18 to 64 years:!!Veteran,Hispanic or Latino,24576,1305
+us-co-census-acs5-c21001-race-2024,state,08,Colorado,C21001I,C21001I_005E,Estimate!!Total:!!Male:!!18 to 64 years:!!Nonveteran,Hispanic or Latino,390457,1542
+us-co-census-acs5-c21001-race-2024,state,08,Colorado,C21001I,C21001I_006E,Estimate!!Total:!!Male:!!65 years and over:,Hispanic or Latino,45247,420
+us-co-census-acs5-c21001-race-2024,state,08,Colorado,C21001I,C21001I_007E,Estimate!!Total:!!Male:!!65 years and over:!!Veteran,Hispanic or Latino,13201,858
+us-co-census-acs5-c21001-race-2024,state,08,Colorado,C21001I,C21001I_008E,Estimate!!Total:!!Male:!!65 years and over:!!Nonveteran,Hispanic or Latino,32046,847
+us-co-census-acs5-c21001-race-2024,state,08,Colorado,C21001I,C21001I_009E,Estimate!!Total:!!Female:,Hispanic or Latino,447420,467
+us-co-census-acs5-c21001-race-2024,state,08,Colorado,C21001I,C21001I_010E,Estimate!!Total:!!Female:!!18 to 64 years:,Hispanic or Latino,394037,550
+us-co-census-acs5-c21001-race-2024,state,08,Colorado,C21001I,C21001I_011E,Estimate!!Total:!!Female:!!18 to 64 years:!!Veteran,Hispanic or Latino,5486,631
+us-co-census-acs5-c21001-race-2024,state,08,Colorado,C21001I,C21001I_012E,Estimate!!Total:!!Female:!!18 to 64 years:!!Nonveteran,Hispanic or Latino,388551,826
+us-co-census-acs5-c21001-race-2024,state,08,Colorado,C21001I,C21001I_013E,Estimate!!Total:!!Female:!!65 years and over:,Hispanic or Latino,53383,377
+us-co-census-acs5-c21001-race-2024,state,08,Colorado,C21001I,C21001I_014E,Estimate!!Total:!!Female:!!65 years and over:!!Veteran,Hispanic or Latino,1153,377
+us-co-census-acs5-c21001-race-2024,state,08,Colorado,C21001I,C21001I_015E,Estimate!!Total:!!Female:!!65 years and over:!!Nonveteran,Hispanic or Latino,52230,513

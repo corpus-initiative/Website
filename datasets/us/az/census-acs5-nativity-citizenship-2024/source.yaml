@@ -1,0 +1,77 @@
+id: us-az-census-acs5-b05001-2024
+title: 'Arizona counties: nativity and citizenship (ACS 5-year, 2020-2024)'
+description: Residents of each Arizona county by whether they were born in the U.S., in Puerto Rico or island areas, abroad
+  to American parents, naturalized, or not U.S. citizens.
+layers:
+- civic
+- social
+groups:
+- all-residents
+- immigrants
+geography:
+  country: US
+  region: US-AZ
+  region_name: Arizona
+  levels:
+  - county
+time:
+  start: '2020'
+  end: '2024'
+  published: 2026-01
+  vintage: ACS 5-year 2020-2024 (released January 2026)
+  update_frequency: yearly (2021-2025 due January 2027)
+owner:
+  name: U.S. Census Bureau
+  group: U.S. Census Bureau
+  parent: U.S. Department of Commerce
+  url: https://www.census.gov/programs-surveys/acs
+  contact_url: https://www.census.gov/about/contact-us.html
+license:
+  spdx: LicenseRef-US-Government-Public-Domain
+  name: U.S. federal government work, public domain (17 U.S.C. 105)
+  url: https://census.gov/data/developers/terms-of-service.html
+  redistribution: allowed
+  required_notice: This product uses the Census Bureau Data API but is not endorsed or certified by the Census Bureau.
+  terms_quote: 'Services using the API should display: This product uses the Census Bureau Data API but is not endorsed or
+    certified by the Census Bureau.'
+distribution:
+  mode: mirror
+  access_url: https://data.census.gov/
+  api: https://api.census.gov/data/2024/acs/acs5
+  fetch_script: tools/fetch_census.py
+  files:
+  - path: data/census.csv
+    format: text/csv
+    description: One row per county and variable, with label, estimate, margin of error and corpus_source_id.
+source_url: https://www.census.gov/programs-surveys/acs
+methodology_url: https://www.census.gov/programs-surveys/acs/methodology.html
+citation:
+  text: U.S. Census Bureau. (2026). Nativity and Citizenship Status in the United States (Tables B05001), American Community
+    Survey 5-Year Estimates 2020-2024, Arizona counties. Retrieved {retrieved} via the Census Bureau Data API. Mirrored by
+    the Corpus Initiative as us-az-census-acs5-b05001-2024.
+  retrieved: "2026-12-19"
+caveats:
+- ACS figures are survey estimates. Keep the margin of error next to every estimate; small groups in small counties can have
+  errors larger than the estimate.
+keywords:
+- Arizona
+- ACS
+- county
+- race
+- ethnicity
+- civic
+- social
+status: mirrored
+checked:
+  date: '2026-12-19'
+  by: Claude (agent)
+  what: Copied on 2026-12-19 from the matching Utah card (same Census table, same public-domain license and API notice), with
+    the query changed to Arizona (state FIPS 04).
+census:
+  dataset: acs/acs5
+  year: '2024'
+  groups:
+  - B05001
+  for: county:*
+  in: state:04
+  output: data/census.csv

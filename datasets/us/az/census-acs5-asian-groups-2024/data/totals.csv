@@ -1,0 +1,70 @@
+corpus_source_id,level,geoid,place,table,variable,label,group,estimate,margin_of_error
+us-az-census-acs5-b02015-b02018-2024,state,04,Arizona,B02015,B02015_001E,Estimate!!Total:,,264019,3005
+us-az-census-acs5-b02015-b02018-2024,state,04,Arizona,B02015,B02015_002E,"Estimate!!Total:!!East Asian:!!Chinese, except Taiwanese",,44629,2530
+us-az-census-acs5-b02015-b02018-2024,state,04,Arizona,B02015,B02015_003E,Estimate!!Total:!!East Asian:!!Hmong,,394,299
+us-az-census-acs5-b02015-b02018-2024,state,04,Arizona,B02015,B02015_004E,Estimate!!Total:!!East Asian:!!Japanese,,11559,1367
+us-az-census-acs5-b02015-b02018-2024,state,04,Arizona,B02015,B02015_005E,Estimate!!Total:!!East Asian:!!Korean,,19524,1741
+us-az-census-acs5-b02015-b02018-2024,state,04,Arizona,B02015,B02015_006E,Estimate!!Total:!!East Asian:!!Mongolian,,137,144
+us-az-census-acs5-b02015-b02018-2024,state,04,Arizona,B02015,B02015_007E,Estimate!!Total:!!East Asian:!!Okinawan,,23,123
+us-az-census-acs5-b02015-b02018-2024,state,04,Arizona,B02015,B02015_008E,Estimate!!Total:!!East Asian:!!Taiwanese,,3192,632
+us-az-census-acs5-b02015-b02018-2024,state,04,Arizona,B02015,B02015_009E,Estimate!!Total:!!East Asian:!!Other East Asian,,0,121
+us-az-census-acs5-b02015-b02018-2024,state,04,Arizona,B02015,B02015_010E,Estimate!!Total:!!Southeast Asian:!!Burmese,,3329,1160
+us-az-census-acs5-b02015-b02018-2024,state,04,Arizona,B02015,B02015_011E,Estimate!!Total:!!Southeast Asian:!!Cambodian,,3167,633
+us-az-census-acs5-b02015-b02018-2024,state,04,Arizona,B02015,B02015_012E,Estimate!!Total:!!Southeast Asian:!!Filipino,,49155,2541
+us-az-census-acs5-b02015-b02018-2024,state,04,Arizona,B02015,B02015_013E,Estimate!!Total:!!Southeast Asian:!!Indonesian,,1432,435
+us-az-census-acs5-b02015-b02018-2024,state,04,Arizona,B02015,B02015_014E,Estimate!!Total:!!Southeast Asian:!!Laotian,,2061,689
+us-az-census-acs5-b02015-b02018-2024,state,04,Arizona,B02015,B02015_015E,Estimate!!Total:!!Southeast Asian:!!Malaysian,,231,169
+us-az-census-acs5-b02015-b02018-2024,state,04,Arizona,B02015,B02015_016E,Estimate!!Total:!!Southeast Asian:!!Mien,,0,121
+us-az-census-acs5-b02015-b02018-2024,state,04,Arizona,B02015,B02015_017E,Estimate!!Total:!!Southeast Asian:!!Singaporean,,137,156
+us-az-census-acs5-b02015-b02018-2024,state,04,Arizona,B02015,B02015_018E,Estimate!!Total:!!Southeast Asian:!!Thai,,3999,713
+us-az-census-acs5-b02015-b02018-2024,state,04,Arizona,B02015,B02015_019E,Estimate!!Total:!!Southeast Asian:!!Vietnamese,,31091,2173
+us-az-census-acs5-b02015-b02018-2024,state,04,Arizona,B02015,B02015_020E,Estimate!!Total:!!Southeast Asian:!!Other Southeast Asian,,88,165
+us-az-census-acs5-b02015-b02018-2024,state,04,Arizona,B02015,B02015_021E,Estimate!!Total:!!South Asian:!!Asian Indian,,67943,3553
+us-az-census-acs5-b02015-b02018-2024,state,04,Arizona,B02015,B02015_022E,Estimate!!Total:!!South Asian:!!Bangladeshi,,2242,738
+us-az-census-acs5-b02015-b02018-2024,state,04,Arizona,B02015,B02015_023E,Estimate!!Total:!!South Asian:!!Bhutanese,,84,141
+us-az-census-acs5-b02015-b02018-2024,state,04,Arizona,B02015,B02015_024E,Estimate!!Total:!!South Asian:!!Nepalese,,1990,596
+us-az-census-acs5-b02015-b02018-2024,state,04,Arizona,B02015,B02015_025E,Estimate!!Total:!!South Asian:!!Pakistani,,3676,920
+us-az-census-acs5-b02015-b02018-2024,state,04,Arizona,B02015,B02015_026E,Estimate!!Total:!!South Asian:!!Sikh,,60,139
+us-az-census-acs5-b02015-b02018-2024,state,04,Arizona,B02015,B02015_027E,Estimate!!Total:!!South Asian:!!Sri Lankan,,722,245
+us-az-census-acs5-b02015-b02018-2024,state,04,Arizona,B02015,B02015_028E,Estimate!!Total:!!South Asian:!!Other South Asian,,0,121
+us-az-census-acs5-b02015-b02018-2024,state,04,Arizona,B02015,B02015_029E,Estimate!!Total:!!Central Asian:!!Afghan,,2334,803
+us-az-census-acs5-b02015-b02018-2024,state,04,Arizona,B02015,B02015_030E,Estimate!!Total:!!Central Asian:!!Kazakh,,31,116
+us-az-census-acs5-b02015-b02018-2024,state,04,Arizona,B02015,B02015_031E,Estimate!!Total:!!Central Asian:!!Uzbek,,119,186
+us-az-census-acs5-b02015-b02018-2024,state,04,Arizona,B02015,B02015_032E,Estimate!!Total:!!Central Asian:!!Other Central Asian,,297,352
+us-az-census-acs5-b02015-b02018-2024,state,04,Arizona,B02015,B02015_033E,"Estimate!!Total:!!Other Asian, specified",,251,232
+us-az-census-acs5-b02015-b02018-2024,state,04,Arizona,B02015,B02015_034E,"Estimate!!Total:!!Other Asian, not specified",,3154,677
+us-az-census-acs5-b02015-b02018-2024,state,04,Arizona,B02015,B02015_035E,Estimate!!Total:!!Two or more Asian,,6968,891
+us-az-census-acs5-b02015-b02018-2024,state,04,Arizona,B02018,B02018_001E,Estimate!!Total Groups Tallied:,,400148,3763
+us-az-census-acs5-b02015-b02018-2024,state,04,Arizona,B02018,B02018_002E,"Estimate!!Total Groups Tallied:!!East Asian:!!Chinese, except Taiwanese",,69933,3305
+us-az-census-acs5-b02015-b02018-2024,state,04,Arizona,B02018,B02018_003E,Estimate!!Total Groups Tallied:!!East Asian:!!Hmong,,721,370
+us-az-census-acs5-b02015-b02018-2024,state,04,Arizona,B02018,B02018_004E,Estimate!!Total Groups Tallied:!!East Asian:!!Japanese,,32760,2222
+us-az-census-acs5-b02015-b02018-2024,state,04,Arizona,B02018,B02018_005E,Estimate!!Total Groups Tallied:!!East Asian:!!Korean,,32541,2406
+us-az-census-acs5-b02015-b02018-2024,state,04,Arizona,B02018,B02018_006E,Estimate!!Total Groups Tallied:!!East Asian:!!Mongolian,,481,286
+us-az-census-acs5-b02015-b02018-2024,state,04,Arizona,B02018,B02018_007E,Estimate!!Total Groups Tallied:!!East Asian:!!Okinawan,,379,232
+us-az-census-acs5-b02015-b02018-2024,state,04,Arizona,B02018,B02018_008E,Estimate!!Total Groups Tallied:!!East Asian:!!Taiwanese,,4689,1141
+us-az-census-acs5-b02015-b02018-2024,state,04,Arizona,B02018,B02018_009E,Estimate!!Total Groups Tallied:!!East Asian:!!Other East Asian,,143,184
+us-az-census-acs5-b02015-b02018-2024,state,04,Arizona,B02018,B02018_010E,Estimate!!Total Groups Tallied:!!Southeast Asian:!!Burmese,,3941,1218
+us-az-census-acs5-b02015-b02018-2024,state,04,Arizona,B02018,B02018_011E,Estimate!!Total Groups Tallied:!!Southeast Asian:!!Cambodian,,5453,977
+us-az-census-acs5-b02015-b02018-2024,state,04,Arizona,B02018,B02018_012E,Estimate!!Total Groups Tallied:!!Southeast Asian:!!Filipino,,89681,3710
+us-az-census-acs5-b02015-b02018-2024,state,04,Arizona,B02018,B02018_013E,Estimate!!Total Groups Tallied:!!Southeast Asian:!!Indonesian,,3312,618
+us-az-census-acs5-b02015-b02018-2024,state,04,Arizona,B02018,B02018_014E,Estimate!!Total Groups Tallied:!!Southeast Asian:!!Laotian,,3202,841
+us-az-census-acs5-b02015-b02018-2024,state,04,Arizona,B02018,B02018_015E,Estimate!!Total Groups Tallied:!!Southeast Asian:!!Malaysian,,468,213
+us-az-census-acs5-b02015-b02018-2024,state,04,Arizona,B02018,B02018_016E,Estimate!!Total Groups Tallied:!!Southeast Asian:!!Mien,,0,121
+us-az-census-acs5-b02015-b02018-2024,state,04,Arizona,B02018,B02018_017E,Estimate!!Total Groups Tallied:!!Southeast Asian:!!Singaporean,,221,173
+us-az-census-acs5-b02015-b02018-2024,state,04,Arizona,B02018,B02018_018E,Estimate!!Total Groups Tallied:!!Southeast Asian:!!Thai,,8370,1230
+us-az-census-acs5-b02015-b02018-2024,state,04,Arizona,B02018,B02018_019E,Estimate!!Total Groups Tallied:!!Southeast Asian:!!Vietnamese,,41343,2469
+us-az-census-acs5-b02015-b02018-2024,state,04,Arizona,B02018,B02018_020E,Estimate!!Total Groups Tallied:!!Southeast Asian:!!Other Southeast Asian,,135,181
+us-az-census-acs5-b02015-b02018-2024,state,04,Arizona,B02018,B02018_021E,Estimate!!Total Groups Tallied:!!South Asian:!!Asian Indian,,75273,3697
+us-az-census-acs5-b02015-b02018-2024,state,04,Arizona,B02018,B02018_022E,Estimate!!Total Groups Tallied:!!South Asian:!!Bangladeshi,,2403,753
+us-az-census-acs5-b02015-b02018-2024,state,04,Arizona,B02018,B02018_023E,Estimate!!Total Groups Tallied:!!South Asian:!!Bhutanese,,133,188
+us-az-census-acs5-b02015-b02018-2024,state,04,Arizona,B02018,B02018_024E,Estimate!!Total Groups Tallied:!!South Asian:!!Nepalese,,2153,619
+us-az-census-acs5-b02015-b02018-2024,state,04,Arizona,B02018,B02018_025E,Estimate!!Total Groups Tallied:!!South Asian:!!Pakistani,,4488,981
+us-az-census-acs5-b02015-b02018-2024,state,04,Arizona,B02018,B02018_026E,Estimate!!Total Groups Tallied:!!South Asian:!!Sikh,,120,154
+us-az-census-acs5-b02015-b02018-2024,state,04,Arizona,B02018,B02018_027E,Estimate!!Total Groups Tallied:!!South Asian:!!Sri Lankan,,918,264
+us-az-census-acs5-b02015-b02018-2024,state,04,Arizona,B02018,B02018_028E,Estimate!!Total Groups Tallied:!!South Asian:!!Other South Asian,,101,149
+us-az-census-acs5-b02015-b02018-2024,state,04,Arizona,B02018,B02018_029E,Estimate!!Total Groups Tallied:!!Central Asian:!!Afghan,,4823,1379
+us-az-census-acs5-b02015-b02018-2024,state,04,Arizona,B02018,B02018_030E,Estimate!!Total Groups Tallied:!!Central Asian:!!Kazakh,,44,118
+us-az-census-acs5-b02015-b02018-2024,state,04,Arizona,B02018,B02018_031E,Estimate!!Total Groups Tallied:!!Central Asian:!!Uzbek,,250,246
+us-az-census-acs5-b02015-b02018-2024,state,04,Arizona,B02018,B02018_032E,Estimate!!Total Groups Tallied:!!Central Asian:!!Other Central Asian,,569,396
+us-az-census-acs5-b02015-b02018-2024,state,04,Arizona,B02018,B02018_033E,"Estimate!!Total Groups Tallied:!!Other Asian, specified",,445,264
+us-az-census-acs5-b02015-b02018-2024,state,04,Arizona,B02018,B02018_034E,"Estimate!!Total Groups Tallied:!!Other Asian, not specified",,10655,1320

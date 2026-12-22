@@ -1,0 +1,29 @@
+{
+  "name": "us-ut-ibisph-race-ethnicity-population",
+  "title": "Racial and ethnic composition of Utah's population (IBIS-PH indicator)",
+  "description": "Utah DHHS indicator on the number and share of each racial and ethnic group, statewide, by local health district and by Utah small area, built from Census population estimates, the 2000-2020 Censuses and the ACS.",
+  "homepage": "https://corpusinitiative.com/datasets/us/ut/ibis-ph-race-ethnicity-population/",
+  "licenses": [
+    {
+      "name": "LicenseRef-Utah-IBISPH-Reproduce-With-Citation",
+      "path": "https://ibis.utah.gov/ibisph-view/about/ContentUsage.html",
+      "title": "IBIS-PH content usage: may be reproduced without permission, with citation"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Utah Department of Health and Human Services, IBIS-PH",
+      "path": "https://ibis.utah.gov/ibisph-view/indicator/complete_profile/RacEthPop.html"
+    }
+  ],
+  "citation": "Utah Department of Health and Human Services. Utah Population Characteristics: Racial and Ethnic Composition of the Population, Complete Indicator Report. Retrieved [date of retrieval] from the Utah Department of Health and Human Services, Indicator-Based Information System for Public Health website: https://ibis.utah.gov/ibisph-view/. Accessed via the Corpus Initiative, ID us-ut-ibisph-race-ethnicity-population.",
+  "keywords": [
+    "Utah",
+    "race",
+    "ethnicity",
+    "population",
+    "small area",
+    "health district"
+  ],
+  "resources": []
+}

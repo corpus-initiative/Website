@@ -1,0 +1,89 @@
+corpus_source_id,level,geoid,place,table,variable,label,group,estimate,margin_of_error
+us-id-census-acs5-c15002-2024,state,16,Idaho,C15002B,C15002B_001E,Estimate!!Total:,Black or African American alone,7705,503
+us-id-census-acs5-c15002-2024,state,16,Idaho,C15002B,C15002B_002E,Estimate!!Total:!!Male:,Black or African American alone,4804,429
+us-id-census-acs5-c15002-2024,state,16,Idaho,C15002B,C15002B_003E,Estimate!!Total:!!Male:!!Less than high school diploma,Black or African American alone,641,225
+us-id-census-acs5-c15002-2024,state,16,Idaho,C15002B,C15002B_004E,Estimate!!Total:!!Male:!!High school graduate (includes equivalency),Black or African American alone,1533,327
+us-id-census-acs5-c15002-2024,state,16,Idaho,C15002B,C15002B_005E,Estimate!!Total:!!Male:!!Some college or associate's degree,Black or African American alone,1508,319
+us-id-census-acs5-c15002-2024,state,16,Idaho,C15002B,C15002B_006E,Estimate!!Total:!!Male:!!Bachelor's degree or higher,Black or African American alone,1122,240
+us-id-census-acs5-c15002-2024,state,16,Idaho,C15002B,C15002B_007E,Estimate!!Total:!!Female:,Black or African American alone,2901,293
+us-id-census-acs5-c15002-2024,state,16,Idaho,C15002B,C15002B_008E,Estimate!!Total:!!Female:!!Less than high school diploma,Black or African American alone,717,222
+us-id-census-acs5-c15002-2024,state,16,Idaho,C15002B,C15002B_009E,Estimate!!Total:!!Female:!!High school graduate (includes equivalency),Black or African American alone,741,218
+us-id-census-acs5-c15002-2024,state,16,Idaho,C15002B,C15002B_010E,Estimate!!Total:!!Female:!!Some college or associate's degree,Black or African American alone,607,209
+us-id-census-acs5-c15002-2024,state,16,Idaho,C15002B,C15002B_011E,Estimate!!Total:!!Female:!!Bachelor's degree or higher,Black or African American alone,836,212
+us-id-census-acs5-c15002-2024,state,16,Idaho,C15002C,C15002C_001E,Estimate!!Total:,American Indian and Alaska Native alone,14105,886
+us-id-census-acs5-c15002-2024,state,16,Idaho,C15002C,C15002C_002E,Estimate!!Total:!!Male:,American Indian and Alaska Native alone,7363,626
+us-id-census-acs5-c15002-2024,state,16,Idaho,C15002C,C15002C_003E,Estimate!!Total:!!Male:!!Less than high school diploma,American Indian and Alaska Native alone,1793,384
+us-id-census-acs5-c15002-2024,state,16,Idaho,C15002C,C15002C_004E,Estimate!!Total:!!Male:!!High school graduate (includes equivalency),American Indian and Alaska Native alone,2534,346
+us-id-census-acs5-c15002-2024,state,16,Idaho,C15002C,C15002C_005E,Estimate!!Total:!!Male:!!Some college or associate's degree,American Indian and Alaska Native alone,2112,319
+us-id-census-acs5-c15002-2024,state,16,Idaho,C15002C,C15002C_006E,Estimate!!Total:!!Male:!!Bachelor's degree or higher,American Indian and Alaska Native alone,924,199
+us-id-census-acs5-c15002-2024,state,16,Idaho,C15002C,C15002C_007E,Estimate!!Total:!!Female:,American Indian and Alaska Native alone,6742,507
+us-id-census-acs5-c15002-2024,state,16,Idaho,C15002C,C15002C_008E,Estimate!!Total:!!Female:!!Less than high school diploma,American Indian and Alaska Native alone,1060,245
+us-id-census-acs5-c15002-2024,state,16,Idaho,C15002C,C15002C_009E,Estimate!!Total:!!Female:!!High school graduate (includes equivalency),American Indian and Alaska Native alone,2040,298
+us-id-census-acs5-c15002-2024,state,16,Idaho,C15002C,C15002C_010E,Estimate!!Total:!!Female:!!Some college or associate's degree,American Indian and Alaska Native alone,2583,312
+us-id-census-acs5-c15002-2024,state,16,Idaho,C15002C,C15002C_011E,Estimate!!Total:!!Female:!!Bachelor's degree or higher,American Indian and Alaska Native alone,1059,223
+us-id-census-acs5-c15002-2024,state,16,Idaho,C15002D,C15002D_001E,Estimate!!Total:,Asian alone,19178,728
+us-id-census-acs5-c15002-2024,state,16,Idaho,C15002D,C15002D_002E,Estimate!!Total:!!Male:,Asian alone,7940,510
+us-id-census-acs5-c15002-2024,state,16,Idaho,C15002D,C15002D_003E,Estimate!!Total:!!Male:!!Less than high school diploma,Asian alone,658,218
+us-id-census-acs5-c15002-2024,state,16,Idaho,C15002D,C15002D_004E,Estimate!!Total:!!Male:!!High school graduate (includes equivalency),Asian alone,1182,225
+us-id-census-acs5-c15002-2024,state,16,Idaho,C15002D,C15002D_005E,Estimate!!Total:!!Male:!!Some college or associate's degree,Asian alone,1957,384
+us-id-census-acs5-c15002-2024,state,16,Idaho,C15002D,C15002D_006E,Estimate!!Total:!!Male:!!Bachelor's degree or higher,Asian alone,4143,444
+us-id-census-acs5-c15002-2024,state,16,Idaho,C15002D,C15002D_007E,Estimate!!Total:!!Female:,Asian alone,11238,496
+us-id-census-acs5-c15002-2024,state,16,Idaho,C15002D,C15002D_008E,Estimate!!Total:!!Female:!!Less than high school diploma,Asian alone,1410,256
+us-id-census-acs5-c15002-2024,state,16,Idaho,C15002D,C15002D_009E,Estimate!!Total:!!Female:!!High school graduate (includes equivalency),Asian alone,1717,270
+us-id-census-acs5-c15002-2024,state,16,Idaho,C15002D,C15002D_010E,Estimate!!Total:!!Female:!!Some college or associate's degree,Asian alone,2592,340
+us-id-census-acs5-c15002-2024,state,16,Idaho,C15002D,C15002D_011E,Estimate!!Total:!!Female:!!Bachelor's degree or higher,Asian alone,5519,489
+us-id-census-acs5-c15002-2024,state,16,Idaho,C15002E,C15002E_001E,Estimate!!Total:,Native Hawaiian and Other Pacific Islander alone,1795,300
+us-id-census-acs5-c15002-2024,state,16,Idaho,C15002E,C15002E_002E,Estimate!!Total:!!Male:,Native Hawaiian and Other Pacific Islander alone,964,222
+us-id-census-acs5-c15002-2024,state,16,Idaho,C15002E,C15002E_003E,Estimate!!Total:!!Male:!!Less than high school diploma,Native Hawaiian and Other Pacific Islander alone,64,144
+us-id-census-acs5-c15002-2024,state,16,Idaho,C15002E,C15002E_004E,Estimate!!Total:!!Male:!!High school graduate (includes equivalency),Native Hawaiian and Other Pacific Islander alone,428,192
+us-id-census-acs5-c15002-2024,state,16,Idaho,C15002E,C15002E_005E,Estimate!!Total:!!Male:!!Some college or associate's degree,Native Hawaiian and Other Pacific Islander alone,223,147
+us-id-census-acs5-c15002-2024,state,16,Idaho,C15002E,C15002E_006E,Estimate!!Total:!!Male:!!Bachelor's degree or higher,Native Hawaiian and Other Pacific Islander alone,249,187
+us-id-census-acs5-c15002-2024,state,16,Idaho,C15002E,C15002E_007E,Estimate!!Total:!!Female:,Native Hawaiian and Other Pacific Islander alone,831,203
+us-id-census-acs5-c15002-2024,state,16,Idaho,C15002E,C15002E_008E,Estimate!!Total:!!Female:!!Less than high school diploma,Native Hawaiian and Other Pacific Islander alone,82,151
+us-id-census-acs5-c15002-2024,state,16,Idaho,C15002E,C15002E_009E,Estimate!!Total:!!Female:!!High school graduate (includes equivalency),Native Hawaiian and Other Pacific Islander alone,164,147
+us-id-census-acs5-c15002-2024,state,16,Idaho,C15002E,C15002E_010E,Estimate!!Total:!!Female:!!Some college or associate's degree,Native Hawaiian and Other Pacific Islander alone,352,176
+us-id-census-acs5-c15002-2024,state,16,Idaho,C15002E,C15002E_011E,Estimate!!Total:!!Female:!!Bachelor's degree or higher,Native Hawaiian and Other Pacific Islander alone,233,149
+us-id-census-acs5-c15002-2024,state,16,Idaho,C15002F,C15002F_001E,Estimate!!Total:,Some other race alone,59165,2199
+us-id-census-acs5-c15002-2024,state,16,Idaho,C15002F,C15002F_002E,Estimate!!Total:!!Male:,Some other race alone,32531,1410
+us-id-census-acs5-c15002-2024,state,16,Idaho,C15002F,C15002F_003E,Estimate!!Total:!!Male:!!Less than high school diploma,Some other race alone,12000,890
+us-id-census-acs5-c15002-2024,state,16,Idaho,C15002F,C15002F_004E,Estimate!!Total:!!Male:!!High school graduate (includes equivalency),Some other race alone,10135,855
+us-id-census-acs5-c15002-2024,state,16,Idaho,C15002F,C15002F_005E,Estimate!!Total:!!Male:!!Some college or associate's degree,Some other race alone,6965,716
+us-id-census-acs5-c15002-2024,state,16,Idaho,C15002F,C15002F_006E,Estimate!!Total:!!Male:!!Bachelor's degree or higher,Some other race alone,3431,469
+us-id-census-acs5-c15002-2024,state,16,Idaho,C15002F,C15002F_007E,Estimate!!Total:!!Female:,Some other race alone,26634,1187
+us-id-census-acs5-c15002-2024,state,16,Idaho,C15002F,C15002F_008E,Estimate!!Total:!!Female:!!Less than high school diploma,Some other race alone,8768,731
+us-id-census-acs5-c15002-2024,state,16,Idaho,C15002F,C15002F_009E,Estimate!!Total:!!Female:!!High school graduate (includes equivalency),Some other race alone,7394,709
+us-id-census-acs5-c15002-2024,state,16,Idaho,C15002F,C15002F_010E,Estimate!!Total:!!Female:!!Some college or associate's degree,Some other race alone,5858,635
+us-id-census-acs5-c15002-2024,state,16,Idaho,C15002F,C15002F_011E,Estimate!!Total:!!Female:!!Bachelor's degree or higher,Some other race alone,4614,596
+us-id-census-acs5-c15002-2024,state,16,Idaho,C15002G,C15002G_001E,Estimate!!Total:,Two or more races,99616,2697
+us-id-census-acs5-c15002-2024,state,16,Idaho,C15002G,C15002G_002E,Estimate!!Total:!!Male:,Two or more races,50041,1640
+us-id-census-acs5-c15002-2024,state,16,Idaho,C15002G,C15002G_003E,Estimate!!Total:!!Male:!!Less than high school diploma,Two or more races,9540,816
+us-id-census-acs5-c15002-2024,state,16,Idaho,C15002G,C15002G_004E,Estimate!!Total:!!Male:!!High school graduate (includes equivalency),Two or more races,13623,922
+us-id-census-acs5-c15002-2024,state,16,Idaho,C15002G,C15002G_005E,Estimate!!Total:!!Male:!!Some college or associate's degree,Two or more races,15957,1012
+us-id-census-acs5-c15002-2024,state,16,Idaho,C15002G,C15002G_006E,Estimate!!Total:!!Male:!!Bachelor's degree or higher,Two or more races,10921,888
+us-id-census-acs5-c15002-2024,state,16,Idaho,C15002G,C15002G_007E,Estimate!!Total:!!Female:,Two or more races,49575,1607
+us-id-census-acs5-c15002-2024,state,16,Idaho,C15002G,C15002G_008E,Estimate!!Total:!!Female:!!Less than high school diploma,Two or more races,7275,673
+us-id-census-acs5-c15002-2024,state,16,Idaho,C15002G,C15002G_009E,Estimate!!Total:!!Female:!!High school graduate (includes equivalency),Two or more races,12489,927
+us-id-census-acs5-c15002-2024,state,16,Idaho,C15002G,C15002G_010E,Estimate!!Total:!!Female:!!Some college or associate's degree,Two or more races,17347,1035
+us-id-census-acs5-c15002-2024,state,16,Idaho,C15002G,C15002G_011E,Estimate!!Total:!!Female:!!Bachelor's degree or higher,Two or more races,12464,913
+us-id-census-acs5-c15002-2024,state,16,Idaho,C15002H,C15002H_001E,Estimate!!Total:,"White alone, not Hispanic or Latino",1048871,1869
+us-id-census-acs5-c15002-2024,state,16,Idaho,C15002H,C15002H_002E,Estimate!!Total:!!Male:,"White alone, not Hispanic or Latino",521255,1071
+us-id-census-acs5-c15002-2024,state,16,Idaho,C15002H,C15002H_003E,Estimate!!Total:!!Male:!!Less than high school diploma,"White alone, not Hispanic or Latino",30231,1407
+us-id-census-acs5-c15002-2024,state,16,Idaho,C15002H,C15002H_004E,Estimate!!Total:!!Male:!!High school graduate (includes equivalency),"White alone, not Hispanic or Latino",141806,2753
+us-id-census-acs5-c15002-2024,state,16,Idaho,C15002H,C15002H_005E,Estimate!!Total:!!Male:!!Some college or associate's degree,"White alone, not Hispanic or Latino",173458,2864
+us-id-census-acs5-c15002-2024,state,16,Idaho,C15002H,C15002H_006E,Estimate!!Total:!!Male:!!Bachelor's degree or higher,"White alone, not Hispanic or Latino",175760,2848
+us-id-census-acs5-c15002-2024,state,16,Idaho,C15002H,C15002H_007E,Estimate!!Total:!!Female:,"White alone, not Hispanic or Latino",527616,1147
+us-id-census-acs5-c15002-2024,state,16,Idaho,C15002H,C15002H_008E,Estimate!!Total:!!Female:!!Less than high school diploma,"White alone, not Hispanic or Latino",25548,1366
+us-id-census-acs5-c15002-2024,state,16,Idaho,C15002H,C15002H_009E,Estimate!!Total:!!Female:!!High school graduate (includes equivalency),"White alone, not Hispanic or Latino",130360,2523
+us-id-census-acs5-c15002-2024,state,16,Idaho,C15002H,C15002H_010E,Estimate!!Total:!!Female:!!Some college or associate's degree,"White alone, not Hispanic or Latino",192399,2770
+us-id-census-acs5-c15002-2024,state,16,Idaho,C15002H,C15002H_011E,Estimate!!Total:!!Female:!!Bachelor's degree or higher,"White alone, not Hispanic or Latino",179309,2908
+us-id-census-acs5-c15002-2024,state,16,Idaho,C15002I,C15002I_001E,Estimate!!Total:,Hispanic or Latino,138252,429
+us-id-census-acs5-c15002-2024,state,16,Idaho,C15002I,C15002I_002E,Estimate!!Total:!!Male:,Hispanic or Latino,72769,416
+us-id-census-acs5-c15002-2024,state,16,Idaho,C15002I,C15002I_003E,Estimate!!Total:!!Male:!!Less than high school diploma,Hispanic or Latino,22985,1080
+us-id-census-acs5-c15002-2024,state,16,Idaho,C15002I,C15002I_004E,Estimate!!Total:!!Male:!!High school graduate (includes equivalency),Hispanic or Latino,21542,1117
+us-id-census-acs5-c15002-2024,state,16,Idaho,C15002I,C15002I_005E,Estimate!!Total:!!Male:!!Some college or associate's degree,Hispanic or Latino,18396,1003
+us-id-census-acs5-c15002-2024,state,16,Idaho,C15002I,C15002I_006E,Estimate!!Total:!!Male:!!Bachelor's degree or higher,Hispanic or Latino,9846,810
+us-id-census-acs5-c15002-2024,state,16,Idaho,C15002I,C15002I_007E,Estimate!!Total:!!Female:,Hispanic or Latino,65483,386
+us-id-census-acs5-c15002-2024,state,16,Idaho,C15002I,C15002I_008E,Estimate!!Total:!!Female:!!Less than high school diploma,Hispanic or Latino,17365,831
+us-id-census-acs5-c15002-2024,state,16,Idaho,C15002I,C15002I_009E,Estimate!!Total:!!Female:!!High school graduate (includes equivalency),Hispanic or Latino,18216,967
+us-id-census-acs5-c15002-2024,state,16,Idaho,C15002I,C15002I_010E,Estimate!!Total:!!Female:!!Some college or associate's degree,Hispanic or Latino,18260,978
+us-id-census-acs5-c15002-2024,state,16,Idaho,C15002I,C15002I_011E,Estimate!!Total:!!Female:!!Bachelor's degree or higher,Hispanic or Latino,11642,845

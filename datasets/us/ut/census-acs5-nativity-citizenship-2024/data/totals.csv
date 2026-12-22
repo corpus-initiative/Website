@@ -1,0 +1,7 @@
+corpus_source_id,level,geoid,place,table,variable,label,group,estimate,margin_of_error
+us-ut-census-acs5-b05001-2024,state,49,Utah,B05001,B05001_001E,Estimate!!Total:,,3392331,154
+us-ut-census-acs5-b05001-2024,state,49,Utah,B05001,B05001_002E,"Estimate!!Total:!!U.S. citizen, born in the United States",,3053826,4774
+us-ut-census-acs5-b05001-2024,state,49,Utah,B05001,B05001_003E,"Estimate!!Total:!!U.S. citizen, born in Puerto Rico or U.S. Island Areas",,3813,679
+us-ut-census-acs5-b05001-2024,state,49,Utah,B05001,B05001_004E,"Estimate!!Total:!!U.S. citizen, born abroad of American parent(s)",,32140,1648
+us-ut-census-acs5-b05001-2024,state,49,Utah,B05001,B05001_005E,Estimate!!Total:!!U.S. citizen by naturalization,,127851,3318
+us-ut-census-acs5-b05001-2024,state,49,Utah,B05001,B05001_006E,Estimate!!Total:!!Not a U.S. citizen,,174701,4707

@@ -1,0 +1,249 @@
+corpus_source_id,level,geoid,place,table,variable,label,group,estimate,margin_of_error
+us-ut-census-acs5-b01001-race-2024,state,49,Utah,B01001B,B01001B_001E,Estimate!!Total:,Black or African American alone,39489,1761
+us-ut-census-acs5-b01001-race-2024,state,49,Utah,B01001B,B01001B_002E,Estimate!!Total:!!Male:,Black or African American alone,22657,999
+us-ut-census-acs5-b01001-race-2024,state,49,Utah,B01001B,B01001B_003E,Estimate!!Total:!!Male:!!Under 5 years,Black or African American alone,2001,325
+us-ut-census-acs5-b01001-race-2024,state,49,Utah,B01001B,B01001B_004E,Estimate!!Total:!!Male:!!5 to 9 years,Black or African American alone,1480,275
+us-ut-census-acs5-b01001-race-2024,state,49,Utah,B01001B,B01001B_005E,Estimate!!Total:!!Male:!!10 to 14 years,Black or African American alone,1603,299
+us-ut-census-acs5-b01001-race-2024,state,49,Utah,B01001B,B01001B_006E,Estimate!!Total:!!Male:!!15 to 17 years,Black or African American alone,1329,240
+us-ut-census-acs5-b01001-race-2024,state,49,Utah,B01001B,B01001B_007E,Estimate!!Total:!!Male:!!18 and 19 years,Black or African American alone,924,198
+us-ut-census-acs5-b01001-race-2024,state,49,Utah,B01001B,B01001B_008E,Estimate!!Total:!!Male:!!20 to 24 years,Black or African American alone,2632,345
+us-ut-census-acs5-b01001-race-2024,state,49,Utah,B01001B,B01001B_009E,Estimate!!Total:!!Male:!!25 to 29 years,Black or African American alone,2195,368
+us-ut-census-acs5-b01001-race-2024,state,49,Utah,B01001B,B01001B_010E,Estimate!!Total:!!Male:!!30 to 34 years,Black or African American alone,2512,355
+us-ut-census-acs5-b01001-race-2024,state,49,Utah,B01001B,B01001B_011E,Estimate!!Total:!!Male:!!35 to 44 years,Black or African American alone,3060,296
+us-ut-census-acs5-b01001-race-2024,state,49,Utah,B01001B,B01001B_012E,Estimate!!Total:!!Male:!!45 to 54 years,Black or African American alone,2228,338
+us-ut-census-acs5-b01001-race-2024,state,49,Utah,B01001B,B01001B_013E,Estimate!!Total:!!Male:!!55 to 64 years,Black or African American alone,1661,130
+us-ut-census-acs5-b01001-race-2024,state,49,Utah,B01001B,B01001B_014E,Estimate!!Total:!!Male:!!65 to 74 years,Black or African American alone,877,130
+us-ut-census-acs5-b01001-race-2024,state,49,Utah,B01001B,B01001B_015E,Estimate!!Total:!!Male:!!75 to 84 years,Black or African American alone,112,131
+us-ut-census-acs5-b01001-race-2024,state,49,Utah,B01001B,B01001B_016E,Estimate!!Total:!!Male:!!85 years and over,Black or African American alone,43,114
+us-ut-census-acs5-b01001-race-2024,state,49,Utah,B01001B,B01001B_017E,Estimate!!Total:!!Female:,Black or African American alone,16832,1091
+us-ut-census-acs5-b01001-race-2024,state,49,Utah,B01001B,B01001B_018E,Estimate!!Total:!!Female:!!Under 5 years,Black or African American alone,1556,315
+us-ut-census-acs5-b01001-race-2024,state,49,Utah,B01001B,B01001B_019E,Estimate!!Total:!!Female:!!5 to 9 years,Black or African American alone,1238,300
+us-ut-census-acs5-b01001-race-2024,state,49,Utah,B01001B,B01001B_020E,Estimate!!Total:!!Female:!!10 to 14 years,Black or African American alone,1683,413
+us-ut-census-acs5-b01001-race-2024,state,49,Utah,B01001B,B01001B_021E,Estimate!!Total:!!Female:!!15 to 17 years,Black or African American alone,1015,211
+us-ut-census-acs5-b01001-race-2024,state,49,Utah,B01001B,B01001B_022E,Estimate!!Total:!!Female:!!18 and 19 years,Black or African American alone,724,224
+us-ut-census-acs5-b01001-race-2024,state,49,Utah,B01001B,B01001B_023E,Estimate!!Total:!!Female:!!20 to 24 years,Black or African American alone,2200,319
+us-ut-census-acs5-b01001-race-2024,state,49,Utah,B01001B,B01001B_024E,Estimate!!Total:!!Female:!!25 to 29 years,Black or African American alone,1789,356
+us-ut-census-acs5-b01001-race-2024,state,49,Utah,B01001B,B01001B_025E,Estimate!!Total:!!Female:!!30 to 34 years,Black or African American alone,1678,298
+us-ut-census-acs5-b01001-race-2024,state,49,Utah,B01001B,B01001B_026E,Estimate!!Total:!!Female:!!35 to 44 years,Black or African American alone,2015,270
+us-ut-census-acs5-b01001-race-2024,state,49,Utah,B01001B,B01001B_027E,Estimate!!Total:!!Female:!!45 to 54 years,Black or African American alone,1289,220
+us-ut-census-acs5-b01001-race-2024,state,49,Utah,B01001B,B01001B_028E,Estimate!!Total:!!Female:!!55 to 64 years,Black or African American alone,892,197
+us-ut-census-acs5-b01001-race-2024,state,49,Utah,B01001B,B01001B_029E,Estimate!!Total:!!Female:!!65 to 74 years,Black or African American alone,555,152
+us-ut-census-acs5-b01001-race-2024,state,49,Utah,B01001B,B01001B_030E,Estimate!!Total:!!Female:!!75 to 84 years,Black or African American alone,149,128
+us-ut-census-acs5-b01001-race-2024,state,49,Utah,B01001B,B01001B_031E,Estimate!!Total:!!Female:!!85 years and over,Black or African American alone,49,119
+us-ut-census-acs5-b01001-race-2024,state,49,Utah,B01001C,B01001C_001E,Estimate!!Total:,American Indian and Alaska Native alone,34235,1883
+us-ut-census-acs5-b01001-race-2024,state,49,Utah,B01001C,B01001C_002E,Estimate!!Total:!!Male:,American Indian and Alaska Native alone,17314,1082
+us-ut-census-acs5-b01001-race-2024,state,49,Utah,B01001C,B01001C_003E,Estimate!!Total:!!Male:!!Under 5 years,American Indian and Alaska Native alone,722,203
+us-ut-census-acs5-b01001-race-2024,state,49,Utah,B01001C,B01001C_004E,Estimate!!Total:!!Male:!!5 to 9 years,American Indian and Alaska Native alone,1082,217
+us-ut-census-acs5-b01001-race-2024,state,49,Utah,B01001C,B01001C_005E,Estimate!!Total:!!Male:!!10 to 14 years,American Indian and Alaska Native alone,1060,233
+us-ut-census-acs5-b01001-race-2024,state,49,Utah,B01001C,B01001C_006E,Estimate!!Total:!!Male:!!15 to 17 years,American Indian and Alaska Native alone,658,176
+us-ut-census-acs5-b01001-race-2024,state,49,Utah,B01001C,B01001C_007E,Estimate!!Total:!!Male:!!18 and 19 years,American Indian and Alaska Native alone,786,252
+us-ut-census-acs5-b01001-race-2024,state,49,Utah,B01001C,B01001C_008E,Estimate!!Total:!!Male:!!20 to 24 years,American Indian and Alaska Native alone,1799,331
+us-ut-census-acs5-b01001-race-2024,state,49,Utah,B01001C,B01001C_009E,Estimate!!Total:!!Male:!!25 to 29 years,American Indian and Alaska Native alone,1551,270
+us-ut-census-acs5-b01001-race-2024,state,49,Utah,B01001C,B01001C_010E,Estimate!!Total:!!Male:!!30 to 34 years,American Indian and Alaska Native alone,1753,299
+us-ut-census-acs5-b01001-race-2024,state,49,Utah,B01001C,B01001C_011E,Estimate!!Total:!!Male:!!35 to 44 years,American Indian and Alaska Native alone,2736,354
+us-ut-census-acs5-b01001-race-2024,state,49,Utah,B01001C,B01001C_012E,Estimate!!Total:!!Male:!!45 to 54 years,American Indian and Alaska Native alone,1927,293
+us-ut-census-acs5-b01001-race-2024,state,49,Utah,B01001C,B01001C_013E,Estimate!!Total:!!Male:!!55 to 64 years,American Indian and Alaska Native alone,2058,350
+us-ut-census-acs5-b01001-race-2024,state,49,Utah,B01001C,B01001C_014E,Estimate!!Total:!!Male:!!65 to 74 years,American Indian and Alaska Native alone,904,165
+us-ut-census-acs5-b01001-race-2024,state,49,Utah,B01001C,B01001C_015E,Estimate!!Total:!!Male:!!75 to 84 years,American Indian and Alaska Native alone,180,129
+us-ut-census-acs5-b01001-race-2024,state,49,Utah,B01001C,B01001C_016E,Estimate!!Total:!!Male:!!85 years and over,American Indian and Alaska Native alone,98,110
+us-ut-census-acs5-b01001-race-2024,state,49,Utah,B01001C,B01001C_017E,Estimate!!Total:!!Female:,American Indian and Alaska Native alone,16921,1064
+us-ut-census-acs5-b01001-race-2024,state,49,Utah,B01001C,B01001C_018E,Estimate!!Total:!!Female:!!Under 5 years,American Indian and Alaska Native alone,994,319
+us-ut-census-acs5-b01001-race-2024,state,49,Utah,B01001C,B01001C_019E,Estimate!!Total:!!Female:!!5 to 9 years,American Indian and Alaska Native alone,982,219
+us-ut-census-acs5-b01001-race-2024,state,49,Utah,B01001C,B01001C_020E,Estimate!!Total:!!Female:!!10 to 14 years,American Indian and Alaska Native alone,925,196
+us-ut-census-acs5-b01001-race-2024,state,49,Utah,B01001C,B01001C_021E,Estimate!!Total:!!Female:!!15 to 17 years,American Indian and Alaska Native alone,616,185
+us-ut-census-acs5-b01001-race-2024,state,49,Utah,B01001C,B01001C_022E,Estimate!!Total:!!Female:!!18 and 19 years,American Indian and Alaska Native alone,735,226
+us-ut-census-acs5-b01001-race-2024,state,49,Utah,B01001C,B01001C_023E,Estimate!!Total:!!Female:!!20 to 24 years,American Indian and Alaska Native alone,1983,324
+us-ut-census-acs5-b01001-race-2024,state,49,Utah,B01001C,B01001C_024E,Estimate!!Total:!!Female:!!25 to 29 years,American Indian and Alaska Native alone,1498,258
+us-ut-census-acs5-b01001-race-2024,state,49,Utah,B01001C,B01001C_025E,Estimate!!Total:!!Female:!!30 to 34 years,American Indian and Alaska Native alone,1295,246
+us-ut-census-acs5-b01001-race-2024,state,49,Utah,B01001C,B01001C_026E,Estimate!!Total:!!Female:!!35 to 44 years,American Indian and Alaska Native alone,2223,297
+us-ut-census-acs5-b01001-race-2024,state,49,Utah,B01001C,B01001C_027E,Estimate!!Total:!!Female:!!45 to 54 years,American Indian and Alaska Native alone,2152,354
+us-ut-census-acs5-b01001-race-2024,state,49,Utah,B01001C,B01001C_028E,Estimate!!Total:!!Female:!!55 to 64 years,American Indian and Alaska Native alone,1708,263
+us-ut-census-acs5-b01001-race-2024,state,49,Utah,B01001C,B01001C_029E,Estimate!!Total:!!Female:!!65 to 74 years,American Indian and Alaska Native alone,1283,266
+us-ut-census-acs5-b01001-race-2024,state,49,Utah,B01001C,B01001C_030E,Estimate!!Total:!!Female:!!75 to 84 years,American Indian and Alaska Native alone,428,129
+us-ut-census-acs5-b01001-race-2024,state,49,Utah,B01001C,B01001C_031E,Estimate!!Total:!!Female:!!85 years and over,American Indian and Alaska Native alone,99,116
+us-ut-census-acs5-b01001-race-2024,state,49,Utah,B01001D,B01001D_001E,Estimate!!Total:,Asian alone,82950,1898
+us-ut-census-acs5-b01001-race-2024,state,49,Utah,B01001D,B01001D_002E,Estimate!!Total:!!Male:,Asian alone,38467,1162
+us-ut-census-acs5-b01001-race-2024,state,49,Utah,B01001D,B01001D_003E,Estimate!!Total:!!Male:!!Under 5 years,Asian alone,1981,284
+us-ut-census-acs5-b01001-race-2024,state,49,Utah,B01001D,B01001D_004E,Estimate!!Total:!!Male:!!5 to 9 years,Asian alone,2058,330
+us-ut-census-acs5-b01001-race-2024,state,49,Utah,B01001D,B01001D_005E,Estimate!!Total:!!Male:!!10 to 14 years,Asian alone,1965,311
+us-ut-census-acs5-b01001-race-2024,state,49,Utah,B01001D,B01001D_006E,Estimate!!Total:!!Male:!!15 to 17 years,Asian alone,1319,214
+us-ut-census-acs5-b01001-race-2024,state,49,Utah,B01001D,B01001D_007E,Estimate!!Total:!!Male:!!18 and 19 years,Asian alone,1402,236
+us-ut-census-acs5-b01001-race-2024,state,49,Utah,B01001D,B01001D_008E,Estimate!!Total:!!Male:!!20 to 24 years,Asian alone,3476,384
+us-ut-census-acs5-b01001-race-2024,state,49,Utah,B01001D,B01001D_009E,Estimate!!Total:!!Male:!!25 to 29 years,Asian alone,4397,376
+us-ut-census-acs5-b01001-race-2024,state,49,Utah,B01001D,B01001D_010E,Estimate!!Total:!!Male:!!30 to 34 years,Asian alone,3650,329
+us-ut-census-acs5-b01001-race-2024,state,49,Utah,B01001D,B01001D_011E,Estimate!!Total:!!Male:!!35 to 44 years,Asian alone,6057,382
+us-ut-census-acs5-b01001-race-2024,state,49,Utah,B01001D,B01001D_012E,Estimate!!Total:!!Male:!!45 to 54 years,Asian alone,4874,301
+us-ut-census-acs5-b01001-race-2024,state,49,Utah,B01001D,B01001D_013E,Estimate!!Total:!!Male:!!55 to 64 years,Asian alone,3696,220
+us-ut-census-acs5-b01001-race-2024,state,49,Utah,B01001D,B01001D_014E,Estimate!!Total:!!Male:!!65 to 74 years,Asian alone,2429,174
+us-ut-census-acs5-b01001-race-2024,state,49,Utah,B01001D,B01001D_015E,Estimate!!Total:!!Male:!!75 to 84 years,Asian alone,980,185
+us-ut-census-acs5-b01001-race-2024,state,49,Utah,B01001D,B01001D_016E,Estimate!!Total:!!Male:!!85 years and over,Asian alone,183,139
+us-ut-census-acs5-b01001-race-2024,state,49,Utah,B01001D,B01001D_017E,Estimate!!Total:!!Female:,Asian alone,44483,1131
+us-ut-census-acs5-b01001-race-2024,state,49,Utah,B01001D,B01001D_018E,Estimate!!Total:!!Female:!!Under 5 years,Asian alone,1965,330
+us-ut-census-acs5-b01001-race-2024,state,49,Utah,B01001D,B01001D_019E,Estimate!!Total:!!Female:!!5 to 9 years,Asian alone,1808,311
+us-ut-census-acs5-b01001-race-2024,state,49,Utah,B01001D,B01001D_020E,Estimate!!Total:!!Female:!!10 to 14 years,Asian alone,2153,377
+us-ut-census-acs5-b01001-race-2024,state,49,Utah,B01001D,B01001D_021E,Estimate!!Total:!!Female:!!15 to 17 years,Asian alone,1246,219
+us-ut-census-acs5-b01001-race-2024,state,49,Utah,B01001D,B01001D_022E,Estimate!!Total:!!Female:!!18 and 19 years,Asian alone,1209,246
+us-ut-census-acs5-b01001-race-2024,state,49,Utah,B01001D,B01001D_023E,Estimate!!Total:!!Female:!!20 to 24 years,Asian alone,4236,432
+us-ut-census-acs5-b01001-race-2024,state,49,Utah,B01001D,B01001D_024E,Estimate!!Total:!!Female:!!25 to 29 years,Asian alone,4205,399
+us-ut-census-acs5-b01001-race-2024,state,49,Utah,B01001D,B01001D_025E,Estimate!!Total:!!Female:!!30 to 34 years,Asian alone,4142,335
+us-ut-census-acs5-b01001-race-2024,state,49,Utah,B01001D,B01001D_026E,Estimate!!Total:!!Female:!!35 to 44 years,Asian alone,7619,413
+us-ut-census-acs5-b01001-race-2024,state,49,Utah,B01001D,B01001D_027E,Estimate!!Total:!!Female:!!45 to 54 years,Asian alone,6210,331
+us-ut-census-acs5-b01001-race-2024,state,49,Utah,B01001D,B01001D_028E,Estimate!!Total:!!Female:!!55 to 64 years,Asian alone,4676,229
+us-ut-census-acs5-b01001-race-2024,state,49,Utah,B01001D,B01001D_029E,Estimate!!Total:!!Female:!!65 to 74 years,Asian alone,3151,235
+us-ut-census-acs5-b01001-race-2024,state,49,Utah,B01001D,B01001D_030E,Estimate!!Total:!!Female:!!75 to 84 years,Asian alone,1331,210
+us-ut-census-acs5-b01001-race-2024,state,49,Utah,B01001D,B01001D_031E,Estimate!!Total:!!Female:!!85 years and over,Asian alone,532,196
+us-ut-census-acs5-b01001-race-2024,state,49,Utah,B01001E,B01001E_001E,Estimate!!Total:,Native Hawaiian and Other Pacific Islander alone,31743,1400
+us-ut-census-acs5-b01001-race-2024,state,49,Utah,B01001E,B01001E_002E,Estimate!!Total:!!Male:,Native Hawaiian and Other Pacific Islander alone,16960,800
+us-ut-census-acs5-b01001-race-2024,state,49,Utah,B01001E,B01001E_003E,Estimate!!Total:!!Male:!!Under 5 years,Native Hawaiian and Other Pacific Islander alone,1547,298
+us-ut-census-acs5-b01001-race-2024,state,49,Utah,B01001E,B01001E_004E,Estimate!!Total:!!Male:!!5 to 9 years,Native Hawaiian and Other Pacific Islander alone,1698,310
+us-ut-census-acs5-b01001-race-2024,state,49,Utah,B01001E,B01001E_005E,Estimate!!Total:!!Male:!!10 to 14 years,Native Hawaiian and Other Pacific Islander alone,1270,279
+us-ut-census-acs5-b01001-race-2024,state,49,Utah,B01001E,B01001E_006E,Estimate!!Total:!!Male:!!15 to 17 years,Native Hawaiian and Other Pacific Islander alone,982,174
+us-ut-census-acs5-b01001-race-2024,state,49,Utah,B01001E,B01001E_007E,Estimate!!Total:!!Male:!!18 and 19 years,Native Hawaiian and Other Pacific Islander alone,594,163
+us-ut-census-acs5-b01001-race-2024,state,49,Utah,B01001E,B01001E_008E,Estimate!!Total:!!Male:!!20 to 24 years,Native Hawaiian and Other Pacific Islander alone,1532,260
+us-ut-census-acs5-b01001-race-2024,state,49,Utah,B01001E,B01001E_009E,Estimate!!Total:!!Male:!!25 to 29 years,Native Hawaiian and Other Pacific Islander alone,1533,246
+us-ut-census-acs5-b01001-race-2024,state,49,Utah,B01001E,B01001E_010E,Estimate!!Total:!!Male:!!30 to 34 years,Native Hawaiian and Other Pacific Islander alone,1488,224
+us-ut-census-acs5-b01001-race-2024,state,49,Utah,B01001E,B01001E_011E,Estimate!!Total:!!Male:!!35 to 44 years,Native Hawaiian and Other Pacific Islander alone,2064,275
+us-ut-census-acs5-b01001-race-2024,state,49,Utah,B01001E,B01001E_012E,Estimate!!Total:!!Male:!!45 to 54 years,Native Hawaiian and Other Pacific Islander alone,1780,275
+us-ut-census-acs5-b01001-race-2024,state,49,Utah,B01001E,B01001E_013E,Estimate!!Total:!!Male:!!55 to 64 years,Native Hawaiian and Other Pacific Islander alone,1346,190
+us-ut-census-acs5-b01001-race-2024,state,49,Utah,B01001E,B01001E_014E,Estimate!!Total:!!Male:!!65 to 74 years,Native Hawaiian and Other Pacific Islander alone,870,145
+us-ut-census-acs5-b01001-race-2024,state,49,Utah,B01001E,B01001E_015E,Estimate!!Total:!!Male:!!75 to 84 years,Native Hawaiian and Other Pacific Islander alone,197,142
+us-ut-census-acs5-b01001-race-2024,state,49,Utah,B01001E,B01001E_016E,Estimate!!Total:!!Male:!!85 years and over,Native Hawaiian and Other Pacific Islander alone,59,136
+us-ut-census-acs5-b01001-race-2024,state,49,Utah,B01001E,B01001E_017E,Estimate!!Total:!!Female:,Native Hawaiian and Other Pacific Islander alone,14783,806
+us-ut-census-acs5-b01001-race-2024,state,49,Utah,B01001E,B01001E_018E,Estimate!!Total:!!Female:!!Under 5 years,Native Hawaiian and Other Pacific Islander alone,1077,265
+us-ut-census-acs5-b01001-race-2024,state,49,Utah,B01001E,B01001E_019E,Estimate!!Total:!!Female:!!5 to 9 years,Native Hawaiian and Other Pacific Islander alone,1110,272
+us-ut-census-acs5-b01001-race-2024,state,49,Utah,B01001E,B01001E_020E,Estimate!!Total:!!Female:!!10 to 14 years,Native Hawaiian and Other Pacific Islander alone,1385,299
+us-ut-census-acs5-b01001-race-2024,state,49,Utah,B01001E,B01001E_021E,Estimate!!Total:!!Female:!!15 to 17 years,Native Hawaiian and Other Pacific Islander alone,646,188
+us-ut-census-acs5-b01001-race-2024,state,49,Utah,B01001E,B01001E_022E,Estimate!!Total:!!Female:!!18 and 19 years,Native Hawaiian and Other Pacific Islander alone,540,170
+us-ut-census-acs5-b01001-race-2024,state,49,Utah,B01001E,B01001E_023E,Estimate!!Total:!!Female:!!20 to 24 years,Native Hawaiian and Other Pacific Islander alone,1459,265
+us-ut-census-acs5-b01001-race-2024,state,49,Utah,B01001E,B01001E_024E,Estimate!!Total:!!Female:!!25 to 29 years,Native Hawaiian and Other Pacific Islander alone,1282,230
+us-ut-census-acs5-b01001-race-2024,state,49,Utah,B01001E,B01001E_025E,Estimate!!Total:!!Female:!!30 to 34 years,Native Hawaiian and Other Pacific Islander alone,1533,245
+us-ut-census-acs5-b01001-race-2024,state,49,Utah,B01001E,B01001E_026E,Estimate!!Total:!!Female:!!35 to 44 years,Native Hawaiian and Other Pacific Islander alone,2092,267
+us-ut-census-acs5-b01001-race-2024,state,49,Utah,B01001E,B01001E_027E,Estimate!!Total:!!Female:!!45 to 54 years,Native Hawaiian and Other Pacific Islander alone,1378,226
+us-ut-census-acs5-b01001-race-2024,state,49,Utah,B01001E,B01001E_028E,Estimate!!Total:!!Female:!!55 to 64 years,Native Hawaiian and Other Pacific Islander alone,1154,190
+us-ut-census-acs5-b01001-race-2024,state,49,Utah,B01001E,B01001E_029E,Estimate!!Total:!!Female:!!65 to 74 years,Native Hawaiian and Other Pacific Islander alone,772,201
+us-ut-census-acs5-b01001-race-2024,state,49,Utah,B01001E,B01001E_030E,Estimate!!Total:!!Female:!!75 to 84 years,Native Hawaiian and Other Pacific Islander alone,277,176
+us-ut-census-acs5-b01001-race-2024,state,49,Utah,B01001E,B01001E_031E,Estimate!!Total:!!Female:!!85 years and over,Native Hawaiian and Other Pacific Islander alone,78,134
+us-ut-census-acs5-b01001-race-2024,state,49,Utah,B01001F,B01001F_001E,Estimate!!Total:,Some other race alone,203841,5253
+us-ut-census-acs5-b01001-race-2024,state,49,Utah,B01001F,B01001F_002E,Estimate!!Total:!!Male:,Some other race alone,105151,2875
+us-ut-census-acs5-b01001-race-2024,state,49,Utah,B01001F,B01001F_003E,Estimate!!Total:!!Male:!!Under 5 years,Some other race alone,7599,800
+us-ut-census-acs5-b01001-race-2024,state,49,Utah,B01001F,B01001F_004E,Estimate!!Total:!!Male:!!5 to 9 years,Some other race alone,7212,742
+us-ut-census-acs5-b01001-race-2024,state,49,Utah,B01001F,B01001F_005E,Estimate!!Total:!!Male:!!10 to 14 years,Some other race alone,9426,937
+us-ut-census-acs5-b01001-race-2024,state,49,Utah,B01001F,B01001F_006E,Estimate!!Total:!!Male:!!15 to 17 years,Some other race alone,6067,634
+us-ut-census-acs5-b01001-race-2024,state,49,Utah,B01001F,B01001F_007E,Estimate!!Total:!!Male:!!18 and 19 years,Some other race alone,3698,441
+us-ut-census-acs5-b01001-race-2024,state,49,Utah,B01001F,B01001F_008E,Estimate!!Total:!!Male:!!20 to 24 years,Some other race alone,9881,797
+us-ut-census-acs5-b01001-race-2024,state,49,Utah,B01001F,B01001F_009E,Estimate!!Total:!!Male:!!25 to 29 years,Some other race alone,9839,700
+us-ut-census-acs5-b01001-race-2024,state,49,Utah,B01001F,B01001F_010E,Estimate!!Total:!!Male:!!30 to 34 years,Some other race alone,8942,672
+us-ut-census-acs5-b01001-race-2024,state,49,Utah,B01001F,B01001F_011E,Estimate!!Total:!!Male:!!35 to 44 years,Some other race alone,17091,955
+us-ut-census-acs5-b01001-race-2024,state,49,Utah,B01001F,B01001F_012E,Estimate!!Total:!!Male:!!45 to 54 years,Some other race alone,12751,798
+us-ut-census-acs5-b01001-race-2024,state,49,Utah,B01001F,B01001F_013E,Estimate!!Total:!!Male:!!55 to 64 years,Some other race alone,7911,637
+us-ut-census-acs5-b01001-race-2024,state,49,Utah,B01001F,B01001F_014E,Estimate!!Total:!!Male:!!65 to 74 years,Some other race alone,3231,414
+us-ut-census-acs5-b01001-race-2024,state,49,Utah,B01001F,B01001F_015E,Estimate!!Total:!!Male:!!75 to 84 years,Some other race alone,1222,282
+us-ut-census-acs5-b01001-race-2024,state,49,Utah,B01001F,B01001F_016E,Estimate!!Total:!!Male:!!85 years and over,Some other race alone,281,146
+us-ut-census-acs5-b01001-race-2024,state,49,Utah,B01001F,B01001F_017E,Estimate!!Total:!!Female:,Some other race alone,98690,3173
+us-ut-census-acs5-b01001-race-2024,state,49,Utah,B01001F,B01001F_018E,Estimate!!Total:!!Female:!!Under 5 years,Some other race alone,7214,805
+us-ut-census-acs5-b01001-race-2024,state,49,Utah,B01001F,B01001F_019E,Estimate!!Total:!!Female:!!5 to 9 years,Some other race alone,7961,875
+us-ut-census-acs5-b01001-race-2024,state,49,Utah,B01001F,B01001F_020E,Estimate!!Total:!!Female:!!10 to 14 years,Some other race alone,9883,892
+us-ut-census-acs5-b01001-race-2024,state,49,Utah,B01001F,B01001F_021E,Estimate!!Total:!!Female:!!15 to 17 years,Some other race alone,5895,527
+us-ut-census-acs5-b01001-race-2024,state,49,Utah,B01001F,B01001F_022E,Estimate!!Total:!!Female:!!18 and 19 years,Some other race alone,3806,427
+us-ut-census-acs5-b01001-race-2024,state,49,Utah,B01001F,B01001F_023E,Estimate!!Total:!!Female:!!20 to 24 years,Some other race alone,8394,711
+us-ut-census-acs5-b01001-race-2024,state,49,Utah,B01001F,B01001F_024E,Estimate!!Total:!!Female:!!25 to 29 years,Some other race alone,8699,622
+us-ut-census-acs5-b01001-race-2024,state,49,Utah,B01001F,B01001F_025E,Estimate!!Total:!!Female:!!30 to 34 years,Some other race alone,7640,552
+us-ut-census-acs5-b01001-race-2024,state,49,Utah,B01001F,B01001F_026E,Estimate!!Total:!!Female:!!35 to 44 years,Some other race alone,14696,1005
+us-ut-census-acs5-b01001-race-2024,state,49,Utah,B01001F,B01001F_027E,Estimate!!Total:!!Female:!!45 to 54 years,Some other race alone,11964,737
+us-ut-census-acs5-b01001-race-2024,state,49,Utah,B01001F,B01001F_028E,Estimate!!Total:!!Female:!!55 to 64 years,Some other race alone,7427,598
+us-ut-census-acs5-b01001-race-2024,state,49,Utah,B01001F,B01001F_029E,Estimate!!Total:!!Female:!!65 to 74 years,Some other race alone,3195,410
+us-ut-census-acs5-b01001-race-2024,state,49,Utah,B01001F,B01001F_030E,Estimate!!Total:!!Female:!!75 to 84 years,Some other race alone,1313,265
+us-ut-census-acs5-b01001-race-2024,state,49,Utah,B01001F,B01001F_031E,Estimate!!Total:!!Female:!!85 years and over,Some other race alone,603,281
+us-ut-census-acs5-b01001-race-2024,state,49,Utah,B01001G,B01001G_001E,Estimate!!Total:,Two or more races,328724,6240
+us-ut-census-acs5-b01001-race-2024,state,49,Utah,B01001G,B01001G_002E,Estimate!!Total:!!Male:,Two or more races,167971,3833
+us-ut-census-acs5-b01001-race-2024,state,49,Utah,B01001G,B01001G_003E,Estimate!!Total:!!Male:!!Under 5 years,Two or more races,19829,1111
+us-ut-census-acs5-b01001-race-2024,state,49,Utah,B01001G,B01001G_004E,Estimate!!Total:!!Male:!!5 to 9 years,Two or more races,18012,1153
+us-ut-census-acs5-b01001-race-2024,state,49,Utah,B01001G,B01001G_005E,Estimate!!Total:!!Male:!!10 to 14 years,Two or more races,19210,1237
+us-ut-census-acs5-b01001-race-2024,state,49,Utah,B01001G,B01001G_006E,Estimate!!Total:!!Male:!!15 to 17 years,Two or more races,10220,722
+us-ut-census-acs5-b01001-race-2024,state,49,Utah,B01001G,B01001G_007E,Estimate!!Total:!!Male:!!18 and 19 years,Two or more races,6020,528
+us-ut-census-acs5-b01001-race-2024,state,49,Utah,B01001G,B01001G_008E,Estimate!!Total:!!Male:!!20 to 24 years,Two or more races,14558,910
+us-ut-census-acs5-b01001-race-2024,state,49,Utah,B01001G,B01001G_009E,Estimate!!Total:!!Male:!!25 to 29 years,Two or more races,13408,940
+us-ut-census-acs5-b01001-race-2024,state,49,Utah,B01001G,B01001G_010E,Estimate!!Total:!!Male:!!30 to 34 years,Two or more races,13332,847
+us-ut-census-acs5-b01001-race-2024,state,49,Utah,B01001G,B01001G_011E,Estimate!!Total:!!Male:!!35 to 44 years,Two or more races,20750,1029
+us-ut-census-acs5-b01001-race-2024,state,49,Utah,B01001G,B01001G_012E,Estimate!!Total:!!Male:!!45 to 54 years,Two or more races,14653,928
+us-ut-census-acs5-b01001-race-2024,state,49,Utah,B01001G,B01001G_013E,Estimate!!Total:!!Male:!!55 to 64 years,Two or more races,9721,715
+us-ut-census-acs5-b01001-race-2024,state,49,Utah,B01001G,B01001G_014E,Estimate!!Total:!!Male:!!65 to 74 years,Two or more races,5590,453
+us-ut-census-acs5-b01001-race-2024,state,49,Utah,B01001G,B01001G_015E,Estimate!!Total:!!Male:!!75 to 84 years,Two or more races,2125,305
+us-ut-census-acs5-b01001-race-2024,state,49,Utah,B01001G,B01001G_016E,Estimate!!Total:!!Male:!!85 years and over,Two or more races,543,192
+us-ut-census-acs5-b01001-race-2024,state,49,Utah,B01001G,B01001G_017E,Estimate!!Total:!!Female:,Two or more races,160753,3558
+us-ut-census-acs5-b01001-race-2024,state,49,Utah,B01001G,B01001G_018E,Estimate!!Total:!!Female:!!Under 5 years,Two or more races,19679,1046
+us-ut-census-acs5-b01001-race-2024,state,49,Utah,B01001G,B01001G_019E,Estimate!!Total:!!Female:!!5 to 9 years,Two or more races,15894,965
+us-ut-census-acs5-b01001-race-2024,state,49,Utah,B01001G,B01001G_020E,Estimate!!Total:!!Female:!!10 to 14 years,Two or more races,17735,1079
+us-ut-census-acs5-b01001-race-2024,state,49,Utah,B01001G,B01001G_021E,Estimate!!Total:!!Female:!!15 to 17 years,Two or more races,10227,674
+us-ut-census-acs5-b01001-race-2024,state,49,Utah,B01001G,B01001G_022E,Estimate!!Total:!!Female:!!18 and 19 years,Two or more races,6177,526
+us-ut-census-acs5-b01001-race-2024,state,49,Utah,B01001G,B01001G_023E,Estimate!!Total:!!Female:!!20 to 24 years,Two or more races,13365,829
+us-ut-census-acs5-b01001-race-2024,state,49,Utah,B01001G,B01001G_024E,Estimate!!Total:!!Female:!!25 to 29 years,Two or more races,12038,820
+us-ut-census-acs5-b01001-race-2024,state,49,Utah,B01001G,B01001G_025E,Estimate!!Total:!!Female:!!30 to 34 years,Two or more races,10861,698
+us-ut-census-acs5-b01001-race-2024,state,49,Utah,B01001G,B01001G_026E,Estimate!!Total:!!Female:!!35 to 44 years,Two or more races,19663,1123
+us-ut-census-acs5-b01001-race-2024,state,49,Utah,B01001G,B01001G_027E,Estimate!!Total:!!Female:!!45 to 54 years,Two or more races,14190,885
+us-ut-census-acs5-b01001-race-2024,state,49,Utah,B01001G,B01001G_028E,Estimate!!Total:!!Female:!!55 to 64 years,Two or more races,11110,672
+us-ut-census-acs5-b01001-race-2024,state,49,Utah,B01001G,B01001G_029E,Estimate!!Total:!!Female:!!65 to 74 years,Two or more races,6294,572
+us-ut-census-acs5-b01001-race-2024,state,49,Utah,B01001G,B01001G_030E,Estimate!!Total:!!Female:!!75 to 84 years,Two or more races,2912,348
+us-ut-census-acs5-b01001-race-2024,state,49,Utah,B01001G,B01001G_031E,Estimate!!Total:!!Female:!!85 years and over,Two or more races,608,184
+us-ut-census-acs5-b01001-race-2024,state,49,Utah,B01001H,B01001H_001E,Estimate!!Total:,"White alone, not Hispanic or Latino",2535062,2940
+us-ut-census-acs5-b01001-race-2024,state,49,Utah,B01001H,B01001H_002E,Estimate!!Total:!!Male:,"White alone, not Hispanic or Latino",1280011,1716
+us-ut-census-acs5-b01001-race-2024,state,49,Utah,B01001H,B01001H_003E,Estimate!!Total:!!Male:!!Under 5 years,"White alone, not Hispanic or Latino",77765,523
+us-ut-census-acs5-b01001-race-2024,state,49,Utah,B01001H,B01001H_004E,Estimate!!Total:!!Male:!!5 to 9 years,"White alone, not Hispanic or Latino",94800,1658
+us-ut-census-acs5-b01001-race-2024,state,49,Utah,B01001H,B01001H_005E,Estimate!!Total:!!Male:!!10 to 14 years,"White alone, not Hispanic or Latino",99994,1699
+us-ut-census-acs5-b01001-race-2024,state,49,Utah,B01001H,B01001H_006E,Estimate!!Total:!!Male:!!15 to 17 years,"White alone, not Hispanic or Latino",63696,302
+us-ut-census-acs5-b01001-race-2024,state,49,Utah,B01001H,B01001H_007E,Estimate!!Total:!!Male:!!18 and 19 years,"White alone, not Hispanic or Latino",37116,295
+us-ut-census-acs5-b01001-race-2024,state,49,Utah,B01001H,B01001H_008E,Estimate!!Total:!!Male:!!20 to 24 years,"White alone, not Hispanic or Latino",106761,309
+us-ut-census-acs5-b01001-race-2024,state,49,Utah,B01001H,B01001H_009E,Estimate!!Total:!!Male:!!25 to 29 years,"White alone, not Hispanic or Latino",96284,352
+us-ut-census-acs5-b01001-race-2024,state,49,Utah,B01001H,B01001H_010E,Estimate!!Total:!!Male:!!30 to 34 years,"White alone, not Hispanic or Latino",86822,419
+us-ut-census-acs5-b01001-race-2024,state,49,Utah,B01001H,B01001H_011E,Estimate!!Total:!!Male:!!35 to 44 years,"White alone, not Hispanic or Latino",178153,476
+us-ut-census-acs5-b01001-race-2024,state,49,Utah,B01001H,B01001H_012E,Estimate!!Total:!!Male:!!45 to 54 years,"White alone, not Hispanic or Latino",145863,363
+us-ut-census-acs5-b01001-race-2024,state,49,Utah,B01001H,B01001H_013E,Estimate!!Total:!!Male:!!55 to 64 years,"White alone, not Hispanic or Latino",125226,337
+us-ut-census-acs5-b01001-race-2024,state,49,Utah,B01001H,B01001H_014E,Estimate!!Total:!!Male:!!65 to 74 years,"White alone, not Hispanic or Latino",103907,241
+us-ut-census-acs5-b01001-race-2024,state,49,Utah,B01001H,B01001H_015E,Estimate!!Total:!!Male:!!75 to 84 years,"White alone, not Hispanic or Latino",48486,795
+us-ut-census-acs5-b01001-race-2024,state,49,Utah,B01001H,B01001H_016E,Estimate!!Total:!!Male:!!85 years and over,"White alone, not Hispanic or Latino",15138,778
+us-ut-census-acs5-b01001-race-2024,state,49,Utah,B01001H,B01001H_017E,Estimate!!Total:!!Female:,"White alone, not Hispanic or Latino",1255051,1564
+us-ut-census-acs5-b01001-race-2024,state,49,Utah,B01001H,B01001H_018E,Estimate!!Total:!!Female:!!Under 5 years,"White alone, not Hispanic or Latino",74590,306
+us-ut-census-acs5-b01001-race-2024,state,49,Utah,B01001H,B01001H_019E,Estimate!!Total:!!Female:!!5 to 9 years,"White alone, not Hispanic or Latino",91346,1655
+us-ut-census-acs5-b01001-race-2024,state,49,Utah,B01001H,B01001H_020E,Estimate!!Total:!!Female:!!10 to 14 years,"White alone, not Hispanic or Latino",91854,1645
+us-ut-census-acs5-b01001-race-2024,state,49,Utah,B01001H,B01001H_021E,Estimate!!Total:!!Female:!!15 to 17 years,"White alone, not Hispanic or Latino",59442,399
+us-ut-census-acs5-b01001-race-2024,state,49,Utah,B01001H,B01001H_022E,Estimate!!Total:!!Female:!!18 and 19 years,"White alone, not Hispanic or Latino",38121,219
+us-ut-census-acs5-b01001-race-2024,state,49,Utah,B01001H,B01001H_023E,Estimate!!Total:!!Female:!!20 to 24 years,"White alone, not Hispanic or Latino",101483,350
+us-ut-census-acs5-b01001-race-2024,state,49,Utah,B01001H,B01001H_024E,Estimate!!Total:!!Female:!!25 to 29 years,"White alone, not Hispanic or Latino",90596,361
+us-ut-census-acs5-b01001-race-2024,state,49,Utah,B01001H,B01001H_025E,Estimate!!Total:!!Female:!!30 to 34 years,"White alone, not Hispanic or Latino",85573,382
+us-ut-census-acs5-b01001-race-2024,state,49,Utah,B01001H,B01001H_026E,Estimate!!Total:!!Female:!!35 to 44 years,"White alone, not Hispanic or Latino",172181,531
+us-ut-census-acs5-b01001-race-2024,state,49,Utah,B01001H,B01001H_027E,Estimate!!Total:!!Female:!!45 to 54 years,"White alone, not Hispanic or Latino",138805,422
+us-ut-census-acs5-b01001-race-2024,state,49,Utah,B01001H,B01001H_028E,Estimate!!Total:!!Female:!!55 to 64 years,"White alone, not Hispanic or Latino",125464,227
+us-ut-census-acs5-b01001-race-2024,state,49,Utah,B01001H,B01001H_029E,Estimate!!Total:!!Female:!!65 to 74 years,"White alone, not Hispanic or Latino",109698,275
+us-ut-census-acs5-b01001-race-2024,state,49,Utah,B01001H,B01001H_030E,Estimate!!Total:!!Female:!!75 to 84 years,"White alone, not Hispanic or Latino",55400,896
+us-ut-census-acs5-b01001-race-2024,state,49,Utah,B01001H,B01001H_031E,Estimate!!Total:!!Female:!!85 years and over,"White alone, not Hispanic or Latino",20498,891
+us-ut-census-acs5-b01001-race-2024,state,49,Utah,B01001I,B01001I_001E,Estimate!!Total:,Hispanic or Latino,539620,103
+us-ut-census-acs5-b01001-race-2024,state,49,Utah,B01001I,B01001I_002E,Estimate!!Total:!!Male:,Hispanic or Latino,277479,381
+us-ut-census-acs5-b01001-race-2024,state,49,Utah,B01001I,B01001I_003E,Estimate!!Total:!!Male:!!Under 5 years,Hispanic or Latino,27779,184
+us-ut-census-acs5-b01001-race-2024,state,49,Utah,B01001I,B01001I_004E,Estimate!!Total:!!Male:!!5 to 9 years,Hispanic or Latino,24537,1087
+us-ut-census-acs5-b01001-race-2024,state,49,Utah,B01001I,B01001I_005E,Estimate!!Total:!!Male:!!10 to 14 years,Hispanic or Latino,28067,1086
+us-ut-census-acs5-b01001-race-2024,state,49,Utah,B01001I,B01001I_006E,Estimate!!Total:!!Male:!!15 to 17 years,Hispanic or Latino,16601,178
+us-ut-census-acs5-b01001-race-2024,state,49,Utah,B01001I,B01001I_007E,Estimate!!Total:!!Male:!!18 and 19 years,Hispanic or Latino,10335,199
+us-ut-census-acs5-b01001-race-2024,state,49,Utah,B01001I,B01001I_008E,Estimate!!Total:!!Male:!!20 to 24 years,Hispanic or Latino,25695,315
+us-ut-census-acs5-b01001-race-2024,state,49,Utah,B01001I,B01001I_009E,Estimate!!Total:!!Male:!!25 to 29 years,Hispanic or Latino,23341,153
+us-ut-census-acs5-b01001-race-2024,state,49,Utah,B01001I,B01001I_010E,Estimate!!Total:!!Male:!!30 to 34 years,Hispanic or Latino,21462,254
+us-ut-census-acs5-b01001-race-2024,state,49,Utah,B01001I,B01001I_011E,Estimate!!Total:!!Male:!!35 to 44 years,Hispanic or Latino,38171,345
+us-ut-census-acs5-b01001-race-2024,state,49,Utah,B01001I,B01001I_012E,Estimate!!Total:!!Male:!!45 to 54 years,Hispanic or Latino,30326,345
+us-ut-census-acs5-b01001-race-2024,state,49,Utah,B01001I,B01001I_013E,Estimate!!Total:!!Male:!!55 to 64 years,Hispanic or Latino,18144,172
+us-ut-census-acs5-b01001-race-2024,state,49,Utah,B01001I,B01001I_014E,Estimate!!Total:!!Male:!!65 to 74 years,Hispanic or Latino,8946,202
+us-ut-census-acs5-b01001-race-2024,state,49,Utah,B01001I,B01001I_015E,Estimate!!Total:!!Male:!!75 to 84 years,Hispanic or Latino,3244,226
+us-ut-census-acs5-b01001-race-2024,state,49,Utah,B01001I,B01001I_016E,Estimate!!Total:!!Male:!!85 years and over,Hispanic or Latino,831,207
+us-ut-census-acs5-b01001-race-2024,state,49,Utah,B01001I,B01001I_017E,Estimate!!Total:!!Female:,Hispanic or Latino,262141,378
+us-ut-census-acs5-b01001-race-2024,state,49,Utah,B01001I,B01001I_018E,Estimate!!Total:!!Female:!!Under 5 years,Hispanic or Latino,26594,146
+us-ut-census-acs5-b01001-race-2024,state,49,Utah,B01001I,B01001I_019E,Estimate!!Total:!!Female:!!5 to 9 years,Hispanic or Latino,23474,986
+us-ut-census-acs5-b01001-race-2024,state,49,Utah,B01001I,B01001I_020E,Estimate!!Total:!!Female:!!10 to 14 years,Hispanic or Latino,26994,986
+us-ut-census-acs5-b01001-race-2024,state,49,Utah,B01001I,B01001I_021E,Estimate!!Total:!!Female:!!15 to 17 years,Hispanic or Latino,15444,172
+us-ut-census-acs5-b01001-race-2024,state,49,Utah,B01001I,B01001I_022E,Estimate!!Total:!!Female:!!18 and 19 years,Hispanic or Latino,9866,195
+us-ut-census-acs5-b01001-race-2024,state,49,Utah,B01001I,B01001I_023E,Estimate!!Total:!!Female:!!20 to 24 years,Hispanic or Latino,24410,228
+us-ut-census-acs5-b01001-race-2024,state,49,Utah,B01001I,B01001I_024E,Estimate!!Total:!!Female:!!25 to 29 years,Hispanic or Latino,21869,168
+us-ut-census-acs5-b01001-race-2024,state,49,Utah,B01001I,B01001I_025E,Estimate!!Total:!!Female:!!30 to 34 years,Hispanic or Latino,19030,220
+us-ut-census-acs5-b01001-race-2024,state,49,Utah,B01001I,B01001I_026E,Estimate!!Total:!!Female:!!35 to 44 years,Hispanic or Latino,34019,230
+us-ut-census-acs5-b01001-race-2024,state,49,Utah,B01001I,B01001I_027E,Estimate!!Total:!!Female:!!45 to 54 years,Hispanic or Latino,27172,236
+us-ut-census-acs5-b01001-race-2024,state,49,Utah,B01001I,B01001I_028E,Estimate!!Total:!!Female:!!55 to 64 years,Hispanic or Latino,18524,135
+us-ut-census-acs5-b01001-race-2024,state,49,Utah,B01001I,B01001I_029E,Estimate!!Total:!!Female:!!65 to 74 years,Hispanic or Latino,9398,126
+us-ut-census-acs5-b01001-race-2024,state,49,Utah,B01001I,B01001I_030E,Estimate!!Total:!!Female:!!75 to 84 years,Hispanic or Latino,4039,343
+us-ut-census-acs5-b01001-race-2024,state,49,Utah,B01001I,B01001I_031E,Estimate!!Total:!!Female:!!85 years and over,Hispanic or Latino,1308,323

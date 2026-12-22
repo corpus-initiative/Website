@@ -1,0 +1,81 @@
+corpus_source_id,level,geoid,place,table,variable,label,group,estimate,margin_of_error
+us-wy-census-acs5-c27001-2024,state,56,Wyoming,C27001B,C27001B_001E,Estimate!!Total:,Black or African American alone,4813,480
+us-wy-census-acs5-c27001-2024,state,56,Wyoming,C27001B,C27001B_002E,Estimate!!Total:!!Under 19 years:,Black or African American alone,1413,270
+us-wy-census-acs5-c27001-2024,state,56,Wyoming,C27001B,C27001B_003E,Estimate!!Total:!!Under 19 years:!!With health insurance coverage,Black or African American alone,1193,254
+us-wy-census-acs5-c27001-2024,state,56,Wyoming,C27001B,C27001B_004E,Estimate!!Total:!!Under 19 years:!!No health insurance coverage,Black or African American alone,220,156
+us-wy-census-acs5-c27001-2024,state,56,Wyoming,C27001B,C27001B_005E,Estimate!!Total:!!19 to 64 years:,Black or African American alone,3196,386
+us-wy-census-acs5-c27001-2024,state,56,Wyoming,C27001B,C27001B_006E,Estimate!!Total:!!19 to 64 years:!!With health insurance coverage,Black or African American alone,2423,361
+us-wy-census-acs5-c27001-2024,state,56,Wyoming,C27001B,C27001B_007E,Estimate!!Total:!!19 to 64 years:!!No health insurance coverage,Black or African American alone,773,234
+us-wy-census-acs5-c27001-2024,state,56,Wyoming,C27001B,C27001B_008E,Estimate!!Total:!!65 years and over:,Black or African American alone,204,117
+us-wy-census-acs5-c27001-2024,state,56,Wyoming,C27001B,C27001B_009E,Estimate!!Total:!!65 years and over:!!With health insurance coverage,Black or African American alone,204,117
+us-wy-census-acs5-c27001-2024,state,56,Wyoming,C27001B,C27001B_010E,Estimate!!Total:!!65 years and over:!!No health insurance coverage,Black or African American alone,0,109
+us-wy-census-acs5-c27001-2024,state,56,Wyoming,C27001C,C27001C_001E,Estimate!!Total:,American Indian and Alaska Native alone,10830,759
+us-wy-census-acs5-c27001-2024,state,56,Wyoming,C27001C,C27001C_002E,Estimate!!Total:!!Under 19 years:,American Indian and Alaska Native alone,3404,408
+us-wy-census-acs5-c27001-2024,state,56,Wyoming,C27001C,C27001C_003E,Estimate!!Total:!!Under 19 years:!!With health insurance coverage,American Indian and Alaska Native alone,2740,407
+us-wy-census-acs5-c27001-2024,state,56,Wyoming,C27001C,C27001C_004E,Estimate!!Total:!!Under 19 years:!!No health insurance coverage,American Indian and Alaska Native alone,664,212
+us-wy-census-acs5-c27001-2024,state,56,Wyoming,C27001C,C27001C_005E,Estimate!!Total:!!19 to 64 years:,American Indian and Alaska Native alone,6419,482
+us-wy-census-acs5-c27001-2024,state,56,Wyoming,C27001C,C27001C_006E,Estimate!!Total:!!19 to 64 years:!!With health insurance coverage,American Indian and Alaska Native alone,3815,420
+us-wy-census-acs5-c27001-2024,state,56,Wyoming,C27001C,C27001C_007E,Estimate!!Total:!!19 to 64 years:!!No health insurance coverage,American Indian and Alaska Native alone,2604,309
+us-wy-census-acs5-c27001-2024,state,56,Wyoming,C27001C,C27001C_008E,Estimate!!Total:!!65 years and over:,American Indian and Alaska Native alone,1007,168
+us-wy-census-acs5-c27001-2024,state,56,Wyoming,C27001C,C27001C_009E,Estimate!!Total:!!65 years and over:!!With health insurance coverage,American Indian and Alaska Native alone,997,168
+us-wy-census-acs5-c27001-2024,state,56,Wyoming,C27001C,C27001C_010E,Estimate!!Total:!!65 years and over:!!No health insurance coverage,American Indian and Alaska Native alone,10,105
+us-wy-census-acs5-c27001-2024,state,56,Wyoming,C27001D,C27001D_001E,Estimate!!Total:,Asian alone,4594,421
+us-wy-census-acs5-c27001-2024,state,56,Wyoming,C27001D,C27001D_002E,Estimate!!Total:!!Under 19 years:,Asian alone,850,200
+us-wy-census-acs5-c27001-2024,state,56,Wyoming,C27001D,C27001D_003E,Estimate!!Total:!!Under 19 years:!!With health insurance coverage,Asian alone,790,196
+us-wy-census-acs5-c27001-2024,state,56,Wyoming,C27001D,C27001D_004E,Estimate!!Total:!!Under 19 years:!!No health insurance coverage,Asian alone,60,104
+us-wy-census-acs5-c27001-2024,state,56,Wyoming,C27001D,C27001D_005E,Estimate!!Total:!!19 to 64 years:,Asian alone,3217,382
+us-wy-census-acs5-c27001-2024,state,56,Wyoming,C27001D,C27001D_006E,Estimate!!Total:!!19 to 64 years:!!With health insurance coverage,Asian alone,2730,354
+us-wy-census-acs5-c27001-2024,state,56,Wyoming,C27001D,C27001D_007E,Estimate!!Total:!!19 to 64 years:!!No health insurance coverage,Asian alone,487,214
+us-wy-census-acs5-c27001-2024,state,56,Wyoming,C27001D,C27001D_008E,Estimate!!Total:!!65 years and over:,Asian alone,527,167
+us-wy-census-acs5-c27001-2024,state,56,Wyoming,C27001D,C27001D_009E,Estimate!!Total:!!65 years and over:!!With health insurance coverage,Asian alone,527,167
+us-wy-census-acs5-c27001-2024,state,56,Wyoming,C27001D,C27001D_010E,Estimate!!Total:!!65 years and over:!!No health insurance coverage,Asian alone,0,109
+us-wy-census-acs5-c27001-2024,state,56,Wyoming,C27001E,C27001E_001E,Estimate!!Total:,Native Hawaiian and Other Pacific Islander alone,419,178
+us-wy-census-acs5-c27001-2024,state,56,Wyoming,C27001E,C27001E_002E,Estimate!!Total:!!Under 19 years:,Native Hawaiian and Other Pacific Islander alone,27,103
+us-wy-census-acs5-c27001-2024,state,56,Wyoming,C27001E,C27001E_003E,Estimate!!Total:!!Under 19 years:!!With health insurance coverage,Native Hawaiian and Other Pacific Islander alone,10,107
+us-wy-census-acs5-c27001-2024,state,56,Wyoming,C27001E,C27001E_004E,Estimate!!Total:!!Under 19 years:!!No health insurance coverage,Native Hawaiian and Other Pacific Islander alone,17,104
+us-wy-census-acs5-c27001-2024,state,56,Wyoming,C27001E,C27001E_005E,Estimate!!Total:!!19 to 64 years:,Native Hawaiian and Other Pacific Islander alone,298,166
+us-wy-census-acs5-c27001-2024,state,56,Wyoming,C27001E,C27001E_006E,Estimate!!Total:!!19 to 64 years:!!With health insurance coverage,Native Hawaiian and Other Pacific Islander alone,183,120
+us-wy-census-acs5-c27001-2024,state,56,Wyoming,C27001E,C27001E_007E,Estimate!!Total:!!19 to 64 years:!!No health insurance coverage,Native Hawaiian and Other Pacific Islander alone,115,154
+us-wy-census-acs5-c27001-2024,state,56,Wyoming,C27001E,C27001E_008E,Estimate!!Total:!!65 years and over:,Native Hawaiian and Other Pacific Islander alone,94,111
+us-wy-census-acs5-c27001-2024,state,56,Wyoming,C27001E,C27001E_009E,Estimate!!Total:!!65 years and over:!!With health insurance coverage,Native Hawaiian and Other Pacific Islander alone,94,111
+us-wy-census-acs5-c27001-2024,state,56,Wyoming,C27001E,C27001E_010E,Estimate!!Total:!!65 years and over:!!No health insurance coverage,Native Hawaiian and Other Pacific Islander alone,0,109
+us-wy-census-acs5-c27001-2024,state,56,Wyoming,C27001F,C27001F_001E,Estimate!!Total:,Some other race alone,20366,1702
+us-wy-census-acs5-c27001-2024,state,56,Wyoming,C27001F,C27001F_002E,Estimate!!Total:!!Under 19 years:,Some other race alone,6294,949
+us-wy-census-acs5-c27001-2024,state,56,Wyoming,C27001F,C27001F_003E,Estimate!!Total:!!Under 19 years:!!With health insurance coverage,Some other race alone,5005,817
+us-wy-census-acs5-c27001-2024,state,56,Wyoming,C27001F,C27001F_004E,Estimate!!Total:!!Under 19 years:!!No health insurance coverage,Some other race alone,1289,469
+us-wy-census-acs5-c27001-2024,state,56,Wyoming,C27001F,C27001F_005E,Estimate!!Total:!!19 to 64 years:,Some other race alone,12160,1025
+us-wy-census-acs5-c27001-2024,state,56,Wyoming,C27001F,C27001F_006E,Estimate!!Total:!!19 to 64 years:!!With health insurance coverage,Some other race alone,8298,844
+us-wy-census-acs5-c27001-2024,state,56,Wyoming,C27001F,C27001F_007E,Estimate!!Total:!!19 to 64 years:!!No health insurance coverage,Some other race alone,3862,634
+us-wy-census-acs5-c27001-2024,state,56,Wyoming,C27001F,C27001F_008E,Estimate!!Total:!!65 years and over:,Some other race alone,1912,302
+us-wy-census-acs5-c27001-2024,state,56,Wyoming,C27001F,C27001F_009E,Estimate!!Total:!!65 years and over:!!With health insurance coverage,Some other race alone,1835,288
+us-wy-census-acs5-c27001-2024,state,56,Wyoming,C27001F,C27001F_010E,Estimate!!Total:!!65 years and over:!!No health insurance coverage,Some other race alone,77,139
+us-wy-census-acs5-c27001-2024,state,56,Wyoming,C27001G,C27001G_001E,Estimate!!Total:,Two or more races,47063,2030
+us-wy-census-acs5-c27001-2024,state,56,Wyoming,C27001G,C27001G_002E,Estimate!!Total:!!Under 19 years:,Two or more races,17567,1159
+us-wy-census-acs5-c27001-2024,state,56,Wyoming,C27001G,C27001G_003E,Estimate!!Total:!!Under 19 years:!!With health insurance coverage,Two or more races,15327,1110
+us-wy-census-acs5-c27001-2024,state,56,Wyoming,C27001G,C27001G_004E,Estimate!!Total:!!Under 19 years:!!No health insurance coverage,Two or more races,2240,460
+us-wy-census-acs5-c27001-2024,state,56,Wyoming,C27001G,C27001G_005E,Estimate!!Total:!!19 to 64 years:,Two or more races,24528,1242
+us-wy-census-acs5-c27001-2024,state,56,Wyoming,C27001G,C27001G_006E,Estimate!!Total:!!19 to 64 years:!!With health insurance coverage,Two or more races,18748,1064
+us-wy-census-acs5-c27001-2024,state,56,Wyoming,C27001G,C27001G_007E,Estimate!!Total:!!19 to 64 years:!!No health insurance coverage,Two or more races,5780,670
+us-wy-census-acs5-c27001-2024,state,56,Wyoming,C27001G,C27001G_008E,Estimate!!Total:!!65 years and over:,Two or more races,4968,472
+us-wy-census-acs5-c27001-2024,state,56,Wyoming,C27001G,C27001G_009E,Estimate!!Total:!!65 years and over:!!With health insurance coverage,Two or more races,4816,464
+us-wy-census-acs5-c27001-2024,state,56,Wyoming,C27001G,C27001G_010E,Estimate!!Total:!!65 years and over:!!No health insurance coverage,Two or more races,152,130
+us-wy-census-acs5-c27001-2024,state,56,Wyoming,C27001H,C27001H_001E,Estimate!!Total:,"White alone, not Hispanic or Latino",465904,1453
+us-wy-census-acs5-c27001-2024,state,56,Wyoming,C27001H,C27001H_002E,Estimate!!Total:!!Under 19 years:,"White alone, not Hispanic or Latino",101958,844
+us-wy-census-acs5-c27001-2024,state,56,Wyoming,C27001H,C27001H_003E,Estimate!!Total:!!Under 19 years:!!With health insurance coverage,"White alone, not Hispanic or Latino",94339,1274
+us-wy-census-acs5-c27001-2024,state,56,Wyoming,C27001H,C27001H_004E,Estimate!!Total:!!Under 19 years:!!No health insurance coverage,"White alone, not Hispanic or Latino",7619,1048
+us-wy-census-acs5-c27001-2024,state,56,Wyoming,C27001H,C27001H_005E,Estimate!!Total:!!19 to 64 years:,"White alone, not Hispanic or Latino",268234,1055
+us-wy-census-acs5-c27001-2024,state,56,Wyoming,C27001H,C27001H_006E,Estimate!!Total:!!19 to 64 years:!!With health insurance coverage,"White alone, not Hispanic or Latino",232424,1913
+us-wy-census-acs5-c27001-2024,state,56,Wyoming,C27001H,C27001H_007E,Estimate!!Total:!!19 to 64 years:!!No health insurance coverage,"White alone, not Hispanic or Latino",35810,1663
+us-wy-census-acs5-c27001-2024,state,56,Wyoming,C27001H,C27001H_008E,Estimate!!Total:!!65 years and over:,"White alone, not Hispanic or Latino",95712,332
+us-wy-census-acs5-c27001-2024,state,56,Wyoming,C27001H,C27001H_009E,Estimate!!Total:!!65 years and over:!!With health insurance coverage,"White alone, not Hispanic or Latino",95573,339
+us-wy-census-acs5-c27001-2024,state,56,Wyoming,C27001H,C27001H_010E,Estimate!!Total:!!65 years and over:!!No health insurance coverage,"White alone, not Hispanic or Latino",139,108
+us-wy-census-acs5-c27001-2024,state,56,Wyoming,C27001I,C27001I_001E,Estimate!!Total:,Hispanic or Latino,60834,321
+us-wy-census-acs5-c27001-2024,state,56,Wyoming,C27001I,C27001I_002E,Estimate!!Total:!!Under 19 years:,Hispanic or Latino,22070,341
+us-wy-census-acs5-c27001-2024,state,56,Wyoming,C27001I,C27001I_003E,Estimate!!Total:!!Under 19 years:!!With health insurance coverage,Hispanic or Latino,18962,632
+us-wy-census-acs5-c27001-2024,state,56,Wyoming,C27001I,C27001I_004E,Estimate!!Total:!!Under 19 years:!!No health insurance coverage,Hispanic or Latino,3108,635
+us-wy-census-acs5-c27001-2024,state,56,Wyoming,C27001I,C27001I_005E,Estimate!!Total:!!19 to 64 years:,Hispanic or Latino,33547,477
+us-wy-census-acs5-c27001-2024,state,56,Wyoming,C27001I,C27001I_006E,Estimate!!Total:!!19 to 64 years:!!With health insurance coverage,Hispanic or Latino,23882,870
+us-wy-census-acs5-c27001-2024,state,56,Wyoming,C27001I,C27001I_007E,Estimate!!Total:!!19 to 64 years:!!No health insurance coverage,Hispanic or Latino,9665,810
+us-wy-census-acs5-c27001-2024,state,56,Wyoming,C27001I,C27001I_008E,Estimate!!Total:!!65 years and over:,Hispanic or Latino,5217,272
+us-wy-census-acs5-c27001-2024,state,56,Wyoming,C27001I,C27001I_009E,Estimate!!Total:!!65 years and over:!!With health insurance coverage,Hispanic or Latino,5015,265
+us-wy-census-acs5-c27001-2024,state,56,Wyoming,C27001I,C27001I_010E,Estimate!!Total:!!65 years and over:!!No health insurance coverage,Hispanic or Latino,202,153

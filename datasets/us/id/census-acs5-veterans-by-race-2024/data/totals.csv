@@ -1,0 +1,121 @@
+corpus_source_id,level,geoid,place,table,variable,label,group,estimate,margin_of_error
+us-id-census-acs5-c21001-race-2024,state,16,Idaho,C21001B,C21001B_001E,Estimate!!Total:,Black or African American alone,10096,608
+us-id-census-acs5-c21001-race-2024,state,16,Idaho,C21001B,C21001B_002E,Estimate!!Total:!!Male:,Black or African American alone,5899,446
+us-id-census-acs5-c21001-race-2024,state,16,Idaho,C21001B,C21001B_003E,Estimate!!Total:!!Male:!!18 to 64 years:,Black or African American alone,5351,425
+us-id-census-acs5-c21001-race-2024,state,16,Idaho,C21001B,C21001B_004E,Estimate!!Total:!!Male:!!18 to 64 years:!!Veteran,Black or African American alone,403,211
+us-id-census-acs5-c21001-race-2024,state,16,Idaho,C21001B,C21001B_005E,Estimate!!Total:!!Male:!!18 to 64 years:!!Nonveteran,Black or African American alone,4948,434
+us-id-census-acs5-c21001-race-2024,state,16,Idaho,C21001B,C21001B_006E,Estimate!!Total:!!Male:!!65 years and over:,Black or African American alone,548,182
+us-id-census-acs5-c21001-race-2024,state,16,Idaho,C21001B,C21001B_007E,Estimate!!Total:!!Male:!!65 years and over:!!Veteran,Black or African American alone,92,133
+us-id-census-acs5-c21001-race-2024,state,16,Idaho,C21001B,C21001B_008E,Estimate!!Total:!!Male:!!65 years and over:!!Nonveteran,Black or African American alone,456,182
+us-id-census-acs5-c21001-race-2024,state,16,Idaho,C21001B,C21001B_009E,Estimate!!Total:!!Female:,Black or African American alone,4197,401
+us-id-census-acs5-c21001-race-2024,state,16,Idaho,C21001B,C21001B_010E,Estimate!!Total:!!Female:!!18 to 64 years:,Black or African American alone,4015,399
+us-id-census-acs5-c21001-race-2024,state,16,Idaho,C21001B,C21001B_011E,Estimate!!Total:!!Female:!!18 to 64 years:!!Veteran,Black or African American alone,44,143
+us-id-census-acs5-c21001-race-2024,state,16,Idaho,C21001B,C21001B_012E,Estimate!!Total:!!Female:!!18 to 64 years:!!Nonveteran,Black or African American alone,3971,399
+us-id-census-acs5-c21001-race-2024,state,16,Idaho,C21001B,C21001B_013E,Estimate!!Total:!!Female:!!65 years and over:,Black or African American alone,182,131
+us-id-census-acs5-c21001-race-2024,state,16,Idaho,C21001B,C21001B_014E,Estimate!!Total:!!Female:!!65 years and over:!!Veteran,Black or African American alone,8,140
+us-id-census-acs5-c21001-race-2024,state,16,Idaho,C21001B,C21001B_015E,Estimate!!Total:!!Female:!!65 years and over:!!Nonveteran,Black or African American alone,174,132
+us-id-census-acs5-c21001-race-2024,state,16,Idaho,C21001C,C21001C_001E,Estimate!!Total:,American Indian and Alaska Native alone,16958,997
+us-id-census-acs5-c21001-race-2024,state,16,Idaho,C21001C,C21001C_002E,Estimate!!Total:!!Male:,American Indian and Alaska Native alone,9057,701
+us-id-census-acs5-c21001-race-2024,state,16,Idaho,C21001C,C21001C_003E,Estimate!!Total:!!Male:!!18 to 64 years:,American Indian and Alaska Native alone,8168,685
+us-id-census-acs5-c21001-race-2024,state,16,Idaho,C21001C,C21001C_004E,Estimate!!Total:!!Male:!!18 to 64 years:!!Veteran,American Indian and Alaska Native alone,541,212
+us-id-census-acs5-c21001-race-2024,state,16,Idaho,C21001C,C21001C_005E,Estimate!!Total:!!Male:!!18 to 64 years:!!Nonveteran,American Indian and Alaska Native alone,7627,667
+us-id-census-acs5-c21001-race-2024,state,16,Idaho,C21001C,C21001C_006E,Estimate!!Total:!!Male:!!65 years and over:,American Indian and Alaska Native alone,889,156
+us-id-census-acs5-c21001-race-2024,state,16,Idaho,C21001C,C21001C_007E,Estimate!!Total:!!Male:!!65 years and over:!!Veteran,American Indian and Alaska Native alone,413,137
+us-id-census-acs5-c21001-race-2024,state,16,Idaho,C21001C,C21001C_008E,Estimate!!Total:!!Male:!!65 years and over:!!Nonveteran,American Indian and Alaska Native alone,476,131
+us-id-census-acs5-c21001-race-2024,state,16,Idaho,C21001C,C21001C_009E,Estimate!!Total:!!Female:,American Indian and Alaska Native alone,7901,559
+us-id-census-acs5-c21001-race-2024,state,16,Idaho,C21001C,C21001C_010E,Estimate!!Total:!!Female:!!18 to 64 years:,American Indian and Alaska Native alone,6797,529
+us-id-census-acs5-c21001-race-2024,state,16,Idaho,C21001C,C21001C_011E,Estimate!!Total:!!Female:!!18 to 64 years:!!Veteran,American Indian and Alaska Native alone,55,144
+us-id-census-acs5-c21001-race-2024,state,16,Idaho,C21001C,C21001C_012E,Estimate!!Total:!!Female:!!18 to 64 years:!!Nonveteran,American Indian and Alaska Native alone,6742,519
+us-id-census-acs5-c21001-race-2024,state,16,Idaho,C21001C,C21001C_013E,Estimate!!Total:!!Female:!!65 years and over:,American Indian and Alaska Native alone,1104,189
+us-id-census-acs5-c21001-race-2024,state,16,Idaho,C21001C,C21001C_014E,Estimate!!Total:!!Female:!!65 years and over:!!Veteran,American Indian and Alaska Native alone,20,136
+us-id-census-acs5-c21001-race-2024,state,16,Idaho,C21001C,C21001C_015E,Estimate!!Total:!!Female:!!65 years and over:!!Nonveteran,American Indian and Alaska Native alone,1084,188
+us-id-census-acs5-c21001-race-2024,state,16,Idaho,C21001D,C21001D_001E,Estimate!!Total:,Asian alone,21669,820
+us-id-census-acs5-c21001-race-2024,state,16,Idaho,C21001D,C21001D_002E,Estimate!!Total:!!Male:,Asian alone,9051,573
+us-id-census-acs5-c21001-race-2024,state,16,Idaho,C21001D,C21001D_003E,Estimate!!Total:!!Male:!!18 to 64 years:,Asian alone,7748,530
+us-id-census-acs5-c21001-race-2024,state,16,Idaho,C21001D,C21001D_004E,Estimate!!Total:!!Male:!!18 to 64 years:!!Veteran,Asian alone,367,188
+us-id-census-acs5-c21001-race-2024,state,16,Idaho,C21001D,C21001D_005E,Estimate!!Total:!!Male:!!18 to 64 years:!!Nonveteran,Asian alone,7381,519
+us-id-census-acs5-c21001-race-2024,state,16,Idaho,C21001D,C21001D_006E,Estimate!!Total:!!Male:!!65 years and over:,Asian alone,1303,209
+us-id-census-acs5-c21001-race-2024,state,16,Idaho,C21001D,C21001D_007E,Estimate!!Total:!!Male:!!65 years and over:!!Veteran,Asian alone,364,223
+us-id-census-acs5-c21001-race-2024,state,16,Idaho,C21001D,C21001D_008E,Estimate!!Total:!!Male:!!65 years and over:!!Nonveteran,Asian alone,939,160
+us-id-census-acs5-c21001-race-2024,state,16,Idaho,C21001D,C21001D_009E,Estimate!!Total:!!Female:,Asian alone,12618,536
+us-id-census-acs5-c21001-race-2024,state,16,Idaho,C21001D,C21001D_010E,Estimate!!Total:!!Female:!!18 to 64 years:,Asian alone,10544,523
+us-id-census-acs5-c21001-race-2024,state,16,Idaho,C21001D,C21001D_011E,Estimate!!Total:!!Female:!!18 to 64 years:!!Veteran,Asian alone,92,146
+us-id-census-acs5-c21001-race-2024,state,16,Idaho,C21001D,C21001D_012E,Estimate!!Total:!!Female:!!18 to 64 years:!!Nonveteran,Asian alone,10452,522
+us-id-census-acs5-c21001-race-2024,state,16,Idaho,C21001D,C21001D_013E,Estimate!!Total:!!Female:!!65 years and over:,Asian alone,2074,180
+us-id-census-acs5-c21001-race-2024,state,16,Idaho,C21001D,C21001D_014E,Estimate!!Total:!!Female:!!65 years and over:!!Veteran,Asian alone,52,149
+us-id-census-acs5-c21001-race-2024,state,16,Idaho,C21001D,C21001D_015E,Estimate!!Total:!!Female:!!65 years and over:!!Nonveteran,Asian alone,2022,173
+us-id-census-acs5-c21001-race-2024,state,16,Idaho,C21001E,C21001E_001E,Estimate!!Total:,Native Hawaiian and Other Pacific Islander alone,2294,405
+us-id-census-acs5-c21001-race-2024,state,16,Idaho,C21001E,C21001E_002E,Estimate!!Total:!!Male:,Native Hawaiian and Other Pacific Islander alone,1123,240
+us-id-census-acs5-c21001-race-2024,state,16,Idaho,C21001E,C21001E_003E,Estimate!!Total:!!Male:!!18 to 64 years:,Native Hawaiian and Other Pacific Islander alone,929,231
+us-id-census-acs5-c21001-race-2024,state,16,Idaho,C21001E,C21001E_004E,Estimate!!Total:!!Male:!!18 to 64 years:!!Veteran,Native Hawaiian and Other Pacific Islander alone,159,165
+us-id-census-acs5-c21001-race-2024,state,16,Idaho,C21001E,C21001E_005E,Estimate!!Total:!!Male:!!18 to 64 years:!!Nonveteran,Native Hawaiian and Other Pacific Islander alone,770,216
+us-id-census-acs5-c21001-race-2024,state,16,Idaho,C21001E,C21001E_006E,Estimate!!Total:!!Male:!!65 years and over:,Native Hawaiian and Other Pacific Islander alone,194,145
+us-id-census-acs5-c21001-race-2024,state,16,Idaho,C21001E,C21001E_007E,Estimate!!Total:!!Male:!!65 years and over:!!Veteran,Native Hawaiian and Other Pacific Islander alone,55,149
+us-id-census-acs5-c21001-race-2024,state,16,Idaho,C21001E,C21001E_008E,Estimate!!Total:!!Male:!!65 years and over:!!Nonveteran,Native Hawaiian and Other Pacific Islander alone,139,137
+us-id-census-acs5-c21001-race-2024,state,16,Idaho,C21001E,C21001E_009E,Estimate!!Total:!!Female:,Native Hawaiian and Other Pacific Islander alone,1171,286
+us-id-census-acs5-c21001-race-2024,state,16,Idaho,C21001E,C21001E_010E,Estimate!!Total:!!Female:!!18 to 64 years:,Native Hawaiian and Other Pacific Islander alone,1046,279
+us-id-census-acs5-c21001-race-2024,state,16,Idaho,C21001E,C21001E_011E,Estimate!!Total:!!Female:!!18 to 64 years:!!Veteran,Native Hawaiian and Other Pacific Islander alone,18,137
+us-id-census-acs5-c21001-race-2024,state,16,Idaho,C21001E,C21001E_012E,Estimate!!Total:!!Female:!!18 to 64 years:!!Nonveteran,Native Hawaiian and Other Pacific Islander alone,1028,279
+us-id-census-acs5-c21001-race-2024,state,16,Idaho,C21001E,C21001E_013E,Estimate!!Total:!!Female:!!65 years and over:,Native Hawaiian and Other Pacific Islander alone,125,137
+us-id-census-acs5-c21001-race-2024,state,16,Idaho,C21001E,C21001E_014E,Estimate!!Total:!!Female:!!65 years and over:!!Veteran,Native Hawaiian and Other Pacific Islander alone,1,141
+us-id-census-acs5-c21001-race-2024,state,16,Idaho,C21001E,C21001E_015E,Estimate!!Total:!!Female:!!65 years and over:!!Nonveteran,Native Hawaiian and Other Pacific Islander alone,124,138
+us-id-census-acs5-c21001-race-2024,state,16,Idaho,C21001F,C21001F_001E,Estimate!!Total:,Some other race alone,72613,2620
+us-id-census-acs5-c21001-race-2024,state,16,Idaho,C21001F,C21001F_002E,Estimate!!Total:!!Male:,Some other race alone,39126,1552
+us-id-census-acs5-c21001-race-2024,state,16,Idaho,C21001F,C21001F_003E,Estimate!!Total:!!Male:!!18 to 64 years:,Some other race alone,35423,1455
+us-id-census-acs5-c21001-race-2024,state,16,Idaho,C21001F,C21001F_004E,Estimate!!Total:!!Male:!!18 to 64 years:!!Veteran,Some other race alone,1660,340
+us-id-census-acs5-c21001-race-2024,state,16,Idaho,C21001F,C21001F_005E,Estimate!!Total:!!Male:!!18 to 64 years:!!Nonveteran,Some other race alone,33763,1430
+us-id-census-acs5-c21001-race-2024,state,16,Idaho,C21001F,C21001F_006E,Estimate!!Total:!!Male:!!65 years and over:,Some other race alone,3703,436
+us-id-census-acs5-c21001-race-2024,state,16,Idaho,C21001F,C21001F_007E,Estimate!!Total:!!Male:!!65 years and over:!!Veteran,Some other race alone,756,262
+us-id-census-acs5-c21001-race-2024,state,16,Idaho,C21001F,C21001F_008E,Estimate!!Total:!!Male:!!65 years and over:!!Nonveteran,Some other race alone,2947,401
+us-id-census-acs5-c21001-race-2024,state,16,Idaho,C21001F,C21001F_009E,Estimate!!Total:!!Female:,Some other race alone,33487,1517
+us-id-census-acs5-c21001-race-2024,state,16,Idaho,C21001F,C21001F_010E,Estimate!!Total:!!Female:!!18 to 64 years:,Some other race alone,30156,1429
+us-id-census-acs5-c21001-race-2024,state,16,Idaho,C21001F,C21001F_011E,Estimate!!Total:!!Female:!!18 to 64 years:!!Veteran,Some other race alone,354,220
+us-id-census-acs5-c21001-race-2024,state,16,Idaho,C21001F,C21001F_012E,Estimate!!Total:!!Female:!!18 to 64 years:!!Nonveteran,Some other race alone,29802,1425
+us-id-census-acs5-c21001-race-2024,state,16,Idaho,C21001F,C21001F_013E,Estimate!!Total:!!Female:!!65 years and over:,Some other race alone,3331,423
+us-id-census-acs5-c21001-race-2024,state,16,Idaho,C21001F,C21001F_014E,Estimate!!Total:!!Female:!!65 years and over:!!Veteran,Some other race alone,45,141
+us-id-census-acs5-c21001-race-2024,state,16,Idaho,C21001F,C21001F_015E,Estimate!!Total:!!Female:!!65 years and over:!!Nonveteran,Some other race alone,3286,422
+us-id-census-acs5-c21001-race-2024,state,16,Idaho,C21001G,C21001G_001E,Estimate!!Total:,Two or more races,119353,3045
+us-id-census-acs5-c21001-race-2024,state,16,Idaho,C21001G,C21001G_002E,Estimate!!Total:!!Male:,Two or more races,59946,1857
+us-id-census-acs5-c21001-race-2024,state,16,Idaho,C21001G,C21001G_003E,Estimate!!Total:!!Male:!!18 to 64 years:,Two or more races,52798,1763
+us-id-census-acs5-c21001-race-2024,state,16,Idaho,C21001G,C21001G_004E,Estimate!!Total:!!Male:!!18 to 64 years:!!Veteran,Two or more races,4101,546
+us-id-census-acs5-c21001-race-2024,state,16,Idaho,C21001G,C21001G_005E,Estimate!!Total:!!Male:!!18 to 64 years:!!Nonveteran,Two or more races,48697,1753
+us-id-census-acs5-c21001-race-2024,state,16,Idaho,C21001G,C21001G_006E,Estimate!!Total:!!Male:!!65 years and over:,Two or more races,7148,603
+us-id-census-acs5-c21001-race-2024,state,16,Idaho,C21001G,C21001G_007E,Estimate!!Total:!!Male:!!65 years and over:!!Veteran,Two or more races,2413,409
+us-id-census-acs5-c21001-race-2024,state,16,Idaho,C21001G,C21001G_008E,Estimate!!Total:!!Male:!!65 years and over:!!Nonveteran,Two or more races,4735,476
+us-id-census-acs5-c21001-race-2024,state,16,Idaho,C21001G,C21001G_009E,Estimate!!Total:!!Female:,Two or more races,59407,1783
+us-id-census-acs5-c21001-race-2024,state,16,Idaho,C21001G,C21001G_010E,Estimate!!Total:!!Female:!!18 to 64 years:,Two or more races,50985,1679
+us-id-census-acs5-c21001-race-2024,state,16,Idaho,C21001G,C21001G_011E,Estimate!!Total:!!Female:!!18 to 64 years:!!Veteran,Two or more races,618,174
+us-id-census-acs5-c21001-race-2024,state,16,Idaho,C21001G,C21001G_012E,Estimate!!Total:!!Female:!!18 to 64 years:!!Nonveteran,Two or more races,50367,1680
+us-id-census-acs5-c21001-race-2024,state,16,Idaho,C21001G,C21001G_013E,Estimate!!Total:!!Female:!!65 years and over:,Two or more races,8422,632
+us-id-census-acs5-c21001-race-2024,state,16,Idaho,C21001G,C21001G_014E,Estimate!!Total:!!Female:!!65 years and over:!!Veteran,Two or more races,171,137
+us-id-census-acs5-c21001-race-2024,state,16,Idaho,C21001G,C21001G_015E,Estimate!!Total:!!Female:!!65 years and over:!!Nonveteran,Two or more races,8251,632
+us-id-census-acs5-c21001-race-2024,state,16,Idaho,C21001H,C21001H_001E,Estimate!!Total:,"White alone, not Hispanic or Latino",1184388,2138
+us-id-census-acs5-c21001-race-2024,state,16,Idaho,C21001H,C21001H_002E,Estimate!!Total:!!Male:,"White alone, not Hispanic or Latino",588564,1239
+us-id-census-acs5-c21001-race-2024,state,16,Idaho,C21001H,C21001H_003E,Estimate!!Total:!!Male:!!18 to 64 years:,"White alone, not Hispanic or Latino",447026,1109
+us-id-census-acs5-c21001-race-2024,state,16,Idaho,C21001H,C21001H_004E,Estimate!!Total:!!Male:!!18 to 64 years:!!Veteran,"White alone, not Hispanic or Latino",43526,1632
+us-id-census-acs5-c21001-race-2024,state,16,Idaho,C21001H,C21001H_005E,Estimate!!Total:!!Male:!!18 to 64 years:!!Nonveteran,"White alone, not Hispanic or Latino",403500,1884
+us-id-census-acs5-c21001-race-2024,state,16,Idaho,C21001H,C21001H_006E,Estimate!!Total:!!Male:!!65 years and over:,"White alone, not Hispanic or Latino",141538,487
+us-id-census-acs5-c21001-race-2024,state,16,Idaho,C21001H,C21001H_007E,Estimate!!Total:!!Male:!!65 years and over:!!Veteran,"White alone, not Hispanic or Latino",49749,1319
+us-id-census-acs5-c21001-race-2024,state,16,Idaho,C21001H,C21001H_008E,Estimate!!Total:!!Male:!!65 years and over:!!Nonveteran,"White alone, not Hispanic or Latino",91789,1380
+us-id-census-acs5-c21001-race-2024,state,16,Idaho,C21001H,C21001H_009E,Estimate!!Total:!!Female:,"White alone, not Hispanic or Latino",595824,1341
+us-id-census-acs5-c21001-race-2024,state,16,Idaho,C21001H,C21001H_010E,Estimate!!Total:!!Female:!!18 to 64 years:,"White alone, not Hispanic or Latino",440546,1199
+us-id-census-acs5-c21001-race-2024,state,16,Idaho,C21001H,C21001H_011E,Estimate!!Total:!!Female:!!18 to 64 years:!!Veteran,"White alone, not Hispanic or Latino",6986,666
+us-id-census-acs5-c21001-race-2024,state,16,Idaho,C21001H,C21001H_012E,Estimate!!Total:!!Female:!!18 to 64 years:!!Nonveteran,"White alone, not Hispanic or Latino",433560,1379
+us-id-census-acs5-c21001-race-2024,state,16,Idaho,C21001H,C21001H_013E,Estimate!!Total:!!Female:!!65 years and over:,"White alone, not Hispanic or Latino",155278,508
+us-id-census-acs5-c21001-race-2024,state,16,Idaho,C21001H,C21001H_014E,Estimate!!Total:!!Female:!!65 years and over:!!Veteran,"White alone, not Hispanic or Latino",2139,331
+us-id-census-acs5-c21001-race-2024,state,16,Idaho,C21001H,C21001H_015E,Estimate!!Total:!!Female:!!65 years and over:!!Nonveteran,"White alone, not Hispanic or Latino",153139,581
+us-id-census-acs5-c21001-race-2024,state,16,Idaho,C21001I,C21001I_001E,Estimate!!Total:,Hispanic or Latino,171151,261
+us-id-census-acs5-c21001-race-2024,state,16,Idaho,C21001I,C21001I_002E,Estimate!!Total:!!Male:,Hispanic or Latino,88860,366
+us-id-census-acs5-c21001-race-2024,state,16,Idaho,C21001I,C21001I_003E,Estimate!!Total:!!Male:!!18 to 64 years:,Hispanic or Latino,81610,402
+us-id-census-acs5-c21001-race-2024,state,16,Idaho,C21001I,C21001I_004E,Estimate!!Total:!!Male:!!18 to 64 years:!!Veteran,Hispanic or Latino,3934,540
+us-id-census-acs5-c21001-race-2024,state,16,Idaho,C21001I,C21001I_005E,Estimate!!Total:!!Male:!!18 to 64 years:!!Nonveteran,Hispanic or Latino,77676,651
+us-id-census-acs5-c21001-race-2024,state,16,Idaho,C21001I,C21001I_006E,Estimate!!Total:!!Male:!!65 years and over:,Hispanic or Latino,7250,249
+us-id-census-acs5-c21001-race-2024,state,16,Idaho,C21001I,C21001I_007E,Estimate!!Total:!!Male:!!65 years and over:!!Veteran,Hispanic or Latino,1483,277
+us-id-census-acs5-c21001-race-2024,state,16,Idaho,C21001I,C21001I_008E,Estimate!!Total:!!Male:!!65 years and over:!!Nonveteran,Hispanic or Latino,5767,347
+us-id-census-acs5-c21001-race-2024,state,16,Idaho,C21001I,C21001I_009E,Estimate!!Total:!!Female:,Hispanic or Latino,82291,328
+us-id-census-acs5-c21001-race-2024,state,16,Idaho,C21001I,C21001I_010E,Estimate!!Total:!!Female:!!18 to 64 years:,Hispanic or Latino,74583,352
+us-id-census-acs5-c21001-race-2024,state,16,Idaho,C21001I,C21001I_011E,Estimate!!Total:!!Female:!!18 to 64 years:!!Veteran,Hispanic or Latino,696,222
+us-id-census-acs5-c21001-race-2024,state,16,Idaho,C21001I,C21001I_012E,Estimate!!Total:!!Female:!!18 to 64 years:!!Nonveteran,Hispanic or Latino,73887,391
+us-id-census-acs5-c21001-race-2024,state,16,Idaho,C21001I,C21001I_013E,Estimate!!Total:!!Female:!!65 years and over:,Hispanic or Latino,7708,236
+us-id-census-acs5-c21001-race-2024,state,16,Idaho,C21001I,C21001I_014E,Estimate!!Total:!!Female:!!65 years and over:!!Veteran,Hispanic or Latino,83,141
+us-id-census-acs5-c21001-race-2024,state,16,Idaho,C21001I,C21001I_015E,Estimate!!Total:!!Female:!!65 years and over:!!Nonveteran,Hispanic or Latino,7625,243

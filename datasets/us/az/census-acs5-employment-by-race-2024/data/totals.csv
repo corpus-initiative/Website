@@ -1,0 +1,217 @@
+corpus_source_id,level,geoid,place,table,variable,label,group,estimate,margin_of_error
+us-az-census-acs5-c23002-race-2024,state,04,Arizona,C23002B,C23002B_001E,Estimate!!Total:,Black or African American alone,264597,2656
+us-az-census-acs5-c23002-race-2024,state,04,Arizona,C23002B,C23002B_002E,Estimate!!Total:!!Male:,Black or African American alone,139943,1640
+us-az-census-acs5-c23002-race-2024,state,04,Arizona,C23002B,C23002B_003E,Estimate!!Total:!!Male:!!16 to 64 years:,Black or African American alone,123456,1631
+us-az-census-acs5-c23002-race-2024,state,04,Arizona,C23002B,C23002B_004E,Estimate!!Total:!!Male:!!16 to 64 years:!!In labor force:,Black or African American alone,92302,1863
+us-az-census-acs5-c23002-race-2024,state,04,Arizona,C23002B,C23002B_005E,Estimate!!Total:!!Male:!!16 to 64 years:!!In labor force:!!In Armed Forces,Black or African American alone,2028,470
+us-az-census-acs5-c23002-race-2024,state,04,Arizona,C23002B,C23002B_006E,Estimate!!Total:!!Male:!!16 to 64 years:!!In labor force:!!Civilian:,Black or African American alone,90274,1890
+us-az-census-acs5-c23002-race-2024,state,04,Arizona,C23002B,C23002B_007E,Estimate!!Total:!!Male:!!16 to 64 years:!!In labor force:!!Civilian:!!Employed,Black or African American alone,83277,1984
+us-az-census-acs5-c23002-race-2024,state,04,Arizona,C23002B,C23002B_008E,Estimate!!Total:!!Male:!!16 to 64 years:!!In labor force:!!Civilian:!!Unemployed,Black or African American alone,6997,914
+us-az-census-acs5-c23002-race-2024,state,04,Arizona,C23002B,C23002B_009E,Estimate!!Total:!!Male:!!16 to 64 years:!!Not in labor force,Black or African American alone,31154,1541
+us-az-census-acs5-c23002-race-2024,state,04,Arizona,C23002B,C23002B_010E,Estimate!!Total:!!Male:!!65 years and over:,Black or African American alone,16487,381
+us-az-census-acs5-c23002-race-2024,state,04,Arizona,C23002B,C23002B_011E,Estimate!!Total:!!Male:!!65 years and over:!!In labor force:,Black or African American alone,4273,496
+us-az-census-acs5-c23002-race-2024,state,04,Arizona,C23002B,C23002B_012E,Estimate!!Total:!!Male:!!65 years and over:!!In labor force:!!Employed,Black or African American alone,3698,413
+us-az-census-acs5-c23002-race-2024,state,04,Arizona,C23002B,C23002B_013E,Estimate!!Total:!!Male:!!65 years and over:!!In labor force:!!Unemployed,Black or African American alone,575,317
+us-az-census-acs5-c23002-race-2024,state,04,Arizona,C23002B,C23002B_014E,Estimate!!Total:!!Male:!!65 years and over:!!Not in labor force,Black or African American alone,12214,580
+us-az-census-acs5-c23002-race-2024,state,04,Arizona,C23002B,C23002B_015E,Estimate!!Total:!!Female:,Black or African American alone,124654,1836
+us-az-census-acs5-c23002-race-2024,state,04,Arizona,C23002B,C23002B_016E,Estimate!!Total:!!Female:!!16 to 64 years:,Black or African American alone,105775,1734
+us-az-census-acs5-c23002-race-2024,state,04,Arizona,C23002B,C23002B_017E,Estimate!!Total:!!Female:!!16 to 64 years:!!In labor force:,Black or African American alone,79279,1858
+us-az-census-acs5-c23002-race-2024,state,04,Arizona,C23002B,C23002B_018E,Estimate!!Total:!!Female:!!16 to 64 years:!!In labor force:!!In Armed Forces,Black or African American alone,312,159
+us-az-census-acs5-c23002-race-2024,state,04,Arizona,C23002B,C23002B_019E,Estimate!!Total:!!Female:!!16 to 64 years:!!In labor force:!!Civilian:,Black or African American alone,78967,1856
+us-az-census-acs5-c23002-race-2024,state,04,Arizona,C23002B,C23002B_020E,Estimate!!Total:!!Female:!!16 to 64 years:!!In labor force:!!Civilian:!!Employed,Black or African American alone,73330,1783
+us-az-census-acs5-c23002-race-2024,state,04,Arizona,C23002B,C23002B_021E,Estimate!!Total:!!Female:!!16 to 64 years:!!In labor force:!!Civilian:!!Unemployed,Black or African American alone,5637,765
+us-az-census-acs5-c23002-race-2024,state,04,Arizona,C23002B,C23002B_022E,Estimate!!Total:!!Female:!!16 to 64 years:!!Not in labor force,Black or African American alone,26496,1473
+us-az-census-acs5-c23002-race-2024,state,04,Arizona,C23002B,C23002B_023E,Estimate!!Total:!!Female:!!65 years and over:,Black or African American alone,18879,464
+us-az-census-acs5-c23002-race-2024,state,04,Arizona,C23002B,C23002B_024E,Estimate!!Total:!!Female:!!65 years and over:!!In labor force:,Black or African American alone,3564,417
+us-az-census-acs5-c23002-race-2024,state,04,Arizona,C23002B,C23002B_025E,Estimate!!Total:!!Female:!!65 years and over:!!In labor force:!!Employed,Black or African American alone,3284,403
+us-az-census-acs5-c23002-race-2024,state,04,Arizona,C23002B,C23002B_026E,Estimate!!Total:!!Female:!!65 years and over:!!In labor force:!!Unemployed,Black or African American alone,280,194
+us-az-census-acs5-c23002-race-2024,state,04,Arizona,C23002B,C23002B_027E,Estimate!!Total:!!Female:!!65 years and over:!!Not in labor force,Black or African American alone,15315,497
+us-az-census-acs5-c23002-race-2024,state,04,Arizona,C23002C,C23002C_001E,Estimate!!Total:,American Indian and Alaska Native alone,227127,3121
+us-az-census-acs5-c23002-race-2024,state,04,Arizona,C23002C,C23002C_002E,Estimate!!Total:!!Male:,American Indian and Alaska Native alone,108894,1848
+us-az-census-acs5-c23002-race-2024,state,04,Arizona,C23002C,C23002C_003E,Estimate!!Total:!!Male:!!16 to 64 years:,American Indian and Alaska Native alone,95525,1778
+us-az-census-acs5-c23002-race-2024,state,04,Arizona,C23002C,C23002C_004E,Estimate!!Total:!!Male:!!16 to 64 years:!!In labor force:,American Indian and Alaska Native alone,59634,1709
+us-az-census-acs5-c23002-race-2024,state,04,Arizona,C23002C,C23002C_005E,Estimate!!Total:!!Male:!!16 to 64 years:!!In labor force:!!In Armed Forces,American Indian and Alaska Native alone,127,133
+us-az-census-acs5-c23002-race-2024,state,04,Arizona,C23002C,C23002C_006E,Estimate!!Total:!!Male:!!16 to 64 years:!!In labor force:!!Civilian:,American Indian and Alaska Native alone,59507,1714
+us-az-census-acs5-c23002-race-2024,state,04,Arizona,C23002C,C23002C_007E,Estimate!!Total:!!Male:!!16 to 64 years:!!In labor force:!!Civilian:!!Employed,American Indian and Alaska Native alone,52603,1736
+us-az-census-acs5-c23002-race-2024,state,04,Arizona,C23002C,C23002C_008E,Estimate!!Total:!!Male:!!16 to 64 years:!!In labor force:!!Civilian:!!Unemployed,American Indian and Alaska Native alone,6904,682
+us-az-census-acs5-c23002-race-2024,state,04,Arizona,C23002C,C23002C_009E,Estimate!!Total:!!Male:!!16 to 64 years:!!Not in labor force,American Indian and Alaska Native alone,35891,1177
+us-az-census-acs5-c23002-race-2024,state,04,Arizona,C23002C,C23002C_010E,Estimate!!Total:!!Male:!!65 years and over:,American Indian and Alaska Native alone,13369,462
+us-az-census-acs5-c23002-race-2024,state,04,Arizona,C23002C,C23002C_011E,Estimate!!Total:!!Male:!!65 years and over:!!In labor force:,American Indian and Alaska Native alone,1628,250
+us-az-census-acs5-c23002-race-2024,state,04,Arizona,C23002C,C23002C_012E,Estimate!!Total:!!Male:!!65 years and over:!!In labor force:!!Employed,American Indian and Alaska Native alone,1521,245
+us-az-census-acs5-c23002-race-2024,state,04,Arizona,C23002C,C23002C_013E,Estimate!!Total:!!Male:!!65 years and over:!!In labor force:!!Unemployed,American Indian and Alaska Native alone,107,113
+us-az-census-acs5-c23002-race-2024,state,04,Arizona,C23002C,C23002C_014E,Estimate!!Total:!!Male:!!65 years and over:!!Not in labor force,American Indian and Alaska Native alone,11741,462
+us-az-census-acs5-c23002-race-2024,state,04,Arizona,C23002C,C23002C_015E,Estimate!!Total:!!Female:,American Indian and Alaska Native alone,118233,2018
+us-az-census-acs5-c23002-race-2024,state,04,Arizona,C23002C,C23002C_016E,Estimate!!Total:!!Female:!!16 to 64 years:,American Indian and Alaska Native alone,99655,1889
+us-az-census-acs5-c23002-race-2024,state,04,Arizona,C23002C,C23002C_017E,Estimate!!Total:!!Female:!!16 to 64 years:!!In labor force:,American Indian and Alaska Native alone,60889,1757
+us-az-census-acs5-c23002-race-2024,state,04,Arizona,C23002C,C23002C_018E,Estimate!!Total:!!Female:!!16 to 64 years:!!In labor force:!!In Armed Forces,American Indian and Alaska Native alone,49,110
+us-az-census-acs5-c23002-race-2024,state,04,Arizona,C23002C,C23002C_019E,Estimate!!Total:!!Female:!!16 to 64 years:!!In labor force:!!Civilian:,American Indian and Alaska Native alone,60840,1755
+us-az-census-acs5-c23002-race-2024,state,04,Arizona,C23002C,C23002C_020E,Estimate!!Total:!!Female:!!16 to 64 years:!!In labor force:!!Civilian:!!Employed,American Indian and Alaska Native alone,55586,1708
+us-az-census-acs5-c23002-race-2024,state,04,Arizona,C23002C,C23002C_021E,Estimate!!Total:!!Female:!!16 to 64 years:!!In labor force:!!Civilian:!!Unemployed,American Indian and Alaska Native alone,5254,575
+us-az-census-acs5-c23002-race-2024,state,04,Arizona,C23002C,C23002C_022E,Estimate!!Total:!!Female:!!16 to 64 years:!!Not in labor force,American Indian and Alaska Native alone,38766,1294
+us-az-census-acs5-c23002-race-2024,state,04,Arizona,C23002C,C23002C_023E,Estimate!!Total:!!Female:!!65 years and over:,American Indian and Alaska Native alone,18578,475
+us-az-census-acs5-c23002-race-2024,state,04,Arizona,C23002C,C23002C_024E,Estimate!!Total:!!Female:!!65 years and over:!!In labor force:,American Indian and Alaska Native alone,2579,347
+us-az-census-acs5-c23002-race-2024,state,04,Arizona,C23002C,C23002C_025E,Estimate!!Total:!!Female:!!65 years and over:!!In labor force:!!Employed,American Indian and Alaska Native alone,2535,350
+us-az-census-acs5-c23002-race-2024,state,04,Arizona,C23002C,C23002C_026E,Estimate!!Total:!!Female:!!65 years and over:!!In labor force:!!Unemployed,American Indian and Alaska Native alone,44,107
+us-az-census-acs5-c23002-race-2024,state,04,Arizona,C23002C,C23002C_027E,Estimate!!Total:!!Female:!!65 years and over:!!Not in labor force,American Indian and Alaska Native alone,15999,540
+us-az-census-acs5-c23002-race-2024,state,04,Arizona,C23002D,C23002D_001E,Estimate!!Total:,Asian alone,222643,2445
+us-az-census-acs5-c23002-race-2024,state,04,Arizona,C23002D,C23002D_002E,Estimate!!Total:!!Male:,Asian alone,103680,1499
+us-az-census-acs5-c23002-race-2024,state,04,Arizona,C23002D,C23002D_003E,Estimate!!Total:!!Male:!!16 to 64 years:,Asian alone,89842,1442
+us-az-census-acs5-c23002-race-2024,state,04,Arizona,C23002D,C23002D_004E,Estimate!!Total:!!Male:!!16 to 64 years:!!In labor force:,Asian alone,74709,1482
+us-az-census-acs5-c23002-race-2024,state,04,Arizona,C23002D,C23002D_005E,Estimate!!Total:!!Male:!!16 to 64 years:!!In labor force:!!In Armed Forces,Asian alone,522,198
+us-az-census-acs5-c23002-race-2024,state,04,Arizona,C23002D,C23002D_006E,Estimate!!Total:!!Male:!!16 to 64 years:!!In labor force:!!Civilian:,Asian alone,74187,1491
+us-az-census-acs5-c23002-race-2024,state,04,Arizona,C23002D,C23002D_007E,Estimate!!Total:!!Male:!!16 to 64 years:!!In labor force:!!Civilian:!!Employed,Asian alone,71590,1525
+us-az-census-acs5-c23002-race-2024,state,04,Arizona,C23002D,C23002D_008E,Estimate!!Total:!!Male:!!16 to 64 years:!!In labor force:!!Civilian:!!Unemployed,Asian alone,2597,477
+us-az-census-acs5-c23002-race-2024,state,04,Arizona,C23002D,C23002D_009E,Estimate!!Total:!!Male:!!16 to 64 years:!!Not in labor force,Asian alone,15133,1169
+us-az-census-acs5-c23002-race-2024,state,04,Arizona,C23002D,C23002D_010E,Estimate!!Total:!!Male:!!65 years and over:,Asian alone,13838,299
+us-az-census-acs5-c23002-race-2024,state,04,Arizona,C23002D,C23002D_011E,Estimate!!Total:!!Male:!!65 years and over:!!In labor force:,Asian alone,3288,387
+us-az-census-acs5-c23002-race-2024,state,04,Arizona,C23002D,C23002D_012E,Estimate!!Total:!!Male:!!65 years and over:!!In labor force:!!Employed,Asian alone,3142,377
+us-az-census-acs5-c23002-race-2024,state,04,Arizona,C23002D,C23002D_013E,Estimate!!Total:!!Male:!!65 years and over:!!In labor force:!!Unemployed,Asian alone,146,131
+us-az-census-acs5-c23002-race-2024,state,04,Arizona,C23002D,C23002D_014E,Estimate!!Total:!!Male:!!65 years and over:!!Not in labor force,Asian alone,10550,469
+us-az-census-acs5-c23002-race-2024,state,04,Arizona,C23002D,C23002D_015E,Estimate!!Total:!!Female:,Asian alone,118963,1504
+us-az-census-acs5-c23002-race-2024,state,04,Arizona,C23002D,C23002D_016E,Estimate!!Total:!!Female:!!16 to 64 years:,Asian alone,98096,1441
+us-az-census-acs5-c23002-race-2024,state,04,Arizona,C23002D,C23002D_017E,Estimate!!Total:!!Female:!!16 to 64 years:!!In labor force:,Asian alone,69540,1520
+us-az-census-acs5-c23002-race-2024,state,04,Arizona,C23002D,C23002D_018E,Estimate!!Total:!!Female:!!16 to 64 years:!!In labor force:!!In Armed Forces,Asian alone,131,140
+us-az-census-acs5-c23002-race-2024,state,04,Arizona,C23002D,C23002D_019E,Estimate!!Total:!!Female:!!16 to 64 years:!!In labor force:!!Civilian:,Asian alone,69409,1523
+us-az-census-acs5-c23002-race-2024,state,04,Arizona,C23002D,C23002D_020E,Estimate!!Total:!!Female:!!16 to 64 years:!!In labor force:!!Civilian:!!Employed,Asian alone,67287,1513
+us-az-census-acs5-c23002-race-2024,state,04,Arizona,C23002D,C23002D_021E,Estimate!!Total:!!Female:!!16 to 64 years:!!In labor force:!!Civilian:!!Unemployed,Asian alone,2122,370
+us-az-census-acs5-c23002-race-2024,state,04,Arizona,C23002D,C23002D_022E,Estimate!!Total:!!Female:!!16 to 64 years:!!Not in labor force,Asian alone,28556,1287
+us-az-census-acs5-c23002-race-2024,state,04,Arizona,C23002D,C23002D_023E,Estimate!!Total:!!Female:!!65 years and over:,Asian alone,20867,413
+us-az-census-acs5-c23002-race-2024,state,04,Arizona,C23002D,C23002D_024E,Estimate!!Total:!!Female:!!65 years and over:!!In labor force:,Asian alone,3020,475
+us-az-census-acs5-c23002-race-2024,state,04,Arizona,C23002D,C23002D_025E,Estimate!!Total:!!Female:!!65 years and over:!!In labor force:!!Employed,Asian alone,2931,471
+us-az-census-acs5-c23002-race-2024,state,04,Arizona,C23002D,C23002D_026E,Estimate!!Total:!!Female:!!65 years and over:!!In labor force:!!Unemployed,Asian alone,89,121
+us-az-census-acs5-c23002-race-2024,state,04,Arizona,C23002D,C23002D_027E,Estimate!!Total:!!Female:!!65 years and over:!!Not in labor force,Asian alone,17847,564
+us-az-census-acs5-c23002-race-2024,state,04,Arizona,C23002E,C23002E_001E,Estimate!!Total:,Native Hawaiian and Other Pacific Islander alone,11365,697
+us-az-census-acs5-c23002-race-2024,state,04,Arizona,C23002E,C23002E_002E,Estimate!!Total:!!Male:,Native Hawaiian and Other Pacific Islander alone,6207,475
+us-az-census-acs5-c23002-race-2024,state,04,Arizona,C23002E,C23002E_003E,Estimate!!Total:!!Male:!!16 to 64 years:,Native Hawaiian and Other Pacific Islander alone,5612,457
+us-az-census-acs5-c23002-race-2024,state,04,Arizona,C23002E,C23002E_004E,Estimate!!Total:!!Male:!!16 to 64 years:!!In labor force:,Native Hawaiian and Other Pacific Islander alone,4138,451
+us-az-census-acs5-c23002-race-2024,state,04,Arizona,C23002E,C23002E_005E,Estimate!!Total:!!Male:!!16 to 64 years:!!In labor force:!!In Armed Forces,Native Hawaiian and Other Pacific Islander alone,161,134
+us-az-census-acs5-c23002-race-2024,state,04,Arizona,C23002E,C23002E_006E,Estimate!!Total:!!Male:!!16 to 64 years:!!In labor force:!!Civilian:,Native Hawaiian and Other Pacific Islander alone,3977,453
+us-az-census-acs5-c23002-race-2024,state,04,Arizona,C23002E,C23002E_007E,Estimate!!Total:!!Male:!!16 to 64 years:!!In labor force:!!Civilian:!!Employed,Native Hawaiian and Other Pacific Islander alone,3715,438
+us-az-census-acs5-c23002-race-2024,state,04,Arizona,C23002E,C23002E_008E,Estimate!!Total:!!Male:!!16 to 64 years:!!In labor force:!!Civilian:!!Unemployed,Native Hawaiian and Other Pacific Islander alone,262,167
+us-az-census-acs5-c23002-race-2024,state,04,Arizona,C23002E,C23002E_009E,Estimate!!Total:!!Male:!!16 to 64 years:!!Not in labor force,Native Hawaiian and Other Pacific Islander alone,1474,342
+us-az-census-acs5-c23002-race-2024,state,04,Arizona,C23002E,C23002E_010E,Estimate!!Total:!!Male:!!65 years and over:,Native Hawaiian and Other Pacific Islander alone,595,153
+us-az-census-acs5-c23002-race-2024,state,04,Arizona,C23002E,C23002E_011E,Estimate!!Total:!!Male:!!65 years and over:!!In labor force:,Native Hawaiian and Other Pacific Islander alone,139,128
+us-az-census-acs5-c23002-race-2024,state,04,Arizona,C23002E,C23002E_012E,Estimate!!Total:!!Male:!!65 years and over:!!In labor force:!!Employed,Native Hawaiian and Other Pacific Islander alone,123,128
+us-az-census-acs5-c23002-race-2024,state,04,Arizona,C23002E,C23002E_013E,Estimate!!Total:!!Male:!!65 years and over:!!In labor force:!!Unemployed,Native Hawaiian and Other Pacific Islander alone,16,119
+us-az-census-acs5-c23002-race-2024,state,04,Arizona,C23002E,C23002E_014E,Estimate!!Total:!!Male:!!65 years and over:!!Not in labor force,Native Hawaiian and Other Pacific Islander alone,456,157
+us-az-census-acs5-c23002-race-2024,state,04,Arizona,C23002E,C23002E_015E,Estimate!!Total:!!Female:,Native Hawaiian and Other Pacific Islander alone,5158,429
+us-az-census-acs5-c23002-race-2024,state,04,Arizona,C23002E,C23002E_016E,Estimate!!Total:!!Female:!!16 to 64 years:,Native Hawaiian and Other Pacific Islander alone,4401,402
+us-az-census-acs5-c23002-race-2024,state,04,Arizona,C23002E,C23002E_017E,Estimate!!Total:!!Female:!!16 to 64 years:!!In labor force:,Native Hawaiian and Other Pacific Islander alone,3089,418
+us-az-census-acs5-c23002-race-2024,state,04,Arizona,C23002E,C23002E_018E,Estimate!!Total:!!Female:!!16 to 64 years:!!In labor force:!!In Armed Forces,Native Hawaiian and Other Pacific Islander alone,36,121
+us-az-census-acs5-c23002-race-2024,state,04,Arizona,C23002E,C23002E_019E,Estimate!!Total:!!Female:!!16 to 64 years:!!In labor force:!!Civilian:,Native Hawaiian and Other Pacific Islander alone,3053,419
+us-az-census-acs5-c23002-race-2024,state,04,Arizona,C23002E,C23002E_020E,Estimate!!Total:!!Female:!!16 to 64 years:!!In labor force:!!Civilian:!!Employed,Native Hawaiian and Other Pacific Islander alone,2888,406
+us-az-census-acs5-c23002-race-2024,state,04,Arizona,C23002E,C23002E_021E,Estimate!!Total:!!Female:!!16 to 64 years:!!In labor force:!!Civilian:!!Unemployed,Native Hawaiian and Other Pacific Islander alone,165,150
+us-az-census-acs5-c23002-race-2024,state,04,Arizona,C23002E,C23002E_022E,Estimate!!Total:!!Female:!!16 to 64 years:!!Not in labor force,Native Hawaiian and Other Pacific Islander alone,1312,335
+us-az-census-acs5-c23002-race-2024,state,04,Arizona,C23002E,C23002E_023E,Estimate!!Total:!!Female:!!65 years and over:,Native Hawaiian and Other Pacific Islander alone,757,163
+us-az-census-acs5-c23002-race-2024,state,04,Arizona,C23002E,C23002E_024E,Estimate!!Total:!!Female:!!65 years and over:!!In labor force:,Native Hawaiian and Other Pacific Islander alone,170,145
+us-az-census-acs5-c23002-race-2024,state,04,Arizona,C23002E,C23002E_025E,Estimate!!Total:!!Female:!!65 years and over:!!In labor force:!!Employed,Native Hawaiian and Other Pacific Islander alone,143,143
+us-az-census-acs5-c23002-race-2024,state,04,Arizona,C23002E,C23002E_026E,Estimate!!Total:!!Female:!!65 years and over:!!In labor force:!!Unemployed,Native Hawaiian and Other Pacific Islander alone,27,124
+us-az-census-acs5-c23002-race-2024,state,04,Arizona,C23002E,C23002E_027E,Estimate!!Total:!!Female:!!65 years and over:!!Not in labor force,Native Hawaiian and Other Pacific Islander alone,587,156
+us-az-census-acs5-c23002-race-2024,state,04,Arizona,C23002F,C23002F_001E,Estimate!!Total:,Some other race alone,523355,7874
+us-az-census-acs5-c23002-race-2024,state,04,Arizona,C23002F,C23002F_002E,Estimate!!Total:!!Male:,Some other race alone,265052,4426
+us-az-census-acs5-c23002-race-2024,state,04,Arizona,C23002F,C23002F_003E,Estimate!!Total:!!Male:!!16 to 64 years:,Some other race alone,236030,4155
+us-az-census-acs5-c23002-race-2024,state,04,Arizona,C23002F,C23002F_004E,Estimate!!Total:!!Male:!!16 to 64 years:!!In labor force:,Some other race alone,182744,3888
+us-az-census-acs5-c23002-race-2024,state,04,Arizona,C23002F,C23002F_005E,Estimate!!Total:!!Male:!!16 to 64 years:!!In labor force:!!In Armed Forces,Some other race alone,1059,336
+us-az-census-acs5-c23002-race-2024,state,04,Arizona,C23002F,C23002F_006E,Estimate!!Total:!!Male:!!16 to 64 years:!!In labor force:!!Civilian:,Some other race alone,181685,3891
+us-az-census-acs5-c23002-race-2024,state,04,Arizona,C23002F,C23002F_007E,Estimate!!Total:!!Male:!!16 to 64 years:!!In labor force:!!Civilian:!!Employed,Some other race alone,174458,3859
+us-az-census-acs5-c23002-race-2024,state,04,Arizona,C23002F,C23002F_008E,Estimate!!Total:!!Male:!!16 to 64 years:!!In labor force:!!Civilian:!!Unemployed,Some other race alone,7227,791
+us-az-census-acs5-c23002-race-2024,state,04,Arizona,C23002F,C23002F_009E,Estimate!!Total:!!Male:!!16 to 64 years:!!Not in labor force,Some other race alone,53286,2250
+us-az-census-acs5-c23002-race-2024,state,04,Arizona,C23002F,C23002F_010E,Estimate!!Total:!!Male:!!65 years and over:,Some other race alone,29022,1318
+us-az-census-acs5-c23002-race-2024,state,04,Arizona,C23002F,C23002F_011E,Estimate!!Total:!!Male:!!65 years and over:!!In labor force:,Some other race alone,6617,738
+us-az-census-acs5-c23002-race-2024,state,04,Arizona,C23002F,C23002F_012E,Estimate!!Total:!!Male:!!65 years and over:!!In labor force:!!Employed,Some other race alone,6361,726
+us-az-census-acs5-c23002-race-2024,state,04,Arizona,C23002F,C23002F_013E,Estimate!!Total:!!Male:!!65 years and over:!!In labor force:!!Unemployed,Some other race alone,256,151
+us-az-census-acs5-c23002-race-2024,state,04,Arizona,C23002F,C23002F_014E,Estimate!!Total:!!Male:!!65 years and over:!!Not in labor force,Some other race alone,22405,1271
+us-az-census-acs5-c23002-race-2024,state,04,Arizona,C23002F,C23002F_015E,Estimate!!Total:!!Female:,Some other race alone,258303,4926
+us-az-census-acs5-c23002-race-2024,state,04,Arizona,C23002F,C23002F_016E,Estimate!!Total:!!Female:!!16 to 64 years:,Some other race alone,223229,4610
+us-az-census-acs5-c23002-race-2024,state,04,Arizona,C23002F,C23002F_017E,Estimate!!Total:!!Female:!!16 to 64 years:!!In labor force:,Some other race alone,145058,3492
+us-az-census-acs5-c23002-race-2024,state,04,Arizona,C23002F,C23002F_018E,Estimate!!Total:!!Female:!!16 to 64 years:!!In labor force:!!In Armed Forces,Some other race alone,276,180
+us-az-census-acs5-c23002-race-2024,state,04,Arizona,C23002F,C23002F_019E,Estimate!!Total:!!Female:!!16 to 64 years:!!In labor force:!!Civilian:,Some other race alone,144782,3488
+us-az-census-acs5-c23002-race-2024,state,04,Arizona,C23002F,C23002F_020E,Estimate!!Total:!!Female:!!16 to 64 years:!!In labor force:!!Civilian:!!Employed,Some other race alone,135923,3402
+us-az-census-acs5-c23002-race-2024,state,04,Arizona,C23002F,C23002F_021E,Estimate!!Total:!!Female:!!16 to 64 years:!!In labor force:!!Civilian:!!Unemployed,Some other race alone,8859,889
+us-az-census-acs5-c23002-race-2024,state,04,Arizona,C23002F,C23002F_022E,Estimate!!Total:!!Female:!!16 to 64 years:!!Not in labor force,Some other race alone,78171,2656
+us-az-census-acs5-c23002-race-2024,state,04,Arizona,C23002F,C23002F_023E,Estimate!!Total:!!Female:!!65 years and over:,Some other race alone,35074,1570
+us-az-census-acs5-c23002-race-2024,state,04,Arizona,C23002F,C23002F_024E,Estimate!!Total:!!Female:!!65 years and over:!!In labor force:,Some other race alone,4675,611
+us-az-census-acs5-c23002-race-2024,state,04,Arizona,C23002F,C23002F_025E,Estimate!!Total:!!Female:!!65 years and over:!!In labor force:!!Employed,Some other race alone,4515,597
+us-az-census-acs5-c23002-race-2024,state,04,Arizona,C23002F,C23002F_026E,Estimate!!Total:!!Female:!!65 years and over:!!In labor force:!!Unemployed,Some other race alone,160,140
+us-az-census-acs5-c23002-race-2024,state,04,Arizona,C23002F,C23002F_027E,Estimate!!Total:!!Female:!!65 years and over:!!Not in labor force,Some other race alone,30399,1501
+us-az-census-acs5-c23002-race-2024,state,04,Arizona,C23002G,C23002G_001E,Estimate!!Total:,Two or more races,1029849,9177
+us-az-census-acs5-c23002-race-2024,state,04,Arizona,C23002G,C23002G_002E,Estimate!!Total:!!Male:,Two or more races,516458,5650
+us-az-census-acs5-c23002-race-2024,state,04,Arizona,C23002G,C23002G_003E,Estimate!!Total:!!Male:!!16 to 64 years:,Two or more races,463345,5512
+us-az-census-acs5-c23002-race-2024,state,04,Arizona,C23002G,C23002G_004E,Estimate!!Total:!!Male:!!16 to 64 years:!!In labor force:,Two or more races,368643,4924
+us-az-census-acs5-c23002-race-2024,state,04,Arizona,C23002G,C23002G_005E,Estimate!!Total:!!Male:!!16 to 64 years:!!In labor force:!!In Armed Forces,Two or more races,3678,718
+us-az-census-acs5-c23002-race-2024,state,04,Arizona,C23002G,C23002G_006E,Estimate!!Total:!!Male:!!16 to 64 years:!!In labor force:!!Civilian:,Two or more races,364965,4943
+us-az-census-acs5-c23002-race-2024,state,04,Arizona,C23002G,C23002G_007E,Estimate!!Total:!!Male:!!16 to 64 years:!!In labor force:!!Civilian:!!Employed,Two or more races,344924,4825
+us-az-census-acs5-c23002-race-2024,state,04,Arizona,C23002G,C23002G_008E,Estimate!!Total:!!Male:!!16 to 64 years:!!In labor force:!!Civilian:!!Unemployed,Two or more races,20041,1669
+us-az-census-acs5-c23002-race-2024,state,04,Arizona,C23002G,C23002G_009E,Estimate!!Total:!!Male:!!16 to 64 years:!!Not in labor force,Two or more races,94702,2770
+us-az-census-acs5-c23002-race-2024,state,04,Arizona,C23002G,C23002G_010E,Estimate!!Total:!!Male:!!65 years and over:,Two or more races,53113,1428
+us-az-census-acs5-c23002-race-2024,state,04,Arizona,C23002G,C23002G_011E,Estimate!!Total:!!Male:!!65 years and over:!!In labor force:,Two or more races,12089,1000
+us-az-census-acs5-c23002-race-2024,state,04,Arizona,C23002G,C23002G_012E,Estimate!!Total:!!Male:!!65 years and over:!!In labor force:!!Employed,Two or more races,11626,988
+us-az-census-acs5-c23002-race-2024,state,04,Arizona,C23002G,C23002G_013E,Estimate!!Total:!!Male:!!65 years and over:!!In labor force:!!Unemployed,Two or more races,463,182
+us-az-census-acs5-c23002-race-2024,state,04,Arizona,C23002G,C23002G_014E,Estimate!!Total:!!Male:!!65 years and over:!!Not in labor force,Two or more races,41024,1393
+us-az-census-acs5-c23002-race-2024,state,04,Arizona,C23002G,C23002G_015E,Estimate!!Total:!!Female:,Two or more races,513391,5622
+us-az-census-acs5-c23002-race-2024,state,04,Arizona,C23002G,C23002G_016E,Estimate!!Total:!!Female:!!16 to 64 years:,Two or more races,449134,5116
+us-az-census-acs5-c23002-race-2024,state,04,Arizona,C23002G,C23002G_017E,Estimate!!Total:!!Female:!!16 to 64 years:!!In labor force:,Two or more races,301857,4744
+us-az-census-acs5-c23002-race-2024,state,04,Arizona,C23002G,C23002G_018E,Estimate!!Total:!!Female:!!16 to 64 years:!!In labor force:!!In Armed Forces,Two or more races,393,236
+us-az-census-acs5-c23002-race-2024,state,04,Arizona,C23002G,C23002G_019E,Estimate!!Total:!!Female:!!16 to 64 years:!!In labor force:!!Civilian:,Two or more races,301464,4775
+us-az-census-acs5-c23002-race-2024,state,04,Arizona,C23002G,C23002G_020E,Estimate!!Total:!!Female:!!16 to 64 years:!!In labor force:!!Civilian:!!Employed,Two or more races,282294,4701
+us-az-census-acs5-c23002-race-2024,state,04,Arizona,C23002G,C23002G_021E,Estimate!!Total:!!Female:!!16 to 64 years:!!In labor force:!!Civilian:!!Unemployed,Two or more races,19170,1449
+us-az-census-acs5-c23002-race-2024,state,04,Arizona,C23002G,C23002G_022E,Estimate!!Total:!!Female:!!16 to 64 years:!!Not in labor force,Two or more races,147277,3376
+us-az-census-acs5-c23002-race-2024,state,04,Arizona,C23002G,C23002G_023E,Estimate!!Total:!!Female:!!65 years and over:,Two or more races,64257,1768
+us-az-census-acs5-c23002-race-2024,state,04,Arizona,C23002G,C23002G_024E,Estimate!!Total:!!Female:!!65 years and over:!!In labor force:,Two or more races,9191,800
+us-az-census-acs5-c23002-race-2024,state,04,Arizona,C23002G,C23002G_025E,Estimate!!Total:!!Female:!!65 years and over:!!In labor force:!!Employed,Two or more races,8829,778
+us-az-census-acs5-c23002-race-2024,state,04,Arizona,C23002G,C23002G_026E,Estimate!!Total:!!Female:!!65 years and over:!!In labor force:!!Unemployed,Two or more races,362,160
+us-az-census-acs5-c23002-race-2024,state,04,Arizona,C23002G,C23002G_027E,Estimate!!Total:!!Female:!!65 years and over:!!Not in labor force,Two or more races,55066,1649
+us-az-census-acs5-c23002-race-2024,state,04,Arizona,C23002H,C23002H_001E,Estimate!!Total:,"White alone, not Hispanic or Latino",3363460,2954
+us-az-census-acs5-c23002-race-2024,state,04,Arizona,C23002H,C23002H_002E,Estimate!!Total:!!Male:,"White alone, not Hispanic or Latino",1663129,1919
+us-az-census-acs5-c23002-race-2024,state,04,Arizona,C23002H,C23002H_003E,Estimate!!Total:!!Male:!!16 to 64 years:,"White alone, not Hispanic or Latino",1156910,1799
+us-az-census-acs5-c23002-race-2024,state,04,Arizona,C23002H,C23002H_004E,Estimate!!Total:!!Male:!!16 to 64 years:!!In labor force:,"White alone, not Hispanic or Latino",921933,3804
+us-az-census-acs5-c23002-race-2024,state,04,Arizona,C23002H,C23002H_005E,Estimate!!Total:!!Male:!!16 to 64 years:!!In labor force:!!In Armed Forces,"White alone, not Hispanic or Latino",12489,870
+us-az-census-acs5-c23002-race-2024,state,04,Arizona,C23002H,C23002H_006E,Estimate!!Total:!!Male:!!16 to 64 years:!!In labor force:!!Civilian:,"White alone, not Hispanic or Latino",909444,3776
+us-az-census-acs5-c23002-race-2024,state,04,Arizona,C23002H,C23002H_007E,Estimate!!Total:!!Male:!!16 to 64 years:!!In labor force:!!Civilian:!!Employed,"White alone, not Hispanic or Latino",868918,4076
+us-az-census-acs5-c23002-race-2024,state,04,Arizona,C23002H,C23002H_008E,Estimate!!Total:!!Male:!!16 to 64 years:!!In labor force:!!Civilian:!!Unemployed,"White alone, not Hispanic or Latino",40526,1957
+us-az-census-acs5-c23002-race-2024,state,04,Arizona,C23002H,C23002H_009E,Estimate!!Total:!!Male:!!16 to 64 years:!!Not in labor force,"White alone, not Hispanic or Latino",234977,3693
+us-az-census-acs5-c23002-race-2024,state,04,Arizona,C23002H,C23002H_010E,Estimate!!Total:!!Male:!!65 years and over:,"White alone, not Hispanic or Latino",506219,677
+us-az-census-acs5-c23002-race-2024,state,04,Arizona,C23002H,C23002H_011E,Estimate!!Total:!!Male:!!65 years and over:!!In labor force:,"White alone, not Hispanic or Latino",90548,2100
+us-az-census-acs5-c23002-race-2024,state,04,Arizona,C23002H,C23002H_012E,Estimate!!Total:!!Male:!!65 years and over:!!In labor force:!!Employed,"White alone, not Hispanic or Latino",86854,2060
+us-az-census-acs5-c23002-race-2024,state,04,Arizona,C23002H,C23002H_013E,Estimate!!Total:!!Male:!!65 years and over:!!In labor force:!!Unemployed,"White alone, not Hispanic or Latino",3694,497
+us-az-census-acs5-c23002-race-2024,state,04,Arizona,C23002H,C23002H_014E,Estimate!!Total:!!Male:!!65 years and over:!!Not in labor force,"White alone, not Hispanic or Latino",415671,2169
+us-az-census-acs5-c23002-race-2024,state,04,Arizona,C23002H,C23002H_015E,Estimate!!Total:!!Female:,"White alone, not Hispanic or Latino",1700331,1829
+us-az-census-acs5-c23002-race-2024,state,04,Arizona,C23002H,C23002H_016E,Estimate!!Total:!!Female:!!16 to 64 years:,"White alone, not Hispanic or Latino",1125075,1630
+us-az-census-acs5-c23002-race-2024,state,04,Arizona,C23002H,C23002H_017E,Estimate!!Total:!!Female:!!16 to 64 years:!!In labor force:,"White alone, not Hispanic or Latino",809666,4154
+us-az-census-acs5-c23002-race-2024,state,04,Arizona,C23002H,C23002H_018E,Estimate!!Total:!!Female:!!16 to 64 years:!!In labor force:!!In Armed Forces,"White alone, not Hispanic or Latino",1635,333
+us-az-census-acs5-c23002-race-2024,state,04,Arizona,C23002H,C23002H_019E,Estimate!!Total:!!Female:!!16 to 64 years:!!In labor force:!!Civilian:,"White alone, not Hispanic or Latino",808031,4136
+us-az-census-acs5-c23002-race-2024,state,04,Arizona,C23002H,C23002H_020E,Estimate!!Total:!!Female:!!16 to 64 years:!!In labor force:!!Civilian:!!Employed,"White alone, not Hispanic or Latino",772901,4328
+us-az-census-acs5-c23002-race-2024,state,04,Arizona,C23002H,C23002H_021E,Estimate!!Total:!!Female:!!16 to 64 years:!!In labor force:!!Civilian:!!Unemployed,"White alone, not Hispanic or Latino",35130,1806
+us-az-census-acs5-c23002-race-2024,state,04,Arizona,C23002H,C23002H_022E,Estimate!!Total:!!Female:!!16 to 64 years:!!Not in labor force,"White alone, not Hispanic or Latino",315409,4058
+us-az-census-acs5-c23002-race-2024,state,04,Arizona,C23002H,C23002H_023E,Estimate!!Total:!!Female:!!65 years and over:,"White alone, not Hispanic or Latino",575256,749
+us-az-census-acs5-c23002-race-2024,state,04,Arizona,C23002H,C23002H_024E,Estimate!!Total:!!Female:!!65 years and over:!!In labor force:,"White alone, not Hispanic or Latino",77016,2061
+us-az-census-acs5-c23002-race-2024,state,04,Arizona,C23002H,C23002H_025E,Estimate!!Total:!!Female:!!65 years and over:!!In labor force:!!Employed,"White alone, not Hispanic or Latino",74027,2046
+us-az-census-acs5-c23002-race-2024,state,04,Arizona,C23002H,C23002H_026E,Estimate!!Total:!!Female:!!65 years and over:!!In labor force:!!Unemployed,"White alone, not Hispanic or Latino",2989,424
+us-az-census-acs5-c23002-race-2024,state,04,Arizona,C23002H,C23002H_027E,Estimate!!Total:!!Female:!!65 years and over:!!Not in labor force,"White alone, not Hispanic or Latino",498240,2114
+us-az-census-acs5-c23002-race-2024,state,04,Arizona,C23002I,C23002I_001E,Estimate!!Total:,Hispanic or Latino,1697518,1530
+us-az-census-acs5-c23002-race-2024,state,04,Arizona,C23002I,C23002I_002E,Estimate!!Total:!!Male:,Hispanic or Latino,851949,1044
+us-az-census-acs5-c23002-race-2024,state,04,Arizona,C23002I,C23002I_003E,Estimate!!Total:!!Male:!!16 to 64 years:,Hispanic or Latino,769245,1045
+us-az-census-acs5-c23002-race-2024,state,04,Arizona,C23002I,C23002I_004E,Estimate!!Total:!!Male:!!16 to 64 years:!!In labor force:,Hispanic or Latino,609088,3390
+us-az-census-acs5-c23002-race-2024,state,04,Arizona,C23002I,C23002I_005E,Estimate!!Total:!!Male:!!16 to 64 years:!!In labor force:!!In Armed Forces,Hispanic or Latino,4731,738
+us-az-census-acs5-c23002-race-2024,state,04,Arizona,C23002I,C23002I_006E,Estimate!!Total:!!Male:!!16 to 64 years:!!In labor force:!!Civilian:,Hispanic or Latino,604357,3438
+us-az-census-acs5-c23002-race-2024,state,04,Arizona,C23002I,C23002I_007E,Estimate!!Total:!!Male:!!16 to 64 years:!!In labor force:!!Civilian:!!Employed,Hispanic or Latino,574361,3857
+us-az-census-acs5-c23002-race-2024,state,04,Arizona,C23002I,C23002I_008E,Estimate!!Total:!!Male:!!16 to 64 years:!!In labor force:!!Civilian:!!Unemployed,Hispanic or Latino,29996,1743
+us-az-census-acs5-c23002-race-2024,state,04,Arizona,C23002I,C23002I_009E,Estimate!!Total:!!Male:!!16 to 64 years:!!Not in labor force,Hispanic or Latino,160157,3319
+us-az-census-acs5-c23002-race-2024,state,04,Arizona,C23002I,C23002I_010E,Estimate!!Total:!!Male:!!65 years and over:,Hispanic or Latino,82704,
+us-az-census-acs5-c23002-race-2024,state,04,Arizona,C23002I,C23002I_011E,Estimate!!Total:!!Male:!!65 years and over:!!In labor force:,Hispanic or Latino,19089,1158
+us-az-census-acs5-c23002-race-2024,state,04,Arizona,C23002I,C23002I_012E,Estimate!!Total:!!Male:!!65 years and over:!!In labor force:!!Employed,Hispanic or Latino,18353,1145
+us-az-census-acs5-c23002-race-2024,state,04,Arizona,C23002I,C23002I_013E,Estimate!!Total:!!Male:!!65 years and over:!!In labor force:!!Unemployed,Hispanic or Latino,736,216
+us-az-census-acs5-c23002-race-2024,state,04,Arizona,C23002I,C23002I_014E,Estimate!!Total:!!Male:!!65 years and over:!!Not in labor force,Hispanic or Latino,63615,1158
+us-az-census-acs5-c23002-race-2024,state,04,Arizona,C23002I,C23002I_015E,Estimate!!Total:!!Female:,Hispanic or Latino,845569,1201
+us-az-census-acs5-c23002-race-2024,state,04,Arizona,C23002I,C23002I_016E,Estimate!!Total:!!Female:!!16 to 64 years:,Hispanic or Latino,744338,1206
+us-az-census-acs5-c23002-race-2024,state,04,Arizona,C23002I,C23002I_017E,Estimate!!Total:!!Female:!!16 to 64 years:!!In labor force:,Hispanic or Latino,496127,3534
+us-az-census-acs5-c23002-race-2024,state,04,Arizona,C23002I,C23002I_018E,Estimate!!Total:!!Female:!!16 to 64 years:!!In labor force:!!In Armed Forces,Hispanic or Latino,821,264
+us-az-census-acs5-c23002-race-2024,state,04,Arizona,C23002I,C23002I_019E,Estimate!!Total:!!Female:!!16 to 64 years:!!In labor force:!!Civilian:,Hispanic or Latino,495306,3570
+us-az-census-acs5-c23002-race-2024,state,04,Arizona,C23002I,C23002I_020E,Estimate!!Total:!!Female:!!16 to 64 years:!!In labor force:!!Civilian:!!Employed,Hispanic or Latino,465229,3820
+us-az-census-acs5-c23002-race-2024,state,04,Arizona,C23002I,C23002I_021E,Estimate!!Total:!!Female:!!16 to 64 years:!!In labor force:!!Civilian:!!Unemployed,Hispanic or Latino,30077,1799
+us-az-census-acs5-c23002-race-2024,state,04,Arizona,C23002I,C23002I_022E,Estimate!!Total:!!Female:!!16 to 64 years:!!Not in labor force,Hispanic or Latino,248211,3669
+us-az-census-acs5-c23002-race-2024,state,04,Arizona,C23002I,C23002I_023E,Estimate!!Total:!!Female:!!65 years and over:,Hispanic or Latino,101231,102
+us-az-census-acs5-c23002-race-2024,state,04,Arizona,C23002I,C23002I_024E,Estimate!!Total:!!Female:!!65 years and over:!!In labor force:,Hispanic or Latino,13647,938
+us-az-census-acs5-c23002-race-2024,state,04,Arizona,C23002I,C23002I_025E,Estimate!!Total:!!Female:!!65 years and over:!!In labor force:!!Employed,Hispanic or Latino,13181,923
+us-az-census-acs5-c23002-race-2024,state,04,Arizona,C23002I,C23002I_026E,Estimate!!Total:!!Female:!!65 years and over:!!In labor force:!!Unemployed,Hispanic or Latino,466,176
+us-az-census-acs5-c23002-race-2024,state,04,Arizona,C23002I,C23002I_027E,Estimate!!Total:!!Female:!!65 years and over:!!Not in labor force,Hispanic or Latino,87584,943

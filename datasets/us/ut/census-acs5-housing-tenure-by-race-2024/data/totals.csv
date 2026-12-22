@@ -1,0 +1,25 @@
+corpus_source_id,level,geoid,place,table,variable,label,group,estimate,margin_of_error
+us-ut-census-acs5-b25003-2024,state,49,Utah,B25003B,B25003B_001E,Estimate!!Total:,Black or African American alone,11396,797
+us-ut-census-acs5-b25003-2024,state,49,Utah,B25003B,B25003B_002E,Estimate!!Total:!!Owner occupied,Black or African American alone,3368,412
+us-ut-census-acs5-b25003-2024,state,49,Utah,B25003B,B25003B_003E,Estimate!!Total:!!Renter occupied,Black or African American alone,8028,797
+us-ut-census-acs5-b25003-2024,state,49,Utah,B25003C,B25003C_001E,Estimate!!Total:,American Indian and Alaska Native alone,10137,720
+us-ut-census-acs5-b25003-2024,state,49,Utah,B25003C,B25003C_002E,Estimate!!Total:!!Owner occupied,American Indian and Alaska Native alone,5862,536
+us-ut-census-acs5-b25003-2024,state,49,Utah,B25003C,B25003C_003E,Estimate!!Total:!!Renter occupied,American Indian and Alaska Native alone,4275,493
+us-ut-census-acs5-b25003-2024,state,49,Utah,B25003D,B25003D_001E,Estimate!!Total:,Asian alone,26740,916
+us-ut-census-acs5-b25003-2024,state,49,Utah,B25003D,B25003D_002E,Estimate!!Total:!!Owner occupied,Asian alone,17186,827
+us-ut-census-acs5-b25003-2024,state,49,Utah,B25003D,B25003D_003E,Estimate!!Total:!!Renter occupied,Asian alone,9554,673
+us-ut-census-acs5-b25003-2024,state,49,Utah,B25003E,B25003E_001E,Estimate!!Total:,Native Hawaiian and Other Pacific Islander alone,7389,599
+us-ut-census-acs5-b25003-2024,state,49,Utah,B25003E,B25003E_002E,Estimate!!Total:!!Owner occupied,Native Hawaiian and Other Pacific Islander alone,3458,423
+us-ut-census-acs5-b25003-2024,state,49,Utah,B25003E,B25003E_003E,Estimate!!Total:!!Renter occupied,Native Hawaiian and Other Pacific Islander alone,3931,580
+us-ut-census-acs5-b25003-2024,state,49,Utah,B25003F,B25003F_001E,Estimate!!Total:,Some other race alone,53069,1617
+us-ut-census-acs5-b25003-2024,state,49,Utah,B25003F,B25003F_002E,Estimate!!Total:!!Owner occupied,Some other race alone,29654,1414
+us-ut-census-acs5-b25003-2024,state,49,Utah,B25003F,B25003F_003E,Estimate!!Total:!!Renter occupied,Some other race alone,23415,1387
+us-ut-census-acs5-b25003-2024,state,49,Utah,B25003G,B25003G_001E,Estimate!!Total:,Two or more races,82422,2187
+us-ut-census-acs5-b25003-2024,state,49,Utah,B25003G,B25003G_002E,Estimate!!Total:!!Owner occupied,Two or more races,48952,1689
+us-ut-census-acs5-b25003-2024,state,49,Utah,B25003G,B25003G_003E,Estimate!!Total:!!Renter occupied,Two or more races,33470,1630
+us-ut-census-acs5-b25003-2024,state,49,Utah,B25003H,B25003H_001E,Estimate!!Total:,"White alone, not Hispanic or Latino",895724,2934
+us-ut-census-acs5-b25003-2024,state,49,Utah,B25003H,B25003H_002E,Estimate!!Total:!!Owner occupied,"White alone, not Hispanic or Latino",661126,3605
+us-ut-census-acs5-b25003-2024,state,49,Utah,B25003H,B25003H_003E,Estimate!!Total:!!Renter occupied,"White alone, not Hispanic or Latino",234598,3599
+us-ut-census-acs5-b25003-2024,state,49,Utah,B25003I,B25003I_001E,Estimate!!Total:,Hispanic or Latino,140661,1950
+us-ut-census-acs5-b25003-2024,state,49,Utah,B25003I,B25003I_002E,Estimate!!Total:!!Owner occupied,Hispanic or Latino,79886,1969
+us-ut-census-acs5-b25003-2024,state,49,Utah,B25003I,B25003I_003E,Estimate!!Total:!!Renter occupied,Hispanic or Latino,60775,2064

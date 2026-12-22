@@ -1,0 +1,121 @@
+corpus_source_id,level,geoid,place,table,variable,label,group,estimate,margin_of_error
+us-az-census-acs5-c21001-race-2024,state,04,Arizona,C21001B,C21001B_001E,Estimate!!Total:,Black or African American alone,253175,2530
+us-az-census-acs5-c21001-race-2024,state,04,Arizona,C21001B,C21001B_002E,Estimate!!Total:!!Male:,Black or African American alone,132798,1630
+us-az-census-acs5-c21001-race-2024,state,04,Arizona,C21001B,C21001B_003E,Estimate!!Total:!!Male:!!18 to 64 years:,Black or African American alone,116311,1617
+us-az-census-acs5-c21001-race-2024,state,04,Arizona,C21001B,C21001B_004E,Estimate!!Total:!!Male:!!18 to 64 years:!!Veteran,Black or African American alone,14636,1159
+us-az-census-acs5-c21001-race-2024,state,04,Arizona,C21001B,C21001B_005E,Estimate!!Total:!!Male:!!18 to 64 years:!!Nonveteran,Black or African American alone,101675,1877
+us-az-census-acs5-c21001-race-2024,state,04,Arizona,C21001B,C21001B_006E,Estimate!!Total:!!Male:!!65 years and over:,Black or African American alone,16487,381
+us-az-census-acs5-c21001-race-2024,state,04,Arizona,C21001B,C21001B_007E,Estimate!!Total:!!Male:!!65 years and over:!!Veteran,Black or African American alone,7153,570
+us-az-census-acs5-c21001-race-2024,state,04,Arizona,C21001B,C21001B_008E,Estimate!!Total:!!Male:!!65 years and over:!!Nonveteran,Black or African American alone,9334,597
+us-az-census-acs5-c21001-race-2024,state,04,Arizona,C21001B,C21001B_009E,Estimate!!Total:!!Female:,Black or African American alone,120377,1734
+us-az-census-acs5-c21001-race-2024,state,04,Arizona,C21001B,C21001B_010E,Estimate!!Total:!!Female:!!18 to 64 years:,Black or African American alone,101498,1654
+us-az-census-acs5-c21001-race-2024,state,04,Arizona,C21001B,C21001B_011E,Estimate!!Total:!!Female:!!18 to 64 years:!!Veteran,Black or African American alone,3127,489
+us-az-census-acs5-c21001-race-2024,state,04,Arizona,C21001B,C21001B_012E,Estimate!!Total:!!Female:!!18 to 64 years:!!Nonveteran,Black or African American alone,98371,1676
+us-az-census-acs5-c21001-race-2024,state,04,Arizona,C21001B,C21001B_013E,Estimate!!Total:!!Female:!!65 years and over:,Black or African American alone,18879,464
+us-az-census-acs5-c21001-race-2024,state,04,Arizona,C21001B,C21001B_014E,Estimate!!Total:!!Female:!!65 years and over:!!Veteran,Black or African American alone,483,192
+us-az-census-acs5-c21001-race-2024,state,04,Arizona,C21001B,C21001B_015E,Estimate!!Total:!!Female:!!65 years and over:!!Nonveteran,Black or African American alone,18396,475
+us-az-census-acs5-c21001-race-2024,state,04,Arizona,C21001C,C21001C_001E,Estimate!!Total:,American Indian and Alaska Native alone,217201,2961
+us-az-census-acs5-c21001-race-2024,state,04,Arizona,C21001C,C21001C_002E,Estimate!!Total:!!Male:,American Indian and Alaska Native alone,103818,1766
+us-az-census-acs5-c21001-race-2024,state,04,Arizona,C21001C,C21001C_003E,Estimate!!Total:!!Male:!!18 to 64 years:,American Indian and Alaska Native alone,90449,1690
+us-az-census-acs5-c21001-race-2024,state,04,Arizona,C21001C,C21001C_004E,Estimate!!Total:!!Male:!!18 to 64 years:!!Veteran,American Indian and Alaska Native alone,4731,547
+us-az-census-acs5-c21001-race-2024,state,04,Arizona,C21001C,C21001C_005E,Estimate!!Total:!!Male:!!18 to 64 years:!!Nonveteran,American Indian and Alaska Native alone,85718,1703
+us-az-census-acs5-c21001-race-2024,state,04,Arizona,C21001C,C21001C_006E,Estimate!!Total:!!Male:!!65 years and over:,American Indian and Alaska Native alone,13369,462
+us-az-census-acs5-c21001-race-2024,state,04,Arizona,C21001C,C21001C_007E,Estimate!!Total:!!Male:!!65 years and over:!!Veteran,American Indian and Alaska Native alone,3361,352
+us-az-census-acs5-c21001-race-2024,state,04,Arizona,C21001C,C21001C_008E,Estimate!!Total:!!Male:!!65 years and over:!!Nonveteran,American Indian and Alaska Native alone,10008,434
+us-az-census-acs5-c21001-race-2024,state,04,Arizona,C21001C,C21001C_009E,Estimate!!Total:!!Female:,American Indian and Alaska Native alone,113383,1926
+us-az-census-acs5-c21001-race-2024,state,04,Arizona,C21001C,C21001C_010E,Estimate!!Total:!!Female:!!18 to 64 years:,American Indian and Alaska Native alone,94805,1789
+us-az-census-acs5-c21001-race-2024,state,04,Arizona,C21001C,C21001C_011E,Estimate!!Total:!!Female:!!18 to 64 years:!!Veteran,American Indian and Alaska Native alone,1073,269
+us-az-census-acs5-c21001-race-2024,state,04,Arizona,C21001C,C21001C_012E,Estimate!!Total:!!Female:!!18 to 64 years:!!Nonveteran,American Indian and Alaska Native alone,93732,1801
+us-az-census-acs5-c21001-race-2024,state,04,Arizona,C21001C,C21001C_013E,Estimate!!Total:!!Female:!!65 years and over:,American Indian and Alaska Native alone,18578,475
+us-az-census-acs5-c21001-race-2024,state,04,Arizona,C21001C,C21001C_014E,Estimate!!Total:!!Female:!!65 years and over:!!Veteran,American Indian and Alaska Native alone,323,148
+us-az-census-acs5-c21001-race-2024,state,04,Arizona,C21001C,C21001C_015E,Estimate!!Total:!!Female:!!65 years and over:!!Nonveteran,American Indian and Alaska Native alone,18255,485
+us-az-census-acs5-c21001-race-2024,state,04,Arizona,C21001D,C21001D_001E,Estimate!!Total:,Asian alone,216522,2356
+us-az-census-acs5-c21001-race-2024,state,04,Arizona,C21001D,C21001D_002E,Estimate!!Total:!!Male:,Asian alone,100278,1432
+us-az-census-acs5-c21001-race-2024,state,04,Arizona,C21001D,C21001D_003E,Estimate!!Total:!!Male:!!18 to 64 years:,Asian alone,86440,1378
+us-az-census-acs5-c21001-race-2024,state,04,Arizona,C21001D,C21001D_004E,Estimate!!Total:!!Male:!!18 to 64 years:!!Veteran,Asian alone,2955,483
+us-az-census-acs5-c21001-race-2024,state,04,Arizona,C21001D,C21001D_005E,Estimate!!Total:!!Male:!!18 to 64 years:!!Nonveteran,Asian alone,83485,1428
+us-az-census-acs5-c21001-race-2024,state,04,Arizona,C21001D,C21001D_006E,Estimate!!Total:!!Male:!!65 years and over:,Asian alone,13838,299
+us-az-census-acs5-c21001-race-2024,state,04,Arizona,C21001D,C21001D_007E,Estimate!!Total:!!Male:!!65 years and over:!!Veteran,Asian alone,2002,388
+us-az-census-acs5-c21001-race-2024,state,04,Arizona,C21001D,C21001D_008E,Estimate!!Total:!!Male:!!65 years and over:!!Nonveteran,Asian alone,11836,471
+us-az-census-acs5-c21001-race-2024,state,04,Arizona,C21001D,C21001D_009E,Estimate!!Total:!!Female:,Asian alone,116244,1484
+us-az-census-acs5-c21001-race-2024,state,04,Arizona,C21001D,C21001D_010E,Estimate!!Total:!!Female:!!18 to 64 years:,Asian alone,95377,1426
+us-az-census-acs5-c21001-race-2024,state,04,Arizona,C21001D,C21001D_011E,Estimate!!Total:!!Female:!!18 to 64 years:!!Veteran,Asian alone,821,229
+us-az-census-acs5-c21001-race-2024,state,04,Arizona,C21001D,C21001D_012E,Estimate!!Total:!!Female:!!18 to 64 years:!!Nonveteran,Asian alone,94556,1477
+us-az-census-acs5-c21001-race-2024,state,04,Arizona,C21001D,C21001D_013E,Estimate!!Total:!!Female:!!65 years and over:,Asian alone,20867,413
+us-az-census-acs5-c21001-race-2024,state,04,Arizona,C21001D,C21001D_014E,Estimate!!Total:!!Female:!!65 years and over:!!Veteran,Asian alone,198,145
+us-az-census-acs5-c21001-race-2024,state,04,Arizona,C21001D,C21001D_015E,Estimate!!Total:!!Female:!!65 years and over:!!Nonveteran,Asian alone,20669,437
+us-az-census-acs5-c21001-race-2024,state,04,Arizona,C21001E,C21001E_001E,Estimate!!Total:,Native Hawaiian and Other Pacific Islander alone,10869,664
+us-az-census-acs5-c21001-race-2024,state,04,Arizona,C21001E,C21001E_002E,Estimate!!Total:!!Male:,Native Hawaiian and Other Pacific Islander alone,5883,440
+us-az-census-acs5-c21001-race-2024,state,04,Arizona,C21001E,C21001E_003E,Estimate!!Total:!!Male:!!18 to 64 years:,Native Hawaiian and Other Pacific Islander alone,5288,420
+us-az-census-acs5-c21001-race-2024,state,04,Arizona,C21001E,C21001E_004E,Estimate!!Total:!!Male:!!18 to 64 years:!!Veteran,Native Hawaiian and Other Pacific Islander alone,465,175
+us-az-census-acs5-c21001-race-2024,state,04,Arizona,C21001E,C21001E_005E,Estimate!!Total:!!Male:!!18 to 64 years:!!Nonveteran,Native Hawaiian and Other Pacific Islander alone,4823,438
+us-az-census-acs5-c21001-race-2024,state,04,Arizona,C21001E,C21001E_006E,Estimate!!Total:!!Male:!!65 years and over:,Native Hawaiian and Other Pacific Islander alone,595,153
+us-az-census-acs5-c21001-race-2024,state,04,Arizona,C21001E,C21001E_007E,Estimate!!Total:!!Male:!!65 years and over:!!Veteran,Native Hawaiian and Other Pacific Islander alone,235,135
+us-az-census-acs5-c21001-race-2024,state,04,Arizona,C21001E,C21001E_008E,Estimate!!Total:!!Male:!!65 years and over:!!Nonveteran,Native Hawaiian and Other Pacific Islander alone,360,143
+us-az-census-acs5-c21001-race-2024,state,04,Arizona,C21001E,C21001E_009E,Estimate!!Total:!!Female:,Native Hawaiian and Other Pacific Islander alone,4986,422
+us-az-census-acs5-c21001-race-2024,state,04,Arizona,C21001E,C21001E_010E,Estimate!!Total:!!Female:!!18 to 64 years:,Native Hawaiian and Other Pacific Islander alone,4229,394
+us-az-census-acs5-c21001-race-2024,state,04,Arizona,C21001E,C21001E_011E,Estimate!!Total:!!Female:!!18 to 64 years:!!Veteran,Native Hawaiian and Other Pacific Islander alone,148,157
+us-az-census-acs5-c21001-race-2024,state,04,Arizona,C21001E,C21001E_012E,Estimate!!Total:!!Female:!!18 to 64 years:!!Nonveteran,Native Hawaiian and Other Pacific Islander alone,4081,410
+us-az-census-acs5-c21001-race-2024,state,04,Arizona,C21001E,C21001E_013E,Estimate!!Total:!!Female:!!65 years and over:,Native Hawaiian and Other Pacific Islander alone,757,163
+us-az-census-acs5-c21001-race-2024,state,04,Arizona,C21001E,C21001E_014E,Estimate!!Total:!!Female:!!65 years and over:!!Veteran,Native Hawaiian and Other Pacific Islander alone,34,111
+us-az-census-acs5-c21001-race-2024,state,04,Arizona,C21001E,C21001E_015E,Estimate!!Total:!!Female:!!65 years and over:!!Nonveteran,Native Hawaiian and Other Pacific Islander alone,723,163
+us-az-census-acs5-c21001-race-2024,state,04,Arizona,C21001F,C21001F_001E,Estimate!!Total:,Some other race alone,500267,7461
+us-az-census-acs5-c21001-race-2024,state,04,Arizona,C21001F,C21001F_002E,Estimate!!Total:!!Male:,Some other race alone,253718,4308
+us-az-census-acs5-c21001-race-2024,state,04,Arizona,C21001F,C21001F_003E,Estimate!!Total:!!Male:!!18 to 64 years:,Some other race alone,224696,4019
+us-az-census-acs5-c21001-race-2024,state,04,Arizona,C21001F,C21001F_004E,Estimate!!Total:!!Male:!!18 to 64 years:!!Veteran,Some other race alone,9781,915
+us-az-census-acs5-c21001-race-2024,state,04,Arizona,C21001F,C21001F_005E,Estimate!!Total:!!Male:!!18 to 64 years:!!Nonveteran,Some other race alone,214915,3911
+us-az-census-acs5-c21001-race-2024,state,04,Arizona,C21001F,C21001F_006E,Estimate!!Total:!!Male:!!65 years and over:,Some other race alone,29022,1318
+us-az-census-acs5-c21001-race-2024,state,04,Arizona,C21001F,C21001F_007E,Estimate!!Total:!!Male:!!65 years and over:!!Veteran,Some other race alone,6304,684
+us-az-census-acs5-c21001-race-2024,state,04,Arizona,C21001F,C21001F_008E,Estimate!!Total:!!Male:!!65 years and over:!!Nonveteran,Some other race alone,22718,1175
+us-az-census-acs5-c21001-race-2024,state,04,Arizona,C21001F,C21001F_009E,Estimate!!Total:!!Female:,Some other race alone,246549,4549
+us-az-census-acs5-c21001-race-2024,state,04,Arizona,C21001F,C21001F_010E,Estimate!!Total:!!Female:!!18 to 64 years:,Some other race alone,211475,4201
+us-az-census-acs5-c21001-race-2024,state,04,Arizona,C21001F,C21001F_011E,Estimate!!Total:!!Female:!!18 to 64 years:!!Veteran,Some other race alone,2243,437
+us-az-census-acs5-c21001-race-2024,state,04,Arizona,C21001F,C21001F_012E,Estimate!!Total:!!Female:!!18 to 64 years:!!Nonveteran,Some other race alone,209232,4117
+us-az-census-acs5-c21001-race-2024,state,04,Arizona,C21001F,C21001F_013E,Estimate!!Total:!!Female:!!65 years and over:,Some other race alone,35074,1570
+us-az-census-acs5-c21001-race-2024,state,04,Arizona,C21001F,C21001F_014E,Estimate!!Total:!!Female:!!65 years and over:!!Veteran,Some other race alone,518,240
+us-az-census-acs5-c21001-race-2024,state,04,Arizona,C21001F,C21001F_015E,Estimate!!Total:!!Female:!!65 years and over:!!Nonveteran,Some other race alone,34556,1566
+us-az-census-acs5-c21001-race-2024,state,04,Arizona,C21001G,C21001G_001E,Estimate!!Total:,Two or more races,973728,8919
+us-az-census-acs5-c21001-race-2024,state,04,Arizona,C21001G,C21001G_002E,Estimate!!Total:!!Male:,Two or more races,485933,5536
+us-az-census-acs5-c21001-race-2024,state,04,Arizona,C21001G,C21001G_003E,Estimate!!Total:!!Male:!!18 to 64 years:,Two or more races,432820,5396
+us-az-census-acs5-c21001-race-2024,state,04,Arizona,C21001G,C21001G_004E,Estimate!!Total:!!Male:!!18 to 64 years:!!Veteran,Two or more races,26929,1592
+us-az-census-acs5-c21001-race-2024,state,04,Arizona,C21001G,C21001G_005E,Estimate!!Total:!!Male:!!18 to 64 years:!!Nonveteran,Two or more races,405891,5323
+us-az-census-acs5-c21001-race-2024,state,04,Arizona,C21001G,C21001G_006E,Estimate!!Total:!!Male:!!65 years and over:,Two or more races,53113,1428
+us-az-census-acs5-c21001-race-2024,state,04,Arizona,C21001G,C21001G_007E,Estimate!!Total:!!Male:!!65 years and over:!!Veteran,Two or more races,14754,898
+us-az-census-acs5-c21001-race-2024,state,04,Arizona,C21001G,C21001G_008E,Estimate!!Total:!!Male:!!65 years and over:!!Nonveteran,Two or more races,38359,1262
+us-az-census-acs5-c21001-race-2024,state,04,Arizona,C21001G,C21001G_009E,Estimate!!Total:!!Female:,Two or more races,487795,5375
+us-az-census-acs5-c21001-race-2024,state,04,Arizona,C21001G,C21001G_010E,Estimate!!Total:!!Female:!!18 to 64 years:,Two or more races,423538,4852
+us-az-census-acs5-c21001-race-2024,state,04,Arizona,C21001G,C21001G_011E,Estimate!!Total:!!Female:!!18 to 64 years:!!Veteran,Two or more races,4901,615
+us-az-census-acs5-c21001-race-2024,state,04,Arizona,C21001G,C21001G_012E,Estimate!!Total:!!Female:!!18 to 64 years:!!Nonveteran,Two or more races,418637,4860
+us-az-census-acs5-c21001-race-2024,state,04,Arizona,C21001G,C21001G_013E,Estimate!!Total:!!Female:!!65 years and over:,Two or more races,64257,1768
+us-az-census-acs5-c21001-race-2024,state,04,Arizona,C21001G,C21001G_014E,Estimate!!Total:!!Female:!!65 years and over:!!Veteran,Two or more races,737,177
+us-az-census-acs5-c21001-race-2024,state,04,Arizona,C21001G,C21001G_015E,Estimate!!Total:!!Female:!!65 years and over:!!Nonveteran,Two or more races,63520,1771
+us-az-census-acs5-c21001-race-2024,state,04,Arizona,C21001H,C21001H_001E,Estimate!!Total:,"White alone, not Hispanic or Latino",3273968,2688
+us-az-census-acs5-c21001-race-2024,state,04,Arizona,C21001H,C21001H_002E,Estimate!!Total:!!Male:,"White alone, not Hispanic or Latino",1611786,1760
+us-az-census-acs5-c21001-race-2024,state,04,Arizona,C21001H,C21001H_003E,Estimate!!Total:!!Male:!!18 to 64 years:,"White alone, not Hispanic or Latino",1105567,1646
+us-az-census-acs5-c21001-race-2024,state,04,Arizona,C21001H,C21001H_004E,Estimate!!Total:!!Male:!!18 to 64 years:!!Veteran,"White alone, not Hispanic or Latino",111822,2713
+us-az-census-acs5-c21001-race-2024,state,04,Arizona,C21001H,C21001H_005E,Estimate!!Total:!!Male:!!18 to 64 years:!!Nonveteran,"White alone, not Hispanic or Latino",993745,3107
+us-az-census-acs5-c21001-race-2024,state,04,Arizona,C21001H,C21001H_006E,Estimate!!Total:!!Male:!!65 years and over:,"White alone, not Hispanic or Latino",506219,677
+us-az-census-acs5-c21001-race-2024,state,04,Arizona,C21001H,C21001H_007E,Estimate!!Total:!!Male:!!65 years and over:!!Veteran,"White alone, not Hispanic or Latino",186008,2821
+us-az-census-acs5-c21001-race-2024,state,04,Arizona,C21001H,C21001H_008E,Estimate!!Total:!!Male:!!65 years and over:!!Nonveteran,"White alone, not Hispanic or Latino",320211,2807
+us-az-census-acs5-c21001-race-2024,state,04,Arizona,C21001H,C21001H_009E,Estimate!!Total:!!Female:,"White alone, not Hispanic or Latino",1662182,1571
+us-az-census-acs5-c21001-race-2024,state,04,Arizona,C21001H,C21001H_010E,Estimate!!Total:!!Female:!!18 to 64 years:,"White alone, not Hispanic or Latino",1086926,1332
+us-az-census-acs5-c21001-race-2024,state,04,Arizona,C21001H,C21001H_011E,Estimate!!Total:!!Female:!!18 to 64 years:!!Veteran,"White alone, not Hispanic or Latino",20075,1176
+us-az-census-acs5-c21001-race-2024,state,04,Arizona,C21001H,C21001H_012E,Estimate!!Total:!!Female:!!18 to 64 years:!!Nonveteran,"White alone, not Hispanic or Latino",1066851,1848
+us-az-census-acs5-c21001-race-2024,state,04,Arizona,C21001H,C21001H_013E,Estimate!!Total:!!Female:!!65 years and over:,"White alone, not Hispanic or Latino",575256,749
+us-az-census-acs5-c21001-race-2024,state,04,Arizona,C21001H,C21001H_014E,Estimate!!Total:!!Female:!!65 years and over:!!Veteran,"White alone, not Hispanic or Latino",10802,731
+us-az-census-acs5-c21001-race-2024,state,04,Arizona,C21001H,C21001H_015E,Estimate!!Total:!!Female:!!65 years and over:!!Nonveteran,"White alone, not Hispanic or Latino",564454,1025
+us-az-census-acs5-c21001-race-2024,state,04,Arizona,C21001I,C21001I_001E,Estimate!!Total:,Hispanic or Latino,1610850,773
+us-az-census-acs5-c21001-race-2024,state,04,Arizona,C21001I,C21001I_002E,Estimate!!Total:!!Male:,Hispanic or Latino,805550,735
+us-az-census-acs5-c21001-race-2024,state,04,Arizona,C21001I,C21001I_003E,Estimate!!Total:!!Male:!!18 to 64 years:,Hispanic or Latino,722846,736
+us-az-census-acs5-c21001-race-2024,state,04,Arizona,C21001I,C21001I_004E,Estimate!!Total:!!Male:!!18 to 64 years:!!Veteran,Hispanic or Latino,39069,1943
+us-az-census-acs5-c21001-race-2024,state,04,Arizona,C21001I,C21001I_005E,Estimate!!Total:!!Male:!!18 to 64 years:!!Nonveteran,Hispanic or Latino,683777,2046
+us-az-census-acs5-c21001-race-2024,state,04,Arizona,C21001I,C21001I_006E,Estimate!!Total:!!Male:!!65 years and over:,Hispanic or Latino,82704,
+us-az-census-acs5-c21001-race-2024,state,04,Arizona,C21001I,C21001I_007E,Estimate!!Total:!!Male:!!65 years and over:!!Veteran,Hispanic or Latino,19713,1011
+us-az-census-acs5-c21001-race-2024,state,04,Arizona,C21001I,C21001I_008E,Estimate!!Total:!!Male:!!65 years and over:!!Nonveteran,Hispanic or Latino,62991,1010
+us-az-census-acs5-c21001-race-2024,state,04,Arizona,C21001I,C21001I_009E,Estimate!!Total:!!Female:,Hispanic or Latino,805300,249
+us-az-census-acs5-c21001-race-2024,state,04,Arizona,C21001I,C21001I_010E,Estimate!!Total:!!Female:!!18 to 64 years:,Hispanic or Latino,704069,269
+us-az-census-acs5-c21001-race-2024,state,04,Arizona,C21001I,C21001I_011E,Estimate!!Total:!!Female:!!18 to 64 years:!!Veteran,Hispanic or Latino,6453,787
+us-az-census-acs5-c21001-race-2024,state,04,Arizona,C21001I,C21001I_012E,Estimate!!Total:!!Female:!!18 to 64 years:!!Nonveteran,Hispanic or Latino,697616,850
+us-az-census-acs5-c21001-race-2024,state,04,Arizona,C21001I,C21001I_013E,Estimate!!Total:!!Female:!!65 years and over:,Hispanic or Latino,101231,102
+us-az-census-acs5-c21001-race-2024,state,04,Arizona,C21001I,C21001I_014E,Estimate!!Total:!!Female:!!65 years and over:!!Veteran,Hispanic or Latino,1245,301
+us-az-census-acs5-c21001-race-2024,state,04,Arizona,C21001I,C21001I_015E,Estimate!!Total:!!Female:!!65 years and over:!!Nonveteran,Hispanic or Latino,99986,314

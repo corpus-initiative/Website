@@ -1,0 +1,30 @@
+{
+  "name": "us-co-ffiec-hmda",
+  "title": "Colorado mortgage applications and lending decisions by race and ethnicity (HMDA, 2018 onward)",
+  "description": "Every home loan application reported by lenders in Colorado under the Home Mortgage Disclosure Act, with the applicant's race, ethnicity and sex, the loan amount, and whether it was approved or denied. Filterable to Colorado counties and census tracts. The standard public source for measuring lending gaps between groups.",
+  "homepage": "https://corpusinitiative.com/datasets/us/co/ffiec-hmda-mortgage-lending/",
+  "licenses": [
+    {
+      "name": "LicenseRef-US-Government-Public-Domain",
+      "path": "https://catalog-old.data.gov/dataset/hmda-public-data-starting-in-2017",
+      "title": "U.S. Government Work, public domain (17 U.S.C. 105)"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Consumer Financial Protection Bureau, on behalf of the FFIEC",
+      "path": "https://ffiec.cfpb.gov/data-publication/"
+    }
+  ],
+  "citation": "Federal Financial Institutions Examination Council. Home Mortgage Disclosure Act (HMDA) Public Data, Colorado, {year}. Retrieved [date of retrieval] from https://ffiec.cfpb.gov/data-browser/. Accessed via the Corpus Initiative, ID us-co-ffiec-hmda.",
+  "keywords": [
+    "Colorado",
+    "HMDA",
+    "mortgage",
+    "lending",
+    "home ownership",
+    "race",
+    "ethnicity"
+  ],
+  "resources": []
+}

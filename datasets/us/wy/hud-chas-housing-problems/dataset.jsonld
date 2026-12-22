@@ -1,0 +1,69 @@
+{
+  "@context": {
+    "@vocab": "https://schema.org/",
+    "cr": "http://mlcommons.org/croissant/",
+    "dct": "http://purl.org/dc/terms/"
+  },
+  "@type": "Dataset",
+  "@id": "https://corpusinitiative.com/datasets/us/wy/hud-chas-housing-problems/",
+  "identifier": "us-wy-hud-chas",
+  "name": "Wyoming housing cost burden and housing problems by race and ethnicity (HUD CHAS)",
+  "description": "HUD's Comprehensive Housing Affordability Strategy data: households in each Wyoming county, city and census tract by income level, and whether they pay too much for housing or live in crowded or substandard homes. Tables 1 and 2 split this by race and Hispanic origin. Built by the Census Bureau for HUD from the American Community Survey.",
+  "url": "https://corpusinitiative.com/datasets/us/wy/hud-chas-housing-problems/",
+  "sameAs": "https://www.huduser.gov/PORTAL/node/6536",
+  "isBasedOn": "https://www.huduser.gov/PORTAL/node/6536",
+  "creator": {
+    "@type": "Organization",
+    "name": "U.S. Department of Housing and Urban Development, Office of Policy Development and Research",
+    "url": "https://www.huduser.gov/portal/datasets/cp.html"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "U.S. Department of Housing and Urban Development, Office of Policy Development and Research"
+  },
+  "provider": {
+    "@type": "Organization",
+    "name": "Corpus Initiative",
+    "url": "https://corpusinitiative.com"
+  },
+  "license": "https://catalog.data.gov/dataset/acs-5yr-chas-estimate-data-by-county",
+  "citation": "U.S. Department of Housing and Urban Development. Comprehensive Housing Affordability Strategy (CHAS) Data, Wyoming, {vintage}. Retrieved [date of retrieval] from https://www.huduser.gov/portal/datasets/cp.html. Accessed via the Corpus Initiative, ID us-wy-hud-chas.",
+  "creditText": "U.S. Department of Housing and Urban Development. Comprehensive Housing Affordability Strategy (CHAS) Data, Wyoming, {vintage}. Retrieved [date of retrieval] from https://www.huduser.gov/portal/datasets/cp.html. Accessed via the Corpus Initiative, ID us-wy-hud-chas.",
+  "keywords": [
+    "Wyoming",
+    "CHAS",
+    "HUD",
+    "housing",
+    "cost burden",
+    "affordability",
+    "race",
+    "ethnicity",
+    "housing",
+    "economic",
+    "hispanic-latino",
+    "american-indian-alaska-native",
+    "native-hawaiian-pacific-islander",
+    "black-african-american",
+    "asian",
+    "multiracial",
+    "white-non-hispanic"
+  ],
+  "spatialCoverage": {
+    "@type": "Place",
+    "name": "Wyoming",
+    "identifier": "US-WY"
+  },
+  "temporalCoverage": "2006/2023",
+  "datePublished": "2026-11-30",
+  "isAccessibleForFree": true,
+  "dct:conformsTo": "http://mlcommons.org/croissant/1.0",
+  "cr:citeAs": "U.S. Department of Housing and Urban Development. Comprehensive Housing Affordability Strategy (CHAS) Data, Wyoming, {vintage}. Retrieved [date of retrieval] from https://www.huduser.gov/portal/datasets/cp.html. Accessed via the Corpus Initiative, ID us-wy-hud-chas.",
+  "distribution": [
+    {
+      "@type": "DataDownload",
+      "contentUrl": "https://www.huduser.gov/portal/datasets/cp.html",
+      "encodingFormat": "text/html",
+      "description": "Hosted by the owner (link-only)"
+    }
+  ]
+}

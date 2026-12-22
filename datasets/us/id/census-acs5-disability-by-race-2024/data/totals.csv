@@ -1,0 +1,81 @@
+corpus_source_id,level,geoid,place,table,variable,label,group,estimate,margin_of_error
+us-id-census-acs5-b18101-race-2024,state,16,Idaho,B18101B,B18101B_001E,Estimate!!Total:,Black or African American alone,14138,784
+us-id-census-acs5-b18101-race-2024,state,16,Idaho,B18101B,B18101B_002E,Estimate!!Total:!!Under 18 years:,Black or African American alone,4358,472
+us-id-census-acs5-b18101-race-2024,state,16,Idaho,B18101B,B18101B_003E,Estimate!!Total:!!Under 18 years:!!With a disability,Black or African American alone,228,176
+us-id-census-acs5-b18101-race-2024,state,16,Idaho,B18101B,B18101B_004E,Estimate!!Total:!!Under 18 years:!!No disability,Black or African American alone,4130,473
+us-id-census-acs5-b18101-race-2024,state,16,Idaho,B18101B,B18101B_005E,Estimate!!Total:!!18 to 64 years:,Black or African American alone,9076,591
+us-id-census-acs5-b18101-race-2024,state,16,Idaho,B18101B,B18101B_006E,Estimate!!Total:!!18 to 64 years:!!With a disability,Black or African American alone,913,263
+us-id-census-acs5-b18101-race-2024,state,16,Idaho,B18101B,B18101B_007E,Estimate!!Total:!!18 to 64 years:!!No disability,Black or African American alone,8163,589
+us-id-census-acs5-b18101-race-2024,state,16,Idaho,B18101B,B18101B_008E,Estimate!!Total:!!65 years and over:,Black or African American alone,704,189
+us-id-census-acs5-b18101-race-2024,state,16,Idaho,B18101B,B18101B_009E,Estimate!!Total:!!65 years and over:!!With a disability,Black or African American alone,394,178
+us-id-census-acs5-b18101-race-2024,state,16,Idaho,B18101B,B18101B_010E,Estimate!!Total:!!65 years and over:!!No disability,Black or African American alone,310,147
+us-id-census-acs5-b18101-race-2024,state,16,Idaho,B18101C,B18101C_001E,Estimate!!Total:,American Indian and Alaska Native alone,21603,1306
+us-id-census-acs5-b18101-race-2024,state,16,Idaho,B18101C,B18101C_002E,Estimate!!Total:!!Under 18 years:,American Indian and Alaska Native alone,5348,585
+us-id-census-acs5-b18101-race-2024,state,16,Idaho,B18101C,B18101C_003E,Estimate!!Total:!!Under 18 years:!!With a disability,American Indian and Alaska Native alone,463,182
+us-id-census-acs5-b18101-race-2024,state,16,Idaho,B18101C,B18101C_004E,Estimate!!Total:!!Under 18 years:!!No disability,American Indian and Alaska Native alone,4885,544
+us-id-census-acs5-b18101-race-2024,state,16,Idaho,B18101C,B18101C_005E,Estimate!!Total:!!18 to 64 years:,American Indian and Alaska Native alone,14307,963
+us-id-census-acs5-b18101-race-2024,state,16,Idaho,B18101C,B18101C_006E,Estimate!!Total:!!18 to 64 years:!!With a disability,American Indian and Alaska Native alone,2752,386
+us-id-census-acs5-b18101-race-2024,state,16,Idaho,B18101C,B18101C_007E,Estimate!!Total:!!18 to 64 years:!!No disability,American Indian and Alaska Native alone,11555,856
+us-id-census-acs5-b18101-race-2024,state,16,Idaho,B18101C,B18101C_008E,Estimate!!Total:!!65 years and over:,American Indian and Alaska Native alone,1948,242
+us-id-census-acs5-b18101-race-2024,state,16,Idaho,B18101C,B18101C_009E,Estimate!!Total:!!65 years and over:!!With a disability,American Indian and Alaska Native alone,1041,205
+us-id-census-acs5-b18101-race-2024,state,16,Idaho,B18101C,B18101C_010E,Estimate!!Total:!!65 years and over:!!No disability,American Indian and Alaska Native alone,907,159
+us-id-census-acs5-b18101-race-2024,state,16,Idaho,B18101D,B18101D_001E,Estimate!!Total:,Asian alone,26141,1006
+us-id-census-acs5-b18101-race-2024,state,16,Idaho,B18101D,B18101D_002E,Estimate!!Total:!!Under 18 years:,Asian alone,4547,482
+us-id-census-acs5-b18101-race-2024,state,16,Idaho,B18101D,B18101D_003E,Estimate!!Total:!!Under 18 years:!!With a disability,Asian alone,241,179
+us-id-census-acs5-b18101-race-2024,state,16,Idaho,B18101D,B18101D_004E,Estimate!!Total:!!Under 18 years:!!No disability,Asian alone,4306,467
+us-id-census-acs5-b18101-race-2024,state,16,Idaho,B18101D,B18101D_005E,Estimate!!Total:!!18 to 64 years:,Asian alone,18245,784
+us-id-census-acs5-b18101-race-2024,state,16,Idaho,B18101D,B18101D_006E,Estimate!!Total:!!18 to 64 years:!!With a disability,Asian alone,1239,270
+us-id-census-acs5-b18101-race-2024,state,16,Idaho,B18101D,B18101D_007E,Estimate!!Total:!!18 to 64 years:!!No disability,Asian alone,17006,773
+us-id-census-acs5-b18101-race-2024,state,16,Idaho,B18101D,B18101D_008E,Estimate!!Total:!!65 years and over:,Asian alone,3349,252
+us-id-census-acs5-b18101-race-2024,state,16,Idaho,B18101D,B18101D_009E,Estimate!!Total:!!65 years and over:!!With a disability,Asian alone,1171,249
+us-id-census-acs5-b18101-race-2024,state,16,Idaho,B18101D,B18101D_010E,Estimate!!Total:!!65 years and over:!!No disability,Asian alone,2178,245
+us-id-census-acs5-b18101-race-2024,state,16,Idaho,B18101E,B18101E_001E,Estimate!!Total:,Native Hawaiian and Other Pacific Islander alone,3145,504
+us-id-census-acs5-b18101-race-2024,state,16,Idaho,B18101E,B18101E_002E,Estimate!!Total:!!Under 18 years:,Native Hawaiian and Other Pacific Islander alone,922,239
+us-id-census-acs5-b18101-race-2024,state,16,Idaho,B18101E,B18101E_003E,Estimate!!Total:!!Under 18 years:!!With a disability,Native Hawaiian and Other Pacific Islander alone,103,139
+us-id-census-acs5-b18101-race-2024,state,16,Idaho,B18101E,B18101E_004E,Estimate!!Total:!!Under 18 years:!!No disability,Native Hawaiian and Other Pacific Islander alone,819,219
+us-id-census-acs5-b18101-race-2024,state,16,Idaho,B18101E,B18101E_005E,Estimate!!Total:!!18 to 64 years:,Native Hawaiian and Other Pacific Islander alone,1913,390
+us-id-census-acs5-b18101-race-2024,state,16,Idaho,B18101E,B18101E_006E,Estimate!!Total:!!18 to 64 years:!!With a disability,Native Hawaiian and Other Pacific Islander alone,168,138
+us-id-census-acs5-b18101-race-2024,state,16,Idaho,B18101E,B18101E_007E,Estimate!!Total:!!18 to 64 years:!!No disability,Native Hawaiian and Other Pacific Islander alone,1745,385
+us-id-census-acs5-b18101-race-2024,state,16,Idaho,B18101E,B18101E_008E,Estimate!!Total:!!65 years and over:,Native Hawaiian and Other Pacific Islander alone,310,154
+us-id-census-acs5-b18101-race-2024,state,16,Idaho,B18101E,B18101E_009E,Estimate!!Total:!!65 years and over:!!With a disability,Native Hawaiian and Other Pacific Islander alone,174,150
+us-id-census-acs5-b18101-race-2024,state,16,Idaho,B18101E,B18101E_010E,Estimate!!Total:!!65 years and over:!!No disability,Native Hawaiian and Other Pacific Islander alone,136,146
+us-id-census-acs5-b18101-race-2024,state,16,Idaho,B18101F,B18101F_001E,Estimate!!Total:,Some other race alone,98458,3910
+us-id-census-acs5-b18101-race-2024,state,16,Idaho,B18101F,B18101F_002E,Estimate!!Total:!!Under 18 years:,Some other race alone,26454,1883
+us-id-census-acs5-b18101-race-2024,state,16,Idaho,B18101F,B18101F_003E,Estimate!!Total:!!Under 18 years:!!With a disability,Some other race alone,1756,402
+us-id-census-acs5-b18101-race-2024,state,16,Idaho,B18101F,B18101F_004E,Estimate!!Total:!!Under 18 years:!!No disability,Some other race alone,24698,1786
+us-id-census-acs5-b18101-race-2024,state,16,Idaho,B18101F,B18101F_005E,Estimate!!Total:!!18 to 64 years:,Some other race alone,65087,2436
+us-id-census-acs5-b18101-race-2024,state,16,Idaho,B18101F,B18101F_006E,Estimate!!Total:!!18 to 64 years:!!With a disability,Some other race alone,7872,885
+us-id-census-acs5-b18101-race-2024,state,16,Idaho,B18101F,B18101F_007E,Estimate!!Total:!!18 to 64 years:!!No disability,Some other race alone,57215,2271
+us-id-census-acs5-b18101-race-2024,state,16,Idaho,B18101F,B18101F_008E,Estimate!!Total:!!65 years and over:,Some other race alone,6917,659
+us-id-census-acs5-b18101-race-2024,state,16,Idaho,B18101F,B18101F_009E,Estimate!!Total:!!65 years and over:!!With a disability,Some other race alone,2681,493
+us-id-census-acs5-b18101-race-2024,state,16,Idaho,B18101F,B18101F_010E,Estimate!!Total:!!65 years and over:!!No disability,Some other race alone,4236,522
+us-id-census-acs5-b18101-race-2024,state,16,Idaho,B18101G,B18101G_001E,Estimate!!Total:,Two or more races,185754,4575
+us-id-census-acs5-b18101-race-2024,state,16,Idaho,B18101G,B18101G_002E,Estimate!!Total:!!Under 18 years:,Two or more races,68204,2410
+us-id-census-acs5-b18101-race-2024,state,16,Idaho,B18101G,B18101G_003E,Estimate!!Total:!!Under 18 years:!!With a disability,Two or more races,2960,523
+us-id-census-acs5-b18101-race-2024,state,16,Idaho,B18101G,B18101G_004E,Estimate!!Total:!!Under 18 years:!!No disability,Two or more races,65244,2347
+us-id-census-acs5-b18101-race-2024,state,16,Idaho,B18101G,B18101G_005E,Estimate!!Total:!!18 to 64 years:,Two or more races,102279,2842
+us-id-census-acs5-b18101-race-2024,state,16,Idaho,B18101G,B18101G_006E,Estimate!!Total:!!18 to 64 years:!!With a disability,Two or more races,14147,1101
+us-id-census-acs5-b18101-race-2024,state,16,Idaho,B18101G,B18101G_007E,Estimate!!Total:!!18 to 64 years:!!No disability,Two or more races,88132,2708
+us-id-census-acs5-b18101-race-2024,state,16,Idaho,B18101G,B18101G_008E,Estimate!!Total:!!65 years and over:,Two or more races,15271,1001
+us-id-census-acs5-b18101-race-2024,state,16,Idaho,B18101G,B18101G_009E,Estimate!!Total:!!65 years and over:!!With a disability,Two or more races,6036,762
+us-id-census-acs5-b18101-race-2024,state,16,Idaho,B18101G,B18101G_010E,Estimate!!Total:!!65 years and over:!!No disability,Two or more races,9235,663
+us-id-census-acs5-b18101-race-2024,state,16,Idaho,B18101H,B18101H_001E,Estimate!!Total:,"White alone, not Hispanic or Latino",1498709,2930
+us-id-census-acs5-b18101-race-2024,state,16,Idaho,B18101H,B18101H_002E,Estimate!!Total:!!Under 18 years:,"White alone, not Hispanic or Latino",331094,1205
+us-id-census-acs5-b18101-race-2024,state,16,Idaho,B18101H,B18101H_003E,Estimate!!Total:!!Under 18 years:!!With a disability,"White alone, not Hispanic or Latino",15817,1167
+us-id-census-acs5-b18101-race-2024,state,16,Idaho,B18101H,B18101H_004E,Estimate!!Total:!!Under 18 years:!!No disability,"White alone, not Hispanic or Latino",315277,1674
+us-id-census-acs5-b18101-race-2024,state,16,Idaho,B18101H,B18101H_005E,Estimate!!Total:!!18 to 64 years:,"White alone, not Hispanic or Latino",878240,1941
+us-id-census-acs5-b18101-race-2024,state,16,Idaho,B18101H,B18101H_006E,Estimate!!Total:!!18 to 64 years:!!With a disability,"White alone, not Hispanic or Latino",106568,2738
+us-id-census-acs5-b18101-race-2024,state,16,Idaho,B18101H,B18101H_007E,Estimate!!Total:!!18 to 64 years:!!No disability,"White alone, not Hispanic or Latino",771672,3196
+us-id-census-acs5-b18101-race-2024,state,16,Idaho,B18101H,B18101H_008E,Estimate!!Total:!!65 years and over:,"White alone, not Hispanic or Latino",289375,893
+us-id-census-acs5-b18101-race-2024,state,16,Idaho,B18101H,B18101H_009E,Estimate!!Total:!!65 years and over:!!With a disability,"White alone, not Hispanic or Latino",96843,1952
+us-id-census-acs5-b18101-race-2024,state,16,Idaho,B18101H,B18101H_010E,Estimate!!Total:!!65 years and over:!!No disability,"White alone, not Hispanic or Latino",192532,2006
+us-id-census-acs5-b18101-race-2024,state,16,Idaho,B18101I,B18101I_001E,Estimate!!Total:,Hispanic or Latino,260735,439
+us-id-census-acs5-b18101-race-2024,state,16,Idaho,B18101I,B18101I_002E,Estimate!!Total:!!Under 18 years:,Hispanic or Latino,91947,121
+us-id-census-acs5-b18101-race-2024,state,16,Idaho,B18101I,B18101I_003E,Estimate!!Total:!!Under 18 years:!!With a disability,Hispanic or Latino,4757,654
+us-id-census-acs5-b18101-race-2024,state,16,Idaho,B18101I,B18101I_004E,Estimate!!Total:!!Under 18 years:!!No disability,Hispanic or Latino,87190,662
+us-id-census-acs5-b18101-race-2024,state,16,Idaho,B18101I,B18101I_005E,Estimate!!Total:!!18 to 64 years:,Hispanic or Latino,154136,544
+us-id-census-acs5-b18101-race-2024,state,16,Idaho,B18101I,B18101I_006E,Estimate!!Total:!!18 to 64 years:!!With a disability,Hispanic or Latino,17182,1153
+us-id-census-acs5-b18101-race-2024,state,16,Idaho,B18101I,B18101I_007E,Estimate!!Total:!!18 to 64 years:!!No disability,Hispanic or Latino,136954,1240
+us-id-census-acs5-b18101-race-2024,state,16,Idaho,B18101I,B18101I_008E,Estimate!!Total:!!65 years and over:,Hispanic or Latino,14652,381
+us-id-census-acs5-b18101-race-2024,state,16,Idaho,B18101I,B18101I_009E,Estimate!!Total:!!65 years and over:!!With a disability,Hispanic or Latino,5196,501
+us-id-census-acs5-b18101-race-2024,state,16,Idaho,B18101I,B18101I_010E,Estimate!!Total:!!65 years and over:!!No disability,Hispanic or Latino,9456,527

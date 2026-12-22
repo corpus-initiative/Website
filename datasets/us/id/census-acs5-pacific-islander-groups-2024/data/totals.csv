@@ -1,0 +1,28 @@
+corpus_source_id,level,geoid,place,table,variable,label,group,estimate,margin_of_error
+us-id-census-acs5-b02016-b02019-2024,state,16,Idaho,B02016,B02016_001E,Estimate!!Total:,,3233,504
+us-id-census-acs5-b02016-b02019-2024,state,16,Idaho,B02016,B02016_002E,Estimate!!Total:!!Polynesian:!!Native Hawaiian,,1007,441
+us-id-census-acs5-b02016-b02019-2024,state,16,Idaho,B02016,B02016_003E,Estimate!!Total:!!Polynesian:!!Samoan,,560,250
+us-id-census-acs5-b02016-b02019-2024,state,16,Idaho,B02016,B02016_004E,Estimate!!Total:!!Polynesian:!!Tongan,,497,287
+us-id-census-acs5-b02016-b02019-2024,state,16,Idaho,B02016,B02016_005E,Estimate!!Total:!!Polynesian:!!Other Polynesian,,34,141
+us-id-census-acs5-b02016-b02019-2024,state,16,Idaho,B02016,B02016_006E,Estimate!!Total:!!Micronesian:!!Chamorro,,307,227
+us-id-census-acs5-b02016-b02019-2024,state,16,Idaho,B02016,B02016_007E,Estimate!!Total:!!Micronesian:!!Chuukese,,7,140
+us-id-census-acs5-b02016-b02019-2024,state,16,Idaho,B02016,B02016_008E,Estimate!!Total:!!Micronesian:!!Guamanian,,55,146
+us-id-census-acs5-b02016-b02019-2024,state,16,Idaho,B02016,B02016_009E,Estimate!!Total:!!Micronesian:!!Marshallese,,111,154
+us-id-census-acs5-b02016-b02019-2024,state,16,Idaho,B02016,B02016_010E,Estimate!!Total:!!Micronesian:!!Other Micronesian,,394,208
+us-id-census-acs5-b02016-b02019-2024,state,16,Idaho,B02016,B02016_011E,Estimate!!Total:!!Melanesian:!!Fijian,,55,144
+us-id-census-acs5-b02016-b02019-2024,state,16,Idaho,B02016,B02016_012E,Estimate!!Total:!!Melanesian:!!Other Melanesian,,0,142
+us-id-census-acs5-b02016-b02019-2024,state,16,Idaho,B02016,B02016_013E,"Estimate!!Total:!!Other Native Hawaiian and Other Pacific Islander, not specified",,109,152
+us-id-census-acs5-b02016-b02019-2024,state,16,Idaho,B02016,B02016_014E,Estimate!!Total:!!Two or more Native Hawaiian and Other Pacific Islander,,97,146
+us-id-census-acs5-b02016-b02019-2024,state,16,Idaho,B02019,B02019_001E,Estimate!!Total Groups Tallied:,,9658,811
+us-id-census-acs5-b02016-b02019-2024,state,16,Idaho,B02019,B02019_002E,Estimate!!Total Groups Tallied:!!Polynesian:!!Native Hawaiian,,3697,644
+us-id-census-acs5-b02016-b02019-2024,state,16,Idaho,B02019,B02019_003E,Estimate!!Total Groups Tallied:!!Polynesian:!!Samoan,,1262,358
+us-id-census-acs5-b02016-b02019-2024,state,16,Idaho,B02019,B02019_004E,Estimate!!Total Groups Tallied:!!Polynesian:!!Tongan,,974,364
+us-id-census-acs5-b02016-b02019-2024,state,16,Idaho,B02019,B02019_005E,Estimate!!Total Groups Tallied:!!Polynesian:!!Other Polynesian,,552,299
+us-id-census-acs5-b02016-b02019-2024,state,16,Idaho,B02019,B02019_006E,Estimate!!Total Groups Tallied:!!Micronesian:!!Chamorro,,600,278
+us-id-census-acs5-b02016-b02019-2024,state,16,Idaho,B02019,B02019_007E,Estimate!!Total Groups Tallied:!!Micronesian:!!Chuukese,,7,140
+us-id-census-acs5-b02016-b02019-2024,state,16,Idaho,B02019,B02019_008E,Estimate!!Total Groups Tallied:!!Micronesian:!!Guamanian,,274,198
+us-id-census-acs5-b02016-b02019-2024,state,16,Idaho,B02019,B02019_009E,Estimate!!Total Groups Tallied:!!Micronesian:!!Marshallese,,213,204
+us-id-census-acs5-b02016-b02019-2024,state,16,Idaho,B02019,B02019_010E,Estimate!!Total Groups Tallied:!!Micronesian:!!Other Micronesian,,491,220
+us-id-census-acs5-b02016-b02019-2024,state,16,Idaho,B02019,B02019_011E,Estimate!!Total Groups Tallied:!!Melanesian:!!Fijian,,86,143
+us-id-census-acs5-b02016-b02019-2024,state,16,Idaho,B02019,B02019_012E,Estimate!!Total Groups Tallied:!!Melanesian:!!Other Melanesian,,0,142
+us-id-census-acs5-b02016-b02019-2024,state,16,Idaho,B02019,B02019_013E,"Estimate!!Total Groups Tallied:!!Other Native Hawaiian and Other Pacific Islander, not specified",,1502,395

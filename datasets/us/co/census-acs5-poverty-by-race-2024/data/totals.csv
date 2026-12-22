@@ -1,0 +1,473 @@
+corpus_source_id,level,geoid,place,table,variable,label,group,estimate,margin_of_error
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001B,B17001B_001E,Estimate!!Total:,Black or African American alone,226624,3535
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001B,B17001B_002E,Estimate!!Total:!!Income in the past 12 months below poverty level:,Black or African American alone,39206,2994
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001B,B17001B_003E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:,Black or African American alone,18485,1665
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001B,B17001B_004E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!Under 5 years,Black or African American alone,1995,457
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001B,B17001B_005E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!5 years,Black or African American alone,473,331
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001B,B17001B_006E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!6 to 11 years,Black or African American alone,2377,552
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001B,B17001B_007E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!12 to 14 years,Black or African American alone,914,332
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001B,B17001B_008E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!15 years,Black or African American alone,136,196
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001B,B17001B_009E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!16 and 17 years,Black or African American alone,822,310
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001B,B17001B_010E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!18 to 24 years,Black or African American alone,1648,442
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001B,B17001B_011E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!25 to 34 years,Black or African American alone,2728,569
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001B,B17001B_012E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!35 to 44 years,Black or African American alone,2612,483
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001B,B17001B_013E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!45 to 54 years,Black or African American alone,1742,399
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001B,B17001B_014E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!55 to 64 years,Black or African American alone,1852,389
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001B,B17001B_015E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!65 to 74 years,Black or African American alone,844,280
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001B,B17001B_016E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!75 years and over,Black or African American alone,342,211
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001B,B17001B_017E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:,Black or African American alone,20721,1801
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001B,B17001B_018E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!Under 5 years,Black or African American alone,1814,497
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001B,B17001B_019E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!5 years,Black or African American alone,435,256
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001B,B17001B_020E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!6 to 11 years,Black or African American alone,2866,585
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001B,B17001B_021E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!12 to 14 years,Black or African American alone,1247,344
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001B,B17001B_022E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!15 years,Black or African American alone,210,208
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001B,B17001B_023E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!16 and 17 years,Black or African American alone,397,254
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001B,B17001B_024E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!18 to 24 years,Black or African American alone,1878,452
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001B,B17001B_025E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!25 to 34 years,Black or African American alone,3475,597
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001B,B17001B_026E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!35 to 44 years,Black or African American alone,2989,584
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001B,B17001B_027E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!45 to 54 years,Black or African American alone,1711,366
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001B,B17001B_028E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!55 to 64 years,Black or African American alone,2029,415
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001B,B17001B_029E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!65 to 74 years,Black or African American alone,970,295
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001B,B17001B_030E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!75 years and over,Black or African American alone,700,278
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001B,B17001B_031E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:,Black or African American alone,187418,4132
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001B,B17001B_032E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:,Black or African American alone,99072,2463
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001B,B17001B_033E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!Under 5 years,Black or African American alone,5232,706
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001B,B17001B_034E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!5 years,Black or African American alone,864,346
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001B,B17001B_035E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!6 to 11 years,Black or African American alone,6735,707
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001B,B17001B_036E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!12 to 14 years,Black or African American alone,3912,644
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001B,B17001B_037E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!15 years,Black or African American alone,1205,335
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001B,B17001B_038E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!16 and 17 years,Black or African American alone,2607,419
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001B,B17001B_039E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!18 to 24 years,Black or African American alone,9535,691
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001B,B17001B_040E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!25 to 34 years,Black or African American alone,20287,1035
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001B,B17001B_041E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!35 to 44 years,Black or African American alone,15741,761
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001B,B17001B_042E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!45 to 54 years,Black or African American alone,12456,597
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001B,B17001B_043E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!55 to 64 years,Black or African American alone,10813,477
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001B,B17001B_044E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!65 to 74 years,Black or African American alone,6831,367
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001B,B17001B_045E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!75 years and over,Black or African American alone,2854,270
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001B,B17001B_046E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:,Black or African American alone,88346,2382
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001B,B17001B_047E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!Under 5 years,Black or African American alone,5502,696
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001B,B17001B_048E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!5 years,Black or African American alone,532,242
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001B,B17001B_049E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!6 to 11 years,Black or African American alone,6699,763
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001B,B17001B_050E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!12 to 14 years,Black or African American alone,4223,589
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001B,B17001B_051E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!15 years,Black or African American alone,1264,369
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001B,B17001B_052E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!16 and 17 years,Black or African American alone,2586,415
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001B,B17001B_053E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!18 to 24 years,Black or African American alone,8184,648
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001B,B17001B_054E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!25 to 34 years,Black or African American alone,15377,846
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001B,B17001B_055E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!35 to 44 years,Black or African American alone,12821,786
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001B,B17001B_056E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!45 to 54 years,Black or African American alone,10885,531
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001B,B17001B_057E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!55 to 64 years,Black or African American alone,9324,534
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001B,B17001B_058E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!65 to 74 years,Black or African American alone,7099,359
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001B,B17001B_059E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!75 years and over,Black or African American alone,3850,312
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001C,B17001C_001E,Estimate!!Total:,American Indian and Alaska Native alone,58825,2932
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001C,B17001C_002E,Estimate!!Total:!!Income in the past 12 months below poverty level:,American Indian and Alaska Native alone,10433,1371
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001C,B17001C_003E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:,American Indian and Alaska Native alone,4869,822
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001C,B17001C_004E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!Under 5 years,American Indian and Alaska Native alone,496,263
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001C,B17001C_005E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!5 years,American Indian and Alaska Native alone,131,208
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001C,B17001C_006E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!6 to 11 years,American Indian and Alaska Native alone,509,254
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001C,B17001C_007E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!12 to 14 years,American Indian and Alaska Native alone,337,233
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001C,B17001C_008E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!15 years,American Indian and Alaska Native alone,34,180
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001C,B17001C_009E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!16 and 17 years,American Indian and Alaska Native alone,360,290
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001C,B17001C_010E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!18 to 24 years,American Indian and Alaska Native alone,449,243
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001C,B17001C_011E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!25 to 34 years,American Indian and Alaska Native alone,568,256
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001C,B17001C_012E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!35 to 44 years,American Indian and Alaska Native alone,562,237
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001C,B17001C_013E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!45 to 54 years,American Indian and Alaska Native alone,455,243
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001C,B17001C_014E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!55 to 64 years,American Indian and Alaska Native alone,565,243
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001C,B17001C_015E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!65 to 74 years,American Indian and Alaska Native alone,208,186
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001C,B17001C_016E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!75 years and over,American Indian and Alaska Native alone,195,199
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001C,B17001C_017E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:,American Indian and Alaska Native alone,5564,787
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001C,B17001C_018E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!Under 5 years,American Indian and Alaska Native alone,289,235
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001C,B17001C_019E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!5 years,American Indian and Alaska Native alone,105,194
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001C,B17001C_020E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!6 to 11 years,American Indian and Alaska Native alone,568,302
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001C,B17001C_021E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!12 to 14 years,American Indian and Alaska Native alone,416,257
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001C,B17001C_022E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!15 years,American Indian and Alaska Native alone,124,191
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001C,B17001C_023E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!16 and 17 years,American Indian and Alaska Native alone,78,184
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001C,B17001C_024E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!18 to 24 years,American Indian and Alaska Native alone,513,256
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001C,B17001C_025E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!25 to 34 years,American Indian and Alaska Native alone,720,260
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001C,B17001C_026E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!35 to 44 years,American Indian and Alaska Native alone,1000,289
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001C,B17001C_027E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!45 to 54 years,American Indian and Alaska Native alone,574,242
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001C,B17001C_028E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!55 to 64 years,American Indian and Alaska Native alone,611,249
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001C,B17001C_029E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!65 to 74 years,American Indian and Alaska Native alone,343,212
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001C,B17001C_030E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!75 years and over,American Indian and Alaska Native alone,223,204
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001C,B17001C_031E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:,American Indian and Alaska Native alone,48392,2594
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001C,B17001C_032E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:,American Indian and Alaska Native alone,25366,1585
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001C,B17001C_033E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!Under 5 years,American Indian and Alaska Native alone,1491,421
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001C,B17001C_034E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!5 years,American Indian and Alaska Native alone,228,219
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001C,B17001C_035E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!6 to 11 years,American Indian and Alaska Native alone,1694,363
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001C,B17001C_036E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!12 to 14 years,American Indian and Alaska Native alone,914,279
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001C,B17001C_037E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!15 years,American Indian and Alaska Native alone,377,232
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001C,B17001C_038E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!16 and 17 years,American Indian and Alaska Native alone,813,241
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001C,B17001C_039E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!18 to 24 years,American Indian and Alaska Native alone,2494,441
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001C,B17001C_040E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!25 to 34 years,American Indian and Alaska Native alone,5178,643
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001C,B17001C_041E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!35 to 44 years,American Indian and Alaska Native alone,3913,531
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001C,B17001C_042E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!45 to 54 years,American Indian and Alaska Native alone,3399,469
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001C,B17001C_043E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!55 to 64 years,American Indian and Alaska Native alone,2480,360
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001C,B17001C_044E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!65 to 74 years,American Indian and Alaska Native alone,1639,285
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001C,B17001C_045E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!75 years and over,American Indian and Alaska Native alone,746,207
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001C,B17001C_046E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:,American Indian and Alaska Native alone,23026,1434
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001C,B17001C_047E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!Under 5 years,American Indian and Alaska Native alone,971,306
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001C,B17001C_048E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!5 years,American Indian and Alaska Native alone,157,196
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001C,B17001C_049E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!6 to 11 years,American Indian and Alaska Native alone,1658,346
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001C,B17001C_050E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!12 to 14 years,American Indian and Alaska Native alone,1286,338
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001C,B17001C_051E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!15 years,American Indian and Alaska Native alone,394,241
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001C,B17001C_052E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!16 and 17 years,American Indian and Alaska Native alone,485,206
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001C,B17001C_053E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!18 to 24 years,American Indian and Alaska Native alone,2171,397
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001C,B17001C_054E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!25 to 34 years,American Indian and Alaska Native alone,3726,467
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001C,B17001C_055E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!35 to 44 years,American Indian and Alaska Native alone,3791,466
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001C,B17001C_056E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!45 to 54 years,American Indian and Alaska Native alone,2903,438
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001C,B17001C_057E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!55 to 64 years,American Indian and Alaska Native alone,2890,414
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001C,B17001C_058E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!65 to 74 years,American Indian and Alaska Native alone,1942,269
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001C,B17001C_059E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!75 years and over,American Indian and Alaska Native alone,652,213
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001D,B17001D_001E,Estimate!!Total:,Asian alone,188164,2498
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001D,B17001D_002E,Estimate!!Total:!!Income in the past 12 months below poverty level:,Asian alone,16649,1484
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001D,B17001D_003E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:,Asian alone,7327,836
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001D,B17001D_004E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!Under 5 years,Asian alone,494,261
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001D,B17001D_005E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!5 years,Asian alone,102,195
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001D,B17001D_006E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!6 to 11 years,Asian alone,275,199
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001D,B17001D_007E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!12 to 14 years,Asian alone,143,193
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001D,B17001D_008E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!15 years,Asian alone,26,183
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001D,B17001D_009E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!16 and 17 years,Asian alone,143,192
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001D,B17001D_010E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!18 to 24 years,Asian alone,1587,379
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001D,B17001D_011E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!25 to 34 years,Asian alone,1380,359
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001D,B17001D_012E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!35 to 44 years,Asian alone,890,317
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001D,B17001D_013E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!45 to 54 years,Asian alone,793,263
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001D,B17001D_014E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!55 to 64 years,Asian alone,489,228
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001D,B17001D_015E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!65 to 74 years,Asian alone,498,257
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001D,B17001D_016E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!75 years and over,Asian alone,507,247
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001D,B17001D_017E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:,Asian alone,9322,946
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001D,B17001D_018E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!Under 5 years,Asian alone,737,357
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001D,B17001D_019E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!5 years,Asian alone,52,186
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001D,B17001D_020E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!6 to 11 years,Asian alone,301,215
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001D,B17001D_021E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!12 to 14 years,Asian alone,149,191
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001D,B17001D_022E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!15 years,Asian alone,122,187
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001D,B17001D_023E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!16 and 17 years,Asian alone,104,188
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001D,B17001D_024E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!18 to 24 years,Asian alone,1581,350
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001D,B17001D_025E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!25 to 34 years,Asian alone,1440,343
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001D,B17001D_026E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!35 to 44 years,Asian alone,1236,306
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001D,B17001D_027E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!45 to 54 years,Asian alone,813,230
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001D,B17001D_028E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!55 to 64 years,Asian alone,917,267
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001D,B17001D_029E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!65 to 74 years,Asian alone,728,251
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001D,B17001D_030E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!75 years and over,Asian alone,1142,312
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001D,B17001D_031E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:,Asian alone,171515,2631
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001D,B17001D_032E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:,Asian alone,79115,1618
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001D,B17001D_033E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!Under 5 years,Asian alone,4433,491
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001D,B17001D_034E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!5 years,Asian alone,678,259
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001D,B17001D_035E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!6 to 11 years,Asian alone,5084,545
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001D,B17001D_036E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!12 to 14 years,Asian alone,2703,416
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001D,B17001D_037E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!15 years,Asian alone,813,228
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001D,B17001D_038E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!16 and 17 years,Asian alone,2089,299
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001D,B17001D_039E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!18 to 24 years,Asian alone,6061,521
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001D,B17001D_040E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!25 to 34 years,Asian alone,15061,617
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001D,B17001D_041E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!35 to 44 years,Asian alone,15236,571
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001D,B17001D_042E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!45 to 54 years,Asian alone,11203,446
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001D,B17001D_043E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!55 to 64 years,Asian alone,8059,356
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001D,B17001D_044E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!65 to 74 years,Asian alone,4727,350
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001D,B17001D_045E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!75 years and over,Asian alone,2968,267
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001D,B17001D_046E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:,Asian alone,92400,1597
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001D,B17001D_047E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!Under 5 years,Asian alone,3874,501
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001D,B17001D_048E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!5 years,Asian alone,1226,373
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001D,B17001D_049E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!6 to 11 years,Asian alone,4735,497
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001D,B17001D_050E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!12 to 14 years,Asian alone,3116,405
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001D,B17001D_051E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!15 years,Asian alone,966,256
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001D,B17001D_052E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!16 and 17 years,Asian alone,2009,279
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001D,B17001D_053E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!18 to 24 years,Asian alone,6354,499
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001D,B17001D_054E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!25 to 34 years,Asian alone,16341,643
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001D,B17001D_055E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!35 to 44 years,Asian alone,17927,636
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001D,B17001D_056E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!45 to 54 years,Asian alone,14767,459
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001D,B17001D_057E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!55 to 64 years,Asian alone,10100,400
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001D,B17001D_058E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!65 to 74 years,Asian alone,7075,317
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001D,B17001D_059E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!75 years and over,Asian alone,3910,341
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001E,B17001E_001E,Estimate!!Total:,Native Hawaiian and Other Pacific Islander alone,8584,769
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001E,B17001E_002E,Estimate!!Total:!!Income in the past 12 months below poverty level:,Native Hawaiian and Other Pacific Islander alone,850,330
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001E,B17001E_003E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:,Native Hawaiian and Other Pacific Islander alone,489,267
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001E,B17001E_004E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!Under 5 years,Native Hawaiian and Other Pacific Islander alone,100,220
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001E,B17001E_005E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!5 years,Native Hawaiian and Other Pacific Islander alone,52,208
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001E,B17001E_006E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!6 to 11 years,Native Hawaiian and Other Pacific Islander alone,0,189
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001E,B17001E_007E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!12 to 14 years,Native Hawaiian and Other Pacific Islander alone,0,189
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001E,B17001E_008E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!15 years,Native Hawaiian and Other Pacific Islander alone,18,187
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001E,B17001E_009E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!16 and 17 years,Native Hawaiian and Other Pacific Islander alone,0,189
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001E,B17001E_010E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!18 to 24 years,Native Hawaiian and Other Pacific Islander alone,14,188
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001E,B17001E_011E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!25 to 34 years,Native Hawaiian and Other Pacific Islander alone,83,197
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001E,B17001E_012E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!35 to 44 years,Native Hawaiian and Other Pacific Islander alone,9,187
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001E,B17001E_013E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!45 to 54 years,Native Hawaiian and Other Pacific Islander alone,28,187
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001E,B17001E_014E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!55 to 64 years,Native Hawaiian and Other Pacific Islander alone,151,207
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001E,B17001E_015E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!65 to 74 years,Native Hawaiian and Other Pacific Islander alone,17,189
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001E,B17001E_016E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!75 years and over,Native Hawaiian and Other Pacific Islander alone,17,188
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001E,B17001E_017E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:,Native Hawaiian and Other Pacific Islander alone,361,232
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001E,B17001E_018E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!Under 5 years,Native Hawaiian and Other Pacific Islander alone,14,188
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001E,B17001E_019E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!5 years,Native Hawaiian and Other Pacific Islander alone,18,187
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001E,B17001E_020E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!6 to 11 years,Native Hawaiian and Other Pacific Islander alone,18,187
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001E,B17001E_021E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!12 to 14 years,Native Hawaiian and Other Pacific Islander alone,44,190
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001E,B17001E_022E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!15 years,Native Hawaiian and Other Pacific Islander alone,0,189
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001E,B17001E_023E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!16 and 17 years,Native Hawaiian and Other Pacific Islander alone,22,193
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001E,B17001E_024E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!18 to 24 years,Native Hawaiian and Other Pacific Islander alone,65,191
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001E,B17001E_025E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!25 to 34 years,Native Hawaiian and Other Pacific Islander alone,28,183
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001E,B17001E_026E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!35 to 44 years,Native Hawaiian and Other Pacific Islander alone,22,188
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001E,B17001E_027E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!45 to 54 years,Native Hawaiian and Other Pacific Islander alone,0,189
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001E,B17001E_028E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!55 to 64 years,Native Hawaiian and Other Pacific Islander alone,47,189
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001E,B17001E_029E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!65 to 74 years,Native Hawaiian and Other Pacific Islander alone,74,196
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001E,B17001E_030E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!75 years and over,Native Hawaiian and Other Pacific Islander alone,9,187
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001E,B17001E_031E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:,Native Hawaiian and Other Pacific Islander alone,7734,792
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001E,B17001E_032E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:,Native Hawaiian and Other Pacific Islander alone,3988,552
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001E,B17001E_033E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!Under 5 years,Native Hawaiian and Other Pacific Islander alone,224,218
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001E,B17001E_034E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!5 years,Native Hawaiian and Other Pacific Islander alone,30,187
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001E,B17001E_035E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!6 to 11 years,Native Hawaiian and Other Pacific Islander alone,179,185
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001E,B17001E_036E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!12 to 14 years,Native Hawaiian and Other Pacific Islander alone,137,187
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001E,B17001E_037E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!15 years,Native Hawaiian and Other Pacific Islander alone,72,194
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001E,B17001E_038E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!16 and 17 years,Native Hawaiian and Other Pacific Islander alone,41,188
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001E,B17001E_039E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!18 to 24 years,Native Hawaiian and Other Pacific Islander alone,505,236
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001E,B17001E_040E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!25 to 34 years,Native Hawaiian and Other Pacific Islander alone,921,434
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001E,B17001E_041E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!35 to 44 years,Native Hawaiian and Other Pacific Islander alone,805,266
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001E,B17001E_042E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!45 to 54 years,Native Hawaiian and Other Pacific Islander alone,443,228
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001E,B17001E_043E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!55 to 64 years,Native Hawaiian and Other Pacific Islander alone,417,249
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001E,B17001E_044E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!65 to 74 years,Native Hawaiian and Other Pacific Islander alone,133,199
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001E,B17001E_045E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!75 years and over,Native Hawaiian and Other Pacific Islander alone,81,189
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001E,B17001E_046E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:,Native Hawaiian and Other Pacific Islander alone,3746,504
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001E,B17001E_047E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!Under 5 years,Native Hawaiian and Other Pacific Islander alone,123,187
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001E,B17001E_048E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!5 years,Native Hawaiian and Other Pacific Islander alone,48,191
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001E,B17001E_049E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!6 to 11 years,Native Hawaiian and Other Pacific Islander alone,303,216
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001E,B17001E_050E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!12 to 14 years,Native Hawaiian and Other Pacific Islander alone,268,214
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001E,B17001E_051E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!15 years,Native Hawaiian and Other Pacific Islander alone,48,190
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001E,B17001E_052E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!16 and 17 years,Native Hawaiian and Other Pacific Islander alone,94,186
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001E,B17001E_053E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!18 to 24 years,Native Hawaiian and Other Pacific Islander alone,427,221
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001E,B17001E_054E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!25 to 34 years,Native Hawaiian and Other Pacific Islander alone,593,247
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001E,B17001E_055E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!35 to 44 years,Native Hawaiian and Other Pacific Islander alone,273,199
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001E,B17001E_056E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!45 to 54 years,Native Hawaiian and Other Pacific Islander alone,624,239
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001E,B17001E_057E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!55 to 64 years,Native Hawaiian and Other Pacific Islander alone,187,181
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001E,B17001E_058E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!65 to 74 years,Native Hawaiian and Other Pacific Islander alone,441,217
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001E,B17001E_059E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!75 years and over,Native Hawaiian and Other Pacific Islander alone,317,242
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001F,B17001F_001E,Estimate!!Total:,Some other race alone,351102,8131
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001F,B17001F_002E,Estimate!!Total:!!Income in the past 12 months below poverty level:,Some other race alone,48436,3346
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001F,B17001F_003E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:,Some other race alone,21808,1749
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001F,B17001F_004E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!Under 5 years,Some other race alone,2101,599
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001F,B17001F_005E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!5 years,Some other race alone,478,282
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001F,B17001F_006E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!6 to 11 years,Some other race alone,2214,462
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001F,B17001F_007E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!12 to 14 years,Some other race alone,1271,355
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001F,B17001F_008E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!15 years,Some other race alone,461,275
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001F,B17001F_009E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!16 and 17 years,Some other race alone,651,261
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001F,B17001F_010E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!18 to 24 years,Some other race alone,2374,462
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001F,B17001F_011E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!25 to 34 years,Some other race alone,3165,566
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001F,B17001F_012E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!35 to 44 years,Some other race alone,2792,536
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001F,B17001F_013E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!45 to 54 years,Some other race alone,2485,484
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001F,B17001F_014E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!55 to 64 years,Some other race alone,2082,406
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001F,B17001F_015E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!65 to 74 years,Some other race alone,1046,259
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001F,B17001F_016E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!75 years and over,Some other race alone,688,235
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001F,B17001F_017E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:,Some other race alone,26628,2170
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001F,B17001F_018E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!Under 5 years,Some other race alone,2185,499
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001F,B17001F_019E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!5 years,Some other race alone,229,226
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001F,B17001F_020E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!6 to 11 years,Some other race alone,2849,590
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001F,B17001F_021E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!12 to 14 years,Some other race alone,1304,377
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001F,B17001F_022E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!15 years,Some other race alone,411,246
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001F,B17001F_023E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!16 and 17 years,Some other race alone,1137,331
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001F,B17001F_024E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!18 to 24 years,Some other race alone,3304,564
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001F,B17001F_025E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!25 to 34 years,Some other race alone,4024,635
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001F,B17001F_026E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!35 to 44 years,Some other race alone,3219,505
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001F,B17001F_027E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!45 to 54 years,Some other race alone,2594,428
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001F,B17001F_028E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!55 to 64 years,Some other race alone,2155,402
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001F,B17001F_029E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!65 to 74 years,Some other race alone,1966,552
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001F,B17001F_030E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!75 years and over,Some other race alone,1251,330
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001F,B17001F_031E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:,Some other race alone,302666,7870
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001F,B17001F_032E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:,Some other race alone,161293,4611
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001F,B17001F_033E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!Under 5 years,Some other race alone,8100,923
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001F,B17001F_034E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!5 years,Some other race alone,1677,441
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001F,B17001F_035E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!6 to 11 years,Some other race alone,11727,960
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001F,B17001F_036E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!12 to 14 years,Some other race alone,7715,900
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001F,B17001F_037E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!15 years,Some other race alone,2799,456
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001F,B17001F_038E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!16 and 17 years,Some other race alone,5569,659
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001F,B17001F_039E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!18 to 24 years,Some other race alone,18178,1251
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001F,B17001F_040E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!25 to 34 years,Some other race alone,28205,1462
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001F,B17001F_041E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!35 to 44 years,Some other race alone,27174,1427
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001F,B17001F_042E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!45 to 54 years,Some other race alone,21985,1253
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001F,B17001F_043E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!55 to 64 years,Some other race alone,14412,955
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001F,B17001F_044E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!65 to 74 years,Some other race alone,9606,731
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001F,B17001F_045E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!75 years and over,Some other race alone,4146,524
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001F,B17001F_046E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:,Some other race alone,141373,4189
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001F,B17001F_047E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!Under 5 years,Some other race alone,8460,948
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001F,B17001F_048E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!5 years,Some other race alone,1625,400
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001F,B17001F_049E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!6 to 11 years,Some other race alone,11522,1139
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001F,B17001F_050E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!12 to 14 years,Some other race alone,6548,697
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001F,B17001F_051E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!15 years,Some other race alone,2730,413
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001F,B17001F_052E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!16 and 17 years,Some other race alone,4526,605
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001F,B17001F_053E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!18 to 24 years,Some other race alone,15585,1145
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001F,B17001F_054E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!25 to 34 years,Some other race alone,22540,1285
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001F,B17001F_055E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!35 to 44 years,Some other race alone,21131,1228
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001F,B17001F_056E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!45 to 54 years,Some other race alone,17755,1072
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001F,B17001F_057E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!55 to 64 years,Some other race alone,13227,853
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001F,B17001F_058E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!65 to 74 years,Some other race alone,10168,803
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001F,B17001F_059E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!75 years and over,Some other race alone,5556,550
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001G,B17001G_001E,Estimate!!Total:,Two or more races,855330,10159
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001G,B17001G_002E,Estimate!!Total:!!Income in the past 12 months below poverty level:,Two or more races,103476,4778
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001G,B17001G_003E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:,Two or more races,48595,2629
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001G,B17001G_004E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!Under 5 years,Two or more races,6450,921
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001G,B17001G_005E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!5 years,Two or more races,1341,389
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001G,B17001G_006E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!6 to 11 years,Two or more races,7974,948
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001G,B17001G_007E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!12 to 14 years,Two or more races,2829,527
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001G,B17001G_008E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!15 years,Two or more races,1493,390
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001G,B17001G_009E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!16 and 17 years,Two or more races,2012,522
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001G,B17001G_010E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!18 to 24 years,Two or more races,5402,730
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001G,B17001G_011E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!25 to 34 years,Two or more races,5107,709
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001G,B17001G_012E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!35 to 44 years,Two or more races,6481,851
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001G,B17001G_013E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!45 to 54 years,Two or more races,3257,559
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001G,B17001G_014E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!55 to 64 years,Two or more races,3505,544
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001G,B17001G_015E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!65 to 74 years,Two or more races,1816,353
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001G,B17001G_016E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!75 years and over,Two or more races,928,248
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001G,B17001G_017E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:,Two or more races,54881,2927
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001G,B17001G_018E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!Under 5 years,Two or more races,4789,751
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001G,B17001G_019E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!5 years,Two or more races,974,359
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001G,B17001G_020E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!6 to 11 years,Two or more races,5521,762
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001G,B17001G_021E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!12 to 14 years,Two or more races,3202,562
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001G,B17001G_022E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!15 years,Two or more races,1142,374
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001G,B17001G_023E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!16 and 17 years,Two or more races,2373,506
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001G,B17001G_024E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!18 to 24 years,Two or more races,8544,946
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001G,B17001G_025E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!25 to 34 years,Two or more races,8309,861
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001G,B17001G_026E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!35 to 44 years,Two or more races,7343,821
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001G,B17001G_027E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!45 to 54 years,Two or more races,4222,570
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001G,B17001G_028E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!55 to 64 years,Two or more races,4193,596
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001G,B17001G_029E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!65 to 74 years,Two or more races,2370,395
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001G,B17001G_030E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!75 years and over,Two or more races,1899,374
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001G,B17001G_031E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:,Two or more races,751854,10117
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001G,B17001G_032E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:,Two or more races,387929,5914
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001G,B17001G_033E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!Under 5 years,Two or more races,34017,1509
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001G,B17001G_034E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!5 years,Two or more races,6631,783
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001G,B17001G_035E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!6 to 11 years,Two or more races,39882,1752
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001G,B17001G_036E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!12 to 14 years,Two or more races,21655,1208
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001G,B17001G_037E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!15 years,Two or more races,7191,772
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001G,B17001G_038E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!16 and 17 years,Two or more races,13480,897
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001G,B17001G_039E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!18 to 24 years,Two or more races,39541,1645
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001G,B17001G_040E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!25 to 34 years,Two or more races,63840,2161
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001G,B17001G_041E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!35 to 44 years,Two or more races,58478,1910
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001G,B17001G_042E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!45 to 54 years,Two or more races,45251,1613
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001G,B17001G_043E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!55 to 64 years,Two or more races,31848,1239
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001G,B17001G_044E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!65 to 74 years,Two or more races,18236,920
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001G,B17001G_045E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!75 years and over,Two or more races,7879,616
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001G,B17001G_046E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:,Two or more races,363925,5761
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001G,B17001G_047E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!Under 5 years,Two or more races,33722,1451
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001G,B17001G_048E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!5 years,Two or more races,6446,791
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001G,B17001G_049E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!6 to 11 years,Two or more races,38512,1743
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001G,B17001G_050E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!12 to 14 years,Two or more races,20266,1192
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001G,B17001G_051E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!15 years,Two or more races,7240,690
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001G,B17001G_052E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!16 and 17 years,Two or more races,13743,938
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001G,B17001G_053E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!18 to 24 years,Two or more races,34333,1463
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001G,B17001G_054E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!25 to 34 years,Two or more races,55542,1852
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001G,B17001G_055E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!35 to 44 years,Two or more races,51106,1792
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001G,B17001G_056E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!45 to 54 years,Two or more races,41955,1370
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001G,B17001G_057E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!55 to 64 years,Two or more races,32492,1249
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001G,B17001G_058E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!65 to 74 years,Two or more races,18437,917
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001G,B17001G_059E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!75 years and over,Two or more races,10131,716
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001H,B17001H_001E,Estimate!!Total:,"White alone, not Hispanic or Latino",3727004,4051
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001H,B17001H_002E,Estimate!!Total:!!Income in the past 12 months below poverty level:,"White alone, not Hispanic or Latino",276425,5641
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001H,B17001H_003E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:,"White alone, not Hispanic or Latino",127905,3287
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001H,B17001H_004E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!Under 5 years,"White alone, not Hispanic or Latino",5144,673
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001H,B17001H_005E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!5 years,"White alone, not Hispanic or Latino",1188,309
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001H,B17001H_006E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!6 to 11 years,"White alone, not Hispanic or Latino",6507,793
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001H,B17001H_007E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!12 to 14 years,"White alone, not Hispanic or Latino",3419,515
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001H,B17001H_008E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!15 years,"White alone, not Hispanic or Latino",1175,357
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001H,B17001H_009E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!16 and 17 years,"White alone, not Hispanic or Latino",2607,410
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001H,B17001H_010E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!18 to 24 years,"White alone, not Hispanic or Latino",27980,1615
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001H,B17001H_011E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!25 to 34 years,"White alone, not Hispanic or Latino",17427,1094
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001H,B17001H_012E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!35 to 44 years,"White alone, not Hispanic or Latino",12188,953
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001H,B17001H_013E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!45 to 54 years,"White alone, not Hispanic or Latino",12049,909
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001H,B17001H_014E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!55 to 64 years,"White alone, not Hispanic or Latino",17847,1069
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001H,B17001H_015E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!65 to 74 years,"White alone, not Hispanic or Latino",12977,803
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001H,B17001H_016E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!75 years and over,"White alone, not Hispanic or Latino",7397,612
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001H,B17001H_017E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:,"White alone, not Hispanic or Latino",148520,3635
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001H,B17001H_018E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!Under 5 years,"White alone, not Hispanic or Latino",4595,611
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001H,B17001H_019E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!5 years,"White alone, not Hispanic or Latino",935,266
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001H,B17001H_020E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!6 to 11 years,"White alone, not Hispanic or Latino",6061,654
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001H,B17001H_021E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!12 to 14 years,"White alone, not Hispanic or Latino",3898,566
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001H,B17001H_022E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!15 years,"White alone, not Hispanic or Latino",1470,313
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001H,B17001H_023E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!16 and 17 years,"White alone, not Hispanic or Latino",2759,455
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001H,B17001H_024E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!18 to 24 years,"White alone, not Hispanic or Latino",28810,1597
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001H,B17001H_025E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!25 to 34 years,"White alone, not Hispanic or Latino",20846,1272
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001H,B17001H_026E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!35 to 44 years,"White alone, not Hispanic or Latino",15613,1054
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001H,B17001H_027E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!45 to 54 years,"White alone, not Hispanic or Latino",12343,894
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001H,B17001H_028E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!55 to 64 years,"White alone, not Hispanic or Latino",18727,1004
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001H,B17001H_029E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!65 to 74 years,"White alone, not Hispanic or Latino",17361,987
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001H,B17001H_030E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!75 years and over,"White alone, not Hispanic or Latino",15102,879
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001H,B17001H_031E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:,"White alone, not Hispanic or Latino",3450579,6763
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001H,B17001H_032E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:,"White alone, not Hispanic or Latino",1748786,4178
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001H,B17001H_033E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!Under 5 years,"White alone, not Hispanic or Latino",70295,834
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001H,B17001H_034E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!5 years,"White alone, not Hispanic or Latino",15883,1064
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001H,B17001H_035E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!6 to 11 years,"White alone, not Hispanic or Latino",104285,1857
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001H,B17001H_036E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!12 to 14 years,"White alone, not Hispanic or Latino",53936,1587
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001H,B17001H_037E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!15 years,"White alone, not Hispanic or Latino",19632,942
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001H,B17001H_038E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!16 and 17 years,"White alone, not Hispanic or Latino",38723,1011
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001H,B17001H_039E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!18 to 24 years,"White alone, not Hispanic or Latino",113462,1782
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001H,B17001H_040E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!25 to 34 years,"White alone, not Hispanic or Latino",278401,1409
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001H,B17001H_041E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!35 to 44 years,"White alone, not Hispanic or Latino",268357,1236
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001H,B17001H_042E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!45 to 54 years,"White alone, not Hispanic or Latino",232643,1197
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001H,B17001H_043E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!55 to 64 years,"White alone, not Hispanic or Latino",233873,1294
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001H,B17001H_044E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!65 to 74 years,"White alone, not Hispanic or Latino",204371,959
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001H,B17001H_045E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!75 years and over,"White alone, not Hispanic or Latino",114925,802
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001H,B17001H_046E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:,"White alone, not Hispanic or Latino",1701793,4136
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001H,B17001H_047E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!Under 5 years,"White alone, not Hispanic or Latino",67797,761
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001H,B17001H_048E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!5 years,"White alone, not Hispanic or Latino",15392,925
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001H,B17001H_049E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!6 to 11 years,"White alone, not Hispanic or Latino",98177,1787
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001H,B17001H_050E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!12 to 14 years,"White alone, not Hispanic or Latino",51213,1538
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001H,B17001H_051E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!15 years,"White alone, not Hispanic or Latino",17373,824
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001H,B17001H_052E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!16 and 17 years,"White alone, not Hispanic or Latino",36187,890
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001H,B17001H_053E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!18 to 24 years,"White alone, not Hispanic or Latino",101962,1706
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001H,B17001H_054E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!25 to 34 years,"White alone, not Hispanic or Latino",253834,1478
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001H,B17001H_055E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!35 to 44 years,"White alone, not Hispanic or Latino",248171,1238
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001H,B17001H_056E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!45 to 54 years,"White alone, not Hispanic or Latino",218017,1076
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001H,B17001H_057E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!55 to 64 years,"White alone, not Hispanic or Latino",239053,1208
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001H,B17001H_058E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!65 to 74 years,"White alone, not Hispanic or Latino",215580,1166
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001H,B17001H_059E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!75 years and over,"White alone, not Hispanic or Latino",139037,1049
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001I,B17001I_001E,Estimate!!Total:,Hispanic or Latino,1294645,1299
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001I,B17001I_002E,Estimate!!Total:!!Income in the past 12 months below poverty level:,Hispanic or Latino,178753,6255
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001I,B17001I_003E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:,Hispanic or Latino,80808,3324
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001I,B17001I_004E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!Under 5 years,Hispanic or Latino,10646,1124
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001I,B17001I_005E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!5 years,Hispanic or Latino,2150,469
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001I,B17001I_006E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!6 to 11 years,Hispanic or Latino,12234,1087
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001I,B17001I_007E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!12 to 14 years,Hispanic or Latino,5608,705
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001I,B17001I_008E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!15 years,Hispanic or Latino,2022,442
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001I,B17001I_009E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!16 and 17 years,Hispanic or Latino,3763,643
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001I,B17001I_010E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!18 to 24 years,Hispanic or Latino,8559,866
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001I,B17001I_011E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!25 to 34 years,Hispanic or Latino,9330,924
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001I,B17001I_012E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!35 to 44 years,Hispanic or Latino,9562,948
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001I,B17001I_013E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!45 to 54 years,Hispanic or Latino,6038,730
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001I,B17001I_014E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!55 to 64 years,Hispanic or Latino,5522,615
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001I,B17001I_015E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!65 to 74 years,Hispanic or Latino,3346,457
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001I,B17001I_016E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!75 years and over,Hispanic or Latino,2028,340
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001I,B17001I_017E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:,Hispanic or Latino,97945,3908
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001I,B17001I_018E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!Under 5 years,Hispanic or Latino,9482,1024
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001I,B17001I_019E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!5 years,Hispanic or Latino,1846,518
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001I,B17001I_020E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!6 to 11 years,Hispanic or Latino,11307,1113
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001I,B17001I_021E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!12 to 14 years,Hispanic or Latino,5673,711
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001I,B17001I_022E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!15 years,Hispanic or Latino,1960,425
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001I,B17001I_023E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!16 and 17 years,Hispanic or Latino,3978,618
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001I,B17001I_024E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!18 to 24 years,Hispanic or Latino,12994,1038
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001I,B17001I_025E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!25 to 34 years,Hispanic or Latino,15162,1112
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001I,B17001I_026E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!35 to 44 years,Hispanic or Latino,13451,1019
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001I,B17001I_027E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!45 to 54 years,Hispanic or Latino,7472,704
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001I,B17001I_028E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!55 to 64 years,Hispanic or Latino,6587,689
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001I,B17001I_029E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!65 to 74 years,Hispanic or Latino,4480,623
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001I,B17001I_030E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!75 years and over,Hispanic or Latino,3553,483
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001I,B17001I_031E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:,Hispanic or Latino,1115892,6386
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001I,B17001I_032E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:,Hispanic or Latino,576586,3434
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001I,B17001I_033E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!Under 5 years,Hispanic or Latino,45071,1186
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001I,B17001I_034E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!5 years,Hispanic or Latino,8454,878
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001I,B17001I_035E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!6 to 11 years,Hispanic or Latino,51854,1698
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001I,B17001I_036E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!12 to 14 years,Hispanic or Latino,31166,1423
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001I,B17001I_037E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!15 years,Hispanic or Latino,10329,823
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001I,B17001I_038E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!16 and 17 years,Hispanic or Latino,21272,923
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001I,B17001I_039E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!18 to 24 years,Hispanic or Latino,66162,1048
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001I,B17001I_040E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!25 to 34 years,Hispanic or Latino,99701,1131
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001I,B17001I_041E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!35 to 44 years,Hispanic or Latino,89675,1108
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001I,B17001I_042E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!45 to 54 years,Hispanic or Latino,67936,885
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001I,B17001I_043E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!55 to 64 years,Hispanic or Latino,45923,720
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001I,B17001I_044E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!65 to 74 years,Hispanic or Latino,26514,542
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001I,B17001I_045E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!75 years and over,Hispanic or Latino,12529,481
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001I,B17001I_046E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:,Hispanic or Latino,539306,4007
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001I,B17001I_047E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!Under 5 years,Hispanic or Latino,43553,1081
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001I,B17001I_048E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!5 years,Hispanic or Latino,8178,878
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001I,B17001I_049E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!6 to 11 years,Hispanic or Latino,51992,1677
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001I,B17001I_050E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!12 to 14 years,Hispanic or Latino,27633,1359
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001I,B17001I_051E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!15 years,Hispanic or Latino,9901,758
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001I,B17001I_052E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!16 and 17 years,Hispanic or Latino,18784,906
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001I,B17001I_053E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!18 to 24 years,Hispanic or Latino,59690,1085
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001I,B17001I_054E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!25 to 34 years,Hispanic or Latino,86603,1174
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001I,B17001I_055E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!35 to 44 years,Hispanic or Latino,77361,1125
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001I,B17001I_056E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!45 to 54 years,Hispanic or Latino,64272,831
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001I,B17001I_057E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!55 to 64 years,Hispanic or Latino,46835,732
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001I,B17001I_058E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!65 to 74 years,Hispanic or Latino,27923,668
+us-co-census-acs5-b17001-2024,state,08,Colorado,B17001I,B17001I_059E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!75 years and over,Hispanic or Latino,16581,622

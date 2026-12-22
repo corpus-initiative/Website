@@ -1,0 +1,62 @@
+id: us-ut-ugrc-county-boundaries
+title: "Utah county boundaries (UGRC State Geographic Information Database)"
+description: >
+  Official GIS boundaries of Utah's 29 counties, maintained by the Utah Geospatial
+  Resource Center with the Lieutenant Governor's Office. Used to map every other
+  county-level dataset in the corpus.
+layers: [geography, civic, social]
+groups: [all-residents]
+geography:
+  country: US
+  region: US-UT
+  region_name: Utah
+  levels: [county]
+  notes: "Polygons in UTM Zone 12N, NAD83 at source; exported as GeoJSON (WGS84). Not a legal boundary record."
+time:
+  start: "2026"
+  end: "2026"
+  published: '2026-07'
+  vintage: "SGID boundaries.county_boundaries, last change July 2026"
+  update_frequency: as filed with the Lt. Governor's Office
+owner:
+  name: Utah Geospatial Resource Center (UGRC)
+  group: "Utah Geospatial Resource Center (UGRC)"
+  parent: State of Utah
+  url: https://gis.utah.gov/products/sgid/boundaries/county
+license:
+  spdx: CC-BY-4.0
+  name: Creative Commons Attribution 4.0 International
+  url: https://gis.utah.gov/documentation/policy/license/
+  redistribution: allowed
+  required_notice: "Data source: UGRC SGID (data modified: reprojected to WGS84 and converted to GeoJSON). Licensed CC BY 4.0, https://creativecommons.org/licenses/by/4.0/. UGRC disclaimer: https://gis.utah.gov/documentation/policy/license/#disclaimer"
+  terms_quote: "UGRC licenses our data and services under a Creative Commons Attribution 4.0 International License."
+distribution:
+  mode: mirror
+  access_url: https://opendata.gis.utah.gov/datasets/utah-county-boundaries/about
+  api: https://services1.arcgis.com/99lidPhWCzftIe9K/ArcGIS/rest/services/UtahCountyBoundaries/FeatureServer/0
+  fetch_script: tools/fetch_ugrc.py
+  files:
+    - path: data/utah_county_boundaries_simplified.geojson
+      format: application/geo+json
+      description: "29 county polygons, simplified to about 2 km for web maps, with corpus_source_id on each feature."
+    - path: data/utah_counties.csv
+      format: text/csv
+      description: "One row per county: FIPS code, name, UGRC number and 2020 Census population, with corpus_source_id."
+    - path: data/utah_county_boundaries.geojson
+      format: application/geo+json
+      description: "Full-detail polygons. Produced by tools/fetch_ugrc.py; not pulled yet."
+source_url: https://gis.utah.gov/products/sgid/boundaries/county
+citation:
+  text: "Utah Geospatial Resource Center. Utah County Boundaries (SGID boundaries.county_boundaries). State of Utah, SGID. Retrieved {retrieved}. Licensed CC BY 4.0. Data modified by the Corpus Initiative (reprojected to WGS84, simplified, converted to GeoJSON and CSV)."
+  retrieved: "2026-12-17"
+caveats:
+  - "CC BY 4.0 requires the UGRC disclaimer, unmodified, when we redistribute. Paste its full text into data/UGRC_DISCLAIMER.txt at first mirror."
+  - "Boundaries are for mapping, not legal use."
+  - "The simplified file drops detail finer than about 2 km. Use the full-detail file for analysis."
+  - "population_2020_census is UGRC's POP_LASTCENSUS field, which comes from the 2020 Census (total 3,271,616, matching Utah's official 2020 count)."
+keywords: [Utah, counties, boundaries, GIS, SGID, map]
+status: mirrored
+checked:
+  date: "2026-12-17"
+  by: Claude (agent)
+  what: "Pulled 29 counties from the UGRC feature service on 2026-12-17; checked every polygon closes, lies inside Utah, and populations sum to 3,271,616. Read UGRC license page (CC BY 4.0, attribution and disclaimer rules) and the county boundaries product page (feature service URL, July 2026 update)."

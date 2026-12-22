@@ -1,0 +1,68 @@
+{
+  "@context": {
+    "@vocab": "https://schema.org/",
+    "cr": "http://mlcommons.org/croissant/",
+    "dct": "http://purl.org/dc/terms/"
+  },
+  "@type": "Dataset",
+  "@id": "https://corpusinitiative.com/datasets/us/wy/ffiec-hmda-mortgage-lending/",
+  "identifier": "us-wy-ffiec-hmda",
+  "name": "Wyoming mortgage applications and lending decisions by race and ethnicity (HMDA, 2018 onward)",
+  "description": "Every home loan application reported by lenders in Wyoming under the Home Mortgage Disclosure Act, with the applicant's race, ethnicity and sex, the loan amount, and whether it was approved or denied. Filterable to Wyoming counties and census tracts. The standard public source for measuring lending gaps between groups.",
+  "url": "https://corpusinitiative.com/datasets/us/wy/ffiec-hmda-mortgage-lending/",
+  "sameAs": "https://ffiec.cfpb.gov/data-publication/",
+  "isBasedOn": "https://ffiec.cfpb.gov/data-publication/",
+  "creator": {
+    "@type": "Organization",
+    "name": "Consumer Financial Protection Bureau, on behalf of the FFIEC",
+    "url": "https://ffiec.cfpb.gov/data-publication/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Consumer Financial Protection Bureau, on behalf of the FFIEC"
+  },
+  "provider": {
+    "@type": "Organization",
+    "name": "Corpus Initiative",
+    "url": "https://corpusinitiative.com"
+  },
+  "license": "https://catalog-old.data.gov/dataset/hmda-public-data-starting-in-2017",
+  "citation": "Federal Financial Institutions Examination Council. Home Mortgage Disclosure Act (HMDA) Public Data, Wyoming, {year}. Retrieved [date of retrieval] from https://ffiec.cfpb.gov/data-browser/. Accessed via the Corpus Initiative, ID us-wy-ffiec-hmda.",
+  "creditText": "Federal Financial Institutions Examination Council. Home Mortgage Disclosure Act (HMDA) Public Data, Wyoming, {year}. Retrieved [date of retrieval] from https://ffiec.cfpb.gov/data-browser/. Accessed via the Corpus Initiative, ID us-wy-ffiec-hmda.",
+  "keywords": [
+    "Wyoming",
+    "HMDA",
+    "mortgage",
+    "lending",
+    "home ownership",
+    "race",
+    "ethnicity",
+    "economic",
+    "housing",
+    "hispanic-latino",
+    "american-indian-alaska-native",
+    "native-hawaiian-pacific-islander",
+    "black-african-american",
+    "asian",
+    "multiracial",
+    "white-non-hispanic"
+  ],
+  "spatialCoverage": {
+    "@type": "Place",
+    "name": "Wyoming",
+    "identifier": "US-WY"
+  },
+  "temporalCoverage": "2018/2025",
+  "datePublished": "2026",
+  "isAccessibleForFree": true,
+  "dct:conformsTo": "http://mlcommons.org/croissant/1.0",
+  "cr:citeAs": "Federal Financial Institutions Examination Council. Home Mortgage Disclosure Act (HMDA) Public Data, Wyoming, {year}. Retrieved [date of retrieval] from https://ffiec.cfpb.gov/data-browser/. Accessed via the Corpus Initiative, ID us-wy-ffiec-hmda.",
+  "distribution": [
+    {
+      "@type": "DataDownload",
+      "contentUrl": "https://ffiec.cfpb.gov/data-browser/",
+      "encodingFormat": "text/html",
+      "description": "Hosted by the owner (link-only)"
+    }
+  ]
+}

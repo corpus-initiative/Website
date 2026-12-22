@@ -1,0 +1,89 @@
+corpus_source_id,level,geoid,place,table,variable,label,group,estimate,margin_of_error
+us-wy-census-acs5-c15002-2024,state,56,Wyoming,C15002B,C15002B_001E,Estimate!!Total:,Black or African American alone,3060,374
+us-wy-census-acs5-c15002-2024,state,56,Wyoming,C15002B,C15002B_002E,Estimate!!Total:!!Male:,Black or African American alone,1877,330
+us-wy-census-acs5-c15002-2024,state,56,Wyoming,C15002B,C15002B_003E,Estimate!!Total:!!Male:!!Less than high school diploma,Black or African American alone,72,106
+us-wy-census-acs5-c15002-2024,state,56,Wyoming,C15002B,C15002B_004E,Estimate!!Total:!!Male:!!High school graduate (includes equivalency),Black or African American alone,527,191
+us-wy-census-acs5-c15002-2024,state,56,Wyoming,C15002B,C15002B_005E,Estimate!!Total:!!Male:!!Some college or associate's degree,Black or African American alone,616,203
+us-wy-census-acs5-c15002-2024,state,56,Wyoming,C15002B,C15002B_006E,Estimate!!Total:!!Male:!!Bachelor's degree or higher,Black or African American alone,662,267
+us-wy-census-acs5-c15002-2024,state,56,Wyoming,C15002B,C15002B_007E,Estimate!!Total:!!Female:,Black or African American alone,1183,215
+us-wy-census-acs5-c15002-2024,state,56,Wyoming,C15002B,C15002B_008E,Estimate!!Total:!!Female:!!Less than high school diploma,Black or African American alone,28,102
+us-wy-census-acs5-c15002-2024,state,56,Wyoming,C15002B,C15002B_009E,Estimate!!Total:!!Female:!!High school graduate (includes equivalency),Black or African American alone,240,136
+us-wy-census-acs5-c15002-2024,state,56,Wyoming,C15002B,C15002B_010E,Estimate!!Total:!!Female:!!Some college or associate's degree,Black or African American alone,458,160
+us-wy-census-acs5-c15002-2024,state,56,Wyoming,C15002B,C15002B_011E,Estimate!!Total:!!Female:!!Bachelor's degree or higher,Black or African American alone,457,188
+us-wy-census-acs5-c15002-2024,state,56,Wyoming,C15002C,C15002C_001E,Estimate!!Total:,American Indian and Alaska Native alone,6748,525
+us-wy-census-acs5-c15002-2024,state,56,Wyoming,C15002C,C15002C_002E,Estimate!!Total:!!Male:,American Indian and Alaska Native alone,3177,386
+us-wy-census-acs5-c15002-2024,state,56,Wyoming,C15002C,C15002C_003E,Estimate!!Total:!!Male:!!Less than high school diploma,American Indian and Alaska Native alone,537,153
+us-wy-census-acs5-c15002-2024,state,56,Wyoming,C15002C,C15002C_004E,Estimate!!Total:!!Male:!!High school graduate (includes equivalency),American Indian and Alaska Native alone,1321,259
+us-wy-census-acs5-c15002-2024,state,56,Wyoming,C15002C,C15002C_005E,Estimate!!Total:!!Male:!!Some college or associate's degree,American Indian and Alaska Native alone,1104,229
+us-wy-census-acs5-c15002-2024,state,56,Wyoming,C15002C,C15002C_006E,Estimate!!Total:!!Male:!!Bachelor's degree or higher,American Indian and Alaska Native alone,215,136
+us-wy-census-acs5-c15002-2024,state,56,Wyoming,C15002C,C15002C_007E,Estimate!!Total:!!Female:,American Indian and Alaska Native alone,3571,296
+us-wy-census-acs5-c15002-2024,state,56,Wyoming,C15002C,C15002C_008E,Estimate!!Total:!!Female:!!Less than high school diploma,American Indian and Alaska Native alone,619,201
+us-wy-census-acs5-c15002-2024,state,56,Wyoming,C15002C,C15002C_009E,Estimate!!Total:!!Female:!!High school graduate (includes equivalency),American Indian and Alaska Native alone,1234,197
+us-wy-census-acs5-c15002-2024,state,56,Wyoming,C15002C,C15002C_010E,Estimate!!Total:!!Female:!!Some college or associate's degree,American Indian and Alaska Native alone,1311,199
+us-wy-census-acs5-c15002-2024,state,56,Wyoming,C15002C,C15002C_011E,Estimate!!Total:!!Female:!!Bachelor's degree or higher,American Indian and Alaska Native alone,407,131
+us-wy-census-acs5-c15002-2024,state,56,Wyoming,C15002D,C15002D_001E,Estimate!!Total:,Asian alone,3499,344
+us-wy-census-acs5-c15002-2024,state,56,Wyoming,C15002D,C15002D_002E,Estimate!!Total:!!Male:,Asian alone,1320,250
+us-wy-census-acs5-c15002-2024,state,56,Wyoming,C15002D,C15002D_003E,Estimate!!Total:!!Male:!!Less than high school diploma,Asian alone,56,115
+us-wy-census-acs5-c15002-2024,state,56,Wyoming,C15002D,C15002D_004E,Estimate!!Total:!!Male:!!High school graduate (includes equivalency),Asian alone,46,106
+us-wy-census-acs5-c15002-2024,state,56,Wyoming,C15002D,C15002D_005E,Estimate!!Total:!!Male:!!Some college or associate's degree,Asian alone,394,160
+us-wy-census-acs5-c15002-2024,state,56,Wyoming,C15002D,C15002D_006E,Estimate!!Total:!!Male:!!Bachelor's degree or higher,Asian alone,824,215
+us-wy-census-acs5-c15002-2024,state,56,Wyoming,C15002D,C15002D_007E,Estimate!!Total:!!Female:,Asian alone,2179,260
+us-wy-census-acs5-c15002-2024,state,56,Wyoming,C15002D,C15002D_008E,Estimate!!Total:!!Female:!!Less than high school diploma,Asian alone,260,176
+us-wy-census-acs5-c15002-2024,state,56,Wyoming,C15002D,C15002D_009E,Estimate!!Total:!!Female:!!High school graduate (includes equivalency),Asian alone,379,170
+us-wy-census-acs5-c15002-2024,state,56,Wyoming,C15002D,C15002D_010E,Estimate!!Total:!!Female:!!Some college or associate's degree,Asian alone,482,174
+us-wy-census-acs5-c15002-2024,state,56,Wyoming,C15002D,C15002D_011E,Estimate!!Total:!!Female:!!Bachelor's degree or higher,Asian alone,1058,221
+us-wy-census-acs5-c15002-2024,state,56,Wyoming,C15002E,C15002E_001E,Estimate!!Total:,Native Hawaiian and Other Pacific Islander alone,373,168
+us-wy-census-acs5-c15002-2024,state,56,Wyoming,C15002E,C15002E_002E,Estimate!!Total:!!Male:,Native Hawaiian and Other Pacific Islander alone,190,154
+us-wy-census-acs5-c15002-2024,state,56,Wyoming,C15002E,C15002E_003E,Estimate!!Total:!!Male:!!Less than high school diploma,Native Hawaiian and Other Pacific Islander alone,2,106
+us-wy-census-acs5-c15002-2024,state,56,Wyoming,C15002E,C15002E_004E,Estimate!!Total:!!Male:!!High school graduate (includes equivalency),Native Hawaiian and Other Pacific Islander alone,49,108
+us-wy-census-acs5-c15002-2024,state,56,Wyoming,C15002E,C15002E_005E,Estimate!!Total:!!Male:!!Some college or associate's degree,Native Hawaiian and Other Pacific Islander alone,137,154
+us-wy-census-acs5-c15002-2024,state,56,Wyoming,C15002E,C15002E_006E,Estimate!!Total:!!Male:!!Bachelor's degree or higher,Native Hawaiian and Other Pacific Islander alone,2,106
+us-wy-census-acs5-c15002-2024,state,56,Wyoming,C15002E,C15002E_007E,Estimate!!Total:!!Female:,Native Hawaiian and Other Pacific Islander alone,183,122
+us-wy-census-acs5-c15002-2024,state,56,Wyoming,C15002E,C15002E_008E,Estimate!!Total:!!Female:!!Less than high school diploma,Native Hawaiian and Other Pacific Islander alone,0,109
+us-wy-census-acs5-c15002-2024,state,56,Wyoming,C15002E,C15002E_009E,Estimate!!Total:!!Female:!!High school graduate (includes equivalency),Native Hawaiian and Other Pacific Islander alone,65,107
+us-wy-census-acs5-c15002-2024,state,56,Wyoming,C15002E,C15002E_010E,Estimate!!Total:!!Female:!!Some college or associate's degree,Native Hawaiian and Other Pacific Islander alone,28,102
+us-wy-census-acs5-c15002-2024,state,56,Wyoming,C15002E,C15002E_011E,Estimate!!Total:!!Female:!!Bachelor's degree or higher,Native Hawaiian and Other Pacific Islander alone,90,118
+us-wy-census-acs5-c15002-2024,state,56,Wyoming,C15002F,C15002F_001E,Estimate!!Total:,Some other race alone,12734,963
+us-wy-census-acs5-c15002-2024,state,56,Wyoming,C15002F,C15002F_002E,Estimate!!Total:!!Male:,Some other race alone,7391,648
+us-wy-census-acs5-c15002-2024,state,56,Wyoming,C15002F,C15002F_003E,Estimate!!Total:!!Male:!!Less than high school diploma,Some other race alone,1811,355
+us-wy-census-acs5-c15002-2024,state,56,Wyoming,C15002F,C15002F_004E,Estimate!!Total:!!Male:!!High school graduate (includes equivalency),Some other race alone,2459,407
+us-wy-census-acs5-c15002-2024,state,56,Wyoming,C15002F,C15002F_005E,Estimate!!Total:!!Male:!!Some college or associate's degree,Some other race alone,2054,416
+us-wy-census-acs5-c15002-2024,state,56,Wyoming,C15002F,C15002F_006E,Estimate!!Total:!!Male:!!Bachelor's degree or higher,Some other race alone,1067,264
+us-wy-census-acs5-c15002-2024,state,56,Wyoming,C15002F,C15002F_007E,Estimate!!Total:!!Female:,Some other race alone,5343,539
+us-wy-census-acs5-c15002-2024,state,56,Wyoming,C15002F,C15002F_008E,Estimate!!Total:!!Female:!!Less than high school diploma,Some other race alone,1018,240
+us-wy-census-acs5-c15002-2024,state,56,Wyoming,C15002F,C15002F_009E,Estimate!!Total:!!Female:!!High school graduate (includes equivalency),Some other race alone,1725,330
+us-wy-census-acs5-c15002-2024,state,56,Wyoming,C15002F,C15002F_010E,Estimate!!Total:!!Female:!!Some college or associate's degree,Some other race alone,1628,362
+us-wy-census-acs5-c15002-2024,state,56,Wyoming,C15002F,C15002F_011E,Estimate!!Total:!!Female:!!Bachelor's degree or higher,Some other race alone,972,263
+us-wy-census-acs5-c15002-2024,state,56,Wyoming,C15002G,C15002G_001E,Estimate!!Total:,Two or more races,26449,1262
+us-wy-census-acs5-c15002-2024,state,56,Wyoming,C15002G,C15002G_002E,Estimate!!Total:!!Male:,Two or more races,13045,798
+us-wy-census-acs5-c15002-2024,state,56,Wyoming,C15002G,C15002G_003E,Estimate!!Total:!!Male:!!Less than high school diploma,Two or more races,1393,291
+us-wy-census-acs5-c15002-2024,state,56,Wyoming,C15002G,C15002G_004E,Estimate!!Total:!!Male:!!High school graduate (includes equivalency),Two or more races,4089,484
+us-wy-census-acs5-c15002-2024,state,56,Wyoming,C15002G,C15002G_005E,Estimate!!Total:!!Male:!!Some college or associate's degree,Two or more races,4418,478
+us-wy-census-acs5-c15002-2024,state,56,Wyoming,C15002G,C15002G_006E,Estimate!!Total:!!Male:!!Bachelor's degree or higher,Two or more races,3145,496
+us-wy-census-acs5-c15002-2024,state,56,Wyoming,C15002G,C15002G_007E,Estimate!!Total:!!Female:,Two or more races,13404,769
+us-wy-census-acs5-c15002-2024,state,56,Wyoming,C15002G,C15002G_008E,Estimate!!Total:!!Female:!!Less than high school diploma,Two or more races,1398,273
+us-wy-census-acs5-c15002-2024,state,56,Wyoming,C15002G,C15002G_009E,Estimate!!Total:!!Female:!!High school graduate (includes equivalency),Two or more races,3318,433
+us-wy-census-acs5-c15002-2024,state,56,Wyoming,C15002G,C15002G_010E,Estimate!!Total:!!Female:!!Some college or associate's degree,Two or more races,4981,479
+us-wy-census-acs5-c15002-2024,state,56,Wyoming,C15002G,C15002G_011E,Estimate!!Total:!!Female:!!Bachelor's degree or higher,Two or more races,3707,446
+us-wy-census-acs5-c15002-2024,state,56,Wyoming,C15002H,C15002H_001E,Estimate!!Total:,"White alone, not Hispanic or Latino",336762,853
+us-wy-census-acs5-c15002-2024,state,56,Wyoming,C15002H,C15002H_002E,Estimate!!Total:!!Male:,"White alone, not Hispanic or Latino",170880,519
+us-wy-census-acs5-c15002-2024,state,56,Wyoming,C15002H,C15002H_003E,Estimate!!Total:!!Male:!!Less than high school diploma,"White alone, not Hispanic or Latino",8781,725
+us-wy-census-acs5-c15002-2024,state,56,Wyoming,C15002H,C15002H_004E,Estimate!!Total:!!Male:!!High school graduate (includes equivalency),"White alone, not Hispanic or Latino",50987,1529
+us-wy-census-acs5-c15002-2024,state,56,Wyoming,C15002H,C15002H_005E,Estimate!!Total:!!Male:!!Some college or associate's degree,"White alone, not Hispanic or Latino",59426,1585
+us-wy-census-acs5-c15002-2024,state,56,Wyoming,C15002H,C15002H_006E,Estimate!!Total:!!Male:!!Bachelor's degree or higher,"White alone, not Hispanic or Latino",51686,1492
+us-wy-census-acs5-c15002-2024,state,56,Wyoming,C15002H,C15002H_007E,Estimate!!Total:!!Female:,"White alone, not Hispanic or Latino",165882,473
+us-wy-census-acs5-c15002-2024,state,56,Wyoming,C15002H,C15002H_008E,Estimate!!Total:!!Female:!!Less than high school diploma,"White alone, not Hispanic or Latino",6132,586
+us-wy-census-acs5-c15002-2024,state,56,Wyoming,C15002H,C15002H_009E,Estimate!!Total:!!Female:!!High school graduate (includes equivalency),"White alone, not Hispanic or Latino",40243,1356
+us-wy-census-acs5-c15002-2024,state,56,Wyoming,C15002H,C15002H_010E,Estimate!!Total:!!Female:!!Some college or associate's degree,"White alone, not Hispanic or Latino",63363,1531
+us-wy-census-acs5-c15002-2024,state,56,Wyoming,C15002H,C15002H_011E,Estimate!!Total:!!Female:!!Bachelor's degree or higher,"White alone, not Hispanic or Latino",56144,1484
+us-wy-census-acs5-c15002-2024,state,56,Wyoming,C15002I,C15002I_001E,Estimate!!Total:,Hispanic or Latino,34033,433
+us-wy-census-acs5-c15002-2024,state,56,Wyoming,C15002I,C15002I_002E,Estimate!!Total:!!Male:,Hispanic or Latino,17846,406
+us-wy-census-acs5-c15002-2024,state,56,Wyoming,C15002I,C15002I_003E,Estimate!!Total:!!Male:!!Less than high school diploma,Hispanic or Latino,3558,481
+us-wy-census-acs5-c15002-2024,state,56,Wyoming,C15002I,C15002I_004E,Estimate!!Total:!!Male:!!High school graduate (includes equivalency),Hispanic or Latino,6352,563
+us-wy-census-acs5-c15002-2024,state,56,Wyoming,C15002I,C15002I_005E,Estimate!!Total:!!Male:!!Some college or associate's degree,Hispanic or Latino,5221,553
+us-wy-census-acs5-c15002-2024,state,56,Wyoming,C15002I,C15002I_006E,Estimate!!Total:!!Male:!!Bachelor's degree or higher,Hispanic or Latino,2715,431
+us-wy-census-acs5-c15002-2024,state,56,Wyoming,C15002I,C15002I_007E,Estimate!!Total:!!Female:,Hispanic or Latino,16187,301
+us-wy-census-acs5-c15002-2024,state,56,Wyoming,C15002I,C15002I_008E,Estimate!!Total:!!Female:!!Less than high school diploma,Hispanic or Latino,2709,345
+us-wy-census-acs5-c15002-2024,state,56,Wyoming,C15002I,C15002I_009E,Estimate!!Total:!!Female:!!High school graduate (includes equivalency),Hispanic or Latino,4630,447
+us-wy-census-acs5-c15002-2024,state,56,Wyoming,C15002I,C15002I_010E,Estimate!!Total:!!Female:!!Some college or associate's degree,Hispanic or Latino,6154,485
+us-wy-census-acs5-c15002-2024,state,56,Wyoming,C15002I,C15002I_011E,Estimate!!Total:!!Female:!!Bachelor's degree or higher,Hispanic or Latino,2694,347

@@ -1,0 +1,32 @@
+corpus_source_id,level,geoid,place,table,variable,label,group,estimate,margin_of_error
+us-az-census-acs5-b03001-2024,state,04,Arizona,B03001,B03001_001E,Estimate!!Total:,,7378838,
+us-az-census-acs5-b03001-2024,state,04,Arizona,B03001,B03001_002E,Estimate!!Total:!!Not Hispanic or Latino,,5065032,
+us-az-census-acs5-b03001-2024,state,04,Arizona,B03001,B03001_003E,Estimate!!Total:!!Hispanic or Latino:,,2313806,
+us-az-census-acs5-b03001-2024,state,04,Arizona,B03001,B03001_004E,Estimate!!Total:!!Hispanic or Latino:!!Mexican,,1987288,8095
+us-az-census-acs5-b03001-2024,state,04,Arizona,B03001,B03001_005E,Estimate!!Total:!!Hispanic or Latino:!!Puerto Rican,,53298,3234
+us-az-census-acs5-b03001-2024,state,04,Arizona,B03001,B03001_006E,Estimate!!Total:!!Hispanic or Latino:!!Cuban,,24600,2204
+us-az-census-acs5-b03001-2024,state,04,Arizona,B03001,B03001_007E,Estimate!!Total:!!Hispanic or Latino:!!Dominican (Dominican Republic),,7328,1486
+us-az-census-acs5-b03001-2024,state,04,Arizona,B03001,B03001_008E,Estimate!!Total:!!Hispanic or Latino:!!Central American:,,68406,4042
+us-az-census-acs5-b03001-2024,state,04,Arizona,B03001,B03001_009E,Estimate!!Total:!!Hispanic or Latino:!!Central American:!!Costa Rican,,2959,619
+us-az-census-acs5-b03001-2024,state,04,Arizona,B03001,B03001_010E,Estimate!!Total:!!Hispanic or Latino:!!Central American:!!Guatemalan,,26094,2616
+us-az-census-acs5-b03001-2024,state,04,Arizona,B03001,B03001_011E,Estimate!!Total:!!Hispanic or Latino:!!Central American:!!Honduran,,7489,1718
+us-az-census-acs5-b03001-2024,state,04,Arizona,B03001,B03001_012E,Estimate!!Total:!!Hispanic or Latino:!!Central American:!!Nicaraguan,,5525,1405
+us-az-census-acs5-b03001-2024,state,04,Arizona,B03001,B03001_013E,Estimate!!Total:!!Hispanic or Latino:!!Central American:!!Panamanian,,3714,756
+us-az-census-acs5-b03001-2024,state,04,Arizona,B03001,B03001_014E,Estimate!!Total:!!Hispanic or Latino:!!Central American:!!Salvadoran,,22310,2006
+us-az-census-acs5-b03001-2024,state,04,Arizona,B03001,B03001_015E,Estimate!!Total:!!Hispanic or Latino:!!Central American:!!Other Central American,,315,229
+us-az-census-acs5-b03001-2024,state,04,Arizona,B03001,B03001_016E,Estimate!!Total:!!Hispanic or Latino:!!South American:,,39962,2527
+us-az-census-acs5-b03001-2024,state,04,Arizona,B03001,B03001_017E,Estimate!!Total:!!Hispanic or Latino:!!South American:!!Argentinean,,4367,906
+us-az-census-acs5-b03001-2024,state,04,Arizona,B03001,B03001_018E,Estimate!!Total:!!Hispanic or Latino:!!South American:!!Bolivian,,1091,335
+us-az-census-acs5-b03001-2024,state,04,Arizona,B03001,B03001_019E,Estimate!!Total:!!Hispanic or Latino:!!South American:!!Chilean,,2978,1037
+us-az-census-acs5-b03001-2024,state,04,Arizona,B03001,B03001_020E,Estimate!!Total:!!Hispanic or Latino:!!South American:!!Colombian,,13199,1389
+us-az-census-acs5-b03001-2024,state,04,Arizona,B03001,B03001_021E,Estimate!!Total:!!Hispanic or Latino:!!South American:!!Ecuadorian,,4296,828
+us-az-census-acs5-b03001-2024,state,04,Arizona,B03001,B03001_022E,Estimate!!Total:!!Hispanic or Latino:!!South American:!!Paraguayan,,228,179
+us-az-census-acs5-b03001-2024,state,04,Arizona,B03001,B03001_023E,Estimate!!Total:!!Hispanic or Latino:!!South American:!!Peruvian,,8451,1242
+us-az-census-acs5-b03001-2024,state,04,Arizona,B03001,B03001_024E,Estimate!!Total:!!Hispanic or Latino:!!South American:!!Uruguayan,,336,186
+us-az-census-acs5-b03001-2024,state,04,Arizona,B03001,B03001_025E,Estimate!!Total:!!Hispanic or Latino:!!South American:!!Venezuelan,,4386,950
+us-az-census-acs5-b03001-2024,state,04,Arizona,B03001,B03001_026E,Estimate!!Total:!!Hispanic or Latino:!!South American:!!Other South American,,630,421
+us-az-census-acs5-b03001-2024,state,04,Arizona,B03001,B03001_027E,Estimate!!Total:!!Hispanic or Latino:!!Other Hispanic or Latino:,,132924,4874
+us-az-census-acs5-b03001-2024,state,04,Arizona,B03001,B03001_028E,Estimate!!Total:!!Hispanic or Latino:!!Other Hispanic or Latino:!!Spaniard,,36325,3067
+us-az-census-acs5-b03001-2024,state,04,Arizona,B03001,B03001_029E,Estimate!!Total:!!Hispanic or Latino:!!Other Hispanic or Latino:!!Spanish,,32318,2444
+us-az-census-acs5-b03001-2024,state,04,Arizona,B03001,B03001_030E,Estimate!!Total:!!Hispanic or Latino:!!Other Hispanic or Latino:!!Spanish American,,622,296
+us-az-census-acs5-b03001-2024,state,04,Arizona,B03001,B03001_031E,Estimate!!Total:!!Hispanic or Latino:!!Other Hispanic or Latino:!!All other Hispanic or Latino,,63659,3746

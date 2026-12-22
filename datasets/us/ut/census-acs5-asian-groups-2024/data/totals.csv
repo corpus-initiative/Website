@@ -1,0 +1,70 @@
+corpus_source_id,level,geoid,place,table,variable,label,group,estimate,margin_of_error
+us-ut-census-acs5-b02015-b02018-2024,state,49,Utah,B02015,B02015_001E,Estimate!!Total:,,82950,1898
+us-ut-census-acs5-b02015-b02018-2024,state,49,Utah,B02015,B02015_002E,"Estimate!!Total:!!East Asian:!!Chinese, except Taiwanese",,14846,1372
+us-ut-census-acs5-b02015-b02018-2024,state,49,Utah,B02015,B02015_003E,Estimate!!Total:!!East Asian:!!Hmong,,991,487
+us-ut-census-acs5-b02015-b02018-2024,state,49,Utah,B02015,B02015_004E,Estimate!!Total:!!East Asian:!!Japanese,,6435,766
+us-ut-census-acs5-b02015-b02018-2024,state,49,Utah,B02015,B02015_005E,Estimate!!Total:!!East Asian:!!Korean,,6059,838
+us-ut-census-acs5-b02015-b02018-2024,state,49,Utah,B02015,B02015_006E,Estimate!!Total:!!East Asian:!!Mongolian,,903,462
+us-ut-census-acs5-b02015-b02018-2024,state,49,Utah,B02015,B02015_007E,Estimate!!Total:!!East Asian:!!Okinawan,,62,141
+us-ut-census-acs5-b02015-b02018-2024,state,49,Utah,B02015,B02015_008E,Estimate!!Total:!!East Asian:!!Taiwanese,,1263,371
+us-ut-census-acs5-b02015-b02018-2024,state,49,Utah,B02015,B02015_009E,Estimate!!Total:!!East Asian:!!Other East Asian,,0,129
+us-ut-census-acs5-b02015-b02018-2024,state,49,Utah,B02015,B02015_010E,Estimate!!Total:!!Southeast Asian:!!Burmese,,2157,982
+us-ut-census-acs5-b02015-b02018-2024,state,49,Utah,B02015,B02015_011E,Estimate!!Total:!!Southeast Asian:!!Cambodian,,2436,669
+us-ut-census-acs5-b02015-b02018-2024,state,49,Utah,B02015,B02015_012E,Estimate!!Total:!!Southeast Asian:!!Filipino,,10510,1240
+us-ut-census-acs5-b02015-b02018-2024,state,49,Utah,B02015,B02015_013E,Estimate!!Total:!!Southeast Asian:!!Indonesian,,387,189
+us-ut-census-acs5-b02015-b02018-2024,state,49,Utah,B02015,B02015_014E,Estimate!!Total:!!Southeast Asian:!!Laotian,,2428,506
+us-ut-census-acs5-b02015-b02018-2024,state,49,Utah,B02015,B02015_015E,Estimate!!Total:!!Southeast Asian:!!Malaysian,,180,187
+us-ut-census-acs5-b02015-b02018-2024,state,49,Utah,B02015,B02015_016E,Estimate!!Total:!!Southeast Asian:!!Mien,,0,129
+us-ut-census-acs5-b02015-b02018-2024,state,49,Utah,B02015,B02015_017E,Estimate!!Total:!!Southeast Asian:!!Singaporean,,21,130
+us-ut-census-acs5-b02015-b02018-2024,state,49,Utah,B02015,B02015_018E,Estimate!!Total:!!Southeast Asian:!!Thai,,1525,391
+us-ut-census-acs5-b02015-b02018-2024,state,49,Utah,B02015,B02015_019E,Estimate!!Total:!!Southeast Asian:!!Vietnamese,,9583,1294
+us-ut-census-acs5-b02015-b02018-2024,state,49,Utah,B02015,B02015_020E,Estimate!!Total:!!Southeast Asian:!!Other Southeast Asian,,0,129
+us-ut-census-acs5-b02015-b02018-2024,state,49,Utah,B02015,B02015_021E,Estimate!!Total:!!South Asian:!!Asian Indian,,12697,1644
+us-ut-census-acs5-b02015-b02018-2024,state,49,Utah,B02015,B02015_022E,Estimate!!Total:!!South Asian:!!Bangladeshi,,227,167
+us-ut-census-acs5-b02015-b02018-2024,state,49,Utah,B02015,B02015_023E,Estimate!!Total:!!South Asian:!!Bhutanese,,177,229
+us-ut-census-acs5-b02015-b02018-2024,state,49,Utah,B02015,B02015_024E,Estimate!!Total:!!South Asian:!!Nepalese,,2424,1085
+us-ut-census-acs5-b02015-b02018-2024,state,49,Utah,B02015,B02015_025E,Estimate!!Total:!!South Asian:!!Pakistani,,2475,826
+us-ut-census-acs5-b02015-b02018-2024,state,49,Utah,B02015,B02015_026E,Estimate!!Total:!!South Asian:!!Sikh,,0,129
+us-ut-census-acs5-b02015-b02018-2024,state,49,Utah,B02015,B02015_027E,Estimate!!Total:!!South Asian:!!Sri Lankan,,156,170
+us-ut-census-acs5-b02015-b02018-2024,state,49,Utah,B02015,B02015_028E,Estimate!!Total:!!South Asian:!!Other South Asian,,25,125
+us-ut-census-acs5-b02015-b02018-2024,state,49,Utah,B02015,B02015_029E,Estimate!!Total:!!Central Asian:!!Afghan,,826,477
+us-ut-census-acs5-b02015-b02018-2024,state,49,Utah,B02015,B02015_030E,Estimate!!Total:!!Central Asian:!!Kazakh,,168,167
+us-ut-census-acs5-b02015-b02018-2024,state,49,Utah,B02015,B02015_031E,Estimate!!Total:!!Central Asian:!!Uzbek,,22,125
+us-ut-census-acs5-b02015-b02018-2024,state,49,Utah,B02015,B02015_032E,Estimate!!Total:!!Central Asian:!!Other Central Asian,,51,131
+us-ut-census-acs5-b02015-b02018-2024,state,49,Utah,B02015,B02015_033E,"Estimate!!Total:!!Other Asian, specified",,36,134
+us-ut-census-acs5-b02015-b02018-2024,state,49,Utah,B02015,B02015_034E,"Estimate!!Total:!!Other Asian, not specified",,1439,469
+us-ut-census-acs5-b02015-b02018-2024,state,49,Utah,B02015,B02015_035E,Estimate!!Total:!!Two or more Asian,,2441,490
+us-ut-census-acs5-b02015-b02018-2024,state,49,Utah,B02018,B02018_001E,Estimate!!Total Groups Tallied:,,143674,1821
+us-ut-census-acs5-b02015-b02018-2024,state,49,Utah,B02018,B02018_002E,"Estimate!!Total Groups Tallied:!!East Asian:!!Chinese, except Taiwanese",,28073,2055
+us-ut-census-acs5-b02015-b02018-2024,state,49,Utah,B02018,B02018_003E,Estimate!!Total Groups Tallied:!!East Asian:!!Hmong,,1070,504
+us-ut-census-acs5-b02015-b02018-2024,state,49,Utah,B02018,B02018_004E,Estimate!!Total Groups Tallied:!!East Asian:!!Japanese,,20683,1468
+us-ut-census-acs5-b02015-b02018-2024,state,49,Utah,B02018,B02018_005E,Estimate!!Total Groups Tallied:!!East Asian:!!Korean,,12947,1364
+us-ut-census-acs5-b02015-b02018-2024,state,49,Utah,B02018,B02018_006E,Estimate!!Total Groups Tallied:!!East Asian:!!Mongolian,,1047,489
+us-ut-census-acs5-b02015-b02018-2024,state,49,Utah,B02018,B02018_007E,Estimate!!Total Groups Tallied:!!East Asian:!!Okinawan,,394,339
+us-ut-census-acs5-b02015-b02018-2024,state,49,Utah,B02018,B02018_008E,Estimate!!Total Groups Tallied:!!East Asian:!!Taiwanese,,1840,444
+us-ut-census-acs5-b02015-b02018-2024,state,49,Utah,B02018,B02018_009E,Estimate!!Total Groups Tallied:!!East Asian:!!Other East Asian,,0,129
+us-ut-census-acs5-b02015-b02018-2024,state,49,Utah,B02018,B02018_010E,Estimate!!Total Groups Tallied:!!Southeast Asian:!!Burmese,,2213,992
+us-ut-census-acs5-b02015-b02018-2024,state,49,Utah,B02018,B02018_011E,Estimate!!Total Groups Tallied:!!Southeast Asian:!!Cambodian,,3415,832
+us-ut-census-acs5-b02015-b02018-2024,state,49,Utah,B02018,B02018_012E,Estimate!!Total Groups Tallied:!!Southeast Asian:!!Filipino,,23998,1878
+us-ut-census-acs5-b02015-b02018-2024,state,49,Utah,B02018,B02018_013E,Estimate!!Total Groups Tallied:!!Southeast Asian:!!Indonesian,,1430,377
+us-ut-census-acs5-b02015-b02018-2024,state,49,Utah,B02018,B02018_014E,Estimate!!Total Groups Tallied:!!Southeast Asian:!!Laotian,,3141,571
+us-ut-census-acs5-b02015-b02018-2024,state,49,Utah,B02018,B02018_015E,Estimate!!Total Groups Tallied:!!Southeast Asian:!!Malaysian,,605,351
+us-ut-census-acs5-b02015-b02018-2024,state,49,Utah,B02018,B02018_016E,Estimate!!Total Groups Tallied:!!Southeast Asian:!!Mien,,5,127
+us-ut-census-acs5-b02015-b02018-2024,state,49,Utah,B02018,B02018_017E,Estimate!!Total Groups Tallied:!!Southeast Asian:!!Singaporean,,42,129
+us-ut-census-acs5-b02015-b02018-2024,state,49,Utah,B02018,B02018_018E,Estimate!!Total Groups Tallied:!!Southeast Asian:!!Thai,,3001,610
+us-ut-census-acs5-b02015-b02018-2024,state,49,Utah,B02018,B02018_019E,Estimate!!Total Groups Tallied:!!Southeast Asian:!!Vietnamese,,13115,1466
+us-ut-census-acs5-b02015-b02018-2024,state,49,Utah,B02018,B02018_020E,Estimate!!Total Groups Tallied:!!Southeast Asian:!!Other Southeast Asian,,23,130
+us-ut-census-acs5-b02015-b02018-2024,state,49,Utah,B02018,B02018_021E,Estimate!!Total Groups Tallied:!!South Asian:!!Asian Indian,,14854,1766
+us-ut-census-acs5-b02015-b02018-2024,state,49,Utah,B02018,B02018_022E,Estimate!!Total Groups Tallied:!!South Asian:!!Bangladeshi,,227,167
+us-ut-census-acs5-b02015-b02018-2024,state,49,Utah,B02018,B02018_023E,Estimate!!Total Groups Tallied:!!South Asian:!!Bhutanese,,177,229
+us-ut-census-acs5-b02015-b02018-2024,state,49,Utah,B02018,B02018_024E,Estimate!!Total Groups Tallied:!!South Asian:!!Nepalese,,2597,1121
+us-ut-census-acs5-b02015-b02018-2024,state,49,Utah,B02018,B02018_025E,Estimate!!Total Groups Tallied:!!South Asian:!!Pakistani,,2810,838
+us-ut-census-acs5-b02015-b02018-2024,state,49,Utah,B02018,B02018_026E,Estimate!!Total Groups Tallied:!!South Asian:!!Sikh,,0,129
+us-ut-census-acs5-b02015-b02018-2024,state,49,Utah,B02018,B02018_027E,Estimate!!Total Groups Tallied:!!South Asian:!!Sri Lankan,,170,173
+us-ut-census-acs5-b02015-b02018-2024,state,49,Utah,B02018,B02018_028E,Estimate!!Total Groups Tallied:!!South Asian:!!Other South Asian,,25,125
+us-ut-census-acs5-b02015-b02018-2024,state,49,Utah,B02018,B02018_029E,Estimate!!Total Groups Tallied:!!Central Asian:!!Afghan,,1339,617
+us-ut-census-acs5-b02015-b02018-2024,state,49,Utah,B02018,B02018_030E,Estimate!!Total Groups Tallied:!!Central Asian:!!Kazakh,,184,171
+us-ut-census-acs5-b02015-b02018-2024,state,49,Utah,B02018,B02018_031E,Estimate!!Total Groups Tallied:!!Central Asian:!!Uzbek,,67,135
+us-ut-census-acs5-b02015-b02018-2024,state,49,Utah,B02018,B02018_032E,Estimate!!Total Groups Tallied:!!Central Asian:!!Other Central Asian,,139,145
+us-ut-census-acs5-b02015-b02018-2024,state,49,Utah,B02018,B02018_033E,"Estimate!!Total Groups Tallied:!!Other Asian, specified",,84,142
+us-ut-census-acs5-b02015-b02018-2024,state,49,Utah,B02018,B02018_034E,"Estimate!!Total Groups Tallied:!!Other Asian, not specified",,3959,763

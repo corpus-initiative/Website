@@ -1,0 +1,217 @@
+corpus_source_id,level,geoid,place,table,variable,label,group,estimate,margin_of_error
+us-co-census-acs5-c23002-race-2024,state,08,Colorado,C23002B,C23002B_001E,Estimate!!Total:,Black or African American alone,187453,2420
+us-co-census-acs5-c23002-race-2024,state,08,Colorado,C23002B,C23002B_002E,Estimate!!Total:!!Male:,Black or African American alone,100860,1699
+us-co-census-acs5-c23002-race-2024,state,08,Colorado,C23002B,C23002B_003E,Estimate!!Total:!!Male:!!16 to 64 years:,Black or African American alone,89518,1677
+us-co-census-acs5-c23002-race-2024,state,08,Colorado,C23002B,C23002B_004E,Estimate!!Total:!!Male:!!16 to 64 years:!!In labor force:,Black or African American alone,70267,1785
+us-co-census-acs5-c23002-race-2024,state,08,Colorado,C23002B,C23002B_005E,Estimate!!Total:!!Male:!!16 to 64 years:!!In labor force:!!In Armed Forces,Black or African American alone,4019,597
+us-co-census-acs5-c23002-race-2024,state,08,Colorado,C23002B,C23002B_006E,Estimate!!Total:!!Male:!!16 to 64 years:!!In labor force:!!Civilian:,Black or African American alone,66248,1837
+us-co-census-acs5-c23002-race-2024,state,08,Colorado,C23002B,C23002B_007E,Estimate!!Total:!!Male:!!16 to 64 years:!!In labor force:!!Civilian:!!Employed,Black or African American alone,60926,1787
+us-co-census-acs5-c23002-race-2024,state,08,Colorado,C23002B,C23002B_008E,Estimate!!Total:!!Male:!!16 to 64 years:!!In labor force:!!Civilian:!!Unemployed,Black or African American alone,5322,748
+us-co-census-acs5-c23002-race-2024,state,08,Colorado,C23002B,C23002B_009E,Estimate!!Total:!!Male:!!16 to 64 years:!!Not in labor force,Black or African American alone,19251,1145
+us-co-census-acs5-c23002-race-2024,state,08,Colorado,C23002B,C23002B_010E,Estimate!!Total:!!Male:!!65 years and over:,Black or African American alone,11342,301
+us-co-census-acs5-c23002-race-2024,state,08,Colorado,C23002B,C23002B_011E,Estimate!!Total:!!Male:!!65 years and over:!!In labor force:,Black or African American alone,3539,405
+us-co-census-acs5-c23002-race-2024,state,08,Colorado,C23002B,C23002B_012E,Estimate!!Total:!!Male:!!65 years and over:!!In labor force:!!Employed,Black or African American alone,3409,402
+us-co-census-acs5-c23002-race-2024,state,08,Colorado,C23002B,C23002B_013E,Estimate!!Total:!!Male:!!65 years and over:!!In labor force:!!Unemployed,Black or African American alone,130,191
+us-co-census-acs5-c23002-race-2024,state,08,Colorado,C23002B,C23002B_014E,Estimate!!Total:!!Male:!!65 years and over:!!Not in labor force,Black or African American alone,7803,444
+us-co-census-acs5-c23002-race-2024,state,08,Colorado,C23002B,C23002B_015E,Estimate!!Total:!!Female:,Black or African American alone,86593,1504
+us-co-census-acs5-c23002-race-2024,state,08,Colorado,C23002B,C23002B_016E,Estimate!!Total:!!Female:!!16 to 64 years:,Black or African American alone,73345,1496
+us-co-census-acs5-c23002-race-2024,state,08,Colorado,C23002B,C23002B_017E,Estimate!!Total:!!Female:!!16 to 64 years:!!In labor force:,Black or African American alone,57401,1485
+us-co-census-acs5-c23002-race-2024,state,08,Colorado,C23002B,C23002B_018E,Estimate!!Total:!!Female:!!16 to 64 years:!!In labor force:!!In Armed Forces,Black or African American alone,821,370
+us-co-census-acs5-c23002-race-2024,state,08,Colorado,C23002B,C23002B_019E,Estimate!!Total:!!Female:!!16 to 64 years:!!In labor force:!!Civilian:,Black or African American alone,56580,1487
+us-co-census-acs5-c23002-race-2024,state,08,Colorado,C23002B,C23002B_020E,Estimate!!Total:!!Female:!!16 to 64 years:!!In labor force:!!Civilian:!!Employed,Black or African American alone,51225,1485
+us-co-census-acs5-c23002-race-2024,state,08,Colorado,C23002B,C23002B_021E,Estimate!!Total:!!Female:!!16 to 64 years:!!In labor force:!!Civilian:!!Unemployed,Black or African American alone,5355,813
+us-co-census-acs5-c23002-race-2024,state,08,Colorado,C23002B,C23002B_022E,Estimate!!Total:!!Female:!!16 to 64 years:!!Not in labor force,Black or African American alone,15944,1116
+us-co-census-acs5-c23002-race-2024,state,08,Colorado,C23002B,C23002B_023E,Estimate!!Total:!!Female:!!65 years and over:,Black or African American alone,13248,296
+us-co-census-acs5-c23002-race-2024,state,08,Colorado,C23002B,C23002B_024E,Estimate!!Total:!!Female:!!65 years and over:!!In labor force:,Black or African American alone,3102,435
+us-co-census-acs5-c23002-race-2024,state,08,Colorado,C23002B,C23002B_025E,Estimate!!Total:!!Female:!!65 years and over:!!In labor force:!!Employed,Black or African American alone,3006,438
+us-co-census-acs5-c23002-race-2024,state,08,Colorado,C23002B,C23002B_026E,Estimate!!Total:!!Female:!!65 years and over:!!In labor force:!!Unemployed,Black or African American alone,96,196
+us-co-census-acs5-c23002-race-2024,state,08,Colorado,C23002B,C23002B_027E,Estimate!!Total:!!Female:!!65 years and over:!!Not in labor force,Black or African American alone,10146,484
+us-co-census-acs5-c23002-race-2024,state,08,Colorado,C23002C,C23002C_001E,Estimate!!Total:,American Indian and Alaska Native alone,49135,2176
+us-co-census-acs5-c23002-race-2024,state,08,Colorado,C23002C,C23002C_002E,Estimate!!Total:!!Male:,American Indian and Alaska Native alone,25863,1400
+us-co-census-acs5-c23002-race-2024,state,08,Colorado,C23002C,C23002C_003E,Estimate!!Total:!!Male:!!16 to 64 years:,American Indian and Alaska Native alone,23013,1350
+us-co-census-acs5-c23002-race-2024,state,08,Colorado,C23002C,C23002C_004E,Estimate!!Total:!!Male:!!16 to 64 years:!!In labor force:,American Indian and Alaska Native alone,17171,1140
+us-co-census-acs5-c23002-race-2024,state,08,Colorado,C23002C,C23002C_005E,Estimate!!Total:!!Male:!!16 to 64 years:!!In labor force:!!In Armed Forces,American Indian and Alaska Native alone,313,225
+us-co-census-acs5-c23002-race-2024,state,08,Colorado,C23002C,C23002C_006E,Estimate!!Total:!!Male:!!16 to 64 years:!!In labor force:!!Civilian:,American Indian and Alaska Native alone,16858,1141
+us-co-census-acs5-c23002-race-2024,state,08,Colorado,C23002C,C23002C_007E,Estimate!!Total:!!Male:!!16 to 64 years:!!In labor force:!!Civilian:!!Employed,American Indian and Alaska Native alone,15954,1118
+us-co-census-acs5-c23002-race-2024,state,08,Colorado,C23002C,C23002C_008E,Estimate!!Total:!!Male:!!16 to 64 years:!!In labor force:!!Civilian:!!Unemployed,American Indian and Alaska Native alone,904,260
+us-co-census-acs5-c23002-race-2024,state,08,Colorado,C23002C,C23002C_009E,Estimate!!Total:!!Male:!!16 to 64 years:!!Not in labor force,American Indian and Alaska Native alone,5842,622
+us-co-census-acs5-c23002-race-2024,state,08,Colorado,C23002C,C23002C_010E,Estimate!!Total:!!Male:!!65 years and over:,American Indian and Alaska Native alone,2850,341
+us-co-census-acs5-c23002-race-2024,state,08,Colorado,C23002C,C23002C_011E,Estimate!!Total:!!Male:!!65 years and over:!!In labor force:,American Indian and Alaska Native alone,517,211
+us-co-census-acs5-c23002-race-2024,state,08,Colorado,C23002C,C23002C_012E,Estimate!!Total:!!Male:!!65 years and over:!!In labor force:!!Employed,American Indian and Alaska Native alone,497,210
+us-co-census-acs5-c23002-race-2024,state,08,Colorado,C23002C,C23002C_013E,Estimate!!Total:!!Male:!!65 years and over:!!In labor force:!!Unemployed,American Indian and Alaska Native alone,20,185
+us-co-census-acs5-c23002-race-2024,state,08,Colorado,C23002C,C23002C_014E,Estimate!!Total:!!Male:!!65 years and over:!!Not in labor force,American Indian and Alaska Native alone,2333,312
+us-co-census-acs5-c23002-race-2024,state,08,Colorado,C23002C,C23002C_015E,Estimate!!Total:!!Female:,American Indian and Alaska Native alone,23272,1197
+us-co-census-acs5-c23002-race-2024,state,08,Colorado,C23002C,C23002C_016E,Estimate!!Total:!!Female:!!16 to 64 years:,American Indian and Alaska Native alone,20034,1137
+us-co-census-acs5-c23002-race-2024,state,08,Colorado,C23002C,C23002C_017E,Estimate!!Total:!!Female:!!16 to 64 years:!!In labor force:,American Indian and Alaska Native alone,13836,930
+us-co-census-acs5-c23002-race-2024,state,08,Colorado,C23002C,C23002C_018E,Estimate!!Total:!!Female:!!16 to 64 years:!!In labor force:!!In Armed Forces,American Indian and Alaska Native alone,15,188
+us-co-census-acs5-c23002-race-2024,state,08,Colorado,C23002C,C23002C_019E,Estimate!!Total:!!Female:!!16 to 64 years:!!In labor force:!!Civilian:,American Indian and Alaska Native alone,13821,928
+us-co-census-acs5-c23002-race-2024,state,08,Colorado,C23002C,C23002C_020E,Estimate!!Total:!!Female:!!16 to 64 years:!!In labor force:!!Civilian:!!Employed,American Indian and Alaska Native alone,12942,888
+us-co-census-acs5-c23002-race-2024,state,08,Colorado,C23002C,C23002C_021E,Estimate!!Total:!!Female:!!16 to 64 years:!!In labor force:!!Civilian:!!Unemployed,American Indian and Alaska Native alone,879,294
+us-co-census-acs5-c23002-race-2024,state,08,Colorado,C23002C,C23002C_022E,Estimate!!Total:!!Female:!!16 to 64 years:!!Not in labor force,American Indian and Alaska Native alone,6198,643
+us-co-census-acs5-c23002-race-2024,state,08,Colorado,C23002C,C23002C_023E,Estimate!!Total:!!Female:!!65 years and over:,American Indian and Alaska Native alone,3238,353
+us-co-census-acs5-c23002-race-2024,state,08,Colorado,C23002C,C23002C_024E,Estimate!!Total:!!Female:!!65 years and over:!!In labor force:,American Indian and Alaska Native alone,512,194
+us-co-census-acs5-c23002-race-2024,state,08,Colorado,C23002C,C23002C_025E,Estimate!!Total:!!Female:!!65 years and over:!!In labor force:!!Employed,American Indian and Alaska Native alone,469,191
+us-co-census-acs5-c23002-race-2024,state,08,Colorado,C23002C,C23002C_026E,Estimate!!Total:!!Female:!!65 years and over:!!In labor force:!!Unemployed,American Indian and Alaska Native alone,43,190
+us-co-census-acs5-c23002-race-2024,state,08,Colorado,C23002C,C23002C_027E,Estimate!!Total:!!Female:!!65 years and over:!!Not in labor force,American Indian and Alaska Native alone,2726,333
+us-co-census-acs5-c23002-race-2024,state,08,Colorado,C23002D,C23002D_001E,Estimate!!Total:,Asian alone,162411,1851
+us-co-census-acs5-c23002-race-2024,state,08,Colorado,C23002D,C23002D_002E,Estimate!!Total:!!Male:,Asian alone,74240,1170
+us-co-census-acs5-c23002-race-2024,state,08,Colorado,C23002D,C23002D_003E,Estimate!!Total:!!Male:!!16 to 64 years:,Asian alone,65423,1145
+us-co-census-acs5-c23002-race-2024,state,08,Colorado,C23002D,C23002D_004E,Estimate!!Total:!!Male:!!16 to 64 years:!!In labor force:,Asian alone,55171,1140
+us-co-census-acs5-c23002-race-2024,state,08,Colorado,C23002D,C23002D_005E,Estimate!!Total:!!Male:!!16 to 64 years:!!In labor force:!!In Armed Forces,Asian alone,1552,354
+us-co-census-acs5-c23002-race-2024,state,08,Colorado,C23002D,C23002D_006E,Estimate!!Total:!!Male:!!16 to 64 years:!!In labor force:!!Civilian:,Asian alone,53619,1128
+us-co-census-acs5-c23002-race-2024,state,08,Colorado,C23002D,C23002D_007E,Estimate!!Total:!!Male:!!16 to 64 years:!!In labor force:!!Civilian:!!Employed,Asian alone,51477,1108
+us-co-census-acs5-c23002-race-2024,state,08,Colorado,C23002D,C23002D_008E,Estimate!!Total:!!Male:!!16 to 64 years:!!In labor force:!!Civilian:!!Unemployed,Asian alone,2142,423
+us-co-census-acs5-c23002-race-2024,state,08,Colorado,C23002D,C23002D_009E,Estimate!!Total:!!Male:!!16 to 64 years:!!Not in labor force,Asian alone,10252,758
+us-co-census-acs5-c23002-race-2024,state,08,Colorado,C23002D,C23002D_010E,Estimate!!Total:!!Male:!!65 years and over:,Asian alone,8817,315
+us-co-census-acs5-c23002-race-2024,state,08,Colorado,C23002D,C23002D_011E,Estimate!!Total:!!Male:!!65 years and over:!!In labor force:,Asian alone,2231,357
+us-co-census-acs5-c23002-race-2024,state,08,Colorado,C23002D,C23002D_012E,Estimate!!Total:!!Male:!!65 years and over:!!In labor force:!!Employed,Asian alone,2169,357
+us-co-census-acs5-c23002-race-2024,state,08,Colorado,C23002D,C23002D_013E,Estimate!!Total:!!Male:!!65 years and over:!!In labor force:!!Unemployed,Asian alone,62,183
+us-co-census-acs5-c23002-race-2024,state,08,Colorado,C23002D,C23002D_014E,Estimate!!Total:!!Male:!!65 years and over:!!Not in labor force,Asian alone,6586,376
+us-co-census-acs5-c23002-race-2024,state,08,Colorado,C23002D,C23002D_015E,Estimate!!Total:!!Female:,Asian alone,88171,1218
+us-co-census-acs5-c23002-race-2024,state,08,Colorado,C23002D,C23002D_016E,Estimate!!Total:!!Female:!!16 to 64 years:,Asian alone,75030,1175
+us-co-census-acs5-c23002-race-2024,state,08,Colorado,C23002D,C23002D_017E,Estimate!!Total:!!Female:!!16 to 64 years:!!In labor force:,Asian alone,55927,1241
+us-co-census-acs5-c23002-race-2024,state,08,Colorado,C23002D,C23002D_018E,Estimate!!Total:!!Female:!!16 to 64 years:!!In labor force:!!In Armed Forces,Asian alone,471,243
+us-co-census-acs5-c23002-race-2024,state,08,Colorado,C23002D,C23002D_019E,Estimate!!Total:!!Female:!!16 to 64 years:!!In labor force:!!Civilian:,Asian alone,55456,1230
+us-co-census-acs5-c23002-race-2024,state,08,Colorado,C23002D,C23002D_020E,Estimate!!Total:!!Female:!!16 to 64 years:!!In labor force:!!Civilian:!!Employed,Asian alone,53046,1237
+us-co-census-acs5-c23002-race-2024,state,08,Colorado,C23002D,C23002D_021E,Estimate!!Total:!!Female:!!16 to 64 years:!!In labor force:!!Civilian:!!Unemployed,Asian alone,2410,418
+us-co-census-acs5-c23002-race-2024,state,08,Colorado,C23002D,C23002D_022E,Estimate!!Total:!!Female:!!16 to 64 years:!!Not in labor force,Asian alone,19103,896
+us-co-census-acs5-c23002-race-2024,state,08,Colorado,C23002D,C23002D_023E,Estimate!!Total:!!Female:!!65 years and over:,Asian alone,13141,319
+us-co-census-acs5-c23002-race-2024,state,08,Colorado,C23002D,C23002D_024E,Estimate!!Total:!!Female:!!65 years and over:!!In labor force:,Asian alone,1992,339
+us-co-census-acs5-c23002-race-2024,state,08,Colorado,C23002D,C23002D_025E,Estimate!!Total:!!Female:!!65 years and over:!!In labor force:!!Employed,Asian alone,1879,336
+us-co-census-acs5-c23002-race-2024,state,08,Colorado,C23002D,C23002D_026E,Estimate!!Total:!!Female:!!65 years and over:!!In labor force:!!Unemployed,Asian alone,113,191
+us-co-census-acs5-c23002-race-2024,state,08,Colorado,C23002D,C23002D_027E,Estimate!!Total:!!Female:!!65 years and over:!!Not in labor force,Asian alone,11149,387
+us-co-census-acs5-c23002-race-2024,state,08,Colorado,C23002E,C23002E_001E,Estimate!!Total:,Native Hawaiian and Other Pacific Islander alone,7180,679
+us-co-census-acs5-c23002-race-2024,state,08,Colorado,C23002E,C23002E_002E,Estimate!!Total:!!Male:,Native Hawaiian and Other Pacific Islander alone,3850,535
+us-co-census-acs5-c23002-race-2024,state,08,Colorado,C23002E,C23002E_003E,Estimate!!Total:!!Male:!!16 to 64 years:,Native Hawaiian and Other Pacific Islander alone,3602,531
+us-co-census-acs5-c23002-race-2024,state,08,Colorado,C23002E,C23002E_004E,Estimate!!Total:!!Male:!!16 to 64 years:!!In labor force:,Native Hawaiian and Other Pacific Islander alone,3055,506
+us-co-census-acs5-c23002-race-2024,state,08,Colorado,C23002E,C23002E_005E,Estimate!!Total:!!Male:!!16 to 64 years:!!In labor force:!!In Armed Forces,Native Hawaiian and Other Pacific Islander alone,246,217
+us-co-census-acs5-c23002-race-2024,state,08,Colorado,C23002E,C23002E_006E,Estimate!!Total:!!Male:!!16 to 64 years:!!In labor force:!!Civilian:,Native Hawaiian and Other Pacific Islander alone,2809,499
+us-co-census-acs5-c23002-race-2024,state,08,Colorado,C23002E,C23002E_007E,Estimate!!Total:!!Male:!!16 to 64 years:!!In labor force:!!Civilian:!!Employed,Native Hawaiian and Other Pacific Islander alone,2706,493
+us-co-census-acs5-c23002-race-2024,state,08,Colorado,C23002E,C23002E_008E,Estimate!!Total:!!Male:!!16 to 64 years:!!In labor force:!!Civilian:!!Unemployed,Native Hawaiian and Other Pacific Islander alone,103,185
+us-co-census-acs5-c23002-race-2024,state,08,Colorado,C23002E,C23002E_009E,Estimate!!Total:!!Male:!!16 to 64 years:!!Not in labor force,Native Hawaiian and Other Pacific Islander alone,547,222
+us-co-census-acs5-c23002-race-2024,state,08,Colorado,C23002E,C23002E_010E,Estimate!!Total:!!Male:!!65 years and over:,Native Hawaiian and Other Pacific Islander alone,248,203
+us-co-census-acs5-c23002-race-2024,state,08,Colorado,C23002E,C23002E_011E,Estimate!!Total:!!Male:!!65 years and over:!!In labor force:,Native Hawaiian and Other Pacific Islander alone,66,185
+us-co-census-acs5-c23002-race-2024,state,08,Colorado,C23002E,C23002E_012E,Estimate!!Total:!!Male:!!65 years and over:!!In labor force:!!Employed,Native Hawaiian and Other Pacific Islander alone,34,184
+us-co-census-acs5-c23002-race-2024,state,08,Colorado,C23002E,C23002E_013E,Estimate!!Total:!!Male:!!65 years and over:!!In labor force:!!Unemployed,Native Hawaiian and Other Pacific Islander alone,32,188
+us-co-census-acs5-c23002-race-2024,state,08,Colorado,C23002E,C23002E_014E,Estimate!!Total:!!Male:!!65 years and over:!!Not in labor force,Native Hawaiian and Other Pacific Islander alone,182,206
+us-co-census-acs5-c23002-race-2024,state,08,Colorado,C23002E,C23002E_015E,Estimate!!Total:!!Female:,Native Hawaiian and Other Pacific Islander alone,3330,426
+us-co-census-acs5-c23002-race-2024,state,08,Colorado,C23002E,C23002E_016E,Estimate!!Total:!!Female:!!16 to 64 years:,Native Hawaiian and Other Pacific Islander alone,2478,352
+us-co-census-acs5-c23002-race-2024,state,08,Colorado,C23002E,C23002E_017E,Estimate!!Total:!!Female:!!16 to 64 years:!!In labor force:,Native Hawaiian and Other Pacific Islander alone,1777,309
+us-co-census-acs5-c23002-race-2024,state,08,Colorado,C23002E,C23002E_018E,Estimate!!Total:!!Female:!!16 to 64 years:!!In labor force:!!In Armed Forces,Native Hawaiian and Other Pacific Islander alone,65,193
+us-co-census-acs5-c23002-race-2024,state,08,Colorado,C23002E,C23002E_019E,Estimate!!Total:!!Female:!!16 to 64 years:!!In labor force:!!Civilian:,Native Hawaiian and Other Pacific Islander alone,1712,304
+us-co-census-acs5-c23002-race-2024,state,08,Colorado,C23002E,C23002E_020E,Estimate!!Total:!!Female:!!16 to 64 years:!!In labor force:!!Civilian:!!Employed,Native Hawaiian and Other Pacific Islander alone,1653,303
+us-co-census-acs5-c23002-race-2024,state,08,Colorado,C23002E,C23002E_021E,Estimate!!Total:!!Female:!!16 to 64 years:!!In labor force:!!Civilian:!!Unemployed,Native Hawaiian and Other Pacific Islander alone,59,185
+us-co-census-acs5-c23002-race-2024,state,08,Colorado,C23002E,C23002E_022E,Estimate!!Total:!!Female:!!16 to 64 years:!!Not in labor force,Native Hawaiian and Other Pacific Islander alone,701,246
+us-co-census-acs5-c23002-race-2024,state,08,Colorado,C23002E,C23002E_023E,Estimate!!Total:!!Female:!!65 years and over:,Native Hawaiian and Other Pacific Islander alone,852,271
+us-co-census-acs5-c23002-race-2024,state,08,Colorado,C23002E,C23002E_024E,Estimate!!Total:!!Female:!!65 years and over:!!In labor force:,Native Hawaiian and Other Pacific Islander alone,177,186
+us-co-census-acs5-c23002-race-2024,state,08,Colorado,C23002E,C23002E_025E,Estimate!!Total:!!Female:!!65 years and over:!!In labor force:!!Employed,Native Hawaiian and Other Pacific Islander alone,177,186
+us-co-census-acs5-c23002-race-2024,state,08,Colorado,C23002E,C23002E_026E,Estimate!!Total:!!Female:!!65 years and over:!!In labor force:!!Unemployed,Native Hawaiian and Other Pacific Islander alone,0,189
+us-co-census-acs5-c23002-race-2024,state,08,Colorado,C23002E,C23002E_027E,Estimate!!Total:!!Female:!!65 years and over:!!Not in labor force,Native Hawaiian and Other Pacific Islander alone,675,264
+us-co-census-acs5-c23002-race-2024,state,08,Colorado,C23002F,C23002F_001E,Estimate!!Total:,Some other race alone,276551,6136
+us-co-census-acs5-c23002-race-2024,state,08,Colorado,C23002F,C23002F_002E,Estimate!!Total:!!Male:,Some other race alone,145842,3748
+us-co-census-acs5-c23002-race-2024,state,08,Colorado,C23002F,C23002F_003E,Estimate!!Total:!!Male:!!16 to 64 years:,Some other race alone,130253,3651
+us-co-census-acs5-c23002-race-2024,state,08,Colorado,C23002F,C23002F_004E,Estimate!!Total:!!Male:!!16 to 64 years:!!In labor force:,Some other race alone,109000,3274
+us-co-census-acs5-c23002-race-2024,state,08,Colorado,C23002F,C23002F_005E,Estimate!!Total:!!Male:!!16 to 64 years:!!In labor force:!!In Armed Forces,Some other race alone,1324,391
+us-co-census-acs5-c23002-race-2024,state,08,Colorado,C23002F,C23002F_006E,Estimate!!Total:!!Male:!!16 to 64 years:!!In labor force:!!Civilian:,Some other race alone,107676,3284
+us-co-census-acs5-c23002-race-2024,state,08,Colorado,C23002F,C23002F_007E,Estimate!!Total:!!Male:!!16 to 64 years:!!In labor force:!!Civilian:!!Employed,Some other race alone,102053,3164
+us-co-census-acs5-c23002-race-2024,state,08,Colorado,C23002F,C23002F_008E,Estimate!!Total:!!Male:!!16 to 64 years:!!In labor force:!!Civilian:!!Unemployed,Some other race alone,5623,729
+us-co-census-acs5-c23002-race-2024,state,08,Colorado,C23002F,C23002F_009E,Estimate!!Total:!!Male:!!16 to 64 years:!!Not in labor force,Some other race alone,21253,1329
+us-co-census-acs5-c23002-race-2024,state,08,Colorado,C23002F,C23002F_010E,Estimate!!Total:!!Male:!!65 years and over:,Some other race alone,15589,891
+us-co-census-acs5-c23002-race-2024,state,08,Colorado,C23002F,C23002F_011E,Estimate!!Total:!!Male:!!65 years and over:!!In labor force:,Some other race alone,5171,706
+us-co-census-acs5-c23002-race-2024,state,08,Colorado,C23002F,C23002F_012E,Estimate!!Total:!!Male:!!65 years and over:!!In labor force:!!Employed,Some other race alone,5045,707
+us-co-census-acs5-c23002-race-2024,state,08,Colorado,C23002F,C23002F_013E,Estimate!!Total:!!Male:!!65 years and over:!!In labor force:!!Unemployed,Some other race alone,126,221
+us-co-census-acs5-c23002-race-2024,state,08,Colorado,C23002F,C23002F_014E,Estimate!!Total:!!Male:!!65 years and over:!!Not in labor force,Some other race alone,10418,832
+us-co-census-acs5-c23002-race-2024,state,08,Colorado,C23002F,C23002F_015E,Estimate!!Total:!!Female:,Some other race alone,130709,3389
+us-co-census-acs5-c23002-race-2024,state,08,Colorado,C23002F,C23002F_016E,Estimate!!Total:!!Female:!!16 to 64 years:,Some other race alone,111695,3202
+us-co-census-acs5-c23002-race-2024,state,08,Colorado,C23002F,C23002F_017E,Estimate!!Total:!!Female:!!16 to 64 years:!!In labor force:,Some other race alone,77766,2615
+us-co-census-acs5-c23002-race-2024,state,08,Colorado,C23002F,C23002F_018E,Estimate!!Total:!!Female:!!16 to 64 years:!!In labor force:!!In Armed Forces,Some other race alone,346,254
+us-co-census-acs5-c23002-race-2024,state,08,Colorado,C23002F,C23002F_019E,Estimate!!Total:!!Female:!!16 to 64 years:!!In labor force:!!Civilian:,Some other race alone,77420,2608
+us-co-census-acs5-c23002-race-2024,state,08,Colorado,C23002F,C23002F_020E,Estimate!!Total:!!Female:!!16 to 64 years:!!In labor force:!!Civilian:!!Employed,Some other race alone,72903,2502
+us-co-census-acs5-c23002-race-2024,state,08,Colorado,C23002F,C23002F_021E,Estimate!!Total:!!Female:!!16 to 64 years:!!In labor force:!!Civilian:!!Unemployed,Some other race alone,4517,649
+us-co-census-acs5-c23002-race-2024,state,08,Colorado,C23002F,C23002F_022E,Estimate!!Total:!!Female:!!16 to 64 years:!!Not in labor force,Some other race alone,33929,1717
+us-co-census-acs5-c23002-race-2024,state,08,Colorado,C23002F,C23002F_023E,Estimate!!Total:!!Female:!!65 years and over:,Some other race alone,19014,969
+us-co-census-acs5-c23002-race-2024,state,08,Colorado,C23002F,C23002F_024E,Estimate!!Total:!!Female:!!65 years and over:!!In labor force:,Some other race alone,3453,548
+us-co-census-acs5-c23002-race-2024,state,08,Colorado,C23002F,C23002F_025E,Estimate!!Total:!!Female:!!65 years and over:!!In labor force:!!Employed,Some other race alone,3298,548
+us-co-census-acs5-c23002-race-2024,state,08,Colorado,C23002F,C23002F_026E,Estimate!!Total:!!Female:!!65 years and over:!!In labor force:!!Unemployed,Some other race alone,155,185
+us-co-census-acs5-c23002-race-2024,state,08,Colorado,C23002F,C23002F_027E,Estimate!!Total:!!Female:!!65 years and over:!!Not in labor force,Some other race alone,15561,978
+us-co-census-acs5-c23002-race-2024,state,08,Colorado,C23002G,C23002G_001E,Estimate!!Total:,Two or more races,619517,7376
+us-co-census-acs5-c23002-race-2024,state,08,Colorado,C23002G,C23002G_002E,Estimate!!Total:!!Male:,Two or more races,317673,4539
+us-co-census-acs5-c23002-race-2024,state,08,Colorado,C23002G,C23002G_003E,Estimate!!Total:!!Male:!!16 to 64 years:,Two or more races,288247,4389
+us-co-census-acs5-c23002-race-2024,state,08,Colorado,C23002G,C23002G_004E,Estimate!!Total:!!Male:!!16 to 64 years:!!In labor force:,Two or more races,235278,3960
+us-co-census-acs5-c23002-race-2024,state,08,Colorado,C23002G,C23002G_005E,Estimate!!Total:!!Male:!!16 to 64 years:!!In labor force:!!In Armed Forces,Two or more races,5330,677
+us-co-census-acs5-c23002-race-2024,state,08,Colorado,C23002G,C23002G_006E,Estimate!!Total:!!Male:!!16 to 64 years:!!In labor force:!!Civilian:,Two or more races,229948,3944
+us-co-census-acs5-c23002-race-2024,state,08,Colorado,C23002G,C23002G_007E,Estimate!!Total:!!Male:!!16 to 64 years:!!In labor force:!!Civilian:!!Employed,Two or more races,217104,3778
+us-co-census-acs5-c23002-race-2024,state,08,Colorado,C23002G,C23002G_008E,Estimate!!Total:!!Male:!!16 to 64 years:!!In labor force:!!Civilian:!!Unemployed,Two or more races,12844,1145
+us-co-census-acs5-c23002-race-2024,state,08,Colorado,C23002G,C23002G_009E,Estimate!!Total:!!Male:!!16 to 64 years:!!Not in labor force,Two or more races,52969,1977
+us-co-census-acs5-c23002-race-2024,state,08,Colorado,C23002G,C23002G_010E,Estimate!!Total:!!Male:!!65 years and over:,Two or more races,29426,1084
+us-co-census-acs5-c23002-race-2024,state,08,Colorado,C23002G,C23002G_011E,Estimate!!Total:!!Male:!!65 years and over:!!In labor force:,Two or more races,7517,636
+us-co-census-acs5-c23002-race-2024,state,08,Colorado,C23002G,C23002G_012E,Estimate!!Total:!!Male:!!65 years and over:!!In labor force:!!Employed,Two or more races,7237,619
+us-co-census-acs5-c23002-race-2024,state,08,Colorado,C23002G,C23002G_013E,Estimate!!Total:!!Male:!!65 years and over:!!In labor force:!!Unemployed,Two or more races,280,216
+us-co-census-acs5-c23002-race-2024,state,08,Colorado,C23002G,C23002G_014E,Estimate!!Total:!!Male:!!65 years and over:!!Not in labor force,Two or more races,21909,1004
+us-co-census-acs5-c23002-race-2024,state,08,Colorado,C23002G,C23002G_015E,Estimate!!Total:!!Female:,Two or more races,301844,4310
+us-co-census-acs5-c23002-race-2024,state,08,Colorado,C23002G,C23002G_016E,Estimate!!Total:!!Female:!!16 to 64 years:,Two or more races,268274,4059
+us-co-census-acs5-c23002-race-2024,state,08,Colorado,C23002G,C23002G_017E,Estimate!!Total:!!Female:!!16 to 64 years:!!In labor force:,Two or more races,192257,3565
+us-co-census-acs5-c23002-race-2024,state,08,Colorado,C23002G,C23002G_018E,Estimate!!Total:!!Female:!!16 to 64 years:!!In labor force:!!In Armed Forces,Two or more races,864,284
+us-co-census-acs5-c23002-race-2024,state,08,Colorado,C23002G,C23002G_019E,Estimate!!Total:!!Female:!!16 to 64 years:!!In labor force:!!Civilian:,Two or more races,191393,3539
+us-co-census-acs5-c23002-race-2024,state,08,Colorado,C23002G,C23002G_020E,Estimate!!Total:!!Female:!!16 to 64 years:!!In labor force:!!Civilian:!!Employed,Two or more races,180245,3502
+us-co-census-acs5-c23002-race-2024,state,08,Colorado,C23002G,C23002G_021E,Estimate!!Total:!!Female:!!16 to 64 years:!!In labor force:!!Civilian:!!Unemployed,Two or more races,11148,968
+us-co-census-acs5-c23002-race-2024,state,08,Colorado,C23002G,C23002G_022E,Estimate!!Total:!!Female:!!16 to 64 years:!!Not in labor force,Two or more races,76017,2442
+us-co-census-acs5-c23002-race-2024,state,08,Colorado,C23002G,C23002G_023E,Estimate!!Total:!!Female:!!65 years and over:,Two or more races,33570,1181
+us-co-census-acs5-c23002-race-2024,state,08,Colorado,C23002G,C23002G_024E,Estimate!!Total:!!Female:!!65 years and over:!!In labor force:,Two or more races,6019,607
+us-co-census-acs5-c23002-race-2024,state,08,Colorado,C23002G,C23002G_025E,Estimate!!Total:!!Female:!!65 years and over:!!In labor force:!!Employed,Two or more races,5744,594
+us-co-census-acs5-c23002-race-2024,state,08,Colorado,C23002G,C23002G_026E,Estimate!!Total:!!Female:!!65 years and over:!!In labor force:!!Unemployed,Two or more races,275,220
+us-co-census-acs5-c23002-race-2024,state,08,Colorado,C23002G,C23002G_027E,Estimate!!Total:!!Female:!!65 years and over:!!Not in labor force,Two or more races,27551,1088
+us-co-census-acs5-c23002-race-2024,state,08,Colorado,C23002H,C23002H_001E,Estimate!!Total:,"White alone, not Hispanic or Latino",3242215,3198
+us-co-census-acs5-c23002-race-2024,state,08,Colorado,C23002H,C23002H_002E,Estimate!!Total:!!Male:,"White alone, not Hispanic or Latino",1633033,1990
+us-co-census-acs5-c23002-race-2024,state,08,Colorado,C23002H,C23002H_003E,Estimate!!Total:!!Male:!!16 to 64 years:,"White alone, not Hispanic or Latino",1287014,1901
+us-co-census-acs5-c23002-race-2024,state,08,Colorado,C23002H,C23002H_004E,Estimate!!Total:!!Male:!!16 to 64 years:!!In labor force:,"White alone, not Hispanic or Latino",1090367,3558
+us-co-census-acs5-c23002-race-2024,state,08,Colorado,C23002H,C23002H_005E,Estimate!!Total:!!Male:!!16 to 64 years:!!In labor force:!!In Armed Forces,"White alone, not Hispanic or Latino",22395,1190
+us-co-census-acs5-c23002-race-2024,state,08,Colorado,C23002H,C23002H_006E,Estimate!!Total:!!Male:!!16 to 64 years:!!In labor force:!!Civilian:,"White alone, not Hispanic or Latino",1067972,3693
+us-co-census-acs5-c23002-race-2024,state,08,Colorado,C23002H,C23002H_007E,Estimate!!Total:!!Male:!!16 to 64 years:!!In labor force:!!Civilian:!!Employed,"White alone, not Hispanic or Latino",1023319,3889
+us-co-census-acs5-c23002-race-2024,state,08,Colorado,C23002H,C23002H_008E,Estimate!!Total:!!Male:!!16 to 64 years:!!In labor force:!!Civilian:!!Unemployed,"White alone, not Hispanic or Latino",44653,1781
+us-co-census-acs5-c23002-race-2024,state,08,Colorado,C23002H,C23002H_009E,Estimate!!Total:!!Male:!!16 to 64 years:!!Not in labor force,"White alone, not Hispanic or Latino",196647,3225
+us-co-census-acs5-c23002-race-2024,state,08,Colorado,C23002H,C23002H_010E,Estimate!!Total:!!Male:!!65 years and over:,"White alone, not Hispanic or Latino",346019,593
+us-co-census-acs5-c23002-race-2024,state,08,Colorado,C23002H,C23002H_011E,Estimate!!Total:!!Male:!!65 years and over:!!In labor force:,"White alone, not Hispanic or Latino",86848,1866
+us-co-census-acs5-c23002-race-2024,state,08,Colorado,C23002H,C23002H_012E,Estimate!!Total:!!Male:!!65 years and over:!!In labor force:!!Employed,"White alone, not Hispanic or Latino",83909,1858
+us-co-census-acs5-c23002-race-2024,state,08,Colorado,C23002H,C23002H_013E,Estimate!!Total:!!Male:!!65 years and over:!!In labor force:!!Unemployed,"White alone, not Hispanic or Latino",2939,358
+us-co-census-acs5-c23002-race-2024,state,08,Colorado,C23002H,C23002H_014E,Estimate!!Total:!!Male:!!65 years and over:!!Not in labor force,"White alone, not Hispanic or Latino",259171,1921
+us-co-census-acs5-c23002-race-2024,state,08,Colorado,C23002H,C23002H_015E,Estimate!!Total:!!Female:,"White alone, not Hispanic or Latino",1609182,1935
+us-co-census-acs5-c23002-race-2024,state,08,Colorado,C23002H,C23002H_016E,Estimate!!Total:!!Female:!!16 to 64 years:,"White alone, not Hispanic or Latino",1213031,1796
+us-co-census-acs5-c23002-race-2024,state,08,Colorado,C23002H,C23002H_017E,Estimate!!Total:!!Female:!!16 to 64 years:!!In labor force:,"White alone, not Hispanic or Latino",942444,3788
+us-co-census-acs5-c23002-race-2024,state,08,Colorado,C23002H,C23002H_018E,Estimate!!Total:!!Female:!!16 to 64 years:!!In labor force:!!In Armed Forces,"White alone, not Hispanic or Latino",3118,449
+us-co-census-acs5-c23002-race-2024,state,08,Colorado,C23002H,C23002H_019E,Estimate!!Total:!!Female:!!16 to 64 years:!!In labor force:!!Civilian:,"White alone, not Hispanic or Latino",939326,3833
+us-co-census-acs5-c23002-race-2024,state,08,Colorado,C23002H,C23002H_020E,Estimate!!Total:!!Female:!!16 to 64 years:!!In labor force:!!Civilian:!!Employed,"White alone, not Hispanic or Latino",901017,4005
+us-co-census-acs5-c23002-race-2024,state,08,Colorado,C23002H,C23002H_021E,Estimate!!Total:!!Female:!!16 to 64 years:!!In labor force:!!Civilian:!!Unemployed,"White alone, not Hispanic or Latino",38309,1776
+us-co-census-acs5-c23002-race-2024,state,08,Colorado,C23002H,C23002H_022E,Estimate!!Total:!!Female:!!16 to 64 years:!!Not in labor force,"White alone, not Hispanic or Latino",270587,3714
+us-co-census-acs5-c23002-race-2024,state,08,Colorado,C23002H,C23002H_023E,Estimate!!Total:!!Female:!!65 years and over:,"White alone, not Hispanic or Latino",396151,709
+us-co-census-acs5-c23002-race-2024,state,08,Colorado,C23002H,C23002H_024E,Estimate!!Total:!!Female:!!65 years and over:!!In labor force:,"White alone, not Hispanic or Latino",67878,1658
+us-co-census-acs5-c23002-race-2024,state,08,Colorado,C23002H,C23002H_025E,Estimate!!Total:!!Female:!!65 years and over:!!In labor force:!!Employed,"White alone, not Hispanic or Latino",65457,1613
+us-co-census-acs5-c23002-race-2024,state,08,Colorado,C23002H,C23002H_026E,Estimate!!Total:!!Female:!!65 years and over:!!In labor force:!!Unemployed,"White alone, not Hispanic or Latino",2421,444
+us-co-census-acs5-c23002-race-2024,state,08,Colorado,C23002H,C23002H_027E,Estimate!!Total:!!Female:!!65 years and over:!!Not in labor force,"White alone, not Hispanic or Latino",328273,1755
+us-co-census-acs5-c23002-race-2024,state,08,Colorado,C23002I,C23002I_001E,Estimate!!Total:,Hispanic or Latino,964774,1315
+us-co-census-acs5-c23002-race-2024,state,08,Colorado,C23002I,C23002I_002E,Estimate!!Total:!!Male:,Hispanic or Latino,493213,980
+us-co-census-acs5-c23002-race-2024,state,08,Colorado,C23002I,C23002I_003E,Estimate!!Total:!!Male:!!16 to 64 years:,Hispanic or Latino,447966,1022
+us-co-census-acs5-c23002-race-2024,state,08,Colorado,C23002I,C23002I_004E,Estimate!!Total:!!Male:!!16 to 64 years:!!In labor force:,Hispanic or Latino,366431,2165
+us-co-census-acs5-c23002-race-2024,state,08,Colorado,C23002I,C23002I_005E,Estimate!!Total:!!Male:!!16 to 64 years:!!In labor force:!!In Armed Forces,Hispanic or Latino,7710,796
+us-co-census-acs5-c23002-race-2024,state,08,Colorado,C23002I,C23002I_006E,Estimate!!Total:!!Male:!!16 to 64 years:!!In labor force:!!Civilian:,Hispanic or Latino,358721,2278
+us-co-census-acs5-c23002-race-2024,state,08,Colorado,C23002I,C23002I_007E,Estimate!!Total:!!Male:!!16 to 64 years:!!In labor force:!!Civilian:!!Employed,Hispanic or Latino,339603,2510
+us-co-census-acs5-c23002-race-2024,state,08,Colorado,C23002I,C23002I_008E,Estimate!!Total:!!Male:!!16 to 64 years:!!In labor force:!!Civilian:!!Unemployed,Hispanic or Latino,19118,1372
+us-co-census-acs5-c23002-race-2024,state,08,Colorado,C23002I,C23002I_009E,Estimate!!Total:!!Male:!!16 to 64 years:!!Not in labor force,Hispanic or Latino,81535,2228
+us-co-census-acs5-c23002-race-2024,state,08,Colorado,C23002I,C23002I_010E,Estimate!!Total:!!Male:!!65 years and over:,Hispanic or Latino,45247,420
+us-co-census-acs5-c23002-race-2024,state,08,Colorado,C23002I,C23002I_011E,Estimate!!Total:!!Male:!!65 years and over:!!In labor force:,Hispanic or Latino,11510,836
+us-co-census-acs5-c23002-race-2024,state,08,Colorado,C23002I,C23002I_012E,Estimate!!Total:!!Male:!!65 years and over:!!In labor force:!!Employed,Hispanic or Latino,11269,832
+us-co-census-acs5-c23002-race-2024,state,08,Colorado,C23002I,C23002I_013E,Estimate!!Total:!!Male:!!65 years and over:!!In labor force:!!Unemployed,Hispanic or Latino,241,221
+us-co-census-acs5-c23002-race-2024,state,08,Colorado,C23002I,C23002I_014E,Estimate!!Total:!!Male:!!65 years and over:!!Not in labor force,Hispanic or Latino,33737,911
+us-co-census-acs5-c23002-race-2024,state,08,Colorado,C23002I,C23002I_015E,Estimate!!Total:!!Female:,Hispanic or Latino,471561,932
+us-co-census-acs5-c23002-race-2024,state,08,Colorado,C23002I,C23002I_016E,Estimate!!Total:!!Female:!!16 to 64 years:,Hispanic or Latino,418178,989
+us-co-census-acs5-c23002-race-2024,state,08,Colorado,C23002I,C23002I_017E,Estimate!!Total:!!Female:!!16 to 64 years:!!In labor force:,Hispanic or Latino,296206,2751
+us-co-census-acs5-c23002-race-2024,state,08,Colorado,C23002I,C23002I_018E,Estimate!!Total:!!Female:!!16 to 64 years:!!In labor force:!!In Armed Forces,Hispanic or Latino,1324,351
+us-co-census-acs5-c23002-race-2024,state,08,Colorado,C23002I,C23002I_019E,Estimate!!Total:!!Female:!!16 to 64 years:!!In labor force:!!Civilian:,Hispanic or Latino,294882,2749
+us-co-census-acs5-c23002-race-2024,state,08,Colorado,C23002I,C23002I_020E,Estimate!!Total:!!Female:!!16 to 64 years:!!In labor force:!!Civilian:!!Employed,Hispanic or Latino,277247,2740
+us-co-census-acs5-c23002-race-2024,state,08,Colorado,C23002I,C23002I_021E,Estimate!!Total:!!Female:!!16 to 64 years:!!In labor force:!!Civilian:!!Unemployed,Hispanic or Latino,17635,1233
+us-co-census-acs5-c23002-race-2024,state,08,Colorado,C23002I,C23002I_022E,Estimate!!Total:!!Female:!!16 to 64 years:!!Not in labor force,Hispanic or Latino,121972,2813
+us-co-census-acs5-c23002-race-2024,state,08,Colorado,C23002I,C23002I_023E,Estimate!!Total:!!Female:!!65 years and over:,Hispanic or Latino,53383,377
+us-co-census-acs5-c23002-race-2024,state,08,Colorado,C23002I,C23002I_024E,Estimate!!Total:!!Female:!!65 years and over:!!In labor force:,Hispanic or Latino,8905,738
+us-co-census-acs5-c23002-race-2024,state,08,Colorado,C23002I,C23002I_025E,Estimate!!Total:!!Female:!!65 years and over:!!In labor force:!!Employed,Hispanic or Latino,8470,730
+us-co-census-acs5-c23002-race-2024,state,08,Colorado,C23002I,C23002I_026E,Estimate!!Total:!!Female:!!65 years and over:!!In labor force:!!Unemployed,Hispanic or Latino,435,236
+us-co-census-acs5-c23002-race-2024,state,08,Colorado,C23002I,C23002I_027E,Estimate!!Total:!!Female:!!65 years and over:!!Not in labor force,Hispanic or Latino,44478,801

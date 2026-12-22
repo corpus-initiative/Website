@@ -1,0 +1,89 @@
+corpus_source_id,level,geoid,place,table,variable,label,group,estimate,margin_of_error
+us-ut-census-acs5-c15002-2024,state,49,Utah,C15002B,C15002B_001E,Estimate!!Total:,Black or African American alone,21104,850
+us-ut-census-acs5-c15002-2024,state,49,Utah,C15002B,C15002B_002E,Estimate!!Total:!!Male:,Black or African American alone,12688,586
+us-ut-census-acs5-c15002-2024,state,49,Utah,C15002B,C15002B_003E,Estimate!!Total:!!Male:!!Less than high school diploma,Black or African American alone,1520,399
+us-ut-census-acs5-c15002-2024,state,49,Utah,C15002B,C15002B_004E,Estimate!!Total:!!Male:!!High school graduate (includes equivalency),Black or African American alone,3758,603
+us-ut-census-acs5-c15002-2024,state,49,Utah,C15002B,C15002B_005E,Estimate!!Total:!!Male:!!Some college or associate's degree,Black or African American alone,3908,543
+us-ut-census-acs5-c15002-2024,state,49,Utah,C15002B,C15002B_006E,Estimate!!Total:!!Male:!!Bachelor's degree or higher,Black or African American alone,3502,491
+us-ut-census-acs5-c15002-2024,state,49,Utah,C15002B,C15002B_007E,Estimate!!Total:!!Female:,Black or African American alone,8416,523
+us-ut-census-acs5-c15002-2024,state,49,Utah,C15002B,C15002B_008E,Estimate!!Total:!!Female:!!Less than high school diploma,Black or African American alone,1155,329
+us-ut-census-acs5-c15002-2024,state,49,Utah,C15002B,C15002B_009E,Estimate!!Total:!!Female:!!High school graduate (includes equivalency),Black or African American alone,1891,414
+us-ut-census-acs5-c15002-2024,state,49,Utah,C15002B,C15002B_010E,Estimate!!Total:!!Female:!!Some college or associate's degree,Black or African American alone,2980,505
+us-ut-census-acs5-c15002-2024,state,49,Utah,C15002B,C15002B_011E,Estimate!!Total:!!Female:!!Bachelor's degree or higher,Black or African American alone,2390,369
+us-ut-census-acs5-c15002-2024,state,49,Utah,C15002C,C15002C_001E,Estimate!!Total:,American Indian and Alaska Native alone,21893,1234
+us-ut-census-acs5-c15002-2024,state,49,Utah,C15002C,C15002C_002E,Estimate!!Total:!!Male:,American Indian and Alaska Native alone,11207,762
+us-ut-census-acs5-c15002-2024,state,49,Utah,C15002C,C15002C_003E,Estimate!!Total:!!Male:!!Less than high school diploma,American Indian and Alaska Native alone,2303,332
+us-ut-census-acs5-c15002-2024,state,49,Utah,C15002C,C15002C_004E,Estimate!!Total:!!Male:!!High school graduate (includes equivalency),American Indian and Alaska Native alone,3968,469
+us-ut-census-acs5-c15002-2024,state,49,Utah,C15002C,C15002C_005E,Estimate!!Total:!!Male:!!Some college or associate's degree,American Indian and Alaska Native alone,3146,381
+us-ut-census-acs5-c15002-2024,state,49,Utah,C15002C,C15002C_006E,Estimate!!Total:!!Male:!!Bachelor's degree or higher,American Indian and Alaska Native alone,1790,380
+us-ut-census-acs5-c15002-2024,state,49,Utah,C15002C,C15002C_007E,Estimate!!Total:!!Female:,American Indian and Alaska Native alone,10686,717
+us-ut-census-acs5-c15002-2024,state,49,Utah,C15002C,C15002C_008E,Estimate!!Total:!!Female:!!Less than high school diploma,American Indian and Alaska Native alone,2019,313
+us-ut-census-acs5-c15002-2024,state,49,Utah,C15002C,C15002C_009E,Estimate!!Total:!!Female:!!High school graduate (includes equivalency),American Indian and Alaska Native alone,3123,393
+us-ut-census-acs5-c15002-2024,state,49,Utah,C15002C,C15002C_010E,Estimate!!Total:!!Female:!!Some college or associate's degree,American Indian and Alaska Native alone,3825,409
+us-ut-census-acs5-c15002-2024,state,49,Utah,C15002C,C15002C_011E,Estimate!!Total:!!Female:!!Bachelor's degree or higher,American Indian and Alaska Native alone,1719,331
+us-ut-census-acs5-c15002-2024,state,49,Utah,C15002D,C15002D_001E,Estimate!!Total:,Asian alone,58132,1130
+us-ut-census-acs5-c15002-2024,state,49,Utah,C15002D,C15002D_002E,Estimate!!Total:!!Male:,Asian alone,26266,785
+us-ut-census-acs5-c15002-2024,state,49,Utah,C15002D,C15002D_003E,Estimate!!Total:!!Male:!!Less than high school diploma,Asian alone,2680,381
+us-ut-census-acs5-c15002-2024,state,49,Utah,C15002D,C15002D_004E,Estimate!!Total:!!Male:!!High school graduate (includes equivalency),Asian alone,4812,521
+us-ut-census-acs5-c15002-2024,state,49,Utah,C15002D,C15002D_005E,Estimate!!Total:!!Male:!!Some college or associate's degree,Asian alone,4552,517
+us-ut-census-acs5-c15002-2024,state,49,Utah,C15002D,C15002D_006E,Estimate!!Total:!!Male:!!Bachelor's degree or higher,Asian alone,14222,728
+us-ut-census-acs5-c15002-2024,state,49,Utah,C15002D,C15002D_007E,Estimate!!Total:!!Female:,Asian alone,31866,770
+us-ut-census-acs5-c15002-2024,state,49,Utah,C15002D,C15002D_008E,Estimate!!Total:!!Female:!!Less than high school diploma,Asian alone,3833,388
+us-ut-census-acs5-c15002-2024,state,49,Utah,C15002D,C15002D_009E,Estimate!!Total:!!Female:!!High school graduate (includes equivalency),Asian alone,6337,558
+us-ut-census-acs5-c15002-2024,state,49,Utah,C15002D,C15002D_010E,Estimate!!Total:!!Female:!!Some college or associate's degree,Asian alone,6179,607
+us-ut-census-acs5-c15002-2024,state,49,Utah,C15002D,C15002D_011E,Estimate!!Total:!!Female:!!Bachelor's degree or higher,Asian alone,15517,753
+us-ut-census-acs5-c15002-2024,state,49,Utah,C15002E,C15002E_001E,Estimate!!Total:,Native Hawaiian and Other Pacific Islander alone,17903,657
+us-ut-census-acs5-c15002-2024,state,49,Utah,C15002E,C15002E_002E,Estimate!!Total:!!Male:,Native Hawaiian and Other Pacific Islander alone,9337,437
+us-ut-census-acs5-c15002-2024,state,49,Utah,C15002E,C15002E_003E,Estimate!!Total:!!Male:!!Less than high school diploma,Native Hawaiian and Other Pacific Islander alone,774,234
+us-ut-census-acs5-c15002-2024,state,49,Utah,C15002E,C15002E_004E,Estimate!!Total:!!Male:!!High school graduate (includes equivalency),Native Hawaiian and Other Pacific Islander alone,2907,385
+us-ut-census-acs5-c15002-2024,state,49,Utah,C15002E,C15002E_005E,Estimate!!Total:!!Male:!!Some college or associate's degree,Native Hawaiian and Other Pacific Islander alone,3434,446
+us-ut-census-acs5-c15002-2024,state,49,Utah,C15002E,C15002E_006E,Estimate!!Total:!!Male:!!Bachelor's degree or higher,Native Hawaiian and Other Pacific Islander alone,2222,401
+us-ut-census-acs5-c15002-2024,state,49,Utah,C15002E,C15002E_007E,Estimate!!Total:!!Female:,Native Hawaiian and Other Pacific Islander alone,8566,451
+us-ut-census-acs5-c15002-2024,state,49,Utah,C15002E,C15002E_008E,Estimate!!Total:!!Female:!!Less than high school diploma,Native Hawaiian and Other Pacific Islander alone,704,297
+us-ut-census-acs5-c15002-2024,state,49,Utah,C15002E,C15002E_009E,Estimate!!Total:!!Female:!!High school graduate (includes equivalency),Native Hawaiian and Other Pacific Islander alone,3199,446
+us-ut-census-acs5-c15002-2024,state,49,Utah,C15002E,C15002E_010E,Estimate!!Total:!!Female:!!Some college or associate's degree,Native Hawaiian and Other Pacific Islander alone,3087,509
+us-ut-census-acs5-c15002-2024,state,49,Utah,C15002E,C15002E_011E,Estimate!!Total:!!Female:!!Bachelor's degree or higher,Native Hawaiian and Other Pacific Islander alone,1576,322
+us-ut-census-acs5-c15002-2024,state,49,Utah,C15002F,C15002F_001E,Estimate!!Total:,Some other race alone,116805,2860
+us-ut-census-acs5-c15002-2024,state,49,Utah,C15002F,C15002F_002E,Estimate!!Total:!!Male:,Some other race alone,61268,1690
+us-ut-census-acs5-c15002-2024,state,49,Utah,C15002F,C15002F_003E,Estimate!!Total:!!Male:!!Less than high school diploma,Some other race alone,19284,1160
+us-ut-census-acs5-c15002-2024,state,49,Utah,C15002F,C15002F_004E,Estimate!!Total:!!Male:!!High school graduate (includes equivalency),Some other race alone,19942,1245
+us-ut-census-acs5-c15002-2024,state,49,Utah,C15002F,C15002F_005E,Estimate!!Total:!!Male:!!Some college or associate's degree,Some other race alone,12976,1005
+us-ut-census-acs5-c15002-2024,state,49,Utah,C15002F,C15002F_006E,Estimate!!Total:!!Male:!!Bachelor's degree or higher,Some other race alone,9066,838
+us-ut-census-acs5-c15002-2024,state,49,Utah,C15002F,C15002F_007E,Estimate!!Total:!!Female:,Some other race alone,55537,1705
+us-ut-census-acs5-c15002-2024,state,49,Utah,C15002F,C15002F_008E,Estimate!!Total:!!Female:!!Less than high school diploma,Some other race alone,14190,962
+us-ut-census-acs5-c15002-2024,state,49,Utah,C15002F,C15002F_009E,Estimate!!Total:!!Female:!!High school graduate (includes equivalency),Some other race alone,16724,1167
+us-ut-census-acs5-c15002-2024,state,49,Utah,C15002F,C15002F_010E,Estimate!!Total:!!Female:!!Some college or associate's degree,Some other race alone,13801,1036
+us-ut-census-acs5-c15002-2024,state,49,Utah,C15002F,C15002F_011E,Estimate!!Total:!!Female:!!Bachelor's degree or higher,Some other race alone,10822,922
+us-ut-census-acs5-c15002-2024,state,49,Utah,C15002G,C15002G_001E,Estimate!!Total:,Two or more races,157798,3229
+us-ut-census-acs5-c15002-2024,state,49,Utah,C15002G,C15002G_002E,Estimate!!Total:!!Male:,Two or more races,80122,2118
+us-ut-census-acs5-c15002-2024,state,49,Utah,C15002G,C15002G_003E,Estimate!!Total:!!Male:!!Less than high school diploma,Two or more races,10915,936
+us-ut-census-acs5-c15002-2024,state,49,Utah,C15002G,C15002G_004E,Estimate!!Total:!!Male:!!High school graduate (includes equivalency),Two or more races,20017,1264
+us-ut-census-acs5-c15002-2024,state,49,Utah,C15002G,C15002G_005E,Estimate!!Total:!!Male:!!Some college or associate's degree,Two or more races,24897,1291
+us-ut-census-acs5-c15002-2024,state,49,Utah,C15002G,C15002G_006E,Estimate!!Total:!!Male:!!Bachelor's degree or higher,Two or more races,24293,1342
+us-ut-census-acs5-c15002-2024,state,49,Utah,C15002G,C15002G_007E,Estimate!!Total:!!Female:,Two or more races,77676,1958
+us-ut-census-acs5-c15002-2024,state,49,Utah,C15002G,C15002G_008E,Estimate!!Total:!!Female:!!Less than high school diploma,Two or more races,9012,788
+us-ut-census-acs5-c15002-2024,state,49,Utah,C15002G,C15002G_009E,Estimate!!Total:!!Female:!!High school graduate (includes equivalency),Two or more races,18255,1086
+us-ut-census-acs5-c15002-2024,state,49,Utah,C15002G,C15002G_010E,Estimate!!Total:!!Female:!!Some college or associate's degree,Two or more races,25386,1266
+us-ut-census-acs5-c15002-2024,state,49,Utah,C15002G,C15002G_011E,Estimate!!Total:!!Female:!!Bachelor's degree or higher,Two or more races,25023,1256
+us-ut-census-acs5-c15002-2024,state,49,Utah,C15002H,C15002H_001E,Estimate!!Total:,"White alone, not Hispanic or Latino",1598094,1655
+us-ut-census-acs5-c15002-2024,state,49,Utah,C15002H,C15002H_002E,Estimate!!Total:!!Male:,"White alone, not Hispanic or Latino",799879,965
+us-ut-census-acs5-c15002-2024,state,49,Utah,C15002H,C15002H_003E,Estimate!!Total:!!Male:!!Less than high school diploma,"White alone, not Hispanic or Latino",31463,1386
+us-ut-census-acs5-c15002-2024,state,49,Utah,C15002H,C15002H_004E,Estimate!!Total:!!Male:!!High school graduate (includes equivalency),"White alone, not Hispanic or Latino",166824,3002
+us-ut-census-acs5-c15002-2024,state,49,Utah,C15002H,C15002H_005E,Estimate!!Total:!!Male:!!Some college or associate's degree,"White alone, not Hispanic or Latino",261080,3431
+us-ut-census-acs5-c15002-2024,state,49,Utah,C15002H,C15002H_006E,Estimate!!Total:!!Male:!!Bachelor's degree or higher,"White alone, not Hispanic or Latino",340512,3331
+us-ut-census-acs5-c15002-2024,state,49,Utah,C15002H,C15002H_007E,Estimate!!Total:!!Female:,"White alone, not Hispanic or Latino",798215,938
+us-ut-census-acs5-c15002-2024,state,49,Utah,C15002H,C15002H_008E,Estimate!!Total:!!Female:!!Less than high school diploma,"White alone, not Hispanic or Latino",25806,1249
+us-ut-census-acs5-c15002-2024,state,49,Utah,C15002H,C15002H_009E,Estimate!!Total:!!Female:!!High school graduate (includes equivalency),"White alone, not Hispanic or Latino",167109,2850
+us-ut-census-acs5-c15002-2024,state,49,Utah,C15002H,C15002H_010E,Estimate!!Total:!!Female:!!Some college or associate's degree,"White alone, not Hispanic or Latino",297483,3489
+us-ut-census-acs5-c15002-2024,state,49,Utah,C15002H,C15002H_011E,Estimate!!Total:!!Female:!!Bachelor's degree or higher,"White alone, not Hispanic or Latino",307817,3301
+us-ut-census-acs5-c15002-2024,state,49,Utah,C15002I,C15002I_001E,Estimate!!Total:,Hispanic or Latino,279824,352
+us-ut-census-acs5-c15002-2024,state,49,Utah,C15002I,C15002I_002E,Estimate!!Total:!!Male:,Hispanic or Latino,144465,270
+us-ut-census-acs5-c15002-2024,state,49,Utah,C15002I,C15002I_003E,Estimate!!Total:!!Male:!!Less than high school diploma,Hispanic or Latino,35323,1412
+us-ut-census-acs5-c15002-2024,state,49,Utah,C15002I,C15002I_004E,Estimate!!Total:!!Male:!!High school graduate (includes equivalency),Hispanic or Latino,45250,1711
+us-ut-census-acs5-c15002-2024,state,49,Utah,C15002I,C15002I_005E,Estimate!!Total:!!Male:!!Some college or associate's degree,Hispanic or Latino,36196,1481
+us-ut-census-acs5-c15002-2024,state,49,Utah,C15002I,C15002I_006E,Estimate!!Total:!!Male:!!Bachelor's degree or higher,Hispanic or Latino,27696,1356
+us-ut-census-acs5-c15002-2024,state,49,Utah,C15002I,C15002I_007E,Estimate!!Total:!!Female:,Hispanic or Latino,135359,257
+us-ut-census-acs5-c15002-2024,state,49,Utah,C15002I,C15002I_008E,Estimate!!Total:!!Female:!!Less than high school diploma,Hispanic or Latino,27826,1215
+us-ut-census-acs5-c15002-2024,state,49,Utah,C15002I,C15002I_009E,Estimate!!Total:!!Female:!!High school graduate (includes equivalency),Hispanic or Latino,39938,1608
+us-ut-census-acs5-c15002-2024,state,49,Utah,C15002I,C15002I_010E,Estimate!!Total:!!Female:!!Some college or associate's degree,Hispanic or Latino,37802,1494
+us-ut-census-acs5-c15002-2024,state,49,Utah,C15002I,C15002I_011E,Estimate!!Total:!!Female:!!Bachelor's degree or higher,Hispanic or Latino,29793,1291

@@ -1,0 +1,217 @@
+corpus_source_id,level,geoid,place,table,variable,label,group,estimate,margin_of_error
+us-wy-census-acs5-c23002-race-2024,state,56,Wyoming,C23002B,C23002B_001E,Estimate!!Total:,Black or African American alone,3969,389
+us-wy-census-acs5-c23002-race-2024,state,56,Wyoming,C23002B,C23002B_002E,Estimate!!Total:!!Male:,Black or African American alone,2485,353
+us-wy-census-acs5-c23002-race-2024,state,56,Wyoming,C23002B,C23002B_003E,Estimate!!Total:!!Male:!!16 to 64 years:,Black or African American alone,2365,358
+us-wy-census-acs5-c23002-race-2024,state,56,Wyoming,C23002B,C23002B_004E,Estimate!!Total:!!Male:!!16 to 64 years:!!In labor force:,Black or African American alone,1692,335
+us-wy-census-acs5-c23002-race-2024,state,56,Wyoming,C23002B,C23002B_005E,Estimate!!Total:!!Male:!!16 to 64 years:!!In labor force:!!In Armed Forces,Black or African American alone,128,120
+us-wy-census-acs5-c23002-race-2024,state,56,Wyoming,C23002B,C23002B_006E,Estimate!!Total:!!Male:!!16 to 64 years:!!In labor force:!!Civilian:,Black or African American alone,1564,332
+us-wy-census-acs5-c23002-race-2024,state,56,Wyoming,C23002B,C23002B_007E,Estimate!!Total:!!Male:!!16 to 64 years:!!In labor force:!!Civilian:!!Employed,Black or African American alone,1490,326
+us-wy-census-acs5-c23002-race-2024,state,56,Wyoming,C23002B,C23002B_008E,Estimate!!Total:!!Male:!!16 to 64 years:!!In labor force:!!Civilian:!!Unemployed,Black or African American alone,74,119
+us-wy-census-acs5-c23002-race-2024,state,56,Wyoming,C23002B,C23002B_009E,Estimate!!Total:!!Male:!!16 to 64 years:!!Not in labor force,Black or African American alone,673,195
+us-wy-census-acs5-c23002-race-2024,state,56,Wyoming,C23002B,C23002B_010E,Estimate!!Total:!!Male:!!65 years and over:,Black or African American alone,120,108
+us-wy-census-acs5-c23002-race-2024,state,56,Wyoming,C23002B,C23002B_011E,Estimate!!Total:!!Male:!!65 years and over:!!In labor force:,Black or African American alone,58,109
+us-wy-census-acs5-c23002-race-2024,state,56,Wyoming,C23002B,C23002B_012E,Estimate!!Total:!!Male:!!65 years and over:!!In labor force:!!Employed,Black or African American alone,58,109
+us-wy-census-acs5-c23002-race-2024,state,56,Wyoming,C23002B,C23002B_013E,Estimate!!Total:!!Male:!!65 years and over:!!In labor force:!!Unemployed,Black or African American alone,0,109
+us-wy-census-acs5-c23002-race-2024,state,56,Wyoming,C23002B,C23002B_014E,Estimate!!Total:!!Male:!!65 years and over:!!Not in labor force,Black or African American alone,62,104
+us-wy-census-acs5-c23002-race-2024,state,56,Wyoming,C23002B,C23002B_015E,Estimate!!Total:!!Female:,Black or African American alone,1484,236
+us-wy-census-acs5-c23002-race-2024,state,56,Wyoming,C23002B,C23002B_016E,Estimate!!Total:!!Female:!!16 to 64 years:,Black or African American alone,1393,235
+us-wy-census-acs5-c23002-race-2024,state,56,Wyoming,C23002B,C23002B_017E,Estimate!!Total:!!Female:!!16 to 64 years:!!In labor force:,Black or African American alone,1017,220
+us-wy-census-acs5-c23002-race-2024,state,56,Wyoming,C23002B,C23002B_018E,Estimate!!Total:!!Female:!!16 to 64 years:!!In labor force:!!In Armed Forces,Black or African American alone,16,107
+us-wy-census-acs5-c23002-race-2024,state,56,Wyoming,C23002B,C23002B_019E,Estimate!!Total:!!Female:!!16 to 64 years:!!In labor force:!!Civilian:,Black or African American alone,1001,222
+us-wy-census-acs5-c23002-race-2024,state,56,Wyoming,C23002B,C23002B_020E,Estimate!!Total:!!Female:!!16 to 64 years:!!In labor force:!!Civilian:!!Employed,Black or African American alone,889,209
+us-wy-census-acs5-c23002-race-2024,state,56,Wyoming,C23002B,C23002B_021E,Estimate!!Total:!!Female:!!16 to 64 years:!!In labor force:!!Civilian:!!Unemployed,Black or African American alone,112,142
+us-wy-census-acs5-c23002-race-2024,state,56,Wyoming,C23002B,C23002B_022E,Estimate!!Total:!!Female:!!16 to 64 years:!!Not in labor force,Black or African American alone,376,165
+us-wy-census-acs5-c23002-race-2024,state,56,Wyoming,C23002B,C23002B_023E,Estimate!!Total:!!Female:!!65 years and over:,Black or African American alone,91,110
+us-wy-census-acs5-c23002-race-2024,state,56,Wyoming,C23002B,C23002B_024E,Estimate!!Total:!!Female:!!65 years and over:!!In labor force:,Black or African American alone,9,105
+us-wy-census-acs5-c23002-race-2024,state,56,Wyoming,C23002B,C23002B_025E,Estimate!!Total:!!Female:!!65 years and over:!!In labor force:!!Employed,Black or African American alone,9,105
+us-wy-census-acs5-c23002-race-2024,state,56,Wyoming,C23002B,C23002B_026E,Estimate!!Total:!!Female:!!65 years and over:!!In labor force:!!Unemployed,Black or African American alone,0,109
+us-wy-census-acs5-c23002-race-2024,state,56,Wyoming,C23002B,C23002B_027E,Estimate!!Total:!!Female:!!65 years and over:!!Not in labor force,Black or African American alone,82,109
+us-wy-census-acs5-c23002-race-2024,state,56,Wyoming,C23002C,C23002C_001E,Estimate!!Total:,American Indian and Alaska Native alone,8521,592
+us-wy-census-acs5-c23002-race-2024,state,56,Wyoming,C23002C,C23002C_002E,Estimate!!Total:!!Male:,American Indian and Alaska Native alone,4167,433
+us-wy-census-acs5-c23002-race-2024,state,56,Wyoming,C23002C,C23002C_003E,Estimate!!Total:!!Male:!!16 to 64 years:,American Indian and Alaska Native alone,3753,428
+us-wy-census-acs5-c23002-race-2024,state,56,Wyoming,C23002C,C23002C_004E,Estimate!!Total:!!Male:!!16 to 64 years:!!In labor force:,American Indian and Alaska Native alone,2562,361
+us-wy-census-acs5-c23002-race-2024,state,56,Wyoming,C23002C,C23002C_005E,Estimate!!Total:!!Male:!!16 to 64 years:!!In labor force:!!In Armed Forces,American Indian and Alaska Native alone,6,105
+us-wy-census-acs5-c23002-race-2024,state,56,Wyoming,C23002C,C23002C_006E,Estimate!!Total:!!Male:!!16 to 64 years:!!In labor force:!!Civilian:,American Indian and Alaska Native alone,2556,362
+us-wy-census-acs5-c23002-race-2024,state,56,Wyoming,C23002C,C23002C_007E,Estimate!!Total:!!Male:!!16 to 64 years:!!In labor force:!!Civilian:!!Employed,American Indian and Alaska Native alone,2160,297
+us-wy-census-acs5-c23002-race-2024,state,56,Wyoming,C23002C,C23002C_008E,Estimate!!Total:!!Male:!!16 to 64 years:!!In labor force:!!Civilian:!!Unemployed,American Indian and Alaska Native alone,396,161
+us-wy-census-acs5-c23002-race-2024,state,56,Wyoming,C23002C,C23002C_009E,Estimate!!Total:!!Male:!!16 to 64 years:!!Not in labor force,American Indian and Alaska Native alone,1191,236
+us-wy-census-acs5-c23002-race-2024,state,56,Wyoming,C23002C,C23002C_010E,Estimate!!Total:!!Male:!!65 years and over:,American Indian and Alaska Native alone,414,94
+us-wy-census-acs5-c23002-race-2024,state,56,Wyoming,C23002C,C23002C_011E,Estimate!!Total:!!Male:!!65 years and over:!!In labor force:,American Indian and Alaska Native alone,149,106
+us-wy-census-acs5-c23002-race-2024,state,56,Wyoming,C23002C,C23002C_012E,Estimate!!Total:!!Male:!!65 years and over:!!In labor force:!!Employed,American Indian and Alaska Native alone,148,105
+us-wy-census-acs5-c23002-race-2024,state,56,Wyoming,C23002C,C23002C_013E,Estimate!!Total:!!Male:!!65 years and over:!!In labor force:!!Unemployed,American Indian and Alaska Native alone,1,105
+us-wy-census-acs5-c23002-race-2024,state,56,Wyoming,C23002C,C23002C_014E,Estimate!!Total:!!Male:!!65 years and over:!!Not in labor force,American Indian and Alaska Native alone,265,104
+us-wy-census-acs5-c23002-race-2024,state,56,Wyoming,C23002C,C23002C_015E,Estimate!!Total:!!Female:,American Indian and Alaska Native alone,4354,310
+us-wy-census-acs5-c23002-race-2024,state,56,Wyoming,C23002C,C23002C_016E,Estimate!!Total:!!Female:!!16 to 64 years:,American Indian and Alaska Native alone,3703,278
+us-wy-census-acs5-c23002-race-2024,state,56,Wyoming,C23002C,C23002C_017E,Estimate!!Total:!!Female:!!16 to 64 years:!!In labor force:,American Indian and Alaska Native alone,2429,267
+us-wy-census-acs5-c23002-race-2024,state,56,Wyoming,C23002C,C23002C_018E,Estimate!!Total:!!Female:!!16 to 64 years:!!In labor force:!!In Armed Forces,American Indian and Alaska Native alone,0,109
+us-wy-census-acs5-c23002-race-2024,state,56,Wyoming,C23002C,C23002C_019E,Estimate!!Total:!!Female:!!16 to 64 years:!!In labor force:!!Civilian:,American Indian and Alaska Native alone,2429,267
+us-wy-census-acs5-c23002-race-2024,state,56,Wyoming,C23002C,C23002C_020E,Estimate!!Total:!!Female:!!16 to 64 years:!!In labor force:!!Civilian:!!Employed,American Indian and Alaska Native alone,2138,267
+us-wy-census-acs5-c23002-race-2024,state,56,Wyoming,C23002C,C23002C_021E,Estimate!!Total:!!Female:!!16 to 64 years:!!In labor force:!!Civilian:!!Unemployed,American Indian and Alaska Native alone,291,136
+us-wy-census-acs5-c23002-race-2024,state,56,Wyoming,C23002C,C23002C_022E,Estimate!!Total:!!Female:!!16 to 64 years:!!Not in labor force,American Indian and Alaska Native alone,1274,191
+us-wy-census-acs5-c23002-race-2024,state,56,Wyoming,C23002C,C23002C_023E,Estimate!!Total:!!Female:!!65 years and over:,American Indian and Alaska Native alone,651,145
+us-wy-census-acs5-c23002-race-2024,state,56,Wyoming,C23002C,C23002C_024E,Estimate!!Total:!!Female:!!65 years and over:!!In labor force:,American Indian and Alaska Native alone,161,114
+us-wy-census-acs5-c23002-race-2024,state,56,Wyoming,C23002C,C23002C_025E,Estimate!!Total:!!Female:!!65 years and over:!!In labor force:!!Employed,American Indian and Alaska Native alone,160,113
+us-wy-census-acs5-c23002-race-2024,state,56,Wyoming,C23002C,C23002C_026E,Estimate!!Total:!!Female:!!65 years and over:!!In labor force:!!Unemployed,American Indian and Alaska Native alone,1,105
+us-wy-census-acs5-c23002-race-2024,state,56,Wyoming,C23002C,C23002C_027E,Estimate!!Total:!!Female:!!65 years and over:!!Not in labor force,American Indian and Alaska Native alone,490,140
+us-wy-census-acs5-c23002-race-2024,state,56,Wyoming,C23002D,C23002D_001E,Estimate!!Total:,Asian alone,4034,397
+us-wy-census-acs5-c23002-race-2024,state,56,Wyoming,C23002D,C23002D_002E,Estimate!!Total:!!Male:,Asian alone,1567,277
+us-wy-census-acs5-c23002-race-2024,state,56,Wyoming,C23002D,C23002D_003E,Estimate!!Total:!!Male:!!16 to 64 years:,Asian alone,1375,269
+us-wy-census-acs5-c23002-race-2024,state,56,Wyoming,C23002D,C23002D_004E,Estimate!!Total:!!Male:!!16 to 64 years:!!In labor force:,Asian alone,1124,249
+us-wy-census-acs5-c23002-race-2024,state,56,Wyoming,C23002D,C23002D_005E,Estimate!!Total:!!Male:!!16 to 64 years:!!In labor force:!!In Armed Forces,Asian alone,131,139
+us-wy-census-acs5-c23002-race-2024,state,56,Wyoming,C23002D,C23002D_006E,Estimate!!Total:!!Male:!!16 to 64 years:!!In labor force:!!Civilian:,Asian alone,993,244
+us-wy-census-acs5-c23002-race-2024,state,56,Wyoming,C23002D,C23002D_007E,Estimate!!Total:!!Male:!!16 to 64 years:!!In labor force:!!Civilian:!!Employed,Asian alone,993,244
+us-wy-census-acs5-c23002-race-2024,state,56,Wyoming,C23002D,C23002D_008E,Estimate!!Total:!!Male:!!16 to 64 years:!!In labor force:!!Civilian:!!Unemployed,Asian alone,0,109
+us-wy-census-acs5-c23002-race-2024,state,56,Wyoming,C23002D,C23002D_009E,Estimate!!Total:!!Male:!!16 to 64 years:!!Not in labor force,Asian alone,251,147
+us-wy-census-acs5-c23002-race-2024,state,56,Wyoming,C23002D,C23002D_010E,Estimate!!Total:!!Male:!!65 years and over:,Asian alone,192,122
+us-wy-census-acs5-c23002-race-2024,state,56,Wyoming,C23002D,C23002D_011E,Estimate!!Total:!!Male:!!65 years and over:!!In labor force:,Asian alone,91,123
+us-wy-census-acs5-c23002-race-2024,state,56,Wyoming,C23002D,C23002D_012E,Estimate!!Total:!!Male:!!65 years and over:!!In labor force:!!Employed,Asian alone,91,123
+us-wy-census-acs5-c23002-race-2024,state,56,Wyoming,C23002D,C23002D_013E,Estimate!!Total:!!Male:!!65 years and over:!!In labor force:!!Unemployed,Asian alone,0,109
+us-wy-census-acs5-c23002-race-2024,state,56,Wyoming,C23002D,C23002D_014E,Estimate!!Total:!!Male:!!65 years and over:!!Not in labor force,Asian alone,101,102
+us-wy-census-acs5-c23002-race-2024,state,56,Wyoming,C23002D,C23002D_015E,Estimate!!Total:!!Female:,Asian alone,2467,275
+us-wy-census-acs5-c23002-race-2024,state,56,Wyoming,C23002D,C23002D_016E,Estimate!!Total:!!Female:!!16 to 64 years:,Asian alone,2104,271
+us-wy-census-acs5-c23002-race-2024,state,56,Wyoming,C23002D,C23002D_017E,Estimate!!Total:!!Female:!!16 to 64 years:!!In labor force:,Asian alone,1533,245
+us-wy-census-acs5-c23002-race-2024,state,56,Wyoming,C23002D,C23002D_018E,Estimate!!Total:!!Female:!!16 to 64 years:!!In labor force:!!In Armed Forces,Asian alone,9,105
+us-wy-census-acs5-c23002-race-2024,state,56,Wyoming,C23002D,C23002D_019E,Estimate!!Total:!!Female:!!16 to 64 years:!!In labor force:!!Civilian:,Asian alone,1524,245
+us-wy-census-acs5-c23002-race-2024,state,56,Wyoming,C23002D,C23002D_020E,Estimate!!Total:!!Female:!!16 to 64 years:!!In labor force:!!Civilian:!!Employed,Asian alone,1327,259
+us-wy-census-acs5-c23002-race-2024,state,56,Wyoming,C23002D,C23002D_021E,Estimate!!Total:!!Female:!!16 to 64 years:!!In labor force:!!Civilian:!!Unemployed,Asian alone,197,178
+us-wy-census-acs5-c23002-race-2024,state,56,Wyoming,C23002D,C23002D_022E,Estimate!!Total:!!Female:!!16 to 64 years:!!Not in labor force,Asian alone,571,172
+us-wy-census-acs5-c23002-race-2024,state,56,Wyoming,C23002D,C23002D_023E,Estimate!!Total:!!Female:!!65 years and over:,Asian alone,363,146
+us-wy-census-acs5-c23002-race-2024,state,56,Wyoming,C23002D,C23002D_024E,Estimate!!Total:!!Female:!!65 years and over:!!In labor force:,Asian alone,76,114
+us-wy-census-acs5-c23002-race-2024,state,56,Wyoming,C23002D,C23002D_025E,Estimate!!Total:!!Female:!!65 years and over:!!In labor force:!!Employed,Asian alone,76,114
+us-wy-census-acs5-c23002-race-2024,state,56,Wyoming,C23002D,C23002D_026E,Estimate!!Total:!!Female:!!65 years and over:!!In labor force:!!Unemployed,Asian alone,0,109
+us-wy-census-acs5-c23002-race-2024,state,56,Wyoming,C23002D,C23002D_027E,Estimate!!Total:!!Female:!!65 years and over:!!Not in labor force,Asian alone,287,136
+us-wy-census-acs5-c23002-race-2024,state,56,Wyoming,C23002E,C23002E_001E,Estimate!!Total:,Native Hawaiian and Other Pacific Islander alone,460,177
+us-wy-census-acs5-c23002-race-2024,state,56,Wyoming,C23002E,C23002E_002E,Estimate!!Total:!!Male:,Native Hawaiian and Other Pacific Islander alone,242,160
+us-wy-census-acs5-c23002-race-2024,state,56,Wyoming,C23002E,C23002E_003E,Estimate!!Total:!!Male:!!16 to 64 years:,Native Hawaiian and Other Pacific Islander alone,236,160
+us-wy-census-acs5-c23002-race-2024,state,56,Wyoming,C23002E,C23002E_004E,Estimate!!Total:!!Male:!!16 to 64 years:!!In labor force:,Native Hawaiian and Other Pacific Islander alone,182,155
+us-wy-census-acs5-c23002-race-2024,state,56,Wyoming,C23002E,C23002E_005E,Estimate!!Total:!!Male:!!16 to 64 years:!!In labor force:!!In Armed Forces,Native Hawaiian and Other Pacific Islander alone,18,108
+us-wy-census-acs5-c23002-race-2024,state,56,Wyoming,C23002E,C23002E_006E,Estimate!!Total:!!Male:!!16 to 64 years:!!In labor force:!!Civilian:,Native Hawaiian and Other Pacific Islander alone,164,155
+us-wy-census-acs5-c23002-race-2024,state,56,Wyoming,C23002E,C23002E_007E,Estimate!!Total:!!Male:!!16 to 64 years:!!In labor force:!!Civilian:!!Employed,Native Hawaiian and Other Pacific Islander alone,164,155
+us-wy-census-acs5-c23002-race-2024,state,56,Wyoming,C23002E,C23002E_008E,Estimate!!Total:!!Male:!!16 to 64 years:!!In labor force:!!Civilian:!!Unemployed,Native Hawaiian and Other Pacific Islander alone,0,109
+us-wy-census-acs5-c23002-race-2024,state,56,Wyoming,C23002E,C23002E_009E,Estimate!!Total:!!Male:!!16 to 64 years:!!Not in labor force,Native Hawaiian and Other Pacific Islander alone,54,100
+us-wy-census-acs5-c23002-race-2024,state,56,Wyoming,C23002E,C23002E_010E,Estimate!!Total:!!Male:!!65 years and over:,Native Hawaiian and Other Pacific Islander alone,6,107
+us-wy-census-acs5-c23002-race-2024,state,56,Wyoming,C23002E,C23002E_011E,Estimate!!Total:!!Male:!!65 years and over:!!In labor force:,Native Hawaiian and Other Pacific Islander alone,0,109
+us-wy-census-acs5-c23002-race-2024,state,56,Wyoming,C23002E,C23002E_012E,Estimate!!Total:!!Male:!!65 years and over:!!In labor force:!!Employed,Native Hawaiian and Other Pacific Islander alone,0,109
+us-wy-census-acs5-c23002-race-2024,state,56,Wyoming,C23002E,C23002E_013E,Estimate!!Total:!!Male:!!65 years and over:!!In labor force:!!Unemployed,Native Hawaiian and Other Pacific Islander alone,0,109
+us-wy-census-acs5-c23002-race-2024,state,56,Wyoming,C23002E,C23002E_014E,Estimate!!Total:!!Male:!!65 years and over:!!Not in labor force,Native Hawaiian and Other Pacific Islander alone,6,107
+us-wy-census-acs5-c23002-race-2024,state,56,Wyoming,C23002E,C23002E_015E,Estimate!!Total:!!Female:,Native Hawaiian and Other Pacific Islander alone,218,128
+us-wy-census-acs5-c23002-race-2024,state,56,Wyoming,C23002E,C23002E_016E,Estimate!!Total:!!Female:!!16 to 64 years:,Native Hawaiian and Other Pacific Islander alone,109,113
+us-wy-census-acs5-c23002-race-2024,state,56,Wyoming,C23002E,C23002E_017E,Estimate!!Total:!!Female:!!16 to 64 years:!!In labor force:,Native Hawaiian and Other Pacific Islander alone,74,113
+us-wy-census-acs5-c23002-race-2024,state,56,Wyoming,C23002E,C23002E_018E,Estimate!!Total:!!Female:!!16 to 64 years:!!In labor force:!!In Armed Forces,Native Hawaiian and Other Pacific Islander alone,0,109
+us-wy-census-acs5-c23002-race-2024,state,56,Wyoming,C23002E,C23002E_019E,Estimate!!Total:!!Female:!!16 to 64 years:!!In labor force:!!Civilian:,Native Hawaiian and Other Pacific Islander alone,74,113
+us-wy-census-acs5-c23002-race-2024,state,56,Wyoming,C23002E,C23002E_020E,Estimate!!Total:!!Female:!!16 to 64 years:!!In labor force:!!Civilian:!!Employed,Native Hawaiian and Other Pacific Islander alone,74,113
+us-wy-census-acs5-c23002-race-2024,state,56,Wyoming,C23002E,C23002E_021E,Estimate!!Total:!!Female:!!16 to 64 years:!!In labor force:!!Civilian:!!Unemployed,Native Hawaiian and Other Pacific Islander alone,0,109
+us-wy-census-acs5-c23002-race-2024,state,56,Wyoming,C23002E,C23002E_022E,Estimate!!Total:!!Female:!!16 to 64 years:!!Not in labor force,Native Hawaiian and Other Pacific Islander alone,35,106
+us-wy-census-acs5-c23002-race-2024,state,56,Wyoming,C23002E,C23002E_023E,Estimate!!Total:!!Female:!!65 years and over:,Native Hawaiian and Other Pacific Islander alone,109,113
+us-wy-census-acs5-c23002-race-2024,state,56,Wyoming,C23002E,C23002E_024E,Estimate!!Total:!!Female:!!65 years and over:!!In labor force:,Native Hawaiian and Other Pacific Islander alone,6,107
+us-wy-census-acs5-c23002-race-2024,state,56,Wyoming,C23002E,C23002E_025E,Estimate!!Total:!!Female:!!65 years and over:!!In labor force:!!Employed,Native Hawaiian and Other Pacific Islander alone,6,107
+us-wy-census-acs5-c23002-race-2024,state,56,Wyoming,C23002E,C23002E_026E,Estimate!!Total:!!Female:!!65 years and over:!!In labor force:!!Unemployed,Native Hawaiian and Other Pacific Islander alone,0,109
+us-wy-census-acs5-c23002-race-2024,state,56,Wyoming,C23002E,C23002E_027E,Estimate!!Total:!!Female:!!65 years and over:!!Not in labor force,Native Hawaiian and Other Pacific Islander alone,103,113
+us-wy-census-acs5-c23002-race-2024,state,56,Wyoming,C23002F,C23002F_001E,Estimate!!Total:,Some other race alone,15191,1116
+us-wy-census-acs5-c23002-race-2024,state,56,Wyoming,C23002F,C23002F_002E,Estimate!!Total:!!Male:,Some other race alone,8583,723
+us-wy-census-acs5-c23002-race-2024,state,56,Wyoming,C23002F,C23002F_003E,Estimate!!Total:!!Male:!!16 to 64 years:,Some other race alone,7586,692
+us-wy-census-acs5-c23002-race-2024,state,56,Wyoming,C23002F,C23002F_004E,Estimate!!Total:!!Male:!!16 to 64 years:!!In labor force:,Some other race alone,6488,668
+us-wy-census-acs5-c23002-race-2024,state,56,Wyoming,C23002F,C23002F_005E,Estimate!!Total:!!Male:!!16 to 64 years:!!In labor force:!!In Armed Forces,Some other race alone,59,116
+us-wy-census-acs5-c23002-race-2024,state,56,Wyoming,C23002F,C23002F_006E,Estimate!!Total:!!Male:!!16 to 64 years:!!In labor force:!!Civilian:,Some other race alone,6429,666
+us-wy-census-acs5-c23002-race-2024,state,56,Wyoming,C23002F,C23002F_007E,Estimate!!Total:!!Male:!!16 to 64 years:!!In labor force:!!Civilian:!!Employed,Some other race alone,6173,644
+us-wy-census-acs5-c23002-race-2024,state,56,Wyoming,C23002F,C23002F_008E,Estimate!!Total:!!Male:!!16 to 64 years:!!In labor force:!!Civilian:!!Unemployed,Some other race alone,256,188
+us-wy-census-acs5-c23002-race-2024,state,56,Wyoming,C23002F,C23002F_009E,Estimate!!Total:!!Male:!!16 to 64 years:!!Not in labor force,Some other race alone,1098,238
+us-wy-census-acs5-c23002-race-2024,state,56,Wyoming,C23002F,C23002F_010E,Estimate!!Total:!!Male:!!65 years and over:,Some other race alone,997,198
+us-wy-census-acs5-c23002-race-2024,state,56,Wyoming,C23002F,C23002F_011E,Estimate!!Total:!!Male:!!65 years and over:!!In labor force:,Some other race alone,232,116
+us-wy-census-acs5-c23002-race-2024,state,56,Wyoming,C23002F,C23002F_012E,Estimate!!Total:!!Male:!!65 years and over:!!In labor force:!!Employed,Some other race alone,199,118
+us-wy-census-acs5-c23002-race-2024,state,56,Wyoming,C23002F,C23002F_013E,Estimate!!Total:!!Male:!!65 years and over:!!In labor force:!!Unemployed,Some other race alone,33,107
+us-wy-census-acs5-c23002-race-2024,state,56,Wyoming,C23002F,C23002F_014E,Estimate!!Total:!!Male:!!65 years and over:!!Not in labor force,Some other race alone,765,185
+us-wy-census-acs5-c23002-race-2024,state,56,Wyoming,C23002F,C23002F_015E,Estimate!!Total:!!Female:,Some other race alone,6608,602
+us-wy-census-acs5-c23002-race-2024,state,56,Wyoming,C23002F,C23002F_016E,Estimate!!Total:!!Female:!!16 to 64 years:,Some other race alone,5680,577
+us-wy-census-acs5-c23002-race-2024,state,56,Wyoming,C23002F,C23002F_017E,Estimate!!Total:!!Female:!!16 to 64 years:!!In labor force:,Some other race alone,4240,511
+us-wy-census-acs5-c23002-race-2024,state,56,Wyoming,C23002F,C23002F_018E,Estimate!!Total:!!Female:!!16 to 64 years:!!In labor force:!!In Armed Forces,Some other race alone,0,109
+us-wy-census-acs5-c23002-race-2024,state,56,Wyoming,C23002F,C23002F_019E,Estimate!!Total:!!Female:!!16 to 64 years:!!In labor force:!!Civilian:,Some other race alone,4240,511
+us-wy-census-acs5-c23002-race-2024,state,56,Wyoming,C23002F,C23002F_020E,Estimate!!Total:!!Female:!!16 to 64 years:!!In labor force:!!Civilian:!!Employed,Some other race alone,4033,506
+us-wy-census-acs5-c23002-race-2024,state,56,Wyoming,C23002F,C23002F_021E,Estimate!!Total:!!Female:!!16 to 64 years:!!In labor force:!!Civilian:!!Unemployed,Some other race alone,207,145
+us-wy-census-acs5-c23002-race-2024,state,56,Wyoming,C23002F,C23002F_022E,Estimate!!Total:!!Female:!!16 to 64 years:!!Not in labor force,Some other race alone,1440,295
+us-wy-census-acs5-c23002-race-2024,state,56,Wyoming,C23002F,C23002F_023E,Estimate!!Total:!!Female:!!65 years and over:,Some other race alone,928,189
+us-wy-census-acs5-c23002-race-2024,state,56,Wyoming,C23002F,C23002F_024E,Estimate!!Total:!!Female:!!65 years and over:!!In labor force:,Some other race alone,150,113
+us-wy-census-acs5-c23002-race-2024,state,56,Wyoming,C23002F,C23002F_025E,Estimate!!Total:!!Female:!!65 years and over:!!In labor force:!!Employed,Some other race alone,150,113
+us-wy-census-acs5-c23002-race-2024,state,56,Wyoming,C23002F,C23002F_026E,Estimate!!Total:!!Female:!!65 years and over:!!In labor force:!!Unemployed,Some other race alone,0,109
+us-wy-census-acs5-c23002-race-2024,state,56,Wyoming,C23002F,C23002F_027E,Estimate!!Total:!!Female:!!65 years and over:!!Not in labor force,Some other race alone,778,177
+us-wy-census-acs5-c23002-race-2024,state,56,Wyoming,C23002G,C23002G_001E,Estimate!!Total:,Two or more races,33082,1444
+us-wy-census-acs5-c23002-race-2024,state,56,Wyoming,C23002G,C23002G_002E,Estimate!!Total:!!Male:,Two or more races,16736,909
+us-wy-census-acs5-c23002-race-2024,state,56,Wyoming,C23002G,C23002G_003E,Estimate!!Total:!!Male:!!16 to 64 years:,Two or more races,14458,867
+us-wy-census-acs5-c23002-race-2024,state,56,Wyoming,C23002G,C23002G_004E,Estimate!!Total:!!Male:!!16 to 64 years:!!In labor force:,Two or more races,11876,796
+us-wy-census-acs5-c23002-race-2024,state,56,Wyoming,C23002G,C23002G_005E,Estimate!!Total:!!Male:!!16 to 64 years:!!In labor force:!!In Armed Forces,Two or more races,441,238
+us-wy-census-acs5-c23002-race-2024,state,56,Wyoming,C23002G,C23002G_006E,Estimate!!Total:!!Male:!!16 to 64 years:!!In labor force:!!Civilian:,Two or more races,11435,786
+us-wy-census-acs5-c23002-race-2024,state,56,Wyoming,C23002G,C23002G_007E,Estimate!!Total:!!Male:!!16 to 64 years:!!In labor force:!!Civilian:!!Employed,Two or more races,10924,769
+us-wy-census-acs5-c23002-race-2024,state,56,Wyoming,C23002G,C23002G_008E,Estimate!!Total:!!Male:!!16 to 64 years:!!In labor force:!!Civilian:!!Unemployed,Two or more races,511,195
+us-wy-census-acs5-c23002-race-2024,state,56,Wyoming,C23002G,C23002G_009E,Estimate!!Total:!!Male:!!16 to 64 years:!!Not in labor force,Two or more races,2582,395
+us-wy-census-acs5-c23002-race-2024,state,56,Wyoming,C23002G,C23002G_010E,Estimate!!Total:!!Male:!!65 years and over:,Two or more races,2278,275
+us-wy-census-acs5-c23002-race-2024,state,56,Wyoming,C23002G,C23002G_011E,Estimate!!Total:!!Male:!!65 years and over:!!In labor force:,Two or more races,462,141
+us-wy-census-acs5-c23002-race-2024,state,56,Wyoming,C23002G,C23002G_012E,Estimate!!Total:!!Male:!!65 years and over:!!In labor force:!!Employed,Two or more races,457,140
+us-wy-census-acs5-c23002-race-2024,state,56,Wyoming,C23002G,C23002G_013E,Estimate!!Total:!!Male:!!65 years and over:!!In labor force:!!Unemployed,Two or more races,5,105
+us-wy-census-acs5-c23002-race-2024,state,56,Wyoming,C23002G,C23002G_014E,Estimate!!Total:!!Male:!!65 years and over:!!Not in labor force,Two or more races,1816,257
+us-wy-census-acs5-c23002-race-2024,state,56,Wyoming,C23002G,C23002G_015E,Estimate!!Total:!!Female:,Two or more races,16346,860
+us-wy-census-acs5-c23002-race-2024,state,56,Wyoming,C23002G,C23002G_016E,Estimate!!Total:!!Female:!!16 to 64 years:,Two or more races,13587,785
+us-wy-census-acs5-c23002-race-2024,state,56,Wyoming,C23002G,C23002G_017E,Estimate!!Total:!!Female:!!16 to 64 years:!!In labor force:,Two or more races,9931,682
+us-wy-census-acs5-c23002-race-2024,state,56,Wyoming,C23002G,C23002G_018E,Estimate!!Total:!!Female:!!16 to 64 years:!!In labor force:!!In Armed Forces,Two or more races,110,118
+us-wy-census-acs5-c23002-race-2024,state,56,Wyoming,C23002G,C23002G_019E,Estimate!!Total:!!Female:!!16 to 64 years:!!In labor force:!!Civilian:,Two or more races,9821,680
+us-wy-census-acs5-c23002-race-2024,state,56,Wyoming,C23002G,C23002G_020E,Estimate!!Total:!!Female:!!16 to 64 years:!!In labor force:!!Civilian:!!Employed,Two or more races,9536,674
+us-wy-census-acs5-c23002-race-2024,state,56,Wyoming,C23002G,C23002G_021E,Estimate!!Total:!!Female:!!16 to 64 years:!!In labor force:!!Civilian:!!Unemployed,Two or more races,285,132
+us-wy-census-acs5-c23002-race-2024,state,56,Wyoming,C23002G,C23002G_022E,Estimate!!Total:!!Female:!!16 to 64 years:!!Not in labor force,Two or more races,3656,436
+us-wy-census-acs5-c23002-race-2024,state,56,Wyoming,C23002G,C23002G_023E,Estimate!!Total:!!Female:!!65 years and over:,Two or more races,2759,351
+us-wy-census-acs5-c23002-race-2024,state,56,Wyoming,C23002G,C23002G_024E,Estimate!!Total:!!Female:!!65 years and over:!!In labor force:,Two or more races,637,218
+us-wy-census-acs5-c23002-race-2024,state,56,Wyoming,C23002G,C23002G_025E,Estimate!!Total:!!Female:!!65 years and over:!!In labor force:!!Employed,Two or more races,637,218
+us-wy-census-acs5-c23002-race-2024,state,56,Wyoming,C23002G,C23002G_026E,Estimate!!Total:!!Female:!!65 years and over:!!In labor force:!!Unemployed,Two or more races,0,109
+us-wy-census-acs5-c23002-race-2024,state,56,Wyoming,C23002G,C23002G_027E,Estimate!!Total:!!Female:!!65 years and over:!!Not in labor force,Two or more races,2122,298
+us-wy-census-acs5-c23002-race-2024,state,56,Wyoming,C23002H,C23002H_001E,Estimate!!Total:,"White alone, not Hispanic or Latino",388831,1034
+us-wy-census-acs5-c23002-race-2024,state,56,Wyoming,C23002H,C23002H_002E,Estimate!!Total:!!Male:,"White alone, not Hispanic or Latino",198039,676
+us-wy-census-acs5-c23002-race-2024,state,56,Wyoming,C23002H,C23002H_003E,Estimate!!Total:!!Male:!!16 to 64 years:,"White alone, not Hispanic or Latino",150067,644
+us-wy-census-acs5-c23002-race-2024,state,56,Wyoming,C23002H,C23002H_004E,Estimate!!Total:!!Male:!!16 to 64 years:!!In labor force:,"White alone, not Hispanic or Latino",125567,1249
+us-wy-census-acs5-c23002-race-2024,state,56,Wyoming,C23002H,C23002H_005E,Estimate!!Total:!!Male:!!16 to 64 years:!!In labor force:!!In Armed Forces,"White alone, not Hispanic or Latino",2351,371
+us-wy-census-acs5-c23002-race-2024,state,56,Wyoming,C23002H,C23002H_006E,Estimate!!Total:!!Male:!!16 to 64 years:!!In labor force:!!Civilian:,"White alone, not Hispanic or Latino",123216,1293
+us-wy-census-acs5-c23002-race-2024,state,56,Wyoming,C23002H,C23002H_007E,Estimate!!Total:!!Male:!!16 to 64 years:!!In labor force:!!Civilian:!!Employed,"White alone, not Hispanic or Latino",118454,1353
+us-wy-census-acs5-c23002-race-2024,state,56,Wyoming,C23002H,C23002H_008E,Estimate!!Total:!!Male:!!16 to 64 years:!!In labor force:!!Civilian:!!Unemployed,"White alone, not Hispanic or Latino",4762,606
+us-wy-census-acs5-c23002-race-2024,state,56,Wyoming,C23002H,C23002H_009E,Estimate!!Total:!!Male:!!16 to 64 years:!!Not in labor force,"White alone, not Hispanic or Latino",24500,1195
+us-wy-census-acs5-c23002-race-2024,state,56,Wyoming,C23002H,C23002H_010E,Estimate!!Total:!!Male:!!65 years and over:,"White alone, not Hispanic or Latino",47972,197
+us-wy-census-acs5-c23002-race-2024,state,56,Wyoming,C23002H,C23002H_011E,Estimate!!Total:!!Male:!!65 years and over:!!In labor force:,"White alone, not Hispanic or Latino",11037,660
+us-wy-census-acs5-c23002-race-2024,state,56,Wyoming,C23002H,C23002H_012E,Estimate!!Total:!!Male:!!65 years and over:!!In labor force:!!Employed,"White alone, not Hispanic or Latino",10687,648
+us-wy-census-acs5-c23002-race-2024,state,56,Wyoming,C23002H,C23002H_013E,Estimate!!Total:!!Male:!!65 years and over:!!In labor force:!!Unemployed,"White alone, not Hispanic or Latino",350,157
+us-wy-census-acs5-c23002-race-2024,state,56,Wyoming,C23002H,C23002H_014E,Estimate!!Total:!!Male:!!65 years and over:!!Not in labor force,"White alone, not Hispanic or Latino",36935,672
+us-wy-census-acs5-c23002-race-2024,state,56,Wyoming,C23002H,C23002H_015E,Estimate!!Total:!!Female:,"White alone, not Hispanic or Latino",190792,628
+us-wy-census-acs5-c23002-race-2024,state,56,Wyoming,C23002H,C23002H_016E,Estimate!!Total:!!Female:!!16 to 64 years:,"White alone, not Hispanic or Latino",140689,612
+us-wy-census-acs5-c23002-race-2024,state,56,Wyoming,C23002H,C23002H_017E,Estimate!!Total:!!Female:!!16 to 64 years:!!In labor force:,"White alone, not Hispanic or Latino",104754,1282
+us-wy-census-acs5-c23002-race-2024,state,56,Wyoming,C23002H,C23002H_018E,Estimate!!Total:!!Female:!!16 to 64 years:!!In labor force:!!In Armed Forces,"White alone, not Hispanic or Latino",419,226
+us-wy-census-acs5-c23002-race-2024,state,56,Wyoming,C23002H,C23002H_019E,Estimate!!Total:!!Female:!!16 to 64 years:!!In labor force:!!Civilian:,"White alone, not Hispanic or Latino",104335,1314
+us-wy-census-acs5-c23002-race-2024,state,56,Wyoming,C23002H,C23002H_020E,Estimate!!Total:!!Female:!!16 to 64 years:!!In labor force:!!Civilian:!!Employed,"White alone, not Hispanic or Latino",101251,1310
+us-wy-census-acs5-c23002-race-2024,state,56,Wyoming,C23002H,C23002H_021E,Estimate!!Total:!!Female:!!16 to 64 years:!!In labor force:!!Civilian:!!Unemployed,"White alone, not Hispanic or Latino",3084,420
+us-wy-census-acs5-c23002-race-2024,state,56,Wyoming,C23002H,C23002H_022E,Estimate!!Total:!!Female:!!16 to 64 years:!!Not in labor force,"White alone, not Hispanic or Latino",35935,1252
+us-wy-census-acs5-c23002-race-2024,state,56,Wyoming,C23002H,C23002H_023E,Estimate!!Total:!!Female:!!65 years and over:,"White alone, not Hispanic or Latino",50103,196
+us-wy-census-acs5-c23002-race-2024,state,56,Wyoming,C23002H,C23002H_024E,Estimate!!Total:!!Female:!!65 years and over:!!In labor force:,"White alone, not Hispanic or Latino",8140,609
+us-wy-census-acs5-c23002-race-2024,state,56,Wyoming,C23002H,C23002H_025E,Estimate!!Total:!!Female:!!65 years and over:!!In labor force:!!Employed,"White alone, not Hispanic or Latino",7969,604
+us-wy-census-acs5-c23002-race-2024,state,56,Wyoming,C23002H,C23002H_026E,Estimate!!Total:!!Female:!!65 years and over:!!In labor force:!!Unemployed,"White alone, not Hispanic or Latino",171,135
+us-wy-census-acs5-c23002-race-2024,state,56,Wyoming,C23002H,C23002H_027E,Estimate!!Total:!!Female:!!65 years and over:!!Not in labor force,"White alone, not Hispanic or Latino",41963,622
+us-wy-census-acs5-c23002-race-2024,state,56,Wyoming,C23002I,C23002I_001E,Estimate!!Total:,Hispanic or Latino,43024,312
+us-wy-census-acs5-c23002-race-2024,state,56,Wyoming,C23002I,C23002I_002E,Estimate!!Total:!!Male:,Hispanic or Latino,22629,332
+us-wy-census-acs5-c23002-race-2024,state,56,Wyoming,C23002I,C23002I_003E,Estimate!!Total:!!Male:!!16 to 64 years:,Hispanic or Latino,20052,331
+us-wy-census-acs5-c23002-race-2024,state,56,Wyoming,C23002I,C23002I_004E,Estimate!!Total:!!Male:!!16 to 64 years:!!In labor force:,Hispanic or Latino,16798,426
+us-wy-census-acs5-c23002-race-2024,state,56,Wyoming,C23002I,C23002I_005E,Estimate!!Total:!!Male:!!16 to 64 years:!!In labor force:!!In Armed Forces,Hispanic or Latino,483,199
+us-wy-census-acs5-c23002-race-2024,state,56,Wyoming,C23002I,C23002I_006E,Estimate!!Total:!!Male:!!16 to 64 years:!!In labor force:!!Civilian:,Hispanic or Latino,16315,459
+us-wy-census-acs5-c23002-race-2024,state,56,Wyoming,C23002I,C23002I_007E,Estimate!!Total:!!Male:!!16 to 64 years:!!In labor force:!!Civilian:!!Employed,Hispanic or Latino,15672,484
+us-wy-census-acs5-c23002-race-2024,state,56,Wyoming,C23002I,C23002I_008E,Estimate!!Total:!!Male:!!16 to 64 years:!!In labor force:!!Civilian:!!Unemployed,Hispanic or Latino,643,226
+us-wy-census-acs5-c23002-race-2024,state,56,Wyoming,C23002I,C23002I_009E,Estimate!!Total:!!Male:!!16 to 64 years:!!Not in labor force,Hispanic or Latino,3254,472
+us-wy-census-acs5-c23002-race-2024,state,56,Wyoming,C23002I,C23002I_010E,Estimate!!Total:!!Male:!!65 years and over:,Hispanic or Latino,2577,197
+us-wy-census-acs5-c23002-race-2024,state,56,Wyoming,C23002I,C23002I_011E,Estimate!!Total:!!Male:!!65 years and over:!!In labor force:,Hispanic or Latino,477,148
+us-wy-census-acs5-c23002-race-2024,state,56,Wyoming,C23002I,C23002I_012E,Estimate!!Total:!!Male:!!65 years and over:!!In labor force:!!Employed,Hispanic or Latino,439,147
+us-wy-census-acs5-c23002-race-2024,state,56,Wyoming,C23002I,C23002I_013E,Estimate!!Total:!!Male:!!65 years and over:!!In labor force:!!Unemployed,Hispanic or Latino,38,104
+us-wy-census-acs5-c23002-race-2024,state,56,Wyoming,C23002I,C23002I_014E,Estimate!!Total:!!Male:!!65 years and over:!!Not in labor force,Hispanic or Latino,2100,196
+us-wy-census-acs5-c23002-race-2024,state,56,Wyoming,C23002I,C23002I_015E,Estimate!!Total:!!Female:,Hispanic or Latino,20395,268
+us-wy-census-acs5-c23002-race-2024,state,56,Wyoming,C23002I,C23002I_016E,Estimate!!Total:!!Female:!!16 to 64 years:,Hispanic or Latino,17667,286
+us-wy-census-acs5-c23002-race-2024,state,56,Wyoming,C23002I,C23002I_017E,Estimate!!Total:!!Female:!!16 to 64 years:!!In labor force:,Hispanic or Latino,13231,510
+us-wy-census-acs5-c23002-race-2024,state,56,Wyoming,C23002I,C23002I_018E,Estimate!!Total:!!Female:!!16 to 64 years:!!In labor force:!!In Armed Forces,Hispanic or Latino,33,103
+us-wy-census-acs5-c23002-race-2024,state,56,Wyoming,C23002I,C23002I_019E,Estimate!!Total:!!Female:!!16 to 64 years:!!In labor force:!!Civilian:,Hispanic or Latino,13198,509
+us-wy-census-acs5-c23002-race-2024,state,56,Wyoming,C23002I,C23002I_020E,Estimate!!Total:!!Female:!!16 to 64 years:!!In labor force:!!Civilian:!!Employed,Hispanic or Latino,12544,533
+us-wy-census-acs5-c23002-race-2024,state,56,Wyoming,C23002I,C23002I_021E,Estimate!!Total:!!Female:!!16 to 64 years:!!In labor force:!!Civilian:!!Unemployed,Hispanic or Latino,654,213
+us-wy-census-acs5-c23002-race-2024,state,56,Wyoming,C23002I,C23002I_022E,Estimate!!Total:!!Female:!!16 to 64 years:!!Not in labor force,Hispanic or Latino,4436,469
+us-wy-census-acs5-c23002-race-2024,state,56,Wyoming,C23002I,C23002I_023E,Estimate!!Total:!!Female:!!65 years and over:,Hispanic or Latino,2728,204
+us-wy-census-acs5-c23002-race-2024,state,56,Wyoming,C23002I,C23002I_024E,Estimate!!Total:!!Female:!!65 years and over:!!In labor force:,Hispanic or Latino,465,150
+us-wy-census-acs5-c23002-race-2024,state,56,Wyoming,C23002I,C23002I_025E,Estimate!!Total:!!Female:!!65 years and over:!!In labor force:!!Employed,Hispanic or Latino,465,150
+us-wy-census-acs5-c23002-race-2024,state,56,Wyoming,C23002I,C23002I_026E,Estimate!!Total:!!Female:!!65 years and over:!!In labor force:!!Unemployed,Hispanic or Latino,0,109
+us-wy-census-acs5-c23002-race-2024,state,56,Wyoming,C23002I,C23002I_027E,Estimate!!Total:!!Female:!!65 years and over:!!Not in labor force,Hispanic or Latino,2263,234

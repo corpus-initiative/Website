@@ -1,0 +1,185 @@
+corpus_source_id,level,geoid,place,table,variable,label,group,estimate,margin_of_error
+us-wy-census-acs5-b05003-race-2024,state,56,Wyoming,B05003B,B05003B_001E,Estimate!!Total:,Black or African American alone,5129,473
+us-wy-census-acs5-b05003-race-2024,state,56,Wyoming,B05003B,B05003B_002E,Estimate!!Total:!!Male:,Black or African American alone,3060,397
+us-wy-census-acs5-b05003-race-2024,state,56,Wyoming,B05003B,B05003B_003E,Estimate!!Total:!!Male:!!Under 18 years:,Black or African American alone,605,212
+us-wy-census-acs5-b05003-race-2024,state,56,Wyoming,B05003B,B05003B_004E,Estimate!!Total:!!Male:!!Under 18 years:!!Native,Black or African American alone,576,215
+us-wy-census-acs5-b05003-race-2024,state,56,Wyoming,B05003B,B05003B_005E,Estimate!!Total:!!Male:!!Under 18 years:!!Foreign-born:,Black or African American alone,29,107
+us-wy-census-acs5-b05003-race-2024,state,56,Wyoming,B05003B,B05003B_006E,Estimate!!Total:!!Male:!!Under 18 years:!!Foreign-born:!!Naturalized U.S. citizen,Black or African American alone,21,110
+us-wy-census-acs5-b05003-race-2024,state,56,Wyoming,B05003B,B05003B_007E,Estimate!!Total:!!Male:!!Under 18 years:!!Foreign-born:!!Not a U.S. citizen,Black or African American alone,8,106
+us-wy-census-acs5-b05003-race-2024,state,56,Wyoming,B05003B,B05003B_008E,Estimate!!Total:!!Male:!!18 years and over:,Black or African American alone,2455,352
+us-wy-census-acs5-b05003-race-2024,state,56,Wyoming,B05003B,B05003B_009E,Estimate!!Total:!!Male:!!18 years and over:!!Native,Black or African American alone,2247,358
+us-wy-census-acs5-b05003-race-2024,state,56,Wyoming,B05003B,B05003B_010E,Estimate!!Total:!!Male:!!18 years and over:!!Foreign-born:,Black or African American alone,208,122
+us-wy-census-acs5-b05003-race-2024,state,56,Wyoming,B05003B,B05003B_011E,Estimate!!Total:!!Male:!!18 years and over:!!Foreign-born:!!Naturalized U.S. citizen,Black or African American alone,70,111
+us-wy-census-acs5-b05003-race-2024,state,56,Wyoming,B05003B,B05003B_012E,Estimate!!Total:!!Male:!!18 years and over:!!Foreign-born:!!Not a U.S. citizen,Black or African American alone,138,117
+us-wy-census-acs5-b05003-race-2024,state,56,Wyoming,B05003B,B05003B_013E,Estimate!!Total:!!Female:,Black or African American alone,2069,297
+us-wy-census-acs5-b05003-race-2024,state,56,Wyoming,B05003B,B05003B_014E,Estimate!!Total:!!Female:!!Under 18 years:,Black or African American alone,678,189
+us-wy-census-acs5-b05003-race-2024,state,56,Wyoming,B05003B,B05003B_015E,Estimate!!Total:!!Female:!!Under 18 years:!!Native,Black or African American alone,643,190
+us-wy-census-acs5-b05003-race-2024,state,56,Wyoming,B05003B,B05003B_016E,Estimate!!Total:!!Female:!!Under 18 years:!!Foreign-born:,Black or African American alone,35,106
+us-wy-census-acs5-b05003-race-2024,state,56,Wyoming,B05003B,B05003B_017E,Estimate!!Total:!!Female:!!Under 18 years:!!Foreign-born:!!Naturalized U.S. citizen,Black or African American alone,18,105
+us-wy-census-acs5-b05003-race-2024,state,56,Wyoming,B05003B,B05003B_018E,Estimate!!Total:!!Female:!!Under 18 years:!!Foreign-born:!!Not a U.S. citizen,Black or African American alone,17,106
+us-wy-census-acs5-b05003-race-2024,state,56,Wyoming,B05003B,B05003B_019E,Estimate!!Total:!!Female:!!18 years and over:,Black or African American alone,1391,217
+us-wy-census-acs5-b05003-race-2024,state,56,Wyoming,B05003B,B05003B_020E,Estimate!!Total:!!Female:!!18 years and over:!!Native,Black or African American alone,1135,225
+us-wy-census-acs5-b05003-race-2024,state,56,Wyoming,B05003B,B05003B_021E,Estimate!!Total:!!Female:!!18 years and over:!!Foreign-born:,Black or African American alone,256,150
+us-wy-census-acs5-b05003-race-2024,state,56,Wyoming,B05003B,B05003B_022E,Estimate!!Total:!!Female:!!18 years and over:!!Foreign-born:!!Naturalized U.S. citizen,Black or African American alone,132,118
+us-wy-census-acs5-b05003-race-2024,state,56,Wyoming,B05003B,B05003B_023E,Estimate!!Total:!!Female:!!18 years and over:!!Foreign-born:!!Not a U.S. citizen,Black or African American alone,124,125
+us-wy-census-acs5-b05003-race-2024,state,56,Wyoming,B05003C,B05003C_001E,Estimate!!Total:,American Indian and Alaska Native alone,11227,782
+us-wy-census-acs5-b05003-race-2024,state,56,Wyoming,B05003C,B05003C_002E,Estimate!!Total:!!Male:,American Indian and Alaska Native alone,5468,496
+us-wy-census-acs5-b05003-race-2024,state,56,Wyoming,B05003C,B05003C_003E,Estimate!!Total:!!Male:!!Under 18 years:,American Indian and Alaska Native alone,1544,208
+us-wy-census-acs5-b05003-race-2024,state,56,Wyoming,B05003C,B05003C_004E,Estimate!!Total:!!Male:!!Under 18 years:!!Native,American Indian and Alaska Native alone,1544,208
+us-wy-census-acs5-b05003-race-2024,state,56,Wyoming,B05003C,B05003C_005E,Estimate!!Total:!!Male:!!Under 18 years:!!Foreign-born:,American Indian and Alaska Native alone,0,109
+us-wy-census-acs5-b05003-race-2024,state,56,Wyoming,B05003C,B05003C_006E,Estimate!!Total:!!Male:!!Under 18 years:!!Foreign-born:!!Naturalized U.S. citizen,American Indian and Alaska Native alone,0,109
+us-wy-census-acs5-b05003-race-2024,state,56,Wyoming,B05003C,B05003C_007E,Estimate!!Total:!!Male:!!Under 18 years:!!Foreign-born:!!Not a U.S. citizen,American Indian and Alaska Native alone,0,109
+us-wy-census-acs5-b05003-race-2024,state,56,Wyoming,B05003C,B05003C_008E,Estimate!!Total:!!Male:!!18 years and over:,American Indian and Alaska Native alone,3924,415
+us-wy-census-acs5-b05003-race-2024,state,56,Wyoming,B05003C,B05003C_009E,Estimate!!Total:!!Male:!!18 years and over:!!Native,American Indian and Alaska Native alone,3726,365
+us-wy-census-acs5-b05003-race-2024,state,56,Wyoming,B05003C,B05003C_010E,Estimate!!Total:!!Male:!!18 years and over:!!Foreign-born:,American Indian and Alaska Native alone,198,154
+us-wy-census-acs5-b05003-race-2024,state,56,Wyoming,B05003C,B05003C_011E,Estimate!!Total:!!Male:!!18 years and over:!!Foreign-born:!!Naturalized U.S. citizen,American Indian and Alaska Native alone,49,119
+us-wy-census-acs5-b05003-race-2024,state,56,Wyoming,B05003C,B05003C_012E,Estimate!!Total:!!Male:!!18 years and over:!!Foreign-born:!!Not a U.S. citizen,American Indian and Alaska Native alone,149,144
+us-wy-census-acs5-b05003-race-2024,state,56,Wyoming,B05003C,B05003C_013E,Estimate!!Total:!!Female:,American Indian and Alaska Native alone,5759,414
+us-wy-census-acs5-b05003-race-2024,state,56,Wyoming,B05003C,B05003C_014E,Estimate!!Total:!!Female:!!Under 18 years:,American Indian and Alaska Native alone,1655,236
+us-wy-census-acs5-b05003-race-2024,state,56,Wyoming,B05003C,B05003C_015E,Estimate!!Total:!!Female:!!Under 18 years:!!Native,American Indian and Alaska Native alone,1655,236
+us-wy-census-acs5-b05003-race-2024,state,56,Wyoming,B05003C,B05003C_016E,Estimate!!Total:!!Female:!!Under 18 years:!!Foreign-born:,American Indian and Alaska Native alone,0,109
+us-wy-census-acs5-b05003-race-2024,state,56,Wyoming,B05003C,B05003C_017E,Estimate!!Total:!!Female:!!Under 18 years:!!Foreign-born:!!Naturalized U.S. citizen,American Indian and Alaska Native alone,0,109
+us-wy-census-acs5-b05003-race-2024,state,56,Wyoming,B05003C,B05003C_018E,Estimate!!Total:!!Female:!!Under 18 years:!!Foreign-born:!!Not a U.S. citizen,American Indian and Alaska Native alone,0,109
+us-wy-census-acs5-b05003-race-2024,state,56,Wyoming,B05003C,B05003C_019E,Estimate!!Total:!!Female:!!18 years and over:,American Indian and Alaska Native alone,4104,306
+us-wy-census-acs5-b05003-race-2024,state,56,Wyoming,B05003C,B05003C_020E,Estimate!!Total:!!Female:!!18 years and over:!!Native,American Indian and Alaska Native alone,3951,283
+us-wy-census-acs5-b05003-race-2024,state,56,Wyoming,B05003C,B05003C_021E,Estimate!!Total:!!Female:!!18 years and over:!!Foreign-born:,American Indian and Alaska Native alone,153,138
+us-wy-census-acs5-b05003-race-2024,state,56,Wyoming,B05003C,B05003C_022E,Estimate!!Total:!!Female:!!18 years and over:!!Foreign-born:!!Naturalized U.S. citizen,American Indian and Alaska Native alone,49,109
+us-wy-census-acs5-b05003-race-2024,state,56,Wyoming,B05003C,B05003C_023E,Estimate!!Total:!!Female:!!18 years and over:!!Foreign-born:!!Not a U.S. citizen,American Indian and Alaska Native alone,104,138
+us-wy-census-acs5-b05003-race-2024,state,56,Wyoming,B05003D,B05003D_001E,Estimate!!Total:,Asian alone,4776,426
+us-wy-census-acs5-b05003-race-2024,state,56,Wyoming,B05003D,B05003D_002E,Estimate!!Total:!!Male:,Asian alone,1837,293
+us-wy-census-acs5-b05003-race-2024,state,56,Wyoming,B05003D,B05003D_003E,Estimate!!Total:!!Male:!!Under 18 years:,Asian alone,290,139
+us-wy-census-acs5-b05003-race-2024,state,56,Wyoming,B05003D,B05003D_004E,Estimate!!Total:!!Male:!!Under 18 years:!!Native,Asian alone,195,134
+us-wy-census-acs5-b05003-race-2024,state,56,Wyoming,B05003D,B05003D_005E,Estimate!!Total:!!Male:!!Under 18 years:!!Foreign-born:,Asian alone,95,117
+us-wy-census-acs5-b05003-race-2024,state,56,Wyoming,B05003D,B05003D_006E,Estimate!!Total:!!Male:!!Under 18 years:!!Foreign-born:!!Naturalized U.S. citizen,Asian alone,12,106
+us-wy-census-acs5-b05003-race-2024,state,56,Wyoming,B05003D,B05003D_007E,Estimate!!Total:!!Male:!!Under 18 years:!!Foreign-born:!!Not a U.S. citizen,Asian alone,83,116
+us-wy-census-acs5-b05003-race-2024,state,56,Wyoming,B05003D,B05003D_008E,Estimate!!Total:!!Male:!!18 years and over:,Asian alone,1547,273
+us-wy-census-acs5-b05003-race-2024,state,56,Wyoming,B05003D,B05003D_009E,Estimate!!Total:!!Male:!!18 years and over:!!Native,Asian alone,422,174
+us-wy-census-acs5-b05003-race-2024,state,56,Wyoming,B05003D,B05003D_010E,Estimate!!Total:!!Male:!!18 years and over:!!Foreign-born:,Asian alone,1125,265
+us-wy-census-acs5-b05003-race-2024,state,56,Wyoming,B05003D,B05003D_011E,Estimate!!Total:!!Male:!!18 years and over:!!Foreign-born:!!Naturalized U.S. citizen,Asian alone,455,161
+us-wy-census-acs5-b05003-race-2024,state,56,Wyoming,B05003D,B05003D_012E,Estimate!!Total:!!Male:!!18 years and over:!!Foreign-born:!!Not a U.S. citizen,Asian alone,670,245
+us-wy-census-acs5-b05003-race-2024,state,56,Wyoming,B05003D,B05003D_013E,Estimate!!Total:!!Female:,Asian alone,2939,313
+us-wy-census-acs5-b05003-race-2024,state,56,Wyoming,B05003D,B05003D_014E,Estimate!!Total:!!Female:!!Under 18 years:,Asian alone,512,186
+us-wy-census-acs5-b05003-race-2024,state,56,Wyoming,B05003D,B05003D_015E,Estimate!!Total:!!Female:!!Under 18 years:!!Native,Asian alone,401,179
+us-wy-census-acs5-b05003-race-2024,state,56,Wyoming,B05003D,B05003D_016E,Estimate!!Total:!!Female:!!Under 18 years:!!Foreign-born:,Asian alone,111,119
+us-wy-census-acs5-b05003-race-2024,state,56,Wyoming,B05003D,B05003D_017E,Estimate!!Total:!!Female:!!Under 18 years:!!Foreign-born:!!Naturalized U.S. citizen,Asian alone,50,107
+us-wy-census-acs5-b05003-race-2024,state,56,Wyoming,B05003D,B05003D_018E,Estimate!!Total:!!Female:!!Under 18 years:!!Foreign-born:!!Not a U.S. citizen,Asian alone,61,118
+us-wy-census-acs5-b05003-race-2024,state,56,Wyoming,B05003D,B05003D_019E,Estimate!!Total:!!Female:!!18 years and over:,Asian alone,2427,273
+us-wy-census-acs5-b05003-race-2024,state,56,Wyoming,B05003D,B05003D_020E,Estimate!!Total:!!Female:!!18 years and over:!!Native,Asian alone,449,161
+us-wy-census-acs5-b05003-race-2024,state,56,Wyoming,B05003D,B05003D_021E,Estimate!!Total:!!Female:!!18 years and over:!!Foreign-born:,Asian alone,1978,273
+us-wy-census-acs5-b05003-race-2024,state,56,Wyoming,B05003D,B05003D_022E,Estimate!!Total:!!Female:!!18 years and over:!!Foreign-born:!!Naturalized U.S. citizen,Asian alone,1269,230
+us-wy-census-acs5-b05003-race-2024,state,56,Wyoming,B05003D,B05003D_023E,Estimate!!Total:!!Female:!!18 years and over:!!Foreign-born:!!Not a U.S. citizen,Asian alone,709,201
+us-wy-census-acs5-b05003-race-2024,state,56,Wyoming,B05003E,B05003E_001E,Estimate!!Total:,Native Hawaiian and Other Pacific Islander alone,471,178
+us-wy-census-acs5-b05003-race-2024,state,56,Wyoming,B05003E,B05003E_002E,Estimate!!Total:!!Male:,Native Hawaiian and Other Pacific Islander alone,252,161
+us-wy-census-acs5-b05003-race-2024,state,56,Wyoming,B05003E,B05003E_003E,Estimate!!Total:!!Male:!!Under 18 years:,Native Hawaiian and Other Pacific Islander alone,10,107
+us-wy-census-acs5-b05003-race-2024,state,56,Wyoming,B05003E,B05003E_004E,Estimate!!Total:!!Male:!!Under 18 years:!!Native,Native Hawaiian and Other Pacific Islander alone,10,107
+us-wy-census-acs5-b05003-race-2024,state,56,Wyoming,B05003E,B05003E_005E,Estimate!!Total:!!Male:!!Under 18 years:!!Foreign-born:,Native Hawaiian and Other Pacific Islander alone,0,109
+us-wy-census-acs5-b05003-race-2024,state,56,Wyoming,B05003E,B05003E_006E,Estimate!!Total:!!Male:!!Under 18 years:!!Foreign-born:!!Naturalized U.S. citizen,Native Hawaiian and Other Pacific Islander alone,0,109
+us-wy-census-acs5-b05003-race-2024,state,56,Wyoming,B05003E,B05003E_007E,Estimate!!Total:!!Male:!!Under 18 years:!!Foreign-born:!!Not a U.S. citizen,Native Hawaiian and Other Pacific Islander alone,0,109
+us-wy-census-acs5-b05003-race-2024,state,56,Wyoming,B05003E,B05003E_008E,Estimate!!Total:!!Male:!!18 years and over:,Native Hawaiian and Other Pacific Islander alone,242,160
+us-wy-census-acs5-b05003-race-2024,state,56,Wyoming,B05003E,B05003E_009E,Estimate!!Total:!!Male:!!18 years and over:!!Native,Native Hawaiian and Other Pacific Islander alone,240,160
+us-wy-census-acs5-b05003-race-2024,state,56,Wyoming,B05003E,B05003E_010E,Estimate!!Total:!!Male:!!18 years and over:!!Foreign-born:,Native Hawaiian and Other Pacific Islander alone,2,106
+us-wy-census-acs5-b05003-race-2024,state,56,Wyoming,B05003E,B05003E_011E,Estimate!!Total:!!Male:!!18 years and over:!!Foreign-born:!!Naturalized U.S. citizen,Native Hawaiian and Other Pacific Islander alone,2,106
+us-wy-census-acs5-b05003-race-2024,state,56,Wyoming,B05003E,B05003E_012E,Estimate!!Total:!!Male:!!18 years and over:!!Foreign-born:!!Not a U.S. citizen,Native Hawaiian and Other Pacific Islander alone,0,109
+us-wy-census-acs5-b05003-race-2024,state,56,Wyoming,B05003E,B05003E_013E,Estimate!!Total:!!Female:,Native Hawaiian and Other Pacific Islander alone,219,128
+us-wy-census-acs5-b05003-race-2024,state,56,Wyoming,B05003E,B05003E_014E,Estimate!!Total:!!Female:!!Under 18 years:,Native Hawaiian and Other Pacific Islander alone,1,105
+us-wy-census-acs5-b05003-race-2024,state,56,Wyoming,B05003E,B05003E_015E,Estimate!!Total:!!Female:!!Under 18 years:!!Native,Native Hawaiian and Other Pacific Islander alone,1,105
+us-wy-census-acs5-b05003-race-2024,state,56,Wyoming,B05003E,B05003E_016E,Estimate!!Total:!!Female:!!Under 18 years:!!Foreign-born:,Native Hawaiian and Other Pacific Islander alone,0,109
+us-wy-census-acs5-b05003-race-2024,state,56,Wyoming,B05003E,B05003E_017E,Estimate!!Total:!!Female:!!Under 18 years:!!Foreign-born:!!Naturalized U.S. citizen,Native Hawaiian and Other Pacific Islander alone,0,109
+us-wy-census-acs5-b05003-race-2024,state,56,Wyoming,B05003E,B05003E_018E,Estimate!!Total:!!Female:!!Under 18 years:!!Foreign-born:!!Not a U.S. citizen,Native Hawaiian and Other Pacific Islander alone,0,109
+us-wy-census-acs5-b05003-race-2024,state,56,Wyoming,B05003E,B05003E_019E,Estimate!!Total:!!Female:!!18 years and over:,Native Hawaiian and Other Pacific Islander alone,218,128
+us-wy-census-acs5-b05003-race-2024,state,56,Wyoming,B05003E,B05003E_020E,Estimate!!Total:!!Female:!!18 years and over:!!Native,Native Hawaiian and Other Pacific Islander alone,171,125
+us-wy-census-acs5-b05003-race-2024,state,56,Wyoming,B05003E,B05003E_021E,Estimate!!Total:!!Female:!!18 years and over:!!Foreign-born:,Native Hawaiian and Other Pacific Islander alone,47,111
+us-wy-census-acs5-b05003-race-2024,state,56,Wyoming,B05003E,B05003E_022E,Estimate!!Total:!!Female:!!18 years and over:!!Foreign-born:!!Naturalized U.S. citizen,Native Hawaiian and Other Pacific Islander alone,17,108
+us-wy-census-acs5-b05003-race-2024,state,56,Wyoming,B05003E,B05003E_023E,Estimate!!Total:!!Female:!!18 years and over:!!Foreign-born:!!Not a U.S. citizen,Native Hawaiian and Other Pacific Islander alone,30,111
+us-wy-census-acs5-b05003-race-2024,state,56,Wyoming,B05003F,B05003F_001E,Estimate!!Total:,Some other race alone,20610,1704
+us-wy-census-acs5-b05003-race-2024,state,56,Wyoming,B05003F,B05003F_002E,Estimate!!Total:!!Male:,Some other race alone,11592,1011
+us-wy-census-acs5-b05003-race-2024,state,56,Wyoming,B05003F,B05003F_003E,Estimate!!Total:!!Male:!!Under 18 years:,Some other race alone,3186,541
+us-wy-census-acs5-b05003-race-2024,state,56,Wyoming,B05003F,B05003F_004E,Estimate!!Total:!!Male:!!Under 18 years:!!Native,Some other race alone,3059,531
+us-wy-census-acs5-b05003-race-2024,state,56,Wyoming,B05003F,B05003F_005E,Estimate!!Total:!!Male:!!Under 18 years:!!Foreign-born:,Some other race alone,127,128
+us-wy-census-acs5-b05003-race-2024,state,56,Wyoming,B05003F,B05003F_006E,Estimate!!Total:!!Male:!!Under 18 years:!!Foreign-born:!!Naturalized U.S. citizen,Some other race alone,82,125
+us-wy-census-acs5-b05003-race-2024,state,56,Wyoming,B05003F,B05003F_007E,Estimate!!Total:!!Male:!!Under 18 years:!!Foreign-born:!!Not a U.S. citizen,Some other race alone,45,109
+us-wy-census-acs5-b05003-race-2024,state,56,Wyoming,B05003F,B05003F_008E,Estimate!!Total:!!Male:!!18 years and over:,Some other race alone,8406,716
+us-wy-census-acs5-b05003-race-2024,state,56,Wyoming,B05003F,B05003F_009E,Estimate!!Total:!!Male:!!18 years and over:!!Native,Some other race alone,5180,597
+us-wy-census-acs5-b05003-race-2024,state,56,Wyoming,B05003F,B05003F_010E,Estimate!!Total:!!Male:!!18 years and over:!!Foreign-born:,Some other race alone,3226,454
+us-wy-census-acs5-b05003-race-2024,state,56,Wyoming,B05003F,B05003F_011E,Estimate!!Total:!!Male:!!18 years and over:!!Foreign-born:!!Naturalized U.S. citizen,Some other race alone,873,251
+us-wy-census-acs5-b05003-race-2024,state,56,Wyoming,B05003F,B05003F_012E,Estimate!!Total:!!Male:!!18 years and over:!!Foreign-born:!!Not a U.S. citizen,Some other race alone,2353,409
+us-wy-census-acs5-b05003-race-2024,state,56,Wyoming,B05003F,B05003F_013E,Estimate!!Total:!!Female:,Some other race alone,9018,928
+us-wy-census-acs5-b05003-race-2024,state,56,Wyoming,B05003F,B05003F_014E,Estimate!!Total:!!Female:!!Under 18 years:,Some other race alone,2702,556
+us-wy-census-acs5-b05003-race-2024,state,56,Wyoming,B05003F,B05003F_015E,Estimate!!Total:!!Female:!!Under 18 years:!!Native,Some other race alone,2605,544
+us-wy-census-acs5-b05003-race-2024,state,56,Wyoming,B05003F,B05003F_016E,Estimate!!Total:!!Female:!!Under 18 years:!!Foreign-born:,Some other race alone,97,131
+us-wy-census-acs5-b05003-race-2024,state,56,Wyoming,B05003F,B05003F_017E,Estimate!!Total:!!Female:!!Under 18 years:!!Foreign-born:!!Naturalized U.S. citizen,Some other race alone,56,129
+us-wy-census-acs5-b05003-race-2024,state,56,Wyoming,B05003F,B05003F_018E,Estimate!!Total:!!Female:!!Under 18 years:!!Foreign-born:!!Not a U.S. citizen,Some other race alone,41,111
+us-wy-census-acs5-b05003-race-2024,state,56,Wyoming,B05003F,B05003F_019E,Estimate!!Total:!!Female:!!18 years and over:,Some other race alone,6316,582
+us-wy-census-acs5-b05003-race-2024,state,56,Wyoming,B05003F,B05003F_020E,Estimate!!Total:!!Female:!!18 years and over:!!Native,Some other race alone,4173,467
+us-wy-census-acs5-b05003-race-2024,state,56,Wyoming,B05003F,B05003F_021E,Estimate!!Total:!!Female:!!18 years and over:!!Foreign-born:,Some other race alone,2143,368
+us-wy-census-acs5-b05003-race-2024,state,56,Wyoming,B05003F,B05003F_022E,Estimate!!Total:!!Female:!!18 years and over:!!Foreign-born:!!Naturalized U.S. citizen,Some other race alone,611,244
+us-wy-census-acs5-b05003-race-2024,state,56,Wyoming,B05003F,B05003F_023E,Estimate!!Total:!!Female:!!18 years and over:!!Foreign-born:!!Not a U.S. citizen,Some other race alone,1532,316
+us-wy-census-acs5-b05003-race-2024,state,56,Wyoming,B05003G,B05003G_001E,Estimate!!Total:,Two or more races,48026,2038
+us-wy-census-acs5-b05003-race-2024,state,56,Wyoming,B05003G,B05003G_002E,Estimate!!Total:!!Male:,Two or more races,24117,1236
+us-wy-census-acs5-b05003-race-2024,state,56,Wyoming,B05003G,B05003G_003E,Estimate!!Total:!!Male:!!Under 18 years:,Two or more races,8436,752
+us-wy-census-acs5-b05003-race-2024,state,56,Wyoming,B05003G,B05003G_004E,Estimate!!Total:!!Male:!!Under 18 years:!!Native,Two or more races,8315,753
+us-wy-census-acs5-b05003-race-2024,state,56,Wyoming,B05003G,B05003G_005E,Estimate!!Total:!!Male:!!Under 18 years:!!Foreign-born:,Two or more races,121,128
+us-wy-census-acs5-b05003-race-2024,state,56,Wyoming,B05003G,B05003G_006E,Estimate!!Total:!!Male:!!Under 18 years:!!Foreign-born:!!Naturalized U.S. citizen,Two or more races,22,106
+us-wy-census-acs5-b05003-race-2024,state,56,Wyoming,B05003G,B05003G_007E,Estimate!!Total:!!Male:!!Under 18 years:!!Foreign-born:!!Not a U.S. citizen,Two or more races,99,130
+us-wy-census-acs5-b05003-race-2024,state,56,Wyoming,B05003G,B05003G_008E,Estimate!!Total:!!Male:!!18 years and over:,Two or more races,15681,843
+us-wy-census-acs5-b05003-race-2024,state,56,Wyoming,B05003G,B05003G_009E,Estimate!!Total:!!Male:!!18 years and over:!!Native,Two or more races,13913,798
+us-wy-census-acs5-b05003-race-2024,state,56,Wyoming,B05003G,B05003G_010E,Estimate!!Total:!!Male:!!18 years and over:!!Foreign-born:,Two or more races,1768,355
+us-wy-census-acs5-b05003-race-2024,state,56,Wyoming,B05003G,B05003G_011E,Estimate!!Total:!!Male:!!18 years and over:!!Foreign-born:!!Naturalized U.S. citizen,Two or more races,678,215
+us-wy-census-acs5-b05003-race-2024,state,56,Wyoming,B05003G,B05003G_012E,Estimate!!Total:!!Male:!!18 years and over:!!Foreign-born:!!Not a U.S. citizen,Two or more races,1090,294
+us-wy-census-acs5-b05003-race-2024,state,56,Wyoming,B05003G,B05003G_013E,Estimate!!Total:!!Female:,Two or more races,23909,1191
+us-wy-census-acs5-b05003-race-2024,state,56,Wyoming,B05003G,B05003G_014E,Estimate!!Total:!!Female:!!Under 18 years:,Two or more races,8309,713
+us-wy-census-acs5-b05003-race-2024,state,56,Wyoming,B05003G,B05003G_015E,Estimate!!Total:!!Female:!!Under 18 years:!!Native,Two or more races,8218,711
+us-wy-census-acs5-b05003-race-2024,state,56,Wyoming,B05003G,B05003G_016E,Estimate!!Total:!!Female:!!Under 18 years:!!Foreign-born:,Two or more races,91,116
+us-wy-census-acs5-b05003-race-2024,state,56,Wyoming,B05003G,B05003G_017E,Estimate!!Total:!!Female:!!Under 18 years:!!Foreign-born:!!Naturalized U.S. citizen,Two or more races,69,122
+us-wy-census-acs5-b05003-race-2024,state,56,Wyoming,B05003G,B05003G_018E,Estimate!!Total:!!Female:!!Under 18 years:!!Foreign-born:!!Not a U.S. citizen,Two or more races,22,102
+us-wy-census-acs5-b05003-race-2024,state,56,Wyoming,B05003G,B05003G_019E,Estimate!!Total:!!Female:!!18 years and over:,Two or more races,15600,833
+us-wy-census-acs5-b05003-race-2024,state,56,Wyoming,B05003G,B05003G_020E,Estimate!!Total:!!Female:!!18 years and over:!!Native,Two or more races,13387,755
+us-wy-census-acs5-b05003-race-2024,state,56,Wyoming,B05003G,B05003G_021E,Estimate!!Total:!!Female:!!18 years and over:!!Foreign-born:,Two or more races,2213,407
+us-wy-census-acs5-b05003-race-2024,state,56,Wyoming,B05003G,B05003G_022E,Estimate!!Total:!!Female:!!18 years and over:!!Foreign-born:!!Naturalized U.S. citizen,Two or more races,937,289
+us-wy-census-acs5-b05003-race-2024,state,56,Wyoming,B05003G,B05003G_023E,Estimate!!Total:!!Female:!!18 years and over:!!Foreign-born:!!Not a U.S. citizen,Two or more races,1276,304
+us-wy-census-acs5-b05003-race-2024,state,56,Wyoming,B05003H,B05003H_001E,Estimate!!Total:,"White alone, not Hispanic or Latino",473791,1356
+us-wy-census-acs5-b05003-race-2024,state,56,Wyoming,B05003H,B05003H_002E,Estimate!!Total:!!Male:,"White alone, not Hispanic or Latino",242094,751
+us-wy-census-acs5-b05003-race-2024,state,56,Wyoming,B05003H,B05003H_003E,Estimate!!Total:!!Male:!!Under 18 years:,"White alone, not Hispanic or Latino",49944,389
+us-wy-census-acs5-b05003-race-2024,state,56,Wyoming,B05003H,B05003H_004E,Estimate!!Total:!!Male:!!Under 18 years:!!Native,"White alone, not Hispanic or Latino",49762,416
+us-wy-census-acs5-b05003-race-2024,state,56,Wyoming,B05003H,B05003H_005E,Estimate!!Total:!!Male:!!Under 18 years:!!Foreign-born:,"White alone, not Hispanic or Latino",182,160
+us-wy-census-acs5-b05003-race-2024,state,56,Wyoming,B05003H,B05003H_006E,Estimate!!Total:!!Male:!!Under 18 years:!!Foreign-born:!!Naturalized U.S. citizen,"White alone, not Hispanic or Latino",110,142
+us-wy-census-acs5-b05003-race-2024,state,56,Wyoming,B05003H,B05003H_007E,Estimate!!Total:!!Male:!!Under 18 years:!!Foreign-born:!!Not a U.S. citizen,"White alone, not Hispanic or Latino",72,128
+us-wy-census-acs5-b05003-race-2024,state,56,Wyoming,B05003H,B05003H_008E,Estimate!!Total:!!Male:!!18 years and over:,"White alone, not Hispanic or Latino",192150,536
+us-wy-census-acs5-b05003-race-2024,state,56,Wyoming,B05003H,B05003H_009E,Estimate!!Total:!!Male:!!18 years and over:!!Native,"White alone, not Hispanic or Latino",190049,659
+us-wy-census-acs5-b05003-race-2024,state,56,Wyoming,B05003H,B05003H_010E,Estimate!!Total:!!Male:!!18 years and over:!!Foreign-born:,"White alone, not Hispanic or Latino",2101,378
+us-wy-census-acs5-b05003-race-2024,state,56,Wyoming,B05003H,B05003H_011E,Estimate!!Total:!!Male:!!18 years and over:!!Foreign-born:!!Naturalized U.S. citizen,"White alone, not Hispanic or Latino",1192,290
+us-wy-census-acs5-b05003-race-2024,state,56,Wyoming,B05003H,B05003H_012E,Estimate!!Total:!!Male:!!18 years and over:!!Foreign-born:!!Not a U.S. citizen,"White alone, not Hispanic or Latino",909,250
+us-wy-census-acs5-b05003-race-2024,state,56,Wyoming,B05003H,B05003H_013E,Estimate!!Total:!!Female:,"White alone, not Hispanic or Latino",231697,781
+us-wy-census-acs5-b05003-race-2024,state,56,Wyoming,B05003H,B05003H_014E,Estimate!!Total:!!Female:!!Under 18 years:,"White alone, not Hispanic or Latino",46589,490
+us-wy-census-acs5-b05003-race-2024,state,56,Wyoming,B05003H,B05003H_015E,Estimate!!Total:!!Female:!!Under 18 years:!!Native,"White alone, not Hispanic or Latino",46439,503
+us-wy-census-acs5-b05003-race-2024,state,56,Wyoming,B05003H,B05003H_016E,Estimate!!Total:!!Female:!!Under 18 years:!!Foreign-born:,"White alone, not Hispanic or Latino",150,138
+us-wy-census-acs5-b05003-race-2024,state,56,Wyoming,B05003H,B05003H_017E,Estimate!!Total:!!Female:!!Under 18 years:!!Foreign-born:!!Naturalized U.S. citizen,"White alone, not Hispanic or Latino",106,127
+us-wy-census-acs5-b05003-race-2024,state,56,Wyoming,B05003H,B05003H_018E,Estimate!!Total:!!Female:!!Under 18 years:!!Foreign-born:!!Not a U.S. citizen,"White alone, not Hispanic or Latino",44,116
+us-wy-census-acs5-b05003-race-2024,state,56,Wyoming,B05003H,B05003H_019E,Estimate!!Total:!!Female:!!18 years and over:,"White alone, not Hispanic or Latino",185108,479
+us-wy-census-acs5-b05003-race-2024,state,56,Wyoming,B05003H,B05003H_020E,Estimate!!Total:!!Female:!!18 years and over:!!Native,"White alone, not Hispanic or Latino",182139,665
+us-wy-census-acs5-b05003-race-2024,state,56,Wyoming,B05003H,B05003H_021E,Estimate!!Total:!!Female:!!18 years and over:!!Foreign-born:,"White alone, not Hispanic or Latino",2969,429
+us-wy-census-acs5-b05003-race-2024,state,56,Wyoming,B05003H,B05003H_022E,Estimate!!Total:!!Female:!!18 years and over:!!Foreign-born:!!Naturalized U.S. citizen,"White alone, not Hispanic or Latino",1708,316
+us-wy-census-acs5-b05003-race-2024,state,56,Wyoming,B05003H,B05003H_023E,Estimate!!Total:!!Female:!!18 years and over:!!Foreign-born:!!Not a U.S. citizen,"White alone, not Hispanic or Latino",1261,295
+us-wy-census-acs5-b05003-race-2024,state,56,Wyoming,B05003I,B05003I_001E,Estimate!!Total:,Hispanic or Latino,62047,121
+us-wy-census-acs5-b05003-race-2024,state,56,Wyoming,B05003I,B05003I_002E,Estimate!!Total:!!Male:,Hispanic or Latino,32648,403
+us-wy-census-acs5-b05003-race-2024,state,56,Wyoming,B05003I,B05003I_003E,Estimate!!Total:!!Male:!!Under 18 years:,Hispanic or Latino,11198,383
+us-wy-census-acs5-b05003-race-2024,state,56,Wyoming,B05003I,B05003I_004E,Estimate!!Total:!!Male:!!Under 18 years:!!Native,Hispanic or Latino,10982,400
+us-wy-census-acs5-b05003-race-2024,state,56,Wyoming,B05003I,B05003I_005E,Estimate!!Total:!!Male:!!Under 18 years:!!Foreign-born:,Hispanic or Latino,216,139
+us-wy-census-acs5-b05003-race-2024,state,56,Wyoming,B05003I,B05003I_006E,Estimate!!Total:!!Male:!!Under 18 years:!!Foreign-born:!!Naturalized U.S. citizen,Hispanic or Latino,72,116
+us-wy-census-acs5-b05003-race-2024,state,56,Wyoming,B05003I,B05003I_007E,Estimate!!Total:!!Male:!!Under 18 years:!!Foreign-born:!!Not a U.S. citizen,Hispanic or Latino,144,130
+us-wy-census-acs5-b05003-race-2024,state,56,Wyoming,B05003I,B05003I_008E,Estimate!!Total:!!Male:!!18 years and over:,Hispanic or Latino,21450,293
+us-wy-census-acs5-b05003-race-2024,state,56,Wyoming,B05003I,B05003I_009E,Estimate!!Total:!!Male:!!18 years and over:!!Native,Hispanic or Latino,15941,578
+us-wy-census-acs5-b05003-race-2024,state,56,Wyoming,B05003I,B05003I_010E,Estimate!!Total:!!Male:!!18 years and over:!!Foreign-born:,Hispanic or Latino,5509,543
+us-wy-census-acs5-b05003-race-2024,state,56,Wyoming,B05003I,B05003I_011E,Estimate!!Total:!!Male:!!18 years and over:!!Foreign-born:!!Naturalized U.S. citizen,Hispanic or Latino,1651,319
+us-wy-census-acs5-b05003-race-2024,state,56,Wyoming,B05003I,B05003I_012E,Estimate!!Total:!!Male:!!18 years and over:!!Foreign-born:!!Not a U.S. citizen,Hispanic or Latino,3858,521
+us-wy-census-acs5-b05003-race-2024,state,56,Wyoming,B05003I,B05003I_013E,Estimate!!Total:!!Female:,Hispanic or Latino,29399,402
+us-wy-census-acs5-b05003-race-2024,state,56,Wyoming,B05003I,B05003I_014E,Estimate!!Total:!!Female:!!Under 18 years:,Hispanic or Latino,9803,330
+us-wy-census-acs5-b05003-race-2024,state,56,Wyoming,B05003I,B05003I_015E,Estimate!!Total:!!Female:!!Under 18 years:!!Native,Hispanic or Latino,9659,333
+us-wy-census-acs5-b05003-race-2024,state,56,Wyoming,B05003I,B05003I_016E,Estimate!!Total:!!Female:!!Under 18 years:!!Foreign-born:,Hispanic or Latino,144,132
+us-wy-census-acs5-b05003-race-2024,state,56,Wyoming,B05003I,B05003I_017E,Estimate!!Total:!!Female:!!Under 18 years:!!Foreign-born:!!Naturalized U.S. citizen,Hispanic or Latino,81,133
+us-wy-census-acs5-b05003-race-2024,state,56,Wyoming,B05003I,B05003I_018E,Estimate!!Total:!!Female:!!Under 18 years:!!Foreign-born:!!Not a U.S. citizen,Hispanic or Latino,63,107
+us-wy-census-acs5-b05003-race-2024,state,56,Wyoming,B05003I,B05003I_019E,Estimate!!Total:!!Female:!!18 years and over:,Hispanic or Latino,19596,213
+us-wy-census-acs5-b05003-race-2024,state,56,Wyoming,B05003I,B05003I_020E,Estimate!!Total:!!Female:!!18 years and over:!!Native,Hispanic or Latino,15061,486
+us-wy-census-acs5-b05003-race-2024,state,56,Wyoming,B05003I,B05003I_021E,Estimate!!Total:!!Female:!!18 years and over:!!Foreign-born:,Hispanic or Latino,4535,454
+us-wy-census-acs5-b05003-race-2024,state,56,Wyoming,B05003I,B05003I_022E,Estimate!!Total:!!Female:!!18 years and over:!!Foreign-born:!!Naturalized U.S. citizen,Hispanic or Latino,1587,353
+us-wy-census-acs5-b05003-race-2024,state,56,Wyoming,B05003I,B05003I_023E,Estimate!!Total:!!Female:!!18 years and over:!!Foreign-born:!!Not a U.S. citizen,Hispanic or Latino,2948,414

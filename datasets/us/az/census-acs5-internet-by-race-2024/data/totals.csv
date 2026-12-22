@@ -1,0 +1,49 @@
+corpus_source_id,level,geoid,place,table,variable,label,group,estimate,margin_of_error
+us-az-census-acs5-b28009-race-2024,state,04,Arizona,B28009B,B28009B_001E,Estimate!!Total:,Black or African American alone,323974,4185
+us-az-census-acs5-b28009-race-2024,state,04,Arizona,B28009B,B28009B_002E,Estimate!!Total:!!Has a computer:,Black or African American alone,316693,4039
+us-az-census-acs5-b28009-race-2024,state,04,Arizona,B28009B,B28009B_003E,Estimate!!Total:!!Has a computer:!!With dial-up Internet subscription alone,Black or African American alone,690,714
+us-az-census-acs5-b28009-race-2024,state,04,Arizona,B28009B,B28009B_004E,Estimate!!Total:!!Has a computer:!!With a broadband Internet subscription,Black or African American alone,298717,4249
+us-az-census-acs5-b28009-race-2024,state,04,Arizona,B28009B,B28009B_005E,Estimate!!Total:!!Has a computer:!!Without an Internet subscription,Black or African American alone,17286,2128
+us-az-census-acs5-b28009-race-2024,state,04,Arizona,B28009B,B28009B_006E,Estimate!!Total:!!No Computer,Black or African American alone,7281,1202
+us-az-census-acs5-b28009-race-2024,state,04,Arizona,B28009C,B28009C_001E,Estimate!!Total:,American Indian and Alaska Native alone,283964,4250
+us-az-census-acs5-b28009-race-2024,state,04,Arizona,B28009C,B28009C_002E,Estimate!!Total:!!Has a computer:,American Indian and Alaska Native alone,256720,4440
+us-az-census-acs5-b28009-race-2024,state,04,Arizona,B28009C,B28009C_003E,Estimate!!Total:!!Has a computer:!!With dial-up Internet subscription alone,American Indian and Alaska Native alone,1666,629
+us-az-census-acs5-b28009-race-2024,state,04,Arizona,B28009C,B28009C_004E,Estimate!!Total:!!Has a computer:!!With a broadband Internet subscription,American Indian and Alaska Native alone,214445,4653
+us-az-census-acs5-b28009-race-2024,state,04,Arizona,B28009C,B28009C_005E,Estimate!!Total:!!Has a computer:!!Without an Internet subscription,American Indian and Alaska Native alone,40609,2548
+us-az-census-acs5-b28009-race-2024,state,04,Arizona,B28009C,B28009C_006E,Estimate!!Total:!!No Computer,American Indian and Alaska Native alone,27244,1637
+us-az-census-acs5-b28009-race-2024,state,04,Arizona,B28009D,B28009D_001E,Estimate!!Total:,Asian alone,259642,2990
+us-az-census-acs5-b28009-race-2024,state,04,Arizona,B28009D,B28009D_002E,Estimate!!Total:!!Has a computer:,Asian alone,256673,3101
+us-az-census-acs5-b28009-race-2024,state,04,Arizona,B28009D,B28009D_003E,Estimate!!Total:!!Has a computer:!!With dial-up Internet subscription alone,Asian alone,196,166
+us-az-census-acs5-b28009-race-2024,state,04,Arizona,B28009D,B28009D_004E,Estimate!!Total:!!Has a computer:!!With a broadband Internet subscription,Asian alone,249275,3148
+us-az-census-acs5-b28009-race-2024,state,04,Arizona,B28009D,B28009D_005E,Estimate!!Total:!!Has a computer:!!Without an Internet subscription,Asian alone,7202,1113
+us-az-census-acs5-b28009-race-2024,state,04,Arizona,B28009D,B28009D_006E,Estimate!!Total:!!No Computer,Asian alone,2969,726
+us-az-census-acs5-b28009-race-2024,state,04,Arizona,B28009E,B28009E_001E,Estimate!!Total:,Native Hawaiian and Other Pacific Islander alone,13537,979
+us-az-census-acs5-b28009-race-2024,state,04,Arizona,B28009E,B28009E_002E,Estimate!!Total:!!Has a computer:,Native Hawaiian and Other Pacific Islander alone,13364,982
+us-az-census-acs5-b28009-race-2024,state,04,Arizona,B28009E,B28009E_003E,Estimate!!Total:!!Has a computer:!!With dial-up Internet subscription alone,Native Hawaiian and Other Pacific Islander alone,15,118
+us-az-census-acs5-b28009-race-2024,state,04,Arizona,B28009E,B28009E_004E,Estimate!!Total:!!Has a computer:!!With a broadband Internet subscription,Native Hawaiian and Other Pacific Islander alone,12788,999
+us-az-census-acs5-b28009-race-2024,state,04,Arizona,B28009E,B28009E_005E,Estimate!!Total:!!Has a computer:!!Without an Internet subscription,Native Hawaiian and Other Pacific Islander alone,561,298
+us-az-census-acs5-b28009-race-2024,state,04,Arizona,B28009E,B28009E_006E,Estimate!!Total:!!No Computer,Native Hawaiian and Other Pacific Islander alone,173,139
+us-az-census-acs5-b28009-race-2024,state,04,Arizona,B28009F,B28009F_001E,Estimate!!Total:,Some other race alone,650300,10742
+us-az-census-acs5-b28009-race-2024,state,04,Arizona,B28009F,B28009F_002E,Estimate!!Total:!!Has a computer:,Some other race alone,629566,10697
+us-az-census-acs5-b28009-race-2024,state,04,Arizona,B28009F,B28009F_003E,Estimate!!Total:!!Has a computer:!!With dial-up Internet subscription alone,Some other race alone,661,354
+us-az-census-acs5-b28009-race-2024,state,04,Arizona,B28009F,B28009F_004E,Estimate!!Total:!!Has a computer:!!With a broadband Internet subscription,Some other race alone,590243,11010
+us-az-census-acs5-b28009-race-2024,state,04,Arizona,B28009F,B28009F_005E,Estimate!!Total:!!Has a computer:!!Without an Internet subscription,Some other race alone,38662,2944
+us-az-census-acs5-b28009-race-2024,state,04,Arizona,B28009F,B28009F_006E,Estimate!!Total:!!No Computer,Some other race alone,20734,2388
+us-az-census-acs5-b28009-race-2024,state,04,Arizona,B28009G,B28009G_001E,Estimate!!Total:,Two or more races,1426669,12757
+us-az-census-acs5-b28009-race-2024,state,04,Arizona,B28009G,B28009G_002E,Estimate!!Total:!!Has a computer:,Two or more races,1395967,12634
+us-az-census-acs5-b28009-race-2024,state,04,Arizona,B28009G,B28009G_003E,Estimate!!Total:!!Has a computer:!!With dial-up Internet subscription alone,Two or more races,475,246
+us-az-census-acs5-b28009-race-2024,state,04,Arizona,B28009G,B28009G_004E,Estimate!!Total:!!Has a computer:!!With a broadband Internet subscription,Two or more races,1319983,12903
+us-az-census-acs5-b28009-race-2024,state,04,Arizona,B28009G,B28009G_005E,Estimate!!Total:!!Has a computer:!!Without an Internet subscription,Two or more races,75509,5551
+us-az-census-acs5-b28009-race-2024,state,04,Arizona,B28009G,B28009G_006E,Estimate!!Total:!!No Computer,Two or more races,30702,2428
+us-az-census-acs5-b28009-race-2024,state,04,Arizona,B28009H,B28009H_001E,Estimate!!Total:,"White alone, not Hispanic or Latino",3794785,3694
+us-az-census-acs5-b28009-race-2024,state,04,Arizona,B28009H,B28009H_002E,Estimate!!Total:!!Has a computer:,"White alone, not Hispanic or Latino",3725891,4770
+us-az-census-acs5-b28009-race-2024,state,04,Arizona,B28009H,B28009H_003E,Estimate!!Total:!!Has a computer:!!With dial-up Internet subscription alone,"White alone, not Hispanic or Latino",4566,785
+us-az-census-acs5-b28009-race-2024,state,04,Arizona,B28009H,B28009H_004E,Estimate!!Total:!!Has a computer:!!With a broadband Internet subscription,"White alone, not Hispanic or Latino",3597507,6176
+us-az-census-acs5-b28009-race-2024,state,04,Arizona,B28009H,B28009H_005E,Estimate!!Total:!!Has a computer:!!Without an Internet subscription,"White alone, not Hispanic or Latino",123818,4138
+us-az-census-acs5-b28009-race-2024,state,04,Arizona,B28009H,B28009H_006E,Estimate!!Total:!!No Computer,"White alone, not Hispanic or Latino",68894,2979
+us-az-census-acs5-b28009-race-2024,state,04,Arizona,B28009I,B28009I_001E,Estimate!!Total:,Hispanic or Latino,2272052,1555
+us-az-census-acs5-b28009-race-2024,state,04,Arizona,B28009I,B28009I_002E,Estimate!!Total:!!Has a computer:,Hispanic or Latino,2215556,3273
+us-az-census-acs5-b28009-race-2024,state,04,Arizona,B28009I,B28009I_003E,Estimate!!Total:!!Has a computer:!!With dial-up Internet subscription alone,Hispanic or Latino,1223,464
+us-az-census-acs5-b28009-race-2024,state,04,Arizona,B28009I,B28009I_004E,Estimate!!Total:!!Has a computer:!!With a broadband Internet subscription,Hispanic or Latino,2087016,6921
+us-az-census-acs5-b28009-race-2024,state,04,Arizona,B28009I,B28009I_005E,Estimate!!Total:!!Has a computer:!!Without an Internet subscription,Hispanic or Latino,127317,6291
+us-az-census-acs5-b28009-race-2024,state,04,Arizona,B28009I,B28009I_006E,Estimate!!Total:!!No Computer,Hispanic or Latino,56496,3028

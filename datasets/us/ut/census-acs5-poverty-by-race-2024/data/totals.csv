@@ -1,0 +1,473 @@
+corpus_source_id,level,geoid,place,table,variable,label,group,estimate,margin_of_error
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001B,B17001B_001E,Estimate!!Total:,Black or African American alone,37821,1733
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001B,B17001B_002E,Estimate!!Total:!!Income in the past 12 months below poverty level:,Black or African American alone,8162,1210
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001B,B17001B_003E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:,Black or African American alone,4402,754
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001B,B17001B_004E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!Under 5 years,Black or African American alone,642,240
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001B,B17001B_005E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!5 years,Black or African American alone,131,167
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001B,B17001B_006E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!6 to 11 years,Black or African American alone,567,207
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001B,B17001B_007E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!12 to 14 years,Black or African American alone,429,224
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001B,B17001B_008E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!15 years,Black or African American alone,133,157
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001B,B17001B_009E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!16 and 17 years,Black or African American alone,274,174
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001B,B17001B_010E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!18 to 24 years,Black or African American alone,684,244
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001B,B17001B_011E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!25 to 34 years,Black or African American alone,689,313
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001B,B17001B_012E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!35 to 44 years,Black or African American alone,446,197
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001B,B17001B_013E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!45 to 54 years,Black or African American alone,89,142
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001B,B17001B_014E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!55 to 64 years,Black or African American alone,169,151
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001B,B17001B_015E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!65 to 74 years,Black or African American alone,144,155
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001B,B17001B_016E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!75 years and over,Black or African American alone,5,118
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001B,B17001B_017E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:,Black or African American alone,3760,726
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001B,B17001B_018E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!Under 5 years,Black or African American alone,530,265
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001B,B17001B_019E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!5 years,Black or African American alone,162,167
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001B,B17001B_020E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!6 to 11 years,Black or African American alone,515,237
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001B,B17001B_021E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!12 to 14 years,Black or African American alone,181,165
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001B,B17001B_022E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!15 years,Black or African American alone,14,127
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001B,B17001B_023E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!16 and 17 years,Black or African American alone,48,127
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001B,B17001B_024E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!18 to 24 years,Black or African American alone,573,261
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001B,B17001B_025E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!25 to 34 years,Black or African American alone,781,250
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001B,B17001B_026E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!35 to 44 years,Black or African American alone,564,231
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001B,B17001B_027E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!45 to 54 years,Black or African American alone,108,141
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001B,B17001B_028E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!55 to 64 years,Black or African American alone,95,125
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001B,B17001B_029E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!65 to 74 years,Black or African American alone,123,142
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001B,B17001B_030E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!75 years and over,Black or African American alone,66,121
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001B,B17001B_031E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:,Black or African American alone,29659,1662
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001B,B17001B_032E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:,Black or African American alone,17059,908
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001B,B17001B_033E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!Under 5 years,Black or African American alone,1359,330
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001B,B17001B_034E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!5 years,Black or African American alone,86,133
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001B,B17001B_035E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!6 to 11 years,Black or African American alone,1129,255
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001B,B17001B_036E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!12 to 14 years,Black or African American alone,621,189
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001B,B17001B_037E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!15 years,Black or African American alone,257,185
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001B,B17001B_038E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!16 and 17 years,Black or African American alone,538,203
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001B,B17001B_039E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!18 to 24 years,Black or African American alone,2533,362
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001B,B17001B_040E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!25 to 34 years,Black or African American alone,3673,445
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001B,B17001B_041E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!35 to 44 years,Black or African American alone,2571,290
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001B,B17001B_042E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!45 to 54 years,Black or African American alone,2023,341
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001B,B17001B_043E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!55 to 64 years,Black or African American alone,1418,174
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001B,B17001B_044E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!65 to 74 years,Black or African American alone,724,156
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001B,B17001B_045E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!75 years and over,Black or African American alone,127,126
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001B,B17001B_046E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:,Black or African American alone,12600,1083
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001B,B17001B_047E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!Under 5 years,Black or African American alone,994,316
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001B,B17001B_048E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!5 years,Black or African American alone,51,127
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001B,B17001B_049E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!6 to 11 years,Black or African American alone,1169,320
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001B,B17001B_050E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!12 to 14 years,Black or African American alone,802,295
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001B,B17001B_051E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!15 years,Black or African American alone,273,161
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001B,B17001B_052E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!16 and 17 years,Black or African American alone,617,189
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001B,B17001B_053E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!18 to 24 years,Black or African American alone,2158,360
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001B,B17001B_054E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!25 to 34 years,Black or African American alone,2612,451
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001B,B17001B_055E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!35 to 44 years,Black or African American alone,1430,291
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001B,B17001B_056E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!45 to 54 years,Black or African American alone,1181,225
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001B,B17001B_057E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!55 to 64 years,Black or African American alone,756,200
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001B,B17001B_058E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!65 to 74 years,Black or African American alone,429,163
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001B,B17001B_059E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!75 years and over,Black or African American alone,128,128
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001C,B17001C_001E,Estimate!!Total:,American Indian and Alaska Native alone,33131,1882
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001C,B17001C_002E,Estimate!!Total:!!Income in the past 12 months below poverty level:,American Indian and Alaska Native alone,6032,715
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001C,B17001C_003E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:,American Indian and Alaska Native alone,2660,385
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001C,B17001C_004E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!Under 5 years,American Indian and Alaska Native alone,99,139
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001C,B17001C_005E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!5 years,American Indian and Alaska Native alone,54,129
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001C,B17001C_006E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!6 to 11 years,American Indian and Alaska Native alone,293,148
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001C,B17001C_007E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!12 to 14 years,American Indian and Alaska Native alone,133,125
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001C,B17001C_008E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!15 years,American Indian and Alaska Native alone,20,129
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001C,B17001C_009E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!16 and 17 years,American Indian and Alaska Native alone,65,130
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001C,B17001C_010E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!18 to 24 years,American Indian and Alaska Native alone,585,204
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001C,B17001C_011E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!25 to 34 years,American Indian and Alaska Native alone,510,209
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001C,B17001C_012E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!35 to 44 years,American Indian and Alaska Native alone,258,129
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001C,B17001C_013E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!45 to 54 years,American Indian and Alaska Native alone,251,142
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001C,B17001C_014E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!55 to 64 years,American Indian and Alaska Native alone,263,144
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001C,B17001C_015E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!65 to 74 years,American Indian and Alaska Native alone,100,113
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001C,B17001C_016E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!75 years and over,American Indian and Alaska Native alone,29,122
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001C,B17001C_017E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:,American Indian and Alaska Native alone,3372,493
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001C,B17001C_018E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!Under 5 years,American Indian and Alaska Native alone,186,171
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001C,B17001C_019E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!5 years,American Indian and Alaska Native alone,54,135
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001C,B17001C_020E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!6 to 11 years,American Indian and Alaska Native alone,197,129
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001C,B17001C_021E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!12 to 14 years,American Indian and Alaska Native alone,165,127
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001C,B17001C_022E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!15 years,American Indian and Alaska Native alone,0,129
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001C,B17001C_023E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!16 and 17 years,American Indian and Alaska Native alone,113,127
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001C,B17001C_024E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!18 to 24 years,American Indian and Alaska Native alone,716,213
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001C,B17001C_025E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!25 to 34 years,American Indian and Alaska Native alone,494,203
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001C,B17001C_026E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!35 to 44 years,American Indian and Alaska Native alone,488,195
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001C,B17001C_027E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!45 to 54 years,American Indian and Alaska Native alone,363,164
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001C,B17001C_028E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!55 to 64 years,American Indian and Alaska Native alone,270,119
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001C,B17001C_029E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!65 to 74 years,American Indian and Alaska Native alone,247,183
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001C,B17001C_030E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!75 years and over,American Indian and Alaska Native alone,79,120
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001C,B17001C_031E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:,American Indian and Alaska Native alone,27099,1792
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001C,B17001C_032E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:,American Indian and Alaska Native alone,13929,1059
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001C,B17001C_033E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!Under 5 years,American Indian and Alaska Native alone,620,201
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001C,B17001C_034E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!5 years,American Indian and Alaska Native alone,146,141
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001C,B17001C_035E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!6 to 11 years,American Indian and Alaska Native alone,992,201
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001C,B17001C_036E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!12 to 14 years,American Indian and Alaska Native alone,485,189
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001C,B17001C_037E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!15 years,American Indian and Alaska Native alone,138,130
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001C,B17001C_038E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!16 and 17 years,American Indian and Alaska Native alone,435,151
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001C,B17001C_039E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!18 to 24 years,American Indian and Alaska Native alone,1943,394
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001C,B17001C_040E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!25 to 34 years,American Indian and Alaska Native alone,2588,362
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001C,B17001C_041E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!35 to 44 years,American Indian and Alaska Native alone,2298,358
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001C,B17001C_042E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!45 to 54 years,American Indian and Alaska Native alone,1593,287
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001C,B17001C_043E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!55 to 64 years,American Indian and Alaska Native alone,1663,348
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001C,B17001C_044E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!65 to 74 years,American Indian and Alaska Native alone,788,169
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001C,B17001C_045E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!75 years and over,American Indian and Alaska Native alone,240,125
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001C,B17001C_046E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:,American Indian and Alaska Native alone,13170,991
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001C,B17001C_047E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!Under 5 years,American Indian and Alaska Native alone,727,336
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001C,B17001C_048E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!5 years,American Indian and Alaska Native alone,198,157
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001C,B17001C_049E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!6 to 11 years,American Indian and Alaska Native alone,828,199
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001C,B17001C_050E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!12 to 14 years,American Indian and Alaska Native alone,410,143
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001C,B17001C_051E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!15 years,American Indian and Alaska Native alone,136,133
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001C,B17001C_052E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!16 and 17 years,American Indian and Alaska Native alone,345,161
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001C,B17001C_053E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!18 to 24 years,American Indian and Alaska Native alone,1880,346
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001C,B17001C_054E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!25 to 34 years,American Indian and Alaska Native alone,2280,310
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001C,B17001C_055E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!35 to 44 years,American Indian and Alaska Native alone,1726,294
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001C,B17001C_056E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!45 to 54 years,American Indian and Alaska Native alone,1789,346
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001C,B17001C_057E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!55 to 64 years,American Indian and Alaska Native alone,1398,240
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001C,B17001C_058E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!65 to 74 years,American Indian and Alaska Native alone,1030,222
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001C,B17001C_059E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!75 years and over,American Indian and Alaska Native alone,423,122
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001D,B17001D_001E,Estimate!!Total:,Asian alone,81570,1876
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001D,B17001D_002E,Estimate!!Total:!!Income in the past 12 months below poverty level:,Asian alone,8672,1076
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001D,B17001D_003E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:,Asian alone,3770,583
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001D,B17001D_004E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!Under 5 years,Asian alone,205,143
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001D,B17001D_005E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!5 years,Asian alone,16,127
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001D,B17001D_006E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!6 to 11 years,Asian alone,309,225
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001D,B17001D_007E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!12 to 14 years,Asian alone,75,123
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001D,B17001D_008E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!15 years,Asian alone,123,148
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001D,B17001D_009E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!16 and 17 years,Asian alone,141,134
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001D,B17001D_010E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!18 to 24 years,Asian alone,947,287
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001D,B17001D_011E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!25 to 34 years,Asian alone,544,198
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001D,B17001D_012E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!35 to 44 years,Asian alone,397,187
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001D,B17001D_013E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!45 to 54 years,Asian alone,378,191
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001D,B17001D_014E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!55 to 64 years,Asian alone,300,162
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001D,B17001D_015E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!65 to 74 years,Asian alone,167,142
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001D,B17001D_016E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!75 years and over,Asian alone,168,151
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001D,B17001D_017E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:,Asian alone,4902,700
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001D,B17001D_018E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!Under 5 years,Asian alone,62,127
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001D,B17001D_019E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!5 years,Asian alone,11,123
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001D,B17001D_020E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!6 to 11 years,Asian alone,100,131
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001D,B17001D_021E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!12 to 14 years,Asian alone,194,178
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001D,B17001D_022E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!15 years,Asian alone,54,129
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001D,B17001D_023E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!16 and 17 years,Asian alone,150,136
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001D,B17001D_024E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!18 to 24 years,Asian alone,1452,359
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001D,B17001D_025E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!25 to 34 years,Asian alone,846,303
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001D,B17001D_026E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!35 to 44 years,Asian alone,349,266
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001D,B17001D_027E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!45 to 54 years,Asian alone,409,209
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001D,B17001D_028E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!55 to 64 years,Asian alone,422,189
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001D,B17001D_029E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!65 to 74 years,Asian alone,388,206
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001D,B17001D_030E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!75 years and over,Asian alone,465,184
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001D,B17001D_031E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:,Asian alone,72898,1816
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001D,B17001D_032E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:,Asian alone,34002,1125
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001D,B17001D_033E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!Under 5 years,Asian alone,1718,274
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001D,B17001D_034E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!5 years,Asian alone,372,214
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001D,B17001D_035E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!6 to 11 years,Asian alone,2099,319
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001D,B17001D_036E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!12 to 14 years,Asian alone,1018,253
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001D,B17001D_037E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!15 years,Asian alone,464,200
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001D,B17001D_038E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!16 and 17 years,Asian alone,591,192
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001D,B17001D_039E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!18 to 24 years,Asian alone,3580,407
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001D,B17001D_040E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!25 to 34 years,Asian alone,7417,533
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001D,B17001D_041E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!35 to 44 years,Asian alone,5648,368
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001D,B17001D_042E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!45 to 54 years,Asian alone,4472,312
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001D,B17001D_043E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!55 to 64 years,Asian alone,3383,246
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001D,B17001D_044E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!65 to 74 years,Asian alone,2246,178
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001D,B17001D_045E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!75 years and over,Asian alone,994,181
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001D,B17001D_046E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:,Asian alone,38896,1098
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001D,B17001D_047E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!Under 5 years,Asian alone,1885,328
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001D,B17001D_048E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!5 years,Asian alone,255,150
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001D,B17001D_049E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!6 to 11 years,Asian alone,2132,350
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001D,B17001D_050E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!12 to 14 years,Asian alone,1252,296
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001D,B17001D_051E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!15 years,Asian alone,240,152
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001D,B17001D_052E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!16 and 17 years,Asian alone,762,189
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001D,B17001D_053E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!18 to 24 years,Asian alone,3594,421
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001D,B17001D_054E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!25 to 34 years,Asian alone,7365,552
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001D,B17001D_055E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!35 to 44 years,Asian alone,7237,417
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001D,B17001D_056E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!45 to 54 years,Asian alone,5797,344
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001D,B17001D_057E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!55 to 64 years,Asian alone,4225,278
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001D,B17001D_058E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!65 to 74 years,Asian alone,2762,262
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001D,B17001D_059E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!75 years and over,Asian alone,1390,204
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001E,B17001E_001E,Estimate!!Total:,Native Hawaiian and Other Pacific Islander alone,31211,1403
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001E,B17001E_002E,Estimate!!Total:!!Income in the past 12 months below poverty level:,Native Hawaiian and Other Pacific Islander alone,4068,1080
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001E,B17001E_003E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:,Native Hawaiian and Other Pacific Islander alone,2156,654
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001E,B17001E_004E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!Under 5 years,Native Hawaiian and Other Pacific Islander alone,302,191
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001E,B17001E_005E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!5 years,Native Hawaiian and Other Pacific Islander alone,0,129
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001E,B17001E_006E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!6 to 11 years,Native Hawaiian and Other Pacific Islander alone,560,331
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001E,B17001E_007E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!12 to 14 years,Native Hawaiian and Other Pacific Islander alone,214,168
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001E,B17001E_008E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!15 years,Native Hawaiian and Other Pacific Islander alone,10,127
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001E,B17001E_009E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!16 and 17 years,Native Hawaiian and Other Pacific Islander alone,15,124
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001E,B17001E_010E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!18 to 24 years,Native Hawaiian and Other Pacific Islander alone,364,161
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001E,B17001E_011E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!25 to 34 years,Native Hawaiian and Other Pacific Islander alone,264,198
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001E,B17001E_012E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!35 to 44 years,Native Hawaiian and Other Pacific Islander alone,246,177
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001E,B17001E_013E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!45 to 54 years,Native Hawaiian and Other Pacific Islander alone,41,130
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001E,B17001E_014E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!55 to 64 years,Native Hawaiian and Other Pacific Islander alone,109,142
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001E,B17001E_015E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!65 to 74 years,Native Hawaiian and Other Pacific Islander alone,13,129
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001E,B17001E_016E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!75 years and over,Native Hawaiian and Other Pacific Islander alone,18,128
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001E,B17001E_017E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:,Native Hawaiian and Other Pacific Islander alone,1912,587
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001E,B17001E_018E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!Under 5 years,Native Hawaiian and Other Pacific Islander alone,195,154
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001E,B17001E_019E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!5 years,Native Hawaiian and Other Pacific Islander alone,1,126
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001E,B17001E_020E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!6 to 11 years,Native Hawaiian and Other Pacific Islander alone,115,143
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001E,B17001E_021E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!12 to 14 years,Native Hawaiian and Other Pacific Islander alone,81,151
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001E,B17001E_022E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!15 years,Native Hawaiian and Other Pacific Islander alone,48,154
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001E,B17001E_023E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!16 and 17 years,Native Hawaiian and Other Pacific Islander alone,27,126
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001E,B17001E_024E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!18 to 24 years,Native Hawaiian and Other Pacific Islander alone,289,184
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001E,B17001E_025E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!25 to 34 years,Native Hawaiian and Other Pacific Islander alone,420,211
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001E,B17001E_026E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!35 to 44 years,Native Hawaiian and Other Pacific Islander alone,222,205
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001E,B17001E_027E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!45 to 54 years,Native Hawaiian and Other Pacific Islander alone,194,176
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001E,B17001E_028E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!55 to 64 years,Native Hawaiian and Other Pacific Islander alone,76,136
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001E,B17001E_029E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!65 to 74 years,Native Hawaiian and Other Pacific Islander alone,244,207
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001E,B17001E_030E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!75 years and over,Native Hawaiian and Other Pacific Islander alone,0,129
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001E,B17001E_031E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:,Native Hawaiian and Other Pacific Islander alone,27143,1468
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001E,B17001E_032E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:,Native Hawaiian and Other Pacific Islander alone,14451,812
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001E,B17001E_033E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!Under 5 years,Native Hawaiian and Other Pacific Islander alone,1212,282
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001E,B17001E_034E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!5 years,Native Hawaiian and Other Pacific Islander alone,106,136
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001E,B17001E_035E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!6 to 11 years,Native Hawaiian and Other Pacific Islander alone,1489,348
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001E,B17001E_036E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!12 to 14 years,Native Hawaiian and Other Pacific Islander alone,599,204
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001E,B17001E_037E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!15 years,Native Hawaiian and Other Pacific Islander alone,236,149
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001E,B17001E_038E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!16 and 17 years,Native Hawaiian and Other Pacific Islander alone,714,193
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001E,B17001E_039E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!18 to 24 years,Native Hawaiian and Other Pacific Islander alone,1688,277
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001E,B17001E_040E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!25 to 34 years,Native Hawaiian and Other Pacific Islander alone,2630,334
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001E,B17001E_041E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!35 to 44 years,Native Hawaiian and Other Pacific Islander alone,1761,273
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001E,B17001E_042E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!45 to 54 years,Native Hawaiian and Other Pacific Islander alone,1693,270
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001E,B17001E_043E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!55 to 64 years,Native Hawaiian and Other Pacific Islander alone,1237,198
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001E,B17001E_044E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!65 to 74 years,Native Hawaiian and Other Pacific Islander alone,848,144
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001E,B17001E_045E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!75 years and over,Native Hawaiian and Other Pacific Islander alone,238,136
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001E,B17001E_046E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:,Native Hawaiian and Other Pacific Islander alone,12692,873
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001E,B17001E_047E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!Under 5 years,Native Hawaiian and Other Pacific Islander alone,857,261
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001E,B17001E_048E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!5 years,Native Hawaiian and Other Pacific Islander alone,136,144
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001E,B17001E_049E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!6 to 11 years,Native Hawaiian and Other Pacific Islander alone,1239,292
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001E,B17001E_050E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!12 to 14 years,Native Hawaiian and Other Pacific Islander alone,898,319
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001E,B17001E_051E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!15 years,Native Hawaiian and Other Pacific Islander alone,140,142
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001E,B17001E_052E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!16 and 17 years,Native Hawaiian and Other Pacific Islander alone,431,193
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001E,B17001E_053E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!18 to 24 years,Native Hawaiian and Other Pacific Islander alone,1614,268
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001E,B17001E_054E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!25 to 34 years,Native Hawaiian and Other Pacific Islander alone,2395,292
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001E,B17001E_055E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!35 to 44 years,Native Hawaiian and Other Pacific Islander alone,1837,296
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001E,B17001E_056E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!45 to 54 years,Native Hawaiian and Other Pacific Islander alone,1184,239
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001E,B17001E_057E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!55 to 64 years,Native Hawaiian and Other Pacific Islander alone,1078,179
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001E,B17001E_058E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!65 to 74 years,Native Hawaiian and Other Pacific Islander alone,528,216
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001E,B17001E_059E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!75 years and over,Native Hawaiian and Other Pacific Islander alone,355,172
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001F,B17001F_001E,Estimate!!Total:,Some other race alone,199753,4973
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001F,B17001F_002E,Estimate!!Total:!!Income in the past 12 months below poverty level:,Some other race alone,26125,2614
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001F,B17001F_003E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:,Some other race alone,11525,1330
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001F,B17001F_004E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!Under 5 years,Some other race alone,1340,440
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001F,B17001F_005E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!5 years,Some other race alone,182,161
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001F,B17001F_006E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!6 to 11 years,Some other race alone,1932,451
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001F,B17001F_007E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!12 to 14 years,Some other race alone,744,338
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001F,B17001F_008E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!15 years,Some other race alone,429,216
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001F,B17001F_009E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!16 and 17 years,Some other race alone,469,185
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001F,B17001F_010E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!18 to 24 years,Some other race alone,1477,335
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001F,B17001F_011E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!25 to 34 years,Some other race alone,1441,336
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001F,B17001F_012E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!35 to 44 years,Some other race alone,2197,465
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001F,B17001F_013E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!45 to 54 years,Some other race alone,663,224
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001F,B17001F_014E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!55 to 64 years,Some other race alone,298,150
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001F,B17001F_015E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!65 to 74 years,Some other race alone,269,163
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001F,B17001F_016E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!75 years and over,Some other race alone,84,129
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001F,B17001F_017E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:,Some other race alone,14600,1637
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001F,B17001F_018E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!Under 5 years,Some other race alone,1452,397
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001F,B17001F_019E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!5 years,Some other race alone,245,185
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001F,B17001F_020E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!6 to 11 years,Some other race alone,1424,395
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001F,B17001F_021E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!12 to 14 years,Some other race alone,937,280
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001F,B17001F_022E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!15 years,Some other race alone,291,269
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001F,B17001F_023E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!16 and 17 years,Some other race alone,894,332
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001F,B17001F_024E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!18 to 24 years,Some other race alone,2070,440
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001F,B17001F_025E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!25 to 34 years,Some other race alone,2814,434
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001F,B17001F_026E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!35 to 44 years,Some other race alone,2146,437
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001F,B17001F_027E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!45 to 54 years,Some other race alone,1237,379
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001F,B17001F_028E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!55 to 64 years,Some other race alone,631,221
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001F,B17001F_029E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!65 to 74 years,Some other race alone,273,162
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001F,B17001F_030E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!75 years and over,Some other race alone,186,141
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001F,B17001F_031E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:,Some other race alone,173628,4793
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001F,B17001F_032E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:,Some other race alone,91339,2773
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001F,B17001F_033E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!Under 5 years,Some other race alone,5976,718
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001F,B17001F_034E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!5 years,Some other race alone,1853,464
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001F,B17001F_035E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!6 to 11 years,Some other race alone,7017,810
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001F,B17001F_036E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!12 to 14 years,Some other race alone,4575,538
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001F,B17001F_037E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!15 years,Some other race alone,2022,438
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001F,B17001F_038E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!16 and 17 years,Some other race alone,3059,525
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001F,B17001F_039E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!18 to 24 years,Some other race alone,11772,897
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001F,B17001F_040E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!25 to 34 years,Some other race alone,16916,968
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001F,B17001F_041E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!35 to 44 years,Some other race alone,14459,899
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001F,B17001F_042E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!45 to 54 years,Some other race alone,11869,783
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001F,B17001F_043E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!55 to 64 years,Some other race alone,7489,635
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001F,B17001F_044E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!65 to 74 years,Some other race alone,2935,404
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001F,B17001F_045E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!75 years and over,Some other race alone,1397,285
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001F,B17001F_046E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:,Some other race alone,82289,2761
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001F,B17001F_047E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!Under 5 years,Some other race alone,5561,730
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001F,B17001F_048E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!5 years,Some other race alone,1075,333
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001F,B17001F_049E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!6 to 11 years,Some other race alone,8344,778
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001F,B17001F_050E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!12 to 14 years,Some other race alone,4513,669
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001F,B17001F_051E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!15 years,Some other race alone,1682,361
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001F,B17001F_052E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!16 and 17 years,Some other race alone,2998,457
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001F,B17001F_053E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!18 to 24 years,Some other race alone,9965,772
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001F,B17001F_054E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!25 to 34 years,Some other race alone,13452,732
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001F,B17001F_055E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!35 to 44 years,Some other race alone,12525,1006
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001F,B17001F_056E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!45 to 54 years,Some other race alone,10727,684
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001F,B17001F_057E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!55 to 64 years,Some other race alone,6795,578
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001F,B17001F_058E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!65 to 74 years,Some other race alone,2922,399
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001F,B17001F_059E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!75 years and over,Some other race alone,1730,319
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001G,B17001G_001E,Estimate!!Total:,Two or more races,324220,6221
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001G,B17001G_002E,Estimate!!Total:!!Income in the past 12 months below poverty level:,Two or more races,31082,2652
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001G,B17001G_003E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:,Two or more races,15587,1524
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001G,B17001G_004E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!Under 5 years,Two or more races,2014,456
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001G,B17001G_005E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!5 years,Two or more races,399,221
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001G,B17001G_006E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!6 to 11 years,Two or more races,2542,520
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001G,B17001G_007E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!12 to 14 years,Two or more races,1101,374
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001G,B17001G_008E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!15 years,Two or more races,645,220
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001G,B17001G_009E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!16 and 17 years,Two or more races,533,206
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001G,B17001G_010E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!18 to 24 years,Two or more races,2633,493
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001G,B17001G_011E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!25 to 34 years,Two or more races,1568,371
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001G,B17001G_012E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!35 to 44 years,Two or more races,1646,390
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001G,B17001G_013E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!45 to 54 years,Two or more races,937,254
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001G,B17001G_014E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!55 to 64 years,Two or more races,500,158
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001G,B17001G_015E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!65 to 74 years,Two or more races,627,257
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001G,B17001G_016E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!75 years and over,Two or more races,442,232
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001G,B17001G_017E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:,Two or more races,15495,1457
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001G,B17001G_018E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!Under 5 years,Two or more races,1640,378
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001G,B17001G_019E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!5 years,Two or more races,210,171
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001G,B17001G_020E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!6 to 11 years,Two or more races,1653,374
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001G,B17001G_021E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!12 to 14 years,Two or more races,884,280
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001G,B17001G_022E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!15 years,Two or more races,304,174
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001G,B17001G_023E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!16 and 17 years,Two or more races,656,211
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001G,B17001G_024E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!18 to 24 years,Two or more races,2737,453
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001G,B17001G_025E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!25 to 34 years,Two or more races,2361,414
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001G,B17001G_026E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!35 to 44 years,Two or more races,2057,392
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001G,B17001G_027E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!45 to 54 years,Two or more races,1137,280
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001G,B17001G_028E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!55 to 64 years,Two or more races,1122,300
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001G,B17001G_029E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!65 to 74 years,Two or more races,467,191
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001G,B17001G_030E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!75 years and over,Two or more races,267,154
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001G,B17001G_031E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:,Two or more races,293138,5706
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001G,B17001G_032E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:,Two or more races,149893,3602
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001G,B17001G_033E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!Under 5 years,Two or more races,17641,1069
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001G,B17001G_034E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!5 years,Two or more races,2728,403
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001G,B17001G_035E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!6 to 11 years,Two or more races,19361,1183
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001G,B17001G_036E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!12 to 14 years,Two or more races,10494,863
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001G,B17001G_037E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!15 years,Two or more races,2598,363
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001G,B17001G_038E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!16 and 17 years,Two or more races,6308,624
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001G,B17001G_039E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!18 to 24 years,Two or more races,17261,1016
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001G,B17001G_040E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!25 to 34 years,Two or more races,24782,1227
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001G,B17001G_041E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!35 to 44 years,Two or more races,18839,987
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001G,B17001G_042E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!45 to 54 years,Two or more races,13634,910
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001G,B17001G_043E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!55 to 64 years,Two or more races,9107,720
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001G,B17001G_044E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!65 to 74 years,Two or more races,4940,452
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001G,B17001G_045E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!75 years and over,Two or more races,2200,277
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001G,B17001G_046E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:,Two or more races,143245,3367
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001G,B17001G_047E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!Under 5 years,Two or more races,17705,1038
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001G,B17001G_048E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!5 years,Two or more races,2612,418
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001G,B17001G_049E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!6 to 11 years,Two or more races,18353,1079
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001G,B17001G_050E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!12 to 14 years,Two or more races,9479,735
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001G,B17001G_051E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!15 years,Two or more races,3320,450
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001G,B17001G_052E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!16 and 17 years,Two or more races,5930,577
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001G,B17001G_053E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!18 to 24 years,Two or more races,15867,921
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001G,B17001G_054E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!25 to 34 years,Two or more races,20493,1019
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001G,B17001G_055E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!35 to 44 years,Two or more races,17492,1083
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001G,B17001G_056E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!45 to 54 years,Two or more races,12998,846
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001G,B17001G_057E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!55 to 64 years,Two or more races,9944,671
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001G,B17001G_058E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!65 to 74 years,Two or more races,5805,558
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001G,B17001G_059E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!75 years and over,Two or more races,3247,370
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001H,B17001H_001E,Estimate!!Total:,"White alone, not Hispanic or Latino",2496305,3066
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001H,B17001H_002E,Estimate!!Total:!!Income in the past 12 months below poverty level:,"White alone, not Hispanic or Latino",182387,5230
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001H,B17001H_003E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:,"White alone, not Hispanic or Latino",82956,2899
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001H,B17001H_004E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!Under 5 years,"White alone, not Hispanic or Latino",5702,672
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001H,B17001H_005E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!5 years,"White alone, not Hispanic or Latino",1476,322
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001H,B17001H_006E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!6 to 11 years,"White alone, not Hispanic or Latino",7197,799
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001H,B17001H_007E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!12 to 14 years,"White alone, not Hispanic or Latino",3004,494
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001H,B17001H_008E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!15 years,"White alone, not Hispanic or Latino",1354,258
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001H,B17001H_009E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!16 and 17 years,"White alone, not Hispanic or Latino",2013,364
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001H,B17001H_010E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!18 to 24 years,"White alone, not Hispanic or Latino",20864,1393
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001H,B17001H_011E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!25 to 34 years,"White alone, not Hispanic or Latino",11565,836
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001H,B17001H_012E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!35 to 44 years,"White alone, not Hispanic or Latino",7936,767
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001H,B17001H_013E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!45 to 54 years,"White alone, not Hispanic or Latino",6089,705
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001H,B17001H_014E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!55 to 64 years,"White alone, not Hispanic or Latino",6651,646
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001H,B17001H_015E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!65 to 74 years,"White alone, not Hispanic or Latino",5655,490
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001H,B17001H_016E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!75 years and over,"White alone, not Hispanic or Latino",3450,430
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001H,B17001H_017E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:,"White alone, not Hispanic or Latino",99431,3326
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001H,B17001H_018E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!Under 5 years,"White alone, not Hispanic or Latino",5585,682
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001H,B17001H_019E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!5 years,"White alone, not Hispanic or Latino",1410,331
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001H,B17001H_020E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!6 to 11 years,"White alone, not Hispanic or Latino",7685,1111
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001H,B17001H_021E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!12 to 14 years,"White alone, not Hispanic or Latino",3090,459
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001H,B17001H_022E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!15 years,"White alone, not Hispanic or Latino",997,226
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001H,B17001H_023E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!16 and 17 years,"White alone, not Hispanic or Latino",2519,392
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001H,B17001H_024E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!18 to 24 years,"White alone, not Hispanic or Latino",24678,1453
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001H,B17001H_025E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!25 to 34 years,"White alone, not Hispanic or Latino",13760,922
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001H,B17001H_026E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!35 to 44 years,"White alone, not Hispanic or Latino",9546,780
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001H,B17001H_027E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!45 to 54 years,"White alone, not Hispanic or Latino",7019,677
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001H,B17001H_028E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!55 to 64 years,"White alone, not Hispanic or Latino",7992,713
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001H,B17001H_029E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!65 to 74 years,"White alone, not Hispanic or Latino",7954,625
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001H,B17001H_030E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!75 years and over,"White alone, not Hispanic or Latino",7196,606
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001H,B17001H_031E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:,"White alone, not Hispanic or Latino",2313918,6024
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001H,B17001H_032E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:,"White alone, not Hispanic or Latino",1176614,3551
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001H,B17001H_033E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!Under 5 years,"White alone, not Hispanic or Latino",71180,865
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001H,B17001H_034E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!5 years,"White alone, not Hispanic or Latino",17486,1085
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001H,B17001H_035E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!6 to 11 years,"White alone, not Hispanic or Latino",107095,1773
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001H,B17001H_036E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!12 to 14 years,"White alone, not Hispanic or Latino",56574,1465
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001H,B17001H_037E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!15 years,"White alone, not Hispanic or Latino",20447,845
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001H,B17001H_038E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!16 and 17 years,"White alone, not Hispanic or Latino",39007,863
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001H,B17001H_039E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!18 to 24 years,"White alone, not Hispanic or Latino",114746,1514
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001H,B17001H_040E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!25 to 34 years,"White alone, not Hispanic or Latino",169170,974
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001H,B17001H_041E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!35 to 44 years,"White alone, not Hispanic or Latino",168750,953
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001H,B17001H_042E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!45 to 54 years,"White alone, not Hispanic or Latino",138430,834
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001H,B17001H_043E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!55 to 64 years,"White alone, not Hispanic or Latino",117657,742
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001H,B17001H_044E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!65 to 74 years,"White alone, not Hispanic or Latino",97123,595
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001H,B17001H_045E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!75 years and over,"White alone, not Hispanic or Latino",58949,503
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001H,B17001H_046E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:,"White alone, not Hispanic or Latino",1137304,3702
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001H,B17001H_047E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!Under 5 years,"White alone, not Hispanic or Latino",68302,734
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001H,B17001H_048E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!5 years,"White alone, not Hispanic or Latino",16327,1031
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001H,B17001H_049E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!6 to 11 years,"White alone, not Hispanic or Latino",101365,1713
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001H,B17001H_050E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!12 to 14 years,"White alone, not Hispanic or Latino",51749,1428
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001H,B17001H_051E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!15 years,"White alone, not Hispanic or Latino",17620,833
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001H,B17001H_052E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!16 and 17 years,"White alone, not Hispanic or Latino",37806,898
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001H,B17001H_053E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!18 to 24 years,"White alone, not Hispanic or Latino",103666,1465
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001H,B17001H_054E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!25 to 34 years,"White alone, not Hispanic or Latino",161802,1033
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001H,B17001H_055E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!35 to 44 years,"White alone, not Hispanic or Latino",162428,931
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001H,B17001H_056E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!45 to 54 years,"White alone, not Hispanic or Latino",131517,806
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001H,B17001H_057E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!55 to 64 years,"White alone, not Hispanic or Latino",116923,740
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001H,B17001H_058E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!65 to 74 years,"White alone, not Hispanic or Latino",100896,705
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001H,B17001H_059E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!75 years and over,"White alone, not Hispanic or Latino",66903,662
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001I,B17001I_001E,Estimate!!Total:,Hispanic or Latino,530681,1210
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001I,B17001I_002E,Estimate!!Total:!!Income in the past 12 months below poverty level:,Hispanic or Latino,63248,3896
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001I,B17001I_003E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:,Hispanic or Latino,29833,2197
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001I,B17001I_004E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!Under 5 years,Hispanic or Latino,3780,576
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001I,B17001I_005E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!5 years,Hispanic or Latino,656,266
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001I,B17001I_006E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!6 to 11 years,Hispanic or Latino,5728,789
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001I,B17001I_007E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!12 to 14 years,Hispanic or Latino,1985,482
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001I,B17001I_008E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!15 years,Hispanic or Latino,1300,321
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001I,B17001I_009E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!16 and 17 years,Hispanic or Latino,1087,253
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001I,B17001I_010E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!18 to 24 years,Hispanic or Latino,3976,533
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001I,B17001I_011E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!25 to 34 years,Hispanic or Latino,3265,528
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001I,B17001I_012E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!35 to 44 years,Hispanic or Latino,4239,587
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001I,B17001I_013E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!45 to 54 years,Hispanic or Latino,1843,406
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001I,B17001I_014E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!55 to 64 years,Hispanic or Latino,664,184
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001I,B17001I_015E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!65 to 74 years,Hispanic or Latino,960,283
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001I,B17001I_016E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!75 years and over,Hispanic or Latino,350,163
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001I,B17001I_017E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:,Hispanic or Latino,33415,2179
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001I,B17001I_018E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!Under 5 years,Hispanic or Latino,3881,599
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001I,B17001I_019E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!5 years,Hispanic or Latino,651,239
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001I,B17001I_020E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!6 to 11 years,Hispanic or Latino,3657,564
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001I,B17001I_021E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!12 to 14 years,Hispanic or Latino,1968,405
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001I,B17001I_022E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!15 years,Hispanic or Latino,747,288
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001I,B17001I_023E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!16 and 17 years,Hispanic or Latino,1513,392
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001I,B17001I_024E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!18 to 24 years,Hispanic or Latino,5543,647
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001I,B17001I_025E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!25 to 34 years,Hispanic or Latino,5967,586
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001I,B17001I_026E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!35 to 44 years,Hispanic or Latino,4180,566
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001I,B17001I_027E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!45 to 54 years,Hispanic or Latino,2398,428
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001I,B17001I_028E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!55 to 64 years,Hispanic or Latino,1705,353
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001I,B17001I_029E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!65 to 74 years,Hispanic or Latino,760,234
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001I,B17001I_030E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!75 years and over,Hispanic or Latino,445,188
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001I,B17001I_031E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:,Hispanic or Latino,467433,3916
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001I,B17001I_032E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:,Hispanic or Latino,242668,2249
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001I,B17001I_033E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!Under 5 years,Hispanic or Latino,23688,626
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001I,B17001I_034E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!5 years,Hispanic or Latino,4510,648
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001I,B17001I_035E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!6 to 11 years,Hispanic or Latino,24574,1087
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001I,B17001I_036E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!12 to 14 years,Hispanic or Latino,14106,888
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001I,B17001I_037E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!15 years,Hispanic or Latino,4656,523
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001I,B17001I_038E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!16 and 17 years,Hispanic or Latino,9364,577
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001I,B17001I_039E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!18 to 24 years,Hispanic or Latino,30942,627
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001I,B17001I_040E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!25 to 34 years,Hispanic or Latino,40795,569
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001I,B17001I_041E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!35 to 44 years,Hispanic or Latino,32964,690
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001I,B17001I_042E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!45 to 54 years,Hispanic or Latino,28202,498
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001I,B17001I_043E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!55 to 64 years,Hispanic or Latino,17259,254
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001I,B17001I_044E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!65 to 74 years,Hispanic or Latino,7931,323
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001I,B17001I_045E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!75 years and over,Hispanic or Latino,3677,213
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001I,B17001I_046E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:,Hispanic or Latino,224765,2304
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001I,B17001I_047E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!Under 5 years,Hispanic or Latino,22122,617
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001I,B17001I_048E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!5 years,Hispanic or Latino,3830,525
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001I,B17001I_049E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!6 to 11 years,Hispanic or Latino,24598,1009
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001I,B17001I_050E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!12 to 14 years,Hispanic or Latino,14024,922
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001I,B17001I_051E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!15 years,Hispanic or Latino,4845,531
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001I,B17001I_052E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!16 and 17 years,Hispanic or Latino,8243,580
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001I,B17001I_053E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!18 to 24 years,Hispanic or Latino,27501,696
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001I,B17001I_054E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!25 to 34 years,Hispanic or Latino,34808,631
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001I,B17001I_055E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!35 to 44 years,Hispanic or Latino,29703,597
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001I,B17001I_056E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!45 to 54 years,Hispanic or Latino,24768,464
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001I,B17001I_057E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!55 to 64 years,Hispanic or Latino,16793,367
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001I,B17001I_058E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!65 to 74 years,Hispanic or Latino,8634,242
+us-ut-census-acs5-b17001-2024,state,49,Utah,B17001I,B17001I_059E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!75 years and over,Hispanic or Latino,4896,224

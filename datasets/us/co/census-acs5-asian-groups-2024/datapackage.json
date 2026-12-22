@@ -1,0 +1,43 @@
+{
+  "name": "us-co-census-acs5-b02015-b02018-2024",
+  "title": "Colorado counties: Asian communities by group (Chinese, Vietnamese, Filipino and more) (ACS 5-year, 2020-2024)",
+  "description": "Asian population of each Colorado county by specific group, such as Chinese, Vietnamese, Filipino, Korean, Japanese, Asian Indian, Hmong, Burmese and Nepalese. B02015 counts people who are Asian alone; B02018 also counts people who are Asian in combination with another race.",
+  "homepage": "https://corpusinitiative.com/datasets/us/co/census-acs5-asian-groups-2024/",
+  "licenses": [
+    {
+      "name": "LicenseRef-US-Government-Public-Domain",
+      "path": "https://census.gov/data/developers/terms-of-service.html",
+      "title": "U.S. federal government work, public domain (17 U.S.C. 105)"
+    }
+  ],
+  "sources": [
+    {
+      "title": "U.S. Census Bureau",
+      "path": "https://www.census.gov/programs-surveys/acs"
+    }
+  ],
+  "citation": "U.S. Census Bureau. (2026). Asian Alone, and Alone or in Any Combination, by Selected Groups (Tables B02015, B02018), American Community Survey 5-Year Estimates 2020-2024, Colorado counties. Retrieved 2026-12-19 via the Census Bureau Data API. Accessed via the Corpus Initiative, ID us-co-census-acs5-b02015-b02018-2024.",
+  "keywords": [
+    "Colorado",
+    "ACS",
+    "county",
+    "Asian",
+    "Vietnamese",
+    "Chinese",
+    "Filipino"
+  ],
+  "resources": [
+    {
+      "name": "census",
+      "path": "data/census.csv",
+      "mediatype": "text/csv",
+      "description": "One row per county and variable, with label, estimate, margin of error and corpus_source_id."
+    },
+    {
+      "name": "totals",
+      "path": "data/totals.csv",
+      "mediatype": "text/csv",
+      "description": "State totals (and county totals for tract files), added up by the Corpus Initiative from census.csv. Margins of error for sums are approximate."
+    }
+  ]
+}

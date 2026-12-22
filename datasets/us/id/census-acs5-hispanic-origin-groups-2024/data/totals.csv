@@ -1,0 +1,32 @@
+corpus_source_id,level,geoid,place,table,variable,label,group,estimate,margin_of_error
+us-id-census-acs5-b03001-2024,state,16,Idaho,B03001,B03001_001E,Estimate!!Total:,,1934262,209
+us-id-census-acs5-b03001-2024,state,16,Idaho,B03001,B03001_002E,Estimate!!Total:!!Not Hispanic or Latino,,1670327,231
+us-id-census-acs5-b03001-2024,state,16,Idaho,B03001,B03001_003E,Estimate!!Total:!!Hispanic or Latino:,,263935,170
+us-id-census-acs5-b03001-2024,state,16,Idaho,B03001,B03001_004E,Estimate!!Total:!!Hispanic or Latino:!!Mexican,,211895,2686
+us-id-census-acs5-b03001-2024,state,16,Idaho,B03001,B03001_005E,Estimate!!Total:!!Hispanic or Latino:!!Puerto Rican,,6383,870
+us-id-census-acs5-b03001-2024,state,16,Idaho,B03001,B03001_006E,Estimate!!Total:!!Hispanic or Latino:!!Cuban,,1619,452
+us-id-census-acs5-b03001-2024,state,16,Idaho,B03001,B03001_007E,Estimate!!Total:!!Hispanic or Latino:!!Dominican (Dominican Republic),,521,244
+us-id-census-acs5-b03001-2024,state,16,Idaho,B03001,B03001_008E,Estimate!!Total:!!Hispanic or Latino:!!Central American:,,9029,1384
+us-id-census-acs5-b03001-2024,state,16,Idaho,B03001,B03001_009E,Estimate!!Total:!!Hispanic or Latino:!!Central American:!!Costa Rican,,424,262
+us-id-census-acs5-b03001-2024,state,16,Idaho,B03001,B03001_010E,Estimate!!Total:!!Hispanic or Latino:!!Central American:!!Guatemalan,,3487,687
+us-id-census-acs5-b03001-2024,state,16,Idaho,B03001,B03001_011E,Estimate!!Total:!!Hispanic or Latino:!!Central American:!!Honduran,,707,368
+us-id-census-acs5-b03001-2024,state,16,Idaho,B03001,B03001_012E,Estimate!!Total:!!Hispanic or Latino:!!Central American:!!Nicaraguan,,536,296
+us-id-census-acs5-b03001-2024,state,16,Idaho,B03001,B03001_013E,Estimate!!Total:!!Hispanic or Latino:!!Central American:!!Panamanian,,429,249
+us-id-census-acs5-b03001-2024,state,16,Idaho,B03001,B03001_014E,Estimate!!Total:!!Hispanic or Latino:!!Central American:!!Salvadoran,,3404,969
+us-id-census-acs5-b03001-2024,state,16,Idaho,B03001,B03001_015E,Estimate!!Total:!!Hispanic or Latino:!!Central American:!!Other Central American,,42,137
+us-id-census-acs5-b03001-2024,state,16,Idaho,B03001,B03001_016E,Estimate!!Total:!!Hispanic or Latino:!!South American:,,10749,1481
+us-id-census-acs5-b03001-2024,state,16,Idaho,B03001,B03001_017E,Estimate!!Total:!!Hispanic or Latino:!!South American:!!Argentinean,,676,270
+us-id-census-acs5-b03001-2024,state,16,Idaho,B03001,B03001_018E,Estimate!!Total:!!Hispanic or Latino:!!South American:!!Bolivian,,73,132
+us-id-census-acs5-b03001-2024,state,16,Idaho,B03001,B03001_019E,Estimate!!Total:!!Hispanic or Latino:!!South American:!!Chilean,,833,346
+us-id-census-acs5-b03001-2024,state,16,Idaho,B03001,B03001_020E,Estimate!!Total:!!Hispanic or Latino:!!South American:!!Colombian,,3729,1001
+us-id-census-acs5-b03001-2024,state,16,Idaho,B03001,B03001_021E,Estimate!!Total:!!Hispanic or Latino:!!South American:!!Ecuadorian,,829,312
+us-id-census-acs5-b03001-2024,state,16,Idaho,B03001,B03001_022E,Estimate!!Total:!!Hispanic or Latino:!!South American:!!Paraguayan,,78,152
+us-id-census-acs5-b03001-2024,state,16,Idaho,B03001,B03001_023E,Estimate!!Total:!!Hispanic or Latino:!!South American:!!Peruvian,,3399,826
+us-id-census-acs5-b03001-2024,state,16,Idaho,B03001,B03001_024E,Estimate!!Total:!!Hispanic or Latino:!!South American:!!Uruguayan,,74,152
+us-id-census-acs5-b03001-2024,state,16,Idaho,B03001,B03001_025E,Estimate!!Total:!!Hispanic or Latino:!!South American:!!Venezuelan,,971,545
+us-id-census-acs5-b03001-2024,state,16,Idaho,B03001,B03001_026E,Estimate!!Total:!!Hispanic or Latino:!!South American:!!Other South American,,87,155
+us-id-census-acs5-b03001-2024,state,16,Idaho,B03001,B03001_027E,Estimate!!Total:!!Hispanic or Latino:!!Other Hispanic or Latino:,,23739,1768
+us-id-census-acs5-b03001-2024,state,16,Idaho,B03001,B03001_028E,Estimate!!Total:!!Hispanic or Latino:!!Other Hispanic or Latino:!!Spaniard,,6828,876
+us-id-census-acs5-b03001-2024,state,16,Idaho,B03001,B03001_029E,Estimate!!Total:!!Hispanic or Latino:!!Other Hispanic or Latino:!!Spanish,,7660,995
+us-id-census-acs5-b03001-2024,state,16,Idaho,B03001,B03001_030E,Estimate!!Total:!!Hispanic or Latino:!!Other Hispanic or Latino:!!Spanish American,,148,209
+us-id-census-acs5-b03001-2024,state,16,Idaho,B03001,B03001_031E,Estimate!!Total:!!Hispanic or Latino:!!Other Hispanic or Latino:!!All other Hispanic or Latino,,9103,1204

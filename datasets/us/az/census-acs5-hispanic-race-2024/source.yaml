@@ -1,0 +1,105 @@
+id: us-az-census-acs5-b03002-2024
+title: 'Arizona counties: Hispanic or Latino origin by race (ACS 5-year, 2020-2024)'
+description: 'Population of each Arizona county by race and Hispanic or Latino origin, from the U.S. Census Bureau''s American
+  Community Survey 5-year estimates, table B03002. The base layer for counting Arizona''s Latino, Native American, Pacific
+  Islander, Black and Asian communities at county level.
+
+  '
+layers:
+- social
+groups:
+- hispanic-latino
+- american-indian-alaska-native
+- native-hawaiian-pacific-islander
+- black-african-american
+- asian
+- multiracial
+- white-non-hispanic
+geography:
+  country: US
+  region: US-AZ
+  region_name: Arizona
+  levels:
+  - state
+  - county
+time:
+  start: '2020'
+  end: '2024'
+  published: 2026-01
+  vintage: ACS 5-year 2020-2024 (released January 2026)
+  update_frequency: yearly (next vintage, 2021-2025, scheduled January 2027)
+owner:
+  name: U.S. Census Bureau
+  group: U.S. Census Bureau
+  parent: U.S. Department of Commerce
+  url: https://www.census.gov/programs-surveys/acs
+  contact_url: https://www.census.gov/about/contact-us.html
+license:
+  spdx: LicenseRef-US-Government-Public-Domain
+  name: U.S. federal government work, public domain (17 U.S.C. 105)
+  url: https://census.gov/data/developers/terms-of-service.html
+  redistribution: allowed
+  required_notice: This product uses the Census Bureau Data API but is not endorsed or certified by the Census Bureau.
+  terms_quote: 'Services using the API should display: This product uses the Census Bureau Data API but is not endorsed or
+    certified by the Census Bureau.'
+distribution:
+  mode: mirror
+  access_url: https://data.census.gov/table/ACSDT5Y2024.B03002?g=040XX00US04$0500000
+  api: https://api.census.gov/data/2024/acs/acs5?get=NAME,group(B03002)&for=county:*&in=state:04&key=YOUR_KEY
+  fetch_script: tools/fetch_census.py
+  files:
+  - path: data/census.csv
+    format: text/csv
+    description: One row per county and variable, with label, estimate, margin of error and corpus_source_id.
+source_url: https://www.census.gov/programs-surveys/acs
+methodology_url: https://www.census.gov/programs-surveys/acs/methodology.html
+citation:
+  text: U.S. Census Bureau. (2026). Hispanic or Latino Origin by Race (Table B03002), American Community Survey 5-Year Estimates
+    2020-2024, Arizona counties. Retrieved {retrieved} via the Census Bureau Data API. Mirrored by the Corpus Initiative as
+    us-az-census-acs5-b03002-2024.
+  retrieved: "2026-12-19"
+variables:
+- name: B03002_001E
+  description: Total population
+- name: B03002_003E
+  description: 'Not Hispanic or Latino: White alone'
+- name: B03002_004E
+  description: 'Not Hispanic or Latino: Black or African American alone'
+- name: B03002_005E
+  description: 'Not Hispanic or Latino: American Indian and Alaska Native alone'
+- name: B03002_006E
+  description: 'Not Hispanic or Latino: Asian alone'
+- name: B03002_007E
+  description: 'Not Hispanic or Latino: Native Hawaiian and Other Pacific Islander alone'
+- name: B03002_009E
+  description: 'Not Hispanic or Latino: Two or more races'
+- name: B03002_012E
+  description: Hispanic or Latino (any race)
+caveats:
+- ACS figures are survey estimates. Always keep the margin of error (the M columns) next to the estimate, especially for small
+  groups and small counties.
+- Proposed 2030 Census changes could reduce detail for small groups. Watch this before relying on future vintages.
+keywords:
+- Arizona
+- race
+- ethnicity
+- Hispanic
+- Latino
+- Native American
+- Pacific Islander
+- county
+- ACS
+status: mirrored
+checked:
+  date: '2026-12-19'
+  by: Claude (agent)
+  what: Copied on 2026-12-19 from the matching Utah card (same Census table, same public-domain license and API notice), with
+    the query changed to Arizona (state FIPS 04).
+census:
+  dataset: acs/acs5
+  year: '2024'
+  groups:
+  - B03002
+  for: county:*
+  in: state:04
+  output: data/census.csv

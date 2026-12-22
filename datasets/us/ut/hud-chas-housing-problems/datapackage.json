@@ -1,0 +1,31 @@
+{
+  "name": "us-ut-hud-chas",
+  "title": "Utah housing cost burden and housing problems by race and ethnicity (HUD CHAS)",
+  "description": "HUD's Comprehensive Housing Affordability Strategy data: households in each Utah county, city and census tract by income level, and whether they pay too much for housing or live in crowded or substandard homes. Tables 1 and 2 split this by race and Hispanic origin. Built by the Census Bureau for HUD from the American Community Survey.",
+  "homepage": "https://corpusinitiative.com/datasets/us/ut/hud-chas-housing-problems/",
+  "licenses": [
+    {
+      "name": "LicenseRef-US-Government-Public-Domain",
+      "path": "https://catalog.data.gov/dataset/acs-5yr-chas-estimate-data-by-county",
+      "title": "U.S. federal government work, public domain (17 U.S.C. 105)"
+    }
+  ],
+  "sources": [
+    {
+      "title": "U.S. Department of Housing and Urban Development, Office of Policy Development and Research",
+      "path": "https://www.huduser.gov/PORTAL/node/6536"
+    }
+  ],
+  "citation": "U.S. Department of Housing and Urban Development. Comprehensive Housing Affordability Strategy (CHAS) Data, Utah, {vintage}. Retrieved [date of retrieval] from https://www.huduser.gov/portal/datasets/cp.html. Accessed via the Corpus Initiative, ID us-ut-hud-chas.",
+  "keywords": [
+    "Utah",
+    "CHAS",
+    "HUD",
+    "housing",
+    "cost burden",
+    "affordability",
+    "race",
+    "ethnicity"
+  ],
+  "resources": []
+}

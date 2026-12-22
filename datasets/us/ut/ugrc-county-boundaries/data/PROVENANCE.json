@@ -1,0 +1,16 @@
+{
+  "retrieved": "2026-12-17",
+  "source_request": "https://services1.arcgis.com/99lidPhWCzftIe9K/ArcGIS/rest/services/UtahCountyBoundaries/FeatureServer/0/query?where=1%3D1&outFields=NAME,FIPS_STR,COUNTYNBR,POP_LASTCENSUS&returnGeometry=true&outSR=4326&maxAllowableOffset=0.02&geometryPrecision=3&f=geojson",
+  "files": [
+    {
+      "path": "data/utah_county_boundaries_simplified.geojson",
+      "sha256": "a11c9386c912ff18150463649e91a3b8c221a6b5c625e7dceb9be871b6ac0143",
+      "bytes": 17344
+    },
+    {
+      "path": "data/utah_counties.csv",
+      "sha256": "5615cf76f2afc7e6feb25559fe899aabf9a79dbdcfb4ef487c750dccc7216a27",
+      "bytes": 1580
+    }
+  ]
+}

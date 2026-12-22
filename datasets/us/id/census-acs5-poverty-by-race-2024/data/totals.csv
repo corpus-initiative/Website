@@ -1,0 +1,473 @@
+corpus_source_id,level,geoid,place,table,variable,label,group,estimate,margin_of_error
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001B,B17001B_001E,Estimate!!Total:,Black or African American alone,13831,788
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001B,B17001B_002E,Estimate!!Total:!!Income in the past 12 months below poverty level:,Black or African American alone,2651,753
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001B,B17001B_003E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:,Black or African American alone,1130,333
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001B,B17001B_004E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!Under 5 years,Black or African American alone,119,155
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001B,B17001B_005E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!5 years,Black or African American alone,0,142
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001B,B17001B_006E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!6 to 11 years,Black or African American alone,126,149
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001B,B17001B_007E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!12 to 14 years,Black or African American alone,72,146
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001B,B17001B_008E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!15 years,Black or African American alone,17,140
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001B,B17001B_009E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!16 and 17 years,Black or African American alone,14,140
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001B,B17001B_010E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!18 to 24 years,Black or African American alone,169,157
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001B,B17001B_011E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!25 to 34 years,Black or African American alone,275,174
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001B,B17001B_012E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!35 to 44 years,Black or African American alone,114,174
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001B,B17001B_013E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!45 to 54 years,Black or African American alone,75,143
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001B,B17001B_014E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!55 to 64 years,Black or African American alone,27,136
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001B,B17001B_015E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!65 to 74 years,Black or African American alone,42,140
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001B,B17001B_016E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!75 years and over,Black or African American alone,80,144
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001B,B17001B_017E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:,Black or African American alone,1521,530
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001B,B17001B_018E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!Under 5 years,Black or African American alone,54,157
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001B,B17001B_019E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!5 years,Black or African American alone,25,140
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001B,B17001B_020E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!6 to 11 years,Black or African American alone,135,154
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001B,B17001B_021E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!12 to 14 years,Black or African American alone,126,177
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001B,B17001B_022E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!15 years,Black or African American alone,13,142
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001B,B17001B_023E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!16 and 17 years,Black or African American alone,83,160
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001B,B17001B_024E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!18 to 24 years,Black or African American alone,401,255
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001B,B17001B_025E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!25 to 34 years,Black or African American alone,223,162
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001B,B17001B_026E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!35 to 44 years,Black or African American alone,159,173
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001B,B17001B_027E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!45 to 54 years,Black or African American alone,123,154
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001B,B17001B_028E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!55 to 64 years,Black or African American alone,85,140
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001B,B17001B_029E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!65 to 74 years,Black or African American alone,75,142
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001B,B17001B_030E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!75 years and over,Black or African American alone,19,138
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001B,B17001B_031E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:,Black or African American alone,11180,942
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001B,B17001B_032E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:,Black or African American alone,6608,597
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001B,B17001B_033E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!Under 5 years,Black or African American alone,520,203
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001B,B17001B_034E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!5 years,Black or African American alone,24,143
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001B,B17001B_035E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!6 to 11 years,Black or African American alone,645,235
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001B,B17001B_036E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!12 to 14 years,Black or African American alone,265,170
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001B,B17001B_037E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!15 years,Black or African American alone,54,144
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001B,B17001B_038E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!16 and 17 years,Black or African American alone,174,157
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001B,B17001B_039E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!18 to 24 years,Black or African American alone,990,253
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001B,B17001B_040E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!25 to 34 years,Black or African American alone,1845,302
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001B,B17001B_041E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!35 to 44 years,Black or African American alone,701,215
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001B,B17001B_042E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!45 to 54 years,Black or African American alone,453,182
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001B,B17001B_043E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!55 to 64 years,Black or African American alone,532,189
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001B,B17001B_044E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!65 to 74 years,Black or African American alone,371,182
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001B,B17001B_045E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!75 years and over,Black or African American alone,34,132
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001B,B17001B_046E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:,Black or African American alone,4572,564
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001B,B17001B_047E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!Under 5 years,Black or African American alone,468,195
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001B,B17001B_048E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!5 years,Black or African American alone,99,152
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001B,B17001B_049E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!6 to 11 years,Black or African American alone,531,193
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001B,B17001B_050E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!12 to 14 years,Black or African American alone,293,183
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001B,B17001B_051E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!15 years,Black or African American alone,107,147
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001B,B17001B_052E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!16 and 17 years,Black or African American alone,128,142
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001B,B17001B_053E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!18 to 24 years,Black or African American alone,773,280
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001B,B17001B_054E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!25 to 34 years,Black or African American alone,1104,245
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001B,B17001B_055E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!35 to 44 years,Black or African American alone,370,187
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001B,B17001B_056E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!45 to 54 years,Black or African American alone,323,179
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001B,B17001B_057E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!55 to 64 years,Black or African American alone,293,143
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001B,B17001B_058E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!65 to 74 years,Black or African American alone,60,133
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001B,B17001B_059E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!75 years and over,Black or African American alone,23,139
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001C,B17001C_001E,Estimate!!Total:,American Indian and Alaska Native alone,21318,1292
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001C,B17001C_002E,Estimate!!Total:!!Income in the past 12 months below poverty level:,American Indian and Alaska Native alone,4634,698
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001C,B17001C_003E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:,American Indian and Alaska Native alone,2281,413
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001C,B17001C_004E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!Under 5 years,American Indian and Alaska Native alone,170,147
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001C,B17001C_005E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!5 years,American Indian and Alaska Native alone,46,130
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001C,B17001C_006E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!6 to 11 years,American Indian and Alaska Native alone,186,130
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001C,B17001C_007E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!12 to 14 years,American Indian and Alaska Native alone,147,132
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001C,B17001C_008E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!15 years,American Indian and Alaska Native alone,43,140
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001C,B17001C_009E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!16 and 17 years,American Indian and Alaska Native alone,112,146
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001C,B17001C_010E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!18 to 24 years,American Indian and Alaska Native alone,520,257
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001C,B17001C_011E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!25 to 34 years,American Indian and Alaska Native alone,323,167
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001C,B17001C_012E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!35 to 44 years,American Indian and Alaska Native alone,171,136
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001C,B17001C_013E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!45 to 54 years,American Indian and Alaska Native alone,229,158
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001C,B17001C_014E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!55 to 64 years,American Indian and Alaska Native alone,247,163
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001C,B17001C_015E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!65 to 74 years,American Indian and Alaska Native alone,64,126
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001C,B17001C_016E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!75 years and over,American Indian and Alaska Native alone,23,134
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001C,B17001C_017E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:,American Indian and Alaska Native alone,2353,464
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001C,B17001C_018E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!Under 5 years,American Indian and Alaska Native alone,132,137
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001C,B17001C_019E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!5 years,American Indian and Alaska Native alone,30,132
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001C,B17001C_020E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!6 to 11 years,American Indian and Alaska Native alone,315,210
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001C,B17001C_021E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!12 to 14 years,American Indian and Alaska Native alone,111,134
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001C,B17001C_022E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!15 years,American Indian and Alaska Native alone,79,144
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001C,B17001C_023E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!16 and 17 years,American Indian and Alaska Native alone,136,154
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001C,B17001C_024E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!18 to 24 years,American Indian and Alaska Native alone,153,153
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001C,B17001C_025E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!25 to 34 years,American Indian and Alaska Native alone,312,165
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001C,B17001C_026E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!35 to 44 years,American Indian and Alaska Native alone,448,188
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001C,B17001C_027E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!45 to 54 years,American Indian and Alaska Native alone,271,151
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001C,B17001C_028E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!55 to 64 years,American Indian and Alaska Native alone,223,125
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001C,B17001C_029E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!65 to 74 years,American Indian and Alaska Native alone,65,126
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001C,B17001C_030E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!75 years and over,American Indian and Alaska Native alone,78,135
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001C,B17001C_031E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:,American Indian and Alaska Native alone,16684,1178
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001C,B17001C_032E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:,American Indian and Alaska Native alone,8928,782
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001C,B17001C_033E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!Under 5 years,American Indian and Alaska Native alone,622,198
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001C,B17001C_034E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!5 years,American Indian and Alaska Native alone,156,133
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001C,B17001C_035E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!6 to 11 years,American Indian and Alaska Native alone,402,146
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001C,B17001C_036E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!12 to 14 years,American Indian and Alaska Native alone,261,136
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001C,B17001C_037E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!15 years,American Indian and Alaska Native alone,192,148
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001C,B17001C_038E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!16 and 17 years,American Indian and Alaska Native alone,350,164
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001C,B17001C_039E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!18 to 24 years,American Indian and Alaska Native alone,1130,244
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001C,B17001C_040E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!25 to 34 years,American Indian and Alaska Native alone,1517,303
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001C,B17001C_041E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!35 to 44 years,American Indian and Alaska Native alone,944,204
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001C,B17001C_042E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!45 to 54 years,American Indian and Alaska Native alone,1040,198
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001C,B17001C_043E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!55 to 64 years,American Indian and Alaska Native alone,1530,388
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001C,B17001C_044E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!65 to 74 years,American Indian and Alaska Native alone,599,136
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001C,B17001C_045E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!75 years and over,American Indian and Alaska Native alone,185,131
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001C,B17001C_046E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:,American Indian and Alaska Native alone,7756,644
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001C,B17001C_047E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!Under 5 years,American Indian and Alaska Native alone,364,147
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001C,B17001C_048E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!5 years,American Indian and Alaska Native alone,67,125
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001C,B17001C_049E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!6 to 11 years,American Indian and Alaska Native alone,499,154
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001C,B17001C_050E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!12 to 14 years,American Indian and Alaska Native alone,260,132
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001C,B17001C_051E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!15 years,American Indian and Alaska Native alone,150,135
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001C,B17001C_052E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!16 and 17 years,American Indian and Alaska Native alone,316,154
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001C,B17001C_053E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!18 to 24 years,American Indian and Alaska Native alone,917,231
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001C,B17001C_054E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!25 to 34 years,American Indian and Alaska Native alone,1003,205
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001C,B17001C_055E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!35 to 44 years,American Indian and Alaska Native alone,1289,307
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001C,B17001C_056E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!45 to 54 years,American Indian and Alaska Native alone,820,165
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001C,B17001C_057E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!55 to 64 years,American Indian and Alaska Native alone,1137,204
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001C,B17001C_058E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!65 to 74 years,American Indian and Alaska Native alone,736,178
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001C,B17001C_059E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!75 years and over,American Indian and Alaska Native alone,198,124
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001D,B17001D_001E,Estimate!!Total:,Asian alone,25710,1003
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001D,B17001D_002E,Estimate!!Total:!!Income in the past 12 months below poverty level:,Asian alone,2446,606
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001D,B17001D_003E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:,Asian alone,978,308
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001D,B17001D_004E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!Under 5 years,Asian alone,31,136
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001D,B17001D_005E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!5 years,Asian alone,37,141
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001D,B17001D_006E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!6 to 11 years,Asian alone,92,162
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001D,B17001D_007E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!12 to 14 years,Asian alone,11,140
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001D,B17001D_008E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!15 years,Asian alone,35,143
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001D,B17001D_009E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!16 and 17 years,Asian alone,7,140
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001D,B17001D_010E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!18 to 24 years,Asian alone,186,172
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001D,B17001D_011E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!25 to 34 years,Asian alone,188,173
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001D,B17001D_012E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!35 to 44 years,Asian alone,120,143
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001D,B17001D_013E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!45 to 54 years,Asian alone,86,152
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001D,B17001D_014E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!55 to 64 years,Asian alone,50,137
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001D,B17001D_015E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!65 to 74 years,Asian alone,65,137
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001D,B17001D_016E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!75 years and over,Asian alone,70,145
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001D,B17001D_017E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:,Asian alone,1468,381
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001D,B17001D_018E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!Under 5 years,Asian alone,27,137
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001D,B17001D_019E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!5 years,Asian alone,0,142
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001D,B17001D_020E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!6 to 11 years,Asian alone,49,142
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001D,B17001D_021E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!12 to 14 years,Asian alone,118,169
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001D,B17001D_022E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!15 years,Asian alone,0,142
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001D,B17001D_023E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!16 and 17 years,Asian alone,0,142
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001D,B17001D_024E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!18 to 24 years,Asian alone,328,193
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001D,B17001D_025E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!25 to 34 years,Asian alone,247,171
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001D,B17001D_026E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!35 to 44 years,Asian alone,183,154
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001D,B17001D_027E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!45 to 54 years,Asian alone,207,163
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001D,B17001D_028E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!55 to 64 years,Asian alone,119,163
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001D,B17001D_029E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!65 to 74 years,Asian alone,132,143
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001D,B17001D_030E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!75 years and over,Asian alone,58,137
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001D,B17001D_031E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:,Asian alone,23264,1106
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001D,B17001D_032E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:,Asian alone,10106,690
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001D,B17001D_033E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!Under 5 years,Asian alone,521,181
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001D,B17001D_034E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!5 years,Asian alone,81,145
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001D,B17001D_035E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!6 to 11 years,Asian alone,582,196
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001D,B17001D_036E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!12 to 14 years,Asian alone,410,204
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001D,B17001D_037E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!15 years,Asian alone,135,140
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001D,B17001D_038E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!16 and 17 years,Asian alone,203,155
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001D,B17001D_039E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!18 to 24 years,Asian alone,909,250
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001D,B17001D_040E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!25 to 34 years,Asian alone,1977,326
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001D,B17001D_041E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!35 to 44 years,Asian alone,1887,234
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001D,B17001D_042E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!45 to 54 years,Asian alone,1439,244
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001D,B17001D_043E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!55 to 64 years,Asian alone,804,216
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001D,B17001D_044E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!65 to 74 years,Asian alone,762,161
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001D,B17001D_045E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!75 years and over,Asian alone,396,222
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001D,B17001D_046E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:,Asian alone,13158,701
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001D,B17001D_047E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!Under 5 years,Asian alone,441,190
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001D,B17001D_048E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!5 years,Asian alone,100,145
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001D,B17001D_049E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!6 to 11 years,Asian alone,816,201
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001D,B17001D_050E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!12 to 14 years,Asian alone,285,187
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001D,B17001D_051E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!15 years,Asian alone,137,160
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001D,B17001D_052E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!16 and 17 years,Asian alone,283,182
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001D,B17001D_053E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!18 to 24 years,Asian alone,834,227
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001D,B17001D_054E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!25 to 34 years,Asian alone,2261,321
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001D,B17001D_055E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!35 to 44 years,Asian alone,2589,307
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001D,B17001D_056E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!45 to 54 years,Asian alone,1943,226
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001D,B17001D_057E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!55 to 64 years,Asian alone,1603,213
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001D,B17001D_058E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!65 to 74 years,Asian alone,1350,188
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001D,B17001D_059E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!75 years and over,Asian alone,516,155
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001E,B17001E_001E,Estimate!!Total:,Native Hawaiian and Other Pacific Islander alone,2902,497
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001E,B17001E_002E,Estimate!!Total:!!Income in the past 12 months below poverty level:,Native Hawaiian and Other Pacific Islander alone,503,395
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001E,B17001E_003E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:,Native Hawaiian and Other Pacific Islander alone,164,175
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001E,B17001E_004E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!Under 5 years,Native Hawaiian and Other Pacific Islander alone,0,142
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001E,B17001E_005E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!5 years,Native Hawaiian and Other Pacific Islander alone,0,142
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001E,B17001E_006E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!6 to 11 years,Native Hawaiian and Other Pacific Islander alone,0,142
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001E,B17001E_007E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!12 to 14 years,Native Hawaiian and Other Pacific Islander alone,0,142
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001E,B17001E_008E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!15 years,Native Hawaiian and Other Pacific Islander alone,0,142
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001E,B17001E_009E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!16 and 17 years,Native Hawaiian and Other Pacific Islander alone,1,140
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001E,B17001E_010E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!18 to 24 years,Native Hawaiian and Other Pacific Islander alone,10,140
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001E,B17001E_011E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!25 to 34 years,Native Hawaiian and Other Pacific Islander alone,23,140
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001E,B17001E_012E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!35 to 44 years,Native Hawaiian and Other Pacific Islander alone,3,140
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001E,B17001E_013E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!45 to 54 years,Native Hawaiian and Other Pacific Islander alone,82,184
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001E,B17001E_014E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!55 to 64 years,Native Hawaiian and Other Pacific Islander alone,28,140
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001E,B17001E_015E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!65 to 74 years,Native Hawaiian and Other Pacific Islander alone,17,141
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001E,B17001E_016E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!75 years and over,Native Hawaiian and Other Pacific Islander alone,0,142
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001E,B17001E_017E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:,Native Hawaiian and Other Pacific Islander alone,339,294
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001E,B17001E_018E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!Under 5 years,Native Hawaiian and Other Pacific Islander alone,0,142
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001E,B17001E_019E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!5 years,Native Hawaiian and Other Pacific Islander alone,13,141
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001E,B17001E_020E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!6 to 11 years,Native Hawaiian and Other Pacific Islander alone,0,142
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001E,B17001E_021E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!12 to 14 years,Native Hawaiian and Other Pacific Islander alone,5,139
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001E,B17001E_022E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!15 years,Native Hawaiian and Other Pacific Islander alone,33,150
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001E,B17001E_023E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!16 and 17 years,Native Hawaiian and Other Pacific Islander alone,32,144
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001E,B17001E_024E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!18 to 24 years,Native Hawaiian and Other Pacific Islander alone,143,198
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001E,B17001E_025E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!25 to 34 years,Native Hawaiian and Other Pacific Islander alone,26,147
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001E,B17001E_026E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!35 to 44 years,Native Hawaiian and Other Pacific Islander alone,18,142
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001E,B17001E_027E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!45 to 54 years,Native Hawaiian and Other Pacific Islander alone,60,151
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001E,B17001E_028E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!55 to 64 years,Native Hawaiian and Other Pacific Islander alone,9,140
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001E,B17001E_029E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!65 to 74 years,Native Hawaiian and Other Pacific Islander alone,0,142
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001E,B17001E_030E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!75 years and over,Native Hawaiian and Other Pacific Islander alone,0,142
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001E,B17001E_031E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:,Native Hawaiian and Other Pacific Islander alone,2399,337
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001E,B17001E_032E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:,Native Hawaiian and Other Pacific Islander alone,1321,243
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001E,B17001E_033E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!Under 5 years,Native Hawaiian and Other Pacific Islander alone,41,135
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001E,B17001E_034E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!5 years,Native Hawaiian and Other Pacific Islander alone,4,142
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001E,B17001E_035E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!6 to 11 years,Native Hawaiian and Other Pacific Islander alone,174,140
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001E,B17001E_036E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!12 to 14 years,Native Hawaiian and Other Pacific Islander alone,82,145
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001E,B17001E_037E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!15 years,Native Hawaiian and Other Pacific Islander alone,46,148
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001E,B17001E_038E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!16 and 17 years,Native Hawaiian and Other Pacific Islander alone,84,143
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001E,B17001E_039E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!18 to 24 years,Native Hawaiian and Other Pacific Islander alone,141,149
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001E,B17001E_040E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!25 to 34 years,Native Hawaiian and Other Pacific Islander alone,238,150
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001E,B17001E_041E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!35 to 44 years,Native Hawaiian and Other Pacific Islander alone,169,146
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001E,B17001E_042E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!45 to 54 years,Native Hawaiian and Other Pacific Islander alone,141,148
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001E,B17001E_043E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!55 to 64 years,Native Hawaiian and Other Pacific Islander alone,24,141
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001E,B17001E_044E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!65 to 74 years,Native Hawaiian and Other Pacific Islander alone,138,146
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001E,B17001E_045E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!75 years and over,Native Hawaiian and Other Pacific Islander alone,39,138
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001E,B17001E_046E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:,Native Hawaiian and Other Pacific Islander alone,1078,227
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001E,B17001E_047E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!Under 5 years,Native Hawaiian and Other Pacific Islander alone,65,144
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001E,B17001E_048E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!5 years,Native Hawaiian and Other Pacific Islander alone,0,142
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001E,B17001E_049E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!6 to 11 years,Native Hawaiian and Other Pacific Islander alone,74,139
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001E,B17001E_050E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!12 to 14 years,Native Hawaiian and Other Pacific Islander alone,66,143
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001E,B17001E_051E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!15 years,Native Hawaiian and Other Pacific Islander alone,0,142
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001E,B17001E_052E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!16 and 17 years,Native Hawaiian and Other Pacific Islander alone,53,138
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001E,B17001E_053E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!18 to 24 years,Native Hawaiian and Other Pacific Islander alone,111,145
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001E,B17001E_054E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!25 to 34 years,Native Hawaiian and Other Pacific Islander alone,280,166
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001E,B17001E_055E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!35 to 44 years,Native Hawaiian and Other Pacific Islander alone,104,144
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001E,B17001E_056E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!45 to 54 years,Native Hawaiian and Other Pacific Islander alone,124,147
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001E,B17001E_057E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!55 to 64 years,Native Hawaiian and Other Pacific Islander alone,85,138
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001E,B17001E_058E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!65 to 74 years,Native Hawaiian and Other Pacific Islander alone,116,141
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001E,B17001E_059E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!75 years and over,Native Hawaiian and Other Pacific Islander alone,0,142
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001F,B17001F_001E,Estimate!!Total:,Some other race alone,97679,3889
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001F,B17001F_002E,Estimate!!Total:!!Income in the past 12 months below poverty level:,Some other race alone,14515,1814
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001F,B17001F_003E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:,Some other race alone,6514,945
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001F,B17001F_004E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!Under 5 years,Some other race alone,633,264
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001F,B17001F_005E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!5 years,Some other race alone,182,165
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001F,B17001F_006E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!6 to 11 years,Some other race alone,850,265
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001F,B17001F_007E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!12 to 14 years,Some other race alone,434,220
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001F,B17001F_008E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!15 years,Some other race alone,141,154
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001F,B17001F_009E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!16 and 17 years,Some other race alone,305,166
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001F,B17001F_010E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!18 to 24 years,Some other race alone,699,291
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001F,B17001F_011E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!25 to 34 years,Some other race alone,840,282
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001F,B17001F_012E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!35 to 44 years,Some other race alone,839,269
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001F,B17001F_013E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!45 to 54 years,Some other race alone,482,187
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001F,B17001F_014E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!55 to 64 years,Some other race alone,458,199
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001F,B17001F_015E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!65 to 74 years,Some other race alone,513,209
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001F,B17001F_016E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!75 years and over,Some other race alone,138,161
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001F,B17001F_017E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:,Some other race alone,8001,1133
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001F,B17001F_018E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!Under 5 years,Some other race alone,865,311
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001F,B17001F_019E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!5 years,Some other race alone,105,149
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001F,B17001F_020E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!6 to 11 years,Some other race alone,731,278
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001F,B17001F_021E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!12 to 14 years,Some other race alone,442,211
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001F,B17001F_022E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!15 years,Some other race alone,304,217
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001F,B17001F_023E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!16 and 17 years,Some other race alone,267,185
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001F,B17001F_024E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!18 to 24 years,Some other race alone,1341,548
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001F,B17001F_025E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!25 to 34 years,Some other race alone,1011,305
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001F,B17001F_026E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!35 to 44 years,Some other race alone,1217,310
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001F,B17001F_027E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!45 to 54 years,Some other race alone,622,202
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001F,B17001F_028E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!55 to 64 years,Some other race alone,448,218
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001F,B17001F_029E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!65 to 74 years,Some other race alone,396,184
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001F,B17001F_030E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!75 years and over,Some other race alone,252,188
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001F,B17001F_031E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:,Some other race alone,83164,3521
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001F,B17001F_032E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:,Some other race alone,45443,2084
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001F,B17001F_033E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!Under 5 years,Some other race alone,2304,426
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001F,B17001F_034E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!5 years,Some other race alone,392,187
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001F,B17001F_035E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!6 to 11 years,Some other race alone,3293,466
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001F,B17001F_036E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!12 to 14 years,Some other race alone,2513,519
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001F,B17001F_037E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!15 years,Some other race alone,684,220
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001F,B17001F_038E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!16 and 17 years,Some other race alone,1791,299
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001F,B17001F_039E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!18 to 24 years,Some other race alone,5681,580
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001F,B17001F_040E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!25 to 34 years,Some other race alone,7268,713
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001F,B17001F_041E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!35 to 44 years,Some other race alone,7250,676
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001F,B17001F_042E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!45 to 54 years,Some other race alone,6920,585
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001F,B17001F_043E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!55 to 64 years,Some other race alone,4377,501
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001F,B17001F_044E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!65 to 74 years,Some other race alone,2089,357
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001F,B17001F_045E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!75 years and over,Some other race alone,881,261
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001F,B17001F_046E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:,Some other race alone,37721,1869
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001F,B17001F_047E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!Under 5 years,Some other race alone,1744,334
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001F,B17001F_048E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!5 years,Some other race alone,503,242
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001F,B17001F_049E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!6 to 11 years,Some other race alone,3254,466
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001F,B17001F_050E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!12 to 14 years,Some other race alone,2402,387
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001F,B17001F_051E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!15 years,Some other race alone,906,283
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001F,B17001F_052E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!16 and 17 years,Some other race alone,1169,279
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001F,B17001F_053E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!18 to 24 years,Some other race alone,5127,661
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001F,B17001F_054E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!25 to 34 years,Some other race alone,5710,575
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001F,B17001F_055E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!35 to 44 years,Some other race alone,5515,552
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001F,B17001F_056E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!45 to 54 years,Some other race alone,5065,526
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001F,B17001F_057E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!55 to 64 years,Some other race alone,3678,448
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001F,B17001F_058E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!65 to 74 years,Some other race alone,1967,357
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001F,B17001F_059E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!75 years and over,Some other race alone,681,206
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001G,B17001G_001E,Estimate!!Total:,Two or more races,184354,4536
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001G,B17001G_002E,Estimate!!Total:!!Income in the past 12 months below poverty level:,Two or more races,24660,2150
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001G,B17001G_003E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:,Two or more races,11887,1261
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001G,B17001G_004E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!Under 5 years,Two or more races,1911,421
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001G,B17001G_005E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!5 years,Two or more races,351,181
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001G,B17001G_006E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!6 to 11 years,Two or more races,1734,408
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001G,B17001G_007E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!12 to 14 years,Two or more races,735,260
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001G,B17001G_008E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!15 years,Two or more races,131,140
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001G,B17001G_009E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!16 and 17 years,Two or more races,582,226
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001G,B17001G_010E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!18 to 24 years,Two or more races,1713,396
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001G,B17001G_011E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!25 to 34 years,Two or more races,1282,331
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001G,B17001G_012E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!35 to 44 years,Two or more races,1301,367
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001G,B17001G_013E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!45 to 54 years,Two or more races,823,254
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001G,B17001G_014E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!55 to 64 years,Two or more races,617,208
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001G,B17001G_015E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!65 to 74 years,Two or more races,536,210
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001G,B17001G_016E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!75 years and over,Two or more races,171,123
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001G,B17001G_017E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:,Two or more races,12773,1169
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001G,B17001G_018E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!Under 5 years,Two or more races,1881,392
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001G,B17001G_019E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!5 years,Two or more races,218,158
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001G,B17001G_020E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!6 to 11 years,Two or more races,1547,346
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001G,B17001G_021E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!12 to 14 years,Two or more races,780,263
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001G,B17001G_022E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!15 years,Two or more races,268,166
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001G,B17001G_023E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!16 and 17 years,Two or more races,371,190
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001G,B17001G_024E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!18 to 24 years,Two or more races,1562,331
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001G,B17001G_025E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!25 to 34 years,Two or more races,1910,385
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001G,B17001G_026E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!35 to 44 years,Two or more races,1364,330
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001G,B17001G_027E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!45 to 54 years,Two or more races,773,220
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001G,B17001G_028E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!55 to 64 years,Two or more races,1111,270
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001G,B17001G_029E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!65 to 74 years,Two or more races,638,205
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001G,B17001G_030E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!75 years and over,Two or more races,350,158
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001G,B17001G_031E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:,Two or more races,159694,4203
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001G,B17001G_032E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:,Two or more races,81021,2526
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001G,B17001G_033E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!Under 5 years,Two or more races,7943,644
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001G,B17001G_034E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!5 years,Two or more races,1366,334
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001G,B17001G_035E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!6 to 11 years,Two or more races,9523,773
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001G,B17001G_036E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!12 to 14 years,Two or more races,5082,578
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001G,B17001G_037E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!15 years,Two or more races,1802,348
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001G,B17001G_038E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!16 and 17 years,Two or more races,3243,407
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001G,B17001G_039E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!18 to 24 years,Two or more races,7930,698
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001G,B17001G_040E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!25 to 34 years,Two or more races,12066,816
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001G,B17001G_041E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!35 to 44 years,Two or more races,10802,765
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001G,B17001G_042E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!45 to 54 years,Two or more races,8288,721
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001G,B17001G_043E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!55 to 64 years,Two or more races,6628,604
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001G,B17001G_044E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!65 to 74 years,Two or more races,4509,521
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001G,B17001G_045E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!75 years and over,Two or more races,1839,256
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001G,B17001G_046E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:,Two or more races,78673,2483
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001G,B17001G_047E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!Under 5 years,Two or more races,8158,615
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001G,B17001G_048E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!5 years,Two or more races,1497,312
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001G,B17001G_049E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!6 to 11 years,Two or more races,8717,788
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001G,B17001G_050E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!12 to 14 years,Two or more races,4605,516
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001G,B17001G_051E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!15 years,Two or more races,1751,321
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001G,B17001G_052E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!16 and 17 years,Two or more races,2991,396
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001G,B17001G_053E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!18 to 24 years,Two or more races,8021,690
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001G,B17001G_054E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!25 to 34 years,Two or more races,10803,797
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001G,B17001G_055E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!35 to 44 years,Two or more races,10114,798
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001G,B17001G_056E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!45 to 54 years,Two or more races,8726,690
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001G,B17001G_057E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!55 to 64 years,Two or more races,6062,527
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001G,B17001G_058E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!65 to 74 years,Two or more races,4957,539
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001G,B17001G_059E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!75 years and over,Two or more races,2271,311
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001H,B17001H_001E,Estimate!!Total:,"White alone, not Hispanic or Latino",1480165,2971
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001H,B17001H_002E,Estimate!!Total:!!Income in the past 12 months below poverty level:,"White alone, not Hispanic or Latino",141717,4679
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001H,B17001H_003E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:,"White alone, not Hispanic or Latino",61404,2472
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001H,B17001H_004E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!Under 5 years,"White alone, not Hispanic or Latino",5029,591
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001H,B17001H_005E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!5 years,"White alone, not Hispanic or Latino",969,257
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001H,B17001H_006E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!6 to 11 years,"White alone, not Hispanic or Latino",5894,711
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001H,B17001H_007E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!12 to 14 years,"White alone, not Hispanic or Latino",2617,380
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001H,B17001H_008E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!15 years,"White alone, not Hispanic or Latino",1131,246
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001H,B17001H_009E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!16 and 17 years,"White alone, not Hispanic or Latino",1669,335
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001H,B17001H_010E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!18 to 24 years,"White alone, not Hispanic or Latino",8832,768
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001H,B17001H_011E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!25 to 34 years,"White alone, not Hispanic or Latino",6666,701
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001H,B17001H_012E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!35 to 44 years,"White alone, not Hispanic or Latino",6227,638
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001H,B17001H_013E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!45 to 54 years,"White alone, not Hispanic or Latino",4787,558
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001H,B17001H_014E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!55 to 64 years,"White alone, not Hispanic or Latino",7150,668
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001H,B17001H_015E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!65 to 74 years,"White alone, not Hispanic or Latino",6305,542
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001H,B17001H_016E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!75 years and over,"White alone, not Hispanic or Latino",4128,436
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001H,B17001H_017E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:,"White alone, not Hispanic or Latino",80313,2990
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001H,B17001H_018E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!Under 5 years,"White alone, not Hispanic or Latino",4584,532
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001H,B17001H_019E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!5 years,"White alone, not Hispanic or Latino",918,225
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001H,B17001H_020E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!6 to 11 years,"White alone, not Hispanic or Latino",5987,632
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001H,B17001H_021E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!12 to 14 years,"White alone, not Hispanic or Latino",2782,463
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001H,B17001H_022E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!15 years,"White alone, not Hispanic or Latino",929,278
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001H,B17001H_023E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!16 and 17 years,"White alone, not Hispanic or Latino",1798,376
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001H,B17001H_024E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!18 to 24 years,"White alone, not Hispanic or Latino",14976,1404
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001H,B17001H_025E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!25 to 34 years,"White alone, not Hispanic or Latino",10899,800
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001H,B17001H_026E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!35 to 44 years,"White alone, not Hispanic or Latino",8419,767
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001H,B17001H_027E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!45 to 54 years,"White alone, not Hispanic or Latino",5749,627
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001H,B17001H_028E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!55 to 64 years,"White alone, not Hispanic or Latino",9277,755
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001H,B17001H_029E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!65 to 74 years,"White alone, not Hispanic or Latino",7155,559
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001H,B17001H_030E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!75 years and over,"White alone, not Hispanic or Latino",6840,555
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001H,B17001H_031E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:,"White alone, not Hispanic or Latino",1338448,5464
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001H,B17001H_032E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:,"White alone, not Hispanic or Latino",679916,2991
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001H,B17001H_033E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!Under 5 years,"White alone, not Hispanic or Latino",33791,693
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001H,B17001H_034E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!5 years,"White alone, not Hispanic or Latino",8479,778
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001H,B17001H_035E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!6 to 11 years,"White alone, not Hispanic or Latino",52632,1318
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001H,B17001H_036E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!12 to 14 years,"White alone, not Hispanic or Latino",27019,1119
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001H,B17001H_037E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!15 years,"White alone, not Hispanic or Latino",9588,644
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001H,B17001H_038E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!16 and 17 years,"White alone, not Hispanic or Latino",19600,687
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001H,B17001H_039E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!18 to 24 years,"White alone, not Hispanic or Latino",52663,992
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001H,B17001H_040E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!25 to 34 years,"White alone, not Hispanic or Latino",85593,860
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001H,B17001H_041E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!35 to 44 years,"White alone, not Hispanic or Latino",91319,836
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001H,B17001H_042E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!45 to 54 years,"White alone, not Hispanic or Latino",83767,761
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001H,B17001H_043E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!55 to 64 years,"White alone, not Hispanic or Latino",87075,796
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001H,B17001H_044E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!65 to 74 years,"White alone, not Hispanic or Latino",79832,710
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001H,B17001H_045E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!75 years and over,"White alone, not Hispanic or Latino",48558,531
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001H,B17001H_046E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:,"White alone, not Hispanic or Latino",658532,3441
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001H,B17001H_047E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!Under 5 years,"White alone, not Hispanic or Latino",32122,620
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001H,B17001H_048E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!5 years,"White alone, not Hispanic or Latino",6879,700
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001H,B17001H_049E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!6 to 11 years,"White alone, not Hispanic or Latino",48879,1325
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001H,B17001H_050E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!12 to 14 years,"White alone, not Hispanic or Latino",26736,1175
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001H,B17001H_051E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!15 years,"White alone, not Hispanic or Latino",10131,686
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001H,B17001H_052E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!16 and 17 years,"White alone, not Hispanic or Latino",17602,733
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001H,B17001H_053E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!18 to 24 years,"White alone, not Hispanic or Latino",43772,1445
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001H,B17001H_054E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!25 to 34 years,"White alone, not Hispanic or Latino",80469,898
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001H,B17001H_055E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!35 to 44 years,"White alone, not Hispanic or Latino",88250,928
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001H,B17001H_056E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!45 to 54 years,"White alone, not Hispanic or Latino",79850,755
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001H,B17001H_057E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!55 to 64 years,"White alone, not Hispanic or Latino",87285,845
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001H,B17001H_058E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!65 to 74 years,"White alone, not Hispanic or Latino",82898,722
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001H,B17001H_059E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!75 years and over,"White alone, not Hispanic or Latino",53659,647
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001I,B17001I_001E,Estimate!!Total:,Hispanic or Latino,257892,592
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001I,B17001I_002E,Estimate!!Total:!!Income in the past 12 months below poverty level:,Hispanic or Latino,37432,2491
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001I,B17001I_003E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:,Hispanic or Latino,16816,1429
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001I,B17001I_004E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!Under 5 years,Hispanic or Latino,2393,451
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001I,B17001I_005E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!5 years,Hispanic or Latino,459,220
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001I,B17001I_006E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!6 to 11 years,Hispanic or Latino,2644,440
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001I,B17001I_007E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!12 to 14 years,Hispanic or Latino,1185,319
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001I,B17001I_008E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!15 years,Hispanic or Latino,308,163
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001I,B17001I_009E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!16 and 17 years,Hispanic or Latino,985,272
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001I,B17001I_010E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!18 to 24 years,Hispanic or Latino,2150,468
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001I,B17001I_011E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!25 to 34 years,Hispanic or Latino,2012,407
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001I,B17001I_012E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!35 to 44 years,Hispanic or Latino,1846,416
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001I,B17001I_013E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!45 to 54 years,Hispanic or Latino,1091,270
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001I,B17001I_014E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!55 to 64 years,Hispanic or Latino,672,237
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001I,B17001I_015E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!65 to 74 years,Hispanic or Latino,832,239
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001I,B17001I_016E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Male:!!75 years and over,Hispanic or Latino,239,161
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001I,B17001I_017E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:,Hispanic or Latino,20616,1502
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001I,B17001I_018E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!Under 5 years,Hispanic or Latino,2523,423
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001I,B17001I_019E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!5 years,Hispanic or Latino,467,209
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001I,B17001I_020E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!6 to 11 years,Hispanic or Latino,2617,461
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001I,B17001I_021E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!12 to 14 years,Hispanic or Latino,1398,321
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001I,B17001I_022E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!15 years,Hispanic or Latino,589,244
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001I,B17001I_023E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!16 and 17 years,Hispanic or Latino,697,233
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001I,B17001I_024E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!18 to 24 years,Hispanic or Latino,2760,435
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001I,B17001I_025E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!25 to 34 years,Hispanic or Latino,3678,486
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001I,B17001I_026E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!35 to 44 years,Hispanic or Latino,2653,443
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001I,B17001I_027E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!45 to 54 years,Hispanic or Latino,1096,276
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001I,B17001I_028E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!55 to 64 years,Hispanic or Latino,1036,270
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001I,B17001I_029E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!65 to 74 years,Hispanic or Latino,748,220
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001I,B17001I_030E,Estimate!!Total:!!Income in the past 12 months below poverty level:!!Female:!!75 years and over,Hispanic or Latino,354,173
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001I,B17001I_031E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:,Hispanic or Latino,220460,2561
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001I,B17001I_032E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:,Hispanic or Latino,115322,1547
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001I,B17001I_033E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!Under 5 years,Hispanic or Latino,10425,472
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001I,B17001I_034E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!5 years,Hispanic or Latino,1671,355
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001I,B17001I_035E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!6 to 11 years,Hispanic or Latino,12796,748
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001I,B17001I_036E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!12 to 14 years,Hispanic or Latino,6441,634
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001I,B17001I_037E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!15 years,Hispanic or Latino,2121,295
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001I,B17001I_038E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!16 and 17 years,Hispanic or Latino,4581,386
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001I,B17001I_039E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!18 to 24 years,Hispanic or Latino,12935,559
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001I,B17001I_040E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!25 to 34 years,Hispanic or Latino,19248,540
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001I,B17001I_041E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!35 to 44 years,Hispanic or Latino,17149,573
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001I,B17001I_042E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!45 to 54 years,Hispanic or Latino,12569,411
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001I,B17001I_043E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!55 to 64 years,Hispanic or Latino,9350,401
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001I,B17001I_044E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!65 to 74 years,Hispanic or Latino,4331,320
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001I,B17001I_045E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Male:!!75 years and over,Hispanic or Latino,1705,242
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001I,B17001I_046E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:,Hispanic or Latino,105138,1583
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001I,B17001I_047E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!Under 5 years,Hispanic or Latino,10001,470
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001I,B17001I_048E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!5 years,Hispanic or Latino,1784,349
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001I,B17001I_049E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!6 to 11 years,Hispanic or Latino,11809,681
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001I,B17001I_050E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!12 to 14 years,Hispanic or Latino,6725,606
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001I,B17001I_051E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!15 years,Hispanic or Latino,2424,353
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001I,B17001I_052E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!16 and 17 years,Hispanic or Latino,3974,398
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001I,B17001I_053E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!18 to 24 years,Hispanic or Latino,12919,552
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001I,B17001I_054E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!25 to 34 years,Hispanic or Latino,15969,598
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001I,B17001I_055E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!35 to 44 years,Hispanic or Latino,13721,549
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001I,B17001I_056E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!45 to 54 years,Hispanic or Latino,11440,447
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001I,B17001I_057E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!55 to 64 years,Hispanic or Latino,7929,355
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001I,B17001I_058E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!65 to 74 years,Hispanic or Latino,4450,289
+us-id-census-acs5-b17001-2024,state,16,Idaho,B17001I,B17001I_059E,Estimate!!Total:!!Income in the past 12 months at or above poverty level:!!Female:!!75 years and over,Hispanic or Latino,1993,238

@@ -1,0 +1,64 @@
+id: us-az-fbi-hate-crime
+title: Arizona hate crime incidents by bias motivation (FBI Hate Crime Statistics)
+description: Hate crime incidents reported by Arizona law enforcement agencies, by bias motivation (such as anti-Black, anti-Hispanic,
+  anti-Asian, anti-American Indian, anti-Arab, anti-Jewish), offense type and agency.
+layers:
+- civic
+- social
+groups:
+- hispanic-latino
+- american-indian-alaska-native
+- native-hawaiian-pacific-islander
+- black-african-american
+- asian
+- multiracial
+- white-non-hispanic
+geography:
+  country: US
+  region: US-AZ
+  region_name: Arizona
+  levels:
+  - state
+  - agency
+time:
+  start: '1996'
+  end: '2025'
+  vintage: FBI Hate Crime Statistics, 2025 data (released August 2026, per news coverage Aug 17-18, 2026)
+  update_frequency: yearly
+  published: 2026-08
+owner:
+  name: Federal Bureau of Investigation, Uniform Crime Reporting Program
+  group: Federal Bureau of Investigation
+  parent: U.S. Department of Justice
+  url: https://cde.ucr.cjis.gov/
+license:
+  spdx: LicenseRef-US-Government-Public-Domain
+  name: U.S. Public Domain (usa.gov public domain label)
+  url: https://catalog.data.gov/dataset/hate-crime-statistics
+  redistribution: allowed
+  terms_quote: 'data.gov record (publisher: Federal Bureau of Investigation): License http://www.usa.gov/publicdomain/label/1.0/;
+    access level public.'
+distribution:
+  mode: link-only
+  access_url: https://cde.ucr.cjis.gov/LATEST/webapp/#/pages/downloads
+source_url: https://catalog.data.gov/dataset/hate-crime-statistics
+citation:
+  text: Federal Bureau of Investigation. Hate Crime Statistics, Arizona, {year}. Uniform Crime Reporting Program. Retrieved
+    {retrieved} from https://cde.ucr.cjis.gov/
+  retrieved: null
+caveats:
+- Counts depend on which agencies report each year; a rise or fall can reflect reporting, not crime.
+- Describes the bias of offenders against a group, not the size of the group.
+- Linked, not copied yet. Free to copy (public domain); a fetch script will mirror it into data/.
+keywords:
+- Arizona
+- hate crime
+- bias
+- FBI
+- civil rights
+status: seeded
+checked:
+  date: '2026-12-19'
+  by: Claude (agent)
+  what: 'Copied on 2026-12-19 from the matching Utah card: same national source, owner and license. The data stays with the
+    owner; use the owner''s tool and filter to Arizona.'

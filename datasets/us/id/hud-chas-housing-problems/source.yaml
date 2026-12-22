@@ -1,0 +1,70 @@
+id: us-id-hud-chas
+title: Idaho housing cost burden and housing problems by race and ethnicity (HUD CHAS)
+description: 'HUD''s Comprehensive Housing Affordability Strategy data: households in each Idaho county, city and census tract
+  by income level, and whether they pay too much for housing or live in crowded or substandard homes. Tables 1 and 2 split
+  this by race and Hispanic origin. Built by the Census Bureau for HUD from the American Community Survey.'
+layers:
+- housing
+- economic
+groups:
+- hispanic-latino
+- american-indian-alaska-native
+- native-hawaiian-pacific-islander
+- black-african-american
+- asian
+- multiracial
+- white-non-hispanic
+geography:
+  country: US
+  region: US-ID
+  region_name: Idaho
+  levels:
+  - state
+  - county
+  - place
+  - tract
+time:
+  start: '2006'
+  end: '2023'
+  published: '2026-11-30'
+  vintage: Latest CHAS release (5-year ACS base)
+  update_frequency: yearly
+owner:
+  name: U.S. Department of Housing and Urban Development, Office of Policy Development and Research
+  group: U.S. Department of Housing and Urban Development
+  parent: U.S. Department of Housing and Urban Development
+  url: https://www.huduser.gov/portal/datasets/cp.html
+license:
+  spdx: LicenseRef-US-Government-Public-Domain
+  name: U.S. federal government work, public domain (17 U.S.C. 105)
+  url: https://catalog.data.gov/dataset/acs-5yr-chas-estimate-data-by-county
+  redistribution: allowed
+  terms_quote: 'data.gov record (publisher: HUD Office of Policy Development and Research): access level public; HUD assumes
+    no responsibility for use or misuse.'
+distribution:
+  mode: link-only
+  access_url: https://www.huduser.gov/portal/datasets/cp.html
+source_url: https://www.huduser.gov/PORTAL/node/6536
+citation:
+  text: U.S. Department of Housing and Urban Development. Comprehensive Housing Affordability Strategy (CHAS) Data, Idaho,
+    {vintage}. Retrieved {retrieved} from https://www.huduser.gov/portal/datasets/cp.html
+  retrieved: null
+caveats:
+- HUD suppresses the Other (multiple races, non-Hispanic) category in Tables 1 and 2.
+- Estimates come from the ACS survey and carry margins of error.
+- Linked, not copied yet. Free to copy (public domain); a fetch script will mirror it into data/.
+keywords:
+- Idaho
+- CHAS
+- HUD
+- housing
+- cost burden
+- affordability
+- race
+- ethnicity
+status: seeded
+checked:
+  date: '2026-12-19'
+  by: Claude (agent)
+  what: 'Copied on 2026-12-19 from the matching Utah card: same national source, owner and license. The data stays with the
+    owner; use the owner''s tool and filter to Idaho.'

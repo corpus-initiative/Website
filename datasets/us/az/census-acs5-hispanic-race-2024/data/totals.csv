@@ -1,0 +1,22 @@
+corpus_source_id,level,geoid,place,table,variable,label,group,estimate,margin_of_error
+us-az-census-acs5-b03002-2024,state,04,Arizona,B03002,B03002_001E,Estimate!!Total:,,7378838,
+us-az-census-acs5-b03002-2024,state,04,Arizona,B03002,B03002_002E,Estimate!!Total:!!Not Hispanic or Latino:,,5065032,
+us-az-census-acs5-b03002-2024,state,04,Arizona,B03002,B03002_003E,Estimate!!Total:!!Not Hispanic or Latino:!!White alone,,3879594,3406
+us-az-census-acs5-b03002-2024,state,04,Arizona,B03002,B03002_004E,Estimate!!Total:!!Not Hispanic or Latino:!!Black or African American alone,,322321,3713
+us-az-census-acs5-b03002-2024,state,04,Arizona,B03002,B03002_005E,Estimate!!Total:!!Not Hispanic or Latino:!!American Indian and Alaska Native alone,,237195,2535
+us-az-census-acs5-b03002-2024,state,04,Arizona,B03002,B03002_006E,Estimate!!Total:!!Not Hispanic or Latino:!!Asian alone,,256161,2970
+us-az-census-acs5-b03002-2024,state,04,Arizona,B03002,B03002_007E,Estimate!!Total:!!Not Hispanic or Latino:!!Native Hawaiian and Other Pacific Islander alone,,12507,784
+us-az-census-acs5-b03002-2024,state,04,Arizona,B03002,B03002_008E,Estimate!!Total:!!Not Hispanic or Latino:!!Some other race alone,,33946,2059
+us-az-census-acs5-b03002-2024,state,04,Arizona,B03002,B03002_009E,Estimate!!Total:!!Not Hispanic or Latino:!!Two or more races:,,323308,6024
+us-az-census-acs5-b03002-2024,state,04,Arizona,B03002,B03002_010E,Estimate!!Total:!!Not Hispanic or Latino:!!Two or more races:!!Two races including Some other race,,59111,3148
+us-az-census-acs5-b03002-2024,state,04,Arizona,B03002,B03002_011E,"Estimate!!Total:!!Not Hispanic or Latino:!!Two or more races:!!Two races excluding Some other race, and three or more races",,264197,5279
+us-az-census-acs5-b03002-2024,state,04,Arizona,B03002,B03002_012E,Estimate!!Total:!!Hispanic or Latino:,,2313806,
+us-az-census-acs5-b03002-2024,state,04,Arizona,B03002,B03002_013E,Estimate!!Total:!!Hispanic or Latino:!!White alone,,474285,9441
+us-az-census-acs5-b03002-2024,state,04,Arizona,B03002,B03002_014E,Estimate!!Total:!!Hispanic or Latino:!!Black or African American alone,,17242,1666
+us-az-census-acs5-b03002-2024,state,04,Arizona,B03002,B03002_015E,Estimate!!Total:!!Hispanic or Latino:!!American Indian and Alaska Native alone,,56944,3315
+us-az-census-acs5-b03002-2024,state,04,Arizona,B03002,B03002_016E,Estimate!!Total:!!Hispanic or Latino:!!Asian alone,,7858,940
+us-az-census-acs5-b03002-2024,state,04,Arizona,B03002,B03002_017E,Estimate!!Total:!!Hispanic or Latino:!!Native Hawaiian and Other Pacific Islander alone,,1887,527
+us-az-census-acs5-b03002-2024,state,04,Arizona,B03002,B03002_018E,Estimate!!Total:!!Hispanic or Latino:!!Some other race alone,,636913,10769
+us-az-census-acs5-b03002-2024,state,04,Arizona,B03002,B03002_019E,Estimate!!Total:!!Hispanic or Latino:!!Two or more races:,,1118677,12347
+us-az-census-acs5-b03002-2024,state,04,Arizona,B03002,B03002_020E,Estimate!!Total:!!Hispanic or Latino:!!Two or more races:!!Two races including Some other race,,1028595,12686
+us-az-census-acs5-b03002-2024,state,04,Arizona,B03002,B03002_021E,"Estimate!!Total:!!Hispanic or Latino:!!Two or more races:!!Two races excluding Some other race, and three or more races",,90082,4402

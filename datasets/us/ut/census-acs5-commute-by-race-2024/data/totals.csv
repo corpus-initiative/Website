@@ -1,0 +1,57 @@
+corpus_source_id,level,geoid,place,table,variable,label,group,estimate,margin_of_error
+us-ut-census-acs5-b08105-race-2024,state,49,Utah,B08105B,B08105B_001E,Estimate!!Total:,Black or African American alone,19932,959
+us-ut-census-acs5-b08105-race-2024,state,49,Utah,B08105B,B08105B_002E,"Estimate!!Total:!!Car, truck, or van - drove alone",Black or African American alone,13371,853
+us-ut-census-acs5-b08105-race-2024,state,49,Utah,B08105B,B08105B_003E,"Estimate!!Total:!!Car, truck, or van - carpooled",Black or African American alone,2051,455
+us-ut-census-acs5-b08105-race-2024,state,49,Utah,B08105B,B08105B_004E,Estimate!!Total:!!Public transportation,Black or African American alone,669,263
+us-ut-census-acs5-b08105-race-2024,state,49,Utah,B08105B,B08105B_005E,Estimate!!Total:!!Walked,Black or African American alone,424,215
+us-ut-census-acs5-b08105-race-2024,state,49,Utah,B08105B,B08105B_006E,"Estimate!!Total:!!Taxi or ride-hailing services, motorcycle, bicycle, or other means",Black or African American alone,988,371
+us-ut-census-acs5-b08105-race-2024,state,49,Utah,B08105B,B08105B_007E,Estimate!!Total:!!Worked from home,Black or African American alone,2429,428
+us-ut-census-acs5-b08105-race-2024,state,49,Utah,B08105C,B08105C_001E,Estimate!!Total:,American Indian and Alaska Native alone,17332,1301
+us-ut-census-acs5-b08105-race-2024,state,49,Utah,B08105C,B08105C_002E,"Estimate!!Total:!!Car, truck, or van - drove alone",American Indian and Alaska Native alone,11575,926
+us-ut-census-acs5-b08105-race-2024,state,49,Utah,B08105C,B08105C_003E,"Estimate!!Total:!!Car, truck, or van - carpooled",American Indian and Alaska Native alone,3251,578
+us-ut-census-acs5-b08105-race-2024,state,49,Utah,B08105C,B08105C_004E,Estimate!!Total:!!Public transportation,American Indian and Alaska Native alone,254,161
+us-ut-census-acs5-b08105-race-2024,state,49,Utah,B08105C,B08105C_005E,Estimate!!Total:!!Walked,American Indian and Alaska Native alone,292,162
+us-ut-census-acs5-b08105-race-2024,state,49,Utah,B08105C,B08105C_006E,"Estimate!!Total:!!Taxi or ride-hailing services, motorcycle, bicycle, or other means",American Indian and Alaska Native alone,402,186
+us-ut-census-acs5-b08105-race-2024,state,49,Utah,B08105C,B08105C_007E,Estimate!!Total:!!Worked from home,American Indian and Alaska Native alone,1558,346
+us-ut-census-acs5-b08105-race-2024,state,49,Utah,B08105D,B08105D_001E,Estimate!!Total:,Asian alone,47889,1314
+us-ut-census-acs5-b08105-race-2024,state,49,Utah,B08105D,B08105D_002E,"Estimate!!Total:!!Car, truck, or van - drove alone",Asian alone,27937,1187
+us-ut-census-acs5-b08105-race-2024,state,49,Utah,B08105D,B08105D_003E,"Estimate!!Total:!!Car, truck, or van - carpooled",Asian alone,7096,950
+us-ut-census-acs5-b08105-race-2024,state,49,Utah,B08105D,B08105D_004E,Estimate!!Total:!!Public transportation,Asian alone,1789,332
+us-ut-census-acs5-b08105-race-2024,state,49,Utah,B08105D,B08105D_005E,Estimate!!Total:!!Walked,Asian alone,1308,393
+us-ut-census-acs5-b08105-race-2024,state,49,Utah,B08105D,B08105D_006E,"Estimate!!Total:!!Taxi or ride-hailing services, motorcycle, bicycle, or other means",Asian alone,875,265
+us-ut-census-acs5-b08105-race-2024,state,49,Utah,B08105D,B08105D_007E,Estimate!!Total:!!Worked from home,Asian alone,8884,836
+us-ut-census-acs5-b08105-race-2024,state,49,Utah,B08105E,B08105E_001E,Estimate!!Total:,Native Hawaiian and Other Pacific Islander alone,14828,850
+us-ut-census-acs5-b08105-race-2024,state,49,Utah,B08105E,B08105E_002E,"Estimate!!Total:!!Car, truck, or van - drove alone",Native Hawaiian and Other Pacific Islander alone,9346,814
+us-ut-census-acs5-b08105-race-2024,state,49,Utah,B08105E,B08105E_003E,"Estimate!!Total:!!Car, truck, or van - carpooled",Native Hawaiian and Other Pacific Islander alone,2533,461
+us-ut-census-acs5-b08105-race-2024,state,49,Utah,B08105E,B08105E_004E,Estimate!!Total:!!Public transportation,Native Hawaiian and Other Pacific Islander alone,370,199
+us-ut-census-acs5-b08105-race-2024,state,49,Utah,B08105E,B08105E_005E,Estimate!!Total:!!Walked,Native Hawaiian and Other Pacific Islander alone,257,185
+us-ut-census-acs5-b08105-race-2024,state,49,Utah,B08105E,B08105E_006E,"Estimate!!Total:!!Taxi or ride-hailing services, motorcycle, bicycle, or other means",Native Hawaiian and Other Pacific Islander alone,231,189
+us-ut-census-acs5-b08105-race-2024,state,49,Utah,B08105E,B08105E_007E,Estimate!!Total:!!Worked from home,Native Hawaiian and Other Pacific Islander alone,2091,401
+us-ut-census-acs5-b08105-race-2024,state,49,Utah,B08105F,B08105F_001E,Estimate!!Total:,Some other race alone,105977,3151
+us-ut-census-acs5-b08105-race-2024,state,49,Utah,B08105F,B08105F_002E,"Estimate!!Total:!!Car, truck, or van - drove alone",Some other race alone,71824,2837
+us-ut-census-acs5-b08105-race-2024,state,49,Utah,B08105F,B08105F_003E,"Estimate!!Total:!!Car, truck, or van - carpooled",Some other race alone,19740,1490
+us-ut-census-acs5-b08105-race-2024,state,49,Utah,B08105F,B08105F_004E,Estimate!!Total:!!Public transportation,Some other race alone,1907,421
+us-ut-census-acs5-b08105-race-2024,state,49,Utah,B08105F,B08105F_005E,Estimate!!Total:!!Walked,Some other race alone,2013,451
+us-ut-census-acs5-b08105-race-2024,state,49,Utah,B08105F,B08105F_006E,"Estimate!!Total:!!Taxi or ride-hailing services, motorcycle, bicycle, or other means",Some other race alone,1536,353
+us-ut-census-acs5-b08105-race-2024,state,49,Utah,B08105F,B08105F_007E,Estimate!!Total:!!Worked from home,Some other race alone,8957,801
+us-ut-census-acs5-b08105-race-2024,state,49,Utah,B08105G,B08105G_001E,Estimate!!Total:,Two or more races,147344,3362
+us-ut-census-acs5-b08105-race-2024,state,49,Utah,B08105G,B08105G_002E,"Estimate!!Total:!!Car, truck, or van - drove alone",Two or more races,96303,2743
+us-ut-census-acs5-b08105-race-2024,state,49,Utah,B08105G,B08105G_003E,"Estimate!!Total:!!Car, truck, or van - carpooled",Two or more races,19981,1362
+us-ut-census-acs5-b08105-race-2024,state,49,Utah,B08105G,B08105G_004E,Estimate!!Total:!!Public transportation,Two or more races,2496,448
+us-ut-census-acs5-b08105-race-2024,state,49,Utah,B08105G,B08105G_005E,Estimate!!Total:!!Walked,Two or more races,3136,456
+us-ut-census-acs5-b08105-race-2024,state,49,Utah,B08105G,B08105G_006E,"Estimate!!Total:!!Taxi or ride-hailing services, motorcycle, bicycle, or other means",Two or more races,2417,475
+us-ut-census-acs5-b08105-race-2024,state,49,Utah,B08105G,B08105G_007E,Estimate!!Total:!!Worked from home,Two or more races,23011,1543
+us-ut-census-acs5-b08105-race-2024,state,49,Utah,B08105H,B08105H_001E,Estimate!!Total:,"White alone, not Hispanic or Latino",1274099,5012
+us-ut-census-acs5-b08105-race-2024,state,49,Utah,B08105H,B08105H_002E,"Estimate!!Total:!!Car, truck, or van - drove alone","White alone, not Hispanic or Latino",867656,5947
+us-ut-census-acs5-b08105-race-2024,state,49,Utah,B08105H,B08105H_003E,"Estimate!!Total:!!Car, truck, or van - carpooled","White alone, not Hispanic or Latino",102704,2843
+us-ut-census-acs5-b08105-race-2024,state,49,Utah,B08105H,B08105H_004E,Estimate!!Total:!!Public transportation,"White alone, not Hispanic or Latino",18019,1210
+us-ut-census-acs5-b08105-race-2024,state,49,Utah,B08105H,B08105H_005E,Estimate!!Total:!!Walked,"White alone, not Hispanic or Latino",25428,1372
+us-ut-census-acs5-b08105-race-2024,state,49,Utah,B08105H,B08105H_006E,"Estimate!!Total:!!Taxi or ride-hailing services, motorcycle, bicycle, or other means","White alone, not Hispanic or Latino",19152,1017
+us-ut-census-acs5-b08105-race-2024,state,49,Utah,B08105H,B08105H_007E,Estimate!!Total:!!Worked from home,"White alone, not Hispanic or Latino",241140,4104
+us-ut-census-acs5-b08105-race-2024,state,49,Utah,B08105I,B08105I_001E,Estimate!!Total:,Hispanic or Latino,261529,2310
+us-ut-census-acs5-b08105-race-2024,state,49,Utah,B08105I,B08105I_002E,"Estimate!!Total:!!Car, truck, or van - drove alone",Hispanic or Latino,174178,2893
+us-ut-census-acs5-b08105-race-2024,state,49,Utah,B08105I,B08105I_003E,"Estimate!!Total:!!Car, truck, or van - carpooled",Hispanic or Latino,44469,2142
+us-ut-census-acs5-b08105-race-2024,state,49,Utah,B08105I,B08105I_004E,Estimate!!Total:!!Public transportation,Hispanic or Latino,4284,610
+us-ut-census-acs5-b08105-race-2024,state,49,Utah,B08105I,B08105I_005E,Estimate!!Total:!!Walked,Hispanic or Latino,4327,629
+us-ut-census-acs5-b08105-race-2024,state,49,Utah,B08105I,B08105I_006E,"Estimate!!Total:!!Taxi or ride-hailing services, motorcycle, bicycle, or other means",Hispanic or Latino,3617,528
+us-ut-census-acs5-b08105-race-2024,state,49,Utah,B08105I,B08105I_007E,Estimate!!Total:!!Worked from home,Hispanic or Latino,30654,1668

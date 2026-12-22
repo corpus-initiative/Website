@@ -1,0 +1,22 @@
+corpus_source_id,level,geoid,place,table,variable,label,group,estimate,margin_of_error
+us-id-census-acs5-b03002-2024,state,16,Idaho,B03002,B03002_001E,Estimate!!Total:,,1934262,209
+us-id-census-acs5-b03002-2024,state,16,Idaho,B03002,B03002_002E,Estimate!!Total:!!Not Hispanic or Latino:,,1670327,231
+us-id-census-acs5-b03002-2024,state,16,Idaho,B03002,B03002_003E,Estimate!!Total:!!Not Hispanic or Latino:!!White alone,,1519424,2849
+us-id-census-acs5-b03002-2024,state,16,Idaho,B03002,B03002_004E,Estimate!!Total:!!Not Hispanic or Latino:!!Black or African American alone,,13888,733
+us-id-census-acs5-b03002-2024,state,16,Idaho,B03002,B03002_005E,Estimate!!Total:!!Not Hispanic or Latino:!!American Indian and Alaska Native alone,,13715,644
+us-id-census-acs5-b03002-2024,state,16,Idaho,B03002,B03002_006E,Estimate!!Total:!!Not Hispanic or Latino:!!Asian alone,,25914,1003
+us-id-census-acs5-b03002-2024,state,16,Idaho,B03002,B03002_007E,Estimate!!Total:!!Not Hispanic or Latino:!!Native Hawaiian and Other Pacific Islander alone,,2883,346
+us-id-census-acs5-b03002-2024,state,16,Idaho,B03002,B03002_008E,Estimate!!Total:!!Not Hispanic or Latino:!!Some other race alone,,12443,1632
+us-id-census-acs5-b03002-2024,state,16,Idaho,B03002,B03002_009E,Estimate!!Total:!!Not Hispanic or Latino:!!Two or more races:,,82060,2711
+us-id-census-acs5-b03002-2024,state,16,Idaho,B03002,B03002_010E,Estimate!!Total:!!Not Hispanic or Latino:!!Two or more races:!!Two races including Some other race,,26308,2343
+us-id-census-acs5-b03002-2024,state,16,Idaho,B03002,B03002_011E,"Estimate!!Total:!!Not Hispanic or Latino:!!Two or more races:!!Two races excluding Some other race, and three or more races",,55752,1452
+us-id-census-acs5-b03002-2024,state,16,Idaho,B03002,B03002_012E,Estimate!!Total:!!Hispanic or Latino:,,263935,170
+us-id-census-acs5-b03002-2024,state,16,Idaho,B03002,B03002_013E,Estimate!!Total:!!Hispanic or Latino:!!White alone,,60483,3085
+us-id-census-acs5-b03002-2024,state,16,Idaho,B03002,B03002_014E,Estimate!!Total:!!Hispanic or Latino:!!Black or African American alone,,1049,333
+us-id-census-acs5-b03002-2024,state,16,Idaho,B03002,B03002_015E,Estimate!!Total:!!Hispanic or Latino:!!American Indian and Alaska Native alone,,8623,1134
+us-id-census-acs5-b03002-2024,state,16,Idaho,B03002,B03002_016E,Estimate!!Total:!!Hispanic or Latino:!!Asian alone,,518,208
+us-id-census-acs5-b03002-2024,state,16,Idaho,B03002,B03002_017E,Estimate!!Total:!!Hispanic or Latino:!!Native Hawaiian and Other Pacific Islander alone,,350,388
+us-id-census-acs5-b03002-2024,state,16,Idaho,B03002,B03002_018E,Estimate!!Total:!!Hispanic or Latino:!!Some other race alone,,86768,3521
+us-id-census-acs5-b03002-2024,state,16,Idaho,B03002,B03002_019E,Estimate!!Total:!!Hispanic or Latino:!!Two or more races:,,106144,3817
+us-id-census-acs5-b03002-2024,state,16,Idaho,B03002,B03002_020E,Estimate!!Total:!!Hispanic or Latino:!!Two or more races:!!Two races including Some other race,,92448,3835
+us-id-census-acs5-b03002-2024,state,16,Idaho,B03002,B03002_021E,"Estimate!!Total:!!Hispanic or Latino:!!Two or more races:!!Two races excluding Some other race, and three or more races",,13696,1361

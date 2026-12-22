@@ -1,0 +1,185 @@
+corpus_source_id,level,geoid,place,table,variable,label,group,estimate,margin_of_error
+us-ut-census-acs5-b05003-race-2024,state,49,Utah,B05003B,B05003B_001E,Estimate!!Total:,Black or African American alone,39489,1761
+us-ut-census-acs5-b05003-race-2024,state,49,Utah,B05003B,B05003B_002E,Estimate!!Total:!!Male:,Black or African American alone,22657,999
+us-ut-census-acs5-b05003-race-2024,state,49,Utah,B05003B,B05003B_003E,Estimate!!Total:!!Male:!!Under 18 years:,Black or African American alone,6413,634
+us-ut-census-acs5-b05003-race-2024,state,49,Utah,B05003B,B05003B_004E,Estimate!!Total:!!Male:!!Under 18 years:!!Native,Black or African American alone,5584,671
+us-ut-census-acs5-b05003-race-2024,state,49,Utah,B05003B,B05003B_005E,Estimate!!Total:!!Male:!!Under 18 years:!!Foreign-born:,Black or African American alone,829,318
+us-ut-census-acs5-b05003-race-2024,state,49,Utah,B05003B,B05003B_006E,Estimate!!Total:!!Male:!!Under 18 years:!!Foreign-born:!!Naturalized U.S. citizen,Black or African American alone,317,170
+us-ut-census-acs5-b05003-race-2024,state,49,Utah,B05003B,B05003B_007E,Estimate!!Total:!!Male:!!Under 18 years:!!Foreign-born:!!Not a U.S. citizen,Black or African American alone,512,287
+us-ut-census-acs5-b05003-race-2024,state,49,Utah,B05003B,B05003B_008E,Estimate!!Total:!!Male:!!18 years and over:,Black or African American alone,16244,674
+us-ut-census-acs5-b05003-race-2024,state,49,Utah,B05003B,B05003B_009E,Estimate!!Total:!!Male:!!18 years and over:!!Native,Black or African American alone,11067,744
+us-ut-census-acs5-b05003-race-2024,state,49,Utah,B05003B,B05003B_010E,Estimate!!Total:!!Male:!!18 years and over:!!Foreign-born:,Black or African American alone,5177,615
+us-ut-census-acs5-b05003-race-2024,state,49,Utah,B05003B,B05003B_011E,Estimate!!Total:!!Male:!!18 years and over:!!Foreign-born:!!Naturalized U.S. citizen,Black or African American alone,2690,480
+us-ut-census-acs5-b05003-race-2024,state,49,Utah,B05003B,B05003B_012E,Estimate!!Total:!!Male:!!18 years and over:!!Foreign-born:!!Not a U.S. citizen,Black or African American alone,2487,528
+us-ut-census-acs5-b05003-race-2024,state,49,Utah,B05003B,B05003B_013E,Estimate!!Total:!!Female:,Black or African American alone,16832,1091
+us-ut-census-acs5-b05003-race-2024,state,49,Utah,B05003B,B05003B_014E,Estimate!!Total:!!Female:!!Under 18 years:,Black or African American alone,5492,700
+us-ut-census-acs5-b05003-race-2024,state,49,Utah,B05003B,B05003B_015E,Estimate!!Total:!!Female:!!Under 18 years:!!Native,Black or African American alone,4766,685
+us-ut-census-acs5-b05003-race-2024,state,49,Utah,B05003B,B05003B_016E,Estimate!!Total:!!Female:!!Under 18 years:!!Foreign-born:,Black or African American alone,726,341
+us-ut-census-acs5-b05003-race-2024,state,49,Utah,B05003B,B05003B_017E,Estimate!!Total:!!Female:!!Under 18 years:!!Foreign-born:!!Naturalized U.S. citizen,Black or African American alone,294,200
+us-ut-census-acs5-b05003-race-2024,state,49,Utah,B05003B,B05003B_018E,Estimate!!Total:!!Female:!!Under 18 years:!!Foreign-born:!!Not a U.S. citizen,Black or African American alone,432,289
+us-ut-census-acs5-b05003-race-2024,state,49,Utah,B05003B,B05003B_019E,Estimate!!Total:!!Female:!!18 years and over:,Black or African American alone,11340,640
+us-ut-census-acs5-b05003-race-2024,state,49,Utah,B05003B,B05003B_020E,Estimate!!Total:!!Female:!!18 years and over:!!Native,Black or African American alone,7361,669
+us-ut-census-acs5-b05003-race-2024,state,49,Utah,B05003B,B05003B_021E,Estimate!!Total:!!Female:!!18 years and over:!!Foreign-born:,Black or African American alone,3979,562
+us-ut-census-acs5-b05003-race-2024,state,49,Utah,B05003B,B05003B_022E,Estimate!!Total:!!Female:!!18 years and over:!!Foreign-born:!!Naturalized U.S. citizen,Black or African American alone,2245,506
+us-ut-census-acs5-b05003-race-2024,state,49,Utah,B05003B,B05003B_023E,Estimate!!Total:!!Female:!!18 years and over:!!Foreign-born:!!Not a U.S. citizen,Black or African American alone,1734,424
+us-ut-census-acs5-b05003-race-2024,state,49,Utah,B05003C,B05003C_001E,Estimate!!Total:,American Indian and Alaska Native alone,34235,1883
+us-ut-census-acs5-b05003-race-2024,state,49,Utah,B05003C,B05003C_002E,Estimate!!Total:!!Male:,American Indian and Alaska Native alone,17314,1082
+us-ut-census-acs5-b05003-race-2024,state,49,Utah,B05003C,B05003C_003E,Estimate!!Total:!!Male:!!Under 18 years:,American Indian and Alaska Native alone,3522,393
+us-ut-census-acs5-b05003-race-2024,state,49,Utah,B05003C,B05003C_004E,Estimate!!Total:!!Male:!!Under 18 years:!!Native,American Indian and Alaska Native alone,3465,389
+us-ut-census-acs5-b05003-race-2024,state,49,Utah,B05003C,B05003C_005E,Estimate!!Total:!!Male:!!Under 18 years:!!Foreign-born:,American Indian and Alaska Native alone,57,127
+us-ut-census-acs5-b05003-race-2024,state,49,Utah,B05003C,B05003C_006E,Estimate!!Total:!!Male:!!Under 18 years:!!Foreign-born:!!Naturalized U.S. citizen,American Indian and Alaska Native alone,0,129
+us-ut-census-acs5-b05003-race-2024,state,49,Utah,B05003C,B05003C_007E,Estimate!!Total:!!Male:!!Under 18 years:!!Foreign-born:!!Not a U.S. citizen,American Indian and Alaska Native alone,57,127
+us-ut-census-acs5-b05003-race-2024,state,49,Utah,B05003C,B05003C_008E,Estimate!!Total:!!Male:!!18 years and over:,American Indian and Alaska Native alone,13792,954
+us-ut-census-acs5-b05003-race-2024,state,49,Utah,B05003C,B05003C_009E,Estimate!!Total:!!Male:!!18 years and over:!!Native,American Indian and Alaska Native alone,10907,693
+us-ut-census-acs5-b05003-race-2024,state,49,Utah,B05003C,B05003C_010E,Estimate!!Total:!!Male:!!18 years and over:!!Foreign-born:,American Indian and Alaska Native alone,2885,624
+us-ut-census-acs5-b05003-race-2024,state,49,Utah,B05003C,B05003C_011E,Estimate!!Total:!!Male:!!18 years and over:!!Foreign-born:!!Naturalized U.S. citizen,American Indian and Alaska Native alone,982,321
+us-ut-census-acs5-b05003-race-2024,state,49,Utah,B05003C,B05003C_012E,Estimate!!Total:!!Male:!!18 years and over:!!Foreign-born:!!Not a U.S. citizen,American Indian and Alaska Native alone,1903,530
+us-ut-census-acs5-b05003-race-2024,state,49,Utah,B05003C,B05003C_013E,Estimate!!Total:!!Female:,American Indian and Alaska Native alone,16921,1064
+us-ut-census-acs5-b05003-race-2024,state,49,Utah,B05003C,B05003C_014E,Estimate!!Total:!!Female:!!Under 18 years:,American Indian and Alaska Native alone,3517,466
+us-ut-census-acs5-b05003-race-2024,state,49,Utah,B05003C,B05003C_015E,Estimate!!Total:!!Female:!!Under 18 years:!!Native,American Indian and Alaska Native alone,3515,466
+us-ut-census-acs5-b05003-race-2024,state,49,Utah,B05003C,B05003C_016E,Estimate!!Total:!!Female:!!Under 18 years:!!Foreign-born:,American Indian and Alaska Native alone,2,125
+us-ut-census-acs5-b05003-race-2024,state,49,Utah,B05003C,B05003C_017E,Estimate!!Total:!!Female:!!Under 18 years:!!Foreign-born:!!Naturalized U.S. citizen,American Indian and Alaska Native alone,0,129
+us-ut-census-acs5-b05003-race-2024,state,49,Utah,B05003C,B05003C_018E,Estimate!!Total:!!Female:!!Under 18 years:!!Foreign-born:!!Not a U.S. citizen,American Indian and Alaska Native alone,2,125
+us-ut-census-acs5-b05003-race-2024,state,49,Utah,B05003C,B05003C_019E,Estimate!!Total:!!Female:!!18 years and over:,American Indian and Alaska Native alone,13404,885
+us-ut-census-acs5-b05003-race-2024,state,49,Utah,B05003C,B05003C_020E,Estimate!!Total:!!Female:!!18 years and over:!!Native,American Indian and Alaska Native alone,10612,661
+us-ut-census-acs5-b05003-race-2024,state,49,Utah,B05003C,B05003C_021E,Estimate!!Total:!!Female:!!18 years and over:!!Foreign-born:,American Indian and Alaska Native alone,2792,560
+us-ut-census-acs5-b05003-race-2024,state,49,Utah,B05003C,B05003C_022E,Estimate!!Total:!!Female:!!18 years and over:!!Foreign-born:!!Naturalized U.S. citizen,American Indian and Alaska Native alone,825,274
+us-ut-census-acs5-b05003-race-2024,state,49,Utah,B05003C,B05003C_023E,Estimate!!Total:!!Female:!!18 years and over:!!Foreign-born:!!Not a U.S. citizen,American Indian and Alaska Native alone,1967,474
+us-ut-census-acs5-b05003-race-2024,state,49,Utah,B05003D,B05003D_001E,Estimate!!Total:,Asian alone,82950,1898
+us-ut-census-acs5-b05003-race-2024,state,49,Utah,B05003D,B05003D_002E,Estimate!!Total:!!Male:,Asian alone,38467,1162
+us-ut-census-acs5-b05003-race-2024,state,49,Utah,B05003D,B05003D_003E,Estimate!!Total:!!Male:!!Under 18 years:,Asian alone,7323,557
+us-ut-census-acs5-b05003-race-2024,state,49,Utah,B05003D,B05003D_004E,Estimate!!Total:!!Male:!!Under 18 years:!!Native,Asian alone,5630,537
+us-ut-census-acs5-b05003-race-2024,state,49,Utah,B05003D,B05003D_005E,Estimate!!Total:!!Male:!!Under 18 years:!!Foreign-born:,Asian alone,1693,386
+us-ut-census-acs5-b05003-race-2024,state,49,Utah,B05003D,B05003D_006E,Estimate!!Total:!!Male:!!Under 18 years:!!Foreign-born:!!Naturalized U.S. citizen,Asian alone,446,213
+us-ut-census-acs5-b05003-race-2024,state,49,Utah,B05003D,B05003D_007E,Estimate!!Total:!!Male:!!Under 18 years:!!Foreign-born:!!Not a U.S. citizen,Asian alone,1247,331
+us-ut-census-acs5-b05003-race-2024,state,49,Utah,B05003D,B05003D_008E,Estimate!!Total:!!Male:!!18 years and over:,Asian alone,31144,891
+us-ut-census-acs5-b05003-race-2024,state,49,Utah,B05003D,B05003D_009E,Estimate!!Total:!!Male:!!18 years and over:!!Native,Asian alone,9937,734
+us-ut-census-acs5-b05003-race-2024,state,49,Utah,B05003D,B05003D_010E,Estimate!!Total:!!Male:!!18 years and over:!!Foreign-born:,Asian alone,21207,900
+us-ut-census-acs5-b05003-race-2024,state,49,Utah,B05003D,B05003D_011E,Estimate!!Total:!!Male:!!18 years and over:!!Foreign-born:!!Naturalized U.S. citizen,Asian alone,11069,634
+us-ut-census-acs5-b05003-race-2024,state,49,Utah,B05003D,B05003D_012E,Estimate!!Total:!!Male:!!18 years and over:!!Foreign-born:!!Not a U.S. citizen,Asian alone,10138,803
+us-ut-census-acs5-b05003-race-2024,state,49,Utah,B05003D,B05003D_013E,Estimate!!Total:!!Female:,Asian alone,44483,1131
+us-ut-census-acs5-b05003-race-2024,state,49,Utah,B05003D,B05003D_014E,Estimate!!Total:!!Female:!!Under 18 years:,Asian alone,7172,633
+us-ut-census-acs5-b05003-race-2024,state,49,Utah,B05003D,B05003D_015E,Estimate!!Total:!!Female:!!Under 18 years:!!Native,Asian alone,5225,538
+us-ut-census-acs5-b05003-race-2024,state,49,Utah,B05003D,B05003D_016E,Estimate!!Total:!!Female:!!Under 18 years:!!Foreign-born:,Asian alone,1947,445
+us-ut-census-acs5-b05003-race-2024,state,49,Utah,B05003D,B05003D_017E,Estimate!!Total:!!Female:!!Under 18 years:!!Foreign-born:!!Naturalized U.S. citizen,Asian alone,565,210
+us-ut-census-acs5-b05003-race-2024,state,49,Utah,B05003D,B05003D_018E,Estimate!!Total:!!Female:!!Under 18 years:!!Foreign-born:!!Not a U.S. citizen,Asian alone,1382,387
+us-ut-census-acs5-b05003-race-2024,state,49,Utah,B05003D,B05003D_019E,Estimate!!Total:!!Female:!!18 years and over:,Asian alone,37311,895
+us-ut-census-acs5-b05003-race-2024,state,49,Utah,B05003D,B05003D_020E,Estimate!!Total:!!Female:!!18 years and over:!!Native,Asian alone,10287,838
+us-ut-census-acs5-b05003-race-2024,state,49,Utah,B05003D,B05003D_021E,Estimate!!Total:!!Female:!!18 years and over:!!Foreign-born:,Asian alone,27024,937
+us-ut-census-acs5-b05003-race-2024,state,49,Utah,B05003D,B05003D_022E,Estimate!!Total:!!Female:!!18 years and over:!!Foreign-born:!!Naturalized U.S. citizen,Asian alone,15136,850
+us-ut-census-acs5-b05003-race-2024,state,49,Utah,B05003D,B05003D_023E,Estimate!!Total:!!Female:!!18 years and over:!!Foreign-born:!!Not a U.S. citizen,Asian alone,11888,783
+us-ut-census-acs5-b05003-race-2024,state,49,Utah,B05003E,B05003E_001E,Estimate!!Total:,Native Hawaiian and Other Pacific Islander alone,31743,1400
+us-ut-census-acs5-b05003-race-2024,state,49,Utah,B05003E,B05003E_002E,Estimate!!Total:!!Male:,Native Hawaiian and Other Pacific Islander alone,16960,800
+us-ut-census-acs5-b05003-race-2024,state,49,Utah,B05003E,B05003E_003E,Estimate!!Total:!!Male:!!Under 18 years:,Native Hawaiian and Other Pacific Islander alone,5497,585
+us-ut-census-acs5-b05003-race-2024,state,49,Utah,B05003E,B05003E_004E,Estimate!!Total:!!Male:!!Under 18 years:!!Native,Native Hawaiian and Other Pacific Islander alone,5215,571
+us-ut-census-acs5-b05003-race-2024,state,49,Utah,B05003E,B05003E_005E,Estimate!!Total:!!Male:!!Under 18 years:!!Foreign-born:,Native Hawaiian and Other Pacific Islander alone,282,195
+us-ut-census-acs5-b05003-race-2024,state,49,Utah,B05003E,B05003E_006E,Estimate!!Total:!!Male:!!Under 18 years:!!Foreign-born:!!Naturalized U.S. citizen,Native Hawaiian and Other Pacific Islander alone,77,147
+us-ut-census-acs5-b05003-race-2024,state,49,Utah,B05003E,B05003E_007E,Estimate!!Total:!!Male:!!Under 18 years:!!Foreign-born:!!Not a U.S. citizen,Native Hawaiian and Other Pacific Islander alone,205,191
+us-ut-census-acs5-b05003-race-2024,state,49,Utah,B05003E,B05003E_008E,Estimate!!Total:!!Male:!!18 years and over:,Native Hawaiian and Other Pacific Islander alone,11463,473
+us-ut-census-acs5-b05003-race-2024,state,49,Utah,B05003E,B05003E_009E,Estimate!!Total:!!Male:!!18 years and over:!!Native,Native Hawaiian and Other Pacific Islander alone,7146,524
+us-ut-census-acs5-b05003-race-2024,state,49,Utah,B05003E,B05003E_010E,Estimate!!Total:!!Male:!!18 years and over:!!Foreign-born:,Native Hawaiian and Other Pacific Islander alone,4317,398
+us-ut-census-acs5-b05003-race-2024,state,49,Utah,B05003E,B05003E_011E,Estimate!!Total:!!Male:!!18 years and over:!!Foreign-born:!!Naturalized U.S. citizen,Native Hawaiian and Other Pacific Islander alone,2138,341
+us-ut-census-acs5-b05003-race-2024,state,49,Utah,B05003E,B05003E_012E,Estimate!!Total:!!Male:!!18 years and over:!!Foreign-born:!!Not a U.S. citizen,Native Hawaiian and Other Pacific Islander alone,2179,386
+us-ut-census-acs5-b05003-race-2024,state,49,Utah,B05003E,B05003E_013E,Estimate!!Total:!!Female:,Native Hawaiian and Other Pacific Islander alone,14783,806
+us-ut-census-acs5-b05003-race-2024,state,49,Utah,B05003E,B05003E_014E,Estimate!!Total:!!Female:!!Under 18 years:,Native Hawaiian and Other Pacific Islander alone,4218,539
+us-ut-census-acs5-b05003-race-2024,state,49,Utah,B05003E,B05003E_015E,Estimate!!Total:!!Female:!!Under 18 years:!!Native,Native Hawaiian and Other Pacific Islander alone,4038,535
+us-ut-census-acs5-b05003-race-2024,state,49,Utah,B05003E,B05003E_016E,Estimate!!Total:!!Female:!!Under 18 years:!!Foreign-born:,Native Hawaiian and Other Pacific Islander alone,180,181
+us-ut-census-acs5-b05003-race-2024,state,49,Utah,B05003E,B05003E_017E,Estimate!!Total:!!Female:!!Under 18 years:!!Foreign-born:!!Naturalized U.S. citizen,Native Hawaiian and Other Pacific Islander alone,8,126
+us-ut-census-acs5-b05003-race-2024,state,49,Utah,B05003E,B05003E_018E,Estimate!!Total:!!Female:!!Under 18 years:!!Foreign-born:!!Not a U.S. citizen,Native Hawaiian and Other Pacific Islander alone,172,181
+us-ut-census-acs5-b05003-race-2024,state,49,Utah,B05003E,B05003E_019E,Estimate!!Total:!!Female:!!18 years and over:,Native Hawaiian and Other Pacific Islander alone,10565,531
+us-ut-census-acs5-b05003-race-2024,state,49,Utah,B05003E,B05003E_020E,Estimate!!Total:!!Female:!!18 years and over:!!Native,Native Hawaiian and Other Pacific Islander alone,6405,602
+us-ut-census-acs5-b05003-race-2024,state,49,Utah,B05003E,B05003E_021E,Estimate!!Total:!!Female:!!18 years and over:!!Foreign-born:,Native Hawaiian and Other Pacific Islander alone,4160,508
+us-ut-census-acs5-b05003-race-2024,state,49,Utah,B05003E,B05003E_022E,Estimate!!Total:!!Female:!!18 years and over:!!Foreign-born:!!Naturalized U.S. citizen,Native Hawaiian and Other Pacific Islander alone,2294,404
+us-ut-census-acs5-b05003-race-2024,state,49,Utah,B05003E,B05003E_023E,Estimate!!Total:!!Female:!!18 years and over:!!Foreign-born:!!Not a U.S. citizen,Native Hawaiian and Other Pacific Islander alone,1866,459
+us-ut-census-acs5-b05003-race-2024,state,49,Utah,B05003F,B05003F_001E,Estimate!!Total:,Some other race alone,203841,5253
+us-ut-census-acs5-b05003-race-2024,state,49,Utah,B05003F,B05003F_002E,Estimate!!Total:!!Male:,Some other race alone,105151,2875
+us-ut-census-acs5-b05003-race-2024,state,49,Utah,B05003F,B05003F_003E,Estimate!!Total:!!Male:!!Under 18 years:,Some other race alone,30304,1699
+us-ut-census-acs5-b05003-race-2024,state,49,Utah,B05003F,B05003F_004E,Estimate!!Total:!!Male:!!Under 18 years:!!Native,Some other race alone,27535,1651
+us-ut-census-acs5-b05003-race-2024,state,49,Utah,B05003F,B05003F_005E,Estimate!!Total:!!Male:!!Under 18 years:!!Foreign-born:,Some other race alone,2769,579
+us-ut-census-acs5-b05003-race-2024,state,49,Utah,B05003F,B05003F_006E,Estimate!!Total:!!Male:!!Under 18 years:!!Foreign-born:!!Naturalized U.S. citizen,Some other race alone,319,189
+us-ut-census-acs5-b05003-race-2024,state,49,Utah,B05003F,B05003F_007E,Estimate!!Total:!!Male:!!Under 18 years:!!Foreign-born:!!Not a U.S. citizen,Some other race alone,2450,564
+us-ut-census-acs5-b05003-race-2024,state,49,Utah,B05003F,B05003F_008E,Estimate!!Total:!!Male:!!18 years and over:,Some other race alone,74847,2145
+us-ut-census-acs5-b05003-race-2024,state,49,Utah,B05003F,B05003F_009E,Estimate!!Total:!!Male:!!18 years and over:!!Native,Some other race alone,31351,1567
+us-ut-census-acs5-b05003-race-2024,state,49,Utah,B05003F,B05003F_010E,Estimate!!Total:!!Male:!!18 years and over:!!Foreign-born:,Some other race alone,43496,1630
+us-ut-census-acs5-b05003-race-2024,state,49,Utah,B05003F,B05003F_011E,Estimate!!Total:!!Male:!!18 years and over:!!Foreign-born:!!Naturalized U.S. citizen,Some other race alone,11944,936
+us-ut-census-acs5-b05003-race-2024,state,49,Utah,B05003F,B05003F_012E,Estimate!!Total:!!Male:!!18 years and over:!!Foreign-born:!!Not a U.S. citizen,Some other race alone,31552,1457
+us-ut-census-acs5-b05003-race-2024,state,49,Utah,B05003F,B05003F_013E,Estimate!!Total:!!Female:,Some other race alone,98690,3173
+us-ut-census-acs5-b05003-race-2024,state,49,Utah,B05003F,B05003F_014E,Estimate!!Total:!!Female:!!Under 18 years:,Some other race alone,30953,1909
+us-ut-census-acs5-b05003-race-2024,state,49,Utah,B05003F,B05003F_015E,Estimate!!Total:!!Female:!!Under 18 years:!!Native,Some other race alone,27558,1967
+us-ut-census-acs5-b05003-race-2024,state,49,Utah,B05003F,B05003F_016E,Estimate!!Total:!!Female:!!Under 18 years:!!Foreign-born:,Some other race alone,3395,592
+us-ut-census-acs5-b05003-race-2024,state,49,Utah,B05003F,B05003F_017E,Estimate!!Total:!!Female:!!Under 18 years:!!Foreign-born:!!Naturalized U.S. citizen,Some other race alone,746,334
+us-ut-census-acs5-b05003-race-2024,state,49,Utah,B05003F,B05003F_018E,Estimate!!Total:!!Female:!!Under 18 years:!!Foreign-born:!!Not a U.S. citizen,Some other race alone,2649,492
+us-ut-census-acs5-b05003-race-2024,state,49,Utah,B05003F,B05003F_019E,Estimate!!Total:!!Female:!!18 years and over:,Some other race alone,67737,2003
+us-ut-census-acs5-b05003-race-2024,state,49,Utah,B05003F,B05003F_020E,Estimate!!Total:!!Female:!!18 years and over:!!Native,Some other race alone,28598,1455
+us-ut-census-acs5-b05003-race-2024,state,49,Utah,B05003F,B05003F_021E,Estimate!!Total:!!Female:!!18 years and over:!!Foreign-born:,Some other race alone,39139,1579
+us-ut-census-acs5-b05003-race-2024,state,49,Utah,B05003F,B05003F_022E,Estimate!!Total:!!Female:!!18 years and over:!!Foreign-born:!!Naturalized U.S. citizen,Some other race alone,11714,981
+us-ut-census-acs5-b05003-race-2024,state,49,Utah,B05003F,B05003F_023E,Estimate!!Total:!!Female:!!18 years and over:!!Foreign-born:!!Not a U.S. citizen,Some other race alone,27425,1500
+us-ut-census-acs5-b05003-race-2024,state,49,Utah,B05003G,B05003G_001E,Estimate!!Total:,Two or more races,328724,6240
+us-ut-census-acs5-b05003-race-2024,state,49,Utah,B05003G,B05003G_002E,Estimate!!Total:!!Male:,Two or more races,167971,3833
+us-ut-census-acs5-b05003-race-2024,state,49,Utah,B05003G,B05003G_003E,Estimate!!Total:!!Male:!!Under 18 years:,Two or more races,67271,2360
+us-ut-census-acs5-b05003-race-2024,state,49,Utah,B05003G,B05003G_004E,Estimate!!Total:!!Male:!!Under 18 years:!!Native,Two or more races,63425,2229
+us-ut-census-acs5-b05003-race-2024,state,49,Utah,B05003G,B05003G_005E,Estimate!!Total:!!Male:!!Under 18 years:!!Foreign-born:,Two or more races,3846,790
+us-ut-census-acs5-b05003-race-2024,state,49,Utah,B05003G,B05003G_006E,Estimate!!Total:!!Male:!!Under 18 years:!!Foreign-born:!!Naturalized U.S. citizen,Two or more races,558,299
+us-ut-census-acs5-b05003-race-2024,state,49,Utah,B05003G,B05003G_007E,Estimate!!Total:!!Male:!!Under 18 years:!!Foreign-born:!!Not a U.S. citizen,Two or more races,3288,720
+us-ut-census-acs5-b05003-race-2024,state,49,Utah,B05003G,B05003G_008E,Estimate!!Total:!!Male:!!18 years and over:,Two or more races,100700,2516
+us-ut-census-acs5-b05003-race-2024,state,49,Utah,B05003G,B05003G_009E,Estimate!!Total:!!Male:!!18 years and over:!!Native,Two or more races,70034,2126
+us-ut-census-acs5-b05003-race-2024,state,49,Utah,B05003G,B05003G_010E,Estimate!!Total:!!Male:!!18 years and over:!!Foreign-born:,Two or more races,30666,1528
+us-ut-census-acs5-b05003-race-2024,state,49,Utah,B05003G,B05003G_011E,Estimate!!Total:!!Male:!!18 years and over:!!Foreign-born:!!Naturalized U.S. citizen,Two or more races,11322,919
+us-ut-census-acs5-b05003-race-2024,state,49,Utah,B05003G,B05003G_012E,Estimate!!Total:!!Male:!!18 years and over:!!Foreign-born:!!Not a U.S. citizen,Two or more races,19344,1283
+us-ut-census-acs5-b05003-race-2024,state,49,Utah,B05003G,B05003G_013E,Estimate!!Total:!!Female:,Two or more races,160753,3558
+us-ut-census-acs5-b05003-race-2024,state,49,Utah,B05003G,B05003G_014E,Estimate!!Total:!!Female:!!Under 18 years:,Two or more races,63535,2139
+us-ut-census-acs5-b05003-race-2024,state,49,Utah,B05003G,B05003G_015E,Estimate!!Total:!!Female:!!Under 18 years:!!Native,Two or more races,60926,2093
+us-ut-census-acs5-b05003-race-2024,state,49,Utah,B05003G,B05003G_016E,Estimate!!Total:!!Female:!!Under 18 years:!!Foreign-born:,Two or more races,2609,491
+us-ut-census-acs5-b05003-race-2024,state,49,Utah,B05003G,B05003G_017E,Estimate!!Total:!!Female:!!Under 18 years:!!Foreign-born:!!Naturalized U.S. citizen,Two or more races,241,166
+us-ut-census-acs5-b05003-race-2024,state,49,Utah,B05003G,B05003G_018E,Estimate!!Total:!!Female:!!Under 18 years:!!Foreign-born:!!Not a U.S. citizen,Two or more races,2368,478
+us-ut-census-acs5-b05003-race-2024,state,49,Utah,B05003G,B05003G_019E,Estimate!!Total:!!Female:!!18 years and over:,Two or more races,97218,2356
+us-ut-census-acs5-b05003-race-2024,state,49,Utah,B05003G,B05003G_020E,Estimate!!Total:!!Female:!!18 years and over:!!Native,Two or more races,66970,1986
+us-ut-census-acs5-b05003-race-2024,state,49,Utah,B05003G,B05003G_021E,Estimate!!Total:!!Female:!!18 years and over:!!Foreign-born:,Two or more races,30248,1389
+us-ut-census-acs5-b05003-race-2024,state,49,Utah,B05003G,B05003G_022E,Estimate!!Total:!!Female:!!18 years and over:!!Foreign-born:!!Naturalized U.S. citizen,Two or more races,13108,970
+us-ut-census-acs5-b05003-race-2024,state,49,Utah,B05003G,B05003G_023E,Estimate!!Total:!!Female:!!18 years and over:!!Foreign-born:!!Not a U.S. citizen,Two or more races,17140,1135
+us-ut-census-acs5-b05003-race-2024,state,49,Utah,B05003H,B05003H_001E,Estimate!!Total:,"White alone, not Hispanic or Latino",2535062,2940
+us-ut-census-acs5-b05003-race-2024,state,49,Utah,B05003H,B05003H_002E,Estimate!!Total:!!Male:,"White alone, not Hispanic or Latino",1280011,1716
+us-ut-census-acs5-b05003-race-2024,state,49,Utah,B05003H,B05003H_003E,Estimate!!Total:!!Male:!!Under 18 years:,"White alone, not Hispanic or Latino",336255,999
+us-ut-census-acs5-b05003-race-2024,state,49,Utah,B05003H,B05003H_004E,Estimate!!Total:!!Male:!!Under 18 years:!!Native,"White alone, not Hispanic or Latino",335235,1029
+us-ut-census-acs5-b05003-race-2024,state,49,Utah,B05003H,B05003H_005E,Estimate!!Total:!!Male:!!Under 18 years:!!Foreign-born:,"White alone, not Hispanic or Latino",1020,271
+us-ut-census-acs5-b05003-race-2024,state,49,Utah,B05003H,B05003H_006E,Estimate!!Total:!!Male:!!Under 18 years:!!Foreign-born:!!Naturalized U.S. citizen,"White alone, not Hispanic or Latino",352,186
+us-ut-census-acs5-b05003-race-2024,state,49,Utah,B05003H,B05003H_007E,Estimate!!Total:!!Male:!!Under 18 years:!!Foreign-born:!!Not a U.S. citizen,"White alone, not Hispanic or Latino",668,240
+us-ut-census-acs5-b05003-race-2024,state,49,Utah,B05003H,B05003H_008E,Estimate!!Total:!!Male:!!18 years and over:,"White alone, not Hispanic or Latino",943756,1137
+us-ut-census-acs5-b05003-race-2024,state,49,Utah,B05003H,B05003H_009E,Estimate!!Total:!!Male:!!18 years and over:!!Native,"White alone, not Hispanic or Latino",924067,1721
+us-ut-census-acs5-b05003-race-2024,state,49,Utah,B05003H,B05003H_010E,Estimate!!Total:!!Male:!!18 years and over:!!Foreign-born:,"White alone, not Hispanic or Latino",19689,1222
+us-ut-census-acs5-b05003-race-2024,state,49,Utah,B05003H,B05003H_011E,Estimate!!Total:!!Male:!!18 years and over:!!Foreign-born:!!Naturalized U.S. citizen,"White alone, not Hispanic or Latino",13013,978
+us-ut-census-acs5-b05003-race-2024,state,49,Utah,B05003H,B05003H_012E,Estimate!!Total:!!Male:!!18 years and over:!!Foreign-born:!!Not a U.S. citizen,"White alone, not Hispanic or Latino",6676,679
+us-ut-census-acs5-b05003-race-2024,state,49,Utah,B05003H,B05003H_013E,Estimate!!Total:!!Female:,"White alone, not Hispanic or Latino",1255051,1564
+us-ut-census-acs5-b05003-race-2024,state,49,Utah,B05003H,B05003H_014E,Estimate!!Total:!!Female:!!Under 18 years:,"White alone, not Hispanic or Latino",317232,808
+us-ut-census-acs5-b05003-race-2024,state,49,Utah,B05003H,B05003H_015E,Estimate!!Total:!!Female:!!Under 18 years:!!Native,"White alone, not Hispanic or Latino",316292,846
+us-ut-census-acs5-b05003-race-2024,state,49,Utah,B05003H,B05003H_016E,Estimate!!Total:!!Female:!!Under 18 years:!!Foreign-born:,"White alone, not Hispanic or Latino",940,272
+us-ut-census-acs5-b05003-race-2024,state,49,Utah,B05003H,B05003H_017E,Estimate!!Total:!!Female:!!Under 18 years:!!Foreign-born:!!Naturalized U.S. citizen,"White alone, not Hispanic or Latino",281,183
+us-ut-census-acs5-b05003-race-2024,state,49,Utah,B05003H,B05003H_018E,Estimate!!Total:!!Female:!!Under 18 years:!!Foreign-born:!!Not a U.S. citizen,"White alone, not Hispanic or Latino",659,224
+us-ut-census-acs5-b05003-race-2024,state,49,Utah,B05003H,B05003H_019E,Estimate!!Total:!!Female:!!18 years and over:,"White alone, not Hispanic or Latino",937819,1049
+us-ut-census-acs5-b05003-race-2024,state,49,Utah,B05003H,B05003H_020E,Estimate!!Total:!!Female:!!18 years and over:!!Native,"White alone, not Hispanic or Latino",913887,1777
+us-ut-census-acs5-b05003-race-2024,state,49,Utah,B05003H,B05003H_021E,Estimate!!Total:!!Female:!!18 years and over:!!Foreign-born:,"White alone, not Hispanic or Latino",23932,1451
+us-ut-census-acs5-b05003-race-2024,state,49,Utah,B05003H,B05003H_022E,Estimate!!Total:!!Female:!!18 years and over:!!Foreign-born:!!Naturalized U.S. citizen,"White alone, not Hispanic or Latino",16284,1070
+us-ut-census-acs5-b05003-race-2024,state,49,Utah,B05003H,B05003H_023E,Estimate!!Total:!!Female:!!18 years and over:!!Foreign-born:!!Not a U.S. citizen,"White alone, not Hispanic or Latino",7648,786
+us-ut-census-acs5-b05003-race-2024,state,49,Utah,B05003I,B05003I_001E,Estimate!!Total:,Hispanic or Latino,539620,103
+us-ut-census-acs5-b05003-race-2024,state,49,Utah,B05003I,B05003I_002E,Estimate!!Total:!!Male:,Hispanic or Latino,277479,381
+us-ut-census-acs5-b05003-race-2024,state,49,Utah,B05003I,B05003I_003E,Estimate!!Total:!!Male:!!Under 18 years:,Hispanic or Latino,96984,262
+us-ut-census-acs5-b05003-race-2024,state,49,Utah,B05003I,B05003I_004E,Estimate!!Total:!!Male:!!Under 18 years:!!Native,Hispanic or Latino,90262,964
+us-ut-census-acs5-b05003-race-2024,state,49,Utah,B05003I,B05003I_005E,Estimate!!Total:!!Male:!!Under 18 years:!!Foreign-born:,Hispanic or Latino,6722,936
+us-ut-census-acs5-b05003-race-2024,state,49,Utah,B05003I,B05003I_006E,Estimate!!Total:!!Male:!!Under 18 years:!!Foreign-born:!!Naturalized U.S. citizen,Hispanic or Latino,911,332
+us-ut-census-acs5-b05003-race-2024,state,49,Utah,B05003I,B05003I_007E,Estimate!!Total:!!Male:!!Under 18 years:!!Foreign-born:!!Not a U.S. citizen,Hispanic or Latino,5811,889
+us-ut-census-acs5-b05003-race-2024,state,49,Utah,B05003I,B05003I_008E,Estimate!!Total:!!Male:!!18 years and over:,Hispanic or Latino,180495,238
+us-ut-census-acs5-b05003-race-2024,state,49,Utah,B05003I,B05003I_009E,Estimate!!Total:!!Male:!!18 years and over:!!Native,Hispanic or Latino,95637,1785
+us-ut-census-acs5-b05003-race-2024,state,49,Utah,B05003I,B05003I_010E,Estimate!!Total:!!Male:!!18 years and over:!!Foreign-born:,Hispanic or Latino,84858,1769
+us-ut-census-acs5-b05003-race-2024,state,49,Utah,B05003I,B05003I_011E,Estimate!!Total:!!Male:!!18 years and over:!!Foreign-born:!!Naturalized U.S. citizen,Hispanic or Latino,26971,1274
+us-ut-census-acs5-b05003-race-2024,state,49,Utah,B05003I,B05003I_012E,Estimate!!Total:!!Male:!!18 years and over:!!Foreign-born:!!Not a U.S. citizen,Hispanic or Latino,57887,1917
+us-ut-census-acs5-b05003-race-2024,state,49,Utah,B05003I,B05003I_013E,Estimate!!Total:!!Female:,Hispanic or Latino,262141,378
+us-ut-census-acs5-b05003-race-2024,state,49,Utah,B05003I,B05003I_014E,Estimate!!Total:!!Female:!!Under 18 years:,Hispanic or Latino,92506,264
+us-ut-census-acs5-b05003-race-2024,state,49,Utah,B05003I,B05003I_015E,Estimate!!Total:!!Female:!!Under 18 years:!!Native,Hispanic or Latino,86776,787
+us-ut-census-acs5-b05003-race-2024,state,49,Utah,B05003I,B05003I_016E,Estimate!!Total:!!Female:!!Under 18 years:!!Foreign-born:,Hispanic or Latino,5730,753
+us-ut-census-acs5-b05003-race-2024,state,49,Utah,B05003I,B05003I_017E,Estimate!!Total:!!Female:!!Under 18 years:!!Foreign-born:!!Naturalized U.S. citizen,Hispanic or Latino,988,354
+us-ut-census-acs5-b05003-race-2024,state,49,Utah,B05003I,B05003I_018E,Estimate!!Total:!!Female:!!Under 18 years:!!Foreign-born:!!Not a U.S. citizen,Hispanic or Latino,4742,653
+us-ut-census-acs5-b05003-race-2024,state,49,Utah,B05003I,B05003I_019E,Estimate!!Total:!!Female:!!18 years and over:,Hispanic or Latino,169635,224
+us-ut-census-acs5-b05003-race-2024,state,49,Utah,B05003I,B05003I_020E,Estimate!!Total:!!Female:!!18 years and over:!!Native,Hispanic or Latino,91992,1810
+us-ut-census-acs5-b05003-race-2024,state,49,Utah,B05003I,B05003I_021E,Estimate!!Total:!!Female:!!18 years and over:!!Foreign-born:,Hispanic or Latino,77643,1805
+us-ut-census-acs5-b05003-race-2024,state,49,Utah,B05003I,B05003I_022E,Estimate!!Total:!!Female:!!18 years and over:!!Foreign-born:!!Naturalized U.S. citizen,Hispanic or Latino,27383,1295
+us-ut-census-acs5-b05003-race-2024,state,49,Utah,B05003I,B05003I_023E,Estimate!!Total:!!Female:!!18 years and over:!!Foreign-born:!!Not a U.S. citizen,Hispanic or Latino,50260,1830

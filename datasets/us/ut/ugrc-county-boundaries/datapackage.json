@@ -1,0 +1,48 @@
+{
+  "name": "us-ut-ugrc-county-boundaries",
+  "title": "Utah county boundaries (UGRC State Geographic Information Database)",
+  "description": "Official GIS boundaries of Utah's 29 counties, maintained by the Utah Geospatial Resource Center with the Lieutenant Governor's Office. Used to map every other county-level dataset in the corpus.",
+  "homepage": "https://corpusinitiative.com/datasets/us/ut/ugrc-county-boundaries/",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "path": "https://gis.utah.gov/documentation/policy/license/",
+      "title": "Creative Commons Attribution 4.0 International"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Utah Geospatial Resource Center (UGRC)",
+      "path": "https://gis.utah.gov/products/sgid/boundaries/county"
+    }
+  ],
+  "citation": "Utah Geospatial Resource Center. Utah County Boundaries (SGID boundaries.county_boundaries). State of Utah, SGID. Retrieved 2026-12-17. Licensed CC BY 4.0. Data modified by the Corpus Initiative (reprojected to WGS84, simplified, converted to GeoJSON and CSV). Accessed via the Corpus Initiative, ID us-ut-ugrc-county-boundaries.",
+  "keywords": [
+    "Utah",
+    "counties",
+    "boundaries",
+    "GIS",
+    "SGID",
+    "map"
+  ],
+  "resources": [
+    {
+      "name": "utah_county_boundaries_simplified",
+      "path": "data/utah_county_boundaries_simplified.geojson",
+      "mediatype": "application/geo+json",
+      "description": "29 county polygons, simplified to about 2 km for web maps, with corpus_source_id on each feature."
+    },
+    {
+      "name": "utah_counties",
+      "path": "data/utah_counties.csv",
+      "mediatype": "text/csv",
+      "description": "One row per county: FIPS code, name, UGRC number and 2020 Census population, with corpus_source_id."
+    },
+    {
+      "name": "utah_county_boundaries",
+      "path": "data/utah_county_boundaries.geojson",
+      "mediatype": "application/geo+json",
+      "description": "Full-detail polygons. Produced by tools/fetch_ugrc.py; not pulled yet."
+    }
+  ]
+}

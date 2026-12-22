@@ -1,0 +1,67 @@
+{
+  "@context": {
+    "@vocab": "https://schema.org/",
+    "cr": "http://mlcommons.org/croissant/",
+    "dct": "http://purl.org/dc/terms/"
+  },
+  "@type": "Dataset",
+  "@id": "https://corpusinitiative.com/datasets/us/az/nces-ccd-school-enrollment/",
+  "identifier": "us-az-nces-ccd",
+  "name": "Arizona public school enrollment by race and ethnicity, every school (NCES Common Core of Data)",
+  "description": "Student counts for every Arizona public school and district by grade, race and ethnicity and sex, plus school locations and free or reduced-price lunch eligibility, from the U.S. Department of Education's Common Core of Data.",
+  "url": "https://corpusinitiative.com/datasets/us/az/nces-ccd-school-enrollment/",
+  "sameAs": "https://nces.ed.gov/ccd/",
+  "isBasedOn": "https://nces.ed.gov/ccd/",
+  "creator": {
+    "@type": "Organization",
+    "name": "National Center for Education Statistics",
+    "url": "https://nces.ed.gov/ccd/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "National Center for Education Statistics"
+  },
+  "provider": {
+    "@type": "Organization",
+    "name": "Corpus Initiative",
+    "url": "https://corpusinitiative.com"
+  },
+  "license": "https://nces.ed.gov/help",
+  "citation": "U.S. Department of Education, National Center for Education Statistics. Common Core of Data (CCD), Public Elementary/Secondary School Universe Survey, Arizona, {year}. Retrieved [date of retrieval] from https://nces.ed.gov/ccd/. Accessed via the Corpus Initiative, ID us-az-nces-ccd.",
+  "creditText": "U.S. Department of Education, National Center for Education Statistics. Common Core of Data (CCD), Public Elementary/Secondary School Universe Survey, Arizona, {year}. Retrieved [date of retrieval] from https://nces.ed.gov/ccd/. Accessed via the Corpus Initiative, ID us-az-nces-ccd.",
+  "keywords": [
+    "Arizona",
+    "schools",
+    "enrollment",
+    "K-12",
+    "NCES",
+    "race",
+    "ethnicity",
+    "education",
+    "hispanic-latino",
+    "american-indian-alaska-native",
+    "native-hawaiian-pacific-islander",
+    "black-african-american",
+    "asian",
+    "multiracial",
+    "white-non-hispanic"
+  ],
+  "spatialCoverage": {
+    "@type": "Place",
+    "name": "Arizona",
+    "identifier": "US-AZ"
+  },
+  "temporalCoverage": "1986/2025",
+  "datePublished": "2025-12-30",
+  "isAccessibleForFree": true,
+  "dct:conformsTo": "http://mlcommons.org/croissant/1.0",
+  "cr:citeAs": "U.S. Department of Education, National Center for Education Statistics. Common Core of Data (CCD), Public Elementary/Secondary School Universe Survey, Arizona, {year}. Retrieved [date of retrieval] from https://nces.ed.gov/ccd/. Accessed via the Corpus Initiative, ID us-az-nces-ccd.",
+  "distribution": [
+    {
+      "@type": "DataDownload",
+      "contentUrl": "https://nces.ed.gov/ccd/files.asp",
+      "encodingFormat": "text/html",
+      "description": "Hosted by the owner (link-only)"
+    }
+  ]
+}

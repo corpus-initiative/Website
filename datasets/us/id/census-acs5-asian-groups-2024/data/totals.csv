@@ -1,0 +1,70 @@
+corpus_source_id,level,geoid,place,table,variable,label,group,estimate,margin_of_error
+us-id-census-acs5-b02015-b02018-2024,state,16,Idaho,B02015,B02015_001E,Estimate!!Total:,,26432,1013
+us-id-census-acs5-b02015-b02018-2024,state,16,Idaho,B02015,B02015_002E,"Estimate!!Total:!!East Asian:!!Chinese, except Taiwanese",,4149,618
+us-id-census-acs5-b02015-b02018-2024,state,16,Idaho,B02015,B02015_003E,Estimate!!Total:!!East Asian:!!Hmong,,139,162
+us-id-census-acs5-b02015-b02018-2024,state,16,Idaho,B02015,B02015_004E,Estimate!!Total:!!East Asian:!!Japanese,,2710,410
+us-id-census-acs5-b02015-b02018-2024,state,16,Idaho,B02015,B02015_005E,Estimate!!Total:!!East Asian:!!Korean,,2490,495
+us-id-census-acs5-b02015-b02018-2024,state,16,Idaho,B02015,B02015_006E,Estimate!!Total:!!East Asian:!!Mongolian,,0,142
+us-id-census-acs5-b02015-b02018-2024,state,16,Idaho,B02015,B02015_007E,Estimate!!Total:!!East Asian:!!Okinawan,,1,139
+us-id-census-acs5-b02015-b02018-2024,state,16,Idaho,B02015,B02015_008E,Estimate!!Total:!!East Asian:!!Taiwanese,,378,230
+us-id-census-acs5-b02015-b02018-2024,state,16,Idaho,B02015,B02015_009E,Estimate!!Total:!!East Asian:!!Other East Asian,,0,142
+us-id-census-acs5-b02015-b02018-2024,state,16,Idaho,B02015,B02015_010E,Estimate!!Total:!!Southeast Asian:!!Burmese,,262,235
+us-id-census-acs5-b02015-b02018-2024,state,16,Idaho,B02015,B02015_011E,Estimate!!Total:!!Southeast Asian:!!Cambodian,,137,162
+us-id-census-acs5-b02015-b02018-2024,state,16,Idaho,B02015,B02015_012E,Estimate!!Total:!!Southeast Asian:!!Filipino,,4359,568
+us-id-census-acs5-b02015-b02018-2024,state,16,Idaho,B02015,B02015_013E,Estimate!!Total:!!Southeast Asian:!!Indonesian,,358,249
+us-id-census-acs5-b02015-b02018-2024,state,16,Idaho,B02015,B02015_014E,Estimate!!Total:!!Southeast Asian:!!Laotian,,582,308
+us-id-census-acs5-b02015-b02018-2024,state,16,Idaho,B02015,B02015_015E,Estimate!!Total:!!Southeast Asian:!!Malaysian,,38,153
+us-id-census-acs5-b02015-b02018-2024,state,16,Idaho,B02015,B02015_016E,Estimate!!Total:!!Southeast Asian:!!Mien,,0,142
+us-id-census-acs5-b02015-b02018-2024,state,16,Idaho,B02015,B02015_017E,Estimate!!Total:!!Southeast Asian:!!Singaporean,,45,140
+us-id-census-acs5-b02015-b02018-2024,state,16,Idaho,B02015,B02015_018E,Estimate!!Total:!!Southeast Asian:!!Thai,,801,290
+us-id-census-acs5-b02015-b02018-2024,state,16,Idaho,B02015,B02015_019E,Estimate!!Total:!!Southeast Asian:!!Vietnamese,,2400,589
+us-id-census-acs5-b02015-b02018-2024,state,16,Idaho,B02015,B02015_020E,Estimate!!Total:!!Southeast Asian:!!Other Southeast Asian,,74,166
+us-id-census-acs5-b02015-b02018-2024,state,16,Idaho,B02015,B02015_021E,Estimate!!Total:!!South Asian:!!Asian Indian,,3517,572
+us-id-census-acs5-b02015-b02018-2024,state,16,Idaho,B02015,B02015_022E,Estimate!!Total:!!South Asian:!!Bangladeshi,,80,161
+us-id-census-acs5-b02015-b02018-2024,state,16,Idaho,B02015,B02015_023E,Estimate!!Total:!!South Asian:!!Bhutanese,,0,142
+us-id-census-acs5-b02015-b02018-2024,state,16,Idaho,B02015,B02015_024E,Estimate!!Total:!!South Asian:!!Nepalese,,1129,507
+us-id-census-acs5-b02015-b02018-2024,state,16,Idaho,B02015,B02015_025E,Estimate!!Total:!!South Asian:!!Pakistani,,400,365
+us-id-census-acs5-b02015-b02018-2024,state,16,Idaho,B02015,B02015_026E,Estimate!!Total:!!South Asian:!!Sikh,,0,142
+us-id-census-acs5-b02015-b02018-2024,state,16,Idaho,B02015,B02015_027E,Estimate!!Total:!!South Asian:!!Sri Lankan,,93,147
+us-id-census-acs5-b02015-b02018-2024,state,16,Idaho,B02015,B02015_028E,Estimate!!Total:!!South Asian:!!Other South Asian,,0,142
+us-id-census-acs5-b02015-b02018-2024,state,16,Idaho,B02015,B02015_029E,Estimate!!Total:!!Central Asian:!!Afghan,,941,466
+us-id-census-acs5-b02015-b02018-2024,state,16,Idaho,B02015,B02015_030E,Estimate!!Total:!!Central Asian:!!Kazakh,,8,139
+us-id-census-acs5-b02015-b02018-2024,state,16,Idaho,B02015,B02015_031E,Estimate!!Total:!!Central Asian:!!Uzbek,,25,145
+us-id-census-acs5-b02015-b02018-2024,state,16,Idaho,B02015,B02015_032E,Estimate!!Total:!!Central Asian:!!Other Central Asian,,72,179
+us-id-census-acs5-b02015-b02018-2024,state,16,Idaho,B02015,B02015_033E,"Estimate!!Total:!!Other Asian, specified",,11,137
+us-id-census-acs5-b02015-b02018-2024,state,16,Idaho,B02015,B02015_034E,"Estimate!!Total:!!Other Asian, not specified",,330,202
+us-id-census-acs5-b02015-b02018-2024,state,16,Idaho,B02015,B02015_035E,Estimate!!Total:!!Two or more Asian,,903,275
+us-id-census-acs5-b02015-b02018-2024,state,16,Idaho,B02018,B02018_001E,Estimate!!Total Groups Tallied:,,56304,1233
+us-id-census-acs5-b02015-b02018-2024,state,16,Idaho,B02018,B02018_002E,"Estimate!!Total Groups Tallied:!!East Asian:!!Chinese, except Taiwanese",,7806,844
+us-id-census-acs5-b02015-b02018-2024,state,16,Idaho,B02018,B02018_003E,Estimate!!Total Groups Tallied:!!East Asian:!!Hmong,,167,165
+us-id-census-acs5-b02015-b02018-2024,state,16,Idaho,B02018,B02018_004E,Estimate!!Total Groups Tallied:!!East Asian:!!Japanese,,10474,1015
+us-id-census-acs5-b02015-b02018-2024,state,16,Idaho,B02018,B02018_005E,Estimate!!Total Groups Tallied:!!East Asian:!!Korean,,5759,747
+us-id-census-acs5-b02015-b02018-2024,state,16,Idaho,B02018,B02018_006E,Estimate!!Total Groups Tallied:!!East Asian:!!Mongolian,,42,139
+us-id-census-acs5-b02015-b02018-2024,state,16,Idaho,B02018,B02018_007E,Estimate!!Total Groups Tallied:!!East Asian:!!Okinawan,,73,140
+us-id-census-acs5-b02015-b02018-2024,state,16,Idaho,B02018,B02018_008E,Estimate!!Total Groups Tallied:!!East Asian:!!Taiwanese,,552,258
+us-id-census-acs5-b02015-b02018-2024,state,16,Idaho,B02018,B02018_009E,Estimate!!Total Groups Tallied:!!East Asian:!!Other East Asian,,375,415
+us-id-census-acs5-b02015-b02018-2024,state,16,Idaho,B02018,B02018_010E,Estimate!!Total Groups Tallied:!!Southeast Asian:!!Burmese,,308,239
+us-id-census-acs5-b02015-b02018-2024,state,16,Idaho,B02018,B02018_011E,Estimate!!Total Groups Tallied:!!Southeast Asian:!!Cambodian,,151,163
+us-id-census-acs5-b02015-b02018-2024,state,16,Idaho,B02018,B02018_012E,Estimate!!Total Groups Tallied:!!Southeast Asian:!!Filipino,,13793,1098
+us-id-census-acs5-b02015-b02018-2024,state,16,Idaho,B02018,B02018_013E,Estimate!!Total Groups Tallied:!!Southeast Asian:!!Indonesian,,848,320
+us-id-census-acs5-b02015-b02018-2024,state,16,Idaho,B02018,B02018_014E,Estimate!!Total Groups Tallied:!!Southeast Asian:!!Laotian,,844,398
+us-id-census-acs5-b02015-b02018-2024,state,16,Idaho,B02018,B02018_015E,Estimate!!Total Groups Tallied:!!Southeast Asian:!!Malaysian,,114,161
+us-id-census-acs5-b02015-b02018-2024,state,16,Idaho,B02018,B02018_016E,Estimate!!Total Groups Tallied:!!Southeast Asian:!!Mien,,0,142
+us-id-census-acs5-b02015-b02018-2024,state,16,Idaho,B02018,B02018_017E,Estimate!!Total Groups Tallied:!!Southeast Asian:!!Singaporean,,232,205
+us-id-census-acs5-b02015-b02018-2024,state,16,Idaho,B02018,B02018_018E,Estimate!!Total Groups Tallied:!!Southeast Asian:!!Thai,,1534,408
+us-id-census-acs5-b02015-b02018-2024,state,16,Idaho,B02018,B02018_019E,Estimate!!Total Groups Tallied:!!Southeast Asian:!!Vietnamese,,3339,649
+us-id-census-acs5-b02015-b02018-2024,state,16,Idaho,B02018,B02018_020E,Estimate!!Total Groups Tallied:!!Southeast Asian:!!Other Southeast Asian,,74,166
+us-id-census-acs5-b02015-b02018-2024,state,16,Idaho,B02018,B02018_021E,Estimate!!Total Groups Tallied:!!South Asian:!!Asian Indian,,4416,626
+us-id-census-acs5-b02015-b02018-2024,state,16,Idaho,B02018,B02018_022E,Estimate!!Total Groups Tallied:!!South Asian:!!Bangladeshi,,80,161
+us-id-census-acs5-b02015-b02018-2024,state,16,Idaho,B02018,B02018_023E,Estimate!!Total Groups Tallied:!!South Asian:!!Bhutanese,,175,212
+us-id-census-acs5-b02015-b02018-2024,state,16,Idaho,B02018,B02018_024E,Estimate!!Total Groups Tallied:!!South Asian:!!Nepalese,,1316,542
+us-id-census-acs5-b02015-b02018-2024,state,16,Idaho,B02018,B02018_025E,Estimate!!Total Groups Tallied:!!South Asian:!!Pakistani,,581,379
+us-id-census-acs5-b02015-b02018-2024,state,16,Idaho,B02018,B02018_026E,Estimate!!Total Groups Tallied:!!South Asian:!!Sikh,,0,142
+us-id-census-acs5-b02015-b02018-2024,state,16,Idaho,B02018,B02018_027E,Estimate!!Total Groups Tallied:!!South Asian:!!Sri Lankan,,212,194
+us-id-census-acs5-b02015-b02018-2024,state,16,Idaho,B02018,B02018_028E,Estimate!!Total Groups Tallied:!!South Asian:!!Other South Asian,,0,142
+us-id-census-acs5-b02015-b02018-2024,state,16,Idaho,B02018,B02018_029E,Estimate!!Total Groups Tallied:!!Central Asian:!!Afghan,,1132,482
+us-id-census-acs5-b02015-b02018-2024,state,16,Idaho,B02018,B02018_030E,Estimate!!Total Groups Tallied:!!Central Asian:!!Kazakh,,52,157
+us-id-census-acs5-b02015-b02018-2024,state,16,Idaho,B02018,B02018_031E,Estimate!!Total Groups Tallied:!!Central Asian:!!Uzbek,,36,142
+us-id-census-acs5-b02015-b02018-2024,state,16,Idaho,B02018,B02018_032E,Estimate!!Total Groups Tallied:!!Central Asian:!!Other Central Asian,,217,283
+us-id-census-acs5-b02015-b02018-2024,state,16,Idaho,B02018,B02018_033E,"Estimate!!Total Groups Tallied:!!Other Asian, specified",,324,293
+us-id-census-acs5-b02015-b02018-2024,state,16,Idaho,B02018,B02018_034E,"Estimate!!Total Groups Tallied:!!Other Asian, not specified",,1278,341

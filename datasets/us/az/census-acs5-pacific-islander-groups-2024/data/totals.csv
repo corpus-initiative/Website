@@ -1,0 +1,28 @@
+corpus_source_id,level,geoid,place,table,variable,label,group,estimate,margin_of_error
+us-az-census-acs5-b02016-b02019-2024,state,04,Arizona,B02016,B02016_001E,Estimate!!Total:,,14394,974
+us-az-census-acs5-b02016-b02019-2024,state,04,Arizona,B02016,B02016_002E,Estimate!!Total:!!Polynesian:!!Native Hawaiian,,4904,855
+us-az-census-acs5-b02016-b02019-2024,state,04,Arizona,B02016,B02016_003E,Estimate!!Total:!!Polynesian:!!Samoan,,2228,569
+us-az-census-acs5-b02016-b02019-2024,state,04,Arizona,B02016,B02016_004E,Estimate!!Total:!!Polynesian:!!Tongan,,598,306
+us-az-census-acs5-b02016-b02019-2024,state,04,Arizona,B02016,B02016_005E,Estimate!!Total:!!Polynesian:!!Other Polynesian,,160,169
+us-az-census-acs5-b02016-b02019-2024,state,04,Arizona,B02016,B02016_006E,Estimate!!Total:!!Micronesian:!!Chamorro,,3080,817
+us-az-census-acs5-b02016-b02019-2024,state,04,Arizona,B02016,B02016_007E,Estimate!!Total:!!Micronesian:!!Chuukese,,38,124
+us-az-census-acs5-b02016-b02019-2024,state,04,Arizona,B02016,B02016_008E,Estimate!!Total:!!Micronesian:!!Guamanian,,223,182
+us-az-census-acs5-b02016-b02019-2024,state,04,Arizona,B02016,B02016_009E,Estimate!!Total:!!Micronesian:!!Marshallese,,567,333
+us-az-census-acs5-b02016-b02019-2024,state,04,Arizona,B02016,B02016_010E,Estimate!!Total:!!Micronesian:!!Other Micronesian,,802,362
+us-az-census-acs5-b02016-b02019-2024,state,04,Arizona,B02016,B02016_011E,Estimate!!Total:!!Melanesian:!!Fijian,,286,218
+us-az-census-acs5-b02016-b02019-2024,state,04,Arizona,B02016,B02016_012E,Estimate!!Total:!!Melanesian:!!Other Melanesian,,0,121
+us-az-census-acs5-b02016-b02019-2024,state,04,Arizona,B02016,B02016_013E,"Estimate!!Total:!!Other Native Hawaiian and Other Pacific Islander, not specified",,1179,338
+us-az-census-acs5-b02016-b02019-2024,state,04,Arizona,B02016,B02016_014E,Estimate!!Total:!!Two or more Native Hawaiian and Other Pacific Islander,,329,197
+us-az-census-acs5-b02016-b02019-2024,state,04,Arizona,B02019,B02019_001E,Estimate!!Total Groups Tallied:,,39388,2013
+us-az-census-acs5-b02016-b02019-2024,state,04,Arizona,B02019,B02019_002E,Estimate!!Total Groups Tallied:!!Polynesian:!!Native Hawaiian,,15078,1465
+us-az-census-acs5-b02016-b02019-2024,state,04,Arizona,B02019,B02019_003E,Estimate!!Total Groups Tallied:!!Polynesian:!!Samoan,,5997,1193
+us-az-census-acs5-b02016-b02019-2024,state,04,Arizona,B02019,B02019_004E,Estimate!!Total Groups Tallied:!!Polynesian:!!Tongan,,2243,849
+us-az-census-acs5-b02016-b02019-2024,state,04,Arizona,B02019,B02019_005E,Estimate!!Total Groups Tallied:!!Polynesian:!!Other Polynesian,,1058,393
+us-az-census-acs5-b02016-b02019-2024,state,04,Arizona,B02019,B02019_006E,Estimate!!Total Groups Tallied:!!Micronesian:!!Chamorro,,5044,988
+us-az-census-acs5-b02016-b02019-2024,state,04,Arizona,B02019,B02019_007E,Estimate!!Total Groups Tallied:!!Micronesian:!!Chuukese,,139,194
+us-az-census-acs5-b02016-b02019-2024,state,04,Arizona,B02019,B02019_008E,Estimate!!Total Groups Tallied:!!Micronesian:!!Guamanian,,599,271
+us-az-census-acs5-b02016-b02019-2024,state,04,Arizona,B02019,B02019_009E,Estimate!!Total Groups Tallied:!!Micronesian:!!Marshallese,,634,366
+us-az-census-acs5-b02016-b02019-2024,state,04,Arizona,B02019,B02019_010E,Estimate!!Total Groups Tallied:!!Micronesian:!!Other Micronesian,,1755,587
+us-az-census-acs5-b02016-b02019-2024,state,04,Arizona,B02019,B02019_011E,Estimate!!Total Groups Tallied:!!Melanesian:!!Fijian,,776,350
+us-az-census-acs5-b02016-b02019-2024,state,04,Arizona,B02019,B02019_012E,Estimate!!Total Groups Tallied:!!Melanesian:!!Other Melanesian,,16,121
+us-az-census-acs5-b02016-b02019-2024,state,04,Arizona,B02019,B02019_013E,"Estimate!!Total Groups Tallied:!!Other Native Hawaiian and Other Pacific Islander, not specified",,6049,924

@@ -1,0 +1,57 @@
+corpus_source_id,level,geoid,place,table,variable,label,group,estimate,margin_of_error
+us-az-census-acs5-b08105-race-2024,state,04,Arizona,B08105B,B08105B_001E,Estimate!!Total:,Black or African American alone,162060,2876
+us-az-census-acs5-b08105-race-2024,state,04,Arizona,B08105B,B08105B_002E,"Estimate!!Total:!!Car, truck, or van - drove alone",Black or African American alone,100546,2791
+us-az-census-acs5-b08105-race-2024,state,04,Arizona,B08105B,B08105B_003E,"Estimate!!Total:!!Car, truck, or van - carpooled",Black or African American alone,16986,1507
+us-az-census-acs5-b08105-race-2024,state,04,Arizona,B08105B,B08105B_004E,Estimate!!Total:!!Public transportation,Black or African American alone,5160,850
+us-az-census-acs5-b08105-race-2024,state,04,Arizona,B08105B,B08105B_005E,Estimate!!Total:!!Walked,Black or African American alone,2990,529
+us-az-census-acs5-b08105-race-2024,state,04,Arizona,B08105B,B08105B_006E,"Estimate!!Total:!!Taxi or ride-hailing services, motorcycle, bicycle, or other means",Black or African American alone,5204,756
+us-az-census-acs5-b08105-race-2024,state,04,Arizona,B08105B,B08105B_007E,Estimate!!Total:!!Worked from home,Black or African American alone,31174,1750
+us-az-census-acs5-b08105-race-2024,state,04,Arizona,B08105C,B08105C_001E,Estimate!!Total:,American Indian and Alaska Native alone,109813,2655
+us-az-census-acs5-b08105-race-2024,state,04,Arizona,B08105C,B08105C_002E,"Estimate!!Total:!!Car, truck, or van - drove alone",American Indian and Alaska Native alone,75915,2343
+us-az-census-acs5-b08105-race-2024,state,04,Arizona,B08105C,B08105C_003E,"Estimate!!Total:!!Car, truck, or van - carpooled",American Indian and Alaska Native alone,15370,1123
+us-az-census-acs5-b08105-race-2024,state,04,Arizona,B08105C,B08105C_004E,Estimate!!Total:!!Public transportation,American Indian and Alaska Native alone,1981,395
+us-az-census-acs5-b08105-race-2024,state,04,Arizona,B08105C,B08105C_005E,Estimate!!Total:!!Walked,American Indian and Alaska Native alone,3251,490
+us-az-census-acs5-b08105-race-2024,state,04,Arizona,B08105C,B08105C_006E,"Estimate!!Total:!!Taxi or ride-hailing services, motorcycle, bicycle, or other means",American Indian and Alaska Native alone,2898,472
+us-az-census-acs5-b08105-race-2024,state,04,Arizona,B08105C,B08105C_007E,Estimate!!Total:!!Worked from home,American Indian and Alaska Native alone,10398,844
+us-az-census-acs5-b08105-race-2024,state,04,Arizona,B08105D,B08105D_001E,Estimate!!Total:,Asian alone,143509,2287
+us-az-census-acs5-b08105-race-2024,state,04,Arizona,B08105D,B08105D_002E,"Estimate!!Total:!!Car, truck, or van - drove alone",Asian alone,82592,2184
+us-az-census-acs5-b08105-race-2024,state,04,Arizona,B08105D,B08105D_003E,"Estimate!!Total:!!Car, truck, or van - carpooled",Asian alone,16774,1302
+us-az-census-acs5-b08105-race-2024,state,04,Arizona,B08105D,B08105D_004E,Estimate!!Total:!!Public transportation,Asian alone,2572,675
+us-az-census-acs5-b08105-race-2024,state,04,Arizona,B08105D,B08105D_005E,Estimate!!Total:!!Walked,Asian alone,3047,584
+us-az-census-acs5-b08105-race-2024,state,04,Arizona,B08105D,B08105D_006E,"Estimate!!Total:!!Taxi or ride-hailing services, motorcycle, bicycle, or other means",Asian alone,3576,707
+us-az-census-acs5-b08105-race-2024,state,04,Arizona,B08105D,B08105D_007E,Estimate!!Total:!!Worked from home,Asian alone,34948,1540
+us-az-census-acs5-b08105-race-2024,state,04,Arizona,B08105E,B08105E_001E,Estimate!!Total:,Native Hawaiian and Other Pacific Islander alone,6985,600
+us-az-census-acs5-b08105-race-2024,state,04,Arizona,B08105E,B08105E_002E,"Estimate!!Total:!!Car, truck, or van - drove alone",Native Hawaiian and Other Pacific Islander alone,4551,564
+us-az-census-acs5-b08105-race-2024,state,04,Arizona,B08105E,B08105E_003E,"Estimate!!Total:!!Car, truck, or van - carpooled",Native Hawaiian and Other Pacific Islander alone,1092,349
+us-az-census-acs5-b08105-race-2024,state,04,Arizona,B08105E,B08105E_004E,Estimate!!Total:!!Public transportation,Native Hawaiian and Other Pacific Islander alone,128,133
+us-az-census-acs5-b08105-race-2024,state,04,Arizona,B08105E,B08105E_005E,Estimate!!Total:!!Walked,Native Hawaiian and Other Pacific Islander alone,112,127
+us-az-census-acs5-b08105-race-2024,state,04,Arizona,B08105E,B08105E_006E,"Estimate!!Total:!!Taxi or ride-hailing services, motorcycle, bicycle, or other means",Native Hawaiian and Other Pacific Islander alone,182,156
+us-az-census-acs5-b08105-race-2024,state,04,Arizona,B08105E,B08105E_007E,Estimate!!Total:!!Worked from home,Native Hawaiian and Other Pacific Islander alone,920,290
+us-az-census-acs5-b08105-race-2024,state,04,Arizona,B08105F,B08105F_001E,Estimate!!Total:,Some other race alone,316367,5915
+us-az-census-acs5-b08105-race-2024,state,04,Arizona,B08105F,B08105F_002E,"Estimate!!Total:!!Car, truck, or van - drove alone",Some other race alone,216580,4443
+us-az-census-acs5-b08105-race-2024,state,04,Arizona,B08105F,B08105F_003E,"Estimate!!Total:!!Car, truck, or van - carpooled",Some other race alone,47459,2406
+us-az-census-acs5-b08105-race-2024,state,04,Arizona,B08105F,B08105F_004E,Estimate!!Total:!!Public transportation,Some other race alone,4924,635
+us-az-census-acs5-b08105-race-2024,state,04,Arizona,B08105F,B08105F_005E,Estimate!!Total:!!Walked,Some other race alone,4030,589
+us-az-census-acs5-b08105-race-2024,state,04,Arizona,B08105F,B08105F_006E,"Estimate!!Total:!!Taxi or ride-hailing services, motorcycle, bicycle, or other means",Some other race alone,8231,853
+us-az-census-acs5-b08105-race-2024,state,04,Arizona,B08105F,B08105F_007E,Estimate!!Total:!!Worked from home,Some other race alone,35143,1742
+us-az-census-acs5-b08105-race-2024,state,04,Arizona,B08105G,B08105G_001E,Estimate!!Total:,Two or more races,639454,7492
+us-az-census-acs5-b08105-race-2024,state,04,Arizona,B08105G,B08105G_002E,"Estimate!!Total:!!Car, truck, or van - drove alone",Two or more races,442319,6605
+us-az-census-acs5-b08105-race-2024,state,04,Arizona,B08105G,B08105G_003E,"Estimate!!Total:!!Car, truck, or van - carpooled",Two or more races,78837,3254
+us-az-census-acs5-b08105-race-2024,state,04,Arizona,B08105G,B08105G_004E,Estimate!!Total:!!Public transportation,Two or more races,7468,968
+us-az-census-acs5-b08105-race-2024,state,04,Arizona,B08105G,B08105G_005E,Estimate!!Total:!!Walked,Two or more races,7598,823
+us-az-census-acs5-b08105-race-2024,state,04,Arizona,B08105G,B08105G_006E,"Estimate!!Total:!!Taxi or ride-hailing services, motorcycle, bicycle, or other means",Two or more races,14911,1234
+us-az-census-acs5-b08105-race-2024,state,04,Arizona,B08105G,B08105G_007E,Estimate!!Total:!!Worked from home,Two or more races,88321,2919
+us-az-census-acs5-b08105-race-2024,state,04,Arizona,B08105H,B08105H_001E,Estimate!!Total:,"White alone, not Hispanic or Latino",1787789,6313
+us-az-census-acs5-b08105-race-2024,state,04,Arizona,B08105H,B08105H_002E,"Estimate!!Total:!!Car, truck, or van - drove alone","White alone, not Hispanic or Latino",1192180,7092
+us-az-census-acs5-b08105-race-2024,state,04,Arizona,B08105H,B08105H_003E,"Estimate!!Total:!!Car, truck, or van - carpooled","White alone, not Hispanic or Latino",123572,3173
+us-az-census-acs5-b08105-race-2024,state,04,Arizona,B08105H,B08105H_004E,Estimate!!Total:!!Public transportation,"White alone, not Hispanic or Latino",11008,1103
+us-az-census-acs5-b08105-race-2024,state,04,Arizona,B08105H,B08105H_005E,Estimate!!Total:!!Walked,"White alone, not Hispanic or Latino",31412,1899
+us-az-census-acs5-b08105-race-2024,state,04,Arizona,B08105H,B08105H_006E,"Estimate!!Total:!!Taxi or ride-hailing services, motorcycle, bicycle, or other means","White alone, not Hispanic or Latino",38602,1823
+us-az-census-acs5-b08105-race-2024,state,04,Arizona,B08105H,B08105H_007E,Estimate!!Total:!!Worked from home,"White alone, not Hispanic or Latino",391015,4812
+us-az-census-acs5-b08105-race-2024,state,04,Arizona,B08105I,B08105I_001E,Estimate!!Total:,Hispanic or Latino,1055582,5229
+us-az-census-acs5-b08105-race-2024,state,04,Arizona,B08105I,B08105I_002E,"Estimate!!Total:!!Car, truck, or van - drove alone",Hispanic or Latino,728768,5954
+us-az-census-acs5-b08105-race-2024,state,04,Arizona,B08105I,B08105I_003E,"Estimate!!Total:!!Car, truck, or van - carpooled",Hispanic or Latino,148869,4297
+us-az-census-acs5-b08105-race-2024,state,04,Arizona,B08105I,B08105I_004E,Estimate!!Total:!!Public transportation,Hispanic or Latino,14093,1214
+us-az-census-acs5-b08105-race-2024,state,04,Arizona,B08105I,B08105I_005E,Estimate!!Total:!!Walked,Hispanic or Latino,13097,1248
+us-az-census-acs5-b08105-race-2024,state,04,Arizona,B08105I,B08105I_006E,"Estimate!!Total:!!Taxi or ride-hailing services, motorcycle, bicycle, or other means",Hispanic or Latino,24363,1735
+us-az-census-acs5-b08105-race-2024,state,04,Arizona,B08105I,B08105I_007E,Estimate!!Total:!!Worked from home,Hispanic or Latino,126392,3222

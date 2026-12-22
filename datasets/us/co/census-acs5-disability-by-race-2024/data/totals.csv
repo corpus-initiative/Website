@@ -1,0 +1,81 @@
+corpus_source_id,level,geoid,place,table,variable,label,group,estimate,margin_of_error
+us-co-census-acs5-b18101-race-2024,state,08,Colorado,B18101B,B18101B_001E,Estimate!!Total:,Black or African American alone,226318,3543
+us-co-census-acs5-b18101-race-2024,state,08,Colorado,B18101B,B18101B_002E,Estimate!!Total:!!Under 18 years:,Black or African American alone,56275,2124
+us-co-census-acs5-b18101-race-2024,state,08,Colorado,B18101B,B18101B_003E,Estimate!!Total:!!Under 18 years:!!With a disability,Black or African American alone,2674,530
+us-co-census-acs5-b18101-race-2024,state,08,Colorado,B18101B,B18101B_004E,Estimate!!Total:!!Under 18 years:!!No disability,Black or African American alone,53601,2100
+us-co-census-acs5-b18101-race-2024,state,08,Colorado,B18101B,B18101B_005E,Estimate!!Total:!!18 to 64 years:,Black or African American alone,146553,2313
+us-co-census-acs5-b18101-race-2024,state,08,Colorado,B18101B,B18101B_006E,Estimate!!Total:!!18 to 64 years:!!With a disability,Black or African American alone,19376,1247
+us-co-census-acs5-b18101-race-2024,state,08,Colorado,B18101B,B18101B_007E,Estimate!!Total:!!18 to 64 years:!!No disability,Black or African American alone,127177,2384
+us-co-census-acs5-b18101-race-2024,state,08,Colorado,B18101B,B18101B_008E,Estimate!!Total:!!65 years and over:,Black or African American alone,23490,455
+us-co-census-acs5-b18101-race-2024,state,08,Colorado,B18101B,B18101B_009E,Estimate!!Total:!!65 years and over:!!With a disability,Black or African American alone,7649,619
+us-co-census-acs5-b18101-race-2024,state,08,Colorado,B18101B,B18101B_010E,Estimate!!Total:!!65 years and over:!!No disability,Black or African American alone,15841,663
+us-co-census-acs5-b18101-race-2024,state,08,Colorado,B18101C,B18101C_001E,Estimate!!Total:,American Indian and Alaska Native alone,59600,2921
+us-co-census-acs5-b18101-race-2024,state,08,Colorado,B18101C,B18101C_002E,Estimate!!Total:!!Under 18 years:,American Indian and Alaska Native alone,14199,1381
+us-co-census-acs5-b18101-race-2024,state,08,Colorado,B18101C,B18101C_003E,Estimate!!Total:!!Under 18 years:!!With a disability,American Indian and Alaska Native alone,1009,360
+us-co-census-acs5-b18101-race-2024,state,08,Colorado,B18101C,B18101C_004E,Estimate!!Total:!!Under 18 years:!!No disability,American Indian and Alaska Native alone,13190,1271
+us-co-census-acs5-b18101-race-2024,state,08,Colorado,B18101C,B18101C_005E,Estimate!!Total:!!18 to 64 years:,American Indian and Alaska Native alone,39453,1951
+us-co-census-acs5-b18101-race-2024,state,08,Colorado,B18101C,B18101C_006E,Estimate!!Total:!!18 to 64 years:!!With a disability,American Indian and Alaska Native alone,5910,670
+us-co-census-acs5-b18101-race-2024,state,08,Colorado,B18101C,B18101C_007E,Estimate!!Total:!!18 to 64 years:!!No disability,American Indian and Alaska Native alone,33543,1786
+us-co-census-acs5-b18101-race-2024,state,08,Colorado,B18101C,B18101C_008E,Estimate!!Total:!!65 years and over:,American Indian and Alaska Native alone,5948,501
+us-co-census-acs5-b18101-race-2024,state,08,Colorado,B18101C,B18101C_009E,Estimate!!Total:!!65 years and over:!!With a disability,American Indian and Alaska Native alone,2785,367
+us-co-census-acs5-b18101-race-2024,state,08,Colorado,B18101C,B18101C_010E,Estimate!!Total:!!65 years and over:!!No disability,American Indian and Alaska Native alone,3163,361
+us-co-census-acs5-b18101-race-2024,state,08,Colorado,B18101D,B18101D_001E,Estimate!!Total:,Asian alone,189805,2493
+us-co-census-acs5-b18101-race-2024,state,08,Colorado,B18101D,B18101D_002E,Estimate!!Total:!!Under 18 years:,Asian alone,34645,1391
+us-co-census-acs5-b18101-race-2024,state,08,Colorado,B18101D,B18101D_003E,Estimate!!Total:!!Under 18 years:!!With a disability,Asian alone,1380,325
+us-co-census-acs5-b18101-race-2024,state,08,Colorado,B18101D,B18101D_004E,Estimate!!Total:!!Under 18 years:!!No disability,Asian alone,33265,1389
+us-co-census-acs5-b18101-race-2024,state,08,Colorado,B18101D,B18101D_005E,Estimate!!Total:!!18 to 64 years:,Asian alone,133597,1684
+us-co-census-acs5-b18101-race-2024,state,08,Colorado,B18101D,B18101D_006E,Estimate!!Total:!!18 to 64 years:!!With a disability,Asian alone,7401,704
+us-co-census-acs5-b18101-race-2024,state,08,Colorado,B18101D,B18101D_007E,Estimate!!Total:!!18 to 64 years:!!No disability,Asian alone,126196,1689
+us-co-census-acs5-b18101-race-2024,state,08,Colorado,B18101D,B18101D_008E,Estimate!!Total:!!65 years and over:,Asian alone,21563,455
+us-co-census-acs5-b18101-race-2024,state,08,Colorado,B18101D,B18101D_009E,Estimate!!Total:!!65 years and over:!!With a disability,Asian alone,6277,550
+us-co-census-acs5-b18101-race-2024,state,08,Colorado,B18101D,B18101D_010E,Estimate!!Total:!!65 years and over:!!No disability,Asian alone,15286,639
+us-co-census-acs5-b18101-race-2024,state,08,Colorado,B18101E,B18101E_001E,Estimate!!Total:,Native Hawaiian and Other Pacific Islander alone,8478,760
+us-co-census-acs5-b18101-race-2024,state,08,Colorado,B18101E,B18101E_002E,Estimate!!Total:!!Under 18 years:,Native Hawaiian and Other Pacific Islander alone,1864,409
+us-co-census-acs5-b18101-race-2024,state,08,Colorado,B18101E,B18101E_003E,Estimate!!Total:!!Under 18 years:!!With a disability,Native Hawaiian and Other Pacific Islander alone,127,220
+us-co-census-acs5-b18101-race-2024,state,08,Colorado,B18101E,B18101E_004E,Estimate!!Total:!!Under 18 years:!!No disability,Native Hawaiian and Other Pacific Islander alone,1737,399
+us-co-census-acs5-b18101-race-2024,state,08,Colorado,B18101E,B18101E_005E,Estimate!!Total:!!18 to 64 years:,Native Hawaiian and Other Pacific Islander alone,5525,657
+us-co-census-acs5-b18101-race-2024,state,08,Colorado,B18101E,B18101E_006E,Estimate!!Total:!!18 to 64 years:!!With a disability,Native Hawaiian and Other Pacific Islander alone,707,231
+us-co-census-acs5-b18101-race-2024,state,08,Colorado,B18101E,B18101E_007E,Estimate!!Total:!!18 to 64 years:!!No disability,Native Hawaiian and Other Pacific Islander alone,4818,634
+us-co-census-acs5-b18101-race-2024,state,08,Colorado,B18101E,B18101E_008E,Estimate!!Total:!!65 years and over:,Native Hawaiian and Other Pacific Islander alone,1089,283
+us-co-census-acs5-b18101-race-2024,state,08,Colorado,B18101E,B18101E_009E,Estimate!!Total:!!65 years and over:!!With a disability,Native Hawaiian and Other Pacific Islander alone,386,210
+us-co-census-acs5-b18101-race-2024,state,08,Colorado,B18101E,B18101E_010E,Estimate!!Total:!!65 years and over:!!No disability,Native Hawaiian and Other Pacific Islander alone,703,266
+us-co-census-acs5-b18101-race-2024,state,08,Colorado,B18101F,B18101F_001E,Estimate!!Total:,Some other race alone,351804,8146
+us-co-census-acs5-b18101-race-2024,state,08,Colorado,B18101F,B18101F_002E,Estimate!!Total:!!Under 18 years:,Some other race alone,89902,3576
+us-co-census-acs5-b18101-race-2024,state,08,Colorado,B18101F,B18101F_003E,Estimate!!Total:!!Under 18 years:!!With a disability,Some other race alone,3843,575
+us-co-census-acs5-b18101-race-2024,state,08,Colorado,B18101F,B18101F_004E,Estimate!!Total:!!Under 18 years:!!No disability,Some other race alone,86059,3529
+us-co-census-acs5-b18101-race-2024,state,08,Colorado,B18101F,B18101F_005E,Estimate!!Total:!!18 to 64 years:,Some other race alone,227475,5592
+us-co-census-acs5-b18101-race-2024,state,08,Colorado,B18101F,B18101F_006E,Estimate!!Total:!!18 to 64 years:!!With a disability,Some other race alone,22487,1388
+us-co-census-acs5-b18101-race-2024,state,08,Colorado,B18101F,B18101F_007E,Estimate!!Total:!!18 to 64 years:!!No disability,Some other race alone,204988,5314
+us-co-census-acs5-b18101-race-2024,state,08,Colorado,B18101F,B18101F_008E,Estimate!!Total:!!65 years and over:,Some other race alone,34427,1459
+us-co-census-acs5-b18101-race-2024,state,08,Colorado,B18101F,B18101F_009E,Estimate!!Total:!!65 years and over:!!With a disability,Some other race alone,12071,1061
+us-co-census-acs5-b18101-race-2024,state,08,Colorado,B18101F,B18101F_010E,Estimate!!Total:!!65 years and over:!!No disability,Some other race alone,22356,1319
+us-co-census-acs5-b18101-race-2024,state,08,Colorado,B18101G,B18101G_001E,Estimate!!Total:,Two or more races,859500,10097
+us-co-census-acs5-b18101-race-2024,state,08,Colorado,B18101G,B18101G_002E,Estimate!!Total:!!Under 18 years:,Two or more races,285201,5100
+us-co-census-acs5-b18101-race-2024,state,08,Colorado,B18101G,B18101G_003E,Estimate!!Total:!!Under 18 years:!!With a disability,Two or more races,11107,935
+us-co-census-acs5-b18101-race-2024,state,08,Colorado,B18101G,B18101G_004E,Estimate!!Total:!!Under 18 years:!!No disability,Two or more races,274094,5021
+us-co-census-acs5-b18101-race-2024,state,08,Colorado,B18101G,B18101G_005E,Estimate!!Total:!!18 to 64 years:,Two or more races,512603,6594
+us-co-census-acs5-b18101-race-2024,state,08,Colorado,B18101G,B18101G_006E,Estimate!!Total:!!18 to 64 years:!!With a disability,Two or more races,53505,2144
+us-co-census-acs5-b18101-race-2024,state,08,Colorado,B18101G,B18101G_007E,Estimate!!Total:!!18 to 64 years:!!No disability,Two or more races,459098,6418
+us-co-census-acs5-b18101-race-2024,state,08,Colorado,B18101G,B18101G_008E,Estimate!!Total:!!65 years and over:,Two or more races,61696,1777
+us-co-census-acs5-b18101-race-2024,state,08,Colorado,B18101G,B18101G_009E,Estimate!!Total:!!65 years and over:!!With a disability,Two or more races,21076,1131
+us-co-census-acs5-b18101-race-2024,state,08,Colorado,B18101G,B18101G_010E,Estimate!!Total:!!65 years and over:!!No disability,Two or more races,40620,1516
+us-co-census-acs5-b18101-race-2024,state,08,Colorado,B18101H,B18101H_001E,Estimate!!Total:,"White alone, not Hispanic or Latino",3740841,4019
+us-co-census-acs5-b18101-race-2024,state,08,Colorado,B18101H,B18101H_002E,Estimate!!Total:!!Under 18 years:,"White alone, not Hispanic or Latino",635988,1848
+us-co-census-acs5-b18101-race-2024,state,08,Colorado,B18101H,B18101H_003E,Estimate!!Total:!!Under 18 years:!!With a disability,"White alone, not Hispanic or Latino",23737,1323
+us-co-census-acs5-b18101-race-2024,state,08,Colorado,B18101H,B18101H_004E,Estimate!!Total:!!Under 18 years:!!No disability,"White alone, not Hispanic or Latino",612251,2206
+us-co-census-acs5-b18101-race-2024,state,08,Colorado,B18101H,B18101H_005E,Estimate!!Total:!!18 to 64 years:,"White alone, not Hispanic or Latino",2378103,2909
+us-co-census-acs5-b18101-race-2024,state,08,Colorado,B18101H,B18101H_006E,Estimate!!Total:!!18 to 64 years:!!With a disability,"White alone, not Hispanic or Latino",217251,3932
+us-co-census-acs5-b18101-race-2024,state,08,Colorado,B18101H,B18101H_007E,Estimate!!Total:!!18 to 64 years:!!No disability,"White alone, not Hispanic or Latino",2160852,4636
+us-co-census-acs5-b18101-race-2024,state,08,Colorado,B18101H,B18101H_008E,Estimate!!Total:!!65 years and over:,"White alone, not Hispanic or Latino",726750,1219
+us-co-census-acs5-b18101-race-2024,state,08,Colorado,B18101H,B18101H_009E,Estimate!!Total:!!65 years and over:!!With a disability,"White alone, not Hispanic or Latino",206821,2901
+us-co-census-acs5-b18101-race-2024,state,08,Colorado,B18101H,B18101H_010E,Estimate!!Total:!!65 years and over:!!No disability,"White alone, not Hispanic or Latino",519929,3022
+us-co-census-acs5-b18101-race-2024,state,08,Colorado,B18101I,B18101I_001E,Estimate!!Total:,Hispanic or Latino,1299320,1179
+us-co-census-acs5-b18101-race-2024,state,08,Colorado,B18101I,B18101I_002E,Estimate!!Total:!!Under 18 years:,Hispanic or Latino,403754,466
+us-co-census-acs5-b18101-race-2024,state,08,Colorado,B18101I,B18101I_003E,Estimate!!Total:!!Under 18 years:!!With a disability,Hispanic or Latino,16471,1204
+us-co-census-acs5-b18101-race-2024,state,08,Colorado,B18101I,B18101I_004E,Estimate!!Total:!!Under 18 years:!!No disability,Hispanic or Latino,387283,1285
+us-co-census-acs5-b18101-race-2024,state,08,Colorado,B18101I,B18101I_005E,Estimate!!Total:!!18 to 64 years:,Hispanic or Latino,798612,1293
+us-co-census-acs5-b18101-race-2024,state,08,Colorado,B18101I,B18101I_006E,Estimate!!Total:!!18 to 64 years:!!With a disability,Hispanic or Latino,78783,2594
+us-co-census-acs5-b18101-race-2024,state,08,Colorado,B18101I,B18101I_007E,Estimate!!Total:!!18 to 64 years:!!No disability,Hispanic or Latino,719829,2802
+us-co-census-acs5-b18101-race-2024,state,08,Colorado,B18101I,B18101I_008E,Estimate!!Total:!!65 years and over:,Hispanic or Latino,96954,702
+us-co-census-acs5-b18101-race-2024,state,08,Colorado,B18101I,B18101I_009E,Estimate!!Total:!!65 years and over:!!With a disability,Hispanic or Latino,35472,1414
+us-co-census-acs5-b18101-race-2024,state,08,Colorado,B18101I,B18101I_010E,Estimate!!Total:!!65 years and over:!!No disability,Hispanic or Latino,61482,1441

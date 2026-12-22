@@ -1,0 +1,89 @@
+corpus_source_id,level,geoid,place,table,variable,label,group,estimate,margin_of_error
+us-az-census-acs5-c15002-2024,state,04,Arizona,C15002B,C15002B_001E,Estimate!!Total:,Black or African American alone,219047,1960
+us-az-census-acs5-c15002-2024,state,04,Arizona,C15002B,C15002B_002E,Estimate!!Total:!!Male:,Black or African American alone,115424,1295
+us-az-census-acs5-c15002-2024,state,04,Arizona,C15002B,C15002B_003E,Estimate!!Total:!!Male:!!Less than high school diploma,Black or African American alone,10626,1000
+us-az-census-acs5-c15002-2024,state,04,Arizona,C15002B,C15002B_004E,Estimate!!Total:!!Male:!!High school graduate (includes equivalency),Black or African American alone,30844,1577
+us-az-census-acs5-c15002-2024,state,04,Arizona,C15002B,C15002B_005E,Estimate!!Total:!!Male:!!Some college or associate's degree,Black or African American alone,42382,1521
+us-az-census-acs5-c15002-2024,state,04,Arizona,C15002B,C15002B_006E,Estimate!!Total:!!Male:!!Bachelor's degree or higher,Black or African American alone,31572,1367
+us-az-census-acs5-c15002-2024,state,04,Arizona,C15002B,C15002B_007E,Estimate!!Total:!!Female:,Black or African American alone,103623,1393
+us-az-census-acs5-c15002-2024,state,04,Arizona,C15002B,C15002B_008E,Estimate!!Total:!!Female:!!Less than high school diploma,Black or African American alone,8675,867
+us-az-census-acs5-c15002-2024,state,04,Arizona,C15002B,C15002B_009E,Estimate!!Total:!!Female:!!High school graduate (includes equivalency),Black or African American alone,22547,1294
+us-az-census-acs5-c15002-2024,state,04,Arizona,C15002B,C15002B_010E,Estimate!!Total:!!Female:!!Some college or associate's degree,Black or African American alone,39201,1405
+us-az-census-acs5-c15002-2024,state,04,Arizona,C15002B,C15002B_011E,Estimate!!Total:!!Female:!!Bachelor's degree or higher,Black or African American alone,33200,1504
+us-az-census-acs5-c15002-2024,state,04,Arizona,C15002C,C15002C_001E,Estimate!!Total:,American Indian and Alaska Native alone,183487,2545
+us-az-census-acs5-c15002-2024,state,04,Arizona,C15002C,C15002C_002E,Estimate!!Total:!!Male:,American Indian and Alaska Native alone,86814,1540
+us-az-census-acs5-c15002-2024,state,04,Arizona,C15002C,C15002C_003E,Estimate!!Total:!!Male:!!Less than high school diploma,American Indian and Alaska Native alone,17744,945
+us-az-census-acs5-c15002-2024,state,04,Arizona,C15002C,C15002C_004E,Estimate!!Total:!!Male:!!High school graduate (includes equivalency),American Indian and Alaska Native alone,32755,1146
+us-az-census-acs5-c15002-2024,state,04,Arizona,C15002C,C15002C_005E,Estimate!!Total:!!Male:!!Some college or associate's degree,American Indian and Alaska Native alone,26693,1235
+us-az-census-acs5-c15002-2024,state,04,Arizona,C15002C,C15002C_006E,Estimate!!Total:!!Male:!!Bachelor's degree or higher,American Indian and Alaska Native alone,9622,824
+us-az-census-acs5-c15002-2024,state,04,Arizona,C15002C,C15002C_007E,Estimate!!Total:!!Female:,American Indian and Alaska Native alone,96673,1661
+us-az-census-acs5-c15002-2024,state,04,Arizona,C15002C,C15002C_008E,Estimate!!Total:!!Female:!!Less than high school diploma,American Indian and Alaska Native alone,17689,927
+us-az-census-acs5-c15002-2024,state,04,Arizona,C15002C,C15002C_009E,Estimate!!Total:!!Female:!!High school graduate (includes equivalency),American Indian and Alaska Native alone,28521,1158
+us-az-census-acs5-c15002-2024,state,04,Arizona,C15002C,C15002C_010E,Estimate!!Total:!!Female:!!Some college or associate's degree,American Indian and Alaska Native alone,35607,1332
+us-az-census-acs5-c15002-2024,state,04,Arizona,C15002C,C15002C_011E,Estimate!!Total:!!Female:!!Bachelor's degree or higher,American Indian and Alaska Native alone,14856,1007
+us-az-census-acs5-c15002-2024,state,04,Arizona,C15002D,C15002D_001E,Estimate!!Total:,Asian alone,190584,2019
+us-az-census-acs5-c15002-2024,state,04,Arizona,C15002D,C15002D_002E,Estimate!!Total:!!Male:,Asian alone,86602,1187
+us-az-census-acs5-c15002-2024,state,04,Arizona,C15002D,C15002D_003E,Estimate!!Total:!!Male:!!Less than high school diploma,Asian alone,6103,667
+us-az-census-acs5-c15002-2024,state,04,Arizona,C15002D,C15002D_004E,Estimate!!Total:!!Male:!!High school graduate (includes equivalency),Asian alone,9533,718
+us-az-census-acs5-c15002-2024,state,04,Arizona,C15002D,C15002D_005E,Estimate!!Total:!!Male:!!Some college or associate's degree,Asian alone,15502,914
+us-az-census-acs5-c15002-2024,state,04,Arizona,C15002D,C15002D_006E,Estimate!!Total:!!Male:!!Bachelor's degree or higher,Asian alone,55464,1427
+us-az-census-acs5-c15002-2024,state,04,Arizona,C15002D,C15002D_007E,Estimate!!Total:!!Female:,Asian alone,103982,1341
+us-az-census-acs5-c15002-2024,state,04,Arizona,C15002D,C15002D_008E,Estimate!!Total:!!Female:!!Less than high school diploma,Asian alone,11640,887
+us-az-census-acs5-c15002-2024,state,04,Arizona,C15002D,C15002D_009E,Estimate!!Total:!!Female:!!High school graduate (includes equivalency),Asian alone,13834,877
+us-az-census-acs5-c15002-2024,state,04,Arizona,C15002D,C15002D_010E,Estimate!!Total:!!Female:!!Some college or associate's degree,Asian alone,20170,1129
+us-az-census-acs5-c15002-2024,state,04,Arizona,C15002D,C15002D_011E,Estimate!!Total:!!Female:!!Bachelor's degree or higher,Asian alone,58338,1420
+us-az-census-acs5-c15002-2024,state,04,Arizona,C15002E,C15002E_001E,Estimate!!Total:,Native Hawaiian and Other Pacific Islander alone,9421,610
+us-az-census-acs5-c15002-2024,state,04,Arizona,C15002E,C15002E_002E,Estimate!!Total:!!Male:,Native Hawaiian and Other Pacific Islander alone,5060,408
+us-az-census-acs5-c15002-2024,state,04,Arizona,C15002E,C15002E_003E,Estimate!!Total:!!Male:!!Less than high school diploma,Native Hawaiian and Other Pacific Islander alone,540,188
+us-az-census-acs5-c15002-2024,state,04,Arizona,C15002E,C15002E_004E,Estimate!!Total:!!Male:!!High school graduate (includes equivalency),Native Hawaiian and Other Pacific Islander alone,1695,344
+us-az-census-acs5-c15002-2024,state,04,Arizona,C15002E,C15002E_005E,Estimate!!Total:!!Male:!!Some college or associate's degree,Native Hawaiian and Other Pacific Islander alone,1537,370
+us-az-census-acs5-c15002-2024,state,04,Arizona,C15002E,C15002E_006E,Estimate!!Total:!!Male:!!Bachelor's degree or higher,Native Hawaiian and Other Pacific Islander alone,1288,326
+us-az-census-acs5-c15002-2024,state,04,Arizona,C15002E,C15002E_007E,Estimate!!Total:!!Female:,Native Hawaiian and Other Pacific Islander alone,4361,402
+us-az-census-acs5-c15002-2024,state,04,Arizona,C15002E,C15002E_008E,Estimate!!Total:!!Female:!!Less than high school diploma,Native Hawaiian and Other Pacific Islander alone,499,190
+us-az-census-acs5-c15002-2024,state,04,Arizona,C15002E,C15002E_009E,Estimate!!Total:!!Female:!!High school graduate (includes equivalency),Native Hawaiian and Other Pacific Islander alone,1232,288
+us-az-census-acs5-c15002-2024,state,04,Arizona,C15002E,C15002E_010E,Estimate!!Total:!!Female:!!Some college or associate's degree,Native Hawaiian and Other Pacific Islander alone,1530,320
+us-az-census-acs5-c15002-2024,state,04,Arizona,C15002E,C15002E_011E,Estimate!!Total:!!Female:!!Bachelor's degree or higher,Native Hawaiian and Other Pacific Islander alone,1100,276
+us-az-census-acs5-c15002-2024,state,04,Arizona,C15002F,C15002F_001E,Estimate!!Total:,Some other race alone,420237,6519
+us-az-census-acs5-c15002-2024,state,04,Arizona,C15002F,C15002F_002E,Estimate!!Total:!!Male:,Some other race alone,213097,3867
+us-az-census-acs5-c15002-2024,state,04,Arizona,C15002F,C15002F_003E,Estimate!!Total:!!Male:!!Less than high school diploma,Some other race alone,63462,2182
+us-az-census-acs5-c15002-2024,state,04,Arizona,C15002F,C15002F_004E,Estimate!!Total:!!Male:!!High school graduate (includes equivalency),Some other race alone,68823,2456
+us-az-census-acs5-c15002-2024,state,04,Arizona,C15002F,C15002F_005E,Estimate!!Total:!!Male:!!Some college or associate's degree,Some other race alone,53577,1959
+us-az-census-acs5-c15002-2024,state,04,Arizona,C15002F,C15002F_006E,Estimate!!Total:!!Male:!!Bachelor's degree or higher,Some other race alone,27235,1504
+us-az-census-acs5-c15002-2024,state,04,Arizona,C15002F,C15002F_007E,Estimate!!Total:!!Female:,Some other race alone,207140,3956
+us-az-census-acs5-c15002-2024,state,04,Arizona,C15002F,C15002F_008E,Estimate!!Total:!!Female:!!Less than high school diploma,Some other race alone,52815,1874
+us-az-census-acs5-c15002-2024,state,04,Arizona,C15002F,C15002F_009E,Estimate!!Total:!!Female:!!High school graduate (includes equivalency),Some other race alone,63977,2134
+us-az-census-acs5-c15002-2024,state,04,Arizona,C15002F,C15002F_010E,Estimate!!Total:!!Female:!!Some college or associate's degree,Some other race alone,55696,2018
+us-az-census-acs5-c15002-2024,state,04,Arizona,C15002F,C15002F_011E,Estimate!!Total:!!Female:!!Bachelor's degree or higher,Some other race alone,34652,1738
+us-az-census-acs5-c15002-2024,state,04,Arizona,C15002G,C15002G_001E,Estimate!!Total:,Two or more races,807796,7548
+us-az-census-acs5-c15002-2024,state,04,Arizona,C15002G,C15002G_002E,Estimate!!Total:!!Male:,Two or more races,399977,4686
+us-az-census-acs5-c15002-2024,state,04,Arizona,C15002G,C15002G_003E,Estimate!!Total:!!Male:!!Less than high school diploma,Two or more races,88860,3048
+us-az-census-acs5-c15002-2024,state,04,Arizona,C15002G,C15002G_004E,Estimate!!Total:!!Male:!!High school graduate (includes equivalency),Two or more races,110539,3103
+us-az-census-acs5-c15002-2024,state,04,Arizona,C15002G,C15002G_005E,Estimate!!Total:!!Male:!!Some college or associate's degree,Two or more races,117196,3189
+us-az-census-acs5-c15002-2024,state,04,Arizona,C15002G,C15002G_006E,Estimate!!Total:!!Male:!!Bachelor's degree or higher,Two or more races,83382,2461
+us-az-census-acs5-c15002-2024,state,04,Arizona,C15002G,C15002G_007E,Estimate!!Total:!!Female:,Two or more races,407819,4572
+us-az-census-acs5-c15002-2024,state,04,Arizona,C15002G,C15002G_008E,Estimate!!Total:!!Female:!!Less than high school diploma,Two or more races,85832,2847
+us-az-census-acs5-c15002-2024,state,04,Arizona,C15002G,C15002G_009E,Estimate!!Total:!!Female:!!High school graduate (includes equivalency),Two or more races,101949,3148
+us-az-census-acs5-c15002-2024,state,04,Arizona,C15002G,C15002G_010E,Estimate!!Total:!!Female:!!Some college or associate's degree,Two or more races,122270,2895
+us-az-census-acs5-c15002-2024,state,04,Arizona,C15002G,C15002G_011E,Estimate!!Total:!!Female:!!Bachelor's degree or higher,Two or more races,97768,2375
+us-az-census-acs5-c15002-2024,state,04,Arizona,C15002H,C15002H_001E,Estimate!!Total:,"White alone, not Hispanic or Latino",3007673,2322
+us-az-census-acs5-c15002-2024,state,04,Arizona,C15002H,C15002H_002E,Estimate!!Total:!!Male:,"White alone, not Hispanic or Latino",1479391,1382
+us-az-census-acs5-c15002-2024,state,04,Arizona,C15002H,C15002H_003E,Estimate!!Total:!!Male:!!Less than high school diploma,"White alone, not Hispanic or Latino",71926,2189
+us-az-census-acs5-c15002-2024,state,04,Arizona,C15002H,C15002H_004E,Estimate!!Total:!!Male:!!High school graduate (includes equivalency),"White alone, not Hispanic or Latino",317483,4234
+us-az-census-acs5-c15002-2024,state,04,Arizona,C15002H,C15002H_005E,Estimate!!Total:!!Male:!!Some college or associate's degree,"White alone, not Hispanic or Latino",497987,4829
+us-az-census-acs5-c15002-2024,state,04,Arizona,C15002H,C15002H_006E,Estimate!!Total:!!Male:!!Bachelor's degree or higher,"White alone, not Hispanic or Latino",591995,5117
+us-az-census-acs5-c15002-2024,state,04,Arizona,C15002H,C15002H_007E,Estimate!!Total:!!Female:,"White alone, not Hispanic or Latino",1528282,1424
+us-az-census-acs5-c15002-2024,state,04,Arizona,C15002H,C15002H_008E,Estimate!!Total:!!Female:!!Less than high school diploma,"White alone, not Hispanic or Latino",60425,1989
+us-az-census-acs5-c15002-2024,state,04,Arizona,C15002H,C15002H_009E,Estimate!!Total:!!Female:!!High school graduate (includes equivalency),"White alone, not Hispanic or Latino",320537,4100
+us-az-census-acs5-c15002-2024,state,04,Arizona,C15002H,C15002H_010E,Estimate!!Total:!!Female:!!Some college or associate's degree,"White alone, not Hispanic or Latino",542810,4574
+us-az-census-acs5-c15002-2024,state,04,Arizona,C15002H,C15002H_011E,Estimate!!Total:!!Female:!!Bachelor's degree or higher,"White alone, not Hispanic or Latino",604510,4988
+us-az-census-acs5-c15002-2024,state,04,Arizona,C15002I,C15002I_001E,Estimate!!Total:,Hispanic or Latino,1328680,129
+us-az-census-acs5-c15002-2024,state,04,Arizona,C15002I,C15002I_002E,Estimate!!Total:!!Male:,Hispanic or Latino,662727,60
+us-az-census-acs5-c15002-2024,state,04,Arizona,C15002I,C15002I_003E,Estimate!!Total:!!Male:!!Less than high school diploma,Hispanic or Latino,173732,3479
+us-az-census-acs5-c15002-2024,state,04,Arizona,C15002I,C15002I_004E,Estimate!!Total:!!Male:!!High school graduate (includes equivalency),Hispanic or Latino,200867,3709
+us-az-census-acs5-c15002-2024,state,04,Arizona,C15002I,C15002I_005E,Estimate!!Total:!!Male:!!Some college or associate's degree,Hispanic or Latino,183421,3133
+us-az-census-acs5-c15002-2024,state,04,Arizona,C15002I,C15002I_006E,Estimate!!Total:!!Male:!!Bachelor's degree or higher,Hispanic or Latino,104707,2684
+us-az-census-acs5-c15002-2024,state,04,Arizona,C15002I,C15002I_007E,Estimate!!Total:!!Female:,Hispanic or Latino,665953,112
+us-az-census-acs5-c15002-2024,state,04,Arizona,C15002I,C15002I_008E,Estimate!!Total:!!Female:!!Less than high school diploma,Hispanic or Latino,157246,3281
+us-az-census-acs5-c15002-2024,state,04,Arizona,C15002I,C15002I_009E,Estimate!!Total:!!Female:!!High school graduate (includes equivalency),Hispanic or Latino,187279,3621
+us-az-census-acs5-c15002-2024,state,04,Arizona,C15002I,C15002I_010E,Estimate!!Total:!!Female:!!Some college or associate's degree,Hispanic or Latino,195644,3342
+us-az-census-acs5-c15002-2024,state,04,Arizona,C15002I,C15002I_011E,Estimate!!Total:!!Female:!!Bachelor's degree or higher,Hispanic or Latino,125784,2688

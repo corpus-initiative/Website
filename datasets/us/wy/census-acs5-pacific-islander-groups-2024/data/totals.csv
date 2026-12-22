@@ -1,0 +1,28 @@
+corpus_source_id,level,geoid,place,table,variable,label,group,estimate,margin_of_error
+us-wy-census-acs5-b02016-b02019-2024,state,56,Wyoming,B02016,B02016_001E,Estimate!!Total:,,471,178
+us-wy-census-acs5-b02016-b02019-2024,state,56,Wyoming,B02016,B02016_002E,Estimate!!Total:!!Polynesian:!!Native Hawaiian,,236,165
+us-wy-census-acs5-b02016-b02019-2024,state,56,Wyoming,B02016,B02016_003E,Estimate!!Total:!!Polynesian:!!Samoan,,79,127
+us-wy-census-acs5-b02016-b02019-2024,state,56,Wyoming,B02016,B02016_004E,Estimate!!Total:!!Polynesian:!!Tongan,,5,103
+us-wy-census-acs5-b02016-b02019-2024,state,56,Wyoming,B02016,B02016_005E,Estimate!!Total:!!Polynesian:!!Other Polynesian,,0,109
+us-wy-census-acs5-b02016-b02019-2024,state,56,Wyoming,B02016,B02016_006E,Estimate!!Total:!!Micronesian:!!Chamorro,,92,118
+us-wy-census-acs5-b02016-b02019-2024,state,56,Wyoming,B02016,B02016_007E,Estimate!!Total:!!Micronesian:!!Chuukese,,0,109
+us-wy-census-acs5-b02016-b02019-2024,state,56,Wyoming,B02016,B02016_008E,Estimate!!Total:!!Micronesian:!!Guamanian,,2,105
+us-wy-census-acs5-b02016-b02019-2024,state,56,Wyoming,B02016,B02016_009E,Estimate!!Total:!!Micronesian:!!Marshallese,,0,109
+us-wy-census-acs5-b02016-b02019-2024,state,56,Wyoming,B02016,B02016_010E,Estimate!!Total:!!Micronesian:!!Other Micronesian,,0,109
+us-wy-census-acs5-b02016-b02019-2024,state,56,Wyoming,B02016,B02016_011E,Estimate!!Total:!!Melanesian:!!Fijian,,19,106
+us-wy-census-acs5-b02016-b02019-2024,state,56,Wyoming,B02016,B02016_012E,Estimate!!Total:!!Melanesian:!!Other Melanesian,,0,109
+us-wy-census-acs5-b02016-b02019-2024,state,56,Wyoming,B02016,B02016_013E,"Estimate!!Total:!!Other Native Hawaiian and Other Pacific Islander, not specified",,38,103
+us-wy-census-acs5-b02016-b02019-2024,state,56,Wyoming,B02016,B02016_014E,Estimate!!Total:!!Two or more Native Hawaiian and Other Pacific Islander,,0,109
+us-wy-census-acs5-b02016-b02019-2024,state,56,Wyoming,B02019,B02019_001E,Estimate!!Total Groups Tallied:,,2059,397
+us-wy-census-acs5-b02016-b02019-2024,state,56,Wyoming,B02019,B02019_002E,Estimate!!Total Groups Tallied:!!Polynesian:!!Native Hawaiian,,661,251
+us-wy-census-acs5-b02016-b02019-2024,state,56,Wyoming,B02019,B02019_003E,Estimate!!Total Groups Tallied:!!Polynesian:!!Samoan,,238,156
+us-wy-census-acs5-b02016-b02019-2024,state,56,Wyoming,B02019,B02019_004E,Estimate!!Total Groups Tallied:!!Polynesian:!!Tongan,,85,150
+us-wy-census-acs5-b02016-b02019-2024,state,56,Wyoming,B02019,B02019_005E,Estimate!!Total Groups Tallied:!!Polynesian:!!Other Polynesian,,60,129
+us-wy-census-acs5-b02016-b02019-2024,state,56,Wyoming,B02019,B02019_006E,Estimate!!Total Groups Tallied:!!Micronesian:!!Chamorro,,218,155
+us-wy-census-acs5-b02016-b02019-2024,state,56,Wyoming,B02019,B02019_007E,Estimate!!Total Groups Tallied:!!Micronesian:!!Chuukese,,0,109
+us-wy-census-acs5-b02016-b02019-2024,state,56,Wyoming,B02019,B02019_008E,Estimate!!Total Groups Tallied:!!Micronesian:!!Guamanian,,64,114
+us-wy-census-acs5-b02016-b02019-2024,state,56,Wyoming,B02019,B02019_009E,Estimate!!Total Groups Tallied:!!Micronesian:!!Marshallese,,0,109
+us-wy-census-acs5-b02016-b02019-2024,state,56,Wyoming,B02019,B02019_010E,Estimate!!Total Groups Tallied:!!Micronesian:!!Other Micronesian,,0,109
+us-wy-census-acs5-b02016-b02019-2024,state,56,Wyoming,B02019,B02019_011E,Estimate!!Total Groups Tallied:!!Melanesian:!!Fijian,,45,113
+us-wy-census-acs5-b02016-b02019-2024,state,56,Wyoming,B02019,B02019_012E,Estimate!!Total Groups Tallied:!!Melanesian:!!Other Melanesian,,11,104
+us-wy-census-acs5-b02016-b02019-2024,state,56,Wyoming,B02019,B02019_013E,"Estimate!!Total Groups Tallied:!!Other Native Hawaiian and Other Pacific Islander, not specified",,677,292

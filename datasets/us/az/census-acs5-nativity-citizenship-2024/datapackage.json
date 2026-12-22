@@ -1,0 +1,43 @@
+{
+  "name": "us-az-census-acs5-b05001-2024",
+  "title": "Arizona counties: nativity and citizenship (ACS 5-year, 2020-2024)",
+  "description": "Residents of each Arizona county by whether they were born in the U.S., in Puerto Rico or island areas, abroad to American parents, naturalized, or not U.S. citizens.",
+  "homepage": "https://corpusinitiative.com/datasets/us/az/census-acs5-nativity-citizenship-2024/",
+  "licenses": [
+    {
+      "name": "LicenseRef-US-Government-Public-Domain",
+      "path": "https://census.gov/data/developers/terms-of-service.html",
+      "title": "U.S. federal government work, public domain (17 U.S.C. 105)"
+    }
+  ],
+  "sources": [
+    {
+      "title": "U.S. Census Bureau",
+      "path": "https://www.census.gov/programs-surveys/acs"
+    }
+  ],
+  "citation": "U.S. Census Bureau. (2026). Nativity and Citizenship Status in the United States (Tables B05001), American Community Survey 5-Year Estimates 2020-2024, Arizona counties. Retrieved 2026-12-19 via the Census Bureau Data API. Accessed via the Corpus Initiative, ID us-az-census-acs5-b05001-2024.",
+  "keywords": [
+    "Arizona",
+    "ACS",
+    "county",
+    "race",
+    "ethnicity",
+    "civic",
+    "social"
+  ],
+  "resources": [
+    {
+      "name": "census",
+      "path": "data/census.csv",
+      "mediatype": "text/csv",
+      "description": "One row per county and variable, with label, estimate, margin of error and corpus_source_id."
+    },
+    {
+      "name": "totals",
+      "path": "data/totals.csv",
+      "mediatype": "text/csv",
+      "description": "State totals (and county totals for tract files), added up by the Corpus Initiative from census.csv. Margins of error for sums are approximate."
+    }
+  ]
+}

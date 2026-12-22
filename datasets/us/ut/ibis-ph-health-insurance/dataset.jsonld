@@ -1,0 +1,66 @@
+{
+  "@context": {
+    "@vocab": "https://schema.org/",
+    "cr": "http://mlcommons.org/croissant/",
+    "dct": "http://purl.org/dc/terms/"
+  },
+  "@type": "Dataset",
+  "@id": "https://corpusinitiative.com/datasets/us/ut/ibis-ph-health-insurance/",
+  "identifier": "us-ut-ibisph-health-insurance",
+  "name": "Utah health insurance coverage by race and ethnicity (IBIS-PH indicator)",
+  "description": "Utah Department of Health and Human Services indicator report on the share of Utahns without health insurance, with breakdowns by race (American Indian/Alaska Native, Asian, Black, Pacific Islander, White), Hispanic origin, local health district and small area. Built from Utah BRFSS, ACS and the Utah Healthcare Access Survey.",
+  "url": "https://corpusinitiative.com/datasets/us/ut/ibis-ph-health-insurance/",
+  "sameAs": "https://ibis.utah.gov/ibisph-view/report/phom/complete/HlthIns.html",
+  "isBasedOn": "https://ibis.utah.gov/ibisph-view/report/phom/complete/HlthIns.html",
+  "creator": {
+    "@type": "Organization",
+    "name": "Utah Department of Health and Human Services, IBIS-PH",
+    "url": "https://ibis.utah.gov/ibisph-view/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Utah Department of Health and Human Services, IBIS-PH"
+  },
+  "provider": {
+    "@type": "Organization",
+    "name": "Corpus Initiative",
+    "url": "https://corpusinitiative.com"
+  },
+  "license": "https://ibis.utah.gov/ibisph-view/about/ContentUsage.html",
+  "citation": "Utah Department of Health and Human Services. Health Insurance Coverage, Complete Indicator Profile. Retrieved [date of retrieval] from the Utah Department of Health and Human Services, Indicator-Based Information System for Public Health website: https://ibis.utah.gov/ibisph-view/. Accessed via the Corpus Initiative, ID us-ut-ibisph-health-insurance.",
+  "creditText": "Retrieved [date of retrieval] from the Utah Department of Health and Human Services, Indicator-Based Information System for Public Health website: https://ibis.utah.gov/ibisph-view/",
+  "keywords": [
+    "Utah",
+    "health insurance",
+    "uninsured",
+    "race",
+    "ethnicity",
+    "BRFSS",
+    "health equity",
+    "health",
+    "hispanic-latino",
+    "american-indian-alaska-native",
+    "native-hawaiian-pacific-islander",
+    "black-african-american",
+    "asian",
+    "white-non-hispanic"
+  ],
+  "spatialCoverage": {
+    "@type": "Place",
+    "name": "Utah",
+    "identifier": "US-UT"
+  },
+  "temporalCoverage": "2008/2020",
+  "datePublished": "2025-02-06",
+  "isAccessibleForFree": true,
+  "dct:conformsTo": "http://mlcommons.org/croissant/1.0",
+  "cr:citeAs": "Utah Department of Health and Human Services. Health Insurance Coverage, Complete Indicator Profile. Retrieved [date of retrieval] from the Utah Department of Health and Human Services, Indicator-Based Information System for Public Health website: https://ibis.utah.gov/ibisph-view/. Accessed via the Corpus Initiative, ID us-ut-ibisph-health-insurance.",
+  "distribution": [
+    {
+      "@type": "DataDownload",
+      "contentUrl": "https://ibis.utah.gov/ibisph-view/report/phom/complete/HlthIns.html",
+      "encodingFormat": "text/html",
+      "description": "Hosted by the owner (link-only)"
+    }
+  ]
+}

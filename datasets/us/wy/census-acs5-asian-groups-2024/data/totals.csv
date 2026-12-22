@@ -1,0 +1,70 @@
+corpus_source_id,level,geoid,place,table,variable,label,group,estimate,margin_of_error
+us-wy-census-acs5-b02015-b02018-2024,state,56,Wyoming,B02015,B02015_001E,Estimate!!Total:,,4776,426
+us-wy-census-acs5-b02015-b02018-2024,state,56,Wyoming,B02015,B02015_002E,"Estimate!!Total:!!East Asian:!!Chinese, except Taiwanese",,1042,259
+us-wy-census-acs5-b02015-b02018-2024,state,56,Wyoming,B02015,B02015_003E,Estimate!!Total:!!East Asian:!!Hmong,,0,109
+us-wy-census-acs5-b02015-b02018-2024,state,56,Wyoming,B02015,B02015_004E,Estimate!!Total:!!East Asian:!!Japanese,,353,159
+us-wy-census-acs5-b02015-b02018-2024,state,56,Wyoming,B02015,B02015_005E,Estimate!!Total:!!East Asian:!!Korean,,419,185
+us-wy-census-acs5-b02015-b02018-2024,state,56,Wyoming,B02015,B02015_006E,Estimate!!Total:!!East Asian:!!Mongolian,,0,109
+us-wy-census-acs5-b02015-b02018-2024,state,56,Wyoming,B02015,B02015_007E,Estimate!!Total:!!East Asian:!!Okinawan,,0,109
+us-wy-census-acs5-b02015-b02018-2024,state,56,Wyoming,B02015,B02015_008E,Estimate!!Total:!!East Asian:!!Taiwanese,,64,105
+us-wy-census-acs5-b02015-b02018-2024,state,56,Wyoming,B02015,B02015_009E,Estimate!!Total:!!East Asian:!!Other East Asian,,0,109
+us-wy-census-acs5-b02015-b02018-2024,state,56,Wyoming,B02015,B02015_010E,Estimate!!Total:!!Southeast Asian:!!Burmese,,9,105
+us-wy-census-acs5-b02015-b02018-2024,state,56,Wyoming,B02015,B02015_011E,Estimate!!Total:!!Southeast Asian:!!Cambodian,,62,129
+us-wy-census-acs5-b02015-b02018-2024,state,56,Wyoming,B02015,B02015_012E,Estimate!!Total:!!Southeast Asian:!!Filipino,,1150,302
+us-wy-census-acs5-b02015-b02018-2024,state,56,Wyoming,B02015,B02015_013E,Estimate!!Total:!!Southeast Asian:!!Indonesian,,27,105
+us-wy-census-acs5-b02015-b02018-2024,state,56,Wyoming,B02015,B02015_014E,Estimate!!Total:!!Southeast Asian:!!Laotian,,0,109
+us-wy-census-acs5-b02015-b02018-2024,state,56,Wyoming,B02015,B02015_015E,Estimate!!Total:!!Southeast Asian:!!Malaysian,,97,121
+us-wy-census-acs5-b02015-b02018-2024,state,56,Wyoming,B02015,B02015_016E,Estimate!!Total:!!Southeast Asian:!!Mien,,0,109
+us-wy-census-acs5-b02015-b02018-2024,state,56,Wyoming,B02015,B02015_017E,Estimate!!Total:!!Southeast Asian:!!Singaporean,,0,109
+us-wy-census-acs5-b02015-b02018-2024,state,56,Wyoming,B02015,B02015_018E,Estimate!!Total:!!Southeast Asian:!!Thai,,187,150
+us-wy-census-acs5-b02015-b02018-2024,state,56,Wyoming,B02015,B02015_019E,Estimate!!Total:!!Southeast Asian:!!Vietnamese,,194,146
+us-wy-census-acs5-b02015-b02018-2024,state,56,Wyoming,B02015,B02015_020E,Estimate!!Total:!!Southeast Asian:!!Other Southeast Asian,,0,109
+us-wy-census-acs5-b02015-b02018-2024,state,56,Wyoming,B02015,B02015_021E,Estimate!!Total:!!South Asian:!!Asian Indian,,838,344
+us-wy-census-acs5-b02015-b02018-2024,state,56,Wyoming,B02015,B02015_022E,Estimate!!Total:!!South Asian:!!Bangladeshi,,11,106
+us-wy-census-acs5-b02015-b02018-2024,state,56,Wyoming,B02015,B02015_023E,Estimate!!Total:!!South Asian:!!Bhutanese,,0,109
+us-wy-census-acs5-b02015-b02018-2024,state,56,Wyoming,B02015,B02015_024E,Estimate!!Total:!!South Asian:!!Nepalese,,87,131
+us-wy-census-acs5-b02015-b02018-2024,state,56,Wyoming,B02015,B02015_025E,Estimate!!Total:!!South Asian:!!Pakistani,,27,100
+us-wy-census-acs5-b02015-b02018-2024,state,56,Wyoming,B02015,B02015_026E,Estimate!!Total:!!South Asian:!!Sikh,,0,109
+us-wy-census-acs5-b02015-b02018-2024,state,56,Wyoming,B02015,B02015_027E,Estimate!!Total:!!South Asian:!!Sri Lankan,,102,165
+us-wy-census-acs5-b02015-b02018-2024,state,56,Wyoming,B02015,B02015_028E,Estimate!!Total:!!South Asian:!!Other South Asian,,0,109
+us-wy-census-acs5-b02015-b02018-2024,state,56,Wyoming,B02015,B02015_029E,Estimate!!Total:!!Central Asian:!!Afghan,,0,109
+us-wy-census-acs5-b02015-b02018-2024,state,56,Wyoming,B02015,B02015_030E,Estimate!!Total:!!Central Asian:!!Kazakh,,0,109
+us-wy-census-acs5-b02015-b02018-2024,state,56,Wyoming,B02015,B02015_031E,Estimate!!Total:!!Central Asian:!!Uzbek,,0,109
+us-wy-census-acs5-b02015-b02018-2024,state,56,Wyoming,B02015,B02015_032E,Estimate!!Total:!!Central Asian:!!Other Central Asian,,48,103
+us-wy-census-acs5-b02015-b02018-2024,state,56,Wyoming,B02015,B02015_033E,"Estimate!!Total:!!Other Asian, specified",,0,109
+us-wy-census-acs5-b02015-b02018-2024,state,56,Wyoming,B02015,B02015_034E,"Estimate!!Total:!!Other Asian, not specified",,35,113
+us-wy-census-acs5-b02015-b02018-2024,state,56,Wyoming,B02015,B02015_035E,Estimate!!Total:!!Two or more Asian,,24,108
+us-wy-census-acs5-b02015-b02018-2024,state,56,Wyoming,B02018,B02018_001E,Estimate!!Total Groups Tallied:,,9830,420
+us-wy-census-acs5-b02015-b02018-2024,state,56,Wyoming,B02018,B02018_002E,"Estimate!!Total Groups Tallied:!!East Asian:!!Chinese, except Taiwanese",,1622,314
+us-wy-census-acs5-b02015-b02018-2024,state,56,Wyoming,B02018,B02018_003E,Estimate!!Total Groups Tallied:!!East Asian:!!Hmong,,0,109
+us-wy-census-acs5-b02015-b02018-2024,state,56,Wyoming,B02018,B02018_004E,Estimate!!Total Groups Tallied:!!East Asian:!!Japanese,,1588,349
+us-wy-census-acs5-b02015-b02018-2024,state,56,Wyoming,B02018,B02018_005E,Estimate!!Total Groups Tallied:!!East Asian:!!Korean,,1061,279
+us-wy-census-acs5-b02015-b02018-2024,state,56,Wyoming,B02018,B02018_006E,Estimate!!Total Groups Tallied:!!East Asian:!!Mongolian,,12,107
+us-wy-census-acs5-b02015-b02018-2024,state,56,Wyoming,B02018,B02018_007E,Estimate!!Total Groups Tallied:!!East Asian:!!Okinawan,,89,145
+us-wy-census-acs5-b02015-b02018-2024,state,56,Wyoming,B02018,B02018_008E,Estimate!!Total Groups Tallied:!!East Asian:!!Taiwanese,,100,115
+us-wy-census-acs5-b02015-b02018-2024,state,56,Wyoming,B02018,B02018_009E,Estimate!!Total Groups Tallied:!!East Asian:!!Other East Asian,,0,109
+us-wy-census-acs5-b02015-b02018-2024,state,56,Wyoming,B02018,B02018_010E,Estimate!!Total Groups Tallied:!!Southeast Asian:!!Burmese,,9,105
+us-wy-census-acs5-b02015-b02018-2024,state,56,Wyoming,B02018,B02018_011E,Estimate!!Total Groups Tallied:!!Southeast Asian:!!Cambodian,,74,133
+us-wy-census-acs5-b02015-b02018-2024,state,56,Wyoming,B02018,B02018_012E,Estimate!!Total Groups Tallied:!!Southeast Asian:!!Filipino,,2853,477
+us-wy-census-acs5-b02015-b02018-2024,state,56,Wyoming,B02018,B02018_013E,Estimate!!Total Groups Tallied:!!Southeast Asian:!!Indonesian,,27,105
+us-wy-census-acs5-b02015-b02018-2024,state,56,Wyoming,B02018,B02018_014E,Estimate!!Total Groups Tallied:!!Southeast Asian:!!Laotian,,8,108
+us-wy-census-acs5-b02015-b02018-2024,state,56,Wyoming,B02018,B02018_015E,Estimate!!Total Groups Tallied:!!Southeast Asian:!!Malaysian,,139,133
+us-wy-census-acs5-b02015-b02018-2024,state,56,Wyoming,B02018,B02018_016E,Estimate!!Total Groups Tallied:!!Southeast Asian:!!Mien,,0,109
+us-wy-census-acs5-b02015-b02018-2024,state,56,Wyoming,B02018,B02018_017E,Estimate!!Total Groups Tallied:!!Southeast Asian:!!Singaporean,,0,109
+us-wy-census-acs5-b02015-b02018-2024,state,56,Wyoming,B02018,B02018_018E,Estimate!!Total Groups Tallied:!!Southeast Asian:!!Thai,,316,179
+us-wy-census-acs5-b02015-b02018-2024,state,56,Wyoming,B02018,B02018_019E,Estimate!!Total Groups Tallied:!!Southeast Asian:!!Vietnamese,,351,185
+us-wy-census-acs5-b02015-b02018-2024,state,56,Wyoming,B02018,B02018_020E,Estimate!!Total Groups Tallied:!!Southeast Asian:!!Other Southeast Asian,,0,109
+us-wy-census-acs5-b02015-b02018-2024,state,56,Wyoming,B02018,B02018_021E,Estimate!!Total Groups Tallied:!!South Asian:!!Asian Indian,,1024,379
+us-wy-census-acs5-b02015-b02018-2024,state,56,Wyoming,B02018,B02018_022E,Estimate!!Total Groups Tallied:!!South Asian:!!Bangladeshi,,65,135
+us-wy-census-acs5-b02015-b02018-2024,state,56,Wyoming,B02018,B02018_023E,Estimate!!Total Groups Tallied:!!South Asian:!!Bhutanese,,0,109
+us-wy-census-acs5-b02015-b02018-2024,state,56,Wyoming,B02018,B02018_024E,Estimate!!Total Groups Tallied:!!South Asian:!!Nepalese,,104,132
+us-wy-census-acs5-b02015-b02018-2024,state,56,Wyoming,B02018,B02018_025E,Estimate!!Total Groups Tallied:!!South Asian:!!Pakistani,,60,106
+us-wy-census-acs5-b02015-b02018-2024,state,56,Wyoming,B02018,B02018_026E,Estimate!!Total Groups Tallied:!!South Asian:!!Sikh,,0,109
+us-wy-census-acs5-b02015-b02018-2024,state,56,Wyoming,B02018,B02018_027E,Estimate!!Total Groups Tallied:!!South Asian:!!Sri Lankan,,117,169
+us-wy-census-acs5-b02015-b02018-2024,state,56,Wyoming,B02018,B02018_028E,Estimate!!Total Groups Tallied:!!South Asian:!!Other South Asian,,0,109
+us-wy-census-acs5-b02015-b02018-2024,state,56,Wyoming,B02018,B02018_029E,Estimate!!Total Groups Tallied:!!Central Asian:!!Afghan,,0,109
+us-wy-census-acs5-b02015-b02018-2024,state,56,Wyoming,B02018,B02018_030E,Estimate!!Total Groups Tallied:!!Central Asian:!!Kazakh,,6,106
+us-wy-census-acs5-b02015-b02018-2024,state,56,Wyoming,B02018,B02018_031E,Estimate!!Total Groups Tallied:!!Central Asian:!!Uzbek,,0,109
+us-wy-census-acs5-b02015-b02018-2024,state,56,Wyoming,B02018,B02018_032E,Estimate!!Total Groups Tallied:!!Central Asian:!!Other Central Asian,,48,103
+us-wy-census-acs5-b02015-b02018-2024,state,56,Wyoming,B02018,B02018_033E,"Estimate!!Total Groups Tallied:!!Other Asian, specified",,0,109
+us-wy-census-acs5-b02015-b02018-2024,state,56,Wyoming,B02018,B02018_034E,"Estimate!!Total Groups Tallied:!!Other Asian, not specified",,157,129

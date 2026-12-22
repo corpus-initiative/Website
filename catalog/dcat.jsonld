@@ -1,0 +1,2435 @@
+{
+  "@context": {
+    "dcat": "http://www.w3.org/ns/dcat#",
+    "dct": "http://purl.org/dc/terms/"
+  },
+  "@type": "dcat:Catalog",
+  "dct:title": "Corpus Initiative",
+  "dcat:dataset": [
+    {
+      "@id": "https://corpusinitiative.com/datasets/us/ut/census-2020-race-ethnicity-tracts/",
+      "@type": "dcat:Dataset",
+      "dct:identifier": "us-ut-census-2020-pl-p2",
+      "dct:title": "Utah counties and census tracts: Hispanic or Latino origin by race (2020 Census, full count)",
+      "dct:publisher": "U.S. Census Bureau",
+      "dct:license": "https://census.gov/data/developers/terms-of-service.html",
+      "dct:source": "https://www.census.gov/programs-surveys/decennial-census/about/rdo/summary-files.html",
+      "dcat:keyword": [
+        "Utah",
+        "2020 Census",
+        "redistricting",
+        "race",
+        "ethnicity",
+        "tract",
+        "full count"
+      ],
+      "dct:bibliographicCitation": "U.S. Census Bureau. (2021). Hispanic or Latino, and Not Hispanic or Latino by Race (Table P2), 2020 Census Redistricting Data (P.L. 94-171), Utah census tracts. Retrieved 2026-12-19 via the Census Bureau Data API. Accessed via the Corpus Initiative, ID us-ut-census-2020-pl-p2."
+    },
+    {
+      "@id": "https://corpusinitiative.com/datasets/us/ut/census-acs5-age-sex-by-race-2024/",
+      "@type": "dcat:Dataset",
+      "dct:identifier": "us-ut-census-acs5-b01001-race-2024",
+      "dct:title": "Utah counties: age and sex by race and Hispanic origin (ACS 5-year, 2020-2024)",
+      "dct:publisher": "U.S. Census Bureau",
+      "dct:license": "https://census.gov/data/developers/terms-of-service.html",
+      "dct:source": "https://www.census.gov/programs-surveys/acs",
+      "dcat:keyword": [
+        "Utah",
+        "ACS",
+        "county",
+        "age",
+        "sex",
+        "race",
+        "ethnicity"
+      ],
+      "dct:bibliographicCitation": "U.S. Census Bureau. (2026). Sex by Age, by Race (Tables B01001B-I), American Community Survey 5-Year Estimates 2020-2024, Utah counties. Retrieved 2026-12-19 via the Census Bureau Data API. Accessed via the Corpus Initiative, ID us-ut-census-acs5-b01001-race-2024."
+    },
+    {
+      "@id": "https://corpusinitiative.com/datasets/us/ut/census-acs5-asian-groups-2024/",
+      "@type": "dcat:Dataset",
+      "dct:identifier": "us-ut-census-acs5-b02015-b02018-2024",
+      "dct:title": "Utah counties: Asian communities by group (Chinese, Vietnamese, Filipino and more) (ACS 5-year, 2020-2024)",
+      "dct:publisher": "U.S. Census Bureau",
+      "dct:license": "https://census.gov/data/developers/terms-of-service.html",
+      "dct:source": "https://www.census.gov/programs-surveys/acs",
+      "dcat:keyword": [
+        "Utah",
+        "ACS",
+        "county",
+        "Asian",
+        "Vietnamese",
+        "Chinese",
+        "Filipino"
+      ],
+      "dct:bibliographicCitation": "U.S. Census Bureau. (2026). Asian Alone, and Alone or in Any Combination, by Selected Groups (Tables B02015, B02018), American Community Survey 5-Year Estimates 2020-2024, Utah counties. Retrieved 2026-12-19 via the Census Bureau Data API. Accessed via the Corpus Initiative, ID us-ut-census-acs5-b02015-b02018-2024."
+    },
+    {
+      "@id": "https://corpusinitiative.com/datasets/us/ut/census-acs5-commute-by-race-2024/",
+      "@type": "dcat:Dataset",
+      "dct:identifier": "us-ut-census-acs5-b08105-race-2024",
+      "dct:title": "Utah counties: how people get to work, by race and Hispanic origin (ACS 5-year, 2020-2024)",
+      "dct:publisher": "U.S. Census Bureau",
+      "dct:license": "https://census.gov/data/developers/terms-of-service.html",
+      "dct:source": "https://www.census.gov/programs-surveys/acs",
+      "dcat:keyword": [
+        "Utah",
+        "ACS",
+        "county",
+        "commuting",
+        "transit",
+        "race",
+        "ethnicity"
+      ],
+      "dct:bibliographicCitation": "U.S. Census Bureau. (2026). Means of Transportation to Work, by Race (Tables B08105B-I), American Community Survey 5-Year Estimates 2020-2024, Utah counties. Retrieved 2026-12-19 via the Census Bureau Data API. Accessed via the Corpus Initiative, ID us-ut-census-acs5-b08105-race-2024."
+    },
+    {
+      "@id": "https://corpusinitiative.com/datasets/us/ut/census-acs5-disability-by-race-2024/",
+      "@type": "dcat:Dataset",
+      "dct:identifier": "us-ut-census-acs5-b18101-race-2024",
+      "dct:title": "Utah counties: disability status by race and Hispanic origin (ACS 5-year, 2020-2024)",
+      "dct:publisher": "U.S. Census Bureau",
+      "dct:license": "https://census.gov/data/developers/terms-of-service.html",
+      "dct:source": "https://www.census.gov/programs-surveys/acs",
+      "dcat:keyword": [
+        "Utah",
+        "ACS",
+        "county",
+        "disability",
+        "race",
+        "ethnicity"
+      ],
+      "dct:bibliographicCitation": "U.S. Census Bureau. (2026). Age by Disability Status, by Race (Tables B18101B-I), American Community Survey 5-Year Estimates 2020-2024, Utah counties. Retrieved 2026-12-19 via the Census Bureau Data API. Accessed via the Corpus Initiative, ID us-ut-census-acs5-b18101-race-2024."
+    },
+    {
+      "@id": "https://corpusinitiative.com/datasets/us/ut/census-acs5-education-by-race-2024/",
+      "@type": "dcat:Dataset",
+      "dct:identifier": "us-ut-census-acs5-c15002-2024",
+      "dct:title": "Utah counties: educational attainment by race and Hispanic origin (ACS 5-year, 2020-2024)",
+      "dct:publisher": "U.S. Census Bureau",
+      "dct:license": "https://census.gov/data/developers/terms-of-service.html",
+      "dct:source": "https://www.census.gov/programs-surveys/acs",
+      "dcat:keyword": [
+        "Utah",
+        "ACS",
+        "county",
+        "race",
+        "ethnicity",
+        "education"
+      ],
+      "dct:bibliographicCitation": "U.S. Census Bureau. (2026). Sex by Educational Attainment for the Population 25 Years and Over, by Race (Tables C15002B-I), American Community Survey 5-Year Estimates 2020-2024, Utah counties. Retrieved 2026-12-19 via the Census Bureau Data API. Accessed via the Corpus Initiative, ID us-ut-census-acs5-c15002-2024."
+    },
+    {
+      "@id": "https://corpusinitiative.com/datasets/us/ut/census-acs5-employment-by-race-2024/",
+      "@type": "dcat:Dataset",
+      "dct:identifier": "us-ut-census-acs5-c23002-race-2024",
+      "dct:title": "Utah counties: employment status by race and Hispanic origin (ACS 5-year, 2020-2024)",
+      "dct:publisher": "U.S. Census Bureau",
+      "dct:license": "https://census.gov/data/developers/terms-of-service.html",
+      "dct:source": "https://www.census.gov/programs-surveys/acs",
+      "dcat:keyword": [
+        "Utah",
+        "ACS",
+        "county",
+        "employment",
+        "unemployment",
+        "labor force",
+        "race",
+        "ethnicity"
+      ],
+      "dct:bibliographicCitation": "U.S. Census Bureau. (2026). Sex by Age by Employment Status for the Population 16 Years and Over, by Race (Tables C23002B-I), American Community Survey 5-Year Estimates 2020-2024, Utah counties. Retrieved 2026-12-19 via the Census Bureau Data API. Accessed via the Corpus Initiative, ID us-ut-census-acs5-c23002-race-2024."
+    },
+    {
+      "@id": "https://corpusinitiative.com/datasets/us/ut/census-acs5-health-insurance-by-race-2024/",
+      "@type": "dcat:Dataset",
+      "dct:identifier": "us-ut-census-acs5-c27001-2024",
+      "dct:title": "Utah counties: health insurance coverage by race and Hispanic origin (ACS 5-year, 2020-2024)",
+      "dct:publisher": "U.S. Census Bureau",
+      "dct:license": "https://census.gov/data/developers/terms-of-service.html",
+      "dct:source": "https://www.census.gov/programs-surveys/acs",
+      "dcat:keyword": [
+        "Utah",
+        "ACS",
+        "county",
+        "race",
+        "ethnicity",
+        "health"
+      ],
+      "dct:bibliographicCitation": "U.S. Census Bureau. (2026). Health Insurance Coverage Status by Age, by Race (Tables C27001B-I), American Community Survey 5-Year Estimates 2020-2024, Utah counties. Retrieved 2026-12-19 via the Census Bureau Data API. Accessed via the Corpus Initiative, ID us-ut-census-acs5-c27001-2024."
+    },
+    {
+      "@id": "https://corpusinitiative.com/datasets/us/ut/census-acs5-hispanic-origin-groups-2024/",
+      "@type": "dcat:Dataset",
+      "dct:identifier": "us-ut-census-acs5-b03001-2024",
+      "dct:title": "Utah counties: Hispanic or Latino population by specific origin (Mexican, Puerto Rican, Central and South American) (ACS 5-year, 2020-2024)",
+      "dct:publisher": "U.S. Census Bureau",
+      "dct:license": "https://census.gov/data/developers/terms-of-service.html",
+      "dct:source": "https://www.census.gov/programs-surveys/acs",
+      "dcat:keyword": [
+        "Utah",
+        "ACS",
+        "county",
+        "Hispanic",
+        "Latino",
+        "Mexican",
+        "South American",
+        "Central American"
+      ],
+      "dct:bibliographicCitation": "U.S. Census Bureau. (2026). Hispanic or Latino Origin by Specific Origin (Table B03001), American Community Survey 5-Year Estimates 2020-2024, Utah counties. Retrieved 2026-12-19 via the Census Bureau Data API. Accessed via the Corpus Initiative, ID us-ut-census-acs5-b03001-2024."
+    },
+    {
+      "@id": "https://corpusinitiative.com/datasets/us/ut/census-acs5-hispanic-race-2024/",
+      "@type": "dcat:Dataset",
+      "dct:identifier": "us-ut-census-acs5-b03002-2024",
+      "dct:title": "Utah counties: Hispanic or Latino origin by race (ACS 5-year, 2020-2024)",
+      "dct:publisher": "U.S. Census Bureau",
+      "dct:license": "https://census.gov/data/developers/terms-of-service.html",
+      "dct:source": "https://www.census.gov/programs-surveys/acs",
+      "dcat:keyword": [
+        "Utah",
+        "race",
+        "ethnicity",
+        "Hispanic",
+        "Latino",
+        "Native American",
+        "Pacific Islander",
+        "county",
+        "ACS"
+      ],
+      "dct:bibliographicCitation": "U.S. Census Bureau. (2026). Hispanic or Latino Origin by Race (Table B03002), American Community Survey 5-Year Estimates 2020-2024, Utah counties. Retrieved 2026-12-19 via the Census Bureau Data API. Accessed via the Corpus Initiative, ID us-ut-census-acs5-b03002-2024."
+    },
+    {
+      "@id": "https://corpusinitiative.com/datasets/us/ut/census-acs5-housing-tenure-by-race-2024/",
+      "@type": "dcat:Dataset",
+      "dct:identifier": "us-ut-census-acs5-b25003-2024",
+      "dct:title": "Utah counties: homeowners and renters by race and Hispanic origin (ACS 5-year, 2020-2024)",
+      "dct:publisher": "U.S. Census Bureau",
+      "dct:license": "https://census.gov/data/developers/terms-of-service.html",
+      "dct:source": "https://www.census.gov/programs-surveys/acs",
+      "dcat:keyword": [
+        "Utah",
+        "ACS",
+        "county",
+        "race",
+        "ethnicity",
+        "housing"
+      ],
+      "dct:bibliographicCitation": "U.S. Census Bureau. (2026). Tenure by Race of Householder (Tables B25003B-I), American Community Survey 5-Year Estimates 2020-2024, Utah counties. Retrieved 2026-12-19 via the Census Bureau Data API. Accessed via the Corpus Initiative, ID us-ut-census-acs5-b25003-2024."
+    },
+    {
+      "@id": "https://corpusinitiative.com/datasets/us/ut/census-acs5-income-by-race-2024/",
+      "@type": "dcat:Dataset",
+      "dct:identifier": "us-ut-census-acs5-b19013-2024",
+      "dct:title": "Utah counties: median household income by race and Hispanic origin (ACS 5-year, 2020-2024)",
+      "dct:publisher": "U.S. Census Bureau",
+      "dct:license": "https://census.gov/data/developers/terms-of-service.html",
+      "dct:source": "https://www.census.gov/programs-surveys/acs",
+      "dcat:keyword": [
+        "Utah",
+        "ACS",
+        "county",
+        "race",
+        "ethnicity",
+        "economic"
+      ],
+      "dct:bibliographicCitation": "U.S. Census Bureau. (2026). Median Household Income by Race of Householder (Tables B19013B-I), American Community Survey 5-Year Estimates 2020-2024, Utah counties. Retrieved 2026-12-19 via the Census Bureau Data API. Accessed via the Corpus Initiative, ID us-ut-census-acs5-b19013-2024."
+    },
+    {
+      "@id": "https://corpusinitiative.com/datasets/us/ut/census-acs5-internet-by-race-2024/",
+      "@type": "dcat:Dataset",
+      "dct:identifier": "us-ut-census-acs5-b28009-race-2024",
+      "dct:title": "Utah counties: computer and internet access by race and Hispanic origin (ACS 5-year, 2020-2024)",
+      "dct:publisher": "U.S. Census Bureau",
+      "dct:license": "https://census.gov/data/developers/terms-of-service.html",
+      "dct:source": "https://www.census.gov/programs-surveys/acs",
+      "dcat:keyword": [
+        "Utah",
+        "ACS",
+        "county",
+        "internet",
+        "broadband",
+        "digital divide",
+        "race",
+        "ethnicity"
+      ],
+      "dct:bibliographicCitation": "U.S. Census Bureau. (2026). Presence of a Computer and Type of Internet Subscription in Household, by Race of Householder (Tables B28009B-I), American Community Survey 5-Year Estimates 2020-2024, Utah counties. Retrieved 2026-12-19 via the Census Bureau Data API. Accessed via the Corpus Initiative, ID us-ut-census-acs5-b28009-race-2024."
+    },
+    {
+      "@id": "https://corpusinitiative.com/datasets/us/ut/census-acs5-language-at-home-2024/",
+      "@type": "dcat:Dataset",
+      "dct:identifier": "us-ut-census-acs5-c16001-2024",
+      "dct:title": "Utah counties: language spoken at home and English ability (ACS 5-year, 2020-2024)",
+      "dct:publisher": "U.S. Census Bureau",
+      "dct:license": "https://census.gov/data/developers/terms-of-service.html",
+      "dct:source": "https://www.census.gov/programs-surveys/acs",
+      "dcat:keyword": [
+        "Utah",
+        "ACS",
+        "county",
+        "race",
+        "ethnicity",
+        "language",
+        "cultural"
+      ],
+      "dct:bibliographicCitation": "U.S. Census Bureau. (2026). Language Spoken at Home for the Population 5 Years and Over (Tables C16001), American Community Survey 5-Year Estimates 2020-2024, Utah counties. Retrieved 2026-12-19 via the Census Bureau Data API. Accessed via the Corpus Initiative, ID us-ut-census-acs5-c16001-2024."
+    },
+    {
+      "@id": "https://corpusinitiative.com/datasets/us/ut/census-acs5-nativity-citizenship-2024/",
+      "@type": "dcat:Dataset",
+      "dct:identifier": "us-ut-census-acs5-b05001-2024",
+      "dct:title": "Utah counties: nativity and citizenship (ACS 5-year, 2020-2024)",
+      "dct:publisher": "U.S. Census Bureau",
+      "dct:license": "https://census.gov/data/developers/terms-of-service.html",
+      "dct:source": "https://www.census.gov/programs-surveys/acs",
+      "dcat:keyword": [
+        "Utah",
+        "ACS",
+        "county",
+        "race",
+        "ethnicity",
+        "civic",
+        "social"
+      ],
+      "dct:bibliographicCitation": "U.S. Census Bureau. (2026). Nativity and Citizenship Status in the United States (Tables B05001), American Community Survey 5-Year Estimates 2020-2024, Utah counties. Retrieved 2026-12-19 via the Census Bureau Data API. Accessed via the Corpus Initiative, ID us-ut-census-acs5-b05001-2024."
+    },
+    {
+      "@id": "https://corpusinitiative.com/datasets/us/ut/census-acs5-nativity-citizenship-by-race-2024/",
+      "@type": "dcat:Dataset",
+      "dct:identifier": "us-ut-census-acs5-b05003-race-2024",
+      "dct:title": "Utah counties: nativity and citizenship by race and Hispanic origin (ACS 5-year, 2020-2024)",
+      "dct:publisher": "U.S. Census Bureau",
+      "dct:license": "https://census.gov/data/developers/terms-of-service.html",
+      "dct:source": "https://www.census.gov/programs-surveys/acs",
+      "dcat:keyword": [
+        "Utah",
+        "ACS",
+        "county",
+        "immigrants",
+        "citizenship",
+        "nativity",
+        "race",
+        "ethnicity"
+      ],
+      "dct:bibliographicCitation": "U.S. Census Bureau. (2026). Sex by Age by Nativity and Citizenship Status, by Race (Tables B05003B-I), American Community Survey 5-Year Estimates 2020-2024, Utah counties. Retrieved 2026-12-19 via the Census Bureau Data API. Accessed via the Corpus Initiative, ID us-ut-census-acs5-b05003-race-2024."
+    },
+    {
+      "@id": "https://corpusinitiative.com/datasets/us/ut/census-acs5-pacific-islander-groups-2024/",
+      "@type": "dcat:Dataset",
+      "dct:identifier": "us-ut-census-acs5-b02016-b02019-2024",
+      "dct:title": "Utah counties: Pacific Islander communities by group (Tongan, Samoan, Native Hawaiian and more) (ACS 5-year, 2020-2024)",
+      "dct:publisher": "U.S. Census Bureau",
+      "dct:license": "https://census.gov/data/developers/terms-of-service.html",
+      "dct:source": "https://www.census.gov/programs-surveys/acs",
+      "dcat:keyword": [
+        "Utah",
+        "ACS",
+        "county",
+        "Pacific Islander",
+        "Tongan",
+        "Samoan",
+        "Native Hawaiian"
+      ],
+      "dct:bibliographicCitation": "U.S. Census Bureau. (2026). Native Hawaiian and Other Pacific Islander Alone, and Alone or in Any Combination, by Selected Groups (Tables B02016, B02019), American Community Survey 5-Year Estimates 2020-2024, Utah counties. Retrieved 2026-12-19 via the Census Bureau Data API. Accessed via the Corpus Initiative, ID us-ut-census-acs5-b02016-b02019-2024."
+    },
+    {
+      "@id": "https://corpusinitiative.com/datasets/us/ut/census-acs5-poverty-by-race-2024/",
+      "@type": "dcat:Dataset",
+      "dct:identifier": "us-ut-census-acs5-b17001-2024",
+      "dct:title": "Utah counties: poverty status by race and Hispanic origin (ACS 5-year, 2020-2024)",
+      "dct:publisher": "U.S. Census Bureau",
+      "dct:license": "https://census.gov/data/developers/terms-of-service.html",
+      "dct:source": "https://www.census.gov/programs-surveys/acs",
+      "dcat:keyword": [
+        "Utah",
+        "ACS",
+        "county",
+        "race",
+        "ethnicity",
+        "economic",
+        "social"
+      ],
+      "dct:bibliographicCitation": "U.S. Census Bureau. (2026). Poverty Status in the Past 12 Months by Sex by Age, by Race (Tables B17001B-I), American Community Survey 5-Year Estimates 2020-2024, Utah counties. Retrieved 2026-12-19 via the Census Bureau Data API. Accessed via the Corpus Initiative, ID us-ut-census-acs5-b17001-2024."
+    },
+    {
+      "@id": "https://corpusinitiative.com/datasets/us/ut/census-acs5-veterans-by-race-2024/",
+      "@type": "dcat:Dataset",
+      "dct:identifier": "us-ut-census-acs5-c21001-race-2024",
+      "dct:title": "Utah counties: veteran status by race and Hispanic origin (ACS 5-year, 2020-2024)",
+      "dct:publisher": "U.S. Census Bureau",
+      "dct:license": "https://census.gov/data/developers/terms-of-service.html",
+      "dct:source": "https://www.census.gov/programs-surveys/acs",
+      "dcat:keyword": [
+        "Utah",
+        "ACS",
+        "county",
+        "veterans",
+        "race",
+        "ethnicity"
+      ],
+      "dct:bibliographicCitation": "U.S. Census Bureau. (2026). Sex by Age by Veteran Status for the Civilian Population 18 Years and Over, by Race (Tables C21001B-I), American Community Survey 5-Year Estimates 2020-2024, Utah counties. Retrieved 2026-12-19 via the Census Bureau Data API. Accessed via the Corpus Initiative, ID us-ut-census-acs5-c21001-race-2024."
+    },
+    {
+      "@id": "https://corpusinitiative.com/datasets/us/ut/ed-crdc-civil-rights-schools/",
+      "@type": "dcat:Dataset",
+      "dct:identifier": "us-ut-ed-crdc",
+      "dct:title": "Utah schools: discipline, advanced courses and staffing by race and ethnicity (Civil Rights Data Collection, 2023-24)",
+      "dct:publisher": "U.S. Department of Education, Office for Civil Rights",
+      "dct:license": "https://www.ed.gov/laws-and-policy/civil-rights-laws/civil-rights-data-collection-crdc/civil-rights-data/civil-rights-data-collection-crdc-2021-22-school-year",
+      "dct:source": "https://civilrightsdata.ed.gov/",
+      "dcat:keyword": [
+        "Utah",
+        "schools",
+        "discipline",
+        "civil rights",
+        "advanced placement",
+        "race",
+        "ethnicity"
+      ],
+      "dct:bibliographicCitation": "U.S. Department of Education, Office for Civil Rights. Civil Rights Data Collection, 2023-24, Utah. Retrieved [date of retrieval] from https://civilrightsdata.ed.gov/data. Accessed via the Corpus Initiative, ID us-ut-ed-crdc."
+    },
+    {
+      "@id": "https://corpusinitiative.com/datasets/us/ut/fbi-hate-crime-statistics/",
+      "@type": "dcat:Dataset",
+      "dct:identifier": "us-ut-fbi-hate-crime",
+      "dct:title": "Utah hate crime incidents by bias motivation (FBI Hate Crime Statistics)",
+      "dct:publisher": "Federal Bureau of Investigation, Uniform Crime Reporting Program",
+      "dct:license": "https://catalog.data.gov/dataset/hate-crime-statistics",
+      "dct:source": "https://catalog.data.gov/dataset/hate-crime-statistics",
+      "dcat:keyword": [
+        "Utah",
+        "hate crime",
+        "bias",
+        "FBI",
+        "civil rights"
+      ],
+      "dct:bibliographicCitation": "Federal Bureau of Investigation. Hate Crime Statistics, Utah, {year}. Uniform Crime Reporting Program. Retrieved [date of retrieval] from https://cde.ucr.cjis.gov/. Accessed via the Corpus Initiative, ID us-ut-fbi-hate-crime."
+    },
+    {
+      "@id": "https://corpusinitiative.com/datasets/us/ut/ffiec-hmda-mortgage-lending/",
+      "@type": "dcat:Dataset",
+      "dct:identifier": "us-ut-ffiec-hmda",
+      "dct:title": "Utah mortgage applications and lending decisions by race and ethnicity (HMDA, 2018 onward)",
+      "dct:publisher": "Consumer Financial Protection Bureau, on behalf of the FFIEC",
+      "dct:license": "https://catalog-old.data.gov/dataset/hmda-public-data-starting-in-2017",
+      "dct:source": "https://ffiec.cfpb.gov/data-publication/",
+      "dcat:keyword": [
+        "Utah",
+        "HMDA",
+        "mortgage",
+        "lending",
+        "home ownership",
+        "race",
+        "ethnicity"
+      ],
+      "dct:bibliographicCitation": "Federal Financial Institutions Examination Council. Home Mortgage Disclosure Act (HMDA) Public Data, Utah, {year}. Retrieved [date of retrieval] from https://ffiec.cfpb.gov/data-browser/. Accessed via the Corpus Initiative, ID us-ut-ffiec-hmda."
+    },
+    {
+      "@id": "https://corpusinitiative.com/datasets/us/ut/hud-chas-housing-problems/",
+      "@type": "dcat:Dataset",
+      "dct:identifier": "us-ut-hud-chas",
+      "dct:title": "Utah housing cost burden and housing problems by race and ethnicity (HUD CHAS)",
+      "dct:publisher": "U.S. Department of Housing and Urban Development, Office of Policy Development and Research",
+      "dct:license": "https://catalog.data.gov/dataset/acs-5yr-chas-estimate-data-by-county",
+      "dct:source": "https://www.huduser.gov/PORTAL/node/6536",
+      "dcat:keyword": [
+        "Utah",
+        "CHAS",
+        "HUD",
+        "housing",
+        "cost burden",
+        "affordability",
+        "race",
+        "ethnicity"
+      ],
+      "dct:bibliographicCitation": "U.S. Department of Housing and Urban Development. Comprehensive Housing Affordability Strategy (CHAS) Data, Utah, {vintage}. Retrieved [date of retrieval] from https://www.huduser.gov/portal/datasets/cp.html. Accessed via the Corpus Initiative, ID us-ut-hud-chas."
+    },
+    {
+      "@id": "https://corpusinitiative.com/datasets/us/ut/ibis-ph-health-insurance/",
+      "@type": "dcat:Dataset",
+      "dct:identifier": "us-ut-ibisph-health-insurance",
+      "dct:title": "Utah health insurance coverage by race and ethnicity (IBIS-PH indicator)",
+      "dct:publisher": "Utah Department of Health and Human Services, IBIS-PH",
+      "dct:license": "https://ibis.utah.gov/ibisph-view/about/ContentUsage.html",
+      "dct:source": "https://ibis.utah.gov/ibisph-view/report/phom/complete/HlthIns.html",
+      "dcat:keyword": [
+        "Utah",
+        "health insurance",
+        "uninsured",
+        "race",
+        "ethnicity",
+        "BRFSS",
+        "health equity"
+      ],
+      "dct:bibliographicCitation": "Utah Department of Health and Human Services. Health Insurance Coverage, Complete Indicator Profile. Retrieved [date of retrieval] from the Utah Department of Health and Human Services, Indicator-Based Information System for Public Health website: https://ibis.utah.gov/ibisph-view/. Accessed via the Corpus Initiative, ID us-ut-ibisph-health-insurance."
+    },
+    {
+      "@id": "https://corpusinitiative.com/datasets/us/ut/ibis-ph-race-ethnicity-population/",
+      "@type": "dcat:Dataset",
+      "dct:identifier": "us-ut-ibisph-race-ethnicity-population",
+      "dct:title": "Racial and ethnic composition of Utah's population (IBIS-PH indicator)",
+      "dct:publisher": "Utah Department of Health and Human Services, IBIS-PH",
+      "dct:license": "https://ibis.utah.gov/ibisph-view/about/ContentUsage.html",
+      "dct:source": "https://ibis.utah.gov/ibisph-view/indicator/complete_profile/RacEthPop.html",
+      "dcat:keyword": [
+        "Utah",
+        "race",
+        "ethnicity",
+        "population",
+        "small area",
+        "health district"
+      ],
+      "dct:bibliographicCitation": "Utah Department of Health and Human Services. Utah Population Characteristics: Racial and Ethnic Composition of the Population, Complete Indicator Report. Retrieved [date of retrieval] from the Utah Department of Health and Human Services, Indicator-Based Information System for Public Health website: https://ibis.utah.gov/ibisph-view/. Accessed via the Corpus Initiative, ID us-ut-ibisph-race-ethnicity-population."
+    },
+    {
+      "@id": "https://corpusinitiative.com/datasets/us/ut/nces-ccd-school-enrollment/",
+      "@type": "dcat:Dataset",
+      "dct:identifier": "us-ut-nces-ccd",
+      "dct:title": "Utah public school enrollment by race and ethnicity, every school (NCES Common Core of Data)",
+      "dct:publisher": "National Center for Education Statistics",
+      "dct:license": "https://nces.ed.gov/help",
+      "dct:source": "https://nces.ed.gov/ccd/",
+      "dcat:keyword": [
+        "Utah",
+        "schools",
+        "enrollment",
+        "K-12",
+        "NCES",
+        "race",
+        "ethnicity"
+      ],
+      "dct:bibliographicCitation": "U.S. Department of Education, National Center for Education Statistics. Common Core of Data (CCD), Public Elementary/Secondary School Universe Survey, Utah, {year}. Retrieved [date of retrieval] from https://nces.ed.gov/ccd/. Accessed via the Corpus Initiative, ID us-ut-nces-ccd."
+    },
+    {
+      "@id": "https://corpusinitiative.com/datasets/us/ut/ugrc-county-boundaries/",
+      "@type": "dcat:Dataset",
+      "dct:identifier": "us-ut-ugrc-county-boundaries",
+      "dct:title": "Utah county boundaries (UGRC State Geographic Information Database)",
+      "dct:publisher": "Utah Geospatial Resource Center (UGRC)",
+      "dct:license": "https://gis.utah.gov/documentation/policy/license/",
+      "dct:source": "https://gis.utah.gov/products/sgid/boundaries/county",
+      "dcat:keyword": [
+        "Utah",
+        "counties",
+        "boundaries",
+        "GIS",
+        "SGID",
+        "map"
+      ],
+      "dct:bibliographicCitation": "Utah Geospatial Resource Center. Utah County Boundaries (SGID boundaries.county_boundaries). State of Utah, SGID. Retrieved 2026-12-17. Licensed CC BY 4.0. Data modified by the Corpus Initiative (reprojected to WGS84, simplified, converted to GeoJSON and CSV). Accessed via the Corpus Initiative, ID us-ut-ugrc-county-boundaries."
+    },
+    {
+      "@id": "https://corpusinitiative.com/datasets/us/ut/usda-agcensus-2022-producer-race/",
+      "@type": "dcat:Dataset",
+      "dct:identifier": "us-ut-usda-agcensus-2022-race",
+      "dct:title": "Utah farmers and ranchers by race, ethnicity and sex (2022 Census of Agriculture)",
+      "dct:publisher": "USDA National Agricultural Statistics Service",
+      "dct:license": "https://usda.gov/policies-and-links",
+      "dct:source": "https://www.nass.usda.gov/Publications/AgCensus/2022/",
+      "dcat:keyword": [
+        "Utah",
+        "agriculture",
+        "farmers",
+        "ranchers",
+        "Census of Agriculture",
+        "race",
+        "ethnicity"
+      ],
+      "dct:bibliographicCitation": "U.S. Department of Agriculture, National Agricultural Statistics Service. 2022 Census of Agriculture, Race, Ethnicity and Gender Profiles: Utah. Retrieved [date of retrieval] from https://www.nass.usda.gov/Publications/AgCensus/2022/. Accessed via the Corpus Initiative, ID us-ut-usda-agcensus-2022-race."
+    },
+    {
+      "@id": "https://corpusinitiative.com/datasets/us/az/census-2020-race-ethnicity-tracts/",
+      "@type": "dcat:Dataset",
+      "dct:identifier": "us-az-census-2020-pl-p2",
+      "dct:title": "Arizona counties and census tracts: Hispanic or Latino origin by race (2020 Census, full count)",
+      "dct:publisher": "U.S. Census Bureau",
+      "dct:license": "https://census.gov/data/developers/terms-of-service.html",
+      "dct:source": "https://www.census.gov/programs-surveys/decennial-census/about/rdo/summary-files.html",
+      "dcat:keyword": [
+        "Arizona",
+        "2020 Census",
+        "redistricting",
+        "race",
+        "ethnicity",
+        "tract",
+        "full count"
+      ],
+      "dct:bibliographicCitation": "U.S. Census Bureau. (2021). Hispanic or Latino, and Not Hispanic or Latino by Race (Table P2), 2020 Census Redistricting Data (P.L. 94-171), Arizona census tracts. Retrieved 2026-12-19 via the Census Bureau Data API. Accessed via the Corpus Initiative, ID us-az-census-2020-pl-p2."
+    },
+    {
+      "@id": "https://corpusinitiative.com/datasets/us/az/census-acs5-age-sex-by-race-2024/",
+      "@type": "dcat:Dataset",
+      "dct:identifier": "us-az-census-acs5-b01001-race-2024",
+      "dct:title": "Arizona counties: age and sex by race and Hispanic origin (ACS 5-year, 2020-2024)",
+      "dct:publisher": "U.S. Census Bureau",
+      "dct:license": "https://census.gov/data/developers/terms-of-service.html",
+      "dct:source": "https://www.census.gov/programs-surveys/acs",
+      "dcat:keyword": [
+        "Arizona",
+        "ACS",
+        "county",
+        "age",
+        "sex",
+        "race",
+        "ethnicity"
+      ],
+      "dct:bibliographicCitation": "U.S. Census Bureau. (2026). Sex by Age, by Race (Tables B01001B-I), American Community Survey 5-Year Estimates 2020-2024, Arizona counties. Retrieved 2026-12-19 via the Census Bureau Data API. Accessed via the Corpus Initiative, ID us-az-census-acs5-b01001-race-2024."
+    },
+    {
+      "@id": "https://corpusinitiative.com/datasets/us/az/census-acs5-asian-groups-2024/",
+      "@type": "dcat:Dataset",
+      "dct:identifier": "us-az-census-acs5-b02015-b02018-2024",
+      "dct:title": "Arizona counties: Asian communities by group (Chinese, Vietnamese, Filipino and more) (ACS 5-year, 2020-2024)",
+      "dct:publisher": "U.S. Census Bureau",
+      "dct:license": "https://census.gov/data/developers/terms-of-service.html",
+      "dct:source": "https://www.census.gov/programs-surveys/acs",
+      "dcat:keyword": [
+        "Arizona",
+        "ACS",
+        "county",
+        "Asian",
+        "Vietnamese",
+        "Chinese",
+        "Filipino"
+      ],
+      "dct:bibliographicCitation": "U.S. Census Bureau. (2026). Asian Alone, and Alone or in Any Combination, by Selected Groups (Tables B02015, B02018), American Community Survey 5-Year Estimates 2020-2024, Arizona counties. Retrieved 2026-12-19 via the Census Bureau Data API. Accessed via the Corpus Initiative, ID us-az-census-acs5-b02015-b02018-2024."
+    },
+    {
+      "@id": "https://corpusinitiative.com/datasets/us/az/census-acs5-commute-by-race-2024/",
+      "@type": "dcat:Dataset",
+      "dct:identifier": "us-az-census-acs5-b08105-race-2024",
+      "dct:title": "Arizona counties: how people get to work, by race and Hispanic origin (ACS 5-year, 2020-2024)",
+      "dct:publisher": "U.S. Census Bureau",
+      "dct:license": "https://census.gov/data/developers/terms-of-service.html",
+      "dct:source": "https://www.census.gov/programs-surveys/acs",
+      "dcat:keyword": [
+        "Arizona",
+        "ACS",
+        "county",
+        "commuting",
+        "transit",
+        "race",
+        "ethnicity"
+      ],
+      "dct:bibliographicCitation": "U.S. Census Bureau. (2026). Means of Transportation to Work, by Race (Tables B08105B-I), American Community Survey 5-Year Estimates 2020-2024, Arizona counties. Retrieved 2026-12-19 via the Census Bureau Data API. Accessed via the Corpus Initiative, ID us-az-census-acs5-b08105-race-2024."
+    },
+    {
+      "@id": "https://corpusinitiative.com/datasets/us/az/census-acs5-disability-by-race-2024/",
+      "@type": "dcat:Dataset",
+      "dct:identifier": "us-az-census-acs5-b18101-race-2024",
+      "dct:title": "Arizona counties: disability status by race and Hispanic origin (ACS 5-year, 2020-2024)",
+      "dct:publisher": "U.S. Census Bureau",
+      "dct:license": "https://census.gov/data/developers/terms-of-service.html",
+      "dct:source": "https://www.census.gov/programs-surveys/acs",
+      "dcat:keyword": [
+        "Arizona",
+        "ACS",
+        "county",
+        "disability",
+        "race",
+        "ethnicity"
+      ],
+      "dct:bibliographicCitation": "U.S. Census Bureau. (2026). Age by Disability Status, by Race (Tables B18101B-I), American Community Survey 5-Year Estimates 2020-2024, Arizona counties. Retrieved 2026-12-19 via the Census Bureau Data API. Accessed via the Corpus Initiative, ID us-az-census-acs5-b18101-race-2024."
+    },
+    {
+      "@id": "https://corpusinitiative.com/datasets/us/az/census-acs5-education-by-race-2024/",
+      "@type": "dcat:Dataset",
+      "dct:identifier": "us-az-census-acs5-c15002-2024",
+      "dct:title": "Arizona counties: educational attainment by race and Hispanic origin (ACS 5-year, 2020-2024)",
+      "dct:publisher": "U.S. Census Bureau",
+      "dct:license": "https://census.gov/data/developers/terms-of-service.html",
+      "dct:source": "https://www.census.gov/programs-surveys/acs",
+      "dcat:keyword": [
+        "Arizona",
+        "ACS",
+        "county",
+        "race",
+        "ethnicity",
+        "education"
+      ],
+      "dct:bibliographicCitation": "U.S. Census Bureau. (2026). Sex by Educational Attainment for the Population 25 Years and Over, by Race (Tables C15002B-I), American Community Survey 5-Year Estimates 2020-2024, Arizona counties. Retrieved 2026-12-19 via the Census Bureau Data API. Accessed via the Corpus Initiative, ID us-az-census-acs5-c15002-2024."
+    },
+    {
+      "@id": "https://corpusinitiative.com/datasets/us/az/census-acs5-employment-by-race-2024/",
+      "@type": "dcat:Dataset",
+      "dct:identifier": "us-az-census-acs5-c23002-race-2024",
+      "dct:title": "Arizona counties: employment status by race and Hispanic origin (ACS 5-year, 2020-2024)",
+      "dct:publisher": "U.S. Census Bureau",
+      "dct:license": "https://census.gov/data/developers/terms-of-service.html",
+      "dct:source": "https://www.census.gov/programs-surveys/acs",
+      "dcat:keyword": [
+        "Arizona",
+        "ACS",
+        "county",
+        "employment",
+        "unemployment",
+        "labor force",
+        "race",
+        "ethnicity"
+      ],
+      "dct:bibliographicCitation": "U.S. Census Bureau. (2026). Sex by Age by Employment Status for the Population 16 Years and Over, by Race (Tables C23002B-I), American Community Survey 5-Year Estimates 2020-2024, Arizona counties. Retrieved 2026-12-19 via the Census Bureau Data API. Accessed via the Corpus Initiative, ID us-az-census-acs5-c23002-race-2024."
+    },
+    {
+      "@id": "https://corpusinitiative.com/datasets/us/az/census-acs5-health-insurance-by-race-2024/",
+      "@type": "dcat:Dataset",
+      "dct:identifier": "us-az-census-acs5-c27001-2024",
+      "dct:title": "Arizona counties: health insurance coverage by race and Hispanic origin (ACS 5-year, 2020-2024)",
+      "dct:publisher": "U.S. Census Bureau",
+      "dct:license": "https://census.gov/data/developers/terms-of-service.html",
+      "dct:source": "https://www.census.gov/programs-surveys/acs",
+      "dcat:keyword": [
+        "Arizona",
+        "ACS",
+        "county",
+        "race",
+        "ethnicity",
+        "health"
+      ],
+      "dct:bibliographicCitation": "U.S. Census Bureau. (2026). Health Insurance Coverage Status by Age, by Race (Tables C27001B-I), American Community Survey 5-Year Estimates 2020-2024, Arizona counties. Retrieved 2026-12-19 via the Census Bureau Data API. Accessed via the Corpus Initiative, ID us-az-census-acs5-c27001-2024."
+    },
+    {
+      "@id": "https://corpusinitiative.com/datasets/us/az/census-acs5-hispanic-origin-groups-2024/",
+      "@type": "dcat:Dataset",
+      "dct:identifier": "us-az-census-acs5-b03001-2024",
+      "dct:title": "Arizona counties: Hispanic or Latino population by specific origin (Mexican, Puerto Rican, Central and South American) (ACS 5-year, 2020-2024)",
+      "dct:publisher": "U.S. Census Bureau",
+      "dct:license": "https://census.gov/data/developers/terms-of-service.html",
+      "dct:source": "https://www.census.gov/programs-surveys/acs",
+      "dcat:keyword": [
+        "Arizona",
+        "ACS",
+        "county",
+        "Hispanic",
+        "Latino",
+        "Mexican",
+        "South American",
+        "Central American"
+      ],
+      "dct:bibliographicCitation": "U.S. Census Bureau. (2026). Hispanic or Latino Origin by Specific Origin (Table B03001), American Community Survey 5-Year Estimates 2020-2024, Arizona counties. Retrieved 2026-12-19 via the Census Bureau Data API. Accessed via the Corpus Initiative, ID us-az-census-acs5-b03001-2024."
+    },
+    {
+      "@id": "https://corpusinitiative.com/datasets/us/az/census-acs5-hispanic-race-2024/",
+      "@type": "dcat:Dataset",
+      "dct:identifier": "us-az-census-acs5-b03002-2024",
+      "dct:title": "Arizona counties: Hispanic or Latino origin by race (ACS 5-year, 2020-2024)",
+      "dct:publisher": "U.S. Census Bureau",
+      "dct:license": "https://census.gov/data/developers/terms-of-service.html",
+      "dct:source": "https://www.census.gov/programs-surveys/acs",
+      "dcat:keyword": [
+        "Arizona",
+        "race",
+        "ethnicity",
+        "Hispanic",
+        "Latino",
+        "Native American",
+        "Pacific Islander",
+        "county",
+        "ACS"
+      ],
+      "dct:bibliographicCitation": "U.S. Census Bureau. (2026). Hispanic or Latino Origin by Race (Table B03002), American Community Survey 5-Year Estimates 2020-2024, Arizona counties. Retrieved 2026-12-19 via the Census Bureau Data API. Accessed via the Corpus Initiative, ID us-az-census-acs5-b03002-2024."
+    },
+    {
+      "@id": "https://corpusinitiative.com/datasets/us/az/census-acs5-housing-tenure-by-race-2024/",
+      "@type": "dcat:Dataset",
+      "dct:identifier": "us-az-census-acs5-b25003-2024",
+      "dct:title": "Arizona counties: homeowners and renters by race and Hispanic origin (ACS 5-year, 2020-2024)",
+      "dct:publisher": "U.S. Census Bureau",
+      "dct:license": "https://census.gov/data/developers/terms-of-service.html",
+      "dct:source": "https://www.census.gov/programs-surveys/acs",
+      "dcat:keyword": [
+        "Arizona",
+        "ACS",
+        "county",
+        "race",
+        "ethnicity",
+        "housing"
+      ],
+      "dct:bibliographicCitation": "U.S. Census Bureau. (2026). Tenure by Race of Householder (Tables B25003B-I), American Community Survey 5-Year Estimates 2020-2024, Arizona counties. Retrieved 2026-12-19 via the Census Bureau Data API. Accessed via the Corpus Initiative, ID us-az-census-acs5-b25003-2024."
+    },
+    {
+      "@id": "https://corpusinitiative.com/datasets/us/az/census-acs5-income-by-race-2024/",
+      "@type": "dcat:Dataset",
+      "dct:identifier": "us-az-census-acs5-b19013-2024",
+      "dct:title": "Arizona counties: median household income by race and Hispanic origin (ACS 5-year, 2020-2024)",
+      "dct:publisher": "U.S. Census Bureau",
+      "dct:license": "https://census.gov/data/developers/terms-of-service.html",
+      "dct:source": "https://www.census.gov/programs-surveys/acs",
+      "dcat:keyword": [
+        "Arizona",
+        "ACS",
+        "county",
+        "race",
+        "ethnicity",
+        "economic"
+      ],
+      "dct:bibliographicCitation": "U.S. Census Bureau. (2026). Median Household Income by Race of Householder (Tables B19013B-I), American Community Survey 5-Year Estimates 2020-2024, Arizona counties. Retrieved 2026-12-19 via the Census Bureau Data API. Accessed via the Corpus Initiative, ID us-az-census-acs5-b19013-2024."
+    },
+    {
+      "@id": "https://corpusinitiative.com/datasets/us/az/census-acs5-internet-by-race-2024/",
+      "@type": "dcat:Dataset",
+      "dct:identifier": "us-az-census-acs5-b28009-race-2024",
+      "dct:title": "Arizona counties: computer and internet access by race and Hispanic origin (ACS 5-year, 2020-2024)",
+      "dct:publisher": "U.S. Census Bureau",
+      "dct:license": "https://census.gov/data/developers/terms-of-service.html",
+      "dct:source": "https://www.census.gov/programs-surveys/acs",
+      "dcat:keyword": [
+        "Arizona",
+        "ACS",
+        "county",
+        "internet",
+        "broadband",
+        "digital divide",
+        "race",
+        "ethnicity"
+      ],
+      "dct:bibliographicCitation": "U.S. Census Bureau. (2026). Presence of a Computer and Type of Internet Subscription in Household, by Race of Householder (Tables B28009B-I), American Community Survey 5-Year Estimates 2020-2024, Arizona counties. Retrieved 2026-12-19 via the Census Bureau Data API. Accessed via the Corpus Initiative, ID us-az-census-acs5-b28009-race-2024."
+    },
+    {
+      "@id": "https://corpusinitiative.com/datasets/us/az/census-acs5-language-at-home-2024/",
+      "@type": "dcat:Dataset",
+      "dct:identifier": "us-az-census-acs5-c16001-2024",
+      "dct:title": "Arizona counties: language spoken at home and English ability (ACS 5-year, 2020-2024)",
+      "dct:publisher": "U.S. Census Bureau",
+      "dct:license": "https://census.gov/data/developers/terms-of-service.html",
+      "dct:source": "https://www.census.gov/programs-surveys/acs",
+      "dcat:keyword": [
+        "Arizona",
+        "ACS",
+        "county",
+        "race",
+        "ethnicity",
+        "language",
+        "cultural"
+      ],
+      "dct:bibliographicCitation": "U.S. Census Bureau. (2026). Language Spoken at Home for the Population 5 Years and Over (Tables C16001), American Community Survey 5-Year Estimates 2020-2024, Arizona counties. Retrieved 2026-12-19 via the Census Bureau Data API. Accessed via the Corpus Initiative, ID us-az-census-acs5-c16001-2024."
+    },
+    {
+      "@id": "https://corpusinitiative.com/datasets/us/az/census-acs5-nativity-citizenship-2024/",
+      "@type": "dcat:Dataset",
+      "dct:identifier": "us-az-census-acs5-b05001-2024",
+      "dct:title": "Arizona counties: nativity and citizenship (ACS 5-year, 2020-2024)",
+      "dct:publisher": "U.S. Census Bureau",
+      "dct:license": "https://census.gov/data/developers/terms-of-service.html",
+      "dct:source": "https://www.census.gov/programs-surveys/acs",
+      "dcat:keyword": [
+        "Arizona",
+        "ACS",
+        "county",
+        "race",
+        "ethnicity",
+        "civic",
+        "social"
+      ],
+      "dct:bibliographicCitation": "U.S. Census Bureau. (2026). Nativity and Citizenship Status in the United States (Tables B05001), American Community Survey 5-Year Estimates 2020-2024, Arizona counties. Retrieved 2026-12-19 via the Census Bureau Data API. Accessed via the Corpus Initiative, ID us-az-census-acs5-b05001-2024."
+    },
+    {
+      "@id": "https://corpusinitiative.com/datasets/us/az/census-acs5-nativity-citizenship-by-race-2024/",
+      "@type": "dcat:Dataset",
+      "dct:identifier": "us-az-census-acs5-b05003-race-2024",
+      "dct:title": "Arizona counties: nativity and citizenship by race and Hispanic origin (ACS 5-year, 2020-2024)",
+      "dct:publisher": "U.S. Census Bureau",
+      "dct:license": "https://census.gov/data/developers/terms-of-service.html",
+      "dct:source": "https://www.census.gov/programs-surveys/acs",
+      "dcat:keyword": [
+        "Arizona",
+        "ACS",
+        "county",
+        "immigrants",
+        "citizenship",
+        "nativity",
+        "race",
+        "ethnicity"
+      ],
+      "dct:bibliographicCitation": "U.S. Census Bureau. (2026). Sex by Age by Nativity and Citizenship Status, by Race (Tables B05003B-I), American Community Survey 5-Year Estimates 2020-2024, Arizona counties. Retrieved 2026-12-19 via the Census Bureau Data API. Accessed via the Corpus Initiative, ID us-az-census-acs5-b05003-race-2024."
+    },
+    {
+      "@id": "https://corpusinitiative.com/datasets/us/az/census-acs5-pacific-islander-groups-2024/",
+      "@type": "dcat:Dataset",
+      "dct:identifier": "us-az-census-acs5-b02016-b02019-2024",
+      "dct:title": "Arizona counties: Pacific Islander communities by group (Tongan, Samoan, Native Hawaiian and more) (ACS 5-year, 2020-2024)",
+      "dct:publisher": "U.S. Census Bureau",
+      "dct:license": "https://census.gov/data/developers/terms-of-service.html",
+      "dct:source": "https://www.census.gov/programs-surveys/acs",
+      "dcat:keyword": [
+        "Arizona",
+        "ACS",
+        "county",
+        "Pacific Islander",
+        "Tongan",
+        "Samoan",
+        "Native Hawaiian"
+      ],
+      "dct:bibliographicCitation": "U.S. Census Bureau. (2026). Native Hawaiian and Other Pacific Islander Alone, and Alone or in Any Combination, by Selected Groups (Tables B02016, B02019), American Community Survey 5-Year Estimates 2020-2024, Arizona counties. Retrieved 2026-12-19 via the Census Bureau Data API. Accessed via the Corpus Initiative, ID us-az-census-acs5-b02016-b02019-2024."
+    },
+    {
+      "@id": "https://corpusinitiative.com/datasets/us/az/census-acs5-poverty-by-race-2024/",
+      "@type": "dcat:Dataset",
+      "dct:identifier": "us-az-census-acs5-b17001-2024",
+      "dct:title": "Arizona counties: poverty status by race and Hispanic origin (ACS 5-year, 2020-2024)",
+      "dct:publisher": "U.S. Census Bureau",
+      "dct:license": "https://census.gov/data/developers/terms-of-service.html",
+      "dct:source": "https://www.census.gov/programs-surveys/acs",
+      "dcat:keyword": [
+        "Arizona",
+        "ACS",
+        "county",
+        "race",
+        "ethnicity",
+        "economic",
+        "social"
+      ],
+      "dct:bibliographicCitation": "U.S. Census Bureau. (2026). Poverty Status in the Past 12 Months by Sex by Age, by Race (Tables B17001B-I), American Community Survey 5-Year Estimates 2020-2024, Arizona counties. Retrieved 2026-12-19 via the Census Bureau Data API. Accessed via the Corpus Initiative, ID us-az-census-acs5-b17001-2024."
+    },
+    {
+      "@id": "https://corpusinitiative.com/datasets/us/az/census-acs5-veterans-by-race-2024/",
+      "@type": "dcat:Dataset",
+      "dct:identifier": "us-az-census-acs5-c21001-race-2024",
+      "dct:title": "Arizona counties: veteran status by race and Hispanic origin (ACS 5-year, 2020-2024)",
+      "dct:publisher": "U.S. Census Bureau",
+      "dct:license": "https://census.gov/data/developers/terms-of-service.html",
+      "dct:source": "https://www.census.gov/programs-surveys/acs",
+      "dcat:keyword": [
+        "Arizona",
+        "ACS",
+        "county",
+        "veterans",
+        "race",
+        "ethnicity"
+      ],
+      "dct:bibliographicCitation": "U.S. Census Bureau. (2026). Sex by Age by Veteran Status for the Civilian Population 18 Years and Over, by Race (Tables C21001B-I), American Community Survey 5-Year Estimates 2020-2024, Arizona counties. Retrieved 2026-12-19 via the Census Bureau Data API. Accessed via the Corpus Initiative, ID us-az-census-acs5-c21001-race-2024."
+    },
+    {
+      "@id": "https://corpusinitiative.com/datasets/us/az/ed-crdc-civil-rights-schools/",
+      "@type": "dcat:Dataset",
+      "dct:identifier": "us-az-ed-crdc",
+      "dct:title": "Arizona schools: discipline, advanced courses and staffing by race and ethnicity (Civil Rights Data Collection, 2023-24)",
+      "dct:publisher": "U.S. Department of Education, Office for Civil Rights",
+      "dct:license": "https://www.ed.gov/laws-and-policy/civil-rights-laws/civil-rights-data-collection-crdc/civil-rights-data/civil-rights-data-collection-crdc-2021-22-school-year",
+      "dct:source": "https://civilrightsdata.ed.gov/",
+      "dcat:keyword": [
+        "Arizona",
+        "schools",
+        "discipline",
+        "civil rights",
+        "advanced placement",
+        "race",
+        "ethnicity"
+      ],
+      "dct:bibliographicCitation": "U.S. Department of Education, Office for Civil Rights. Civil Rights Data Collection, 2023-24, Arizona. Retrieved [date of retrieval] from https://civilrightsdata.ed.gov/data. Accessed via the Corpus Initiative, ID us-az-ed-crdc."
+    },
+    {
+      "@id": "https://corpusinitiative.com/datasets/us/az/fbi-hate-crime-statistics/",
+      "@type": "dcat:Dataset",
+      "dct:identifier": "us-az-fbi-hate-crime",
+      "dct:title": "Arizona hate crime incidents by bias motivation (FBI Hate Crime Statistics)",
+      "dct:publisher": "Federal Bureau of Investigation, Uniform Crime Reporting Program",
+      "dct:license": "https://catalog.data.gov/dataset/hate-crime-statistics",
+      "dct:source": "https://catalog.data.gov/dataset/hate-crime-statistics",
+      "dcat:keyword": [
+        "Arizona",
+        "hate crime",
+        "bias",
+        "FBI",
+        "civil rights"
+      ],
+      "dct:bibliographicCitation": "Federal Bureau of Investigation. Hate Crime Statistics, Arizona, {year}. Uniform Crime Reporting Program. Retrieved [date of retrieval] from https://cde.ucr.cjis.gov/. Accessed via the Corpus Initiative, ID us-az-fbi-hate-crime."
+    },
+    {
+      "@id": "https://corpusinitiative.com/datasets/us/az/ffiec-hmda-mortgage-lending/",
+      "@type": "dcat:Dataset",
+      "dct:identifier": "us-az-ffiec-hmda",
+      "dct:title": "Arizona mortgage applications and lending decisions by race and ethnicity (HMDA, 2018 onward)",
+      "dct:publisher": "Consumer Financial Protection Bureau, on behalf of the FFIEC",
+      "dct:license": "https://catalog-old.data.gov/dataset/hmda-public-data-starting-in-2017",
+      "dct:source": "https://ffiec.cfpb.gov/data-publication/",
+      "dcat:keyword": [
+        "Arizona",
+        "HMDA",
+        "mortgage",
+        "lending",
+        "home ownership",
+        "race",
+        "ethnicity"
+      ],
+      "dct:bibliographicCitation": "Federal Financial Institutions Examination Council. Home Mortgage Disclosure Act (HMDA) Public Data, Arizona, {year}. Retrieved [date of retrieval] from https://ffiec.cfpb.gov/data-browser/. Accessed via the Corpus Initiative, ID us-az-ffiec-hmda."
+    },
+    {
+      "@id": "https://corpusinitiative.com/datasets/us/az/hud-chas-housing-problems/",
+      "@type": "dcat:Dataset",
+      "dct:identifier": "us-az-hud-chas",
+      "dct:title": "Arizona housing cost burden and housing problems by race and ethnicity (HUD CHAS)",
+      "dct:publisher": "U.S. Department of Housing and Urban Development, Office of Policy Development and Research",
+      "dct:license": "https://catalog.data.gov/dataset/acs-5yr-chas-estimate-data-by-county",
+      "dct:source": "https://www.huduser.gov/PORTAL/node/6536",
+      "dcat:keyword": [
+        "Arizona",
+        "CHAS",
+        "HUD",
+        "housing",
+        "cost burden",
+        "affordability",
+        "race",
+        "ethnicity"
+      ],
+      "dct:bibliographicCitation": "U.S. Department of Housing and Urban Development. Comprehensive Housing Affordability Strategy (CHAS) Data, Arizona, {vintage}. Retrieved [date of retrieval] from https://www.huduser.gov/portal/datasets/cp.html. Accessed via the Corpus Initiative, ID us-az-hud-chas."
+    },
+    {
+      "@id": "https://corpusinitiative.com/datasets/us/az/nces-ccd-school-enrollment/",
+      "@type": "dcat:Dataset",
+      "dct:identifier": "us-az-nces-ccd",
+      "dct:title": "Arizona public school enrollment by race and ethnicity, every school (NCES Common Core of Data)",
+      "dct:publisher": "National Center for Education Statistics",
+      "dct:license": "https://nces.ed.gov/help",
+      "dct:source": "https://nces.ed.gov/ccd/",
+      "dcat:keyword": [
+        "Arizona",
+        "schools",
+        "enrollment",
+        "K-12",
+        "NCES",
+        "race",
+        "ethnicity"
+      ],
+      "dct:bibliographicCitation": "U.S. Department of Education, National Center for Education Statistics. Common Core of Data (CCD), Public Elementary/Secondary School Universe Survey, Arizona, {year}. Retrieved [date of retrieval] from https://nces.ed.gov/ccd/. Accessed via the Corpus Initiative, ID us-az-nces-ccd."
+    },
+    {
+      "@id": "https://corpusinitiative.com/datasets/us/az/usda-agcensus-2022-producer-race/",
+      "@type": "dcat:Dataset",
+      "dct:identifier": "us-az-usda-agcensus-2022-race",
+      "dct:title": "Arizona farmers and ranchers by race, ethnicity and sex (2022 Census of Agriculture)",
+      "dct:publisher": "USDA National Agricultural Statistics Service",
+      "dct:license": "https://usda.gov/policies-and-links",
+      "dct:source": "https://www.nass.usda.gov/Publications/AgCensus/2022/",
+      "dcat:keyword": [
+        "Arizona",
+        "agriculture",
+        "farmers",
+        "ranchers",
+        "Census of Agriculture",
+        "race",
+        "ethnicity"
+      ],
+      "dct:bibliographicCitation": "U.S. Department of Agriculture, National Agricultural Statistics Service. 2022 Census of Agriculture, Race, Ethnicity and Gender Profiles: Arizona. Retrieved [date of retrieval] from https://www.nass.usda.gov/Publications/AgCensus/2022/. Accessed via the Corpus Initiative, ID us-az-usda-agcensus-2022-race."
+    },
+    {
+      "@id": "https://corpusinitiative.com/datasets/us/co/census-2020-race-ethnicity-tracts/",
+      "@type": "dcat:Dataset",
+      "dct:identifier": "us-co-census-2020-pl-p2",
+      "dct:title": "Colorado counties and census tracts: Hispanic or Latino origin by race (2020 Census, full count)",
+      "dct:publisher": "U.S. Census Bureau",
+      "dct:license": "https://census.gov/data/developers/terms-of-service.html",
+      "dct:source": "https://www.census.gov/programs-surveys/decennial-census/about/rdo/summary-files.html",
+      "dcat:keyword": [
+        "Colorado",
+        "2020 Census",
+        "redistricting",
+        "race",
+        "ethnicity",
+        "tract",
+        "full count"
+      ],
+      "dct:bibliographicCitation": "U.S. Census Bureau. (2021). Hispanic or Latino, and Not Hispanic or Latino by Race (Table P2), 2020 Census Redistricting Data (P.L. 94-171), Colorado census tracts. Retrieved 2026-12-19 via the Census Bureau Data API. Accessed via the Corpus Initiative, ID us-co-census-2020-pl-p2."
+    },
+    {
+      "@id": "https://corpusinitiative.com/datasets/us/co/census-acs5-age-sex-by-race-2024/",
+      "@type": "dcat:Dataset",
+      "dct:identifier": "us-co-census-acs5-b01001-race-2024",
+      "dct:title": "Colorado counties: age and sex by race and Hispanic origin (ACS 5-year, 2020-2024)",
+      "dct:publisher": "U.S. Census Bureau",
+      "dct:license": "https://census.gov/data/developers/terms-of-service.html",
+      "dct:source": "https://www.census.gov/programs-surveys/acs",
+      "dcat:keyword": [
+        "Colorado",
+        "ACS",
+        "county",
+        "age",
+        "sex",
+        "race",
+        "ethnicity"
+      ],
+      "dct:bibliographicCitation": "U.S. Census Bureau. (2026). Sex by Age, by Race (Tables B01001B-I), American Community Survey 5-Year Estimates 2020-2024, Colorado counties. Retrieved 2026-12-19 via the Census Bureau Data API. Accessed via the Corpus Initiative, ID us-co-census-acs5-b01001-race-2024."
+    },
+    {
+      "@id": "https://corpusinitiative.com/datasets/us/co/census-acs5-asian-groups-2024/",
+      "@type": "dcat:Dataset",
+      "dct:identifier": "us-co-census-acs5-b02015-b02018-2024",
+      "dct:title": "Colorado counties: Asian communities by group (Chinese, Vietnamese, Filipino and more) (ACS 5-year, 2020-2024)",
+      "dct:publisher": "U.S. Census Bureau",
+      "dct:license": "https://census.gov/data/developers/terms-of-service.html",
+      "dct:source": "https://www.census.gov/programs-surveys/acs",
+      "dcat:keyword": [
+        "Colorado",
+        "ACS",
+        "county",
+        "Asian",
+        "Vietnamese",
+        "Chinese",
+        "Filipino"
+      ],
+      "dct:bibliographicCitation": "U.S. Census Bureau. (2026). Asian Alone, and Alone or in Any Combination, by Selected Groups (Tables B02015, B02018), American Community Survey 5-Year Estimates 2020-2024, Colorado counties. Retrieved 2026-12-19 via the Census Bureau Data API. Accessed via the Corpus Initiative, ID us-co-census-acs5-b02015-b02018-2024."
+    },
+    {
+      "@id": "https://corpusinitiative.com/datasets/us/co/census-acs5-commute-by-race-2024/",
+      "@type": "dcat:Dataset",
+      "dct:identifier": "us-co-census-acs5-b08105-race-2024",
+      "dct:title": "Colorado counties: how people get to work, by race and Hispanic origin (ACS 5-year, 2020-2024)",
+      "dct:publisher": "U.S. Census Bureau",
+      "dct:license": "https://census.gov/data/developers/terms-of-service.html",
+      "dct:source": "https://www.census.gov/programs-surveys/acs",
+      "dcat:keyword": [
+        "Colorado",
+        "ACS",
+        "county",
+        "commuting",
+        "transit",
+        "race",
+        "ethnicity"
+      ],
+      "dct:bibliographicCitation": "U.S. Census Bureau. (2026). Means of Transportation to Work, by Race (Tables B08105B-I), American Community Survey 5-Year Estimates 2020-2024, Colorado counties. Retrieved 2026-12-19 via the Census Bureau Data API. Accessed via the Corpus Initiative, ID us-co-census-acs5-b08105-race-2024."
+    },
+    {
+      "@id": "https://corpusinitiative.com/datasets/us/co/census-acs5-disability-by-race-2024/",
+      "@type": "dcat:Dataset",
+      "dct:identifier": "us-co-census-acs5-b18101-race-2024",
+      "dct:title": "Colorado counties: disability status by race and Hispanic origin (ACS 5-year, 2020-2024)",
+      "dct:publisher": "U.S. Census Bureau",
+      "dct:license": "https://census.gov/data/developers/terms-of-service.html",
+      "dct:source": "https://www.census.gov/programs-surveys/acs",
+      "dcat:keyword": [
+        "Colorado",
+        "ACS",
+        "county",
+        "disability",
+        "race",
+        "ethnicity"
+      ],
+      "dct:bibliographicCitation": "U.S. Census Bureau. (2026). Age by Disability Status, by Race (Tables B18101B-I), American Community Survey 5-Year Estimates 2020-2024, Colorado counties. Retrieved 2026-12-19 via the Census Bureau Data API. Accessed via the Corpus Initiative, ID us-co-census-acs5-b18101-race-2024."
+    },
+    {
+      "@id": "https://corpusinitiative.com/datasets/us/co/census-acs5-education-by-race-2024/",
+      "@type": "dcat:Dataset",
+      "dct:identifier": "us-co-census-acs5-c15002-2024",
+      "dct:title": "Colorado counties: educational attainment by race and Hispanic origin (ACS 5-year, 2020-2024)",
+      "dct:publisher": "U.S. Census Bureau",
+      "dct:license": "https://census.gov/data/developers/terms-of-service.html",
+      "dct:source": "https://www.census.gov/programs-surveys/acs",
+      "dcat:keyword": [
+        "Colorado",
+        "ACS",
+        "county",
+        "race",
+        "ethnicity",
+        "education"
+      ],
+      "dct:bibliographicCitation": "U.S. Census Bureau. (2026). Sex by Educational Attainment for the Population 25 Years and Over, by Race (Tables C15002B-I), American Community Survey 5-Year Estimates 2020-2024, Colorado counties. Retrieved 2026-12-19 via the Census Bureau Data API. Accessed via the Corpus Initiative, ID us-co-census-acs5-c15002-2024."
+    },
+    {
+      "@id": "https://corpusinitiative.com/datasets/us/co/census-acs5-employment-by-race-2024/",
+      "@type": "dcat:Dataset",
+      "dct:identifier": "us-co-census-acs5-c23002-race-2024",
+      "dct:title": "Colorado counties: employment status by race and Hispanic origin (ACS 5-year, 2020-2024)",
+      "dct:publisher": "U.S. Census Bureau",
+      "dct:license": "https://census.gov/data/developers/terms-of-service.html",
+      "dct:source": "https://www.census.gov/programs-surveys/acs",
+      "dcat:keyword": [
+        "Colorado",
+        "ACS",
+        "county",
+        "employment",
+        "unemployment",
+        "labor force",
+        "race",
+        "ethnicity"
+      ],
+      "dct:bibliographicCitation": "U.S. Census Bureau. (2026). Sex by Age by Employment Status for the Population 16 Years and Over, by Race (Tables C23002B-I), American Community Survey 5-Year Estimates 2020-2024, Colorado counties. Retrieved 2026-12-19 via the Census Bureau Data API. Accessed via the Corpus Initiative, ID us-co-census-acs5-c23002-race-2024."
+    },
+    {
+      "@id": "https://corpusinitiative.com/datasets/us/co/census-acs5-health-insurance-by-race-2024/",
+      "@type": "dcat:Dataset",
+      "dct:identifier": "us-co-census-acs5-c27001-2024",
+      "dct:title": "Colorado counties: health insurance coverage by race and Hispanic origin (ACS 5-year, 2020-2024)",
+      "dct:publisher": "U.S. Census Bureau",
+      "dct:license": "https://census.gov/data/developers/terms-of-service.html",
+      "dct:source": "https://www.census.gov/programs-surveys/acs",
+      "dcat:keyword": [
+        "Colorado",
+        "ACS",
+        "county",
+        "race",
+        "ethnicity",
+        "health"
+      ],
+      "dct:bibliographicCitation": "U.S. Census Bureau. (2026). Health Insurance Coverage Status by Age, by Race (Tables C27001B-I), American Community Survey 5-Year Estimates 2020-2024, Colorado counties. Retrieved 2026-12-19 via the Census Bureau Data API. Accessed via the Corpus Initiative, ID us-co-census-acs5-c27001-2024."
+    },
+    {
+      "@id": "https://corpusinitiative.com/datasets/us/co/census-acs5-hispanic-origin-groups-2024/",
+      "@type": "dcat:Dataset",
+      "dct:identifier": "us-co-census-acs5-b03001-2024",
+      "dct:title": "Colorado counties: Hispanic or Latino population by specific origin (Mexican, Puerto Rican, Central and South American) (ACS 5-year, 2020-2024)",
+      "dct:publisher": "U.S. Census Bureau",
+      "dct:license": "https://census.gov/data/developers/terms-of-service.html",
+      "dct:source": "https://www.census.gov/programs-surveys/acs",
+      "dcat:keyword": [
+        "Colorado",
+        "ACS",
+        "county",
+        "Hispanic",
+        "Latino",
+        "Mexican",
+        "South American",
+        "Central American"
+      ],
+      "dct:bibliographicCitation": "U.S. Census Bureau. (2026). Hispanic or Latino Origin by Specific Origin (Table B03001), American Community Survey 5-Year Estimates 2020-2024, Colorado counties. Retrieved 2026-12-19 via the Census Bureau Data API. Accessed via the Corpus Initiative, ID us-co-census-acs5-b03001-2024."
+    },
+    {
+      "@id": "https://corpusinitiative.com/datasets/us/co/census-acs5-hispanic-race-2024/",
+      "@type": "dcat:Dataset",
+      "dct:identifier": "us-co-census-acs5-b03002-2024",
+      "dct:title": "Colorado counties: Hispanic or Latino origin by race (ACS 5-year, 2020-2024)",
+      "dct:publisher": "U.S. Census Bureau",
+      "dct:license": "https://census.gov/data/developers/terms-of-service.html",
+      "dct:source": "https://www.census.gov/programs-surveys/acs",
+      "dcat:keyword": [
+        "Colorado",
+        "race",
+        "ethnicity",
+        "Hispanic",
+        "Latino",
+        "Native American",
+        "Pacific Islander",
+        "county",
+        "ACS"
+      ],
+      "dct:bibliographicCitation": "U.S. Census Bureau. (2026). Hispanic or Latino Origin by Race (Table B03002), American Community Survey 5-Year Estimates 2020-2024, Colorado counties. Retrieved 2026-12-19 via the Census Bureau Data API. Accessed via the Corpus Initiative, ID us-co-census-acs5-b03002-2024."
+    },
+    {
+      "@id": "https://corpusinitiative.com/datasets/us/co/census-acs5-housing-tenure-by-race-2024/",
+      "@type": "dcat:Dataset",
+      "dct:identifier": "us-co-census-acs5-b25003-2024",
+      "dct:title": "Colorado counties: homeowners and renters by race and Hispanic origin (ACS 5-year, 2020-2024)",
+      "dct:publisher": "U.S. Census Bureau",
+      "dct:license": "https://census.gov/data/developers/terms-of-service.html",
+      "dct:source": "https://www.census.gov/programs-surveys/acs",
+      "dcat:keyword": [
+        "Colorado",
+        "ACS",
+        "county",
+        "race",
+        "ethnicity",
+        "housing"
+      ],
+      "dct:bibliographicCitation": "U.S. Census Bureau. (2026). Tenure by Race of Householder (Tables B25003B-I), American Community Survey 5-Year Estimates 2020-2024, Colorado counties. Retrieved 2026-12-19 via the Census Bureau Data API. Accessed via the Corpus Initiative, ID us-co-census-acs5-b25003-2024."
+    },
+    {
+      "@id": "https://corpusinitiative.com/datasets/us/co/census-acs5-income-by-race-2024/",
+      "@type": "dcat:Dataset",
+      "dct:identifier": "us-co-census-acs5-b19013-2024",
+      "dct:title": "Colorado counties: median household income by race and Hispanic origin (ACS 5-year, 2020-2024)",
+      "dct:publisher": "U.S. Census Bureau",
+      "dct:license": "https://census.gov/data/developers/terms-of-service.html",
+      "dct:source": "https://www.census.gov/programs-surveys/acs",
+      "dcat:keyword": [
+        "Colorado",
+        "ACS",
+        "county",
+        "race",
+        "ethnicity",
+        "economic"
+      ],
+      "dct:bibliographicCitation": "U.S. Census Bureau. (2026). Median Household Income by Race of Householder (Tables B19013B-I), American Community Survey 5-Year Estimates 2020-2024, Colorado counties. Retrieved 2026-12-19 via the Census Bureau Data API. Accessed via the Corpus Initiative, ID us-co-census-acs5-b19013-2024."
+    },
+    {
+      "@id": "https://corpusinitiative.com/datasets/us/co/census-acs5-internet-by-race-2024/",
+      "@type": "dcat:Dataset",
+      "dct:identifier": "us-co-census-acs5-b28009-race-2024",
+      "dct:title": "Colorado counties: computer and internet access by race and Hispanic origin (ACS 5-year, 2020-2024)",
+      "dct:publisher": "U.S. Census Bureau",
+      "dct:license": "https://census.gov/data/developers/terms-of-service.html",
+      "dct:source": "https://www.census.gov/programs-surveys/acs",
+      "dcat:keyword": [
+        "Colorado",
+        "ACS",
+        "county",
+        "internet",
+        "broadband",
+        "digital divide",
+        "race",
+        "ethnicity"
+      ],
+      "dct:bibliographicCitation": "U.S. Census Bureau. (2026). Presence of a Computer and Type of Internet Subscription in Household, by Race of Householder (Tables B28009B-I), American Community Survey 5-Year Estimates 2020-2024, Colorado counties. Retrieved 2026-12-19 via the Census Bureau Data API. Accessed via the Corpus Initiative, ID us-co-census-acs5-b28009-race-2024."
+    },
+    {
+      "@id": "https://corpusinitiative.com/datasets/us/co/census-acs5-language-at-home-2024/",
+      "@type": "dcat:Dataset",
+      "dct:identifier": "us-co-census-acs5-c16001-2024",
+      "dct:title": "Colorado counties: language spoken at home and English ability (ACS 5-year, 2020-2024)",
+      "dct:publisher": "U.S. Census Bureau",
+      "dct:license": "https://census.gov/data/developers/terms-of-service.html",
+      "dct:source": "https://www.census.gov/programs-surveys/acs",
+      "dcat:keyword": [
+        "Colorado",
+        "ACS",
+        "county",
+        "race",
+        "ethnicity",
+        "language",
+        "cultural"
+      ],
+      "dct:bibliographicCitation": "U.S. Census Bureau. (2026). Language Spoken at Home for the Population 5 Years and Over (Tables C16001), American Community Survey 5-Year Estimates 2020-2024, Colorado counties. Retrieved 2026-12-19 via the Census Bureau Data API. Accessed via the Corpus Initiative, ID us-co-census-acs5-c16001-2024."
+    },
+    {
+      "@id": "https://corpusinitiative.com/datasets/us/co/census-acs5-nativity-citizenship-2024/",
+      "@type": "dcat:Dataset",
+      "dct:identifier": "us-co-census-acs5-b05001-2024",
+      "dct:title": "Colorado counties: nativity and citizenship (ACS 5-year, 2020-2024)",
+      "dct:publisher": "U.S. Census Bureau",
+      "dct:license": "https://census.gov/data/developers/terms-of-service.html",
+      "dct:source": "https://www.census.gov/programs-surveys/acs",
+      "dcat:keyword": [
+        "Colorado",
+        "ACS",
+        "county",
+        "race",
+        "ethnicity",
+        "civic",
+        "social"
+      ],
+      "dct:bibliographicCitation": "U.S. Census Bureau. (2026). Nativity and Citizenship Status in the United States (Tables B05001), American Community Survey 5-Year Estimates 2020-2024, Colorado counties. Retrieved 2026-12-19 via the Census Bureau Data API. Accessed via the Corpus Initiative, ID us-co-census-acs5-b05001-2024."
+    },
+    {
+      "@id": "https://corpusinitiative.com/datasets/us/co/census-acs5-nativity-citizenship-by-race-2024/",
+      "@type": "dcat:Dataset",
+      "dct:identifier": "us-co-census-acs5-b05003-race-2024",
+      "dct:title": "Colorado counties: nativity and citizenship by race and Hispanic origin (ACS 5-year, 2020-2024)",
+      "dct:publisher": "U.S. Census Bureau",
+      "dct:license": "https://census.gov/data/developers/terms-of-service.html",
+      "dct:source": "https://www.census.gov/programs-surveys/acs",
+      "dcat:keyword": [
+        "Colorado",
+        "ACS",
+        "county",
+        "immigrants",
+        "citizenship",
+        "nativity",
+        "race",
+        "ethnicity"
+      ],
+      "dct:bibliographicCitation": "U.S. Census Bureau. (2026). Sex by Age by Nativity and Citizenship Status, by Race (Tables B05003B-I), American Community Survey 5-Year Estimates 2020-2024, Colorado counties. Retrieved 2026-12-19 via the Census Bureau Data API. Accessed via the Corpus Initiative, ID us-co-census-acs5-b05003-race-2024."
+    },
+    {
+      "@id": "https://corpusinitiative.com/datasets/us/co/census-acs5-pacific-islander-groups-2024/",
+      "@type": "dcat:Dataset",
+      "dct:identifier": "us-co-census-acs5-b02016-b02019-2024",
+      "dct:title": "Colorado counties: Pacific Islander communities by group (Tongan, Samoan, Native Hawaiian and more) (ACS 5-year, 2020-2024)",
+      "dct:publisher": "U.S. Census Bureau",
+      "dct:license": "https://census.gov/data/developers/terms-of-service.html",
+      "dct:source": "https://www.census.gov/programs-surveys/acs",
+      "dcat:keyword": [
+        "Colorado",
+        "ACS",
+        "county",
+        "Pacific Islander",
+        "Tongan",
+        "Samoan",
+        "Native Hawaiian"
+      ],
+      "dct:bibliographicCitation": "U.S. Census Bureau. (2026). Native Hawaiian and Other Pacific Islander Alone, and Alone or in Any Combination, by Selected Groups (Tables B02016, B02019), American Community Survey 5-Year Estimates 2020-2024, Colorado counties. Retrieved 2026-12-19 via the Census Bureau Data API. Accessed via the Corpus Initiative, ID us-co-census-acs5-b02016-b02019-2024."
+    },
+    {
+      "@id": "https://corpusinitiative.com/datasets/us/co/census-acs5-poverty-by-race-2024/",
+      "@type": "dcat:Dataset",
+      "dct:identifier": "us-co-census-acs5-b17001-2024",
+      "dct:title": "Colorado counties: poverty status by race and Hispanic origin (ACS 5-year, 2020-2024)",
+      "dct:publisher": "U.S. Census Bureau",
+      "dct:license": "https://census.gov/data/developers/terms-of-service.html",
+      "dct:source": "https://www.census.gov/programs-surveys/acs",
+      "dcat:keyword": [
+        "Colorado",
+        "ACS",
+        "county",
+        "race",
+        "ethnicity",
+        "economic",
+        "social"
+      ],
+      "dct:bibliographicCitation": "U.S. Census Bureau. (2026). Poverty Status in the Past 12 Months by Sex by Age, by Race (Tables B17001B-I), American Community Survey 5-Year Estimates 2020-2024, Colorado counties. Retrieved 2026-12-19 via the Census Bureau Data API. Accessed via the Corpus Initiative, ID us-co-census-acs5-b17001-2024."
+    },
+    {
+      "@id": "https://corpusinitiative.com/datasets/us/co/census-acs5-veterans-by-race-2024/",
+      "@type": "dcat:Dataset",
+      "dct:identifier": "us-co-census-acs5-c21001-race-2024",
+      "dct:title": "Colorado counties: veteran status by race and Hispanic origin (ACS 5-year, 2020-2024)",
+      "dct:publisher": "U.S. Census Bureau",
+      "dct:license": "https://census.gov/data/developers/terms-of-service.html",
+      "dct:source": "https://www.census.gov/programs-surveys/acs",
+      "dcat:keyword": [
+        "Colorado",
+        "ACS",
+        "county",
+        "veterans",
+        "race",
+        "ethnicity"
+      ],
+      "dct:bibliographicCitation": "U.S. Census Bureau. (2026). Sex by Age by Veteran Status for the Civilian Population 18 Years and Over, by Race (Tables C21001B-I), American Community Survey 5-Year Estimates 2020-2024, Colorado counties. Retrieved 2026-12-19 via the Census Bureau Data API. Accessed via the Corpus Initiative, ID us-co-census-acs5-c21001-race-2024."
+    },
+    {
+      "@id": "https://corpusinitiative.com/datasets/us/co/ed-crdc-civil-rights-schools/",
+      "@type": "dcat:Dataset",
+      "dct:identifier": "us-co-ed-crdc",
+      "dct:title": "Colorado schools: discipline, advanced courses and staffing by race and ethnicity (Civil Rights Data Collection, 2023-24)",
+      "dct:publisher": "U.S. Department of Education, Office for Civil Rights",
+      "dct:license": "https://www.ed.gov/laws-and-policy/civil-rights-laws/civil-rights-data-collection-crdc/civil-rights-data/civil-rights-data-collection-crdc-2021-22-school-year",
+      "dct:source": "https://civilrightsdata.ed.gov/",
+      "dcat:keyword": [
+        "Colorado",
+        "schools",
+        "discipline",
+        "civil rights",
+        "advanced placement",
+        "race",
+        "ethnicity"
+      ],
+      "dct:bibliographicCitation": "U.S. Department of Education, Office for Civil Rights. Civil Rights Data Collection, 2023-24, Colorado. Retrieved [date of retrieval] from https://civilrightsdata.ed.gov/data. Accessed via the Corpus Initiative, ID us-co-ed-crdc."
+    },
+    {
+      "@id": "https://corpusinitiative.com/datasets/us/co/fbi-hate-crime-statistics/",
+      "@type": "dcat:Dataset",
+      "dct:identifier": "us-co-fbi-hate-crime",
+      "dct:title": "Colorado hate crime incidents by bias motivation (FBI Hate Crime Statistics)",
+      "dct:publisher": "Federal Bureau of Investigation, Uniform Crime Reporting Program",
+      "dct:license": "https://catalog.data.gov/dataset/hate-crime-statistics",
+      "dct:source": "https://catalog.data.gov/dataset/hate-crime-statistics",
+      "dcat:keyword": [
+        "Colorado",
+        "hate crime",
+        "bias",
+        "FBI",
+        "civil rights"
+      ],
+      "dct:bibliographicCitation": "Federal Bureau of Investigation. Hate Crime Statistics, Colorado, {year}. Uniform Crime Reporting Program. Retrieved [date of retrieval] from https://cde.ucr.cjis.gov/. Accessed via the Corpus Initiative, ID us-co-fbi-hate-crime."
+    },
+    {
+      "@id": "https://corpusinitiative.com/datasets/us/co/ffiec-hmda-mortgage-lending/",
+      "@type": "dcat:Dataset",
+      "dct:identifier": "us-co-ffiec-hmda",
+      "dct:title": "Colorado mortgage applications and lending decisions by race and ethnicity (HMDA, 2018 onward)",
+      "dct:publisher": "Consumer Financial Protection Bureau, on behalf of the FFIEC",
+      "dct:license": "https://catalog-old.data.gov/dataset/hmda-public-data-starting-in-2017",
+      "dct:source": "https://ffiec.cfpb.gov/data-publication/",
+      "dcat:keyword": [
+        "Colorado",
+        "HMDA",
+        "mortgage",
+        "lending",
+        "home ownership",
+        "race",
+        "ethnicity"
+      ],
+      "dct:bibliographicCitation": "Federal Financial Institutions Examination Council. Home Mortgage Disclosure Act (HMDA) Public Data, Colorado, {year}. Retrieved [date of retrieval] from https://ffiec.cfpb.gov/data-browser/. Accessed via the Corpus Initiative, ID us-co-ffiec-hmda."
+    },
+    {
+      "@id": "https://corpusinitiative.com/datasets/us/co/hud-chas-housing-problems/",
+      "@type": "dcat:Dataset",
+      "dct:identifier": "us-co-hud-chas",
+      "dct:title": "Colorado housing cost burden and housing problems by race and ethnicity (HUD CHAS)",
+      "dct:publisher": "U.S. Department of Housing and Urban Development, Office of Policy Development and Research",
+      "dct:license": "https://catalog.data.gov/dataset/acs-5yr-chas-estimate-data-by-county",
+      "dct:source": "https://www.huduser.gov/PORTAL/node/6536",
+      "dcat:keyword": [
+        "Colorado",
+        "CHAS",
+        "HUD",
+        "housing",
+        "cost burden",
+        "affordability",
+        "race",
+        "ethnicity"
+      ],
+      "dct:bibliographicCitation": "U.S. Department of Housing and Urban Development. Comprehensive Housing Affordability Strategy (CHAS) Data, Colorado, {vintage}. Retrieved [date of retrieval] from https://www.huduser.gov/portal/datasets/cp.html. Accessed via the Corpus Initiative, ID us-co-hud-chas."
+    },
+    {
+      "@id": "https://corpusinitiative.com/datasets/us/co/nces-ccd-school-enrollment/",
+      "@type": "dcat:Dataset",
+      "dct:identifier": "us-co-nces-ccd",
+      "dct:title": "Colorado public school enrollment by race and ethnicity, every school (NCES Common Core of Data)",
+      "dct:publisher": "National Center for Education Statistics",
+      "dct:license": "https://nces.ed.gov/help",
+      "dct:source": "https://nces.ed.gov/ccd/",
+      "dcat:keyword": [
+        "Colorado",
+        "schools",
+        "enrollment",
+        "K-12",
+        "NCES",
+        "race",
+        "ethnicity"
+      ],
+      "dct:bibliographicCitation": "U.S. Department of Education, National Center for Education Statistics. Common Core of Data (CCD), Public Elementary/Secondary School Universe Survey, Colorado, {year}. Retrieved [date of retrieval] from https://nces.ed.gov/ccd/. Accessed via the Corpus Initiative, ID us-co-nces-ccd."
+    },
+    {
+      "@id": "https://corpusinitiative.com/datasets/us/co/usda-agcensus-2022-producer-race/",
+      "@type": "dcat:Dataset",
+      "dct:identifier": "us-co-usda-agcensus-2022-race",
+      "dct:title": "Colorado farmers and ranchers by race, ethnicity and sex (2022 Census of Agriculture)",
+      "dct:publisher": "USDA National Agricultural Statistics Service",
+      "dct:license": "https://usda.gov/policies-and-links",
+      "dct:source": "https://www.nass.usda.gov/Publications/AgCensus/2022/",
+      "dcat:keyword": [
+        "Colorado",
+        "agriculture",
+        "farmers",
+        "ranchers",
+        "Census of Agriculture",
+        "race",
+        "ethnicity"
+      ],
+      "dct:bibliographicCitation": "U.S. Department of Agriculture, National Agricultural Statistics Service. 2022 Census of Agriculture, Race, Ethnicity and Gender Profiles: Colorado. Retrieved [date of retrieval] from https://www.nass.usda.gov/Publications/AgCensus/2022/. Accessed via the Corpus Initiative, ID us-co-usda-agcensus-2022-race."
+    },
+    {
+      "@id": "https://corpusinitiative.com/datasets/us/id/census-2020-race-ethnicity-tracts/",
+      "@type": "dcat:Dataset",
+      "dct:identifier": "us-id-census-2020-pl-p2",
+      "dct:title": "Idaho counties and census tracts: Hispanic or Latino origin by race (2020 Census, full count)",
+      "dct:publisher": "U.S. Census Bureau",
+      "dct:license": "https://census.gov/data/developers/terms-of-service.html",
+      "dct:source": "https://www.census.gov/programs-surveys/decennial-census/about/rdo/summary-files.html",
+      "dcat:keyword": [
+        "Idaho",
+        "2020 Census",
+        "redistricting",
+        "race",
+        "ethnicity",
+        "tract",
+        "full count"
+      ],
+      "dct:bibliographicCitation": "U.S. Census Bureau. (2021). Hispanic or Latino, and Not Hispanic or Latino by Race (Table P2), 2020 Census Redistricting Data (P.L. 94-171), Idaho census tracts. Retrieved 2026-12-19 via the Census Bureau Data API. Accessed via the Corpus Initiative, ID us-id-census-2020-pl-p2."
+    },
+    {
+      "@id": "https://corpusinitiative.com/datasets/us/id/census-acs5-age-sex-by-race-2024/",
+      "@type": "dcat:Dataset",
+      "dct:identifier": "us-id-census-acs5-b01001-race-2024",
+      "dct:title": "Idaho counties: age and sex by race and Hispanic origin (ACS 5-year, 2020-2024)",
+      "dct:publisher": "U.S. Census Bureau",
+      "dct:license": "https://census.gov/data/developers/terms-of-service.html",
+      "dct:source": "https://www.census.gov/programs-surveys/acs",
+      "dcat:keyword": [
+        "Idaho",
+        "ACS",
+        "county",
+        "age",
+        "sex",
+        "race",
+        "ethnicity"
+      ],
+      "dct:bibliographicCitation": "U.S. Census Bureau. (2026). Sex by Age, by Race (Tables B01001B-I), American Community Survey 5-Year Estimates 2020-2024, Idaho counties. Retrieved 2026-12-19 via the Census Bureau Data API. Accessed via the Corpus Initiative, ID us-id-census-acs5-b01001-race-2024."
+    },
+    {
+      "@id": "https://corpusinitiative.com/datasets/us/id/census-acs5-asian-groups-2024/",
+      "@type": "dcat:Dataset",
+      "dct:identifier": "us-id-census-acs5-b02015-b02018-2024",
+      "dct:title": "Idaho counties: Asian communities by group (Chinese, Vietnamese, Filipino and more) (ACS 5-year, 2020-2024)",
+      "dct:publisher": "U.S. Census Bureau",
+      "dct:license": "https://census.gov/data/developers/terms-of-service.html",
+      "dct:source": "https://www.census.gov/programs-surveys/acs",
+      "dcat:keyword": [
+        "Idaho",
+        "ACS",
+        "county",
+        "Asian",
+        "Vietnamese",
+        "Chinese",
+        "Filipino"
+      ],
+      "dct:bibliographicCitation": "U.S. Census Bureau. (2026). Asian Alone, and Alone or in Any Combination, by Selected Groups (Tables B02015, B02018), American Community Survey 5-Year Estimates 2020-2024, Idaho counties. Retrieved 2026-12-19 via the Census Bureau Data API. Accessed via the Corpus Initiative, ID us-id-census-acs5-b02015-b02018-2024."
+    },
+    {
+      "@id": "https://corpusinitiative.com/datasets/us/id/census-acs5-commute-by-race-2024/",
+      "@type": "dcat:Dataset",
+      "dct:identifier": "us-id-census-acs5-b08105-race-2024",
+      "dct:title": "Idaho counties: how people get to work, by race and Hispanic origin (ACS 5-year, 2020-2024)",
+      "dct:publisher": "U.S. Census Bureau",
+      "dct:license": "https://census.gov/data/developers/terms-of-service.html",
+      "dct:source": "https://www.census.gov/programs-surveys/acs",
+      "dcat:keyword": [
+        "Idaho",
+        "ACS",
+        "county",
+        "commuting",
+        "transit",
+        "race",
+        "ethnicity"
+      ],
+      "dct:bibliographicCitation": "U.S. Census Bureau. (2026). Means of Transportation to Work, by Race (Tables B08105B-I), American Community Survey 5-Year Estimates 2020-2024, Idaho counties. Retrieved 2026-12-19 via the Census Bureau Data API. Accessed via the Corpus Initiative, ID us-id-census-acs5-b08105-race-2024."
+    },
+    {
+      "@id": "https://corpusinitiative.com/datasets/us/id/census-acs5-disability-by-race-2024/",
+      "@type": "dcat:Dataset",
+      "dct:identifier": "us-id-census-acs5-b18101-race-2024",
+      "dct:title": "Idaho counties: disability status by race and Hispanic origin (ACS 5-year, 2020-2024)",
+      "dct:publisher": "U.S. Census Bureau",
+      "dct:license": "https://census.gov/data/developers/terms-of-service.html",
+      "dct:source": "https://www.census.gov/programs-surveys/acs",
+      "dcat:keyword": [
+        "Idaho",
+        "ACS",
+        "county",
+        "disability",
+        "race",
+        "ethnicity"
+      ],
+      "dct:bibliographicCitation": "U.S. Census Bureau. (2026). Age by Disability Status, by Race (Tables B18101B-I), American Community Survey 5-Year Estimates 2020-2024, Idaho counties. Retrieved 2026-12-19 via the Census Bureau Data API. Accessed via the Corpus Initiative, ID us-id-census-acs5-b18101-race-2024."
+    },
+    {
+      "@id": "https://corpusinitiative.com/datasets/us/id/census-acs5-education-by-race-2024/",
+      "@type": "dcat:Dataset",
+      "dct:identifier": "us-id-census-acs5-c15002-2024",
+      "dct:title": "Idaho counties: educational attainment by race and Hispanic origin (ACS 5-year, 2020-2024)",
+      "dct:publisher": "U.S. Census Bureau",
+      "dct:license": "https://census.gov/data/developers/terms-of-service.html",
+      "dct:source": "https://www.census.gov/programs-surveys/acs",
+      "dcat:keyword": [
+        "Idaho",
+        "ACS",
+        "county",
+        "race",
+        "ethnicity",
+        "education"
+      ],
+      "dct:bibliographicCitation": "U.S. Census Bureau. (2026). Sex by Educational Attainment for the Population 25 Years and Over, by Race (Tables C15002B-I), American Community Survey 5-Year Estimates 2020-2024, Idaho counties. Retrieved 2026-12-19 via the Census Bureau Data API. Accessed via the Corpus Initiative, ID us-id-census-acs5-c15002-2024."
+    },
+    {
+      "@id": "https://corpusinitiative.com/datasets/us/id/census-acs5-employment-by-race-2024/",
+      "@type": "dcat:Dataset",
+      "dct:identifier": "us-id-census-acs5-c23002-race-2024",
+      "dct:title": "Idaho counties: employment status by race and Hispanic origin (ACS 5-year, 2020-2024)",
+      "dct:publisher": "U.S. Census Bureau",
+      "dct:license": "https://census.gov/data/developers/terms-of-service.html",
+      "dct:source": "https://www.census.gov/programs-surveys/acs",
+      "dcat:keyword": [
+        "Idaho",
+        "ACS",
+        "county",
+        "employment",
+        "unemployment",
+        "labor force",
+        "race",
+        "ethnicity"
+      ],
+      "dct:bibliographicCitation": "U.S. Census Bureau. (2026). Sex by Age by Employment Status for the Population 16 Years and Over, by Race (Tables C23002B-I), American Community Survey 5-Year Estimates 2020-2024, Idaho counties. Retrieved 2026-12-19 via the Census Bureau Data API. Accessed via the Corpus Initiative, ID us-id-census-acs5-c23002-race-2024."
+    },
+    {
+      "@id": "https://corpusinitiative.com/datasets/us/id/census-acs5-health-insurance-by-race-2024/",
+      "@type": "dcat:Dataset",
+      "dct:identifier": "us-id-census-acs5-c27001-2024",
+      "dct:title": "Idaho counties: health insurance coverage by race and Hispanic origin (ACS 5-year, 2020-2024)",
+      "dct:publisher": "U.S. Census Bureau",
+      "dct:license": "https://census.gov/data/developers/terms-of-service.html",
+      "dct:source": "https://www.census.gov/programs-surveys/acs",
+      "dcat:keyword": [
+        "Idaho",
+        "ACS",
+        "county",
+        "race",
+        "ethnicity",
+        "health"
+      ],
+      "dct:bibliographicCitation": "U.S. Census Bureau. (2026). Health Insurance Coverage Status by Age, by Race (Tables C27001B-I), American Community Survey 5-Year Estimates 2020-2024, Idaho counties. Retrieved 2026-12-19 via the Census Bureau Data API. Accessed via the Corpus Initiative, ID us-id-census-acs5-c27001-2024."
+    },
+    {
+      "@id": "https://corpusinitiative.com/datasets/us/id/census-acs5-hispanic-origin-groups-2024/",
+      "@type": "dcat:Dataset",
+      "dct:identifier": "us-id-census-acs5-b03001-2024",
+      "dct:title": "Idaho counties: Hispanic or Latino population by specific origin (Mexican, Puerto Rican, Central and South American) (ACS 5-year, 2020-2024)",
+      "dct:publisher": "U.S. Census Bureau",
+      "dct:license": "https://census.gov/data/developers/terms-of-service.html",
+      "dct:source": "https://www.census.gov/programs-surveys/acs",
+      "dcat:keyword": [
+        "Idaho",
+        "ACS",
+        "county",
+        "Hispanic",
+        "Latino",
+        "Mexican",
+        "South American",
+        "Central American"
+      ],
+      "dct:bibliographicCitation": "U.S. Census Bureau. (2026). Hispanic or Latino Origin by Specific Origin (Table B03001), American Community Survey 5-Year Estimates 2020-2024, Idaho counties. Retrieved 2026-12-19 via the Census Bureau Data API. Accessed via the Corpus Initiative, ID us-id-census-acs5-b03001-2024."
+    },
+    {
+      "@id": "https://corpusinitiative.com/datasets/us/id/census-acs5-hispanic-race-2024/",
+      "@type": "dcat:Dataset",
+      "dct:identifier": "us-id-census-acs5-b03002-2024",
+      "dct:title": "Idaho counties: Hispanic or Latino origin by race (ACS 5-year, 2020-2024)",
+      "dct:publisher": "U.S. Census Bureau",
+      "dct:license": "https://census.gov/data/developers/terms-of-service.html",
+      "dct:source": "https://www.census.gov/programs-surveys/acs",
+      "dcat:keyword": [
+        "Idaho",
+        "race",
+        "ethnicity",
+        "Hispanic",
+        "Latino",
+        "Native American",
+        "Pacific Islander",
+        "county",
+        "ACS"
+      ],
+      "dct:bibliographicCitation": "U.S. Census Bureau. (2026). Hispanic or Latino Origin by Race (Table B03002), American Community Survey 5-Year Estimates 2020-2024, Idaho counties. Retrieved 2026-12-19 via the Census Bureau Data API. Accessed via the Corpus Initiative, ID us-id-census-acs5-b03002-2024."
+    },
+    {
+      "@id": "https://corpusinitiative.com/datasets/us/id/census-acs5-housing-tenure-by-race-2024/",
+      "@type": "dcat:Dataset",
+      "dct:identifier": "us-id-census-acs5-b25003-2024",
+      "dct:title": "Idaho counties: homeowners and renters by race and Hispanic origin (ACS 5-year, 2020-2024)",
+      "dct:publisher": "U.S. Census Bureau",
+      "dct:license": "https://census.gov/data/developers/terms-of-service.html",
+      "dct:source": "https://www.census.gov/programs-surveys/acs",
+      "dcat:keyword": [
+        "Idaho",
+        "ACS",
+        "county",
+        "race",
+        "ethnicity",
+        "housing"
+      ],
+      "dct:bibliographicCitation": "U.S. Census Bureau. (2026). Tenure by Race of Householder (Tables B25003B-I), American Community Survey 5-Year Estimates 2020-2024, Idaho counties. Retrieved 2026-12-19 via the Census Bureau Data API. Accessed via the Corpus Initiative, ID us-id-census-acs5-b25003-2024."
+    },
+    {
+      "@id": "https://corpusinitiative.com/datasets/us/id/census-acs5-income-by-race-2024/",
+      "@type": "dcat:Dataset",
+      "dct:identifier": "us-id-census-acs5-b19013-2024",
+      "dct:title": "Idaho counties: median household income by race and Hispanic origin (ACS 5-year, 2020-2024)",
+      "dct:publisher": "U.S. Census Bureau",
+      "dct:license": "https://census.gov/data/developers/terms-of-service.html",
+      "dct:source": "https://www.census.gov/programs-surveys/acs",
+      "dcat:keyword": [
+        "Idaho",
+        "ACS",
+        "county",
+        "race",
+        "ethnicity",
+        "economic"
+      ],
+      "dct:bibliographicCitation": "U.S. Census Bureau. (2026). Median Household Income by Race of Householder (Tables B19013B-I), American Community Survey 5-Year Estimates 2020-2024, Idaho counties. Retrieved 2026-12-19 via the Census Bureau Data API. Accessed via the Corpus Initiative, ID us-id-census-acs5-b19013-2024."
+    },
+    {
+      "@id": "https://corpusinitiative.com/datasets/us/id/census-acs5-internet-by-race-2024/",
+      "@type": "dcat:Dataset",
+      "dct:identifier": "us-id-census-acs5-b28009-race-2024",
+      "dct:title": "Idaho counties: computer and internet access by race and Hispanic origin (ACS 5-year, 2020-2024)",
+      "dct:publisher": "U.S. Census Bureau",
+      "dct:license": "https://census.gov/data/developers/terms-of-service.html",
+      "dct:source": "https://www.census.gov/programs-surveys/acs",
+      "dcat:keyword": [
+        "Idaho",
+        "ACS",
+        "county",
+        "internet",
+        "broadband",
+        "digital divide",
+        "race",
+        "ethnicity"
+      ],
+      "dct:bibliographicCitation": "U.S. Census Bureau. (2026). Presence of a Computer and Type of Internet Subscription in Household, by Race of Householder (Tables B28009B-I), American Community Survey 5-Year Estimates 2020-2024, Idaho counties. Retrieved 2026-12-19 via the Census Bureau Data API. Accessed via the Corpus Initiative, ID us-id-census-acs5-b28009-race-2024."
+    },
+    {
+      "@id": "https://corpusinitiative.com/datasets/us/id/census-acs5-language-at-home-2024/",
+      "@type": "dcat:Dataset",
+      "dct:identifier": "us-id-census-acs5-c16001-2024",
+      "dct:title": "Idaho counties: language spoken at home and English ability (ACS 5-year, 2020-2024)",
+      "dct:publisher": "U.S. Census Bureau",
+      "dct:license": "https://census.gov/data/developers/terms-of-service.html",
+      "dct:source": "https://www.census.gov/programs-surveys/acs",
+      "dcat:keyword": [
+        "Idaho",
+        "ACS",
+        "county",
+        "race",
+        "ethnicity",
+        "language",
+        "cultural"
+      ],
+      "dct:bibliographicCitation": "U.S. Census Bureau. (2026). Language Spoken at Home for the Population 5 Years and Over (Tables C16001), American Community Survey 5-Year Estimates 2020-2024, Idaho counties. Retrieved 2026-12-19 via the Census Bureau Data API. Accessed via the Corpus Initiative, ID us-id-census-acs5-c16001-2024."
+    },
+    {
+      "@id": "https://corpusinitiative.com/datasets/us/id/census-acs5-nativity-citizenship-2024/",
+      "@type": "dcat:Dataset",
+      "dct:identifier": "us-id-census-acs5-b05001-2024",
+      "dct:title": "Idaho counties: nativity and citizenship (ACS 5-year, 2020-2024)",
+      "dct:publisher": "U.S. Census Bureau",
+      "dct:license": "https://census.gov/data/developers/terms-of-service.html",
+      "dct:source": "https://www.census.gov/programs-surveys/acs",
+      "dcat:keyword": [
+        "Idaho",
+        "ACS",
+        "county",
+        "race",
+        "ethnicity",
+        "civic",
+        "social"
+      ],
+      "dct:bibliographicCitation": "U.S. Census Bureau. (2026). Nativity and Citizenship Status in the United States (Tables B05001), American Community Survey 5-Year Estimates 2020-2024, Idaho counties. Retrieved 2026-12-19 via the Census Bureau Data API. Accessed via the Corpus Initiative, ID us-id-census-acs5-b05001-2024."
+    },
+    {
+      "@id": "https://corpusinitiative.com/datasets/us/id/census-acs5-nativity-citizenship-by-race-2024/",
+      "@type": "dcat:Dataset",
+      "dct:identifier": "us-id-census-acs5-b05003-race-2024",
+      "dct:title": "Idaho counties: nativity and citizenship by race and Hispanic origin (ACS 5-year, 2020-2024)",
+      "dct:publisher": "U.S. Census Bureau",
+      "dct:license": "https://census.gov/data/developers/terms-of-service.html",
+      "dct:source": "https://www.census.gov/programs-surveys/acs",
+      "dcat:keyword": [
+        "Idaho",
+        "ACS",
+        "county",
+        "immigrants",
+        "citizenship",
+        "nativity",
+        "race",
+        "ethnicity"
+      ],
+      "dct:bibliographicCitation": "U.S. Census Bureau. (2026). Sex by Age by Nativity and Citizenship Status, by Race (Tables B05003B-I), American Community Survey 5-Year Estimates 2020-2024, Idaho counties. Retrieved 2026-12-19 via the Census Bureau Data API. Accessed via the Corpus Initiative, ID us-id-census-acs5-b05003-race-2024."
+    },
+    {
+      "@id": "https://corpusinitiative.com/datasets/us/id/census-acs5-pacific-islander-groups-2024/",
+      "@type": "dcat:Dataset",
+      "dct:identifier": "us-id-census-acs5-b02016-b02019-2024",
+      "dct:title": "Idaho counties: Pacific Islander communities by group (Tongan, Samoan, Native Hawaiian and more) (ACS 5-year, 2020-2024)",
+      "dct:publisher": "U.S. Census Bureau",
+      "dct:license": "https://census.gov/data/developers/terms-of-service.html",
+      "dct:source": "https://www.census.gov/programs-surveys/acs",
+      "dcat:keyword": [
+        "Idaho",
+        "ACS",
+        "county",
+        "Pacific Islander",
+        "Tongan",
+        "Samoan",
+        "Native Hawaiian"
+      ],
+      "dct:bibliographicCitation": "U.S. Census Bureau. (2026). Native Hawaiian and Other Pacific Islander Alone, and Alone or in Any Combination, by Selected Groups (Tables B02016, B02019), American Community Survey 5-Year Estimates 2020-2024, Idaho counties. Retrieved 2026-12-19 via the Census Bureau Data API. Accessed via the Corpus Initiative, ID us-id-census-acs5-b02016-b02019-2024."
+    },
+    {
+      "@id": "https://corpusinitiative.com/datasets/us/id/census-acs5-poverty-by-race-2024/",
+      "@type": "dcat:Dataset",
+      "dct:identifier": "us-id-census-acs5-b17001-2024",
+      "dct:title": "Idaho counties: poverty status by race and Hispanic origin (ACS 5-year, 2020-2024)",
+      "dct:publisher": "U.S. Census Bureau",
+      "dct:license": "https://census.gov/data/developers/terms-of-service.html",
+      "dct:source": "https://www.census.gov/programs-surveys/acs",
+      "dcat:keyword": [
+        "Idaho",
+        "ACS",
+        "county",
+        "race",
+        "ethnicity",
+        "economic",
+        "social"
+      ],
+      "dct:bibliographicCitation": "U.S. Census Bureau. (2026). Poverty Status in the Past 12 Months by Sex by Age, by Race (Tables B17001B-I), American Community Survey 5-Year Estimates 2020-2024, Idaho counties. Retrieved 2026-12-19 via the Census Bureau Data API. Accessed via the Corpus Initiative, ID us-id-census-acs5-b17001-2024."
+    },
+    {
+      "@id": "https://corpusinitiative.com/datasets/us/id/census-acs5-veterans-by-race-2024/",
+      "@type": "dcat:Dataset",
+      "dct:identifier": "us-id-census-acs5-c21001-race-2024",
+      "dct:title": "Idaho counties: veteran status by race and Hispanic origin (ACS 5-year, 2020-2024)",
+      "dct:publisher": "U.S. Census Bureau",
+      "dct:license": "https://census.gov/data/developers/terms-of-service.html",
+      "dct:source": "https://www.census.gov/programs-surveys/acs",
+      "dcat:keyword": [
+        "Idaho",
+        "ACS",
+        "county",
+        "veterans",
+        "race",
+        "ethnicity"
+      ],
+      "dct:bibliographicCitation": "U.S. Census Bureau. (2026). Sex by Age by Veteran Status for the Civilian Population 18 Years and Over, by Race (Tables C21001B-I), American Community Survey 5-Year Estimates 2020-2024, Idaho counties. Retrieved 2026-12-19 via the Census Bureau Data API. Accessed via the Corpus Initiative, ID us-id-census-acs5-c21001-race-2024."
+    },
+    {
+      "@id": "https://corpusinitiative.com/datasets/us/id/ed-crdc-civil-rights-schools/",
+      "@type": "dcat:Dataset",
+      "dct:identifier": "us-id-ed-crdc",
+      "dct:title": "Idaho schools: discipline, advanced courses and staffing by race and ethnicity (Civil Rights Data Collection, 2023-24)",
+      "dct:publisher": "U.S. Department of Education, Office for Civil Rights",
+      "dct:license": "https://www.ed.gov/laws-and-policy/civil-rights-laws/civil-rights-data-collection-crdc/civil-rights-data/civil-rights-data-collection-crdc-2021-22-school-year",
+      "dct:source": "https://civilrightsdata.ed.gov/",
+      "dcat:keyword": [
+        "Idaho",
+        "schools",
+        "discipline",
+        "civil rights",
+        "advanced placement",
+        "race",
+        "ethnicity"
+      ],
+      "dct:bibliographicCitation": "U.S. Department of Education, Office for Civil Rights. Civil Rights Data Collection, 2023-24, Idaho. Retrieved [date of retrieval] from https://civilrightsdata.ed.gov/data. Accessed via the Corpus Initiative, ID us-id-ed-crdc."
+    },
+    {
+      "@id": "https://corpusinitiative.com/datasets/us/id/fbi-hate-crime-statistics/",
+      "@type": "dcat:Dataset",
+      "dct:identifier": "us-id-fbi-hate-crime",
+      "dct:title": "Idaho hate crime incidents by bias motivation (FBI Hate Crime Statistics)",
+      "dct:publisher": "Federal Bureau of Investigation, Uniform Crime Reporting Program",
+      "dct:license": "https://catalog.data.gov/dataset/hate-crime-statistics",
+      "dct:source": "https://catalog.data.gov/dataset/hate-crime-statistics",
+      "dcat:keyword": [
+        "Idaho",
+        "hate crime",
+        "bias",
+        "FBI",
+        "civil rights"
+      ],
+      "dct:bibliographicCitation": "Federal Bureau of Investigation. Hate Crime Statistics, Idaho, {year}. Uniform Crime Reporting Program. Retrieved [date of retrieval] from https://cde.ucr.cjis.gov/. Accessed via the Corpus Initiative, ID us-id-fbi-hate-crime."
+    },
+    {
+      "@id": "https://corpusinitiative.com/datasets/us/id/ffiec-hmda-mortgage-lending/",
+      "@type": "dcat:Dataset",
+      "dct:identifier": "us-id-ffiec-hmda",
+      "dct:title": "Idaho mortgage applications and lending decisions by race and ethnicity (HMDA, 2018 onward)",
+      "dct:publisher": "Consumer Financial Protection Bureau, on behalf of the FFIEC",
+      "dct:license": "https://catalog-old.data.gov/dataset/hmda-public-data-starting-in-2017",
+      "dct:source": "https://ffiec.cfpb.gov/data-publication/",
+      "dcat:keyword": [
+        "Idaho",
+        "HMDA",
+        "mortgage",
+        "lending",
+        "home ownership",
+        "race",
+        "ethnicity"
+      ],
+      "dct:bibliographicCitation": "Federal Financial Institutions Examination Council. Home Mortgage Disclosure Act (HMDA) Public Data, Idaho, {year}. Retrieved [date of retrieval] from https://ffiec.cfpb.gov/data-browser/. Accessed via the Corpus Initiative, ID us-id-ffiec-hmda."
+    },
+    {
+      "@id": "https://corpusinitiative.com/datasets/us/id/hud-chas-housing-problems/",
+      "@type": "dcat:Dataset",
+      "dct:identifier": "us-id-hud-chas",
+      "dct:title": "Idaho housing cost burden and housing problems by race and ethnicity (HUD CHAS)",
+      "dct:publisher": "U.S. Department of Housing and Urban Development, Office of Policy Development and Research",
+      "dct:license": "https://catalog.data.gov/dataset/acs-5yr-chas-estimate-data-by-county",
+      "dct:source": "https://www.huduser.gov/PORTAL/node/6536",
+      "dcat:keyword": [
+        "Idaho",
+        "CHAS",
+        "HUD",
+        "housing",
+        "cost burden",
+        "affordability",
+        "race",
+        "ethnicity"
+      ],
+      "dct:bibliographicCitation": "U.S. Department of Housing and Urban Development. Comprehensive Housing Affordability Strategy (CHAS) Data, Idaho, {vintage}. Retrieved [date of retrieval] from https://www.huduser.gov/portal/datasets/cp.html. Accessed via the Corpus Initiative, ID us-id-hud-chas."
+    },
+    {
+      "@id": "https://corpusinitiative.com/datasets/us/id/nces-ccd-school-enrollment/",
+      "@type": "dcat:Dataset",
+      "dct:identifier": "us-id-nces-ccd",
+      "dct:title": "Idaho public school enrollment by race and ethnicity, every school (NCES Common Core of Data)",
+      "dct:publisher": "National Center for Education Statistics",
+      "dct:license": "https://nces.ed.gov/help",
+      "dct:source": "https://nces.ed.gov/ccd/",
+      "dcat:keyword": [
+        "Idaho",
+        "schools",
+        "enrollment",
+        "K-12",
+        "NCES",
+        "race",
+        "ethnicity"
+      ],
+      "dct:bibliographicCitation": "U.S. Department of Education, National Center for Education Statistics. Common Core of Data (CCD), Public Elementary/Secondary School Universe Survey, Idaho, {year}. Retrieved [date of retrieval] from https://nces.ed.gov/ccd/. Accessed via the Corpus Initiative, ID us-id-nces-ccd."
+    },
+    {
+      "@id": "https://corpusinitiative.com/datasets/us/id/usda-agcensus-2022-producer-race/",
+      "@type": "dcat:Dataset",
+      "dct:identifier": "us-id-usda-agcensus-2022-race",
+      "dct:title": "Idaho farmers and ranchers by race, ethnicity and sex (2022 Census of Agriculture)",
+      "dct:publisher": "USDA National Agricultural Statistics Service",
+      "dct:license": "https://usda.gov/policies-and-links",
+      "dct:source": "https://www.nass.usda.gov/Publications/AgCensus/2022/",
+      "dcat:keyword": [
+        "Idaho",
+        "agriculture",
+        "farmers",
+        "ranchers",
+        "Census of Agriculture",
+        "race",
+        "ethnicity"
+      ],
+      "dct:bibliographicCitation": "U.S. Department of Agriculture, National Agricultural Statistics Service. 2022 Census of Agriculture, Race, Ethnicity and Gender Profiles: Idaho. Retrieved [date of retrieval] from https://www.nass.usda.gov/Publications/AgCensus/2022/. Accessed via the Corpus Initiative, ID us-id-usda-agcensus-2022-race."
+    },
+    {
+      "@id": "https://corpusinitiative.com/datasets/us/wy/census-2020-race-ethnicity-tracts/",
+      "@type": "dcat:Dataset",
+      "dct:identifier": "us-wy-census-2020-pl-p2",
+      "dct:title": "Wyoming counties and census tracts: Hispanic or Latino origin by race (2020 Census, full count)",
+      "dct:publisher": "U.S. Census Bureau",
+      "dct:license": "https://census.gov/data/developers/terms-of-service.html",
+      "dct:source": "https://www.census.gov/programs-surveys/decennial-census/about/rdo/summary-files.html",
+      "dcat:keyword": [
+        "Wyoming",
+        "2020 Census",
+        "redistricting",
+        "race",
+        "ethnicity",
+        "tract",
+        "full count"
+      ],
+      "dct:bibliographicCitation": "U.S. Census Bureau. (2021). Hispanic or Latino, and Not Hispanic or Latino by Race (Table P2), 2020 Census Redistricting Data (P.L. 94-171), Wyoming census tracts. Retrieved 2026-12-19 via the Census Bureau Data API. Accessed via the Corpus Initiative, ID us-wy-census-2020-pl-p2."
+    },
+    {
+      "@id": "https://corpusinitiative.com/datasets/us/wy/census-acs5-age-sex-by-race-2024/",
+      "@type": "dcat:Dataset",
+      "dct:identifier": "us-wy-census-acs5-b01001-race-2024",
+      "dct:title": "Wyoming counties: age and sex by race and Hispanic origin (ACS 5-year, 2020-2024)",
+      "dct:publisher": "U.S. Census Bureau",
+      "dct:license": "https://census.gov/data/developers/terms-of-service.html",
+      "dct:source": "https://www.census.gov/programs-surveys/acs",
+      "dcat:keyword": [
+        "Wyoming",
+        "ACS",
+        "county",
+        "age",
+        "sex",
+        "race",
+        "ethnicity"
+      ],
+      "dct:bibliographicCitation": "U.S. Census Bureau. (2026). Sex by Age, by Race (Tables B01001B-I), American Community Survey 5-Year Estimates 2020-2024, Wyoming counties. Retrieved 2026-12-19 via the Census Bureau Data API. Accessed via the Corpus Initiative, ID us-wy-census-acs5-b01001-race-2024."
+    },
+    {
+      "@id": "https://corpusinitiative.com/datasets/us/wy/census-acs5-asian-groups-2024/",
+      "@type": "dcat:Dataset",
+      "dct:identifier": "us-wy-census-acs5-b02015-b02018-2024",
+      "dct:title": "Wyoming counties: Asian communities by group (Chinese, Vietnamese, Filipino and more) (ACS 5-year, 2020-2024)",
+      "dct:publisher": "U.S. Census Bureau",
+      "dct:license": "https://census.gov/data/developers/terms-of-service.html",
+      "dct:source": "https://www.census.gov/programs-surveys/acs",
+      "dcat:keyword": [
+        "Wyoming",
+        "ACS",
+        "county",
+        "Asian",
+        "Vietnamese",
+        "Chinese",
+        "Filipino"
+      ],
+      "dct:bibliographicCitation": "U.S. Census Bureau. (2026). Asian Alone, and Alone or in Any Combination, by Selected Groups (Tables B02015, B02018), American Community Survey 5-Year Estimates 2020-2024, Wyoming counties. Retrieved 2026-12-19 via the Census Bureau Data API. Accessed via the Corpus Initiative, ID us-wy-census-acs5-b02015-b02018-2024."
+    },
+    {
+      "@id": "https://corpusinitiative.com/datasets/us/wy/census-acs5-commute-by-race-2024/",
+      "@type": "dcat:Dataset",
+      "dct:identifier": "us-wy-census-acs5-b08105-race-2024",
+      "dct:title": "Wyoming counties: how people get to work, by race and Hispanic origin (ACS 5-year, 2020-2024)",
+      "dct:publisher": "U.S. Census Bureau",
+      "dct:license": "https://census.gov/data/developers/terms-of-service.html",
+      "dct:source": "https://www.census.gov/programs-surveys/acs",
+      "dcat:keyword": [
+        "Wyoming",
+        "ACS",
+        "county",
+        "commuting",
+        "transit",
+        "race",
+        "ethnicity"
+      ],
+      "dct:bibliographicCitation": "U.S. Census Bureau. (2026). Means of Transportation to Work, by Race (Tables B08105B-I), American Community Survey 5-Year Estimates 2020-2024, Wyoming counties. Retrieved 2026-12-19 via the Census Bureau Data API. Accessed via the Corpus Initiative, ID us-wy-census-acs5-b08105-race-2024."
+    },
+    {
+      "@id": "https://corpusinitiative.com/datasets/us/wy/census-acs5-disability-by-race-2024/",
+      "@type": "dcat:Dataset",
+      "dct:identifier": "us-wy-census-acs5-b18101-race-2024",
+      "dct:title": "Wyoming counties: disability status by race and Hispanic origin (ACS 5-year, 2020-2024)",
+      "dct:publisher": "U.S. Census Bureau",
+      "dct:license": "https://census.gov/data/developers/terms-of-service.html",
+      "dct:source": "https://www.census.gov/programs-surveys/acs",
+      "dcat:keyword": [
+        "Wyoming",
+        "ACS",
+        "county",
+        "disability",
+        "race",
+        "ethnicity"
+      ],
+      "dct:bibliographicCitation": "U.S. Census Bureau. (2026). Age by Disability Status, by Race (Tables B18101B-I), American Community Survey 5-Year Estimates 2020-2024, Wyoming counties. Retrieved 2026-12-19 via the Census Bureau Data API. Accessed via the Corpus Initiative, ID us-wy-census-acs5-b18101-race-2024."
+    },
+    {
+      "@id": "https://corpusinitiative.com/datasets/us/wy/census-acs5-education-by-race-2024/",
+      "@type": "dcat:Dataset",
+      "dct:identifier": "us-wy-census-acs5-c15002-2024",
+      "dct:title": "Wyoming counties: educational attainment by race and Hispanic origin (ACS 5-year, 2020-2024)",
+      "dct:publisher": "U.S. Census Bureau",
+      "dct:license": "https://census.gov/data/developers/terms-of-service.html",
+      "dct:source": "https://www.census.gov/programs-surveys/acs",
+      "dcat:keyword": [
+        "Wyoming",
+        "ACS",
+        "county",
+        "race",
+        "ethnicity",
+        "education"
+      ],
+      "dct:bibliographicCitation": "U.S. Census Bureau. (2026). Sex by Educational Attainment for the Population 25 Years and Over, by Race (Tables C15002B-I), American Community Survey 5-Year Estimates 2020-2024, Wyoming counties. Retrieved 2026-12-19 via the Census Bureau Data API. Accessed via the Corpus Initiative, ID us-wy-census-acs5-c15002-2024."
+    },
+    {
+      "@id": "https://corpusinitiative.com/datasets/us/wy/census-acs5-employment-by-race-2024/",
+      "@type": "dcat:Dataset",
+      "dct:identifier": "us-wy-census-acs5-c23002-race-2024",
+      "dct:title": "Wyoming counties: employment status by race and Hispanic origin (ACS 5-year, 2020-2024)",
+      "dct:publisher": "U.S. Census Bureau",
+      "dct:license": "https://census.gov/data/developers/terms-of-service.html",
+      "dct:source": "https://www.census.gov/programs-surveys/acs",
+      "dcat:keyword": [
+        "Wyoming",
+        "ACS",
+        "county",
+        "employment",
+        "unemployment",
+        "labor force",
+        "race",
+        "ethnicity"
+      ],
+      "dct:bibliographicCitation": "U.S. Census Bureau. (2026). Sex by Age by Employment Status for the Population 16 Years and Over, by Race (Tables C23002B-I), American Community Survey 5-Year Estimates 2020-2024, Wyoming counties. Retrieved 2026-12-19 via the Census Bureau Data API. Accessed via the Corpus Initiative, ID us-wy-census-acs5-c23002-race-2024."
+    },
+    {
+      "@id": "https://corpusinitiative.com/datasets/us/wy/census-acs5-health-insurance-by-race-2024/",
+      "@type": "dcat:Dataset",
+      "dct:identifier": "us-wy-census-acs5-c27001-2024",
+      "dct:title": "Wyoming counties: health insurance coverage by race and Hispanic origin (ACS 5-year, 2020-2024)",
+      "dct:publisher": "U.S. Census Bureau",
+      "dct:license": "https://census.gov/data/developers/terms-of-service.html",
+      "dct:source": "https://www.census.gov/programs-surveys/acs",
+      "dcat:keyword": [
+        "Wyoming",
+        "ACS",
+        "county",
+        "race",
+        "ethnicity",
+        "health"
+      ],
+      "dct:bibliographicCitation": "U.S. Census Bureau. (2026). Health Insurance Coverage Status by Age, by Race (Tables C27001B-I), American Community Survey 5-Year Estimates 2020-2024, Wyoming counties. Retrieved 2026-12-19 via the Census Bureau Data API. Accessed via the Corpus Initiative, ID us-wy-census-acs5-c27001-2024."
+    },
+    {
+      "@id": "https://corpusinitiative.com/datasets/us/wy/census-acs5-hispanic-origin-groups-2024/",
+      "@type": "dcat:Dataset",
+      "dct:identifier": "us-wy-census-acs5-b03001-2024",
+      "dct:title": "Wyoming counties: Hispanic or Latino population by specific origin (Mexican, Puerto Rican, Central and South American) (ACS 5-year, 2020-2024)",
+      "dct:publisher": "U.S. Census Bureau",
+      "dct:license": "https://census.gov/data/developers/terms-of-service.html",
+      "dct:source": "https://www.census.gov/programs-surveys/acs",
+      "dcat:keyword": [
+        "Wyoming",
+        "ACS",
+        "county",
+        "Hispanic",
+        "Latino",
+        "Mexican",
+        "South American",
+        "Central American"
+      ],
+      "dct:bibliographicCitation": "U.S. Census Bureau. (2026). Hispanic or Latino Origin by Specific Origin (Table B03001), American Community Survey 5-Year Estimates 2020-2024, Wyoming counties. Retrieved 2026-12-19 via the Census Bureau Data API. Accessed via the Corpus Initiative, ID us-wy-census-acs5-b03001-2024."
+    },
+    {
+      "@id": "https://corpusinitiative.com/datasets/us/wy/census-acs5-hispanic-race-2024/",
+      "@type": "dcat:Dataset",
+      "dct:identifier": "us-wy-census-acs5-b03002-2024",
+      "dct:title": "Wyoming counties: Hispanic or Latino origin by race (ACS 5-year, 2020-2024)",
+      "dct:publisher": "U.S. Census Bureau",
+      "dct:license": "https://census.gov/data/developers/terms-of-service.html",
+      "dct:source": "https://www.census.gov/programs-surveys/acs",
+      "dcat:keyword": [
+        "Wyoming",
+        "race",
+        "ethnicity",
+        "Hispanic",
+        "Latino",
+        "Native American",
+        "Pacific Islander",
+        "county",
+        "ACS"
+      ],
+      "dct:bibliographicCitation": "U.S. Census Bureau. (2026). Hispanic or Latino Origin by Race (Table B03002), American Community Survey 5-Year Estimates 2020-2024, Wyoming counties. Retrieved 2026-12-19 via the Census Bureau Data API. Accessed via the Corpus Initiative, ID us-wy-census-acs5-b03002-2024."
+    },
+    {
+      "@id": "https://corpusinitiative.com/datasets/us/wy/census-acs5-housing-tenure-by-race-2024/",
+      "@type": "dcat:Dataset",
+      "dct:identifier": "us-wy-census-acs5-b25003-2024",
+      "dct:title": "Wyoming counties: homeowners and renters by race and Hispanic origin (ACS 5-year, 2020-2024)",
+      "dct:publisher": "U.S. Census Bureau",
+      "dct:license": "https://census.gov/data/developers/terms-of-service.html",
+      "dct:source": "https://www.census.gov/programs-surveys/acs",
+      "dcat:keyword": [
+        "Wyoming",
+        "ACS",
+        "county",
+        "race",
+        "ethnicity",
+        "housing"
+      ],
+      "dct:bibliographicCitation": "U.S. Census Bureau. (2026). Tenure by Race of Householder (Tables B25003B-I), American Community Survey 5-Year Estimates 2020-2024, Wyoming counties. Retrieved 2026-12-19 via the Census Bureau Data API. Accessed via the Corpus Initiative, ID us-wy-census-acs5-b25003-2024."
+    },
+    {
+      "@id": "https://corpusinitiative.com/datasets/us/wy/census-acs5-income-by-race-2024/",
+      "@type": "dcat:Dataset",
+      "dct:identifier": "us-wy-census-acs5-b19013-2024",
+      "dct:title": "Wyoming counties: median household income by race and Hispanic origin (ACS 5-year, 2020-2024)",
+      "dct:publisher": "U.S. Census Bureau",
+      "dct:license": "https://census.gov/data/developers/terms-of-service.html",
+      "dct:source": "https://www.census.gov/programs-surveys/acs",
+      "dcat:keyword": [
+        "Wyoming",
+        "ACS",
+        "county",
+        "race",
+        "ethnicity",
+        "economic"
+      ],
+      "dct:bibliographicCitation": "U.S. Census Bureau. (2026). Median Household Income by Race of Householder (Tables B19013B-I), American Community Survey 5-Year Estimates 2020-2024, Wyoming counties. Retrieved 2026-12-19 via the Census Bureau Data API. Accessed via the Corpus Initiative, ID us-wy-census-acs5-b19013-2024."
+    },
+    {
+      "@id": "https://corpusinitiative.com/datasets/us/wy/census-acs5-internet-by-race-2024/",
+      "@type": "dcat:Dataset",
+      "dct:identifier": "us-wy-census-acs5-b28009-race-2024",
+      "dct:title": "Wyoming counties: computer and internet access by race and Hispanic origin (ACS 5-year, 2020-2024)",
+      "dct:publisher": "U.S. Census Bureau",
+      "dct:license": "https://census.gov/data/developers/terms-of-service.html",
+      "dct:source": "https://www.census.gov/programs-surveys/acs",
+      "dcat:keyword": [
+        "Wyoming",
+        "ACS",
+        "county",
+        "internet",
+        "broadband",
+        "digital divide",
+        "race",
+        "ethnicity"
+      ],
+      "dct:bibliographicCitation": "U.S. Census Bureau. (2026). Presence of a Computer and Type of Internet Subscription in Household, by Race of Householder (Tables B28009B-I), American Community Survey 5-Year Estimates 2020-2024, Wyoming counties. Retrieved 2026-12-19 via the Census Bureau Data API. Accessed via the Corpus Initiative, ID us-wy-census-acs5-b28009-race-2024."
+    },
+    {
+      "@id": "https://corpusinitiative.com/datasets/us/wy/census-acs5-language-at-home-2024/",
+      "@type": "dcat:Dataset",
+      "dct:identifier": "us-wy-census-acs5-c16001-2024",
+      "dct:title": "Wyoming counties: language spoken at home and English ability (ACS 5-year, 2020-2024)",
+      "dct:publisher": "U.S. Census Bureau",
+      "dct:license": "https://census.gov/data/developers/terms-of-service.html",
+      "dct:source": "https://www.census.gov/programs-surveys/acs",
+      "dcat:keyword": [
+        "Wyoming",
+        "ACS",
+        "county",
+        "race",
+        "ethnicity",
+        "language",
+        "cultural"
+      ],
+      "dct:bibliographicCitation": "U.S. Census Bureau. (2026). Language Spoken at Home for the Population 5 Years and Over (Tables C16001), American Community Survey 5-Year Estimates 2020-2024, Wyoming counties. Retrieved 2026-12-19 via the Census Bureau Data API. Accessed via the Corpus Initiative, ID us-wy-census-acs5-c16001-2024."
+    },
+    {
+      "@id": "https://corpusinitiative.com/datasets/us/wy/census-acs5-nativity-citizenship-2024/",
+      "@type": "dcat:Dataset",
+      "dct:identifier": "us-wy-census-acs5-b05001-2024",
+      "dct:title": "Wyoming counties: nativity and citizenship (ACS 5-year, 2020-2024)",
+      "dct:publisher": "U.S. Census Bureau",
+      "dct:license": "https://census.gov/data/developers/terms-of-service.html",
+      "dct:source": "https://www.census.gov/programs-surveys/acs",
+      "dcat:keyword": [
+        "Wyoming",
+        "ACS",
+        "county",
+        "race",
+        "ethnicity",
+        "civic",
+        "social"
+      ],
+      "dct:bibliographicCitation": "U.S. Census Bureau. (2026). Nativity and Citizenship Status in the United States (Tables B05001), American Community Survey 5-Year Estimates 2020-2024, Wyoming counties. Retrieved 2026-12-19 via the Census Bureau Data API. Accessed via the Corpus Initiative, ID us-wy-census-acs5-b05001-2024."
+    },
+    {
+      "@id": "https://corpusinitiative.com/datasets/us/wy/census-acs5-nativity-citizenship-by-race-2024/",
+      "@type": "dcat:Dataset",
+      "dct:identifier": "us-wy-census-acs5-b05003-race-2024",
+      "dct:title": "Wyoming counties: nativity and citizenship by race and Hispanic origin (ACS 5-year, 2020-2024)",
+      "dct:publisher": "U.S. Census Bureau",
+      "dct:license": "https://census.gov/data/developers/terms-of-service.html",
+      "dct:source": "https://www.census.gov/programs-surveys/acs",
+      "dcat:keyword": [
+        "Wyoming",
+        "ACS",
+        "county",
+        "immigrants",
+        "citizenship",
+        "nativity",
+        "race",
+        "ethnicity"
+      ],
+      "dct:bibliographicCitation": "U.S. Census Bureau. (2026). Sex by Age by Nativity and Citizenship Status, by Race (Tables B05003B-I), American Community Survey 5-Year Estimates 2020-2024, Wyoming counties. Retrieved 2026-12-19 via the Census Bureau Data API. Accessed via the Corpus Initiative, ID us-wy-census-acs5-b05003-race-2024."
+    },
+    {
+      "@id": "https://corpusinitiative.com/datasets/us/wy/census-acs5-pacific-islander-groups-2024/",
+      "@type": "dcat:Dataset",
+      "dct:identifier": "us-wy-census-acs5-b02016-b02019-2024",
+      "dct:title": "Wyoming counties: Pacific Islander communities by group (Tongan, Samoan, Native Hawaiian and more) (ACS 5-year, 2020-2024)",
+      "dct:publisher": "U.S. Census Bureau",
+      "dct:license": "https://census.gov/data/developers/terms-of-service.html",
+      "dct:source": "https://www.census.gov/programs-surveys/acs",
+      "dcat:keyword": [
+        "Wyoming",
+        "ACS",
+        "county",
+        "Pacific Islander",
+        "Tongan",
+        "Samoan",
+        "Native Hawaiian"
+      ],
+      "dct:bibliographicCitation": "U.S. Census Bureau. (2026). Native Hawaiian and Other Pacific Islander Alone, and Alone or in Any Combination, by Selected Groups (Tables B02016, B02019), American Community Survey 5-Year Estimates 2020-2024, Wyoming counties. Retrieved 2026-12-19 via the Census Bureau Data API. Accessed via the Corpus Initiative, ID us-wy-census-acs5-b02016-b02019-2024."
+    },
+    {
+      "@id": "https://corpusinitiative.com/datasets/us/wy/census-acs5-poverty-by-race-2024/",
+      "@type": "dcat:Dataset",
+      "dct:identifier": "us-wy-census-acs5-b17001-2024",
+      "dct:title": "Wyoming counties: poverty status by race and Hispanic origin (ACS 5-year, 2020-2024)",
+      "dct:publisher": "U.S. Census Bureau",
+      "dct:license": "https://census.gov/data/developers/terms-of-service.html",
+      "dct:source": "https://www.census.gov/programs-surveys/acs",
+      "dcat:keyword": [
+        "Wyoming",
+        "ACS",
+        "county",
+        "race",
+        "ethnicity",
+        "economic",
+        "social"
+      ],
+      "dct:bibliographicCitation": "U.S. Census Bureau. (2026). Poverty Status in the Past 12 Months by Sex by Age, by Race (Tables B17001B-I), American Community Survey 5-Year Estimates 2020-2024, Wyoming counties. Retrieved 2026-12-19 via the Census Bureau Data API. Accessed via the Corpus Initiative, ID us-wy-census-acs5-b17001-2024."
+    },
+    {
+      "@id": "https://corpusinitiative.com/datasets/us/wy/census-acs5-veterans-by-race-2024/",
+      "@type": "dcat:Dataset",
+      "dct:identifier": "us-wy-census-acs5-c21001-race-2024",
+      "dct:title": "Wyoming counties: veteran status by race and Hispanic origin (ACS 5-year, 2020-2024)",
+      "dct:publisher": "U.S. Census Bureau",
+      "dct:license": "https://census.gov/data/developers/terms-of-service.html",
+      "dct:source": "https://www.census.gov/programs-surveys/acs",
+      "dcat:keyword": [
+        "Wyoming",
+        "ACS",
+        "county",
+        "veterans",
+        "race",
+        "ethnicity"
+      ],
+      "dct:bibliographicCitation": "U.S. Census Bureau. (2026). Sex by Age by Veteran Status for the Civilian Population 18 Years and Over, by Race (Tables C21001B-I), American Community Survey 5-Year Estimates 2020-2024, Wyoming counties. Retrieved 2026-12-19 via the Census Bureau Data API. Accessed via the Corpus Initiative, ID us-wy-census-acs5-c21001-race-2024."
+    },
+    {
+      "@id": "https://corpusinitiative.com/datasets/us/wy/ed-crdc-civil-rights-schools/",
+      "@type": "dcat:Dataset",
+      "dct:identifier": "us-wy-ed-crdc",
+      "dct:title": "Wyoming schools: discipline, advanced courses and staffing by race and ethnicity (Civil Rights Data Collection, 2023-24)",
+      "dct:publisher": "U.S. Department of Education, Office for Civil Rights",
+      "dct:license": "https://www.ed.gov/laws-and-policy/civil-rights-laws/civil-rights-data-collection-crdc/civil-rights-data/civil-rights-data-collection-crdc-2021-22-school-year",
+      "dct:source": "https://civilrightsdata.ed.gov/",
+      "dcat:keyword": [
+        "Wyoming",
+        "schools",
+        "discipline",
+        "civil rights",
+        "advanced placement",
+        "race",
+        "ethnicity"
+      ],
+      "dct:bibliographicCitation": "U.S. Department of Education, Office for Civil Rights. Civil Rights Data Collection, 2023-24, Wyoming. Retrieved [date of retrieval] from https://civilrightsdata.ed.gov/data. Accessed via the Corpus Initiative, ID us-wy-ed-crdc."
+    },
+    {
+      "@id": "https://corpusinitiative.com/datasets/us/wy/fbi-hate-crime-statistics/",
+      "@type": "dcat:Dataset",
+      "dct:identifier": "us-wy-fbi-hate-crime",
+      "dct:title": "Wyoming hate crime incidents by bias motivation (FBI Hate Crime Statistics)",
+      "dct:publisher": "Federal Bureau of Investigation, Uniform Crime Reporting Program",
+      "dct:license": "https://catalog.data.gov/dataset/hate-crime-statistics",
+      "dct:source": "https://catalog.data.gov/dataset/hate-crime-statistics",
+      "dcat:keyword": [
+        "Wyoming",
+        "hate crime",
+        "bias",
+        "FBI",
+        "civil rights"
+      ],
+      "dct:bibliographicCitation": "Federal Bureau of Investigation. Hate Crime Statistics, Wyoming, {year}. Uniform Crime Reporting Program. Retrieved [date of retrieval] from https://cde.ucr.cjis.gov/. Accessed via the Corpus Initiative, ID us-wy-fbi-hate-crime."
+    },
+    {
+      "@id": "https://corpusinitiative.com/datasets/us/wy/ffiec-hmda-mortgage-lending/",
+      "@type": "dcat:Dataset",
+      "dct:identifier": "us-wy-ffiec-hmda",
+      "dct:title": "Wyoming mortgage applications and lending decisions by race and ethnicity (HMDA, 2018 onward)",
+      "dct:publisher": "Consumer Financial Protection Bureau, on behalf of the FFIEC",
+      "dct:license": "https://catalog-old.data.gov/dataset/hmda-public-data-starting-in-2017",
+      "dct:source": "https://ffiec.cfpb.gov/data-publication/",
+      "dcat:keyword": [
+        "Wyoming",
+        "HMDA",
+        "mortgage",
+        "lending",
+        "home ownership",
+        "race",
+        "ethnicity"
+      ],
+      "dct:bibliographicCitation": "Federal Financial Institutions Examination Council. Home Mortgage Disclosure Act (HMDA) Public Data, Wyoming, {year}. Retrieved [date of retrieval] from https://ffiec.cfpb.gov/data-browser/. Accessed via the Corpus Initiative, ID us-wy-ffiec-hmda."
+    },
+    {
+      "@id": "https://corpusinitiative.com/datasets/us/wy/hud-chas-housing-problems/",
+      "@type": "dcat:Dataset",
+      "dct:identifier": "us-wy-hud-chas",
+      "dct:title": "Wyoming housing cost burden and housing problems by race and ethnicity (HUD CHAS)",
+      "dct:publisher": "U.S. Department of Housing and Urban Development, Office of Policy Development and Research",
+      "dct:license": "https://catalog.data.gov/dataset/acs-5yr-chas-estimate-data-by-county",
+      "dct:source": "https://www.huduser.gov/PORTAL/node/6536",
+      "dcat:keyword": [
+        "Wyoming",
+        "CHAS",
+        "HUD",
+        "housing",
+        "cost burden",
+        "affordability",
+        "race",
+        "ethnicity"
+      ],
+      "dct:bibliographicCitation": "U.S. Department of Housing and Urban Development. Comprehensive Housing Affordability Strategy (CHAS) Data, Wyoming, {vintage}. Retrieved [date of retrieval] from https://www.huduser.gov/portal/datasets/cp.html. Accessed via the Corpus Initiative, ID us-wy-hud-chas."
+    },
+    {
+      "@id": "https://corpusinitiative.com/datasets/us/wy/nces-ccd-school-enrollment/",
+      "@type": "dcat:Dataset",
+      "dct:identifier": "us-wy-nces-ccd",
+      "dct:title": "Wyoming public school enrollment by race and ethnicity, every school (NCES Common Core of Data)",
+      "dct:publisher": "National Center for Education Statistics",
+      "dct:license": "https://nces.ed.gov/help",
+      "dct:source": "https://nces.ed.gov/ccd/",
+      "dcat:keyword": [
+        "Wyoming",
+        "schools",
+        "enrollment",
+        "K-12",
+        "NCES",
+        "race",
+        "ethnicity"
+      ],
+      "dct:bibliographicCitation": "U.S. Department of Education, National Center for Education Statistics. Common Core of Data (CCD), Public Elementary/Secondary School Universe Survey, Wyoming, {year}. Retrieved [date of retrieval] from https://nces.ed.gov/ccd/. Accessed via the Corpus Initiative, ID us-wy-nces-ccd."
+    },
+    {
+      "@id": "https://corpusinitiative.com/datasets/us/wy/usda-agcensus-2022-producer-race/",
+      "@type": "dcat:Dataset",
+      "dct:identifier": "us-wy-usda-agcensus-2022-race",
+      "dct:title": "Wyoming farmers and ranchers by race, ethnicity and sex (2022 Census of Agriculture)",
+      "dct:publisher": "USDA National Agricultural Statistics Service",
+      "dct:license": "https://usda.gov/policies-and-links",
+      "dct:source": "https://www.nass.usda.gov/Publications/AgCensus/2022/",
+      "dcat:keyword": [
+        "Wyoming",
+        "agriculture",
+        "farmers",
+        "ranchers",
+        "Census of Agriculture",
+        "race",
+        "ethnicity"
+      ],
+      "dct:bibliographicCitation": "U.S. Department of Agriculture, National Agricultural Statistics Service. 2022 Census of Agriculture, Race, Ethnicity and Gender Profiles: Wyoming. Retrieved [date of retrieval] from https://www.nass.usda.gov/Publications/AgCensus/2022/. Accessed via the Corpus Initiative, ID us-wy-usda-agcensus-2022-race."
+    }
+  ]
+}

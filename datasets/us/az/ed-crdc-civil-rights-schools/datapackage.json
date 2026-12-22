@@ -1,0 +1,30 @@
+{
+  "name": "us-az-ed-crdc",
+  "title": "Arizona schools: discipline, advanced courses and staffing by race and ethnicity (Civil Rights Data Collection, 2023-24)",
+  "description": "For every Arizona public school: suspensions, expulsions, arrests, chronic absence, advanced courses, gifted programs and English learner services, each broken down by race, ethnicity, sex, disability and English learner status. Collected by the U.S. Department of Education's Office for Civil Rights.",
+  "homepage": "https://corpusinitiative.com/datasets/us/az/ed-crdc-civil-rights-schools/",
+  "licenses": [
+    {
+      "name": "LicenseRef-US-Government-Public-Domain",
+      "path": "https://www.ed.gov/laws-and-policy/civil-rights-laws/civil-rights-data-collection-crdc/civil-rights-data/civil-rights-data-collection-crdc-2021-22-school-year",
+      "title": "U.S. federal government work, public domain (17 U.S.C. 105)"
+    }
+  ],
+  "sources": [
+    {
+      "title": "U.S. Department of Education, Office for Civil Rights",
+      "path": "https://civilrightsdata.ed.gov/"
+    }
+  ],
+  "citation": "U.S. Department of Education, Office for Civil Rights. Civil Rights Data Collection, 2023-24, Arizona. Retrieved [date of retrieval] from https://civilrightsdata.ed.gov/data. Accessed via the Corpus Initiative, ID us-az-ed-crdc.",
+  "keywords": [
+    "Arizona",
+    "schools",
+    "discipline",
+    "civil rights",
+    "advanced placement",
+    "race",
+    "ethnicity"
+  ],
+  "resources": []
+}

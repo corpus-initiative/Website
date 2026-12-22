@@ -1,0 +1,28 @@
+corpus_source_id,level,geoid,place,table,variable,label,group,estimate,margin_of_error
+us-co-census-acs5-b02016-b02019-2024,state,08,Colorado,B02016,B02016_001E,Estimate!!Total:,,8887,767
+us-co-census-acs5-b02016-b02019-2024,state,08,Colorado,B02016,B02016_002E,Estimate!!Total:!!Polynesian:!!Native Hawaiian,,2328,444
+us-co-census-acs5-b02016-b02019-2024,state,08,Colorado,B02016,B02016_003E,Estimate!!Total:!!Polynesian:!!Samoan,,1361,488
+us-co-census-acs5-b02016-b02019-2024,state,08,Colorado,B02016,B02016_004E,Estimate!!Total:!!Polynesian:!!Tongan,,194,214
+us-co-census-acs5-b02016-b02019-2024,state,08,Colorado,B02016,B02016_005E,Estimate!!Total:!!Polynesian:!!Other Polynesian,,143,212
+us-co-census-acs5-b02016-b02019-2024,state,08,Colorado,B02016,B02016_006E,Estimate!!Total:!!Micronesian:!!Chamorro,,2416,616
+us-co-census-acs5-b02016-b02019-2024,state,08,Colorado,B02016,B02016_007E,Estimate!!Total:!!Micronesian:!!Chuukese,,574,288
+us-co-census-acs5-b02016-b02019-2024,state,08,Colorado,B02016,B02016_008E,Estimate!!Total:!!Micronesian:!!Guamanian,,174,256
+us-co-census-acs5-b02016-b02019-2024,state,08,Colorado,B02016,B02016_009E,Estimate!!Total:!!Micronesian:!!Marshallese,,208,241
+us-co-census-acs5-b02016-b02019-2024,state,08,Colorado,B02016,B02016_010E,Estimate!!Total:!!Micronesian:!!Other Micronesian,,361,270
+us-co-census-acs5-b02016-b02019-2024,state,08,Colorado,B02016,B02016_011E,Estimate!!Total:!!Melanesian:!!Fijian,,74,200
+us-co-census-acs5-b02016-b02019-2024,state,08,Colorado,B02016,B02016_012E,Estimate!!Total:!!Melanesian:!!Other Melanesian,,97,220
+us-co-census-acs5-b02016-b02019-2024,state,08,Colorado,B02016,B02016_013E,"Estimate!!Total:!!Other Native Hawaiian and Other Pacific Islander, not specified",,840,328
+us-co-census-acs5-b02016-b02019-2024,state,08,Colorado,B02016,B02016_014E,Estimate!!Total:!!Two or more Native Hawaiian and Other Pacific Islander,,117,196
+us-co-census-acs5-b02016-b02019-2024,state,08,Colorado,B02019,B02019_001E,Estimate!!Total Groups Tallied:,,25333,1486
+us-co-census-acs5-b02016-b02019-2024,state,08,Colorado,B02019,B02019_002E,Estimate!!Total Groups Tallied:!!Polynesian:!!Native Hawaiian,,9706,1110
+us-co-census-acs5-b02016-b02019-2024,state,08,Colorado,B02019,B02019_003E,Estimate!!Total Groups Tallied:!!Polynesian:!!Samoan,,3040,692
+us-co-census-acs5-b02016-b02019-2024,state,08,Colorado,B02019,B02019_004E,Estimate!!Total Groups Tallied:!!Polynesian:!!Tongan,,607,308
+us-co-census-acs5-b02016-b02019-2024,state,08,Colorado,B02019,B02019_005E,Estimate!!Total Groups Tallied:!!Polynesian:!!Other Polynesian,,527,263
+us-co-census-acs5-b02016-b02019-2024,state,08,Colorado,B02019,B02019_006E,Estimate!!Total Groups Tallied:!!Micronesian:!!Chamorro,,3876,682
+us-co-census-acs5-b02016-b02019-2024,state,08,Colorado,B02019,B02019_007E,Estimate!!Total Groups Tallied:!!Micronesian:!!Chuukese,,574,288
+us-co-census-acs5-b02016-b02019-2024,state,08,Colorado,B02019,B02019_008E,Estimate!!Total Groups Tallied:!!Micronesian:!!Guamanian,,687,349
+us-co-census-acs5-b02016-b02019-2024,state,08,Colorado,B02019,B02019_009E,Estimate!!Total Groups Tallied:!!Micronesian:!!Marshallese,,208,241
+us-co-census-acs5-b02016-b02019-2024,state,08,Colorado,B02019,B02019_010E,Estimate!!Total Groups Tallied:!!Micronesian:!!Other Micronesian,,668,398
+us-co-census-acs5-b02016-b02019-2024,state,08,Colorado,B02019,B02019_011E,Estimate!!Total Groups Tallied:!!Melanesian:!!Fijian,,352,320
+us-co-census-acs5-b02016-b02019-2024,state,08,Colorado,B02019,B02019_012E,Estimate!!Total Groups Tallied:!!Melanesian:!!Other Melanesian,,265,278
+us-co-census-acs5-b02016-b02019-2024,state,08,Colorado,B02019,B02019_013E,"Estimate!!Total Groups Tallied:!!Other Native Hawaiian and Other Pacific Islander, not specified",,4823,969

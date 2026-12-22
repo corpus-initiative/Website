@@ -1,0 +1,25 @@
+corpus_source_id,level,geoid,place,table,variable,label,group,estimate,margin_of_error
+us-co-census-acs5-b25003-2024,state,08,Colorado,B25003B,B25003B_001E,Estimate!!Total:,Black or African American alone,89913,1836
+us-co-census-acs5-b25003-2024,state,08,Colorado,B25003B,B25003B_002E,Estimate!!Total:!!Owner occupied,Black or African American alone,37391,1419
+us-co-census-acs5-b25003-2024,state,08,Colorado,B25003B,B25003B_003E,Estimate!!Total:!!Renter occupied,Black or African American alone,52522,1927
+us-co-census-acs5-b25003-2024,state,08,Colorado,B25003C,B25003C_001E,Estimate!!Total:,American Indian and Alaska Native alone,22211,1172
+us-co-census-acs5-b25003-2024,state,08,Colorado,B25003C,B25003C_002E,Estimate!!Total:!!Owner occupied,American Indian and Alaska Native alone,11714,800
+us-co-census-acs5-b25003-2024,state,08,Colorado,B25003C,B25003C_003E,Estimate!!Total:!!Renter occupied,American Indian and Alaska Native alone,10497,862
+us-co-census-acs5-b25003-2024,state,08,Colorado,B25003D,B25003D_001E,Estimate!!Total:,Asian alone,67203,1352
+us-co-census-acs5-b25003-2024,state,08,Colorado,B25003D,B25003D_002E,Estimate!!Total:!!Owner occupied,Asian alone,43884,1219
+us-co-census-acs5-b25003-2024,state,08,Colorado,B25003D,B25003D_003E,Estimate!!Total:!!Renter occupied,Asian alone,23319,1061
+us-co-census-acs5-b25003-2024,state,08,Colorado,B25003E,B25003E_001E,Estimate!!Total:,Native Hawaiian and Other Pacific Islander alone,2763,378
+us-co-census-acs5-b25003-2024,state,08,Colorado,B25003E,B25003E_002E,Estimate!!Total:!!Owner occupied,Native Hawaiian and Other Pacific Islander alone,1408,281
+us-co-census-acs5-b25003-2024,state,08,Colorado,B25003E,B25003E_003E,Estimate!!Total:!!Renter occupied,Native Hawaiian and Other Pacific Islander alone,1355,319
+us-co-census-acs5-b25003-2024,state,08,Colorado,B25003F,B25003F_001E,Estimate!!Total:,Some other race alone,107567,2625
+us-co-census-acs5-b25003-2024,state,08,Colorado,B25003F,B25003F_002E,Estimate!!Total:!!Owner occupied,Some other race alone,59412,1935
+us-co-census-acs5-b25003-2024,state,08,Colorado,B25003F,B25003F_003E,Estimate!!Total:!!Renter occupied,Some other race alone,48155,2011
+us-co-census-acs5-b25003-2024,state,08,Colorado,B25003G,B25003G_001E,Estimate!!Total:,Two or more races,270904,3923
+us-co-census-acs5-b25003-2024,state,08,Colorado,B25003G,B25003G_002E,Estimate!!Total:!!Owner occupied,Two or more races,153800,3053
+us-co-census-acs5-b25003-2024,state,08,Colorado,B25003G,B25003G_003E,Estimate!!Total:!!Renter occupied,Two or more races,117104,3131
+us-co-census-acs5-b25003-2024,state,08,Colorado,B25003H,B25003H_001E,Estimate!!Total:,"White alone, not Hispanic or Latino",1702003,4382
+us-co-census-acs5-b25003-2024,state,08,Colorado,B25003H,B25003H_002E,Estimate!!Total:!!Owner occupied,"White alone, not Hispanic or Latino",1201820,4933
+us-co-census-acs5-b25003-2024,state,08,Colorado,B25003H,B25003H_003E,Estimate!!Total:!!Renter occupied,"White alone, not Hispanic or Latino",500183,4785
+us-co-census-acs5-b25003-2024,state,08,Colorado,B25003I,B25003I_001E,Estimate!!Total:,Hispanic or Latino,407307,3160
+us-co-census-acs5-b25003-2024,state,08,Colorado,B25003I,B25003I_002E,Estimate!!Total:!!Owner occupied,Hispanic or Latino,224312,3115
+us-co-census-acs5-b25003-2024,state,08,Colorado,B25003I,B25003I_003E,Estimate!!Total:!!Renter occupied,Hispanic or Latino,182995,3349

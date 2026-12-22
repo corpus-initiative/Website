@@ -1,0 +1,249 @@
+corpus_source_id,level,geoid,place,table,variable,label,group,estimate,margin_of_error
+us-wy-census-acs5-b01001-race-2024,state,56,Wyoming,B01001B,B01001B_001E,Estimate!!Total:,Black or African American alone,5129,473
+us-wy-census-acs5-b01001-race-2024,state,56,Wyoming,B01001B,B01001B_002E,Estimate!!Total:!!Male:,Black or African American alone,3060,397
+us-wy-census-acs5-b01001-race-2024,state,56,Wyoming,B01001B,B01001B_003E,Estimate!!Total:!!Male:!!Under 5 years,Black or African American alone,41,101
+us-wy-census-acs5-b01001-race-2024,state,56,Wyoming,B01001B,B01001B_004E,Estimate!!Total:!!Male:!!5 to 9 years,Black or African American alone,225,144
+us-wy-census-acs5-b01001-race-2024,state,56,Wyoming,B01001B,B01001B_005E,Estimate!!Total:!!Male:!!10 to 14 years,Black or African American alone,269,177
+us-wy-census-acs5-b01001-race-2024,state,56,Wyoming,B01001B,B01001B_006E,Estimate!!Total:!!Male:!!15 to 17 years,Black or African American alone,70,115
+us-wy-census-acs5-b01001-race-2024,state,56,Wyoming,B01001B,B01001B_007E,Estimate!!Total:!!Male:!!18 and 19 years,Black or African American alone,200,144
+us-wy-census-acs5-b01001-race-2024,state,56,Wyoming,B01001B,B01001B_008E,Estimate!!Total:!!Male:!!20 to 24 years,Black or African American alone,378,175
+us-wy-census-acs5-b01001-race-2024,state,56,Wyoming,B01001B,B01001B_009E,Estimate!!Total:!!Male:!!25 to 29 years,Black or African American alone,394,231
+us-wy-census-acs5-b01001-race-2024,state,56,Wyoming,B01001B,B01001B_010E,Estimate!!Total:!!Male:!!30 to 34 years,Black or African American alone,252,155
+us-wy-census-acs5-b01001-race-2024,state,56,Wyoming,B01001B,B01001B_011E,Estimate!!Total:!!Male:!!35 to 44 years,Black or African American alone,423,170
+us-wy-census-acs5-b01001-race-2024,state,56,Wyoming,B01001B,B01001B_012E,Estimate!!Total:!!Male:!!45 to 54 years,Black or African American alone,395,169
+us-wy-census-acs5-b01001-race-2024,state,56,Wyoming,B01001B,B01001B_013E,Estimate!!Total:!!Male:!!55 to 64 years,Black or African American alone,293,138
+us-wy-census-acs5-b01001-race-2024,state,56,Wyoming,B01001B,B01001B_014E,Estimate!!Total:!!Male:!!65 to 74 years,Black or African American alone,79,99
+us-wy-census-acs5-b01001-race-2024,state,56,Wyoming,B01001B,B01001B_015E,Estimate!!Total:!!Male:!!75 to 84 years,Black or African American alone,37,110
+us-wy-census-acs5-b01001-race-2024,state,56,Wyoming,B01001B,B01001B_016E,Estimate!!Total:!!Male:!!85 years and over,Black or African American alone,4,105
+us-wy-census-acs5-b01001-race-2024,state,56,Wyoming,B01001B,B01001B_017E,Estimate!!Total:!!Female:,Black or African American alone,2069,297
+us-wy-census-acs5-b01001-race-2024,state,56,Wyoming,B01001B,B01001B_018E,Estimate!!Total:!!Female:!!Under 5 years,Black or African American alone,209,148
+us-wy-census-acs5-b01001-race-2024,state,56,Wyoming,B01001B,B01001B_019E,Estimate!!Total:!!Female:!!5 to 9 years,Black or African American alone,137,107
+us-wy-census-acs5-b01001-race-2024,state,56,Wyoming,B01001B,B01001B_020E,Estimate!!Total:!!Female:!!10 to 14 years,Black or African American alone,186,121
+us-wy-census-acs5-b01001-race-2024,state,56,Wyoming,B01001B,B01001B_021E,Estimate!!Total:!!Female:!!15 to 17 years,Black or African American alone,146,129
+us-wy-census-acs5-b01001-race-2024,state,56,Wyoming,B01001B,B01001B_022E,Estimate!!Total:!!Female:!!18 and 19 years,Black or African American alone,82,105
+us-wy-census-acs5-b01001-race-2024,state,56,Wyoming,B01001B,B01001B_023E,Estimate!!Total:!!Female:!!20 to 24 years,Black or African American alone,126,115
+us-wy-census-acs5-b01001-race-2024,state,56,Wyoming,B01001B,B01001B_024E,Estimate!!Total:!!Female:!!25 to 29 years,Black or African American alone,136,126
+us-wy-census-acs5-b01001-race-2024,state,56,Wyoming,B01001B,B01001B_025E,Estimate!!Total:!!Female:!!30 to 34 years,Black or African American alone,243,134
+us-wy-census-acs5-b01001-race-2024,state,56,Wyoming,B01001B,B01001B_026E,Estimate!!Total:!!Female:!!35 to 44 years,Black or African American alone,202,129
+us-wy-census-acs5-b01001-race-2024,state,56,Wyoming,B01001B,B01001B_027E,Estimate!!Total:!!Female:!!45 to 54 years,Black or African American alone,230,142
+us-wy-census-acs5-b01001-race-2024,state,56,Wyoming,B01001B,B01001B_028E,Estimate!!Total:!!Female:!!55 to 64 years,Black or African American alone,281,171
+us-wy-census-acs5-b01001-race-2024,state,56,Wyoming,B01001B,B01001B_029E,Estimate!!Total:!!Female:!!65 to 74 years,Black or African American alone,66,110
+us-wy-census-acs5-b01001-race-2024,state,56,Wyoming,B01001B,B01001B_030E,Estimate!!Total:!!Female:!!75 to 84 years,Black or African American alone,13,106
+us-wy-census-acs5-b01001-race-2024,state,56,Wyoming,B01001B,B01001B_031E,Estimate!!Total:!!Female:!!85 years and over,Black or African American alone,12,103
+us-wy-census-acs5-b01001-race-2024,state,56,Wyoming,B01001C,B01001C_001E,Estimate!!Total:,American Indian and Alaska Native alone,11227,782
+us-wy-census-acs5-b01001-race-2024,state,56,Wyoming,B01001C,B01001C_002E,Estimate!!Total:!!Male:,American Indian and Alaska Native alone,5468,496
+us-wy-census-acs5-b01001-race-2024,state,56,Wyoming,B01001C,B01001C_003E,Estimate!!Total:!!Male:!!Under 5 years,American Indian and Alaska Native alone,300,112
+us-wy-census-acs5-b01001-race-2024,state,56,Wyoming,B01001C,B01001C_004E,Estimate!!Total:!!Male:!!5 to 9 years,American Indian and Alaska Native alone,396,107
+us-wy-census-acs5-b01001-race-2024,state,56,Wyoming,B01001C,B01001C_005E,Estimate!!Total:!!Male:!!10 to 14 years,American Indian and Alaska Native alone,494,155
+us-wy-census-acs5-b01001-race-2024,state,56,Wyoming,B01001C,B01001C_006E,Estimate!!Total:!!Male:!!15 to 17 years,American Indian and Alaska Native alone,354,112
+us-wy-census-acs5-b01001-race-2024,state,56,Wyoming,B01001C,B01001C_007E,Estimate!!Total:!!Male:!!18 and 19 years,American Indian and Alaska Native alone,249,124
+us-wy-census-acs5-b01001-race-2024,state,56,Wyoming,B01001C,B01001C_008E,Estimate!!Total:!!Male:!!20 to 24 years,American Indian and Alaska Native alone,498,129
+us-wy-census-acs5-b01001-race-2024,state,56,Wyoming,B01001C,B01001C_009E,Estimate!!Total:!!Male:!!25 to 29 years,American Indian and Alaska Native alone,459,153
+us-wy-census-acs5-b01001-race-2024,state,56,Wyoming,B01001C,B01001C_010E,Estimate!!Total:!!Male:!!30 to 34 years,American Indian and Alaska Native alone,421,124
+us-wy-census-acs5-b01001-race-2024,state,56,Wyoming,B01001C,B01001C_011E,Estimate!!Total:!!Male:!!35 to 44 years,American Indian and Alaska Native alone,778,221
+us-wy-census-acs5-b01001-race-2024,state,56,Wyoming,B01001C,B01001C_012E,Estimate!!Total:!!Male:!!45 to 54 years,American Indian and Alaska Native alone,486,126
+us-wy-census-acs5-b01001-race-2024,state,56,Wyoming,B01001C,B01001C_013E,Estimate!!Total:!!Male:!!55 to 64 years,American Indian and Alaska Native alone,619,152
+us-wy-census-acs5-b01001-race-2024,state,56,Wyoming,B01001C,B01001C_014E,Estimate!!Total:!!Male:!!65 to 74 years,American Indian and Alaska Native alone,281,94
+us-wy-census-acs5-b01001-race-2024,state,56,Wyoming,B01001C,B01001C_015E,Estimate!!Total:!!Male:!!75 to 84 years,American Indian and Alaska Native alone,121,106
+us-wy-census-acs5-b01001-race-2024,state,56,Wyoming,B01001C,B01001C_016E,Estimate!!Total:!!Male:!!85 years and over,American Indian and Alaska Native alone,12,104
+us-wy-census-acs5-b01001-race-2024,state,56,Wyoming,B01001C,B01001C_017E,Estimate!!Total:!!Female:,American Indian and Alaska Native alone,5759,414
+us-wy-census-acs5-b01001-race-2024,state,56,Wyoming,B01001C,B01001C_018E,Estimate!!Total:!!Female:!!Under 5 years,American Indian and Alaska Native alone,392,159
+us-wy-census-acs5-b01001-race-2024,state,56,Wyoming,B01001C,B01001C_019E,Estimate!!Total:!!Female:!!5 to 9 years,American Indian and Alaska Native alone,513,118
+us-wy-census-acs5-b01001-race-2024,state,56,Wyoming,B01001C,B01001C_020E,Estimate!!Total:!!Female:!!10 to 14 years,American Indian and Alaska Native alone,451,139
+us-wy-census-acs5-b01001-race-2024,state,56,Wyoming,B01001C,B01001C_021E,Estimate!!Total:!!Female:!!15 to 17 years,American Indian and Alaska Native alone,299,92
+us-wy-census-acs5-b01001-race-2024,state,56,Wyoming,B01001C,B01001C_022E,Estimate!!Total:!!Female:!!18 and 19 years,American Indian and Alaska Native alone,155,103
+us-wy-census-acs5-b01001-race-2024,state,56,Wyoming,B01001C,B01001C_023E,Estimate!!Total:!!Female:!!20 to 24 years,American Indian and Alaska Native alone,378,100
+us-wy-census-acs5-b01001-race-2024,state,56,Wyoming,B01001C,B01001C_024E,Estimate!!Total:!!Female:!!25 to 29 years,American Indian and Alaska Native alone,498,157
+us-wy-census-acs5-b01001-race-2024,state,56,Wyoming,B01001C,B01001C_025E,Estimate!!Total:!!Female:!!30 to 34 years,American Indian and Alaska Native alone,469,126
+us-wy-census-acs5-b01001-race-2024,state,56,Wyoming,B01001C,B01001C_026E,Estimate!!Total:!!Female:!!35 to 44 years,American Indian and Alaska Native alone,798,164
+us-wy-census-acs5-b01001-race-2024,state,56,Wyoming,B01001C,B01001C_027E,Estimate!!Total:!!Female:!!45 to 54 years,American Indian and Alaska Native alone,594,112
+us-wy-census-acs5-b01001-race-2024,state,56,Wyoming,B01001C,B01001C_028E,Estimate!!Total:!!Female:!!55 to 64 years,American Indian and Alaska Native alone,561,123
+us-wy-census-acs5-b01001-race-2024,state,56,Wyoming,B01001C,B01001C_029E,Estimate!!Total:!!Female:!!65 to 74 years,American Indian and Alaska Native alone,399,104
+us-wy-census-acs5-b01001-race-2024,state,56,Wyoming,B01001C,B01001C_030E,Estimate!!Total:!!Female:!!75 to 84 years,American Indian and Alaska Native alone,214,147
+us-wy-census-acs5-b01001-race-2024,state,56,Wyoming,B01001C,B01001C_031E,Estimate!!Total:!!Female:!!85 years and over,American Indian and Alaska Native alone,38,97
+us-wy-census-acs5-b01001-race-2024,state,56,Wyoming,B01001D,B01001D_001E,Estimate!!Total:,Asian alone,4776,426
+us-wy-census-acs5-b01001-race-2024,state,56,Wyoming,B01001D,B01001D_002E,Estimate!!Total:!!Male:,Asian alone,1837,293
+us-wy-census-acs5-b01001-race-2024,state,56,Wyoming,B01001D,B01001D_003E,Estimate!!Total:!!Male:!!Under 5 years,Asian alone,93,112
+us-wy-census-acs5-b01001-race-2024,state,56,Wyoming,B01001D,B01001D_004E,Estimate!!Total:!!Male:!!5 to 9 years,Asian alone,42,117
+us-wy-census-acs5-b01001-race-2024,state,56,Wyoming,B01001D,B01001D_005E,Estimate!!Total:!!Male:!!10 to 14 years,Asian alone,124,116
+us-wy-census-acs5-b01001-race-2024,state,56,Wyoming,B01001D,B01001D_006E,Estimate!!Total:!!Male:!!15 to 17 years,Asian alone,31,112
+us-wy-census-acs5-b01001-race-2024,state,56,Wyoming,B01001D,B01001D_007E,Estimate!!Total:!!Male:!!18 and 19 years,Asian alone,50,99
+us-wy-census-acs5-b01001-race-2024,state,56,Wyoming,B01001D,B01001D_008E,Estimate!!Total:!!Male:!!20 to 24 years,Asian alone,177,145
+us-wy-census-acs5-b01001-race-2024,state,56,Wyoming,B01001D,B01001D_009E,Estimate!!Total:!!Male:!!25 to 29 years,Asian alone,417,222
+us-wy-census-acs5-b01001-race-2024,state,56,Wyoming,B01001D,B01001D_010E,Estimate!!Total:!!Male:!!30 to 34 years,Asian alone,154,120
+us-wy-census-acs5-b01001-race-2024,state,56,Wyoming,B01001D,B01001D_011E,Estimate!!Total:!!Male:!!35 to 44 years,Asian alone,240,135
+us-wy-census-acs5-b01001-race-2024,state,56,Wyoming,B01001D,B01001D_012E,Estimate!!Total:!!Male:!!45 to 54 years,Asian alone,168,125
+us-wy-census-acs5-b01001-race-2024,state,56,Wyoming,B01001D,B01001D_013E,Estimate!!Total:!!Male:!!55 to 64 years,Asian alone,149,113
+us-wy-census-acs5-b01001-race-2024,state,56,Wyoming,B01001D,B01001D_014E,Estimate!!Total:!!Male:!!65 to 74 years,Asian alone,174,122
+us-wy-census-acs5-b01001-race-2024,state,56,Wyoming,B01001D,B01001D_015E,Estimate!!Total:!!Male:!!75 to 84 years,Asian alone,15,108
+us-wy-census-acs5-b01001-race-2024,state,56,Wyoming,B01001D,B01001D_016E,Estimate!!Total:!!Male:!!85 years and over,Asian alone,3,105
+us-wy-census-acs5-b01001-race-2024,state,56,Wyoming,B01001D,B01001D_017E,Estimate!!Total:!!Female:,Asian alone,2939,313
+us-wy-census-acs5-b01001-race-2024,state,56,Wyoming,B01001D,B01001D_018E,Estimate!!Total:!!Female:!!Under 5 years,Asian alone,49,111
+us-wy-census-acs5-b01001-race-2024,state,56,Wyoming,B01001D,B01001D_019E,Estimate!!Total:!!Female:!!5 to 9 years,Asian alone,102,114
+us-wy-census-acs5-b01001-race-2024,state,56,Wyoming,B01001D,B01001D_020E,Estimate!!Total:!!Female:!!10 to 14 years,Asian alone,304,179
+us-wy-census-acs5-b01001-race-2024,state,56,Wyoming,B01001D,B01001D_021E,Estimate!!Total:!!Female:!!15 to 17 years,Asian alone,57,113
+us-wy-census-acs5-b01001-race-2024,state,56,Wyoming,B01001D,B01001D_022E,Estimate!!Total:!!Female:!!18 and 19 years,Asian alone,27,99
+us-wy-census-acs5-b01001-race-2024,state,56,Wyoming,B01001D,B01001D_023E,Estimate!!Total:!!Female:!!20 to 24 years,Asian alone,221,113
+us-wy-census-acs5-b01001-race-2024,state,56,Wyoming,B01001D,B01001D_024E,Estimate!!Total:!!Female:!!25 to 29 years,Asian alone,261,156
+us-wy-census-acs5-b01001-race-2024,state,56,Wyoming,B01001D,B01001D_025E,Estimate!!Total:!!Female:!!30 to 34 years,Asian alone,135,120
+us-wy-census-acs5-b01001-race-2024,state,56,Wyoming,B01001D,B01001D_026E,Estimate!!Total:!!Female:!!35 to 44 years,Asian alone,689,208
+us-wy-census-acs5-b01001-race-2024,state,56,Wyoming,B01001D,B01001D_027E,Estimate!!Total:!!Female:!!45 to 54 years,Asian alone,361,129
+us-wy-census-acs5-b01001-race-2024,state,56,Wyoming,B01001D,B01001D_028E,Estimate!!Total:!!Female:!!55 to 64 years,Asian alone,370,135
+us-wy-census-acs5-b01001-race-2024,state,56,Wyoming,B01001D,B01001D_029E,Estimate!!Total:!!Female:!!65 to 74 years,Asian alone,198,115
+us-wy-census-acs5-b01001-race-2024,state,56,Wyoming,B01001D,B01001D_030E,Estimate!!Total:!!Female:!!75 to 84 years,Asian alone,74,109
+us-wy-census-acs5-b01001-race-2024,state,56,Wyoming,B01001D,B01001D_031E,Estimate!!Total:!!Female:!!85 years and over,Asian alone,91,132
+us-wy-census-acs5-b01001-race-2024,state,56,Wyoming,B01001E,B01001E_001E,Estimate!!Total:,Native Hawaiian and Other Pacific Islander alone,471,178
+us-wy-census-acs5-b01001-race-2024,state,56,Wyoming,B01001E,B01001E_002E,Estimate!!Total:!!Male:,Native Hawaiian and Other Pacific Islander alone,252,161
+us-wy-census-acs5-b01001-race-2024,state,56,Wyoming,B01001E,B01001E_003E,Estimate!!Total:!!Male:!!Under 5 years,Native Hawaiian and Other Pacific Islander alone,0,109
+us-wy-census-acs5-b01001-race-2024,state,56,Wyoming,B01001E,B01001E_004E,Estimate!!Total:!!Male:!!5 to 9 years,Native Hawaiian and Other Pacific Islander alone,10,107
+us-wy-census-acs5-b01001-race-2024,state,56,Wyoming,B01001E,B01001E_005E,Estimate!!Total:!!Male:!!10 to 14 years,Native Hawaiian and Other Pacific Islander alone,0,109
+us-wy-census-acs5-b01001-race-2024,state,56,Wyoming,B01001E,B01001E_006E,Estimate!!Total:!!Male:!!15 to 17 years,Native Hawaiian and Other Pacific Islander alone,0,109
+us-wy-census-acs5-b01001-race-2024,state,56,Wyoming,B01001E,B01001E_007E,Estimate!!Total:!!Male:!!18 and 19 years,Native Hawaiian and Other Pacific Islander alone,36,102
+us-wy-census-acs5-b01001-race-2024,state,56,Wyoming,B01001E,B01001E_008E,Estimate!!Total:!!Male:!!20 to 24 years,Native Hawaiian and Other Pacific Islander alone,16,102
+us-wy-census-acs5-b01001-race-2024,state,56,Wyoming,B01001E,B01001E_009E,Estimate!!Total:!!Male:!!25 to 29 years,Native Hawaiian and Other Pacific Islander alone,125,157
+us-wy-census-acs5-b01001-race-2024,state,56,Wyoming,B01001E,B01001E_010E,Estimate!!Total:!!Male:!!30 to 34 years,Native Hawaiian and Other Pacific Islander alone,5,103
+us-wy-census-acs5-b01001-race-2024,state,56,Wyoming,B01001E,B01001E_011E,Estimate!!Total:!!Male:!!35 to 44 years,Native Hawaiian and Other Pacific Islander alone,27,105
+us-wy-census-acs5-b01001-race-2024,state,56,Wyoming,B01001E,B01001E_012E,Estimate!!Total:!!Male:!!45 to 54 years,Native Hawaiian and Other Pacific Islander alone,18,106
+us-wy-census-acs5-b01001-race-2024,state,56,Wyoming,B01001E,B01001E_013E,Estimate!!Total:!!Male:!!55 to 64 years,Native Hawaiian and Other Pacific Islander alone,9,100
+us-wy-census-acs5-b01001-race-2024,state,56,Wyoming,B01001E,B01001E_014E,Estimate!!Total:!!Male:!!65 to 74 years,Native Hawaiian and Other Pacific Islander alone,6,107
+us-wy-census-acs5-b01001-race-2024,state,56,Wyoming,B01001E,B01001E_015E,Estimate!!Total:!!Male:!!75 to 84 years,Native Hawaiian and Other Pacific Islander alone,0,109
+us-wy-census-acs5-b01001-race-2024,state,56,Wyoming,B01001E,B01001E_016E,Estimate!!Total:!!Male:!!85 years and over,Native Hawaiian and Other Pacific Islander alone,0,109
+us-wy-census-acs5-b01001-race-2024,state,56,Wyoming,B01001E,B01001E_017E,Estimate!!Total:!!Female:,Native Hawaiian and Other Pacific Islander alone,219,128
+us-wy-census-acs5-b01001-race-2024,state,56,Wyoming,B01001E,B01001E_018E,Estimate!!Total:!!Female:!!Under 5 years,Native Hawaiian and Other Pacific Islander alone,1,105
+us-wy-census-acs5-b01001-race-2024,state,56,Wyoming,B01001E,B01001E_019E,Estimate!!Total:!!Female:!!5 to 9 years,Native Hawaiian and Other Pacific Islander alone,0,109
+us-wy-census-acs5-b01001-race-2024,state,56,Wyoming,B01001E,B01001E_020E,Estimate!!Total:!!Female:!!10 to 14 years,Native Hawaiian and Other Pacific Islander alone,0,109
+us-wy-census-acs5-b01001-race-2024,state,56,Wyoming,B01001E,B01001E_021E,Estimate!!Total:!!Female:!!15 to 17 years,Native Hawaiian and Other Pacific Islander alone,0,109
+us-wy-census-acs5-b01001-race-2024,state,56,Wyoming,B01001E,B01001E_022E,Estimate!!Total:!!Female:!!18 and 19 years,Native Hawaiian and Other Pacific Islander alone,3,105
+us-wy-census-acs5-b01001-race-2024,state,56,Wyoming,B01001E,B01001E_023E,Estimate!!Total:!!Female:!!20 to 24 years,Native Hawaiian and Other Pacific Islander alone,32,118
+us-wy-census-acs5-b01001-race-2024,state,56,Wyoming,B01001E,B01001E_024E,Estimate!!Total:!!Female:!!25 to 29 years,Native Hawaiian and Other Pacific Islander alone,13,102
+us-wy-census-acs5-b01001-race-2024,state,56,Wyoming,B01001E,B01001E_025E,Estimate!!Total:!!Female:!!30 to 34 years,Native Hawaiian and Other Pacific Islander alone,22,111
+us-wy-census-acs5-b01001-race-2024,state,56,Wyoming,B01001E,B01001E_026E,Estimate!!Total:!!Female:!!35 to 44 years,Native Hawaiian and Other Pacific Islander alone,17,108
+us-wy-census-acs5-b01001-race-2024,state,56,Wyoming,B01001E,B01001E_027E,Estimate!!Total:!!Female:!!45 to 54 years,Native Hawaiian and Other Pacific Islander alone,1,105
+us-wy-census-acs5-b01001-race-2024,state,56,Wyoming,B01001E,B01001E_028E,Estimate!!Total:!!Female:!!55 to 64 years,Native Hawaiian and Other Pacific Islander alone,21,107
+us-wy-census-acs5-b01001-race-2024,state,56,Wyoming,B01001E,B01001E_029E,Estimate!!Total:!!Female:!!65 to 74 years,Native Hawaiian and Other Pacific Islander alone,88,110
+us-wy-census-acs5-b01001-race-2024,state,56,Wyoming,B01001E,B01001E_030E,Estimate!!Total:!!Female:!!75 to 84 years,Native Hawaiian and Other Pacific Islander alone,17,112
+us-wy-census-acs5-b01001-race-2024,state,56,Wyoming,B01001E,B01001E_031E,Estimate!!Total:!!Female:!!85 years and over,Native Hawaiian and Other Pacific Islander alone,4,104
+us-wy-census-acs5-b01001-race-2024,state,56,Wyoming,B01001F,B01001F_001E,Estimate!!Total:,Some other race alone,20610,1704
+us-wy-census-acs5-b01001-race-2024,state,56,Wyoming,B01001F,B01001F_002E,Estimate!!Total:!!Male:,Some other race alone,11592,1011
+us-wy-census-acs5-b01001-race-2024,state,56,Wyoming,B01001F,B01001F_003E,Estimate!!Total:!!Male:!!Under 5 years,Some other race alone,743,266
+us-wy-census-acs5-b01001-race-2024,state,56,Wyoming,B01001F,B01001F_004E,Estimate!!Total:!!Male:!!5 to 9 years,Some other race alone,818,254
+us-wy-census-acs5-b01001-race-2024,state,56,Wyoming,B01001F,B01001F_005E,Estimate!!Total:!!Male:!!10 to 14 years,Some other race alone,1203,323
+us-wy-census-acs5-b01001-race-2024,state,56,Wyoming,B01001F,B01001F_006E,Estimate!!Total:!!Male:!!15 to 17 years,Some other race alone,422,145
+us-wy-census-acs5-b01001-race-2024,state,56,Wyoming,B01001F,B01001F_007E,Estimate!!Total:!!Male:!!18 and 19 years,Some other race alone,209,128
+us-wy-census-acs5-b01001-race-2024,state,56,Wyoming,B01001F,B01001F_008E,Estimate!!Total:!!Male:!!20 to 24 years,Some other race alone,806,292
+us-wy-census-acs5-b01001-race-2024,state,56,Wyoming,B01001F,B01001F_009E,Estimate!!Total:!!Male:!!25 to 29 years,Some other race alone,554,188
+us-wy-census-acs5-b01001-race-2024,state,56,Wyoming,B01001F,B01001F_010E,Estimate!!Total:!!Male:!!30 to 34 years,Some other race alone,1152,292
+us-wy-census-acs5-b01001-race-2024,state,56,Wyoming,B01001F,B01001F_011E,Estimate!!Total:!!Male:!!35 to 44 years,Some other race alone,2089,349
+us-wy-census-acs5-b01001-race-2024,state,56,Wyoming,B01001F,B01001F_012E,Estimate!!Total:!!Male:!!45 to 54 years,Some other race alone,1441,326
+us-wy-census-acs5-b01001-race-2024,state,56,Wyoming,B01001F,B01001F_013E,Estimate!!Total:!!Male:!!55 to 64 years,Some other race alone,1158,249
+us-wy-census-acs5-b01001-race-2024,state,56,Wyoming,B01001F,B01001F_014E,Estimate!!Total:!!Male:!!65 to 74 years,Some other race alone,641,162
+us-wy-census-acs5-b01001-race-2024,state,56,Wyoming,B01001F,B01001F_015E,Estimate!!Total:!!Male:!!75 to 84 years,Some other race alone,312,135
+us-wy-census-acs5-b01001-race-2024,state,56,Wyoming,B01001F,B01001F_016E,Estimate!!Total:!!Male:!!85 years and over,Some other race alone,44,103
+us-wy-census-acs5-b01001-race-2024,state,56,Wyoming,B01001F,B01001F_017E,Estimate!!Total:!!Female:,Some other race alone,9018,928
+us-wy-census-acs5-b01001-race-2024,state,56,Wyoming,B01001F,B01001F_018E,Estimate!!Total:!!Female:!!Under 5 years,Some other race alone,604,233
+us-wy-census-acs5-b01001-race-2024,state,56,Wyoming,B01001F,B01001F_019E,Estimate!!Total:!!Female:!!5 to 9 years,Some other race alone,657,233
+us-wy-census-acs5-b01001-race-2024,state,56,Wyoming,B01001F,B01001F_020E,Estimate!!Total:!!Female:!!10 to 14 years,Some other race alone,948,290
+us-wy-census-acs5-b01001-race-2024,state,56,Wyoming,B01001F,B01001F_021E,Estimate!!Total:!!Female:!!15 to 17 years,Some other race alone,493,166
+us-wy-census-acs5-b01001-race-2024,state,56,Wyoming,B01001F,B01001F_022E,Estimate!!Total:!!Female:!!18 and 19 years,Some other race alone,437,156
+us-wy-census-acs5-b01001-race-2024,state,56,Wyoming,B01001F,B01001F_023E,Estimate!!Total:!!Female:!!20 to 24 years,Some other race alone,536,189
+us-wy-census-acs5-b01001-race-2024,state,56,Wyoming,B01001F,B01001F_024E,Estimate!!Total:!!Female:!!25 to 29 years,Some other race alone,539,205
+us-wy-census-acs5-b01001-race-2024,state,56,Wyoming,B01001F,B01001F_025E,Estimate!!Total:!!Female:!!30 to 34 years,Some other race alone,946,238
+us-wy-census-acs5-b01001-race-2024,state,56,Wyoming,B01001F,B01001F_026E,Estimate!!Total:!!Female:!!35 to 44 years,Some other race alone,1338,310
+us-wy-census-acs5-b01001-race-2024,state,56,Wyoming,B01001F,B01001F_027E,Estimate!!Total:!!Female:!!45 to 54 years,Some other race alone,698,204
+us-wy-census-acs5-b01001-race-2024,state,56,Wyoming,B01001F,B01001F_028E,Estimate!!Total:!!Female:!!55 to 64 years,Some other race alone,894,200
+us-wy-census-acs5-b01001-race-2024,state,56,Wyoming,B01001F,B01001F_029E,Estimate!!Total:!!Female:!!65 to 74 years,Some other race alone,612,167
+us-wy-census-acs5-b01001-race-2024,state,56,Wyoming,B01001F,B01001F_030E,Estimate!!Total:!!Female:!!75 to 84 years,Some other race alone,217,119
+us-wy-census-acs5-b01001-race-2024,state,56,Wyoming,B01001F,B01001F_031E,Estimate!!Total:!!Female:!!85 years and over,Some other race alone,99,110
+us-wy-census-acs5-b01001-race-2024,state,56,Wyoming,B01001G,B01001G_001E,Estimate!!Total:,Two or more races,48026,2038
+us-wy-census-acs5-b01001-race-2024,state,56,Wyoming,B01001G,B01001G_002E,Estimate!!Total:!!Male:,Two or more races,24117,1236
+us-wy-census-acs5-b01001-race-2024,state,56,Wyoming,B01001G,B01001G_003E,Estimate!!Total:!!Male:!!Under 5 years,Two or more races,1984,354
+us-wy-census-acs5-b01001-race-2024,state,56,Wyoming,B01001G,B01001G_004E,Estimate!!Total:!!Male:!!5 to 9 years,Two or more races,2285,343
+us-wy-census-acs5-b01001-race-2024,state,56,Wyoming,B01001G,B01001G_005E,Estimate!!Total:!!Male:!!10 to 14 years,Two or more races,2585,373
+us-wy-census-acs5-b01001-race-2024,state,56,Wyoming,B01001G,B01001G_006E,Estimate!!Total:!!Male:!!15 to 17 years,Two or more races,1582,334
+us-wy-census-acs5-b01001-race-2024,state,56,Wyoming,B01001G,B01001G_007E,Estimate!!Total:!!Male:!!18 and 19 years,Two or more races,737,182
+us-wy-census-acs5-b01001-race-2024,state,56,Wyoming,B01001G,B01001G_008E,Estimate!!Total:!!Male:!!20 to 24 years,Two or more races,1899,334
+us-wy-census-acs5-b01001-race-2024,state,56,Wyoming,B01001G,B01001G_009E,Estimate!!Total:!!Male:!!25 to 29 years,Two or more races,1630,348
+us-wy-census-acs5-b01001-race-2024,state,56,Wyoming,B01001G,B01001G_010E,Estimate!!Total:!!Male:!!30 to 34 years,Two or more races,1925,361
+us-wy-census-acs5-b01001-race-2024,state,56,Wyoming,B01001G,B01001G_011E,Estimate!!Total:!!Male:!!35 to 44 years,Two or more races,3012,413
+us-wy-census-acs5-b01001-race-2024,state,56,Wyoming,B01001G,B01001G_012E,Estimate!!Total:!!Male:!!45 to 54 years,Two or more races,2405,365
+us-wy-census-acs5-b01001-race-2024,state,56,Wyoming,B01001G,B01001G_013E,Estimate!!Total:!!Male:!!55 to 64 years,Two or more races,1795,292
+us-wy-census-acs5-b01001-race-2024,state,56,Wyoming,B01001G,B01001G_014E,Estimate!!Total:!!Male:!!65 to 74 years,Two or more races,1554,240
+us-wy-census-acs5-b01001-race-2024,state,56,Wyoming,B01001G,B01001G_015E,Estimate!!Total:!!Male:!!75 to 84 years,Two or more races,556,167
+us-wy-census-acs5-b01001-race-2024,state,56,Wyoming,B01001G,B01001G_016E,Estimate!!Total:!!Male:!!85 years and over,Two or more races,168,112
+us-wy-census-acs5-b01001-race-2024,state,56,Wyoming,B01001G,B01001G_017E,Estimate!!Total:!!Female:,Two or more races,23909,1191
+us-wy-census-acs5-b01001-race-2024,state,56,Wyoming,B01001G,B01001G_018E,Estimate!!Total:!!Female:!!Under 5 years,Two or more races,2400,356
+us-wy-census-acs5-b01001-race-2024,state,56,Wyoming,B01001G,B01001G_019E,Estimate!!Total:!!Female:!!5 to 9 years,Two or more races,2228,359
+us-wy-census-acs5-b01001-race-2024,state,56,Wyoming,B01001G,B01001G_020E,Estimate!!Total:!!Female:!!10 to 14 years,Two or more races,2271,369
+us-wy-census-acs5-b01001-race-2024,state,56,Wyoming,B01001G,B01001G_021E,Estimate!!Total:!!Female:!!15 to 17 years,Two or more races,1410,325
+us-wy-census-acs5-b01001-race-2024,state,56,Wyoming,B01001G,B01001G_022E,Estimate!!Total:!!Female:!!18 and 19 years,Two or more races,710,183
+us-wy-census-acs5-b01001-race-2024,state,56,Wyoming,B01001G,B01001G_023E,Estimate!!Total:!!Female:!!20 to 24 years,Two or more races,1486,278
+us-wy-census-acs5-b01001-race-2024,state,56,Wyoming,B01001G,B01001G_024E,Estimate!!Total:!!Female:!!25 to 29 years,Two or more races,1433,256
+us-wy-census-acs5-b01001-race-2024,state,56,Wyoming,B01001G,B01001G_025E,Estimate!!Total:!!Female:!!30 to 34 years,Two or more races,1535,311
+us-wy-census-acs5-b01001-race-2024,state,56,Wyoming,B01001G,B01001G_026E,Estimate!!Total:!!Female:!!35 to 44 years,Two or more races,2944,391
+us-wy-census-acs5-b01001-race-2024,state,56,Wyoming,B01001G,B01001G_027E,Estimate!!Total:!!Female:!!45 to 54 years,Two or more races,2167,313
+us-wy-census-acs5-b01001-race-2024,state,56,Wyoming,B01001G,B01001G_028E,Estimate!!Total:!!Female:!!55 to 64 years,Two or more races,2566,317
+us-wy-census-acs5-b01001-race-2024,state,56,Wyoming,B01001G,B01001G_029E,Estimate!!Total:!!Female:!!65 to 74 years,Two or more races,1627,298
+us-wy-census-acs5-b01001-race-2024,state,56,Wyoming,B01001G,B01001G_030E,Estimate!!Total:!!Female:!!75 to 84 years,Two or more races,884,231
+us-wy-census-acs5-b01001-race-2024,state,56,Wyoming,B01001G,B01001G_031E,Estimate!!Total:!!Female:!!85 years and over,Two or more races,248,146
+us-wy-census-acs5-b01001-race-2024,state,56,Wyoming,B01001H,B01001H_001E,Estimate!!Total:,"White alone, not Hispanic or Latino",473791,1356
+us-wy-census-acs5-b01001-race-2024,state,56,Wyoming,B01001H,B01001H_002E,Estimate!!Total:!!Male:,"White alone, not Hispanic or Latino",242094,751
+us-wy-census-acs5-b01001-race-2024,state,56,Wyoming,B01001H,B01001H_003E,Estimate!!Total:!!Male:!!Under 5 years,"White alone, not Hispanic or Latino",11591,179
+us-wy-census-acs5-b01001-race-2024,state,56,Wyoming,B01001H,B01001H_004E,Estimate!!Total:!!Male:!!5 to 9 years,"White alone, not Hispanic or Latino",14199,715
+us-wy-census-acs5-b01001-race-2024,state,56,Wyoming,B01001H,B01001H_005E,Estimate!!Total:!!Male:!!10 to 14 years,"White alone, not Hispanic or Latino",14544,721
+us-wy-census-acs5-b01001-race-2024,state,56,Wyoming,B01001H,B01001H_006E,Estimate!!Total:!!Male:!!15 to 17 years,"White alone, not Hispanic or Latino",9610,196
+us-wy-census-acs5-b01001-race-2024,state,56,Wyoming,B01001H,B01001H_007E,Estimate!!Total:!!Male:!!18 and 19 years,"White alone, not Hispanic or Latino",6049,260
+us-wy-census-acs5-b01001-race-2024,state,56,Wyoming,B01001H,B01001H_008E,Estimate!!Total:!!Male:!!20 to 24 years,"White alone, not Hispanic or Latino",15221,286
+us-wy-census-acs5-b01001-race-2024,state,56,Wyoming,B01001H,B01001H_009E,Estimate!!Total:!!Male:!!25 to 29 years,"White alone, not Hispanic or Latino",14336,197
+us-wy-census-acs5-b01001-race-2024,state,56,Wyoming,B01001H,B01001H_010E,Estimate!!Total:!!Male:!!30 to 34 years,"White alone, not Hispanic or Latino",15162,250
+us-wy-census-acs5-b01001-race-2024,state,56,Wyoming,B01001H,B01001H_011E,Estimate!!Total:!!Male:!!35 to 44 years,"White alone, not Hispanic or Latino",32535,289
+us-wy-census-acs5-b01001-race-2024,state,56,Wyoming,B01001H,B01001H_012E,Estimate!!Total:!!Male:!!45 to 54 years,"White alone, not Hispanic or Latino",28531,232
+us-wy-census-acs5-b01001-race-2024,state,56,Wyoming,B01001H,B01001H_013E,Estimate!!Total:!!Male:!!55 to 64 years,"White alone, not Hispanic or Latino",32344,195
+us-wy-census-acs5-b01001-race-2024,state,56,Wyoming,B01001H,B01001H_014E,Estimate!!Total:!!Male:!!65 to 74 years,"White alone, not Hispanic or Latino",30861,153
+us-wy-census-acs5-b01001-race-2024,state,56,Wyoming,B01001H,B01001H_015E,Estimate!!Total:!!Male:!!75 to 84 years,"White alone, not Hispanic or Latino",13467,376
+us-wy-census-acs5-b01001-race-2024,state,56,Wyoming,B01001H,B01001H_016E,Estimate!!Total:!!Male:!!85 years and over,"White alone, not Hispanic or Latino",3644,368
+us-wy-census-acs5-b01001-race-2024,state,56,Wyoming,B01001H,B01001H_017E,Estimate!!Total:!!Female:,"White alone, not Hispanic or Latino",231697,781
+us-wy-census-acs5-b01001-race-2024,state,56,Wyoming,B01001H,B01001H_018E,Estimate!!Total:!!Female:!!Under 5 years,"White alone, not Hispanic or Latino",10830,208
+us-wy-census-acs5-b01001-race-2024,state,56,Wyoming,B01001H,B01001H_019E,Estimate!!Total:!!Female:!!5 to 9 years,"White alone, not Hispanic or Latino",12707,647
+us-wy-census-acs5-b01001-race-2024,state,56,Wyoming,B01001H,B01001H_020E,Estimate!!Total:!!Female:!!10 to 14 years,"White alone, not Hispanic or Latino",14337,631
+us-wy-census-acs5-b01001-race-2024,state,56,Wyoming,B01001H,B01001H_021E,Estimate!!Total:!!Female:!!15 to 17 years,"White alone, not Hispanic or Latino",8715,226
+us-wy-census-acs5-b01001-race-2024,state,56,Wyoming,B01001H,B01001H_022E,Estimate!!Total:!!Female:!!18 and 19 years,"White alone, not Hispanic or Latino",5641,296
+us-wy-census-acs5-b01001-race-2024,state,56,Wyoming,B01001H,B01001H_023E,Estimate!!Total:!!Female:!!20 to 24 years,"White alone, not Hispanic or Latino",13585,311
+us-wy-census-acs5-b01001-race-2024,state,56,Wyoming,B01001H,B01001H_024E,Estimate!!Total:!!Female:!!25 to 29 years,"White alone, not Hispanic or Latino",13238,186
+us-wy-census-acs5-b01001-race-2024,state,56,Wyoming,B01001H,B01001H_025E,Estimate!!Total:!!Female:!!30 to 34 years,"White alone, not Hispanic or Latino",14559,210
+us-wy-census-acs5-b01001-race-2024,state,56,Wyoming,B01001H,B01001H_026E,Estimate!!Total:!!Female:!!35 to 44 years,"White alone, not Hispanic or Latino",30554,283
+us-wy-census-acs5-b01001-race-2024,state,56,Wyoming,B01001H,B01001H_027E,Estimate!!Total:!!Female:!!45 to 54 years,"White alone, not Hispanic or Latino",25887,236
+us-wy-census-acs5-b01001-race-2024,state,56,Wyoming,B01001H,B01001H_028E,Estimate!!Total:!!Female:!!55 to 64 years,"White alone, not Hispanic or Latino",31541,228
+us-wy-census-acs5-b01001-race-2024,state,56,Wyoming,B01001H,B01001H_029E,Estimate!!Total:!!Female:!!65 to 74 years,"White alone, not Hispanic or Latino",29979,154
+us-wy-census-acs5-b01001-race-2024,state,56,Wyoming,B01001H,B01001H_030E,Estimate!!Total:!!Female:!!75 to 84 years,"White alone, not Hispanic or Latino",14440,469
+us-wy-census-acs5-b01001-race-2024,state,56,Wyoming,B01001H,B01001H_031E,Estimate!!Total:!!Female:!!85 years and over,"White alone, not Hispanic or Latino",5684,454
+us-wy-census-acs5-b01001-race-2024,state,56,Wyoming,B01001I,B01001I_001E,Estimate!!Total:,Hispanic or Latino,62047,121
+us-wy-census-acs5-b01001-race-2024,state,56,Wyoming,B01001I,B01001I_002E,Estimate!!Total:!!Male:,Hispanic or Latino,32648,403
+us-wy-census-acs5-b01001-race-2024,state,56,Wyoming,B01001I,B01001I_003E,Estimate!!Total:!!Male:!!Under 5 years,Hispanic or Latino,2909,246
+us-wy-census-acs5-b01001-race-2024,state,56,Wyoming,B01001I,B01001I_004E,Estimate!!Total:!!Male:!!5 to 9 years,Hispanic or Latino,2912,365
+us-wy-census-acs5-b01001-race-2024,state,56,Wyoming,B01001I,B01001I_005E,Estimate!!Total:!!Male:!!10 to 14 years,Hispanic or Latino,3394,373
+us-wy-census-acs5-b01001-race-2024,state,56,Wyoming,B01001I,B01001I_006E,Estimate!!Total:!!Male:!!15 to 17 years,Hispanic or Latino,1983,290
+us-wy-census-acs5-b01001-race-2024,state,56,Wyoming,B01001I,B01001I_007E,Estimate!!Total:!!Male:!!18 and 19 years,Hispanic or Latino,991,197
+us-wy-census-acs5-b01001-race-2024,state,56,Wyoming,B01001I,B01001I_008E,Estimate!!Total:!!Male:!!20 to 24 years,Hispanic or Latino,2613,288
+us-wy-census-acs5-b01001-race-2024,state,56,Wyoming,B01001I,B01001I_009E,Estimate!!Total:!!Male:!!25 to 29 years,Hispanic or Latino,2380,252
+us-wy-census-acs5-b01001-race-2024,state,56,Wyoming,B01001I,B01001I_010E,Estimate!!Total:!!Male:!!30 to 34 years,Hispanic or Latino,2612,312
+us-wy-census-acs5-b01001-race-2024,state,56,Wyoming,B01001I,B01001I_011E,Estimate!!Total:!!Male:!!35 to 44 years,Hispanic or Latino,4923,370
+us-wy-census-acs5-b01001-race-2024,state,56,Wyoming,B01001I,B01001I_012E,Estimate!!Total:!!Male:!!45 to 54 years,Hispanic or Latino,3106,357
+us-wy-census-acs5-b01001-race-2024,state,56,Wyoming,B01001I,B01001I_013E,Estimate!!Total:!!Male:!!55 to 64 years,Hispanic or Latino,2248,188
+us-wy-census-acs5-b01001-race-2024,state,56,Wyoming,B01001I,B01001I_014E,Estimate!!Total:!!Male:!!65 to 74 years,Hispanic or Latino,1640,187
+us-wy-census-acs5-b01001-race-2024,state,56,Wyoming,B01001I,B01001I_015E,Estimate!!Total:!!Male:!!75 to 84 years,Hispanic or Latino,742,182
+us-wy-census-acs5-b01001-race-2024,state,56,Wyoming,B01001I,B01001I_016E,Estimate!!Total:!!Male:!!85 years and over,Hispanic or Latino,195,115
+us-wy-census-acs5-b01001-race-2024,state,56,Wyoming,B01001I,B01001I_017E,Estimate!!Total:!!Female:,Hispanic or Latino,29399,402
+us-wy-census-acs5-b01001-race-2024,state,56,Wyoming,B01001I,B01001I_018E,Estimate!!Total:!!Female:!!Under 5 years,Hispanic or Latino,2803,230
+us-wy-census-acs5-b01001-race-2024,state,56,Wyoming,B01001I,B01001I_019E,Estimate!!Total:!!Female:!!5 to 9 years,Hispanic or Latino,2460,326
+us-wy-census-acs5-b01001-race-2024,state,56,Wyoming,B01001I,B01001I_020E,Estimate!!Total:!!Female:!!10 to 14 years,Hispanic or Latino,3066,370
+us-wy-census-acs5-b01001-race-2024,state,56,Wyoming,B01001I,B01001I_021E,Estimate!!Total:!!Female:!!15 to 17 years,Hispanic or Latino,1474,279
+us-wy-census-acs5-b01001-race-2024,state,56,Wyoming,B01001I,B01001I_022E,Estimate!!Total:!!Female:!!18 and 19 years,Hispanic or Latino,1198,216
+us-wy-census-acs5-b01001-race-2024,state,56,Wyoming,B01001I,B01001I_023E,Estimate!!Total:!!Female:!!20 to 24 years,Hispanic or Latino,2211,234
+us-wy-census-acs5-b01001-race-2024,state,56,Wyoming,B01001I,B01001I_024E,Estimate!!Total:!!Female:!!25 to 29 years,Hispanic or Latino,2122,208
+us-wy-census-acs5-b01001-race-2024,state,56,Wyoming,B01001I,B01001I_025E,Estimate!!Total:!!Female:!!30 to 34 years,Hispanic or Latino,2168,262
+us-wy-census-acs5-b01001-race-2024,state,56,Wyoming,B01001I,B01001I_026E,Estimate!!Total:!!Female:!!35 to 44 years,Hispanic or Latino,3974,322
+us-wy-census-acs5-b01001-race-2024,state,56,Wyoming,B01001I,B01001I_027E,Estimate!!Total:!!Female:!!45 to 54 years,Hispanic or Latino,2740,314
+us-wy-census-acs5-b01001-race-2024,state,56,Wyoming,B01001I,B01001I_028E,Estimate!!Total:!!Female:!!55 to 64 years,Hispanic or Latino,2455,212
+us-wy-census-acs5-b01001-race-2024,state,56,Wyoming,B01001I,B01001I_029E,Estimate!!Total:!!Female:!!65 to 74 years,Hispanic or Latino,1577,202
+us-wy-census-acs5-b01001-race-2024,state,56,Wyoming,B01001I,B01001I_030E,Estimate!!Total:!!Female:!!75 to 84 years,Hispanic or Latino,818,222
+us-wy-census-acs5-b01001-race-2024,state,56,Wyoming,B01001I,B01001I_031E,Estimate!!Total:!!Female:!!85 years and over,Hispanic or Latino,333,154

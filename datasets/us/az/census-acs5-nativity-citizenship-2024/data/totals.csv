@@ -1,0 +1,7 @@
+corpus_source_id,level,geoid,place,table,variable,label,group,estimate,margin_of_error
+us-az-census-acs5-b05001-2024,state,04,Arizona,B05001,B05001_001E,Estimate!!Total:,,7378838,
+us-az-census-acs5-b05001-2024,state,04,Arizona,B05001,B05001_002E,"Estimate!!Total:!!U.S. citizen, born in the United States",,6312457,9782
+us-az-census-acs5-b05001-2024,state,04,Arizona,B05001,B05001_003E,"Estimate!!Total:!!U.S. citizen, born in Puerto Rico or U.S. Island Areas",,15359,1539
+us-az-census-acs5-b05001-2024,state,04,Arizona,B05001,B05001_004E,"Estimate!!Total:!!U.S. citizen, born abroad of American parent(s)",,93238,2865
+us-az-census-acs5-b05001-2024,state,04,Arizona,B05001,B05001_005E,Estimate!!Total:!!U.S. citizen by naturalization,,464354,6442
+us-az-census-acs5-b05001-2024,state,04,Arizona,B05001,B05001_006E,Estimate!!Total:!!Not a U.S. citizen,,493430,8282

@@ -1,0 +1,80 @@
+---
+pretty_name: 'Idaho counties: median household income by race and Hispanic origin
+  (ACS 5-year, 2020-2024)'
+license: other
+tags:
+- economic
+- hispanic-latino
+- american-indian-alaska-native
+- native-hawaiian-pacific-islander
+- black-african-american
+- asian
+- multiracial
+- white-non-hispanic
+language:
+- en
+corpus_source_id: us-id-census-acs5-b19013-2024
+license_name: licenseref-us-government-public-domain
+license_link: https://census.gov/data/developers/terms-of-service.html
+---
+
+# Idaho counties: median household income by race and Hispanic origin (ACS 5-year, 2020-2024)
+
+**Corpus ID:** `us-id-census-acs5-b19013-2024`  
+**Status:** mirrored  
+**Data date:** Covers 2020 to 2024 · published 2026-01 · copy pulled 2026-12-19
+
+Median household income of each Idaho county, by race or Hispanic origin of the householder. Each table is repeated for 8 groups: B Black, C American Indian/Alaska Native, D Asian, E Native Hawaiian/Pacific Islander, F Some other race, G Two or more races, H White not Hispanic, I Hispanic or Latino.
+
+## Who owns this data
+
+[U.S. Census Bureau](https://www.census.gov/programs-surveys/acs), part of U.S. Department of Commerce.
+
+## How to cite it
+
+```
+U.S. Census Bureau. (2026). Median Household Income by Race of Householder (Tables B19013B-I), American Community Survey 5-Year Estimates 2020-2024, Idaho counties. Retrieved 2026-12-19 via the Census Bureau Data API. Accessed via the Corpus Initiative, ID us-id-census-acs5-b19013-2024.
+```
+
+Notice the owner requires with any reuse:
+
+> This product uses the Census Bureau Data API but is not endorsed or certified by the Census Bureau.
+
+## License
+
+[U.S. federal government work, public domain (17 U.S.C. 105)](https://census.gov/data/developers/terms-of-service.html). Redistribution: **allowed**.
+
+Owner's terms, as checked: "Services using the API should display: This product uses the Census Bureau Data API but is not endorsed or certified by the Census Bureau."
+
+## Coverage
+
+- Layers: economic
+- Communities: hispanic-latino, american-indian-alaska-native, native-hawaiian-pacific-islander, black-african-american, asian, multiracial, white-non-hispanic
+- Place: Idaho (US-ID), at county level
+- Time: 2020 to 2024 (ACS 5-year 2020-2024 (released January 2026))
+
+## How old is this data
+
+- Period the data covers: 2020 to 2024
+- Published by the owner: 2026-01
+- Our copy pulled: 2026-12-19
+- Owner updates it: yearly (2021-2025 due January 2027)
+
+## Get the data
+
+We keep a copy here, pulled by `tools/fetch_census.py`. Every row carries `corpus_source_id`.
+
+- `data/census.csv`: One row per county and variable, with label, estimate, margin of error and corpus_source_id.
+
+Original: https://data.census.gov/
+
+## Read before using
+
+- ACS figures are survey estimates. Keep the margin of error next to every estimate; small groups in small counties can have errors larger than the estimate.
+- Many small-county medians for small groups are suppressed by the Census Bureau; those rows are blank, with the reason in the note column.
+
+## Verification
+
+Checked 2026-12-19 by Claude (agent): Copied on 2026-12-19 from the matching Utah card (same Census table, same public-domain license and API notice), with the query changed to Idaho (state FIPS 16).
+
+Machine-readable versions: `source.yaml` (master), `dataset.jsonld` (schema.org / Croissant), `datapackage.json` (Frictionless).

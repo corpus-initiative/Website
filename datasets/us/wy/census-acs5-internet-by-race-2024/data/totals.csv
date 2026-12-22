@@ -1,0 +1,49 @@
+corpus_source_id,level,geoid,place,table,variable,label,group,estimate,margin_of_error
+us-wy-census-acs5-b28009-race-2024,state,56,Wyoming,B28009B,B28009B_001E,Estimate!!Total:,Black or African American alone,4730,465
+us-wy-census-acs5-b28009-race-2024,state,56,Wyoming,B28009B,B28009B_002E,Estimate!!Total:!!Has a computer:,Black or African American alone,4610,483
+us-wy-census-acs5-b28009-race-2024,state,56,Wyoming,B28009B,B28009B_003E,Estimate!!Total:!!Has a computer:!!With dial-up Internet subscription alone,Black or African American alone,0,109
+us-wy-census-acs5-b28009-race-2024,state,56,Wyoming,B28009B,B28009B_004E,Estimate!!Total:!!Has a computer:!!With a broadband Internet subscription,Black or African American alone,4398,512
+us-wy-census-acs5-b28009-race-2024,state,56,Wyoming,B28009B,B28009B_005E,Estimate!!Total:!!Has a computer:!!Without an Internet subscription,Black or African American alone,212,187
+us-wy-census-acs5-b28009-race-2024,state,56,Wyoming,B28009B,B28009B_006E,Estimate!!Total:!!No Computer,Black or African American alone,120,152
+us-wy-census-acs5-b28009-race-2024,state,56,Wyoming,B28009C,B28009C_001E,Estimate!!Total:,American Indian and Alaska Native alone,10688,758
+us-wy-census-acs5-b28009-race-2024,state,56,Wyoming,B28009C,B28009C_002E,Estimate!!Total:!!Has a computer:,American Indian and Alaska Native alone,10085,720
+us-wy-census-acs5-b28009-race-2024,state,56,Wyoming,B28009C,B28009C_003E,Estimate!!Total:!!Has a computer:!!With dial-up Internet subscription alone,American Indian and Alaska Native alone,0,109
+us-wy-census-acs5-b28009-race-2024,state,56,Wyoming,B28009C,B28009C_004E,Estimate!!Total:!!Has a computer:!!With a broadband Internet subscription,American Indian and Alaska Native alone,9169,741
+us-wy-census-acs5-b28009-race-2024,state,56,Wyoming,B28009C,B28009C_005E,Estimate!!Total:!!Has a computer:!!Without an Internet subscription,American Indian and Alaska Native alone,916,275
+us-wy-census-acs5-b28009-race-2024,state,56,Wyoming,B28009C,B28009C_006E,Estimate!!Total:!!No Computer,American Indian and Alaska Native alone,603,272
+us-wy-census-acs5-b28009-race-2024,state,56,Wyoming,B28009D,B28009D_001E,Estimate!!Total:,Asian alone,4590,430
+us-wy-census-acs5-b28009-race-2024,state,56,Wyoming,B28009D,B28009D_002E,Estimate!!Total:!!Has a computer:,Asian alone,4546,430
+us-wy-census-acs5-b28009-race-2024,state,56,Wyoming,B28009D,B28009D_003E,Estimate!!Total:!!Has a computer:!!With dial-up Internet subscription alone,Asian alone,17,109
+us-wy-census-acs5-b28009-race-2024,state,56,Wyoming,B28009D,B28009D_004E,Estimate!!Total:!!Has a computer:!!With a broadband Internet subscription,Asian alone,4246,449
+us-wy-census-acs5-b28009-race-2024,state,56,Wyoming,B28009D,B28009D_005E,Estimate!!Total:!!Has a computer:!!Without an Internet subscription,Asian alone,283,175
+us-wy-census-acs5-b28009-race-2024,state,56,Wyoming,B28009D,B28009D_006E,Estimate!!Total:!!No Computer,Asian alone,44,98
+us-wy-census-acs5-b28009-race-2024,state,56,Wyoming,B28009E,B28009E_001E,Estimate!!Total:,Native Hawaiian and Other Pacific Islander alone,431,181
+us-wy-census-acs5-b28009-race-2024,state,56,Wyoming,B28009E,B28009E_002E,Estimate!!Total:!!Has a computer:,Native Hawaiian and Other Pacific Islander alone,431,181
+us-wy-census-acs5-b28009-race-2024,state,56,Wyoming,B28009E,B28009E_003E,Estimate!!Total:!!Has a computer:!!With dial-up Internet subscription alone,Native Hawaiian and Other Pacific Islander alone,0,109
+us-wy-census-acs5-b28009-race-2024,state,56,Wyoming,B28009E,B28009E_004E,Estimate!!Total:!!Has a computer:!!With a broadband Internet subscription,Native Hawaiian and Other Pacific Islander alone,431,181
+us-wy-census-acs5-b28009-race-2024,state,56,Wyoming,B28009E,B28009E_005E,Estimate!!Total:!!Has a computer:!!Without an Internet subscription,Native Hawaiian and Other Pacific Islander alone,0,109
+us-wy-census-acs5-b28009-race-2024,state,56,Wyoming,B28009E,B28009E_006E,Estimate!!Total:!!No Computer,Native Hawaiian and Other Pacific Islander alone,0,109
+us-wy-census-acs5-b28009-race-2024,state,56,Wyoming,B28009F,B28009F_001E,Estimate!!Total:,Some other race alone,20247,1706
+us-wy-census-acs5-b28009-race-2024,state,56,Wyoming,B28009F,B28009F_002E,Estimate!!Total:!!Has a computer:,Some other race alone,19385,1690
+us-wy-census-acs5-b28009-race-2024,state,56,Wyoming,B28009F,B28009F_003E,Estimate!!Total:!!Has a computer:!!With dial-up Internet subscription alone,Some other race alone,41,121
+us-wy-census-acs5-b28009-race-2024,state,56,Wyoming,B28009F,B28009F_004E,Estimate!!Total:!!Has a computer:!!With a broadband Internet subscription,Some other race alone,18184,1623
+us-wy-census-acs5-b28009-race-2024,state,56,Wyoming,B28009F,B28009F_005E,Estimate!!Total:!!Has a computer:!!Without an Internet subscription,Some other race alone,1160,575
+us-wy-census-acs5-b28009-race-2024,state,56,Wyoming,B28009F,B28009F_006E,Estimate!!Total:!!No Computer,Some other race alone,862,386
+us-wy-census-acs5-b28009-race-2024,state,56,Wyoming,B28009G,B28009G_001E,Estimate!!Total:,Two or more races,46992,2035
+us-wy-census-acs5-b28009-race-2024,state,56,Wyoming,B28009G,B28009G_002E,Estimate!!Total:!!Has a computer:,Two or more races,45876,2029
+us-wy-census-acs5-b28009-race-2024,state,56,Wyoming,B28009G,B28009G_003E,Estimate!!Total:!!Has a computer:!!With dial-up Internet subscription alone,Two or more races,60,120
+us-wy-census-acs5-b28009-race-2024,state,56,Wyoming,B28009G,B28009G_004E,Estimate!!Total:!!Has a computer:!!With a broadband Internet subscription,Two or more races,43201,2022
+us-wy-census-acs5-b28009-race-2024,state,56,Wyoming,B28009G,B28009G_005E,Estimate!!Total:!!Has a computer:!!Without an Internet subscription,Two or more races,2615,552
+us-wy-census-acs5-b28009-race-2024,state,56,Wyoming,B28009G,B28009G_006E,Estimate!!Total:!!No Computer,Two or more races,1116,340
+us-wy-census-acs5-b28009-race-2024,state,56,Wyoming,B28009H,B28009H_001E,Estimate!!Total:,"White alone, not Hispanic or Latino",463067,1414
+us-wy-census-acs5-b28009-race-2024,state,56,Wyoming,B28009H,B28009H_002E,Estimate!!Total:!!Has a computer:,"White alone, not Hispanic or Latino",450548,1774
+us-wy-census-acs5-b28009-race-2024,state,56,Wyoming,B28009H,B28009H_003E,Estimate!!Total:!!Has a computer:!!With dial-up Internet subscription alone,"White alone, not Hispanic or Latino",861,303
+us-wy-census-acs5-b28009-race-2024,state,56,Wyoming,B28009H,B28009H_004E,Estimate!!Total:!!Has a computer:!!With a broadband Internet subscription,"White alone, not Hispanic or Latino",427578,2456
+us-wy-census-acs5-b28009-race-2024,state,56,Wyoming,B28009H,B28009H_005E,Estimate!!Total:!!Has a computer:!!Without an Internet subscription,"White alone, not Hispanic or Latino",22109,1715
+us-wy-census-acs5-b28009-race-2024,state,56,Wyoming,B28009H,B28009H_006E,Estimate!!Total:!!No Computer,"White alone, not Hispanic or Latino",12519,1020
+us-wy-census-acs5-b28009-race-2024,state,56,Wyoming,B28009I,B28009I_001E,Estimate!!Total:,Hispanic or Latino,60601,304
+us-wy-census-acs5-b28009-race-2024,state,56,Wyoming,B28009I,B28009I_002E,Estimate!!Total:!!Has a computer:,Hispanic or Latino,58709,629
+us-wy-census-acs5-b28009-race-2024,state,56,Wyoming,B28009I,B28009I_003E,Estimate!!Total:!!Has a computer:!!With dial-up Internet subscription alone,Hispanic or Latino,91,128
+us-wy-census-acs5-b28009-race-2024,state,56,Wyoming,B28009I,B28009I_004E,Estimate!!Total:!!Has a computer:!!With a broadband Internet subscription,Hispanic or Latino,54674,1015
+us-wy-census-acs5-b28009-race-2024,state,56,Wyoming,B28009I,B28009I_005E,Estimate!!Total:!!Has a computer:!!Without an Internet subscription,Hispanic or Latino,3944,815
+us-wy-census-acs5-b28009-race-2024,state,56,Wyoming,B28009I,B28009I_006E,Estimate!!Total:!!No Computer,Hispanic or Latino,1892,559

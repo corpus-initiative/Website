@@ -1,0 +1,85 @@
+id: us-az-census-2020-pl-p2
+title: 'Arizona counties and census tracts: Hispanic or Latino origin by race (2020 Census, full count)'
+description: Full count of every Arizona resident in 2020 by race and Hispanic or Latino origin, from the 2020 Census redistricting
+  file (P.L. 94-171, table P2). A full count, not a survey, so it has no margin of error and is the best base for small groups
+  and small areas.
+layers:
+- social
+- civic
+groups:
+- hispanic-latino
+- american-indian-alaska-native
+- native-hawaiian-pacific-islander
+- black-african-american
+- asian
+- multiracial
+- white-non-hispanic
+geography:
+  country: US
+  region: US-AZ
+  region_name: Arizona
+  levels:
+  - county
+  - census-tract
+time:
+  start: '2020'
+  end: '2020'
+  published: 2021-08
+  vintage: 2020 Census, redistricting data (released 2021)
+  update_frequency: every 10 years
+owner:
+  name: U.S. Census Bureau
+  group: U.S. Census Bureau
+  parent: U.S. Department of Commerce
+  url: https://www.census.gov/programs-surveys/decennial-census/about/rdo/summary-files.html
+  contact_url: https://www.census.gov/about/contact-us.html
+license:
+  spdx: LicenseRef-US-Government-Public-Domain
+  name: U.S. federal government work, public domain (17 U.S.C. 105)
+  url: https://census.gov/data/developers/terms-of-service.html
+  redistribution: allowed
+  required_notice: This product uses the Census Bureau Data API but is not endorsed or certified by the Census Bureau.
+  terms_quote: 'Services using the API should display: This product uses the Census Bureau Data API but is not endorsed or
+    certified by the Census Bureau.'
+distribution:
+  mode: mirror
+  access_url: https://data.census.gov/
+  api: https://api.census.gov/data/2020/dec/pl
+  fetch_script: tools/fetch_census.py
+  files:
+  - path: data/census.csv
+    format: text/csv
+    description: One row per tract and variable, with label, count and corpus_source_id. County totals are sums of tracts.
+source_url: https://www.census.gov/programs-surveys/decennial-census/about/rdo/summary-files.html
+citation:
+  text: U.S. Census Bureau. (2021). Hispanic or Latino, and Not Hispanic or Latino by Race (Table P2), 2020 Census Redistricting
+    Data (P.L. 94-171), Arizona census tracts. Retrieved {retrieved} via the Census Bureau Data API. Mirrored by the Corpus
+    Initiative as us-az-census-2020-pl-p2.
+  retrieved: "2026-12-19"
+caveats:
+- 2020 counts include deliberate noise added by the Census Bureau to protect privacy (differential privacy). Very small counts
+  in a single tract are less reliable.
+- The 2030 Census may drop race and ethnicity from the short form (proposal, September 2026). This snapshot may become the
+  last full count by race at tract level.
+keywords:
+- Arizona
+- 2020 Census
+- redistricting
+- race
+- ethnicity
+- tract
+- full count
+status: mirrored
+checked:
+  date: '2026-12-19'
+  by: Claude (agent)
+  what: Copied on 2026-12-19 from the matching Utah card (same Census table, same public-domain license and API notice), with
+    the query changed to Arizona (state FIPS 04).
+census:
+  dataset: dec/pl
+  year: '2020'
+  groups:
+  - P2
+  for: tract:*
+  in: state:04 county:*
+  output: data/census.csv

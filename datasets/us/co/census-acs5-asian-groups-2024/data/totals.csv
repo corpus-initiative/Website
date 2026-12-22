@@ -1,0 +1,70 @@
+corpus_source_id,level,geoid,place,table,variable,label,group,estimate,margin_of_error
+us-co-census-acs5-b02015-b02018-2024,state,08,Colorado,B02015,B02015_001E,Estimate!!Total:,,192697,2501
+us-co-census-acs5-b02015-b02018-2024,state,08,Colorado,B02015,B02015_002E,"Estimate!!Total:!!East Asian:!!Chinese, except Taiwanese",,33396,1859
+us-co-census-acs5-b02015-b02018-2024,state,08,Colorado,B02015,B02015_003E,Estimate!!Total:!!East Asian:!!Hmong,,4146,892
+us-co-census-acs5-b02015-b02018-2024,state,08,Colorado,B02015,B02015_004E,Estimate!!Total:!!East Asian:!!Japanese,,10571,950
+us-co-census-acs5-b02015-b02018-2024,state,08,Colorado,B02015,B02015_005E,Estimate!!Total:!!East Asian:!!Korean,,21428,1508
+us-co-census-acs5-b02015-b02018-2024,state,08,Colorado,B02015,B02015_006E,Estimate!!Total:!!East Asian:!!Mongolian,,1182,520
+us-co-census-acs5-b02015-b02018-2024,state,08,Colorado,B02015,B02015_007E,Estimate!!Total:!!East Asian:!!Okinawan,,72,189
+us-co-census-acs5-b02015-b02018-2024,state,08,Colorado,B02015,B02015_008E,Estimate!!Total:!!East Asian:!!Taiwanese,,2562,492
+us-co-census-acs5-b02015-b02018-2024,state,08,Colorado,B02015,B02015_009E,Estimate!!Total:!!East Asian:!!Other East Asian,,0,189
+us-co-census-acs5-b02015-b02018-2024,state,08,Colorado,B02015,B02015_010E,Estimate!!Total:!!Southeast Asian:!!Burmese,,2986,841
+us-co-census-acs5-b02015-b02018-2024,state,08,Colorado,B02015,B02015_011E,Estimate!!Total:!!Southeast Asian:!!Cambodian,,2645,614
+us-co-census-acs5-b02015-b02018-2024,state,08,Colorado,B02015,B02015_012E,Estimate!!Total:!!Southeast Asian:!!Filipino,,19264,1422
+us-co-census-acs5-b02015-b02018-2024,state,08,Colorado,B02015,B02015_013E,Estimate!!Total:!!Southeast Asian:!!Indonesian,,2104,522
+us-co-census-acs5-b02015-b02018-2024,state,08,Colorado,B02015,B02015_014E,Estimate!!Total:!!Southeast Asian:!!Laotian,,1735,561
+us-co-census-acs5-b02015-b02018-2024,state,08,Colorado,B02015,B02015_015E,Estimate!!Total:!!Southeast Asian:!!Malaysian,,513,334
+us-co-census-acs5-b02015-b02018-2024,state,08,Colorado,B02015,B02015_016E,Estimate!!Total:!!Southeast Asian:!!Mien,,44,190
+us-co-census-acs5-b02015-b02018-2024,state,08,Colorado,B02015,B02015_017E,Estimate!!Total:!!Southeast Asian:!!Singaporean,,291,220
+us-co-census-acs5-b02015-b02018-2024,state,08,Colorado,B02015,B02015_018E,Estimate!!Total:!!Southeast Asian:!!Thai,,3503,571
+us-co-census-acs5-b02015-b02018-2024,state,08,Colorado,B02015,B02015_019E,Estimate!!Total:!!Southeast Asian:!!Vietnamese,,25329,1987
+us-co-census-acs5-b02015-b02018-2024,state,08,Colorado,B02015,B02015_020E,Estimate!!Total:!!Southeast Asian:!!Other Southeast Asian,,60,197
+us-co-census-acs5-b02015-b02018-2024,state,08,Colorado,B02015,B02015_021E,Estimate!!Total:!!South Asian:!!Asian Indian,,37136,2321
+us-co-census-acs5-b02015-b02018-2024,state,08,Colorado,B02015,B02015_022E,Estimate!!Total:!!South Asian:!!Bangladeshi,,598,365
+us-co-census-acs5-b02015-b02018-2024,state,08,Colorado,B02015,B02015_023E,Estimate!!Total:!!South Asian:!!Bhutanese,,1456,783
+us-co-census-acs5-b02015-b02018-2024,state,08,Colorado,B02015,B02015_024E,Estimate!!Total:!!South Asian:!!Nepalese,,6332,1053
+us-co-census-acs5-b02015-b02018-2024,state,08,Colorado,B02015,B02015_025E,Estimate!!Total:!!South Asian:!!Pakistani,,1882,535
+us-co-census-acs5-b02015-b02018-2024,state,08,Colorado,B02015,B02015_026E,Estimate!!Total:!!South Asian:!!Sikh,,0,189
+us-co-census-acs5-b02015-b02018-2024,state,08,Colorado,B02015,B02015_027E,Estimate!!Total:!!South Asian:!!Sri Lankan,,671,364
+us-co-census-acs5-b02015-b02018-2024,state,08,Colorado,B02015,B02015_028E,Estimate!!Total:!!South Asian:!!Other South Asian,,19,186
+us-co-census-acs5-b02015-b02018-2024,state,08,Colorado,B02015,B02015_029E,Estimate!!Total:!!Central Asian:!!Afghan,,3040,930
+us-co-census-acs5-b02015-b02018-2024,state,08,Colorado,B02015,B02015_030E,Estimate!!Total:!!Central Asian:!!Kazakh,,97,189
+us-co-census-acs5-b02015-b02018-2024,state,08,Colorado,B02015,B02015_031E,Estimate!!Total:!!Central Asian:!!Uzbek,,374,327
+us-co-census-acs5-b02015-b02018-2024,state,08,Colorado,B02015,B02015_032E,Estimate!!Total:!!Central Asian:!!Other Central Asian,,261,255
+us-co-census-acs5-b02015-b02018-2024,state,08,Colorado,B02015,B02015_033E,"Estimate!!Total:!!Other Asian, specified",,281,344
+us-co-census-acs5-b02015-b02018-2024,state,08,Colorado,B02015,B02015_034E,"Estimate!!Total:!!Other Asian, not specified",,2816,551
+us-co-census-acs5-b02015-b02018-2024,state,08,Colorado,B02015,B02015_035E,Estimate!!Total:!!Two or more Asian,,5903,820
+us-co-census-acs5-b02015-b02018-2024,state,08,Colorado,B02018,B02018_001E,Estimate!!Total Groups Tallied:,,307147,2732
+us-co-census-acs5-b02015-b02018-2024,state,08,Colorado,B02018,B02018_002E,"Estimate!!Total Groups Tallied:!!East Asian:!!Chinese, except Taiwanese",,52333,2582
+us-co-census-acs5-b02015-b02018-2024,state,08,Colorado,B02018,B02018_003E,Estimate!!Total Groups Tallied:!!East Asian:!!Hmong,,4905,973
+us-co-census-acs5-b02015-b02018-2024,state,08,Colorado,B02018,B02018_004E,Estimate!!Total Groups Tallied:!!East Asian:!!Japanese,,30090,1771
+us-co-census-acs5-b02015-b02018-2024,state,08,Colorado,B02018,B02018_005E,Estimate!!Total Groups Tallied:!!East Asian:!!Korean,,40864,2423
+us-co-census-acs5-b02015-b02018-2024,state,08,Colorado,B02018,B02018_006E,Estimate!!Total Groups Tallied:!!East Asian:!!Mongolian,,1595,544
+us-co-census-acs5-b02015-b02018-2024,state,08,Colorado,B02018,B02018_007E,Estimate!!Total Groups Tallied:!!East Asian:!!Okinawan,,315,247
+us-co-census-acs5-b02015-b02018-2024,state,08,Colorado,B02018,B02018_008E,Estimate!!Total Groups Tallied:!!East Asian:!!Taiwanese,,3590,628
+us-co-census-acs5-b02015-b02018-2024,state,08,Colorado,B02018,B02018_009E,Estimate!!Total Groups Tallied:!!East Asian:!!Other East Asian,,33,183
+us-co-census-acs5-b02015-b02018-2024,state,08,Colorado,B02018,B02018_010E,Estimate!!Total Groups Tallied:!!Southeast Asian:!!Burmese,,3089,850
+us-co-census-acs5-b02015-b02018-2024,state,08,Colorado,B02018,B02018_011E,Estimate!!Total Groups Tallied:!!Southeast Asian:!!Cambodian,,4289,893
+us-co-census-acs5-b02015-b02018-2024,state,08,Colorado,B02018,B02018_012E,Estimate!!Total Groups Tallied:!!Southeast Asian:!!Filipino,,46013,2425
+us-co-census-acs5-b02015-b02018-2024,state,08,Colorado,B02018,B02018_013E,Estimate!!Total Groups Tallied:!!Southeast Asian:!!Indonesian,,4171,754
+us-co-census-acs5-b02015-b02018-2024,state,08,Colorado,B02018,B02018_014E,Estimate!!Total Groups Tallied:!!Southeast Asian:!!Laotian,,2324,615
+us-co-census-acs5-b02015-b02018-2024,state,08,Colorado,B02018,B02018_015E,Estimate!!Total Groups Tallied:!!Southeast Asian:!!Malaysian,,708,364
+us-co-census-acs5-b02015-b02018-2024,state,08,Colorado,B02018,B02018_016E,Estimate!!Total Groups Tallied:!!Southeast Asian:!!Mien,,105,227
+us-co-census-acs5-b02015-b02018-2024,state,08,Colorado,B02018,B02018_017E,Estimate!!Total Groups Tallied:!!Southeast Asian:!!Singaporean,,393,246
+us-co-census-acs5-b02015-b02018-2024,state,08,Colorado,B02018,B02018_018E,Estimate!!Total Groups Tallied:!!Southeast Asian:!!Thai,,6690,831
+us-co-census-acs5-b02015-b02018-2024,state,08,Colorado,B02018,B02018_019E,Estimate!!Total Groups Tallied:!!Southeast Asian:!!Vietnamese,,34386,2275
+us-co-census-acs5-b02015-b02018-2024,state,08,Colorado,B02018,B02018_020E,Estimate!!Total Groups Tallied:!!Southeast Asian:!!Other Southeast Asian,,221,229
+us-co-census-acs5-b02015-b02018-2024,state,08,Colorado,B02018,B02018_021E,Estimate!!Total Groups Tallied:!!South Asian:!!Asian Indian,,43100,2426
+us-co-census-acs5-b02015-b02018-2024,state,08,Colorado,B02018,B02018_022E,Estimate!!Total Groups Tallied:!!South Asian:!!Bangladeshi,,619,367
+us-co-census-acs5-b02015-b02018-2024,state,08,Colorado,B02018,B02018_023E,Estimate!!Total Groups Tallied:!!South Asian:!!Bhutanese,,1502,793
+us-co-census-acs5-b02015-b02018-2024,state,08,Colorado,B02018,B02018_024E,Estimate!!Total Groups Tallied:!!South Asian:!!Nepalese,,6740,1082
+us-co-census-acs5-b02015-b02018-2024,state,08,Colorado,B02018,B02018_025E,Estimate!!Total Groups Tallied:!!South Asian:!!Pakistani,,2809,597
+us-co-census-acs5-b02015-b02018-2024,state,08,Colorado,B02018,B02018_026E,Estimate!!Total Groups Tallied:!!South Asian:!!Sikh,,18,189
+us-co-census-acs5-b02015-b02018-2024,state,08,Colorado,B02018,B02018_027E,Estimate!!Total Groups Tallied:!!South Asian:!!Sri Lankan,,1317,551
+us-co-census-acs5-b02015-b02018-2024,state,08,Colorado,B02018,B02018_028E,Estimate!!Total Groups Tallied:!!South Asian:!!Other South Asian,,31,181
+us-co-census-acs5-b02015-b02018-2024,state,08,Colorado,B02018,B02018_029E,Estimate!!Total Groups Tallied:!!Central Asian:!!Afghan,,4412,1012
+us-co-census-acs5-b02015-b02018-2024,state,08,Colorado,B02018,B02018_030E,Estimate!!Total Groups Tallied:!!Central Asian:!!Kazakh,,268,231
+us-co-census-acs5-b02015-b02018-2024,state,08,Colorado,B02018,B02018_031E,Estimate!!Total Groups Tallied:!!Central Asian:!!Uzbek,,515,365
+us-co-census-acs5-b02015-b02018-2024,state,08,Colorado,B02018,B02018_032E,Estimate!!Total Groups Tallied:!!Central Asian:!!Other Central Asian,,577,349
+us-co-census-acs5-b02015-b02018-2024,state,08,Colorado,B02018,B02018_033E,"Estimate!!Total Groups Tallied:!!Other Asian, specified",,355,351
+us-co-census-acs5-b02015-b02018-2024,state,08,Colorado,B02018,B02018_034E,"Estimate!!Total Groups Tallied:!!Other Asian, not specified",,8770,1279

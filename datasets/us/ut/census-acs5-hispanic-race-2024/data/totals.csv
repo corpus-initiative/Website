@@ -1,0 +1,22 @@
+corpus_source_id,level,geoid,place,table,variable,label,group,estimate,margin_of_error
+us-ut-census-acs5-b03002-2024,state,49,Utah,B03002,B03002_001E,Estimate!!Total:,,3392331,154
+us-ut-census-acs5-b03002-2024,state,49,Utah,B03002,B03002_002E,Estimate!!Total:!!Not Hispanic or Latino:,,2852711,186
+us-ut-census-acs5-b03002-2024,state,49,Utah,B03002,B03002_003E,Estimate!!Total:!!Not Hispanic or Latino:!!White alone,,2535062,2940
+us-ut-census-acs5-b03002-2024,state,49,Utah,B03002,B03002_004E,Estimate!!Total:!!Not Hispanic or Latino:!!Black or African American alone,,36249,1594
+us-ut-census-acs5-b03002-2024,state,49,Utah,B03002,B03002_005E,Estimate!!Total:!!Not Hispanic or Latino:!!American Indian and Alaska Native alone,,20975,960
+us-ut-census-acs5-b03002-2024,state,49,Utah,B03002,B03002_006E,Estimate!!Total:!!Not Hispanic or Latino:!!Asian alone,,81061,1877
+us-ut-census-acs5-b03002-2024,state,49,Utah,B03002,B03002_007E,Estimate!!Total:!!Not Hispanic or Latino:!!Native Hawaiian and Other Pacific Islander alone,,30493,1288
+us-ut-census-acs5-b03002-2024,state,49,Utah,B03002,B03002_008E,Estimate!!Total:!!Not Hispanic or Latino:!!Some other race alone,,14245,1726
+us-ut-census-acs5-b03002-2024,state,49,Utah,B03002,B03002_009E,Estimate!!Total:!!Not Hispanic or Latino:!!Two or more races:,,134626,3612
+us-ut-census-acs5-b03002-2024,state,49,Utah,B03002,B03002_010E,Estimate!!Total:!!Not Hispanic or Latino:!!Two or more races:!!Two races including Some other race,,28040,2299
+us-ut-census-acs5-b03002-2024,state,49,Utah,B03002,B03002_011E,"Estimate!!Total:!!Not Hispanic or Latino:!!Two or more races:!!Two races excluding Some other race, and three or more races",,106586,2648
+us-ut-census-acs5-b03002-2024,state,49,Utah,B03002,B03002_012E,Estimate!!Total:!!Hispanic or Latino:,,539620,103
+us-ut-census-acs5-b03002-2024,state,49,Utah,B03002,B03002_013E,Estimate!!Total:!!Hispanic or Latino:!!White alone,,136287,4441
+us-ut-census-acs5-b03002-2024,state,49,Utah,B03002,B03002_014E,Estimate!!Total:!!Hispanic or Latino:!!Black or African American alone,,3240,844
+us-ut-census-acs5-b03002-2024,state,49,Utah,B03002,B03002_015E,Estimate!!Total:!!Hispanic or Latino:!!American Indian and Alaska Native alone,,13260,1647
+us-ut-census-acs5-b03002-2024,state,49,Utah,B03002,B03002_016E,Estimate!!Total:!!Hispanic or Latino:!!Asian alone,,1889,441
+us-ut-census-acs5-b03002-2024,state,49,Utah,B03002,B03002_017E,Estimate!!Total:!!Hispanic or Latino:!!Native Hawaiian and Other Pacific Islander alone,,1250,496
+us-ut-census-acs5-b03002-2024,state,49,Utah,B03002,B03002_018E,Estimate!!Total:!!Hispanic or Latino:!!Some other race alone,,189596,4985
+us-ut-census-acs5-b03002-2024,state,49,Utah,B03002,B03002_019E,Estimate!!Total:!!Hispanic or Latino:!!Two or more races:,,194098,4854
+us-ut-census-acs5-b03002-2024,state,49,Utah,B03002,B03002_020E,Estimate!!Total:!!Hispanic or Latino:!!Two or more races:!!Two races including Some other race,,169243,4456
+us-ut-census-acs5-b03002-2024,state,49,Utah,B03002,B03002_021E,"Estimate!!Total:!!Hispanic or Latino:!!Two or more races:!!Two races excluding Some other race, and three or more races",,24855,2025

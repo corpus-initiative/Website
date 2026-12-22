@@ -1,0 +1,88 @@
+id: us-id-census-acs5-c27001-2024
+title: 'Idaho counties: health insurance coverage by race and Hispanic origin (ACS 5-year, 2020-2024)'
+description: 'People with and without health insurance in each Idaho county, by age and race or Hispanic origin. Each table
+  is repeated for 8 groups: B Black, C American Indian/Alaska Native, D Asian, E Native Hawaiian/Pacific Islander, F Some
+  other race, G Two or more races, H White not Hispanic, I Hispanic or Latino.'
+layers:
+- health
+groups:
+- hispanic-latino
+- american-indian-alaska-native
+- native-hawaiian-pacific-islander
+- black-african-american
+- asian
+- multiracial
+- white-non-hispanic
+geography:
+  country: US
+  region: US-ID
+  region_name: Idaho
+  levels:
+  - county
+time:
+  start: '2020'
+  end: '2024'
+  published: 2026-01
+  vintage: ACS 5-year 2020-2024 (released January 2026)
+  update_frequency: yearly (2021-2025 due January 2027)
+owner:
+  name: U.S. Census Bureau
+  group: U.S. Census Bureau
+  parent: U.S. Department of Commerce
+  url: https://www.census.gov/programs-surveys/acs
+  contact_url: https://www.census.gov/about/contact-us.html
+license:
+  spdx: LicenseRef-US-Government-Public-Domain
+  name: U.S. federal government work, public domain (17 U.S.C. 105)
+  url: https://census.gov/data/developers/terms-of-service.html
+  redistribution: allowed
+  required_notice: This product uses the Census Bureau Data API but is not endorsed or certified by the Census Bureau.
+  terms_quote: 'Services using the API should display: This product uses the Census Bureau Data API but is not endorsed or
+    certified by the Census Bureau.'
+distribution:
+  mode: mirror
+  access_url: https://data.census.gov/
+  api: https://api.census.gov/data/2024/acs/acs5
+  fetch_script: tools/fetch_census.py
+  files:
+  - path: data/census.csv
+    format: text/csv
+    description: One row per county and variable, with label, estimate, margin of error and corpus_source_id.
+source_url: https://www.census.gov/programs-surveys/acs
+methodology_url: https://www.census.gov/programs-surveys/acs/methodology.html
+citation:
+  text: U.S. Census Bureau. (2026). Health Insurance Coverage Status by Age, by Race (Tables C27001B-I), American Community
+    Survey 5-Year Estimates 2020-2024, Idaho counties. Retrieved {retrieved} via the Census Bureau Data API. Mirrored by the
+    Corpus Initiative as us-id-census-acs5-c27001-2024.
+  retrieved: "2026-12-19"
+caveats:
+- ACS figures are survey estimates. Keep the margin of error next to every estimate; small groups in small counties can have
+  errors larger than the estimate.
+keywords:
+- Idaho
+- ACS
+- county
+- race
+- ethnicity
+- health
+status: mirrored
+checked:
+  date: '2026-12-19'
+  by: Claude (agent)
+  what: Copied on 2026-12-19 from the matching Utah card (same Census table, same public-domain license and API notice), with
+    the query changed to Idaho (state FIPS 16).
+census:
+  dataset: acs/acs5
+  year: '2024'
+  groups:
+  - C27001B
+  - C27001C
+  - C27001D
+  - C27001E
+  - C27001F
+  - C27001G
+  - C27001H
+  - C27001I
+  for: county:*
+  in: state:16
+  output: data/census.csv

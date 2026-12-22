@@ -1,0 +1,16 @@
+{
+  "retrieved": "2026-12-19",
+  "source_request": "https://api.census.gov/data/2024/acs/acs5?get=NAME%2Cgroup%28C16001%29&for=county%3A%2A&in=state%3A04",
+  "files": [
+    {
+      "path": "data/census.csv",
+      "sha256": "6a60dfba69c201d29138bec6ecc9b83fde369f9fe5329f47762fb133c8658a54",
+      "bytes": 89756
+    },
+    {
+      "path": "data/totals.csv",
+      "sha256": "c66d5a6c49b35c48d54edc4f31a775f63bec43744c9466157825cbc585a298b0",
+      "bytes": 5614
+    }
+  ]
+}

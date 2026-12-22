@@ -1,7 +1,7 @@
 {
   "name": "us-wy-hud-chas",
-  "title": "Wyoming housing cost burden and housing problems by race and ethnicity (HUD CHAS)",
-  "description": "HUD's Comprehensive Housing Affordability Strategy data: households in each Wyoming county, city and census tract by income level, and whether they pay too much for housing or live in crowded or substandard homes. Tables 1 and 2 split this by race and Hispanic origin. Built by the Census Bureau for HUD from the American Community Survey.",
+  "title": "Wyoming housing cost burden and housing problems by race and ethnicity, by county (HUD CHAS, 2019 to 2023)",
+  "description": "How many households of each race and ethnicity in Wyoming and each of its counties pay more than 30% or more than half of their income for housing, as owners and as renters, and how many have a housing problem: high cost, crowding, or no full kitchen or plumbing. Built by the Census Bureau for HUD from the American Community Survey. The owner's files also cover cities, census tracts and income levels.",
   "homepage": "https://corpusinitiative.com/datasets/us/wy/hud-chas-housing-problems/",
   "licenses": [
     {
@@ -16,7 +16,7 @@
       "path": "https://www.huduser.gov/PORTAL/node/6536"
     }
   ],
-  "citation": "U.S. Department of Housing and Urban Development. Comprehensive Housing Affordability Strategy (CHAS) Data, Wyoming, {vintage}. Retrieved [date of retrieval] from https://www.huduser.gov/portal/datasets/cp.html. Accessed via the Corpus Initiative, ID us-wy-hud-chas.",
+  "citation": "U.S. Department of Housing and Urban Development. Comprehensive Housing Affordability Strategy (CHAS) Data, Wyoming, {vintage}. Retrieved 2026-12-22 from https://www.huduser.gov/portal/datasets/cp.html. Accessed via the Corpus Initiative, ID us-wy-hud-chas.",
   "keywords": [
     "Wyoming",
     "CHAS",
@@ -27,5 +27,12 @@
     "race",
     "ethnicity"
   ],
-  "resources": []
+  "resources": [
+    {
+      "name": "housing_costs",
+      "path": "data/housing_costs.csv",
+      "mediatype": "text/csv",
+      "description": "One row per place, group and measure, with the margin of error: households, cost burden (all, owners, renters) and housing problems."
+    }
+  ]
 }

@@ -769,7 +769,7 @@
     },
     {
       "id": "us-ut-hud-chas",
-      "title": "Utah housing cost burden and housing problems by race and ethnicity (HUD CHAS)",
+      "title": "Utah housing cost burden and housing problems by race and ethnicity, by county (HUD CHAS, 2019 to 2023)",
       "owner": "U.S. Department of Housing and Urban Development, Office of Policy Development and Research",
       "layers": [
         "housing",
@@ -788,23 +788,21 @@
       "place": "Utah",
       "levels": [
         "state",
-        "county",
-        "place",
-        "tract"
+        "county"
       ],
-      "time": "2006-2023",
+      "time": "2019-2023",
       "published": "2026-11-30",
-      "pulled": "",
-      "checked": "2026-12-17",
+      "pulled": "2026-12-22",
+      "checked": "2026-12-22",
       "license": "LicenseRef-US-Government-Public-Domain",
       "license_url": "https://catalog.data.gov/dataset/acs-5yr-chas-estimate-data-by-county",
       "redistribution": "allowed",
-      "mode": "link-only",
-      "status": "seeded",
+      "mode": "mirror",
+      "status": "mirrored",
       "source_url": "https://www.huduser.gov/PORTAL/node/6536",
       "page": "https://corpusinitiative.com/datasets/us/ut/hud-chas-housing-problems/",
       "path": "datasets/us/ut/hud-chas-housing-problems",
-      "citation": "U.S. Department of Housing and Urban Development. Comprehensive Housing Affordability Strategy (CHAS) Data, Utah, {vintage}. Retrieved [date of retrieval] from https://www.huduser.gov/portal/datasets/cp.html. Accessed via the Corpus Initiative, ID us-ut-hud-chas."
+      "citation": "U.S. Department of Housing and Urban Development. Comprehensive Housing Affordability Strategy (CHAS) Data, Utah, {vintage}. Retrieved 2026-12-22 from https://www.huduser.gov/portal/datasets/cp.html. Accessed via the Corpus Initiative, ID us-ut-hud-chas."
     },
     {
       "id": "us-ut-ibisph-health-insurance",
@@ -1752,7 +1750,7 @@
     },
     {
       "id": "us-az-hud-chas",
-      "title": "Arizona housing cost burden and housing problems by race and ethnicity (HUD CHAS)",
+      "title": "Arizona housing cost burden and housing problems by race and ethnicity, by county (HUD CHAS, 2019 to 2023)",
       "owner": "U.S. Department of Housing and Urban Development, Office of Policy Development and Research",
       "layers": [
         "housing",
@@ -1771,23 +1769,21 @@
       "place": "Arizona",
       "levels": [
         "state",
-        "county",
-        "place",
-        "tract"
+        "county"
       ],
-      "time": "2006-2023",
+      "time": "2019-2023",
       "published": "2026-11-30",
-      "pulled": "",
-      "checked": "2026-12-19",
+      "pulled": "2026-12-22",
+      "checked": "2026-12-22",
       "license": "LicenseRef-US-Government-Public-Domain",
       "license_url": "https://catalog.data.gov/dataset/acs-5yr-chas-estimate-data-by-county",
       "redistribution": "allowed",
-      "mode": "link-only",
-      "status": "seeded",
+      "mode": "mirror",
+      "status": "mirrored",
       "source_url": "https://www.huduser.gov/PORTAL/node/6536",
       "page": "https://corpusinitiative.com/datasets/us/az/hud-chas-housing-problems/",
       "path": "datasets/us/az/hud-chas-housing-problems",
-      "citation": "U.S. Department of Housing and Urban Development. Comprehensive Housing Affordability Strategy (CHAS) Data, Arizona, {vintage}. Retrieved [date of retrieval] from https://www.huduser.gov/portal/datasets/cp.html. Accessed via the Corpus Initiative, ID us-az-hud-chas."
+      "citation": "U.S. Department of Housing and Urban Development. Comprehensive Housing Affordability Strategy (CHAS) Data, Arizona, {vintage}. Retrieved 2026-12-22 from https://www.huduser.gov/portal/datasets/cp.html. Accessed via the Corpus Initiative, ID us-az-hud-chas."
     },
     {
       "id": "us-az-nces-ccd",
@@ -2630,7 +2626,7 @@
     },
     {
       "id": "us-co-hud-chas",
-      "title": "Colorado housing cost burden and housing problems by race and ethnicity (HUD CHAS)",
+      "title": "Colorado housing cost burden and housing problems by race and ethnicity, by county (HUD CHAS, 2019 to 2023)",
       "owner": "U.S. Department of Housing and Urban Development, Office of Policy Development and Research",
       "layers": [
         "housing",
@@ -2649,23 +2645,21 @@
       "place": "Colorado",
       "levels": [
         "state",
-        "county",
-        "place",
-        "tract"
+        "county"
       ],
-      "time": "2006-2023",
+      "time": "2019-2023",
       "published": "2026-11-30",
-      "pulled": "",
-      "checked": "2026-12-19",
+      "pulled": "2026-12-22",
+      "checked": "2026-12-22",
       "license": "LicenseRef-US-Government-Public-Domain",
       "license_url": "https://catalog.data.gov/dataset/acs-5yr-chas-estimate-data-by-county",
       "redistribution": "allowed",
-      "mode": "link-only",
-      "status": "seeded",
+      "mode": "mirror",
+      "status": "mirrored",
       "source_url": "https://www.huduser.gov/PORTAL/node/6536",
       "page": "https://corpusinitiative.com/datasets/us/co/hud-chas-housing-problems/",
       "path": "datasets/us/co/hud-chas-housing-problems",
-      "citation": "U.S. Department of Housing and Urban Development. Comprehensive Housing Affordability Strategy (CHAS) Data, Colorado, {vintage}. Retrieved [date of retrieval] from https://www.huduser.gov/portal/datasets/cp.html. Accessed via the Corpus Initiative, ID us-co-hud-chas."
+      "citation": "U.S. Department of Housing and Urban Development. Comprehensive Housing Affordability Strategy (CHAS) Data, Colorado, {vintage}. Retrieved 2026-12-22 from https://www.huduser.gov/portal/datasets/cp.html. Accessed via the Corpus Initiative, ID us-co-hud-chas."
     },
     {
       "id": "us-co-nces-ccd",
@@ -3508,7 +3502,7 @@
     },
     {
       "id": "us-id-hud-chas",
-      "title": "Idaho housing cost burden and housing problems by race and ethnicity (HUD CHAS)",
+      "title": "Idaho housing cost burden and housing problems by race and ethnicity, by county (HUD CHAS, 2019 to 2023)",
       "owner": "U.S. Department of Housing and Urban Development, Office of Policy Development and Research",
       "layers": [
         "housing",
@@ -3527,23 +3521,21 @@
       "place": "Idaho",
       "levels": [
         "state",
-        "county",
-        "place",
-        "tract"
+        "county"
       ],
-      "time": "2006-2023",
+      "time": "2019-2023",
       "published": "2026-11-30",
-      "pulled": "",
-      "checked": "2026-12-19",
+      "pulled": "2026-12-22",
+      "checked": "2026-12-22",
       "license": "LicenseRef-US-Government-Public-Domain",
       "license_url": "https://catalog.data.gov/dataset/acs-5yr-chas-estimate-data-by-county",
       "redistribution": "allowed",
-      "mode": "link-only",
-      "status": "seeded",
+      "mode": "mirror",
+      "status": "mirrored",
       "source_url": "https://www.huduser.gov/PORTAL/node/6536",
       "page": "https://corpusinitiative.com/datasets/us/id/hud-chas-housing-problems/",
       "path": "datasets/us/id/hud-chas-housing-problems",
-      "citation": "U.S. Department of Housing and Urban Development. Comprehensive Housing Affordability Strategy (CHAS) Data, Idaho, {vintage}. Retrieved [date of retrieval] from https://www.huduser.gov/portal/datasets/cp.html. Accessed via the Corpus Initiative, ID us-id-hud-chas."
+      "citation": "U.S. Department of Housing and Urban Development. Comprehensive Housing Affordability Strategy (CHAS) Data, Idaho, {vintage}. Retrieved 2026-12-22 from https://www.huduser.gov/portal/datasets/cp.html. Accessed via the Corpus Initiative, ID us-id-hud-chas."
     },
     {
       "id": "us-id-nces-ccd",
@@ -4386,7 +4378,7 @@
     },
     {
       "id": "us-wy-hud-chas",
-      "title": "Wyoming housing cost burden and housing problems by race and ethnicity (HUD CHAS)",
+      "title": "Wyoming housing cost burden and housing problems by race and ethnicity, by county (HUD CHAS, 2019 to 2023)",
       "owner": "U.S. Department of Housing and Urban Development, Office of Policy Development and Research",
       "layers": [
         "housing",
@@ -4405,23 +4397,21 @@
       "place": "Wyoming",
       "levels": [
         "state",
-        "county",
-        "place",
-        "tract"
+        "county"
       ],
-      "time": "2006-2023",
+      "time": "2019-2023",
       "published": "2026-11-30",
-      "pulled": "",
-      "checked": "2026-12-19",
+      "pulled": "2026-12-22",
+      "checked": "2026-12-22",
       "license": "LicenseRef-US-Government-Public-Domain",
       "license_url": "https://catalog.data.gov/dataset/acs-5yr-chas-estimate-data-by-county",
       "redistribution": "allowed",
-      "mode": "link-only",
-      "status": "seeded",
+      "mode": "mirror",
+      "status": "mirrored",
       "source_url": "https://www.huduser.gov/PORTAL/node/6536",
       "page": "https://corpusinitiative.com/datasets/us/wy/hud-chas-housing-problems/",
       "path": "datasets/us/wy/hud-chas-housing-problems",
-      "citation": "U.S. Department of Housing and Urban Development. Comprehensive Housing Affordability Strategy (CHAS) Data, Wyoming, {vintage}. Retrieved [date of retrieval] from https://www.huduser.gov/portal/datasets/cp.html. Accessed via the Corpus Initiative, ID us-wy-hud-chas."
+      "citation": "U.S. Department of Housing and Urban Development. Comprehensive Housing Affordability Strategy (CHAS) Data, Wyoming, {vintage}. Retrieved 2026-12-22 from https://www.huduser.gov/portal/datasets/cp.html. Accessed via the Corpus Initiative, ID us-wy-hud-chas."
     },
     {
       "id": "us-wy-nces-ccd",

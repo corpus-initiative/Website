@@ -1,0 +1,11 @@
+{
+  "retrieved": "2026-12-22",
+  "source_request": "https://www.huduser.gov/portal/datasets/cp.html (Data tab: 2019-2023 ACS 5-year average data, CSV; downloaded by hand)",
+  "files": [
+    {
+      "path": "data/housing_costs.csv",
+      "sha256": "db56d98bc6ffe9761419d8df9098e950aacb22cab79d638a03f611f7e215198d",
+      "bytes": 1364206
+    }
+  ]
+}

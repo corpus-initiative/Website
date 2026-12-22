@@ -1,6 +1,6 @@
 ---
-pretty_name: Utah housing cost burden and housing problems by race and ethnicity (HUD
-  CHAS)
+pretty_name: Utah housing cost burden and housing problems by race and ethnicity,
+  by county (HUD CHAS, 2019 to 2023)
 license: other
 tags:
 - housing
@@ -19,13 +19,13 @@ license_name: licenseref-us-government-public-domain
 license_link: https://catalog.data.gov/dataset/acs-5yr-chas-estimate-data-by-county
 ---
 
-# Utah housing cost burden and housing problems by race and ethnicity (HUD CHAS)
+# Utah housing cost burden and housing problems by race and ethnicity, by county (HUD CHAS, 2019 to 2023)
 
 **Corpus ID:** `us-ut-hud-chas`  
-**Status:** seeded  
-**Data date:** Covers 2006 to 2023 · published 2026-11-30 · link checked 2026-12-17
+**Status:** mirrored  
+**Data date:** Covers 2019 to 2023 · published 2026-11-30 · copy pulled 2026-12-22
 
-HUD's Comprehensive Housing Affordability Strategy data: households in each Utah county, city and census tract by income level, and whether they pay too much for housing or live in crowded or substandard homes. Tables 1 and 2 split this by race and Hispanic origin. Built by the Census Bureau for HUD from the American Community Survey.
+How many households of each race and ethnicity in Utah and each of its counties pay more than 30% or more than half of their income for housing, as owners and as renters, and how many have a housing problem: high cost, crowding, or no full kitchen or plumbing. Built by the Census Bureau for HUD from the American Community Survey. The owner's files also cover cities, census tracts and income levels.
 
 ## Who owns this data
 
@@ -34,7 +34,7 @@ HUD's Comprehensive Housing Affordability Strategy data: households in each Utah
 ## How to cite it
 
 ```
-U.S. Department of Housing and Urban Development. Comprehensive Housing Affordability Strategy (CHAS) Data, Utah, {vintage}. Retrieved [date of retrieval] from https://www.huduser.gov/portal/datasets/cp.html. Accessed via the Corpus Initiative, ID us-ut-hud-chas.
+U.S. Department of Housing and Urban Development. Comprehensive Housing Affordability Strategy (CHAS) Data, Utah, {vintage}. Retrieved 2026-12-22 from https://www.huduser.gov/portal/datasets/cp.html. Accessed via the Corpus Initiative, ID us-ut-hud-chas.
 ```
 
 ## License
@@ -47,28 +47,35 @@ Owner's terms, as checked: "data.gov record (publisher: HUD Office of Policy Dev
 
 - Layers: housing, economic
 - Communities: hispanic-latino, american-indian-alaska-native, native-hawaiian-pacific-islander, black-african-american, asian, multiracial, white-non-hispanic
-- Place: Utah (US-UT), at state, county, place, tract level
-- Time: 2006 to 2023 (Latest CHAS release (5-year ACS base))
+- Place: Utah (US-UT), at state, county level
+- Time: 2019 to 2023 (2019-2023 ACS 5-year average data, released November 30, 2026)
 
 ## How old is this data
 
-- Period the data covers: 2006 to 2023
+- Period the data covers: 2019 to 2023
 - Published by the owner: 2026-11-30
-- Link last checked: 2026-12-17 (we hold no copy)
+- Our copy pulled: 2026-12-22
 - Owner updates it: yearly
 
 ## Get the data
 
-Link-only. The data stays with the owner: https://www.huduser.gov/portal/datasets/cp.html
+We keep a copy here, pulled by `tools/fetch_hud_chas.py`. Every row carries `corpus_source_id`.
+
+- `data/housing_costs.csv`: One row per place, group and measure, with the margin of error: households, cost burden (all, owners, renters) and housing problems.
+
+Original: https://www.huduser.gov/portal/datasets/cp.html
 
 ## Read before using
 
-- HUD suppresses the Other (multiple races, non-Hispanic) category in Tables 1 and 2.
-- Estimates come from the ACS survey and carry margins of error.
-- Linked, not copied yet. Free to copy (public domain); a fetch script will mirror it into data/.
+- Survey estimates with margins of error, averaged over 2019 to 2023. Groups in small counties can be far off, so shares with a margin of error over 15 points are left blank with a note.
+- Cost burden alone can hide need. Crowding and missing kitchens or plumbing count only in the housing problem figures, which matters most for American Indian and Pacific Islander households.
+- HUD withholds housing problems for households of other or two or more races.
+- Households are counted by the race of one person, the householder. Each race excludes Hispanic householders, who are counted as Hispanic.
+- Households whose cost burden could not be computed (no income) are in the totals, not among those paying more than 30%.
+- HUD rounds its counts. State figures, shares and combined margins of error are calculated by the Corpus Initiative from the county file.
 
 ## Verification
 
-Checked 2026-12-17 by Claude (agent): Read the data.gov record (HUD, public) and the HUD CHAS page (Tables 1 and 2 have race and ethnicity; county, place and tract levels).
+Checked 2026-12-22 by Claude (agent): Read HUD's data dictionary and Tables 1 and 9 of its county file, downloaded by hand from the HUD page. Checked that the groups add up to all households in every county, within rounding, and that both tables give the same state totals.
 
 Machine-readable versions: `source.yaml` (master), `dataset.jsonld` (schema.org / Croissant), `datapackage.json` (Frictionless).

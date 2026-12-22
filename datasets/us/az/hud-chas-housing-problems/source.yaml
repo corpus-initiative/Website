@@ -50,7 +50,7 @@ distribution:
 source_url: https://www.huduser.gov/PORTAL/node/6536
 citation:
   text: U.S. Department of Housing and Urban Development. Comprehensive Housing Affordability Strategy (CHAS) Data, Arizona,
-    {vintage}. Retrieved {retrieved} from https://www.huduser.gov/portal/datasets/cp.html
+    2019-2023. Retrieved {retrieved} from https://www.huduser.gov/portal/datasets/cp.html
   retrieved: "2026-12-22"
 caveats:
 - Survey estimates with margins of error, averaged over 2019 to 2023. Groups in small counties can be far off, so shares with a margin of error

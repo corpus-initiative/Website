@@ -34,7 +34,7 @@ How many households of each race and ethnicity in Wyoming and each of its counti
 ## How to cite it
 
 ```
-U.S. Department of Housing and Urban Development. Comprehensive Housing Affordability Strategy (CHAS) Data, Wyoming, {vintage}. Retrieved 2026-12-22 from https://www.huduser.gov/portal/datasets/cp.html. Accessed via the Corpus Initiative, ID us-wy-hud-chas.
+U.S. Department of Housing and Urban Development. Comprehensive Housing Affordability Strategy (CHAS) Data, Wyoming, 2019-2023. Retrieved 2026-12-22 from https://www.huduser.gov/portal/datasets/cp.html. Accessed via the Corpus Initiative, ID us-wy-hud-chas.
 ```
 
 ## License

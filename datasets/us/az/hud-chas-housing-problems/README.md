@@ -34,7 +34,7 @@ How many households of each race and ethnicity in Arizona and each of its counti
 ## How to cite it
 
 ```
-U.S. Department of Housing and Urban Development. Comprehensive Housing Affordability Strategy (CHAS) Data, Arizona, {vintage}. Retrieved 2026-12-22 from https://www.huduser.gov/portal/datasets/cp.html. Accessed via the Corpus Initiative, ID us-az-hud-chas.
+U.S. Department of Housing and Urban Development. Comprehensive Housing Affordability Strategy (CHAS) Data, Arizona, 2019-2023. Retrieved 2026-12-22 from https://www.huduser.gov/portal/datasets/cp.html. Accessed via the Corpus Initiative, ID us-az-hud-chas.
 ```
 
 ## License

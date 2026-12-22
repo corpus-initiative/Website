@@ -34,7 +34,7 @@ How many households of each race and ethnicity in Utah and each of its counties 
 ## How to cite it
 
 ```
-U.S. Department of Housing and Urban Development. Comprehensive Housing Affordability Strategy (CHAS) Data, Utah, {vintage}. Retrieved 2026-12-22 from https://www.huduser.gov/portal/datasets/cp.html. Accessed via the Corpus Initiative, ID us-ut-hud-chas.
+U.S. Department of Housing and Urban Development. Comprehensive Housing Affordability Strategy (CHAS) Data, Utah, 2019-2023. Retrieved 2026-12-22 from https://www.huduser.gov/portal/datasets/cp.html. Accessed via the Corpus Initiative, ID us-ut-hud-chas.
 ```
 
 ## License

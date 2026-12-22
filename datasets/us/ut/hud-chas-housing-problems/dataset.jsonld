@@ -27,8 +27,8 @@
     "url": "https://corpusinitiative.com"
   },
   "license": "https://catalog.data.gov/dataset/acs-5yr-chas-estimate-data-by-county",
-  "citation": "U.S. Department of Housing and Urban Development. Comprehensive Housing Affordability Strategy (CHAS) Data, Utah, {vintage}. Retrieved 2026-12-22 from https://www.huduser.gov/portal/datasets/cp.html. Accessed via the Corpus Initiative, ID us-ut-hud-chas.",
-  "creditText": "U.S. Department of Housing and Urban Development. Comprehensive Housing Affordability Strategy (CHAS) Data, Utah, {vintage}. Retrieved 2026-12-22 from https://www.huduser.gov/portal/datasets/cp.html. Accessed via the Corpus Initiative, ID us-ut-hud-chas.",
+  "citation": "U.S. Department of Housing and Urban Development. Comprehensive Housing Affordability Strategy (CHAS) Data, Utah, 2019-2023. Retrieved 2026-12-22 from https://www.huduser.gov/portal/datasets/cp.html. Accessed via the Corpus Initiative, ID us-ut-hud-chas.",
+  "creditText": "U.S. Department of Housing and Urban Development. Comprehensive Housing Affordability Strategy (CHAS) Data, Utah, 2019-2023. Retrieved 2026-12-22 from https://www.huduser.gov/portal/datasets/cp.html. Accessed via the Corpus Initiative, ID us-ut-hud-chas.",
   "keywords": [
     "Utah",
     "CHAS",
@@ -58,7 +58,7 @@
   "dateModified": "2026-12-22",
   "isAccessibleForFree": true,
   "dct:conformsTo": "http://mlcommons.org/croissant/1.0",
-  "cr:citeAs": "U.S. Department of Housing and Urban Development. Comprehensive Housing Affordability Strategy (CHAS) Data, Utah, {vintage}. Retrieved 2026-12-22 from https://www.huduser.gov/portal/datasets/cp.html. Accessed via the Corpus Initiative, ID us-ut-hud-chas.",
+  "cr:citeAs": "U.S. Department of Housing and Urban Development. Comprehensive Housing Affordability Strategy (CHAS) Data, Utah, 2019-2023. Retrieved 2026-12-22 from https://www.huduser.gov/portal/datasets/cp.html. Accessed via the Corpus Initiative, ID us-ut-hud-chas.",
   "distribution": [
     {
       "@type": "DataDownload",

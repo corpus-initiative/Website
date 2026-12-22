@@ -440,7 +440,7 @@
         "race",
         "ethnicity"
       ],
-      "dct:bibliographicCitation": "U.S. Department of Housing and Urban Development. Comprehensive Housing Affordability Strategy (CHAS) Data, Utah, {vintage}. Retrieved 2026-12-22 from https://www.huduser.gov/portal/datasets/cp.html. Accessed via the Corpus Initiative, ID us-ut-hud-chas."
+      "dct:bibliographicCitation": "U.S. Department of Housing and Urban Development. Comprehensive Housing Affordability Strategy (CHAS) Data, Utah, 2019-2023. Retrieved 2026-12-22 from https://www.huduser.gov/portal/datasets/cp.html. Accessed via the Corpus Initiative, ID us-ut-hud-chas."
     },
     {
       "@id": "https://corpusinitiative.com/datasets/us/ut/ibis-ph-health-insurance/",
@@ -969,7 +969,7 @@
         "race",
         "ethnicity"
       ],
-      "dct:bibliographicCitation": "U.S. Department of Housing and Urban Development. Comprehensive Housing Affordability Strategy (CHAS) Data, Arizona, {vintage}. Retrieved 2026-12-22 from https://www.huduser.gov/portal/datasets/cp.html. Accessed via the Corpus Initiative, ID us-az-hud-chas."
+      "dct:bibliographicCitation": "U.S. Department of Housing and Urban Development. Comprehensive Housing Affordability Strategy (CHAS) Data, Arizona, 2019-2023. Retrieved 2026-12-22 from https://www.huduser.gov/portal/datasets/cp.html. Accessed via the Corpus Initiative, ID us-az-hud-chas."
     },
     {
       "@id": "https://corpusinitiative.com/datasets/us/az/nces-ccd-school-enrollment/",
@@ -1443,7 +1443,7 @@
         "race",
         "ethnicity"
       ],
-      "dct:bibliographicCitation": "U.S. Department of Housing and Urban Development. Comprehensive Housing Affordability Strategy (CHAS) Data, Colorado, {vintage}. Retrieved 2026-12-22 from https://www.huduser.gov/portal/datasets/cp.html. Accessed via the Corpus Initiative, ID us-co-hud-chas."
+      "dct:bibliographicCitation": "U.S. Department of Housing and Urban Development. Comprehensive Housing Affordability Strategy (CHAS) Data, Colorado, 2019-2023. Retrieved 2026-12-22 from https://www.huduser.gov/portal/datasets/cp.html. Accessed via the Corpus Initiative, ID us-co-hud-chas."
     },
     {
       "@id": "https://corpusinitiative.com/datasets/us/co/nces-ccd-school-enrollment/",
@@ -1917,7 +1917,7 @@
         "race",
         "ethnicity"
       ],
-      "dct:bibliographicCitation": "U.S. Department of Housing and Urban Development. Comprehensive Housing Affordability Strategy (CHAS) Data, Idaho, {vintage}. Retrieved 2026-12-22 from https://www.huduser.gov/portal/datasets/cp.html. Accessed via the Corpus Initiative, ID us-id-hud-chas."
+      "dct:bibliographicCitation": "U.S. Department of Housing and Urban Development. Comprehensive Housing Affordability Strategy (CHAS) Data, Idaho, 2019-2023. Retrieved 2026-12-22 from https://www.huduser.gov/portal/datasets/cp.html. Accessed via the Corpus Initiative, ID us-id-hud-chas."
     },
     {
       "@id": "https://corpusinitiative.com/datasets/us/id/nces-ccd-school-enrollment/",
@@ -2391,7 +2391,7 @@
         "race",
         "ethnicity"
       ],
-      "dct:bibliographicCitation": "U.S. Department of Housing and Urban Development. Comprehensive Housing Affordability Strategy (CHAS) Data, Wyoming, {vintage}. Retrieved 2026-12-22 from https://www.huduser.gov/portal/datasets/cp.html. Accessed via the Corpus Initiative, ID us-wy-hud-chas."
+      "dct:bibliographicCitation": "U.S. Department of Housing and Urban Development. Comprehensive Housing Affordability Strategy (CHAS) Data, Wyoming, 2019-2023. Retrieved 2026-12-22 from https://www.huduser.gov/portal/datasets/cp.html. Accessed via the Corpus Initiative, ID us-wy-hud-chas."
     },
     {
       "@id": "https://corpusinitiative.com/datasets/us/wy/nces-ccd-school-enrollment/",

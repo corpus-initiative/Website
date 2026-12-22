@@ -105,6 +105,15 @@ nav.main a.btn{padding:9px 16px;border:0}
 .bar s{display:block;height:10px;border-radius:5px;background:var(--oceano);text-decoration:none}
 .bar:first-child s{background:var(--coral)}
 .bar em{font-style:normal;text-align:right;font-variant-numeric:tabular-nums}
+.bars.wide{gap:12px;margin:0 0 18px}
+.bars.wide .bar{grid-template-columns:11em minmax(0,1fr) 3.6em}
+.finding{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px clamp(28px,5vw,72px);padding:clamp(32px,4.5vw,60px) 0;border-top:1px solid var(--line)}
+.finding:first-child{border-top:0;padding-top:0}
+.finding h2{font-size:clamp(27px,2.9vw,40px)}
+.finding .bar.focus s{background:var(--coral)}
+.finding .small{overflow-wrap:anywhere}
+.finding-label{font-weight:500;font-size:15px;margin:0 0 14px}
+@media(max-width:760px){.finding{grid-template-columns:minmax(0,1fr)}}
 
 /* Steps */
 .steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:clamp(20px,3vw,40px);counter-reset:s;margin-top:32px}

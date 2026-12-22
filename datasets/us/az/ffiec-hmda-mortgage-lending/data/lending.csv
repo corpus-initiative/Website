@@ -1,0 +1,569 @@
+corpus_source_id,level,geoid,place,group,measure,value,note
+us-az-ffiec-hmda,state,04,Arizona,All applicants,Applications decided,91759,
+us-az-ffiec-hmda,state,04,Arizona,All applicants,Loans made,80078,
+us-az-ffiec-hmda,state,04,Arizona,All applicants,Applications denied,9366,
+us-az-ffiec-hmda,state,04,Arizona,All applicants,Denial rate (%),10.2,
+us-az-ffiec-hmda,state,04,Arizona,"2 or more minority races, not Hispanic or Latino",Applications decided,135,
+us-az-ffiec-hmda,state,04,Arizona,"2 or more minority races, not Hispanic or Latino",Loans made,114,
+us-az-ffiec-hmda,state,04,Arizona,"2 or more minority races, not Hispanic or Latino",Applications denied,19,
+us-az-ffiec-hmda,state,04,Arizona,"2 or more minority races, not Hispanic or Latino",Denial rate (%),14.1,
+us-az-ffiec-hmda,state,04,Arizona,"American Indian or Alaska Native, not Hispanic or Latino",Applications decided,625,
+us-az-ffiec-hmda,state,04,Arizona,"American Indian or Alaska Native, not Hispanic or Latino",Loans made,411,
+us-az-ffiec-hmda,state,04,Arizona,"American Indian or Alaska Native, not Hispanic or Latino",Applications denied,191,
+us-az-ffiec-hmda,state,04,Arizona,"American Indian or Alaska Native, not Hispanic or Latino",Denial rate (%),30.6,
+us-az-ffiec-hmda,state,04,Arizona,Applicants of different races or ethnicities,Applications decided,6894,
+us-az-ffiec-hmda,state,04,Arizona,Applicants of different races or ethnicities,Loans made,6212,
+us-az-ffiec-hmda,state,04,Arizona,Applicants of different races or ethnicities,Applications denied,549,
+us-az-ffiec-hmda,state,04,Arizona,Applicants of different races or ethnicities,Denial rate (%),8.0,
+us-az-ffiec-hmda,state,04,Arizona,"Asian, not Hispanic or Latino",Applications decided,3870,
+us-az-ffiec-hmda,state,04,Arizona,"Asian, not Hispanic or Latino",Loans made,3421,
+us-az-ffiec-hmda,state,04,Arizona,"Asian, not Hispanic or Latino",Applications denied,350,
+us-az-ffiec-hmda,state,04,Arizona,"Asian, not Hispanic or Latino",Denial rate (%),9.0,
+us-az-ffiec-hmda,state,04,Arizona,"Black or African American, not Hispanic or Latino",Applications decided,2354,
+us-az-ffiec-hmda,state,04,Arizona,"Black or African American, not Hispanic or Latino",Loans made,1916,
+us-az-ffiec-hmda,state,04,Arizona,"Black or African American, not Hispanic or Latino",Applications denied,388,
+us-az-ffiec-hmda,state,04,Arizona,"Black or African American, not Hispanic or Latino",Denial rate (%),16.5,
+us-az-ffiec-hmda,state,04,Arizona,Hispanic or Latino,Applications decided,21916,
+us-az-ffiec-hmda,state,04,Arizona,Hispanic or Latino,Loans made,18385,
+us-az-ffiec-hmda,state,04,Arizona,Hispanic or Latino,Applications denied,3064,
+us-az-ffiec-hmda,state,04,Arizona,Hispanic or Latino,Denial rate (%),14.0,
+us-az-ffiec-hmda,state,04,Arizona,"Native Hawaiian or Other Pacific Islander, not Hispanic or Latino",Applications decided,165,
+us-az-ffiec-hmda,state,04,Arizona,"Native Hawaiian or Other Pacific Islander, not Hispanic or Latino",Loans made,138,
+us-az-ffiec-hmda,state,04,Arizona,"Native Hawaiian or Other Pacific Islander, not Hispanic or Latino",Applications denied,24,
+us-az-ffiec-hmda,state,04,Arizona,"Native Hawaiian or Other Pacific Islander, not Hispanic or Latino",Denial rate (%),14.5,
+us-az-ffiec-hmda,state,04,Arizona,Race or ethnicity not reported,Applications decided,14831,
+us-az-ffiec-hmda,state,04,Arizona,Race or ethnicity not reported,Loans made,12718,
+us-az-ffiec-hmda,state,04,Arizona,Race or ethnicity not reported,Applications denied,1655,
+us-az-ffiec-hmda,state,04,Arizona,Race or ethnicity not reported,Denial rate (%),11.2,
+us-az-ffiec-hmda,state,04,Arizona,"White, not Hispanic or Latino",Applications decided,40969,
+us-az-ffiec-hmda,state,04,Arizona,"White, not Hispanic or Latino",Loans made,36763,
+us-az-ffiec-hmda,state,04,Arizona,"White, not Hispanic or Latino",Applications denied,3126,
+us-az-ffiec-hmda,state,04,Arizona,"White, not Hispanic or Latino",Denial rate (%),7.6,
+us-az-ffiec-hmda,county,04001,Apache County,All applicants,Applications decided,412,
+us-az-ffiec-hmda,county,04001,Apache County,All applicants,Loans made,199,
+us-az-ffiec-hmda,county,04001,Apache County,All applicants,Applications denied,182,
+us-az-ffiec-hmda,county,04001,Apache County,All applicants,Denial rate (%),44.2,
+us-az-ffiec-hmda,county,04001,Apache County,"American Indian or Alaska Native, not Hispanic or Latino",Applications decided,94,
+us-az-ffiec-hmda,county,04001,Apache County,"American Indian or Alaska Native, not Hispanic or Latino",Loans made,16,
+us-az-ffiec-hmda,county,04001,Apache County,"American Indian or Alaska Native, not Hispanic or Latino",Applications denied,69,
+us-az-ffiec-hmda,county,04001,Apache County,"American Indian or Alaska Native, not Hispanic or Latino",Denial rate (%),73.4,
+us-az-ffiec-hmda,county,04001,Apache County,Applicants of different races or ethnicities,Applications decided,19,
+us-az-ffiec-hmda,county,04001,Apache County,Applicants of different races or ethnicities,Loans made,14,
+us-az-ffiec-hmda,county,04001,Apache County,Applicants of different races or ethnicities,Applications denied,,1 to 4 applications: exact count left out to protect applicants
+us-az-ffiec-hmda,county,04001,Apache County,Applicants of different races or ethnicities,Denial rate (%),,Fewer than 30 applications: too few for a fair rate
+us-az-ffiec-hmda,county,04001,Apache County,"Asian, not Hispanic or Latino",Applications decided,,1 to 4 applications: exact count left out to protect applicants
+us-az-ffiec-hmda,county,04001,Apache County,"Asian, not Hispanic or Latino",Loans made,,1 to 4 applications: exact count left out to protect applicants
+us-az-ffiec-hmda,county,04001,Apache County,"Asian, not Hispanic or Latino",Applications denied,0,
+us-az-ffiec-hmda,county,04001,Apache County,"Asian, not Hispanic or Latino",Denial rate (%),,Fewer than 30 applications: too few for a fair rate
+us-az-ffiec-hmda,county,04001,Apache County,Hispanic or Latino,Applications decided,13,
+us-az-ffiec-hmda,county,04001,Apache County,Hispanic or Latino,Loans made,9,
+us-az-ffiec-hmda,county,04001,Apache County,Hispanic or Latino,Applications denied,,1 to 4 applications: exact count left out to protect applicants
+us-az-ffiec-hmda,county,04001,Apache County,Hispanic or Latino,Denial rate (%),,Fewer than 30 applications: too few for a fair rate
+us-az-ffiec-hmda,county,04001,Apache County,Race or ethnicity not reported,Applications decided,130,
+us-az-ffiec-hmda,county,04001,Apache County,Race or ethnicity not reported,Loans made,43,
+us-az-ffiec-hmda,county,04001,Apache County,Race or ethnicity not reported,Applications denied,78,
+us-az-ffiec-hmda,county,04001,Apache County,Race or ethnicity not reported,Denial rate (%),60.0,
+us-az-ffiec-hmda,county,04001,Apache County,"White, not Hispanic or Latino",Applications decided,155,
+us-az-ffiec-hmda,county,04001,Apache County,"White, not Hispanic or Latino",Loans made,116,
+us-az-ffiec-hmda,county,04001,Apache County,"White, not Hispanic or Latino",Applications denied,30,
+us-az-ffiec-hmda,county,04001,Apache County,"White, not Hispanic or Latino",Denial rate (%),19.4,
+us-az-ffiec-hmda,county,04003,Cochise County,All applicants,Applications decided,1416,
+us-az-ffiec-hmda,county,04003,Cochise County,All applicants,Loans made,1239,
+us-az-ffiec-hmda,county,04003,Cochise County,All applicants,Applications denied,151,
+us-az-ffiec-hmda,county,04003,Cochise County,All applicants,Denial rate (%),10.7,
+us-az-ffiec-hmda,county,04003,Cochise County,"2 or more minority races, not Hispanic or Latino",Applications decided,,1 to 4 applications: exact count left out to protect applicants
+us-az-ffiec-hmda,county,04003,Cochise County,"2 or more minority races, not Hispanic or Latino",Loans made,,1 to 4 applications: exact count left out to protect applicants
+us-az-ffiec-hmda,county,04003,Cochise County,"2 or more minority races, not Hispanic or Latino",Applications denied,,1 to 4 applications: exact count left out to protect applicants
+us-az-ffiec-hmda,county,04003,Cochise County,"2 or more minority races, not Hispanic or Latino",Denial rate (%),,Fewer than 30 applications: too few for a fair rate
+us-az-ffiec-hmda,county,04003,Cochise County,"American Indian or Alaska Native, not Hispanic or Latino",Applications decided,,1 to 4 applications: exact count left out to protect applicants
+us-az-ffiec-hmda,county,04003,Cochise County,"American Indian or Alaska Native, not Hispanic or Latino",Loans made,,1 to 4 applications: exact count left out to protect applicants
+us-az-ffiec-hmda,county,04003,Cochise County,"American Indian or Alaska Native, not Hispanic or Latino",Applications denied,0,
+us-az-ffiec-hmda,county,04003,Cochise County,"American Indian or Alaska Native, not Hispanic or Latino",Denial rate (%),,Fewer than 30 applications: too few for a fair rate
+us-az-ffiec-hmda,county,04003,Cochise County,Applicants of different races or ethnicities,Applications decided,107,
+us-az-ffiec-hmda,county,04003,Cochise County,Applicants of different races or ethnicities,Loans made,88,
+us-az-ffiec-hmda,county,04003,Cochise County,Applicants of different races or ethnicities,Applications denied,18,
+us-az-ffiec-hmda,county,04003,Cochise County,Applicants of different races or ethnicities,Denial rate (%),16.8,
+us-az-ffiec-hmda,county,04003,Cochise County,"Asian, not Hispanic or Latino",Applications decided,18,
+us-az-ffiec-hmda,county,04003,Cochise County,"Asian, not Hispanic or Latino",Loans made,17,
+us-az-ffiec-hmda,county,04003,Cochise County,"Asian, not Hispanic or Latino",Applications denied,,1 to 4 applications: exact count left out to protect applicants
+us-az-ffiec-hmda,county,04003,Cochise County,"Asian, not Hispanic or Latino",Denial rate (%),,Fewer than 30 applications: too few for a fair rate
+us-az-ffiec-hmda,county,04003,Cochise County,"Black or African American, not Hispanic or Latino",Applications decided,31,
+us-az-ffiec-hmda,county,04003,Cochise County,"Black or African American, not Hispanic or Latino",Loans made,29,
+us-az-ffiec-hmda,county,04003,Cochise County,"Black or African American, not Hispanic or Latino",Applications denied,,1 to 4 applications: exact count left out to protect applicants
+us-az-ffiec-hmda,county,04003,Cochise County,"Black or African American, not Hispanic or Latino",Denial rate (%),,1 to 4 applications: exact count left out to protect applicants
+us-az-ffiec-hmda,county,04003,Cochise County,Hispanic or Latino,Applications decided,263,
+us-az-ffiec-hmda,county,04003,Cochise County,Hispanic or Latino,Loans made,227,
+us-az-ffiec-hmda,county,04003,Cochise County,Hispanic or Latino,Applications denied,35,
+us-az-ffiec-hmda,county,04003,Cochise County,Hispanic or Latino,Denial rate (%),13.3,
+us-az-ffiec-hmda,county,04003,Cochise County,"Native Hawaiian or Other Pacific Islander, not Hispanic or Latino",Applications decided,,1 to 4 applications: exact count left out to protect applicants
+us-az-ffiec-hmda,county,04003,Cochise County,"Native Hawaiian or Other Pacific Islander, not Hispanic or Latino",Loans made,,1 to 4 applications: exact count left out to protect applicants
+us-az-ffiec-hmda,county,04003,Cochise County,"Native Hawaiian or Other Pacific Islander, not Hispanic or Latino",Applications denied,0,
+us-az-ffiec-hmda,county,04003,Cochise County,"Native Hawaiian or Other Pacific Islander, not Hispanic or Latino",Denial rate (%),,Fewer than 30 applications: too few for a fair rate
+us-az-ffiec-hmda,county,04003,Cochise County,Race or ethnicity not reported,Applications decided,210,
+us-az-ffiec-hmda,county,04003,Cochise County,Race or ethnicity not reported,Loans made,185,
+us-az-ffiec-hmda,county,04003,Cochise County,Race or ethnicity not reported,Applications denied,22,
+us-az-ffiec-hmda,county,04003,Cochise County,Race or ethnicity not reported,Denial rate (%),10.5,
+us-az-ffiec-hmda,county,04003,Cochise County,"White, not Hispanic or Latino",Applications decided,779,
+us-az-ffiec-hmda,county,04003,Cochise County,"White, not Hispanic or Latino",Loans made,686,
+us-az-ffiec-hmda,county,04003,Cochise County,"White, not Hispanic or Latino",Applications denied,72,
+us-az-ffiec-hmda,county,04003,Cochise County,"White, not Hispanic or Latino",Denial rate (%),9.2,
+us-az-ffiec-hmda,county,04005,Coconino County,All applicants,Applications decided,1124,
+us-az-ffiec-hmda,county,04005,Coconino County,All applicants,Loans made,918,
+us-az-ffiec-hmda,county,04005,Coconino County,All applicants,Applications denied,160,
+us-az-ffiec-hmda,county,04005,Coconino County,All applicants,Denial rate (%),14.2,
+us-az-ffiec-hmda,county,04005,Coconino County,"American Indian or Alaska Native, not Hispanic or Latino",Applications decided,66,
+us-az-ffiec-hmda,county,04005,Coconino County,"American Indian or Alaska Native, not Hispanic or Latino",Loans made,29,
+us-az-ffiec-hmda,county,04005,Coconino County,"American Indian or Alaska Native, not Hispanic or Latino",Applications denied,34,
+us-az-ffiec-hmda,county,04005,Coconino County,"American Indian or Alaska Native, not Hispanic or Latino",Denial rate (%),51.5,
+us-az-ffiec-hmda,county,04005,Coconino County,Applicants of different races or ethnicities,Applications decided,88,
+us-az-ffiec-hmda,county,04005,Coconino County,Applicants of different races or ethnicities,Loans made,77,
+us-az-ffiec-hmda,county,04005,Coconino County,Applicants of different races or ethnicities,Applications denied,9,
+us-az-ffiec-hmda,county,04005,Coconino County,Applicants of different races or ethnicities,Denial rate (%),10.2,
+us-az-ffiec-hmda,county,04005,Coconino County,"Asian, not Hispanic or Latino",Applications decided,15,
+us-az-ffiec-hmda,county,04005,Coconino County,"Asian, not Hispanic or Latino",Loans made,10,
+us-az-ffiec-hmda,county,04005,Coconino County,"Asian, not Hispanic or Latino",Applications denied,,1 to 4 applications: exact count left out to protect applicants
+us-az-ffiec-hmda,county,04005,Coconino County,"Asian, not Hispanic or Latino",Denial rate (%),,Fewer than 30 applications: too few for a fair rate
+us-az-ffiec-hmda,county,04005,Coconino County,"Black or African American, not Hispanic or Latino",Applications decided,10,
+us-az-ffiec-hmda,county,04005,Coconino County,"Black or African American, not Hispanic or Latino",Loans made,7,
+us-az-ffiec-hmda,county,04005,Coconino County,"Black or African American, not Hispanic or Latino",Applications denied,,1 to 4 applications: exact count left out to protect applicants
+us-az-ffiec-hmda,county,04005,Coconino County,"Black or African American, not Hispanic or Latino",Denial rate (%),,Fewer than 30 applications: too few for a fair rate
+us-az-ffiec-hmda,county,04005,Coconino County,Hispanic or Latino,Applications decided,105,
+us-az-ffiec-hmda,county,04005,Coconino County,Hispanic or Latino,Loans made,72,
+us-az-ffiec-hmda,county,04005,Coconino County,Hispanic or Latino,Applications denied,29,
+us-az-ffiec-hmda,county,04005,Coconino County,Hispanic or Latino,Denial rate (%),27.6,
+us-az-ffiec-hmda,county,04005,Coconino County,"Native Hawaiian or Other Pacific Islander, not Hispanic or Latino",Applications decided,6,
+us-az-ffiec-hmda,county,04005,Coconino County,"Native Hawaiian or Other Pacific Islander, not Hispanic or Latino",Loans made,,1 to 4 applications: exact count left out to protect applicants
+us-az-ffiec-hmda,county,04005,Coconino County,"Native Hawaiian or Other Pacific Islander, not Hispanic or Latino",Applications denied,,1 to 4 applications: exact count left out to protect applicants
+us-az-ffiec-hmda,county,04005,Coconino County,"Native Hawaiian or Other Pacific Islander, not Hispanic or Latino",Denial rate (%),,Fewer than 30 applications: too few for a fair rate
+us-az-ffiec-hmda,county,04005,Coconino County,Race or ethnicity not reported,Applications decided,222,
+us-az-ffiec-hmda,county,04005,Coconino County,Race or ethnicity not reported,Loans made,180,
+us-az-ffiec-hmda,county,04005,Coconino County,Race or ethnicity not reported,Applications denied,28,
+us-az-ffiec-hmda,county,04005,Coconino County,Race or ethnicity not reported,Denial rate (%),12.6,
+us-az-ffiec-hmda,county,04005,Coconino County,"White, not Hispanic or Latino",Applications decided,612,
+us-az-ffiec-hmda,county,04005,Coconino County,"White, not Hispanic or Latino",Loans made,540,
+us-az-ffiec-hmda,county,04005,Coconino County,"White, not Hispanic or Latino",Applications denied,53,
+us-az-ffiec-hmda,county,04005,Coconino County,"White, not Hispanic or Latino",Denial rate (%),8.7,
+us-az-ffiec-hmda,county,04007,Gila County,All applicants,Applications decided,558,
+us-az-ffiec-hmda,county,04007,Gila County,All applicants,Loans made,470,
+us-az-ffiec-hmda,county,04007,Gila County,All applicants,Applications denied,65,
+us-az-ffiec-hmda,county,04007,Gila County,All applicants,Denial rate (%),11.6,
+us-az-ffiec-hmda,county,04007,Gila County,"2 or more minority races, not Hispanic or Latino",Applications decided,,1 to 4 applications: exact count left out to protect applicants
+us-az-ffiec-hmda,county,04007,Gila County,"2 or more minority races, not Hispanic or Latino",Loans made,,1 to 4 applications: exact count left out to protect applicants
+us-az-ffiec-hmda,county,04007,Gila County,"2 or more minority races, not Hispanic or Latino",Applications denied,0,
+us-az-ffiec-hmda,county,04007,Gila County,"2 or more minority races, not Hispanic or Latino",Denial rate (%),,Fewer than 30 applications: too few for a fair rate
+us-az-ffiec-hmda,county,04007,Gila County,"American Indian or Alaska Native, not Hispanic or Latino",Applications decided,10,
+us-az-ffiec-hmda,county,04007,Gila County,"American Indian or Alaska Native, not Hispanic or Latino",Loans made,7,
+us-az-ffiec-hmda,county,04007,Gila County,"American Indian or Alaska Native, not Hispanic or Latino",Applications denied,,1 to 4 applications: exact count left out to protect applicants
+us-az-ffiec-hmda,county,04007,Gila County,"American Indian or Alaska Native, not Hispanic or Latino",Denial rate (%),,Fewer than 30 applications: too few for a fair rate
+us-az-ffiec-hmda,county,04007,Gila County,Applicants of different races or ethnicities,Applications decided,33,
+us-az-ffiec-hmda,county,04007,Gila County,Applicants of different races or ethnicities,Loans made,26,
+us-az-ffiec-hmda,county,04007,Gila County,Applicants of different races or ethnicities,Applications denied,6,
+us-az-ffiec-hmda,county,04007,Gila County,Applicants of different races or ethnicities,Denial rate (%),18.2,
+us-az-ffiec-hmda,county,04007,Gila County,"Asian, not Hispanic or Latino",Applications decided,8,
+us-az-ffiec-hmda,county,04007,Gila County,"Asian, not Hispanic or Latino",Loans made,8,
+us-az-ffiec-hmda,county,04007,Gila County,"Asian, not Hispanic or Latino",Applications denied,0,
+us-az-ffiec-hmda,county,04007,Gila County,"Asian, not Hispanic or Latino",Denial rate (%),,Fewer than 30 applications: too few for a fair rate
+us-az-ffiec-hmda,county,04007,Gila County,Hispanic or Latino,Applications decided,56,
+us-az-ffiec-hmda,county,04007,Gila County,Hispanic or Latino,Loans made,47,
+us-az-ffiec-hmda,county,04007,Gila County,Hispanic or Latino,Applications denied,7,
+us-az-ffiec-hmda,county,04007,Gila County,Hispanic or Latino,Denial rate (%),12.5,
+us-az-ffiec-hmda,county,04007,Gila County,"Native Hawaiian or Other Pacific Islander, not Hispanic or Latino",Applications decided,,1 to 4 applications: exact count left out to protect applicants
+us-az-ffiec-hmda,county,04007,Gila County,"Native Hawaiian or Other Pacific Islander, not Hispanic or Latino",Loans made,0,
+us-az-ffiec-hmda,county,04007,Gila County,"Native Hawaiian or Other Pacific Islander, not Hispanic or Latino",Applications denied,,1 to 4 applications: exact count left out to protect applicants
+us-az-ffiec-hmda,county,04007,Gila County,"Native Hawaiian or Other Pacific Islander, not Hispanic or Latino",Denial rate (%),,Fewer than 30 applications: too few for a fair rate
+us-az-ffiec-hmda,county,04007,Gila County,Race or ethnicity not reported,Applications decided,97,
+us-az-ffiec-hmda,county,04007,Gila County,Race or ethnicity not reported,Loans made,77,
+us-az-ffiec-hmda,county,04007,Gila County,Race or ethnicity not reported,Applications denied,17,
+us-az-ffiec-hmda,county,04007,Gila County,Race or ethnicity not reported,Denial rate (%),17.5,
+us-az-ffiec-hmda,county,04007,Gila County,"White, not Hispanic or Latino",Applications decided,351,
+us-az-ffiec-hmda,county,04007,Gila County,"White, not Hispanic or Latino",Loans made,303,
+us-az-ffiec-hmda,county,04007,Gila County,"White, not Hispanic or Latino",Applications denied,31,
+us-az-ffiec-hmda,county,04007,Gila County,"White, not Hispanic or Latino",Denial rate (%),8.8,
+us-az-ffiec-hmda,county,04009,Graham County,All applicants,Applications decided,439,
+us-az-ffiec-hmda,county,04009,Graham County,All applicants,Loans made,368,
+us-az-ffiec-hmda,county,04009,Graham County,All applicants,Applications denied,60,
+us-az-ffiec-hmda,county,04009,Graham County,All applicants,Denial rate (%),13.7,
+us-az-ffiec-hmda,county,04009,Graham County,"2 or more minority races, not Hispanic or Latino",Applications decided,,1 to 4 applications: exact count left out to protect applicants
+us-az-ffiec-hmda,county,04009,Graham County,"2 or more minority races, not Hispanic or Latino",Loans made,,1 to 4 applications: exact count left out to protect applicants
+us-az-ffiec-hmda,county,04009,Graham County,"2 or more minority races, not Hispanic or Latino",Applications denied,0,
+us-az-ffiec-hmda,county,04009,Graham County,"2 or more minority races, not Hispanic or Latino",Denial rate (%),,Fewer than 30 applications: too few for a fair rate
+us-az-ffiec-hmda,county,04009,Graham County,"American Indian or Alaska Native, not Hispanic or Latino",Applications decided,17,
+us-az-ffiec-hmda,county,04009,Graham County,"American Indian or Alaska Native, not Hispanic or Latino",Loans made,7,
+us-az-ffiec-hmda,county,04009,Graham County,"American Indian or Alaska Native, not Hispanic or Latino",Applications denied,8,
+us-az-ffiec-hmda,county,04009,Graham County,"American Indian or Alaska Native, not Hispanic or Latino",Denial rate (%),,Fewer than 30 applications: too few for a fair rate
+us-az-ffiec-hmda,county,04009,Graham County,Applicants of different races or ethnicities,Applications decided,37,
+us-az-ffiec-hmda,county,04009,Graham County,Applicants of different races or ethnicities,Loans made,33,
+us-az-ffiec-hmda,county,04009,Graham County,Applicants of different races or ethnicities,Applications denied,,1 to 4 applications: exact count left out to protect applicants
+us-az-ffiec-hmda,county,04009,Graham County,Applicants of different races or ethnicities,Denial rate (%),,1 to 4 applications: exact count left out to protect applicants
+us-az-ffiec-hmda,county,04009,Graham County,"Black or African American, not Hispanic or Latino",Applications decided,,1 to 4 applications: exact count left out to protect applicants
+us-az-ffiec-hmda,county,04009,Graham County,"Black or African American, not Hispanic or Latino",Loans made,,1 to 4 applications: exact count left out to protect applicants
+us-az-ffiec-hmda,county,04009,Graham County,"Black or African American, not Hispanic or Latino",Applications denied,0,
+us-az-ffiec-hmda,county,04009,Graham County,"Black or African American, not Hispanic or Latino",Denial rate (%),,Fewer than 30 applications: too few for a fair rate
+us-az-ffiec-hmda,county,04009,Graham County,Hispanic or Latino,Applications decided,108,
+us-az-ffiec-hmda,county,04009,Graham County,Hispanic or Latino,Loans made,94,
+us-az-ffiec-hmda,county,04009,Graham County,Hispanic or Latino,Applications denied,12,
+us-az-ffiec-hmda,county,04009,Graham County,Hispanic or Latino,Denial rate (%),11.1,
+us-az-ffiec-hmda,county,04009,Graham County,"Native Hawaiian or Other Pacific Islander, not Hispanic or Latino",Applications decided,,1 to 4 applications: exact count left out to protect applicants
+us-az-ffiec-hmda,county,04009,Graham County,"Native Hawaiian or Other Pacific Islander, not Hispanic or Latino",Loans made,,1 to 4 applications: exact count left out to protect applicants
+us-az-ffiec-hmda,county,04009,Graham County,"Native Hawaiian or Other Pacific Islander, not Hispanic or Latino",Applications denied,0,
+us-az-ffiec-hmda,county,04009,Graham County,"Native Hawaiian or Other Pacific Islander, not Hispanic or Latino",Denial rate (%),,Fewer than 30 applications: too few for a fair rate
+us-az-ffiec-hmda,county,04009,Graham County,Race or ethnicity not reported,Applications decided,34,
+us-az-ffiec-hmda,county,04009,Graham County,Race or ethnicity not reported,Loans made,22,
+us-az-ffiec-hmda,county,04009,Graham County,Race or ethnicity not reported,Applications denied,10,
+us-az-ffiec-hmda,county,04009,Graham County,Race or ethnicity not reported,Denial rate (%),29.4,
+us-az-ffiec-hmda,county,04009,Graham County,"White, not Hispanic or Latino",Applications decided,237,
+us-az-ffiec-hmda,county,04009,Graham County,"White, not Hispanic or Latino",Loans made,206,
+us-az-ffiec-hmda,county,04009,Graham County,"White, not Hispanic or Latino",Applications denied,27,
+us-az-ffiec-hmda,county,04009,Graham County,"White, not Hispanic or Latino",Denial rate (%),11.4,
+us-az-ffiec-hmda,county,04011,Greenlee County,All applicants,Applications decided,31,
+us-az-ffiec-hmda,county,04011,Greenlee County,All applicants,Loans made,22,
+us-az-ffiec-hmda,county,04011,Greenlee County,All applicants,Applications denied,8,
+us-az-ffiec-hmda,county,04011,Greenlee County,All applicants,Denial rate (%),25.8,
+us-az-ffiec-hmda,county,04011,Greenlee County,"American Indian or Alaska Native, not Hispanic or Latino",Applications decided,,1 to 4 applications: exact count left out to protect applicants
+us-az-ffiec-hmda,county,04011,Greenlee County,"American Indian or Alaska Native, not Hispanic or Latino",Loans made,,1 to 4 applications: exact count left out to protect applicants
+us-az-ffiec-hmda,county,04011,Greenlee County,"American Indian or Alaska Native, not Hispanic or Latino",Applications denied,0,
+us-az-ffiec-hmda,county,04011,Greenlee County,"American Indian or Alaska Native, not Hispanic or Latino",Denial rate (%),,Fewer than 30 applications: too few for a fair rate
+us-az-ffiec-hmda,county,04011,Greenlee County,Applicants of different races or ethnicities,Applications decided,5,
+us-az-ffiec-hmda,county,04011,Greenlee County,Applicants of different races or ethnicities,Loans made,,1 to 4 applications: exact count left out to protect applicants
+us-az-ffiec-hmda,county,04011,Greenlee County,Applicants of different races or ethnicities,Applications denied,,1 to 4 applications: exact count left out to protect applicants
+us-az-ffiec-hmda,county,04011,Greenlee County,Applicants of different races or ethnicities,Denial rate (%),,Fewer than 30 applications: too few for a fair rate
+us-az-ffiec-hmda,county,04011,Greenlee County,Hispanic or Latino,Applications decided,12,
+us-az-ffiec-hmda,county,04011,Greenlee County,Hispanic or Latino,Loans made,9,
+us-az-ffiec-hmda,county,04011,Greenlee County,Hispanic or Latino,Applications denied,,1 to 4 applications: exact count left out to protect applicants
+us-az-ffiec-hmda,county,04011,Greenlee County,Hispanic or Latino,Denial rate (%),,Fewer than 30 applications: too few for a fair rate
+us-az-ffiec-hmda,county,04011,Greenlee County,Race or ethnicity not reported,Applications decided,,1 to 4 applications: exact count left out to protect applicants
+us-az-ffiec-hmda,county,04011,Greenlee County,Race or ethnicity not reported,Loans made,,1 to 4 applications: exact count left out to protect applicants
+us-az-ffiec-hmda,county,04011,Greenlee County,Race or ethnicity not reported,Applications denied,,1 to 4 applications: exact count left out to protect applicants
+us-az-ffiec-hmda,county,04011,Greenlee County,Race or ethnicity not reported,Denial rate (%),,Fewer than 30 applications: too few for a fair rate
+us-az-ffiec-hmda,county,04011,Greenlee County,"White, not Hispanic or Latino",Applications decided,11,
+us-az-ffiec-hmda,county,04011,Greenlee County,"White, not Hispanic or Latino",Loans made,7,
+us-az-ffiec-hmda,county,04011,Greenlee County,"White, not Hispanic or Latino",Applications denied,,1 to 4 applications: exact count left out to protect applicants
+us-az-ffiec-hmda,county,04011,Greenlee County,"White, not Hispanic or Latino",Denial rate (%),,Fewer than 30 applications: too few for a fair rate
+us-az-ffiec-hmda,county,04012,La Paz County,All applicants,Applications decided,81,
+us-az-ffiec-hmda,county,04012,La Paz County,All applicants,Loans made,58,
+us-az-ffiec-hmda,county,04012,La Paz County,All applicants,Applications denied,18,
+us-az-ffiec-hmda,county,04012,La Paz County,All applicants,Denial rate (%),22.2,
+us-az-ffiec-hmda,county,04012,La Paz County,"American Indian or Alaska Native, not Hispanic or Latino",Applications decided,,1 to 4 applications: exact count left out to protect applicants
+us-az-ffiec-hmda,county,04012,La Paz County,"American Indian or Alaska Native, not Hispanic or Latino",Loans made,,1 to 4 applications: exact count left out to protect applicants
+us-az-ffiec-hmda,county,04012,La Paz County,"American Indian or Alaska Native, not Hispanic or Latino",Applications denied,0,
+us-az-ffiec-hmda,county,04012,La Paz County,"American Indian or Alaska Native, not Hispanic or Latino",Denial rate (%),,Fewer than 30 applications: too few for a fair rate
+us-az-ffiec-hmda,county,04012,La Paz County,Applicants of different races or ethnicities,Applications decided,,1 to 4 applications: exact count left out to protect applicants
+us-az-ffiec-hmda,county,04012,La Paz County,Applicants of different races or ethnicities,Loans made,,1 to 4 applications: exact count left out to protect applicants
+us-az-ffiec-hmda,county,04012,La Paz County,Applicants of different races or ethnicities,Applications denied,0,
+us-az-ffiec-hmda,county,04012,La Paz County,Applicants of different races or ethnicities,Denial rate (%),,Fewer than 30 applications: too few for a fair rate
+us-az-ffiec-hmda,county,04012,La Paz County,"Asian, not Hispanic or Latino",Applications decided,,1 to 4 applications: exact count left out to protect applicants
+us-az-ffiec-hmda,county,04012,La Paz County,"Asian, not Hispanic or Latino",Loans made,0,
+us-az-ffiec-hmda,county,04012,La Paz County,"Asian, not Hispanic or Latino",Applications denied,,1 to 4 applications: exact count left out to protect applicants
+us-az-ffiec-hmda,county,04012,La Paz County,"Asian, not Hispanic or Latino",Denial rate (%),,Fewer than 30 applications: too few for a fair rate
+us-az-ffiec-hmda,county,04012,La Paz County,Hispanic or Latino,Applications decided,15,
+us-az-ffiec-hmda,county,04012,La Paz County,Hispanic or Latino,Loans made,11,
+us-az-ffiec-hmda,county,04012,La Paz County,Hispanic or Latino,Applications denied,,1 to 4 applications: exact count left out to protect applicants
+us-az-ffiec-hmda,county,04012,La Paz County,Hispanic or Latino,Denial rate (%),,Fewer than 30 applications: too few for a fair rate
+us-az-ffiec-hmda,county,04012,La Paz County,Race or ethnicity not reported,Applications decided,15,
+us-az-ffiec-hmda,county,04012,La Paz County,Race or ethnicity not reported,Loans made,10,
+us-az-ffiec-hmda,county,04012,La Paz County,Race or ethnicity not reported,Applications denied,,1 to 4 applications: exact count left out to protect applicants
+us-az-ffiec-hmda,county,04012,La Paz County,Race or ethnicity not reported,Denial rate (%),,Fewer than 30 applications: too few for a fair rate
+us-az-ffiec-hmda,county,04012,La Paz County,"White, not Hispanic or Latino",Applications decided,43,
+us-az-ffiec-hmda,county,04012,La Paz County,"White, not Hispanic or Latino",Loans made,32,
+us-az-ffiec-hmda,county,04012,La Paz County,"White, not Hispanic or Latino",Applications denied,10,
+us-az-ffiec-hmda,county,04012,La Paz County,"White, not Hispanic or Latino",Denial rate (%),23.3,
+us-az-ffiec-hmda,county,04013,Maricopa County,All applicants,Applications decided,53024,
+us-az-ffiec-hmda,county,04013,Maricopa County,All applicants,Loans made,46809,
+us-az-ffiec-hmda,county,04013,Maricopa County,All applicants,Applications denied,4992,
+us-az-ffiec-hmda,county,04013,Maricopa County,All applicants,Denial rate (%),9.4,
+us-az-ffiec-hmda,county,04013,Maricopa County,"2 or more minority races, not Hispanic or Latino",Applications decided,84,
+us-az-ffiec-hmda,county,04013,Maricopa County,"2 or more minority races, not Hispanic or Latino",Loans made,73,
+us-az-ffiec-hmda,county,04013,Maricopa County,"2 or more minority races, not Hispanic or Latino",Applications denied,10,
+us-az-ffiec-hmda,county,04013,Maricopa County,"2 or more minority races, not Hispanic or Latino",Denial rate (%),11.9,
+us-az-ffiec-hmda,county,04013,Maricopa County,"American Indian or Alaska Native, not Hispanic or Latino",Applications decided,219,
+us-az-ffiec-hmda,county,04013,Maricopa County,"American Indian or Alaska Native, not Hispanic or Latino",Loans made,183,
+us-az-ffiec-hmda,county,04013,Maricopa County,"American Indian or Alaska Native, not Hispanic or Latino",Applications denied,32,
+us-az-ffiec-hmda,county,04013,Maricopa County,"American Indian or Alaska Native, not Hispanic or Latino",Denial rate (%),14.6,
+us-az-ffiec-hmda,county,04013,Maricopa County,Applicants of different races or ethnicities,Applications decided,3959,
+us-az-ffiec-hmda,county,04013,Maricopa County,Applicants of different races or ethnicities,Loans made,3614,
+us-az-ffiec-hmda,county,04013,Maricopa County,Applicants of different races or ethnicities,Applications denied,278,
+us-az-ffiec-hmda,county,04013,Maricopa County,Applicants of different races or ethnicities,Denial rate (%),7.0,
+us-az-ffiec-hmda,county,04013,Maricopa County,"Asian, not Hispanic or Latino",Applications decided,3130,
+us-az-ffiec-hmda,county,04013,Maricopa County,"Asian, not Hispanic or Latino",Loans made,2790,
+us-az-ffiec-hmda,county,04013,Maricopa County,"Asian, not Hispanic or Latino",Applications denied,260,
+us-az-ffiec-hmda,county,04013,Maricopa County,"Asian, not Hispanic or Latino",Denial rate (%),8.3,
+us-az-ffiec-hmda,county,04013,Maricopa County,"Black or African American, not Hispanic or Latino",Applications decided,1439,
+us-az-ffiec-hmda,county,04013,Maricopa County,"Black or African American, not Hispanic or Latino",Loans made,1188,
+us-az-ffiec-hmda,county,04013,Maricopa County,"Black or African American, not Hispanic or Latino",Applications denied,224,
+us-az-ffiec-hmda,county,04013,Maricopa County,"Black or African American, not Hispanic or Latino",Denial rate (%),15.6,
+us-az-ffiec-hmda,county,04013,Maricopa County,Hispanic or Latino,Applications decided,12603,
+us-az-ffiec-hmda,county,04013,Maricopa County,Hispanic or Latino,Loans made,10603,
+us-az-ffiec-hmda,county,04013,Maricopa County,Hispanic or Latino,Applications denied,1739,
+us-az-ffiec-hmda,county,04013,Maricopa County,Hispanic or Latino,Denial rate (%),13.8,
+us-az-ffiec-hmda,county,04013,Maricopa County,"Native Hawaiian or Other Pacific Islander, not Hispanic or Latino",Applications decided,94,
+us-az-ffiec-hmda,county,04013,Maricopa County,"Native Hawaiian or Other Pacific Islander, not Hispanic or Latino",Loans made,80,
+us-az-ffiec-hmda,county,04013,Maricopa County,"Native Hawaiian or Other Pacific Islander, not Hispanic or Latino",Applications denied,12,
+us-az-ffiec-hmda,county,04013,Maricopa County,"Native Hawaiian or Other Pacific Islander, not Hispanic or Latino",Denial rate (%),12.8,
+us-az-ffiec-hmda,county,04013,Maricopa County,Race or ethnicity not reported,Applications decided,8700,
+us-az-ffiec-hmda,county,04013,Maricopa County,Race or ethnicity not reported,Loans made,7568,
+us-az-ffiec-hmda,county,04013,Maricopa County,Race or ethnicity not reported,Applications denied,894,
+us-az-ffiec-hmda,county,04013,Maricopa County,Race or ethnicity not reported,Denial rate (%),10.3,
+us-az-ffiec-hmda,county,04013,Maricopa County,"White, not Hispanic or Latino",Applications decided,22796,
+us-az-ffiec-hmda,county,04013,Maricopa County,"White, not Hispanic or Latino",Loans made,20710,
+us-az-ffiec-hmda,county,04013,Maricopa County,"White, not Hispanic or Latino",Applications denied,1543,
+us-az-ffiec-hmda,county,04013,Maricopa County,"White, not Hispanic or Latino",Denial rate (%),6.8,
+us-az-ffiec-hmda,county,04015,Mohave County,All applicants,Applications decided,3052,
+us-az-ffiec-hmda,county,04015,Mohave County,All applicants,Loans made,2639,
+us-az-ffiec-hmda,county,04015,Mohave County,All applicants,Applications denied,319,
+us-az-ffiec-hmda,county,04015,Mohave County,All applicants,Denial rate (%),10.5,
+us-az-ffiec-hmda,county,04015,Mohave County,"2 or more minority races, not Hispanic or Latino",Applications decided,,1 to 4 applications: exact count left out to protect applicants
+us-az-ffiec-hmda,county,04015,Mohave County,"2 or more minority races, not Hispanic or Latino",Loans made,,1 to 4 applications: exact count left out to protect applicants
+us-az-ffiec-hmda,county,04015,Mohave County,"2 or more minority races, not Hispanic or Latino",Applications denied,,1 to 4 applications: exact count left out to protect applicants
+us-az-ffiec-hmda,county,04015,Mohave County,"2 or more minority races, not Hispanic or Latino",Denial rate (%),,Fewer than 30 applications: too few for a fair rate
+us-az-ffiec-hmda,county,04015,Mohave County,"American Indian or Alaska Native, not Hispanic or Latino",Applications decided,20,
+us-az-ffiec-hmda,county,04015,Mohave County,"American Indian or Alaska Native, not Hispanic or Latino",Loans made,18,
+us-az-ffiec-hmda,county,04015,Mohave County,"American Indian or Alaska Native, not Hispanic or Latino",Applications denied,,1 to 4 applications: exact count left out to protect applicants
+us-az-ffiec-hmda,county,04015,Mohave County,"American Indian or Alaska Native, not Hispanic or Latino",Denial rate (%),,Fewer than 30 applications: too few for a fair rate
+us-az-ffiec-hmda,county,04015,Mohave County,Applicants of different races or ethnicities,Applications decided,172,
+us-az-ffiec-hmda,county,04015,Mohave County,Applicants of different races or ethnicities,Loans made,146,
+us-az-ffiec-hmda,county,04015,Mohave County,Applicants of different races or ethnicities,Applications denied,20,
+us-az-ffiec-hmda,county,04015,Mohave County,Applicants of different races or ethnicities,Denial rate (%),11.6,
+us-az-ffiec-hmda,county,04015,Mohave County,"Asian, not Hispanic or Latino",Applications decided,31,
+us-az-ffiec-hmda,county,04015,Mohave County,"Asian, not Hispanic or Latino",Loans made,27,
+us-az-ffiec-hmda,county,04015,Mohave County,"Asian, not Hispanic or Latino",Applications denied,,1 to 4 applications: exact count left out to protect applicants
+us-az-ffiec-hmda,county,04015,Mohave County,"Asian, not Hispanic or Latino",Denial rate (%),,1 to 4 applications: exact count left out to protect applicants
+us-az-ffiec-hmda,county,04015,Mohave County,"Black or African American, not Hispanic or Latino",Applications decided,25,
+us-az-ffiec-hmda,county,04015,Mohave County,"Black or African American, not Hispanic or Latino",Loans made,19,
+us-az-ffiec-hmda,county,04015,Mohave County,"Black or African American, not Hispanic or Latino",Applications denied,,1 to 4 applications: exact count left out to protect applicants
+us-az-ffiec-hmda,county,04015,Mohave County,"Black or African American, not Hispanic or Latino",Denial rate (%),,Fewer than 30 applications: too few for a fair rate
+us-az-ffiec-hmda,county,04015,Mohave County,Hispanic or Latino,Applications decided,306,
+us-az-ffiec-hmda,county,04015,Mohave County,Hispanic or Latino,Loans made,247,
+us-az-ffiec-hmda,county,04015,Mohave County,Hispanic or Latino,Applications denied,46,
+us-az-ffiec-hmda,county,04015,Mohave County,Hispanic or Latino,Denial rate (%),15.0,
+us-az-ffiec-hmda,county,04015,Mohave County,"Native Hawaiian or Other Pacific Islander, not Hispanic or Latino",Applications decided,,1 to 4 applications: exact count left out to protect applicants
+us-az-ffiec-hmda,county,04015,Mohave County,"Native Hawaiian or Other Pacific Islander, not Hispanic or Latino",Loans made,,1 to 4 applications: exact count left out to protect applicants
+us-az-ffiec-hmda,county,04015,Mohave County,"Native Hawaiian or Other Pacific Islander, not Hispanic or Latino",Applications denied,0,
+us-az-ffiec-hmda,county,04015,Mohave County,"Native Hawaiian or Other Pacific Islander, not Hispanic or Latino",Denial rate (%),,Fewer than 30 applications: too few for a fair rate
+us-az-ffiec-hmda,county,04015,Mohave County,Race or ethnicity not reported,Applications decided,505,
+us-az-ffiec-hmda,county,04015,Mohave County,Race or ethnicity not reported,Loans made,424,
+us-az-ffiec-hmda,county,04015,Mohave County,Race or ethnicity not reported,Applications denied,69,
+us-az-ffiec-hmda,county,04015,Mohave County,Race or ethnicity not reported,Denial rate (%),13.7,
+us-az-ffiec-hmda,county,04015,Mohave County,"White, not Hispanic or Latino",Applications decided,1985,
+us-az-ffiec-hmda,county,04015,Mohave County,"White, not Hispanic or Latino",Loans made,1751,
+us-az-ffiec-hmda,county,04015,Mohave County,"White, not Hispanic or Latino",Applications denied,174,
+us-az-ffiec-hmda,county,04015,Mohave County,"White, not Hispanic or Latino",Denial rate (%),8.8,
+us-az-ffiec-hmda,county,04017,Navajo County,All applicants,Applications decided,937,
+us-az-ffiec-hmda,county,04017,Navajo County,All applicants,Loans made,736,
+us-az-ffiec-hmda,county,04017,Navajo County,All applicants,Applications denied,171,
+us-az-ffiec-hmda,county,04017,Navajo County,All applicants,Denial rate (%),18.2,
+us-az-ffiec-hmda,county,04017,Navajo County,"American Indian or Alaska Native, not Hispanic or Latino",Applications decided,51,
+us-az-ffiec-hmda,county,04017,Navajo County,"American Indian or Alaska Native, not Hispanic or Latino",Loans made,21,
+us-az-ffiec-hmda,county,04017,Navajo County,"American Indian or Alaska Native, not Hispanic or Latino",Applications denied,27,
+us-az-ffiec-hmda,county,04017,Navajo County,"American Indian or Alaska Native, not Hispanic or Latino",Denial rate (%),52.9,
+us-az-ffiec-hmda,county,04017,Navajo County,Applicants of different races or ethnicities,Applications decided,78,
+us-az-ffiec-hmda,county,04017,Navajo County,Applicants of different races or ethnicities,Loans made,61,
+us-az-ffiec-hmda,county,04017,Navajo County,Applicants of different races or ethnicities,Applications denied,13,
+us-az-ffiec-hmda,county,04017,Navajo County,Applicants of different races or ethnicities,Denial rate (%),16.7,
+us-az-ffiec-hmda,county,04017,Navajo County,"Asian, not Hispanic or Latino",Applications decided,7,
+us-az-ffiec-hmda,county,04017,Navajo County,"Asian, not Hispanic or Latino",Loans made,7,
+us-az-ffiec-hmda,county,04017,Navajo County,"Asian, not Hispanic or Latino",Applications denied,0,
+us-az-ffiec-hmda,county,04017,Navajo County,"Asian, not Hispanic or Latino",Denial rate (%),,Fewer than 30 applications: too few for a fair rate
+us-az-ffiec-hmda,county,04017,Navajo County,"Black or African American, not Hispanic or Latino",Applications decided,7,
+us-az-ffiec-hmda,county,04017,Navajo County,"Black or African American, not Hispanic or Latino",Loans made,,1 to 4 applications: exact count left out to protect applicants
+us-az-ffiec-hmda,county,04017,Navajo County,"Black or African American, not Hispanic or Latino",Applications denied,,1 to 4 applications: exact count left out to protect applicants
+us-az-ffiec-hmda,county,04017,Navajo County,"Black or African American, not Hispanic or Latino",Denial rate (%),,Fewer than 30 applications: too few for a fair rate
+us-az-ffiec-hmda,county,04017,Navajo County,Hispanic or Latino,Applications decided,78,
+us-az-ffiec-hmda,county,04017,Navajo County,Hispanic or Latino,Loans made,59,
+us-az-ffiec-hmda,county,04017,Navajo County,Hispanic or Latino,Applications denied,18,
+us-az-ffiec-hmda,county,04017,Navajo County,Hispanic or Latino,Denial rate (%),23.1,
+us-az-ffiec-hmda,county,04017,Navajo County,"Native Hawaiian or Other Pacific Islander, not Hispanic or Latino",Applications decided,,1 to 4 applications: exact count left out to protect applicants
+us-az-ffiec-hmda,county,04017,Navajo County,"Native Hawaiian or Other Pacific Islander, not Hispanic or Latino",Loans made,,1 to 4 applications: exact count left out to protect applicants
+us-az-ffiec-hmda,county,04017,Navajo County,"Native Hawaiian or Other Pacific Islander, not Hispanic or Latino",Applications denied,0,
+us-az-ffiec-hmda,county,04017,Navajo County,"Native Hawaiian or Other Pacific Islander, not Hispanic or Latino",Denial rate (%),,Fewer than 30 applications: too few for a fair rate
+us-az-ffiec-hmda,county,04017,Navajo County,Race or ethnicity not reported,Applications decided,190,
+us-az-ffiec-hmda,county,04017,Navajo County,Race or ethnicity not reported,Loans made,127,
+us-az-ffiec-hmda,county,04017,Navajo County,Race or ethnicity not reported,Applications denied,55,
+us-az-ffiec-hmda,county,04017,Navajo County,Race or ethnicity not reported,Denial rate (%),28.9,
+us-az-ffiec-hmda,county,04017,Navajo County,"White, not Hispanic or Latino",Applications decided,525,
+us-az-ffiec-hmda,county,04017,Navajo County,"White, not Hispanic or Latino",Loans made,458,
+us-az-ffiec-hmda,county,04017,Navajo County,"White, not Hispanic or Latino",Applications denied,54,
+us-az-ffiec-hmda,county,04017,Navajo County,"White, not Hispanic or Latino",Denial rate (%),10.3,
+us-az-ffiec-hmda,county,04019,Pima County,All applicants,Applications decided,12433,
+us-az-ffiec-hmda,county,04019,Pima County,All applicants,Loans made,10902,
+us-az-ffiec-hmda,county,04019,Pima County,All applicants,Applications denied,1198,
+us-az-ffiec-hmda,county,04019,Pima County,All applicants,Denial rate (%),9.6,
+us-az-ffiec-hmda,county,04019,Pima County,"2 or more minority races, not Hispanic or Latino",Applications decided,22,
+us-az-ffiec-hmda,county,04019,Pima County,"2 or more minority races, not Hispanic or Latino",Loans made,19,
+us-az-ffiec-hmda,county,04019,Pima County,"2 or more minority races, not Hispanic or Latino",Applications denied,,1 to 4 applications: exact count left out to protect applicants
+us-az-ffiec-hmda,county,04019,Pima County,"2 or more minority races, not Hispanic or Latino",Denial rate (%),,Fewer than 30 applications: too few for a fair rate
+us-az-ffiec-hmda,county,04019,Pima County,"American Indian or Alaska Native, not Hispanic or Latino",Applications decided,43,
+us-az-ffiec-hmda,county,04019,Pima County,"American Indian or Alaska Native, not Hispanic or Latino",Loans made,41,
+us-az-ffiec-hmda,county,04019,Pima County,"American Indian or Alaska Native, not Hispanic or Latino",Applications denied,,1 to 4 applications: exact count left out to protect applicants
+us-az-ffiec-hmda,county,04019,Pima County,"American Indian or Alaska Native, not Hispanic or Latino",Denial rate (%),,1 to 4 applications: exact count left out to protect applicants
+us-az-ffiec-hmda,county,04019,Pima County,Applicants of different races or ethnicities,Applications decided,985,
+us-az-ffiec-hmda,county,04019,Pima County,Applicants of different races or ethnicities,Loans made,895,
+us-az-ffiec-hmda,county,04019,Pima County,Applicants of different races or ethnicities,Applications denied,73,
+us-az-ffiec-hmda,county,04019,Pima County,Applicants of different races or ethnicities,Denial rate (%),7.4,
+us-az-ffiec-hmda,county,04019,Pima County,"Asian, not Hispanic or Latino",Applications decided,356,
+us-az-ffiec-hmda,county,04019,Pima County,"Asian, not Hispanic or Latino",Loans made,314,
+us-az-ffiec-hmda,county,04019,Pima County,"Asian, not Hispanic or Latino",Applications denied,36,
+us-az-ffiec-hmda,county,04019,Pima County,"Asian, not Hispanic or Latino",Denial rate (%),10.1,
+us-az-ffiec-hmda,county,04019,Pima County,"Black or African American, not Hispanic or Latino",Applications decided,293,
+us-az-ffiec-hmda,county,04019,Pima County,"Black or African American, not Hispanic or Latino",Loans made,242,
+us-az-ffiec-hmda,county,04019,Pima County,"Black or African American, not Hispanic or Latino",Applications denied,42,
+us-az-ffiec-hmda,county,04019,Pima County,"Black or African American, not Hispanic or Latino",Denial rate (%),14.3,
+us-az-ffiec-hmda,county,04019,Pima County,Hispanic or Latino,Applications decided,3596,
+us-az-ffiec-hmda,county,04019,Pima County,Hispanic or Latino,Loans made,2981,
+us-az-ffiec-hmda,county,04019,Pima County,Hispanic or Latino,Applications denied,527,
+us-az-ffiec-hmda,county,04019,Pima County,Hispanic or Latino,Denial rate (%),14.7,
+us-az-ffiec-hmda,county,04019,Pima County,"Native Hawaiian or Other Pacific Islander, not Hispanic or Latino",Applications decided,14,
+us-az-ffiec-hmda,county,04019,Pima County,"Native Hawaiian or Other Pacific Islander, not Hispanic or Latino",Loans made,13,
+us-az-ffiec-hmda,county,04019,Pima County,"Native Hawaiian or Other Pacific Islander, not Hispanic or Latino",Applications denied,,1 to 4 applications: exact count left out to protect applicants
+us-az-ffiec-hmda,county,04019,Pima County,"Native Hawaiian or Other Pacific Islander, not Hispanic or Latino",Denial rate (%),,Fewer than 30 applications: too few for a fair rate
+us-az-ffiec-hmda,county,04019,Pima County,Race or ethnicity not reported,Applications decided,1923,
+us-az-ffiec-hmda,county,04019,Pima County,Race or ethnicity not reported,Loans made,1695,
+us-az-ffiec-hmda,county,04019,Pima County,Race or ethnicity not reported,Applications denied,161,
+us-az-ffiec-hmda,county,04019,Pima County,Race or ethnicity not reported,Denial rate (%),8.4,
+us-az-ffiec-hmda,county,04019,Pima County,"White, not Hispanic or Latino",Applications decided,5201,
+us-az-ffiec-hmda,county,04019,Pima County,"White, not Hispanic or Latino",Loans made,4702,
+us-az-ffiec-hmda,county,04019,Pima County,"White, not Hispanic or Latino",Applications denied,354,
+us-az-ffiec-hmda,county,04019,Pima County,"White, not Hispanic or Latino",Denial rate (%),6.8,
+us-az-ffiec-hmda,county,04021,Pinal County,All applicants,Applications decided,11437,
+us-az-ffiec-hmda,county,04021,Pinal County,All applicants,Loans made,10030,
+us-az-ffiec-hmda,county,04021,Pinal County,All applicants,Applications denied,1169,
+us-az-ffiec-hmda,county,04021,Pinal County,All applicants,Denial rate (%),10.2,
+us-az-ffiec-hmda,county,04021,Pinal County,"2 or more minority races, not Hispanic or Latino",Applications decided,17,
+us-az-ffiec-hmda,county,04021,Pinal County,"2 or more minority races, not Hispanic or Latino",Loans made,12,
+us-az-ffiec-hmda,county,04021,Pinal County,"2 or more minority races, not Hispanic or Latino",Applications denied,,1 to 4 applications: exact count left out to protect applicants
+us-az-ffiec-hmda,county,04021,Pinal County,"2 or more minority races, not Hispanic or Latino",Denial rate (%),,Fewer than 30 applications: too few for a fair rate
+us-az-ffiec-hmda,county,04021,Pinal County,"American Indian or Alaska Native, not Hispanic or Latino",Applications decided,76,
+us-az-ffiec-hmda,county,04021,Pinal County,"American Indian or Alaska Native, not Hispanic or Latino",Loans made,65,
+us-az-ffiec-hmda,county,04021,Pinal County,"American Indian or Alaska Native, not Hispanic or Latino",Applications denied,11,
+us-az-ffiec-hmda,county,04021,Pinal County,"American Indian or Alaska Native, not Hispanic or Latino",Denial rate (%),14.5,
+us-az-ffiec-hmda,county,04021,Pinal County,Applicants of different races or ethnicities,Applications decided,1005,
+us-az-ffiec-hmda,county,04021,Pinal County,Applicants of different races or ethnicities,Loans made,903,
+us-az-ffiec-hmda,county,04021,Pinal County,Applicants of different races or ethnicities,Applications denied,82,
+us-az-ffiec-hmda,county,04021,Pinal County,Applicants of different races or ethnicities,Denial rate (%),8.2,
+us-az-ffiec-hmda,county,04021,Pinal County,"Asian, not Hispanic or Latino",Applications decided,236,
+us-az-ffiec-hmda,county,04021,Pinal County,"Asian, not Hispanic or Latino",Loans made,197,
+us-az-ffiec-hmda,county,04021,Pinal County,"Asian, not Hispanic or Latino",Applications denied,33,
+us-az-ffiec-hmda,county,04021,Pinal County,"Asian, not Hispanic or Latino",Denial rate (%),14.0,
+us-az-ffiec-hmda,county,04021,Pinal County,"Black or African American, not Hispanic or Latino",Applications decided,505,
+us-az-ffiec-hmda,county,04021,Pinal County,"Black or African American, not Hispanic or Latino",Loans made,394,
+us-az-ffiec-hmda,county,04021,Pinal County,"Black or African American, not Hispanic or Latino",Applications denied,102,
+us-az-ffiec-hmda,county,04021,Pinal County,"Black or African American, not Hispanic or Latino",Denial rate (%),20.2,
+us-az-ffiec-hmda,county,04021,Pinal County,Hispanic or Latino,Applications decided,2521,
+us-az-ffiec-hmda,county,04021,Pinal County,Hispanic or Latino,Loans made,2152,
+us-az-ffiec-hmda,county,04021,Pinal County,Hispanic or Latino,Applications denied,337,
+us-az-ffiec-hmda,county,04021,Pinal County,Hispanic or Latino,Denial rate (%),13.4,
+us-az-ffiec-hmda,county,04021,Pinal County,"Native Hawaiian or Other Pacific Islander, not Hispanic or Latino",Applications decided,33,
+us-az-ffiec-hmda,county,04021,Pinal County,"Native Hawaiian or Other Pacific Islander, not Hispanic or Latino",Loans made,27,
+us-az-ffiec-hmda,county,04021,Pinal County,"Native Hawaiian or Other Pacific Islander, not Hispanic or Latino",Applications denied,6,
+us-az-ffiec-hmda,county,04021,Pinal County,"Native Hawaiian or Other Pacific Islander, not Hispanic or Latino",Denial rate (%),18.2,
+us-az-ffiec-hmda,county,04021,Pinal County,Race or ethnicity not reported,Applications decided,1781,
+us-az-ffiec-hmda,county,04021,Pinal County,Race or ethnicity not reported,Loans made,1530,
+us-az-ffiec-hmda,county,04021,Pinal County,Race or ethnicity not reported,Applications denied,198,
+us-az-ffiec-hmda,county,04021,Pinal County,Race or ethnicity not reported,Denial rate (%),11.1,
+us-az-ffiec-hmda,county,04021,Pinal County,"White, not Hispanic or Latino",Applications decided,5263,
+us-az-ffiec-hmda,county,04021,Pinal County,"White, not Hispanic or Latino",Loans made,4750,
+us-az-ffiec-hmda,county,04021,Pinal County,"White, not Hispanic or Latino",Applications denied,396,
+us-az-ffiec-hmda,county,04021,Pinal County,"White, not Hispanic or Latino",Denial rate (%),7.5,
+us-az-ffiec-hmda,county,04023,Santa Cruz County,All applicants,Applications decided,471,
+us-az-ffiec-hmda,county,04023,Santa Cruz County,All applicants,Loans made,416,
+us-az-ffiec-hmda,county,04023,Santa Cruz County,All applicants,Applications denied,42,
+us-az-ffiec-hmda,county,04023,Santa Cruz County,All applicants,Denial rate (%),8.9,
+us-az-ffiec-hmda,county,04023,Santa Cruz County,"American Indian or Alaska Native, not Hispanic or Latino",Applications decided,,1 to 4 applications: exact count left out to protect applicants
+us-az-ffiec-hmda,county,04023,Santa Cruz County,"American Indian or Alaska Native, not Hispanic or Latino",Loans made,,1 to 4 applications: exact count left out to protect applicants
+us-az-ffiec-hmda,county,04023,Santa Cruz County,"American Indian or Alaska Native, not Hispanic or Latino",Applications denied,0,
+us-az-ffiec-hmda,county,04023,Santa Cruz County,"American Indian or Alaska Native, not Hispanic or Latino",Denial rate (%),,Fewer than 30 applications: too few for a fair rate
+us-az-ffiec-hmda,county,04023,Santa Cruz County,Applicants of different races or ethnicities,Applications decided,14,
+us-az-ffiec-hmda,county,04023,Santa Cruz County,Applicants of different races or ethnicities,Loans made,14,
+us-az-ffiec-hmda,county,04023,Santa Cruz County,Applicants of different races or ethnicities,Applications denied,0,
+us-az-ffiec-hmda,county,04023,Santa Cruz County,Applicants of different races or ethnicities,Denial rate (%),,Fewer than 30 applications: too few for a fair rate
+us-az-ffiec-hmda,county,04023,Santa Cruz County,"Black or African American, not Hispanic or Latino",Applications decided,,1 to 4 applications: exact count left out to protect applicants
+us-az-ffiec-hmda,county,04023,Santa Cruz County,"Black or African American, not Hispanic or Latino",Loans made,,1 to 4 applications: exact count left out to protect applicants
+us-az-ffiec-hmda,county,04023,Santa Cruz County,"Black or African American, not Hispanic or Latino",Applications denied,0,
+us-az-ffiec-hmda,county,04023,Santa Cruz County,"Black or African American, not Hispanic or Latino",Denial rate (%),,Fewer than 30 applications: too few for a fair rate
+us-az-ffiec-hmda,county,04023,Santa Cruz County,Hispanic or Latino,Applications decided,311,
+us-az-ffiec-hmda,county,04023,Santa Cruz County,Hispanic or Latino,Loans made,269,
+us-az-ffiec-hmda,county,04023,Santa Cruz County,Hispanic or Latino,Applications denied,33,
+us-az-ffiec-hmda,county,04023,Santa Cruz County,Hispanic or Latino,Denial rate (%),10.6,
+us-az-ffiec-hmda,county,04023,Santa Cruz County,Race or ethnicity not reported,Applications decided,51,
+us-az-ffiec-hmda,county,04023,Santa Cruz County,Race or ethnicity not reported,Loans made,50,
+us-az-ffiec-hmda,county,04023,Santa Cruz County,Race or ethnicity not reported,Applications denied,,1 to 4 applications: exact count left out to protect applicants
+us-az-ffiec-hmda,county,04023,Santa Cruz County,Race or ethnicity not reported,Denial rate (%),,1 to 4 applications: exact count left out to protect applicants
+us-az-ffiec-hmda,county,04023,Santa Cruz County,"White, not Hispanic or Latino",Applications decided,91,
+us-az-ffiec-hmda,county,04023,Santa Cruz County,"White, not Hispanic or Latino",Loans made,80,
+us-az-ffiec-hmda,county,04023,Santa Cruz County,"White, not Hispanic or Latino",Applications denied,8,
+us-az-ffiec-hmda,county,04023,Santa Cruz County,"White, not Hispanic or Latino",Denial rate (%),8.8,
+us-az-ffiec-hmda,county,04025,Yavapai County,All applicants,Applications decided,3372,
+us-az-ffiec-hmda,county,04025,Yavapai County,All applicants,Loans made,2855,
+us-az-ffiec-hmda,county,04025,Yavapai County,All applicants,Applications denied,362,
+us-az-ffiec-hmda,county,04025,Yavapai County,All applicants,Denial rate (%),10.7,
+us-az-ffiec-hmda,county,04025,Yavapai County,"American Indian or Alaska Native, not Hispanic or Latino",Applications decided,18,
+us-az-ffiec-hmda,county,04025,Yavapai County,"American Indian or Alaska Native, not Hispanic or Latino",Loans made,14,
+us-az-ffiec-hmda,county,04025,Yavapai County,"American Indian or Alaska Native, not Hispanic or Latino",Applications denied,,1 to 4 applications: exact count left out to protect applicants
+us-az-ffiec-hmda,county,04025,Yavapai County,"American Indian or Alaska Native, not Hispanic or Latino",Denial rate (%),,Fewer than 30 applications: too few for a fair rate
+us-az-ffiec-hmda,county,04025,Yavapai County,Applicants of different races or ethnicities,Applications decided,229,
+us-az-ffiec-hmda,county,04025,Yavapai County,Applicants of different races or ethnicities,Loans made,200,
+us-az-ffiec-hmda,county,04025,Yavapai County,Applicants of different races or ethnicities,Applications denied,22,
+us-az-ffiec-hmda,county,04025,Yavapai County,Applicants of different races or ethnicities,Denial rate (%),9.6,
+us-az-ffiec-hmda,county,04025,Yavapai County,"Asian, not Hispanic or Latino",Applications decided,32,
+us-az-ffiec-hmda,county,04025,Yavapai County,"Asian, not Hispanic or Latino",Loans made,28,
+us-az-ffiec-hmda,county,04025,Yavapai County,"Asian, not Hispanic or Latino",Applications denied,,1 to 4 applications: exact count left out to protect applicants
+us-az-ffiec-hmda,county,04025,Yavapai County,"Asian, not Hispanic or Latino",Denial rate (%),,1 to 4 applications: exact count left out to protect applicants
+us-az-ffiec-hmda,county,04025,Yavapai County,"Black or African American, not Hispanic or Latino",Applications decided,8,
+us-az-ffiec-hmda,county,04025,Yavapai County,"Black or African American, not Hispanic or Latino",Loans made,8,
+us-az-ffiec-hmda,county,04025,Yavapai County,"Black or African American, not Hispanic or Latino",Applications denied,0,
+us-az-ffiec-hmda,county,04025,Yavapai County,"Black or African American, not Hispanic or Latino",Denial rate (%),,Fewer than 30 applications: too few for a fair rate
+us-az-ffiec-hmda,county,04025,Yavapai County,Hispanic or Latino,Applications decided,298,
+us-az-ffiec-hmda,county,04025,Yavapai County,Hispanic or Latino,Loans made,238,
+us-az-ffiec-hmda,county,04025,Yavapai County,Hispanic or Latino,Applications denied,49,
+us-az-ffiec-hmda,county,04025,Yavapai County,Hispanic or Latino,Denial rate (%),16.4,
+us-az-ffiec-hmda,county,04025,Yavapai County,"Native Hawaiian or Other Pacific Islander, not Hispanic or Latino",Applications decided,,1 to 4 applications: exact count left out to protect applicants
+us-az-ffiec-hmda,county,04025,Yavapai County,"Native Hawaiian or Other Pacific Islander, not Hispanic or Latino",Loans made,,1 to 4 applications: exact count left out to protect applicants
+us-az-ffiec-hmda,county,04025,Yavapai County,"Native Hawaiian or Other Pacific Islander, not Hispanic or Latino",Applications denied,0,
+us-az-ffiec-hmda,county,04025,Yavapai County,"Native Hawaiian or Other Pacific Islander, not Hispanic or Latino",Denial rate (%),,Fewer than 30 applications: too few for a fair rate
+us-az-ffiec-hmda,county,04025,Yavapai County,Race or ethnicity not reported,Applications decided,613,
+us-az-ffiec-hmda,county,04025,Yavapai County,Race or ethnicity not reported,Loans made,505,
+us-az-ffiec-hmda,county,04025,Yavapai County,Race or ethnicity not reported,Applications denied,75,
+us-az-ffiec-hmda,county,04025,Yavapai County,Race or ethnicity not reported,Denial rate (%),12.2,
+us-az-ffiec-hmda,county,04025,Yavapai County,"White, not Hispanic or Latino",Applications decided,2171,
+us-az-ffiec-hmda,county,04025,Yavapai County,"White, not Hispanic or Latino",Loans made,1859,
+us-az-ffiec-hmda,county,04025,Yavapai County,"White, not Hispanic or Latino",Applications denied,209,
+us-az-ffiec-hmda,county,04025,Yavapai County,"White, not Hispanic or Latino",Denial rate (%),9.6,
+us-az-ffiec-hmda,county,04027,Yuma County,All applicants,Applications decided,2595,
+us-az-ffiec-hmda,county,04027,Yuma County,All applicants,Loans made,2279,
+us-az-ffiec-hmda,county,04027,Yuma County,All applicants,Applications denied,235,
+us-az-ffiec-hmda,county,04027,Yuma County,All applicants,Denial rate (%),9.1,
+us-az-ffiec-hmda,county,04027,Yuma County,"2 or more minority races, not Hispanic or Latino",Applications decided,,1 to 4 applications: exact count left out to protect applicants
+us-az-ffiec-hmda,county,04027,Yuma County,"2 or more minority races, not Hispanic or Latino",Loans made,,1 to 4 applications: exact count left out to protect applicants
+us-az-ffiec-hmda,county,04027,Yuma County,"2 or more minority races, not Hispanic or Latino",Applications denied,0,
+us-az-ffiec-hmda,county,04027,Yuma County,"2 or more minority races, not Hispanic or Latino",Denial rate (%),,Fewer than 30 applications: too few for a fair rate
+us-az-ffiec-hmda,county,04027,Yuma County,"American Indian or Alaska Native, not Hispanic or Latino",Applications decided,,1 to 4 applications: exact count left out to protect applicants
+us-az-ffiec-hmda,county,04027,Yuma County,"American Indian or Alaska Native, not Hispanic or Latino",Loans made,,1 to 4 applications: exact count left out to protect applicants
+us-az-ffiec-hmda,county,04027,Yuma County,"American Indian or Alaska Native, not Hispanic or Latino",Applications denied,0,
+us-az-ffiec-hmda,county,04027,Yuma County,"American Indian or Alaska Native, not Hispanic or Latino",Denial rate (%),,Fewer than 30 applications: too few for a fair rate
+us-az-ffiec-hmda,county,04027,Yuma County,Applicants of different races or ethnicities,Applications decided,134,
+us-az-ffiec-hmda,county,04027,Yuma County,Applicants of different races or ethnicities,Loans made,125,
+us-az-ffiec-hmda,county,04027,Yuma County,Applicants of different races or ethnicities,Applications denied,6,
+us-az-ffiec-hmda,county,04027,Yuma County,Applicants of different races or ethnicities,Denial rate (%),4.5,
+us-az-ffiec-hmda,county,04027,Yuma County,"Asian, not Hispanic or Latino",Applications decided,30,
+us-az-ffiec-hmda,county,04027,Yuma County,"Asian, not Hispanic or Latino",Loans made,22,
+us-az-ffiec-hmda,county,04027,Yuma County,"Asian, not Hispanic or Latino",Applications denied,5,
+us-az-ffiec-hmda,county,04027,Yuma County,"Asian, not Hispanic or Latino",Denial rate (%),16.7,
+us-az-ffiec-hmda,county,04027,Yuma County,"Black or African American, not Hispanic or Latino",Applications decided,21,
+us-az-ffiec-hmda,county,04027,Yuma County,"Black or African American, not Hispanic or Latino",Loans made,21,
+us-az-ffiec-hmda,county,04027,Yuma County,"Black or African American, not Hispanic or Latino",Applications denied,0,
+us-az-ffiec-hmda,county,04027,Yuma County,"Black or African American, not Hispanic or Latino",Denial rate (%),,Fewer than 30 applications: too few for a fair rate
+us-az-ffiec-hmda,county,04027,Yuma County,Hispanic or Latino,Applications decided,1479,
+us-az-ffiec-hmda,county,04027,Yuma County,Hispanic or Latino,Loans made,1287,
+us-az-ffiec-hmda,county,04027,Yuma County,Hispanic or Latino,Applications denied,153,
+us-az-ffiec-hmda,county,04027,Yuma County,Hispanic or Latino,Denial rate (%),10.3,
+us-az-ffiec-hmda,county,04027,Yuma County,"Native Hawaiian or Other Pacific Islander, not Hispanic or Latino",Applications decided,,1 to 4 applications: exact count left out to protect applicants
+us-az-ffiec-hmda,county,04027,Yuma County,"Native Hawaiian or Other Pacific Islander, not Hispanic or Latino",Loans made,,1 to 4 applications: exact count left out to protect applicants
+us-az-ffiec-hmda,county,04027,Yuma County,"Native Hawaiian or Other Pacific Islander, not Hispanic or Latino",Applications denied,0,
+us-az-ffiec-hmda,county,04027,Yuma County,"Native Hawaiian or Other Pacific Islander, not Hispanic or Latino",Denial rate (%),,Fewer than 30 applications: too few for a fair rate
+us-az-ffiec-hmda,county,04027,Yuma County,Race or ethnicity not reported,Applications decided,312,
+us-az-ffiec-hmda,county,04027,Yuma County,Race or ethnicity not reported,Loans made,275,
+us-az-ffiec-hmda,county,04027,Yuma County,Race or ethnicity not reported,Applications denied,24,
+us-az-ffiec-hmda,county,04027,Yuma County,Race or ethnicity not reported,Denial rate (%),7.7,
+us-az-ffiec-hmda,county,04027,Yuma County,"White, not Hispanic or Latino",Applications decided,611,
+us-az-ffiec-hmda,county,04027,Yuma County,"White, not Hispanic or Latino",Loans made,541,
+us-az-ffiec-hmda,county,04027,Yuma County,"White, not Hispanic or Latino",Applications denied,47,
+us-az-ffiec-hmda,county,04027,Yuma County,"White, not Hispanic or Latino",Denial rate (%),7.7,

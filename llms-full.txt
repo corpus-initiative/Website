@@ -1756,8 +1756,8 @@ Machine-readable versions: `source.yaml` (master), `dataset.jsonld` (schema.org 
 ---
 
 ---
-pretty_name: Utah mortgage applications and lending decisions by race and ethnicity
-  (HMDA, 2018 onward)
+pretty_name: Utah home purchase loans and denials by race and ethnicity, by county
+  (HMDA, 2025)
 license: other
 tags:
 - economic
@@ -1776,13 +1776,13 @@ license_name: licenseref-us-government-public-domain
 license_link: https://catalog-old.data.gov/dataset/hmda-public-data-starting-in-2017
 ---
 
-# Utah mortgage applications and lending decisions by race and ethnicity (HMDA, 2018 onward)
+# Utah home purchase loans and denials by race and ethnicity, by county (HMDA, 2025)
 
 **Corpus ID:** `us-ut-ffiec-hmda`  
-**Status:** seeded  
-**Data date:** Covers 2018 to 2025 · published 2026 · link checked 2026-12-17
+**Status:** mirrored  
+**Data date:** Covers 2025 · published 2026 · copy pulled 2026-12-22
 
-Every home loan application reported by lenders in Utah under the Home Mortgage Disclosure Act, with the applicant's race, ethnicity and sex, the loan amount, and whether it was approved or denied. Filterable to Utah counties and census tracts. The standard public source for measuring lending gaps between groups.
+How many people of each race and ethnicity applied for a mortgage to buy a home to live in, how many got the loan and how many were denied, for Utah and each of its counties. Added up from the applications that lenders report under the Home Mortgage Disclosure Act.
 
 ## Who owns this data
 
@@ -1791,7 +1791,7 @@ Every home loan application reported by lenders in Utah under the Home Mortgage 
 ## How to cite it
 
 ```
-Federal Financial Institutions Examination Council. Home Mortgage Disclosure Act (HMDA) Public Data, Utah, {year}. Retrieved [date of retrieval] from https://ffiec.cfpb.gov/data-browser/. Accessed via the Corpus Initiative, ID us-ut-ffiec-hmda.
+Federal Financial Institutions Examination Council. Home Mortgage Disclosure Act (HMDA) Public Data, Utah, 2025. Retrieved 2026-12-22 from https://ffiec.cfpb.gov/data-browser/. Accessed via the Corpus Initiative, ID us-ut-ffiec-hmda.
 ```
 
 ## License
@@ -1804,29 +1804,36 @@ Owner's terms, as checked: "data.gov record (publisher: Consumer Financial Prote
 
 - Layers: economic, housing
 - Communities: hispanic-latino, american-indian-alaska-native, native-hawaiian-pacific-islander, black-african-american, asian, multiracial, white-non-hispanic
-- Place: Utah (US-UT), at state, county, tract level
-- Time: 2018 to 2025 (Yearly HMDA public data (2025 data released 2026))
+- Place: Utah (US-UT), at state, county level
+- Time: 2025 to 2025 (Applications decided in 2025 (released 2026). The owner's data in this format goes back to 2018.)
 
 ## How old is this data
 
-- Period the data covers: 2018 to 2025
+- Period the data covers: 2025
 - Published by the owner: 2026
-- Link last checked: 2026-12-17 (we hold no copy)
+- Our copy pulled: 2026-12-22
 - Owner updates it: yearly
 
 ## Get the data
 
-Link-only. The data stays with the owner: https://ffiec.cfpb.gov/data-browser/
+We keep a copy here, pulled by `tools/fetch_hmda.py`. Every row carries `corpus_source_id`.
+
+- `data/lending.csv`: One row per place, group and measure (applications decided, loans made, applications denied, denial rate). Totals only, with no individual applications.
+
+Original: https://ffiec.cfpb.gov/data-browser/
 
 ## Read before using
 
-- Public HMDA data already has privacy changes applied by the CFPB (some fields rounded or removed).
-- Race and ethnicity are what the applicant reported; many applications leave them blank.
-- Linked, not copied yet. Free to copy (public domain); a fetch script will mirror it into data/.
+- A higher denial rate does not prove discrimination by itself. These figures do not account for income, debt, credit history or the size of the loan.
+- The totals are added up by the Corpus Initiative. They cover first mortgages to buy a home of 1 to 4 units, manufactured homes included, that the buyer will live in. Refinancing, second homes, investments and withdrawn or incomplete applications are left out.
+- Manufactured homes are included on purpose, because they are common in rural and tribal communities. Their denial rates are higher, so these rates are higher than reports that leave them out.
+- Denial rate is applications denied, divided by all applications the lender decided. It is left blank under 30 applications.
+- To protect applicants, counts of 1 to 4 are left blank with a note.
+- Hispanic or Latino applicants are counted once, under that group, whatever their race. Many applications do not report race or ethnicity; they are counted as their own group.
 
 ## Verification
 
-Checked 2026-12-17 by Claude (agent): Read the data.gov record (U.S. Government Work, public) and the Data Browser API docs (filters by state and by race and ethnicity).
+Checked 2026-12-22 by Claude (agent): Read the data.gov record (U.S. Government Work, public). Pulled the 2025 file and checked that its number of home purchase applications, by outcome, equals the owner's own totals for Utah.
 
 Machine-readable versions: `source.yaml` (master), `dataset.jsonld` (schema.org / Croissant), `datapackage.json` (Frictionless).
 
@@ -4071,8 +4078,8 @@ Machine-readable versions: `source.yaml` (master), `dataset.jsonld` (schema.org 
 ---
 
 ---
-pretty_name: Arizona mortgage applications and lending decisions by race and ethnicity
-  (HMDA, 2018 onward)
+pretty_name: Arizona home purchase loans and denials by race and ethnicity, by county
+  (HMDA, 2025)
 license: other
 tags:
 - economic
@@ -4091,13 +4098,13 @@ license_name: licenseref-us-government-public-domain
 license_link: https://catalog-old.data.gov/dataset/hmda-public-data-starting-in-2017
 ---
 
-# Arizona mortgage applications and lending decisions by race and ethnicity (HMDA, 2018 onward)
+# Arizona home purchase loans and denials by race and ethnicity, by county (HMDA, 2025)
 
 **Corpus ID:** `us-az-ffiec-hmda`  
-**Status:** seeded  
-**Data date:** Covers 2018 to 2025 · published 2026 · link checked 2026-12-19
+**Status:** mirrored  
+**Data date:** Covers 2025 · published 2026 · copy pulled 2026-12-22
 
-Every home loan application reported by lenders in Arizona under the Home Mortgage Disclosure Act, with the applicant's race, ethnicity and sex, the loan amount, and whether it was approved or denied. Filterable to Arizona counties and census tracts. The standard public source for measuring lending gaps between groups.
+How many people of each race and ethnicity applied for a mortgage to buy a home to live in, how many got the loan and how many were denied, for Arizona and each of its counties. Added up from the applications that lenders report under the Home Mortgage Disclosure Act.
 
 ## Who owns this data
 
@@ -4106,7 +4113,7 @@ Every home loan application reported by lenders in Arizona under the Home Mortga
 ## How to cite it
 
 ```
-Federal Financial Institutions Examination Council. Home Mortgage Disclosure Act (HMDA) Public Data, Arizona, {year}. Retrieved [date of retrieval] from https://ffiec.cfpb.gov/data-browser/. Accessed via the Corpus Initiative, ID us-az-ffiec-hmda.
+Federal Financial Institutions Examination Council. Home Mortgage Disclosure Act (HMDA) Public Data, Arizona, 2025. Retrieved 2026-12-22 from https://ffiec.cfpb.gov/data-browser/. Accessed via the Corpus Initiative, ID us-az-ffiec-hmda.
 ```
 
 ## License
@@ -4119,29 +4126,36 @@ Owner's terms, as checked: "data.gov record (publisher: Consumer Financial Prote
 
 - Layers: economic, housing
 - Communities: hispanic-latino, american-indian-alaska-native, native-hawaiian-pacific-islander, black-african-american, asian, multiracial, white-non-hispanic
-- Place: Arizona (US-AZ), at state, county, tract level
-- Time: 2018 to 2025 (Yearly HMDA public data (2025 data released 2026))
+- Place: Arizona (US-AZ), at state, county level
+- Time: 2025 to 2025 (Applications decided in 2025 (released 2026). The owner's data in this format goes back to 2018.)
 
 ## How old is this data
 
-- Period the data covers: 2018 to 2025
+- Period the data covers: 2025
 - Published by the owner: 2026
-- Link last checked: 2026-12-19 (we hold no copy)
+- Our copy pulled: 2026-12-22
 - Owner updates it: yearly
 
 ## Get the data
 
-Link-only. The data stays with the owner: https://ffiec.cfpb.gov/data-browser/
+We keep a copy here, pulled by `tools/fetch_hmda.py`. Every row carries `corpus_source_id`.
+
+- `data/lending.csv`: One row per place, group and measure (applications decided, loans made, applications denied, denial rate). Totals only, with no individual applications.
+
+Original: https://ffiec.cfpb.gov/data-browser/
 
 ## Read before using
 
-- Public HMDA data already has privacy changes applied by the CFPB (some fields rounded or removed).
-- Race and ethnicity are what the applicant reported; many applications leave them blank.
-- Linked, not copied yet. Free to copy (public domain); a fetch script will mirror it into data/.
+- A higher denial rate does not prove discrimination by itself. These figures do not account for income, debt, credit history or the size of the loan.
+- The totals are added up by the Corpus Initiative. They cover first mortgages to buy a home of 1 to 4 units, manufactured homes included, that the buyer will live in. Refinancing, second homes, investments and withdrawn or incomplete applications are left out.
+- Manufactured homes are included on purpose, because they are common in rural and tribal communities. Their denial rates are higher, so these rates are higher than reports that leave them out.
+- Denial rate is applications denied, divided by all applications the lender decided. It is left blank under 30 applications.
+- To protect applicants, counts of 1 to 4 are left blank with a note.
+- Hispanic or Latino applicants are counted once, under that group, whatever their race. Many applications do not report race or ethnicity; they are counted as their own group.
 
 ## Verification
 
-Checked 2026-12-19 by Claude (agent): Copied on 2026-12-19 from the matching Utah card: same national source, owner and license. The data stays with the owner; use the owner's tool and filter to Arizona.
+Checked 2026-12-22 by Claude (agent): Read the data.gov record (U.S. Government Work, public). Pulled the 2025 file and checked that its number of home purchase applications, by outcome, equals the owner's own totals for Arizona.
 
 Machine-readable versions: `source.yaml` (master), `dataset.jsonld` (schema.org / Croissant), `datapackage.json` (Frictionless).
 
@@ -6146,8 +6160,8 @@ Machine-readable versions: `source.yaml` (master), `dataset.jsonld` (schema.org 
 ---
 
 ---
-pretty_name: Colorado mortgage applications and lending decisions by race and ethnicity
-  (HMDA, 2018 onward)
+pretty_name: Colorado home purchase loans and denials by race and ethnicity, by county
+  (HMDA, 2025)
 license: other
 tags:
 - economic
@@ -6166,13 +6180,13 @@ license_name: licenseref-us-government-public-domain
 license_link: https://catalog-old.data.gov/dataset/hmda-public-data-starting-in-2017
 ---
 
-# Colorado mortgage applications and lending decisions by race and ethnicity (HMDA, 2018 onward)
+# Colorado home purchase loans and denials by race and ethnicity, by county (HMDA, 2025)
 
 **Corpus ID:** `us-co-ffiec-hmda`  
-**Status:** seeded  
-**Data date:** Covers 2018 to 2025 · published 2026 · link checked 2026-12-19
+**Status:** mirrored  
+**Data date:** Covers 2025 · published 2026 · copy pulled 2026-12-22
 
-Every home loan application reported by lenders in Colorado under the Home Mortgage Disclosure Act, with the applicant's race, ethnicity and sex, the loan amount, and whether it was approved or denied. Filterable to Colorado counties and census tracts. The standard public source for measuring lending gaps between groups.
+How many people of each race and ethnicity applied for a mortgage to buy a home to live in, how many got the loan and how many were denied, for Colorado and each of its counties. Added up from the applications that lenders report under the Home Mortgage Disclosure Act.
 
 ## Who owns this data
 
@@ -6181,7 +6195,7 @@ Every home loan application reported by lenders in Colorado under the Home Mortg
 ## How to cite it
 
 ```
-Federal Financial Institutions Examination Council. Home Mortgage Disclosure Act (HMDA) Public Data, Colorado, {year}. Retrieved [date of retrieval] from https://ffiec.cfpb.gov/data-browser/. Accessed via the Corpus Initiative, ID us-co-ffiec-hmda.
+Federal Financial Institutions Examination Council. Home Mortgage Disclosure Act (HMDA) Public Data, Colorado, 2025. Retrieved 2026-12-22 from https://ffiec.cfpb.gov/data-browser/. Accessed via the Corpus Initiative, ID us-co-ffiec-hmda.
 ```
 
 ## License
@@ -6194,29 +6208,36 @@ Owner's terms, as checked: "data.gov record (publisher: Consumer Financial Prote
 
 - Layers: economic, housing
 - Communities: hispanic-latino, american-indian-alaska-native, native-hawaiian-pacific-islander, black-african-american, asian, multiracial, white-non-hispanic
-- Place: Colorado (US-CO), at state, county, tract level
-- Time: 2018 to 2025 (Yearly HMDA public data (2025 data released 2026))
+- Place: Colorado (US-CO), at state, county level
+- Time: 2025 to 2025 (Applications decided in 2025 (released 2026). The owner's data in this format goes back to 2018.)
 
 ## How old is this data
 
-- Period the data covers: 2018 to 2025
+- Period the data covers: 2025
 - Published by the owner: 2026
-- Link last checked: 2026-12-19 (we hold no copy)
+- Our copy pulled: 2026-12-22
 - Owner updates it: yearly
 
 ## Get the data
 
-Link-only. The data stays with the owner: https://ffiec.cfpb.gov/data-browser/
+We keep a copy here, pulled by `tools/fetch_hmda.py`. Every row carries `corpus_source_id`.
+
+- `data/lending.csv`: One row per place, group and measure (applications decided, loans made, applications denied, denial rate). Totals only, with no individual applications.
+
+Original: https://ffiec.cfpb.gov/data-browser/
 
 ## Read before using
 
-- Public HMDA data already has privacy changes applied by the CFPB (some fields rounded or removed).
-- Race and ethnicity are what the applicant reported; many applications leave them blank.
-- Linked, not copied yet. Free to copy (public domain); a fetch script will mirror it into data/.
+- A higher denial rate does not prove discrimination by itself. These figures do not account for income, debt, credit history or the size of the loan.
+- The totals are added up by the Corpus Initiative. They cover first mortgages to buy a home of 1 to 4 units, manufactured homes included, that the buyer will live in. Refinancing, second homes, investments and withdrawn or incomplete applications are left out.
+- Manufactured homes are included on purpose, because they are common in rural and tribal communities. Their denial rates are higher, so these rates are higher than reports that leave them out.
+- Denial rate is applications denied, divided by all applications the lender decided. It is left blank under 30 applications.
+- To protect applicants, counts of 1 to 4 are left blank with a note.
+- Hispanic or Latino applicants are counted once, under that group, whatever their race. Many applications do not report race or ethnicity; they are counted as their own group.
 
 ## Verification
 
-Checked 2026-12-19 by Claude (agent): Copied on 2026-12-19 from the matching Utah card: same national source, owner and license. The data stays with the owner; use the owner's tool and filter to Colorado.
+Checked 2026-12-22 by Claude (agent): Read the data.gov record (U.S. Government Work, public). Pulled the 2025 file and checked that its number of home purchase applications, by outcome, equals the owner's own totals for Colorado.
 
 Machine-readable versions: `source.yaml` (master), `dataset.jsonld` (schema.org / Croissant), `datapackage.json` (Frictionless).
 
@@ -8221,8 +8242,8 @@ Machine-readable versions: `source.yaml` (master), `dataset.jsonld` (schema.org 
 ---
 
 ---
-pretty_name: Idaho mortgage applications and lending decisions by race and ethnicity
-  (HMDA, 2018 onward)
+pretty_name: Idaho home purchase loans and denials by race and ethnicity, by county
+  (HMDA, 2025)
 license: other
 tags:
 - economic
@@ -8241,13 +8262,13 @@ license_name: licenseref-us-government-public-domain
 license_link: https://catalog-old.data.gov/dataset/hmda-public-data-starting-in-2017
 ---
 
-# Idaho mortgage applications and lending decisions by race and ethnicity (HMDA, 2018 onward)
+# Idaho home purchase loans and denials by race and ethnicity, by county (HMDA, 2025)
 
 **Corpus ID:** `us-id-ffiec-hmda`  
-**Status:** seeded  
-**Data date:** Covers 2018 to 2025 · published 2026 · link checked 2026-12-19
+**Status:** mirrored  
+**Data date:** Covers 2025 · published 2026 · copy pulled 2026-12-22
 
-Every home loan application reported by lenders in Idaho under the Home Mortgage Disclosure Act, with the applicant's race, ethnicity and sex, the loan amount, and whether it was approved or denied. Filterable to Idaho counties and census tracts. The standard public source for measuring lending gaps between groups.
+How many people of each race and ethnicity applied for a mortgage to buy a home to live in, how many got the loan and how many were denied, for Idaho and each of its counties. Added up from the applications that lenders report under the Home Mortgage Disclosure Act.
 
 ## Who owns this data
 
@@ -8256,7 +8277,7 @@ Every home loan application reported by lenders in Idaho under the Home Mortgage
 ## How to cite it
 
 ```
-Federal Financial Institutions Examination Council. Home Mortgage Disclosure Act (HMDA) Public Data, Idaho, {year}. Retrieved [date of retrieval] from https://ffiec.cfpb.gov/data-browser/. Accessed via the Corpus Initiative, ID us-id-ffiec-hmda.
+Federal Financial Institutions Examination Council. Home Mortgage Disclosure Act (HMDA) Public Data, Idaho, 2025. Retrieved 2026-12-22 from https://ffiec.cfpb.gov/data-browser/. Accessed via the Corpus Initiative, ID us-id-ffiec-hmda.
 ```
 
 ## License
@@ -8269,29 +8290,36 @@ Owner's terms, as checked: "data.gov record (publisher: Consumer Financial Prote
 
 - Layers: economic, housing
 - Communities: hispanic-latino, american-indian-alaska-native, native-hawaiian-pacific-islander, black-african-american, asian, multiracial, white-non-hispanic
-- Place: Idaho (US-ID), at state, county, tract level
-- Time: 2018 to 2025 (Yearly HMDA public data (2025 data released 2026))
+- Place: Idaho (US-ID), at state, county level
+- Time: 2025 to 2025 (Applications decided in 2025 (released 2026). The owner's data in this format goes back to 2018.)
 
 ## How old is this data
 
-- Period the data covers: 2018 to 2025
+- Period the data covers: 2025
 - Published by the owner: 2026
-- Link last checked: 2026-12-19 (we hold no copy)
+- Our copy pulled: 2026-12-22
 - Owner updates it: yearly
 
 ## Get the data
 
-Link-only. The data stays with the owner: https://ffiec.cfpb.gov/data-browser/
+We keep a copy here, pulled by `tools/fetch_hmda.py`. Every row carries `corpus_source_id`.
+
+- `data/lending.csv`: One row per place, group and measure (applications decided, loans made, applications denied, denial rate). Totals only, with no individual applications.
+
+Original: https://ffiec.cfpb.gov/data-browser/
 
 ## Read before using
 
-- Public HMDA data already has privacy changes applied by the CFPB (some fields rounded or removed).
-- Race and ethnicity are what the applicant reported; many applications leave them blank.
-- Linked, not copied yet. Free to copy (public domain); a fetch script will mirror it into data/.
+- A higher denial rate does not prove discrimination by itself. These figures do not account for income, debt, credit history or the size of the loan.
+- The totals are added up by the Corpus Initiative. They cover first mortgages to buy a home of 1 to 4 units, manufactured homes included, that the buyer will live in. Refinancing, second homes, investments and withdrawn or incomplete applications are left out.
+- Manufactured homes are included on purpose, because they are common in rural and tribal communities. Their denial rates are higher, so these rates are higher than reports that leave them out.
+- Denial rate is applications denied, divided by all applications the lender decided. It is left blank under 30 applications.
+- To protect applicants, counts of 1 to 4 are left blank with a note.
+- Hispanic or Latino applicants are counted once, under that group, whatever their race. Many applications do not report race or ethnicity; they are counted as their own group.
 
 ## Verification
 
-Checked 2026-12-19 by Claude (agent): Copied on 2026-12-19 from the matching Utah card: same national source, owner and license. The data stays with the owner; use the owner's tool and filter to Idaho.
+Checked 2026-12-22 by Claude (agent): Read the data.gov record (U.S. Government Work, public). Pulled the 2025 file and checked that its number of home purchase applications, by outcome, equals the owner's own totals for Idaho.
 
 Machine-readable versions: `source.yaml` (master), `dataset.jsonld` (schema.org / Croissant), `datapackage.json` (Frictionless).
 
@@ -10296,8 +10324,8 @@ Machine-readable versions: `source.yaml` (master), `dataset.jsonld` (schema.org 
 ---
 
 ---
-pretty_name: Wyoming mortgage applications and lending decisions by race and ethnicity
-  (HMDA, 2018 onward)
+pretty_name: Wyoming home purchase loans and denials by race and ethnicity, by county
+  (HMDA, 2025)
 license: other
 tags:
 - economic
@@ -10316,13 +10344,13 @@ license_name: licenseref-us-government-public-domain
 license_link: https://catalog-old.data.gov/dataset/hmda-public-data-starting-in-2017
 ---
 
-# Wyoming mortgage applications and lending decisions by race and ethnicity (HMDA, 2018 onward)
+# Wyoming home purchase loans and denials by race and ethnicity, by county (HMDA, 2025)
 
 **Corpus ID:** `us-wy-ffiec-hmda`  
-**Status:** seeded  
-**Data date:** Covers 2018 to 2025 · published 2026 · link checked 2026-12-19
+**Status:** mirrored  
+**Data date:** Covers 2025 · published 2026 · copy pulled 2026-12-22
 
-Every home loan application reported by lenders in Wyoming under the Home Mortgage Disclosure Act, with the applicant's race, ethnicity and sex, the loan amount, and whether it was approved or denied. Filterable to Wyoming counties and census tracts. The standard public source for measuring lending gaps between groups.
+How many people of each race and ethnicity applied for a mortgage to buy a home to live in, how many got the loan and how many were denied, for Wyoming and each of its counties. Added up from the applications that lenders report under the Home Mortgage Disclosure Act.
 
 ## Who owns this data
 
@@ -10331,7 +10359,7 @@ Every home loan application reported by lenders in Wyoming under the Home Mortga
 ## How to cite it
 
 ```
-Federal Financial Institutions Examination Council. Home Mortgage Disclosure Act (HMDA) Public Data, Wyoming, {year}. Retrieved [date of retrieval] from https://ffiec.cfpb.gov/data-browser/. Accessed via the Corpus Initiative, ID us-wy-ffiec-hmda.
+Federal Financial Institutions Examination Council. Home Mortgage Disclosure Act (HMDA) Public Data, Wyoming, 2025. Retrieved 2026-12-22 from https://ffiec.cfpb.gov/data-browser/. Accessed via the Corpus Initiative, ID us-wy-ffiec-hmda.
 ```
 
 ## License
@@ -10344,29 +10372,36 @@ Owner's terms, as checked: "data.gov record (publisher: Consumer Financial Prote
 
 - Layers: economic, housing
 - Communities: hispanic-latino, american-indian-alaska-native, native-hawaiian-pacific-islander, black-african-american, asian, multiracial, white-non-hispanic
-- Place: Wyoming (US-WY), at state, county, tract level
-- Time: 2018 to 2025 (Yearly HMDA public data (2025 data released 2026))
+- Place: Wyoming (US-WY), at state, county level
+- Time: 2025 to 2025 (Applications decided in 2025 (released 2026). The owner's data in this format goes back to 2018.)
 
 ## How old is this data
 
-- Period the data covers: 2018 to 2025
+- Period the data covers: 2025
 - Published by the owner: 2026
-- Link last checked: 2026-12-19 (we hold no copy)
+- Our copy pulled: 2026-12-22
 - Owner updates it: yearly
 
 ## Get the data
 
-Link-only. The data stays with the owner: https://ffiec.cfpb.gov/data-browser/
+We keep a copy here, pulled by `tools/fetch_hmda.py`. Every row carries `corpus_source_id`.
+
+- `data/lending.csv`: One row per place, group and measure (applications decided, loans made, applications denied, denial rate). Totals only, with no individual applications.
+
+Original: https://ffiec.cfpb.gov/data-browser/
 
 ## Read before using
 
-- Public HMDA data already has privacy changes applied by the CFPB (some fields rounded or removed).
-- Race and ethnicity are what the applicant reported; many applications leave them blank.
-- Linked, not copied yet. Free to copy (public domain); a fetch script will mirror it into data/.
+- A higher denial rate does not prove discrimination by itself. These figures do not account for income, debt, credit history or the size of the loan.
+- The totals are added up by the Corpus Initiative. They cover first mortgages to buy a home of 1 to 4 units, manufactured homes included, that the buyer will live in. Refinancing, second homes, investments and withdrawn or incomplete applications are left out.
+- Manufactured homes are included on purpose, because they are common in rural and tribal communities. Their denial rates are higher, so these rates are higher than reports that leave them out.
+- Denial rate is applications denied, divided by all applications the lender decided. It is left blank under 30 applications.
+- To protect applicants, counts of 1 to 4 are left blank with a note.
+- Hispanic or Latino applicants are counted once, under that group, whatever their race. Many applications do not report race or ethnicity; they are counted as their own group.
 
 ## Verification
 
-Checked 2026-12-19 by Claude (agent): Copied on 2026-12-19 from the matching Utah card: same national source, owner and license. The data stays with the owner; use the owner's tool and filter to Wyoming.
+Checked 2026-12-22 by Claude (agent): Read the data.gov record (U.S. Government Work, public). Pulled the 2025 file and checked that its number of home purchase applications, by outcome, equals the owner's own totals for Wyoming.
 
 Machine-readable versions: `source.yaml` (master), `dataset.jsonld` (schema.org / Croissant), `datapackage.json` (Frictionless).
 

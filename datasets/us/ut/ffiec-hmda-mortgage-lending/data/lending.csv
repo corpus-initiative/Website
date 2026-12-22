@@ -1,0 +1,889 @@
+corpus_source_id,level,geoid,place,group,measure,value,note
+us-ut-ffiec-hmda,state,49,Utah,All applicants,Applications decided,41659,
+us-ut-ffiec-hmda,state,49,Utah,All applicants,Loans made,36407,
+us-ut-ffiec-hmda,state,49,Utah,All applicants,Applications denied,3511,
+us-ut-ffiec-hmda,state,49,Utah,All applicants,Denial rate (%),8.4,
+us-ut-ffiec-hmda,state,49,Utah,"2 or more minority races, not Hispanic or Latino",Applications decided,51,
+us-ut-ffiec-hmda,state,49,Utah,"2 or more minority races, not Hispanic or Latino",Loans made,48,
+us-ut-ffiec-hmda,state,49,Utah,"2 or more minority races, not Hispanic or Latino",Applications denied,,1 to 4 applications: exact count left out to protect applicants
+us-ut-ffiec-hmda,state,49,Utah,"2 or more minority races, not Hispanic or Latino",Denial rate (%),,1 to 4 applications: exact count left out to protect applicants
+us-ut-ffiec-hmda,state,49,Utah,"American Indian or Alaska Native, not Hispanic or Latino",Applications decided,158,
+us-ut-ffiec-hmda,state,49,Utah,"American Indian or Alaska Native, not Hispanic or Latino",Loans made,119,
+us-ut-ffiec-hmda,state,49,Utah,"American Indian or Alaska Native, not Hispanic or Latino",Applications denied,31,
+us-ut-ffiec-hmda,state,49,Utah,"American Indian or Alaska Native, not Hispanic or Latino",Denial rate (%),19.6,
+us-ut-ffiec-hmda,state,49,Utah,Applicants of different races or ethnicities,Applications decided,2921,
+us-ut-ffiec-hmda,state,49,Utah,Applicants of different races or ethnicities,Loans made,2590,
+us-ut-ffiec-hmda,state,49,Utah,Applicants of different races or ethnicities,Applications denied,212,
+us-ut-ffiec-hmda,state,49,Utah,Applicants of different races or ethnicities,Denial rate (%),7.3,
+us-ut-ffiec-hmda,state,49,Utah,"Asian, not Hispanic or Latino",Applications decided,1029,
+us-ut-ffiec-hmda,state,49,Utah,"Asian, not Hispanic or Latino",Loans made,896,
+us-ut-ffiec-hmda,state,49,Utah,"Asian, not Hispanic or Latino",Applications denied,87,
+us-ut-ffiec-hmda,state,49,Utah,"Asian, not Hispanic or Latino",Denial rate (%),8.5,
+us-ut-ffiec-hmda,state,49,Utah,"Black or African American, not Hispanic or Latino",Applications decided,245,
+us-ut-ffiec-hmda,state,49,Utah,"Black or African American, not Hispanic or Latino",Loans made,216,
+us-ut-ffiec-hmda,state,49,Utah,"Black or African American, not Hispanic or Latino",Applications denied,22,
+us-ut-ffiec-hmda,state,49,Utah,"Black or African American, not Hispanic or Latino",Denial rate (%),9.0,
+us-ut-ffiec-hmda,state,49,Utah,Hispanic or Latino,Applications decided,5574,
+us-ut-ffiec-hmda,state,49,Utah,Hispanic or Latino,Loans made,4484,
+us-ut-ffiec-hmda,state,49,Utah,Hispanic or Latino,Applications denied,866,
+us-ut-ffiec-hmda,state,49,Utah,Hispanic or Latino,Denial rate (%),15.5,
+us-ut-ffiec-hmda,state,49,Utah,"Native Hawaiian or Other Pacific Islander, not Hispanic or Latino",Applications decided,247,
+us-ut-ffiec-hmda,state,49,Utah,"Native Hawaiian or Other Pacific Islander, not Hispanic or Latino",Loans made,211,
+us-ut-ffiec-hmda,state,49,Utah,"Native Hawaiian or Other Pacific Islander, not Hispanic or Latino",Applications denied,29,
+us-ut-ffiec-hmda,state,49,Utah,"Native Hawaiian or Other Pacific Islander, not Hispanic or Latino",Denial rate (%),11.7,
+us-ut-ffiec-hmda,state,49,Utah,Race or ethnicity not reported,Applications decided,4813,
+us-ut-ffiec-hmda,state,49,Utah,Race or ethnicity not reported,Loans made,4113,
+us-ut-ffiec-hmda,state,49,Utah,Race or ethnicity not reported,Applications denied,453,
+us-ut-ffiec-hmda,state,49,Utah,Race or ethnicity not reported,Denial rate (%),9.4,
+us-ut-ffiec-hmda,state,49,Utah,"White, not Hispanic or Latino",Applications decided,26621,
+us-ut-ffiec-hmda,state,49,Utah,"White, not Hispanic or Latino",Loans made,23730,
+us-ut-ffiec-hmda,state,49,Utah,"White, not Hispanic or Latino",Applications denied,1810,
+us-ut-ffiec-hmda,state,49,Utah,"White, not Hispanic or Latino",Denial rate (%),6.8,
+us-ut-ffiec-hmda,county,49001,Beaver County,All applicants,Applications decided,68,
+us-ut-ffiec-hmda,county,49001,Beaver County,All applicants,Loans made,63,
+us-ut-ffiec-hmda,county,49001,Beaver County,All applicants,Applications denied,,1 to 4 applications: exact count left out to protect applicants
+us-ut-ffiec-hmda,county,49001,Beaver County,All applicants,Denial rate (%),,1 to 4 applications: exact count left out to protect applicants
+us-ut-ffiec-hmda,county,49001,Beaver County,Applicants of different races or ethnicities,Applications decided,,1 to 4 applications: exact count left out to protect applicants
+us-ut-ffiec-hmda,county,49001,Beaver County,Applicants of different races or ethnicities,Loans made,,1 to 4 applications: exact count left out to protect applicants
+us-ut-ffiec-hmda,county,49001,Beaver County,Applicants of different races or ethnicities,Applications denied,0,
+us-ut-ffiec-hmda,county,49001,Beaver County,Applicants of different races or ethnicities,Denial rate (%),,Fewer than 30 applications: too few for a fair rate
+us-ut-ffiec-hmda,county,49001,Beaver County,"Asian, not Hispanic or Latino",Applications decided,,1 to 4 applications: exact count left out to protect applicants
+us-ut-ffiec-hmda,county,49001,Beaver County,"Asian, not Hispanic or Latino",Loans made,0,
+us-ut-ffiec-hmda,county,49001,Beaver County,"Asian, not Hispanic or Latino",Applications denied,,1 to 4 applications: exact count left out to protect applicants
+us-ut-ffiec-hmda,county,49001,Beaver County,"Asian, not Hispanic or Latino",Denial rate (%),,Fewer than 30 applications: too few for a fair rate
+us-ut-ffiec-hmda,county,49001,Beaver County,Hispanic or Latino,Applications decided,6,
+us-ut-ffiec-hmda,county,49001,Beaver County,Hispanic or Latino,Loans made,,1 to 4 applications: exact count left out to protect applicants
+us-ut-ffiec-hmda,county,49001,Beaver County,Hispanic or Latino,Applications denied,,1 to 4 applications: exact count left out to protect applicants
+us-ut-ffiec-hmda,county,49001,Beaver County,Hispanic or Latino,Denial rate (%),,Fewer than 30 applications: too few for a fair rate
+us-ut-ffiec-hmda,county,49001,Beaver County,Race or ethnicity not reported,Applications decided,8,
+us-ut-ffiec-hmda,county,49001,Beaver County,Race or ethnicity not reported,Loans made,8,
+us-ut-ffiec-hmda,county,49001,Beaver County,Race or ethnicity not reported,Applications denied,0,
+us-ut-ffiec-hmda,county,49001,Beaver County,Race or ethnicity not reported,Denial rate (%),,Fewer than 30 applications: too few for a fair rate
+us-ut-ffiec-hmda,county,49001,Beaver County,"White, not Hispanic or Latino",Applications decided,52,
+us-ut-ffiec-hmda,county,49001,Beaver County,"White, not Hispanic or Latino",Loans made,50,
+us-ut-ffiec-hmda,county,49001,Beaver County,"White, not Hispanic or Latino",Applications denied,,1 to 4 applications: exact count left out to protect applicants
+us-ut-ffiec-hmda,county,49001,Beaver County,"White, not Hispanic or Latino",Denial rate (%),,1 to 4 applications: exact count left out to protect applicants
+us-ut-ffiec-hmda,county,49003,Box Elder County,All applicants,Applications decided,957,
+us-ut-ffiec-hmda,county,49003,Box Elder County,All applicants,Loans made,843,
+us-ut-ffiec-hmda,county,49003,Box Elder County,All applicants,Applications denied,67,
+us-ut-ffiec-hmda,county,49003,Box Elder County,All applicants,Denial rate (%),7.0,
+us-ut-ffiec-hmda,county,49003,Box Elder County,"2 or more minority races, not Hispanic or Latino",Applications decided,,1 to 4 applications: exact count left out to protect applicants
+us-ut-ffiec-hmda,county,49003,Box Elder County,"2 or more minority races, not Hispanic or Latino",Loans made,,1 to 4 applications: exact count left out to protect applicants
+us-ut-ffiec-hmda,county,49003,Box Elder County,"2 or more minority races, not Hispanic or Latino",Applications denied,0,
+us-ut-ffiec-hmda,county,49003,Box Elder County,"2 or more minority races, not Hispanic or Latino",Denial rate (%),,Fewer than 30 applications: too few for a fair rate
+us-ut-ffiec-hmda,county,49003,Box Elder County,"American Indian or Alaska Native, not Hispanic or Latino",Applications decided,,1 to 4 applications: exact count left out to protect applicants
+us-ut-ffiec-hmda,county,49003,Box Elder County,"American Indian or Alaska Native, not Hispanic or Latino",Loans made,,1 to 4 applications: exact count left out to protect applicants
+us-ut-ffiec-hmda,county,49003,Box Elder County,"American Indian or Alaska Native, not Hispanic or Latino",Applications denied,0,
+us-ut-ffiec-hmda,county,49003,Box Elder County,"American Indian or Alaska Native, not Hispanic or Latino",Denial rate (%),,Fewer than 30 applications: too few for a fair rate
+us-ut-ffiec-hmda,county,49003,Box Elder County,Applicants of different races or ethnicities,Applications decided,47,
+us-ut-ffiec-hmda,county,49003,Box Elder County,Applicants of different races or ethnicities,Loans made,44,
+us-ut-ffiec-hmda,county,49003,Box Elder County,Applicants of different races or ethnicities,Applications denied,,1 to 4 applications: exact count left out to protect applicants
+us-ut-ffiec-hmda,county,49003,Box Elder County,Applicants of different races or ethnicities,Denial rate (%),,1 to 4 applications: exact count left out to protect applicants
+us-ut-ffiec-hmda,county,49003,Box Elder County,"Asian, not Hispanic or Latino",Applications decided,8,
+us-ut-ffiec-hmda,county,49003,Box Elder County,"Asian, not Hispanic or Latino",Loans made,7,
+us-ut-ffiec-hmda,county,49003,Box Elder County,"Asian, not Hispanic or Latino",Applications denied,0,
+us-ut-ffiec-hmda,county,49003,Box Elder County,"Asian, not Hispanic or Latino",Denial rate (%),,Fewer than 30 applications: too few for a fair rate
+us-ut-ffiec-hmda,county,49003,Box Elder County,"Black or African American, not Hispanic or Latino",Applications decided,6,
+us-ut-ffiec-hmda,county,49003,Box Elder County,"Black or African American, not Hispanic or Latino",Loans made,,1 to 4 applications: exact count left out to protect applicants
+us-ut-ffiec-hmda,county,49003,Box Elder County,"Black or African American, not Hispanic or Latino",Applications denied,,1 to 4 applications: exact count left out to protect applicants
+us-ut-ffiec-hmda,county,49003,Box Elder County,"Black or African American, not Hispanic or Latino",Denial rate (%),,Fewer than 30 applications: too few for a fair rate
+us-ut-ffiec-hmda,county,49003,Box Elder County,Hispanic or Latino,Applications decided,88,
+us-ut-ffiec-hmda,county,49003,Box Elder County,Hispanic or Latino,Loans made,68,
+us-ut-ffiec-hmda,county,49003,Box Elder County,Hispanic or Latino,Applications denied,13,
+us-ut-ffiec-hmda,county,49003,Box Elder County,Hispanic or Latino,Denial rate (%),14.8,
+us-ut-ffiec-hmda,county,49003,Box Elder County,"Native Hawaiian or Other Pacific Islander, not Hispanic or Latino",Applications decided,,1 to 4 applications: exact count left out to protect applicants
+us-ut-ffiec-hmda,county,49003,Box Elder County,"Native Hawaiian or Other Pacific Islander, not Hispanic or Latino",Loans made,,1 to 4 applications: exact count left out to protect applicants
+us-ut-ffiec-hmda,county,49003,Box Elder County,"Native Hawaiian or Other Pacific Islander, not Hispanic or Latino",Applications denied,0,
+us-ut-ffiec-hmda,county,49003,Box Elder County,"Native Hawaiian or Other Pacific Islander, not Hispanic or Latino",Denial rate (%),,Fewer than 30 applications: too few for a fair rate
+us-ut-ffiec-hmda,county,49003,Box Elder County,Race or ethnicity not reported,Applications decided,84,
+us-ut-ffiec-hmda,county,49003,Box Elder County,Race or ethnicity not reported,Loans made,73,
+us-ut-ffiec-hmda,county,49003,Box Elder County,Race or ethnicity not reported,Applications denied,7,
+us-ut-ffiec-hmda,county,49003,Box Elder County,Race or ethnicity not reported,Denial rate (%),8.3,
+us-ut-ffiec-hmda,county,49003,Box Elder County,"White, not Hispanic or Latino",Applications decided,719,
+us-ut-ffiec-hmda,county,49003,Box Elder County,"White, not Hispanic or Latino",Loans made,643,
+us-ut-ffiec-hmda,county,49003,Box Elder County,"White, not Hispanic or Latino",Applications denied,43,
+us-ut-ffiec-hmda,county,49003,Box Elder County,"White, not Hispanic or Latino",Denial rate (%),6.0,
+us-ut-ffiec-hmda,county,49005,Cache County,All applicants,Applications decided,1537,
+us-ut-ffiec-hmda,county,49005,Cache County,All applicants,Loans made,1356,
+us-ut-ffiec-hmda,county,49005,Cache County,All applicants,Applications denied,96,
+us-ut-ffiec-hmda,county,49005,Cache County,All applicants,Denial rate (%),6.2,
+us-ut-ffiec-hmda,county,49005,Cache County,"2 or more minority races, not Hispanic or Latino",Applications decided,,1 to 4 applications: exact count left out to protect applicants
+us-ut-ffiec-hmda,county,49005,Cache County,"2 or more minority races, not Hispanic or Latino",Loans made,,1 to 4 applications: exact count left out to protect applicants
+us-ut-ffiec-hmda,county,49005,Cache County,"2 or more minority races, not Hispanic or Latino",Applications denied,0,
+us-ut-ffiec-hmda,county,49005,Cache County,"2 or more minority races, not Hispanic or Latino",Denial rate (%),,Fewer than 30 applications: too few for a fair rate
+us-ut-ffiec-hmda,county,49005,Cache County,"American Indian or Alaska Native, not Hispanic or Latino",Applications decided,,1 to 4 applications: exact count left out to protect applicants
+us-ut-ffiec-hmda,county,49005,Cache County,"American Indian or Alaska Native, not Hispanic or Latino",Loans made,,1 to 4 applications: exact count left out to protect applicants
+us-ut-ffiec-hmda,county,49005,Cache County,"American Indian or Alaska Native, not Hispanic or Latino",Applications denied,0,
+us-ut-ffiec-hmda,county,49005,Cache County,"American Indian or Alaska Native, not Hispanic or Latino",Denial rate (%),,Fewer than 30 applications: too few for a fair rate
+us-ut-ffiec-hmda,county,49005,Cache County,Applicants of different races or ethnicities,Applications decided,94,
+us-ut-ffiec-hmda,county,49005,Cache County,Applicants of different races or ethnicities,Loans made,86,
+us-ut-ffiec-hmda,county,49005,Cache County,Applicants of different races or ethnicities,Applications denied,5,
+us-ut-ffiec-hmda,county,49005,Cache County,Applicants of different races or ethnicities,Denial rate (%),5.3,
+us-ut-ffiec-hmda,county,49005,Cache County,"Asian, not Hispanic or Latino",Applications decided,13,
+us-ut-ffiec-hmda,county,49005,Cache County,"Asian, not Hispanic or Latino",Loans made,13,
+us-ut-ffiec-hmda,county,49005,Cache County,"Asian, not Hispanic or Latino",Applications denied,0,
+us-ut-ffiec-hmda,county,49005,Cache County,"Asian, not Hispanic or Latino",Denial rate (%),,Fewer than 30 applications: too few for a fair rate
+us-ut-ffiec-hmda,county,49005,Cache County,"Black or African American, not Hispanic or Latino",Applications decided,9,
+us-ut-ffiec-hmda,county,49005,Cache County,"Black or African American, not Hispanic or Latino",Loans made,7,
+us-ut-ffiec-hmda,county,49005,Cache County,"Black or African American, not Hispanic or Latino",Applications denied,,1 to 4 applications: exact count left out to protect applicants
+us-ut-ffiec-hmda,county,49005,Cache County,"Black or African American, not Hispanic or Latino",Denial rate (%),,Fewer than 30 applications: too few for a fair rate
+us-ut-ffiec-hmda,county,49005,Cache County,Hispanic or Latino,Applications decided,124,
+us-ut-ffiec-hmda,county,49005,Cache County,Hispanic or Latino,Loans made,93,
+us-ut-ffiec-hmda,county,49005,Cache County,Hispanic or Latino,Applications denied,19,
+us-ut-ffiec-hmda,county,49005,Cache County,Hispanic or Latino,Denial rate (%),15.3,
+us-ut-ffiec-hmda,county,49005,Cache County,"Native Hawaiian or Other Pacific Islander, not Hispanic or Latino",Applications decided,,1 to 4 applications: exact count left out to protect applicants
+us-ut-ffiec-hmda,county,49005,Cache County,"Native Hawaiian or Other Pacific Islander, not Hispanic or Latino",Loans made,,1 to 4 applications: exact count left out to protect applicants
+us-ut-ffiec-hmda,county,49005,Cache County,"Native Hawaiian or Other Pacific Islander, not Hispanic or Latino",Applications denied,0,
+us-ut-ffiec-hmda,county,49005,Cache County,"Native Hawaiian or Other Pacific Islander, not Hispanic or Latino",Denial rate (%),,Fewer than 30 applications: too few for a fair rate
+us-ut-ffiec-hmda,county,49005,Cache County,Race or ethnicity not reported,Applications decided,170,
+us-ut-ffiec-hmda,county,49005,Cache County,Race or ethnicity not reported,Loans made,155,
+us-ut-ffiec-hmda,county,49005,Cache County,Race or ethnicity not reported,Applications denied,9,
+us-ut-ffiec-hmda,county,49005,Cache County,Race or ethnicity not reported,Denial rate (%),5.3,
+us-ut-ffiec-hmda,county,49005,Cache County,"White, not Hispanic or Latino",Applications decided,1119,
+us-ut-ffiec-hmda,county,49005,Cache County,"White, not Hispanic or Latino",Loans made,994,
+us-ut-ffiec-hmda,county,49005,Cache County,"White, not Hispanic or Latino",Applications denied,62,
+us-ut-ffiec-hmda,county,49005,Cache County,"White, not Hispanic or Latino",Denial rate (%),5.5,
+us-ut-ffiec-hmda,county,49007,Carbon County,All applicants,Applications decided,263,
+us-ut-ffiec-hmda,county,49007,Carbon County,All applicants,Loans made,214,
+us-ut-ffiec-hmda,county,49007,Carbon County,All applicants,Applications denied,35,
+us-ut-ffiec-hmda,county,49007,Carbon County,All applicants,Denial rate (%),13.3,
+us-ut-ffiec-hmda,county,49007,Carbon County,"American Indian or Alaska Native, not Hispanic or Latino",Applications decided,,1 to 4 applications: exact count left out to protect applicants
+us-ut-ffiec-hmda,county,49007,Carbon County,"American Indian or Alaska Native, not Hispanic or Latino",Loans made,,1 to 4 applications: exact count left out to protect applicants
+us-ut-ffiec-hmda,county,49007,Carbon County,"American Indian or Alaska Native, not Hispanic or Latino",Applications denied,0,
+us-ut-ffiec-hmda,county,49007,Carbon County,"American Indian or Alaska Native, not Hispanic or Latino",Denial rate (%),,Fewer than 30 applications: too few for a fair rate
+us-ut-ffiec-hmda,county,49007,Carbon County,Applicants of different races or ethnicities,Applications decided,8,
+us-ut-ffiec-hmda,county,49007,Carbon County,Applicants of different races or ethnicities,Loans made,7,
+us-ut-ffiec-hmda,county,49007,Carbon County,Applicants of different races or ethnicities,Applications denied,,1 to 4 applications: exact count left out to protect applicants
+us-ut-ffiec-hmda,county,49007,Carbon County,Applicants of different races or ethnicities,Denial rate (%),,Fewer than 30 applications: too few for a fair rate
+us-ut-ffiec-hmda,county,49007,Carbon County,"Asian, not Hispanic or Latino",Applications decided,5,
+us-ut-ffiec-hmda,county,49007,Carbon County,"Asian, not Hispanic or Latino",Loans made,,1 to 4 applications: exact count left out to protect applicants
+us-ut-ffiec-hmda,county,49007,Carbon County,"Asian, not Hispanic or Latino",Applications denied,,1 to 4 applications: exact count left out to protect applicants
+us-ut-ffiec-hmda,county,49007,Carbon County,"Asian, not Hispanic or Latino",Denial rate (%),,Fewer than 30 applications: too few for a fair rate
+us-ut-ffiec-hmda,county,49007,Carbon County,Hispanic or Latino,Applications decided,18,
+us-ut-ffiec-hmda,county,49007,Carbon County,Hispanic or Latino,Loans made,16,
+us-ut-ffiec-hmda,county,49007,Carbon County,Hispanic or Latino,Applications denied,,1 to 4 applications: exact count left out to protect applicants
+us-ut-ffiec-hmda,county,49007,Carbon County,Hispanic or Latino,Denial rate (%),,Fewer than 30 applications: too few for a fair rate
+us-ut-ffiec-hmda,county,49007,Carbon County,"Native Hawaiian or Other Pacific Islander, not Hispanic or Latino",Applications decided,,1 to 4 applications: exact count left out to protect applicants
+us-ut-ffiec-hmda,county,49007,Carbon County,"Native Hawaiian or Other Pacific Islander, not Hispanic or Latino",Loans made,,1 to 4 applications: exact count left out to protect applicants
+us-ut-ffiec-hmda,county,49007,Carbon County,"Native Hawaiian or Other Pacific Islander, not Hispanic or Latino",Applications denied,0,
+us-ut-ffiec-hmda,county,49007,Carbon County,"Native Hawaiian or Other Pacific Islander, not Hispanic or Latino",Denial rate (%),,Fewer than 30 applications: too few for a fair rate
+us-ut-ffiec-hmda,county,49007,Carbon County,Race or ethnicity not reported,Applications decided,23,
+us-ut-ffiec-hmda,county,49007,Carbon County,Race or ethnicity not reported,Loans made,19,
+us-ut-ffiec-hmda,county,49007,Carbon County,Race or ethnicity not reported,Applications denied,,1 to 4 applications: exact count left out to protect applicants
+us-ut-ffiec-hmda,county,49007,Carbon County,Race or ethnicity not reported,Denial rate (%),,Fewer than 30 applications: too few for a fair rate
+us-ut-ffiec-hmda,county,49007,Carbon County,"White, not Hispanic or Latino",Applications decided,205,
+us-ut-ffiec-hmda,county,49007,Carbon County,"White, not Hispanic or Latino",Loans made,166,
+us-ut-ffiec-hmda,county,49007,Carbon County,"White, not Hispanic or Latino",Applications denied,28,
+us-ut-ffiec-hmda,county,49007,Carbon County,"White, not Hispanic or Latino",Denial rate (%),13.7,
+us-ut-ffiec-hmda,county,49009,Daggett County,All applicants,Applications decided,5,
+us-ut-ffiec-hmda,county,49009,Daggett County,All applicants,Loans made,5,
+us-ut-ffiec-hmda,county,49009,Daggett County,All applicants,Applications denied,0,
+us-ut-ffiec-hmda,county,49009,Daggett County,All applicants,Denial rate (%),,Fewer than 30 applications: too few for a fair rate
+us-ut-ffiec-hmda,county,49009,Daggett County,Race or ethnicity not reported,Applications decided,,1 to 4 applications: exact count left out to protect applicants
+us-ut-ffiec-hmda,county,49009,Daggett County,Race or ethnicity not reported,Loans made,,1 to 4 applications: exact count left out to protect applicants
+us-ut-ffiec-hmda,county,49009,Daggett County,Race or ethnicity not reported,Applications denied,0,
+us-ut-ffiec-hmda,county,49009,Daggett County,Race or ethnicity not reported,Denial rate (%),,Fewer than 30 applications: too few for a fair rate
+us-ut-ffiec-hmda,county,49009,Daggett County,"White, not Hispanic or Latino",Applications decided,,1 to 4 applications: exact count left out to protect applicants
+us-ut-ffiec-hmda,county,49009,Daggett County,"White, not Hispanic or Latino",Loans made,,1 to 4 applications: exact count left out to protect applicants
+us-ut-ffiec-hmda,county,49009,Daggett County,"White, not Hispanic or Latino",Applications denied,0,
+us-ut-ffiec-hmda,county,49009,Daggett County,"White, not Hispanic or Latino",Denial rate (%),,Fewer than 30 applications: too few for a fair rate
+us-ut-ffiec-hmda,county,49011,Davis County,All applicants,Applications decided,3976,
+us-ut-ffiec-hmda,county,49011,Davis County,All applicants,Loans made,3512,
+us-ut-ffiec-hmda,county,49011,Davis County,All applicants,Applications denied,308,
+us-ut-ffiec-hmda,county,49011,Davis County,All applicants,Denial rate (%),7.7,
+us-ut-ffiec-hmda,county,49011,Davis County,"2 or more minority races, not Hispanic or Latino",Applications decided,10,
+us-ut-ffiec-hmda,county,49011,Davis County,"2 or more minority races, not Hispanic or Latino",Loans made,10,
+us-ut-ffiec-hmda,county,49011,Davis County,"2 or more minority races, not Hispanic or Latino",Applications denied,0,
+us-ut-ffiec-hmda,county,49011,Davis County,"2 or more minority races, not Hispanic or Latino",Denial rate (%),,Fewer than 30 applications: too few for a fair rate
+us-ut-ffiec-hmda,county,49011,Davis County,"American Indian or Alaska Native, not Hispanic or Latino",Applications decided,6,
+us-ut-ffiec-hmda,county,49011,Davis County,"American Indian or Alaska Native, not Hispanic or Latino",Loans made,,1 to 4 applications: exact count left out to protect applicants
+us-ut-ffiec-hmda,county,49011,Davis County,"American Indian or Alaska Native, not Hispanic or Latino",Applications denied,,1 to 4 applications: exact count left out to protect applicants
+us-ut-ffiec-hmda,county,49011,Davis County,"American Indian or Alaska Native, not Hispanic or Latino",Denial rate (%),,Fewer than 30 applications: too few for a fair rate
+us-ut-ffiec-hmda,county,49011,Davis County,Applicants of different races or ethnicities,Applications decided,320,
+us-ut-ffiec-hmda,county,49011,Davis County,Applicants of different races or ethnicities,Loans made,286,
+us-ut-ffiec-hmda,county,49011,Davis County,Applicants of different races or ethnicities,Applications denied,21,
+us-ut-ffiec-hmda,county,49011,Davis County,Applicants of different races or ethnicities,Denial rate (%),6.6,
+us-ut-ffiec-hmda,county,49011,Davis County,"Asian, not Hispanic or Latino",Applications decided,72,
+us-ut-ffiec-hmda,county,49011,Davis County,"Asian, not Hispanic or Latino",Loans made,61,
+us-ut-ffiec-hmda,county,49011,Davis County,"Asian, not Hispanic or Latino",Applications denied,8,
+us-ut-ffiec-hmda,county,49011,Davis County,"Asian, not Hispanic or Latino",Denial rate (%),11.1,
+us-ut-ffiec-hmda,county,49011,Davis County,"Black or African American, not Hispanic or Latino",Applications decided,20,
+us-ut-ffiec-hmda,county,49011,Davis County,"Black or African American, not Hispanic or Latino",Loans made,20,
+us-ut-ffiec-hmda,county,49011,Davis County,"Black or African American, not Hispanic or Latino",Applications denied,0,
+us-ut-ffiec-hmda,county,49011,Davis County,"Black or African American, not Hispanic or Latino",Denial rate (%),,Fewer than 30 applications: too few for a fair rate
+us-ut-ffiec-hmda,county,49011,Davis County,Hispanic or Latino,Applications decided,356,
+us-ut-ffiec-hmda,county,49011,Davis County,Hispanic or Latino,Loans made,285,
+us-ut-ffiec-hmda,county,49011,Davis County,Hispanic or Latino,Applications denied,54,
+us-ut-ffiec-hmda,county,49011,Davis County,Hispanic or Latino,Denial rate (%),15.2,
+us-ut-ffiec-hmda,county,49011,Davis County,"Native Hawaiian or Other Pacific Islander, not Hispanic or Latino",Applications decided,12,
+us-ut-ffiec-hmda,county,49011,Davis County,"Native Hawaiian or Other Pacific Islander, not Hispanic or Latino",Loans made,7,
+us-ut-ffiec-hmda,county,49011,Davis County,"Native Hawaiian or Other Pacific Islander, not Hispanic or Latino",Applications denied,,1 to 4 applications: exact count left out to protect applicants
+us-ut-ffiec-hmda,county,49011,Davis County,"Native Hawaiian or Other Pacific Islander, not Hispanic or Latino",Denial rate (%),,Fewer than 30 applications: too few for a fair rate
+us-ut-ffiec-hmda,county,49011,Davis County,Race or ethnicity not reported,Applications decided,443,
+us-ut-ffiec-hmda,county,49011,Davis County,Race or ethnicity not reported,Loans made,380,
+us-ut-ffiec-hmda,county,49011,Davis County,Race or ethnicity not reported,Applications denied,39,
+us-ut-ffiec-hmda,county,49011,Davis County,Race or ethnicity not reported,Denial rate (%),8.8,
+us-ut-ffiec-hmda,county,49011,Davis County,"White, not Hispanic or Latino",Applications decided,2737,
+us-ut-ffiec-hmda,county,49011,Davis County,"White, not Hispanic or Latino",Loans made,2459,
+us-ut-ffiec-hmda,county,49011,Davis County,"White, not Hispanic or Latino",Applications denied,182,
+us-ut-ffiec-hmda,county,49011,Davis County,"White, not Hispanic or Latino",Denial rate (%),6.6,
+us-ut-ffiec-hmda,county,49013,Duchesne County,All applicants,Applications decided,180,
+us-ut-ffiec-hmda,county,49013,Duchesne County,All applicants,Loans made,151,
+us-ut-ffiec-hmda,county,49013,Duchesne County,All applicants,Applications denied,22,
+us-ut-ffiec-hmda,county,49013,Duchesne County,All applicants,Denial rate (%),12.2,
+us-ut-ffiec-hmda,county,49013,Duchesne County,"American Indian or Alaska Native, not Hispanic or Latino",Applications decided,,1 to 4 applications: exact count left out to protect applicants
+us-ut-ffiec-hmda,county,49013,Duchesne County,"American Indian or Alaska Native, not Hispanic or Latino",Loans made,,1 to 4 applications: exact count left out to protect applicants
+us-ut-ffiec-hmda,county,49013,Duchesne County,"American Indian or Alaska Native, not Hispanic or Latino",Applications denied,,1 to 4 applications: exact count left out to protect applicants
+us-ut-ffiec-hmda,county,49013,Duchesne County,"American Indian or Alaska Native, not Hispanic or Latino",Denial rate (%),,Fewer than 30 applications: too few for a fair rate
+us-ut-ffiec-hmda,county,49013,Duchesne County,Applicants of different races or ethnicities,Applications decided,12,
+us-ut-ffiec-hmda,county,49013,Duchesne County,Applicants of different races or ethnicities,Loans made,11,
+us-ut-ffiec-hmda,county,49013,Duchesne County,Applicants of different races or ethnicities,Applications denied,0,
+us-ut-ffiec-hmda,county,49013,Duchesne County,Applicants of different races or ethnicities,Denial rate (%),,Fewer than 30 applications: too few for a fair rate
+us-ut-ffiec-hmda,county,49013,Duchesne County,"Asian, not Hispanic or Latino",Applications decided,,1 to 4 applications: exact count left out to protect applicants
+us-ut-ffiec-hmda,county,49013,Duchesne County,"Asian, not Hispanic or Latino",Loans made,,1 to 4 applications: exact count left out to protect applicants
+us-ut-ffiec-hmda,county,49013,Duchesne County,"Asian, not Hispanic or Latino",Applications denied,0,
+us-ut-ffiec-hmda,county,49013,Duchesne County,"Asian, not Hispanic or Latino",Denial rate (%),,Fewer than 30 applications: too few for a fair rate
+us-ut-ffiec-hmda,county,49013,Duchesne County,"Black or African American, not Hispanic or Latino",Applications decided,,1 to 4 applications: exact count left out to protect applicants
+us-ut-ffiec-hmda,county,49013,Duchesne County,"Black or African American, not Hispanic or Latino",Loans made,,1 to 4 applications: exact count left out to protect applicants
+us-ut-ffiec-hmda,county,49013,Duchesne County,"Black or African American, not Hispanic or Latino",Applications denied,0,
+us-ut-ffiec-hmda,county,49013,Duchesne County,"Black or African American, not Hispanic or Latino",Denial rate (%),,Fewer than 30 applications: too few for a fair rate
+us-ut-ffiec-hmda,county,49013,Duchesne County,Hispanic or Latino,Applications decided,10,
+us-ut-ffiec-hmda,county,49013,Duchesne County,Hispanic or Latino,Loans made,7,
+us-ut-ffiec-hmda,county,49013,Duchesne County,Hispanic or Latino,Applications denied,,1 to 4 applications: exact count left out to protect applicants
+us-ut-ffiec-hmda,county,49013,Duchesne County,Hispanic or Latino,Denial rate (%),,Fewer than 30 applications: too few for a fair rate
+us-ut-ffiec-hmda,county,49013,Duchesne County,"Native Hawaiian or Other Pacific Islander, not Hispanic or Latino",Applications decided,,1 to 4 applications: exact count left out to protect applicants
+us-ut-ffiec-hmda,county,49013,Duchesne County,"Native Hawaiian or Other Pacific Islander, not Hispanic or Latino",Loans made,,1 to 4 applications: exact count left out to protect applicants
+us-ut-ffiec-hmda,county,49013,Duchesne County,"Native Hawaiian or Other Pacific Islander, not Hispanic or Latino",Applications denied,0,
+us-ut-ffiec-hmda,county,49013,Duchesne County,"Native Hawaiian or Other Pacific Islander, not Hispanic or Latino",Denial rate (%),,Fewer than 30 applications: too few for a fair rate
+us-ut-ffiec-hmda,county,49013,Duchesne County,Race or ethnicity not reported,Applications decided,16,
+us-ut-ffiec-hmda,county,49013,Duchesne County,Race or ethnicity not reported,Loans made,13,
+us-ut-ffiec-hmda,county,49013,Duchesne County,Race or ethnicity not reported,Applications denied,,1 to 4 applications: exact count left out to protect applicants
+us-ut-ffiec-hmda,county,49013,Duchesne County,Race or ethnicity not reported,Denial rate (%),,Fewer than 30 applications: too few for a fair rate
+us-ut-ffiec-hmda,county,49013,Duchesne County,"White, not Hispanic or Latino",Applications decided,135,
+us-ut-ffiec-hmda,county,49013,Duchesne County,"White, not Hispanic or Latino",Loans made,114,
+us-ut-ffiec-hmda,county,49013,Duchesne County,"White, not Hispanic or Latino",Applications denied,17,
+us-ut-ffiec-hmda,county,49013,Duchesne County,"White, not Hispanic or Latino",Denial rate (%),12.6,
+us-ut-ffiec-hmda,county,49015,Emery County,All applicants,Applications decided,93,
+us-ut-ffiec-hmda,county,49015,Emery County,All applicants,Loans made,78,
+us-ut-ffiec-hmda,county,49015,Emery County,All applicants,Applications denied,10,
+us-ut-ffiec-hmda,county,49015,Emery County,All applicants,Denial rate (%),10.8,
+us-ut-ffiec-hmda,county,49015,Emery County,Applicants of different races or ethnicities,Applications decided,,1 to 4 applications: exact count left out to protect applicants
+us-ut-ffiec-hmda,county,49015,Emery County,Applicants of different races or ethnicities,Loans made,,1 to 4 applications: exact count left out to protect applicants
+us-ut-ffiec-hmda,county,49015,Emery County,Applicants of different races or ethnicities,Applications denied,0,
+us-ut-ffiec-hmda,county,49015,Emery County,Applicants of different races or ethnicities,Denial rate (%),,Fewer than 30 applications: too few for a fair rate
+us-ut-ffiec-hmda,county,49015,Emery County,"Asian, not Hispanic or Latino",Applications decided,,1 to 4 applications: exact count left out to protect applicants
+us-ut-ffiec-hmda,county,49015,Emery County,"Asian, not Hispanic or Latino",Loans made,0,
+us-ut-ffiec-hmda,county,49015,Emery County,"Asian, not Hispanic or Latino",Applications denied,0,
+us-ut-ffiec-hmda,county,49015,Emery County,"Asian, not Hispanic or Latino",Denial rate (%),,Fewer than 30 applications: too few for a fair rate
+us-ut-ffiec-hmda,county,49015,Emery County,Hispanic or Latino,Applications decided,8,
+us-ut-ffiec-hmda,county,49015,Emery County,Hispanic or Latino,Loans made,7,
+us-ut-ffiec-hmda,county,49015,Emery County,Hispanic or Latino,Applications denied,,1 to 4 applications: exact count left out to protect applicants
+us-ut-ffiec-hmda,county,49015,Emery County,Hispanic or Latino,Denial rate (%),,Fewer than 30 applications: too few for a fair rate
+us-ut-ffiec-hmda,county,49015,Emery County,Race or ethnicity not reported,Applications decided,5,
+us-ut-ffiec-hmda,county,49015,Emery County,Race or ethnicity not reported,Loans made,,1 to 4 applications: exact count left out to protect applicants
+us-ut-ffiec-hmda,county,49015,Emery County,Race or ethnicity not reported,Applications denied,,1 to 4 applications: exact count left out to protect applicants
+us-ut-ffiec-hmda,county,49015,Emery County,Race or ethnicity not reported,Denial rate (%),,Fewer than 30 applications: too few for a fair rate
+us-ut-ffiec-hmda,county,49015,Emery County,"White, not Hispanic or Latino",Applications decided,76,
+us-ut-ffiec-hmda,county,49015,Emery County,"White, not Hispanic or Latino",Loans made,65,
+us-ut-ffiec-hmda,county,49015,Emery County,"White, not Hispanic or Latino",Applications denied,8,
+us-ut-ffiec-hmda,county,49015,Emery County,"White, not Hispanic or Latino",Denial rate (%),10.5,
+us-ut-ffiec-hmda,county,49017,Garfield County,All applicants,Applications decided,45,
+us-ut-ffiec-hmda,county,49017,Garfield County,All applicants,Loans made,42,
+us-ut-ffiec-hmda,county,49017,Garfield County,All applicants,Applications denied,,1 to 4 applications: exact count left out to protect applicants
+us-ut-ffiec-hmda,county,49017,Garfield County,All applicants,Denial rate (%),,1 to 4 applications: exact count left out to protect applicants
+us-ut-ffiec-hmda,county,49017,Garfield County,"American Indian or Alaska Native, not Hispanic or Latino",Applications decided,,1 to 4 applications: exact count left out to protect applicants
+us-ut-ffiec-hmda,county,49017,Garfield County,"American Indian or Alaska Native, not Hispanic or Latino",Loans made,,1 to 4 applications: exact count left out to protect applicants
+us-ut-ffiec-hmda,county,49017,Garfield County,"American Indian or Alaska Native, not Hispanic or Latino",Applications denied,0,
+us-ut-ffiec-hmda,county,49017,Garfield County,"American Indian or Alaska Native, not Hispanic or Latino",Denial rate (%),,Fewer than 30 applications: too few for a fair rate
+us-ut-ffiec-hmda,county,49017,Garfield County,Applicants of different races or ethnicities,Applications decided,,1 to 4 applications: exact count left out to protect applicants
+us-ut-ffiec-hmda,county,49017,Garfield County,Applicants of different races or ethnicities,Loans made,,1 to 4 applications: exact count left out to protect applicants
+us-ut-ffiec-hmda,county,49017,Garfield County,Applicants of different races or ethnicities,Applications denied,0,
+us-ut-ffiec-hmda,county,49017,Garfield County,Applicants of different races or ethnicities,Denial rate (%),,Fewer than 30 applications: too few for a fair rate
+us-ut-ffiec-hmda,county,49017,Garfield County,Race or ethnicity not reported,Applications decided,10,
+us-ut-ffiec-hmda,county,49017,Garfield County,Race or ethnicity not reported,Loans made,8,
+us-ut-ffiec-hmda,county,49017,Garfield County,Race or ethnicity not reported,Applications denied,0,
+us-ut-ffiec-hmda,county,49017,Garfield County,Race or ethnicity not reported,Denial rate (%),,Fewer than 30 applications: too few for a fair rate
+us-ut-ffiec-hmda,county,49017,Garfield County,"White, not Hispanic or Latino",Applications decided,32,
+us-ut-ffiec-hmda,county,49017,Garfield County,"White, not Hispanic or Latino",Loans made,31,
+us-ut-ffiec-hmda,county,49017,Garfield County,"White, not Hispanic or Latino",Applications denied,,1 to 4 applications: exact count left out to protect applicants
+us-ut-ffiec-hmda,county,49017,Garfield County,"White, not Hispanic or Latino",Denial rate (%),,1 to 4 applications: exact count left out to protect applicants
+us-ut-ffiec-hmda,county,49019,Grand County,All applicants,Applications decided,78,
+us-ut-ffiec-hmda,county,49019,Grand County,All applicants,Loans made,55,
+us-ut-ffiec-hmda,county,49019,Grand County,All applicants,Applications denied,21,
+us-ut-ffiec-hmda,county,49019,Grand County,All applicants,Denial rate (%),26.9,
+us-ut-ffiec-hmda,county,49019,Grand County,Applicants of different races or ethnicities,Applications decided,,1 to 4 applications: exact count left out to protect applicants
+us-ut-ffiec-hmda,county,49019,Grand County,Applicants of different races or ethnicities,Loans made,,1 to 4 applications: exact count left out to protect applicants
+us-ut-ffiec-hmda,county,49019,Grand County,Applicants of different races or ethnicities,Applications denied,,1 to 4 applications: exact count left out to protect applicants
+us-ut-ffiec-hmda,county,49019,Grand County,Applicants of different races or ethnicities,Denial rate (%),,Fewer than 30 applications: too few for a fair rate
+us-ut-ffiec-hmda,county,49019,Grand County,"Asian, not Hispanic or Latino",Applications decided,,1 to 4 applications: exact count left out to protect applicants
+us-ut-ffiec-hmda,county,49019,Grand County,"Asian, not Hispanic or Latino",Loans made,,1 to 4 applications: exact count left out to protect applicants
+us-ut-ffiec-hmda,county,49019,Grand County,"Asian, not Hispanic or Latino",Applications denied,,1 to 4 applications: exact count left out to protect applicants
+us-ut-ffiec-hmda,county,49019,Grand County,"Asian, not Hispanic or Latino",Denial rate (%),,Fewer than 30 applications: too few for a fair rate
+us-ut-ffiec-hmda,county,49019,Grand County,"Black or African American, not Hispanic or Latino",Applications decided,,1 to 4 applications: exact count left out to protect applicants
+us-ut-ffiec-hmda,county,49019,Grand County,"Black or African American, not Hispanic or Latino",Loans made,,1 to 4 applications: exact count left out to protect applicants
+us-ut-ffiec-hmda,county,49019,Grand County,"Black or African American, not Hispanic or Latino",Applications denied,0,
+us-ut-ffiec-hmda,county,49019,Grand County,"Black or African American, not Hispanic or Latino",Denial rate (%),,Fewer than 30 applications: too few for a fair rate
+us-ut-ffiec-hmda,county,49019,Grand County,Hispanic or Latino,Applications decided,8,
+us-ut-ffiec-hmda,county,49019,Grand County,Hispanic or Latino,Loans made,,1 to 4 applications: exact count left out to protect applicants
+us-ut-ffiec-hmda,county,49019,Grand County,Hispanic or Latino,Applications denied,7,
+us-ut-ffiec-hmda,county,49019,Grand County,Hispanic or Latino,Denial rate (%),,Fewer than 30 applications: too few for a fair rate
+us-ut-ffiec-hmda,county,49019,Grand County,Race or ethnicity not reported,Applications decided,13,
+us-ut-ffiec-hmda,county,49019,Grand County,Race or ethnicity not reported,Loans made,9,
+us-ut-ffiec-hmda,county,49019,Grand County,Race or ethnicity not reported,Applications denied,,1 to 4 applications: exact count left out to protect applicants
+us-ut-ffiec-hmda,county,49019,Grand County,Race or ethnicity not reported,Denial rate (%),,Fewer than 30 applications: too few for a fair rate
+us-ut-ffiec-hmda,county,49019,Grand County,"White, not Hispanic or Latino",Applications decided,49,
+us-ut-ffiec-hmda,county,49019,Grand County,"White, not Hispanic or Latino",Loans made,39,
+us-ut-ffiec-hmda,county,49019,Grand County,"White, not Hispanic or Latino",Applications denied,10,
+us-ut-ffiec-hmda,county,49019,Grand County,"White, not Hispanic or Latino",Denial rate (%),20.4,
+us-ut-ffiec-hmda,county,49021,Iron County,All applicants,Applications decided,991,
+us-ut-ffiec-hmda,county,49021,Iron County,All applicants,Loans made,870,
+us-ut-ffiec-hmda,county,49021,Iron County,All applicants,Applications denied,81,
+us-ut-ffiec-hmda,county,49021,Iron County,All applicants,Denial rate (%),8.2,
+us-ut-ffiec-hmda,county,49021,Iron County,"American Indian or Alaska Native, not Hispanic or Latino",Applications decided,,1 to 4 applications: exact count left out to protect applicants
+us-ut-ffiec-hmda,county,49021,Iron County,"American Indian or Alaska Native, not Hispanic or Latino",Loans made,,1 to 4 applications: exact count left out to protect applicants
+us-ut-ffiec-hmda,county,49021,Iron County,"American Indian or Alaska Native, not Hispanic or Latino",Applications denied,,1 to 4 applications: exact count left out to protect applicants
+us-ut-ffiec-hmda,county,49021,Iron County,"American Indian or Alaska Native, not Hispanic or Latino",Denial rate (%),,Fewer than 30 applications: too few for a fair rate
+us-ut-ffiec-hmda,county,49021,Iron County,Applicants of different races or ethnicities,Applications decided,53,
+us-ut-ffiec-hmda,county,49021,Iron County,Applicants of different races or ethnicities,Loans made,47,
+us-ut-ffiec-hmda,county,49021,Iron County,Applicants of different races or ethnicities,Applications denied,,1 to 4 applications: exact count left out to protect applicants
+us-ut-ffiec-hmda,county,49021,Iron County,Applicants of different races or ethnicities,Denial rate (%),,1 to 4 applications: exact count left out to protect applicants
+us-ut-ffiec-hmda,county,49021,Iron County,"Asian, not Hispanic or Latino",Applications decided,5,
+us-ut-ffiec-hmda,county,49021,Iron County,"Asian, not Hispanic or Latino",Loans made,,1 to 4 applications: exact count left out to protect applicants
+us-ut-ffiec-hmda,county,49021,Iron County,"Asian, not Hispanic or Latino",Applications denied,,1 to 4 applications: exact count left out to protect applicants
+us-ut-ffiec-hmda,county,49021,Iron County,"Asian, not Hispanic or Latino",Denial rate (%),,Fewer than 30 applications: too few for a fair rate
+us-ut-ffiec-hmda,county,49021,Iron County,"Black or African American, not Hispanic or Latino",Applications decided,,1 to 4 applications: exact count left out to protect applicants
+us-ut-ffiec-hmda,county,49021,Iron County,"Black or African American, not Hispanic or Latino",Loans made,,1 to 4 applications: exact count left out to protect applicants
+us-ut-ffiec-hmda,county,49021,Iron County,"Black or African American, not Hispanic or Latino",Applications denied,0,
+us-ut-ffiec-hmda,county,49021,Iron County,"Black or African American, not Hispanic or Latino",Denial rate (%),,Fewer than 30 applications: too few for a fair rate
+us-ut-ffiec-hmda,county,49021,Iron County,Hispanic or Latino,Applications decided,53,
+us-ut-ffiec-hmda,county,49021,Iron County,Hispanic or Latino,Loans made,42,
+us-ut-ffiec-hmda,county,49021,Iron County,Hispanic or Latino,Applications denied,8,
+us-ut-ffiec-hmda,county,49021,Iron County,Hispanic or Latino,Denial rate (%),15.1,
+us-ut-ffiec-hmda,county,49021,Iron County,"Native Hawaiian or Other Pacific Islander, not Hispanic or Latino",Applications decided,,1 to 4 applications: exact count left out to protect applicants
+us-ut-ffiec-hmda,county,49021,Iron County,"Native Hawaiian or Other Pacific Islander, not Hispanic or Latino",Loans made,,1 to 4 applications: exact count left out to protect applicants
+us-ut-ffiec-hmda,county,49021,Iron County,"Native Hawaiian or Other Pacific Islander, not Hispanic or Latino",Applications denied,0,
+us-ut-ffiec-hmda,county,49021,Iron County,"Native Hawaiian or Other Pacific Islander, not Hispanic or Latino",Denial rate (%),,Fewer than 30 applications: too few for a fair rate
+us-ut-ffiec-hmda,county,49021,Iron County,Race or ethnicity not reported,Applications decided,145,
+us-ut-ffiec-hmda,county,49021,Iron County,Race or ethnicity not reported,Loans made,125,
+us-ut-ffiec-hmda,county,49021,Iron County,Race or ethnicity not reported,Applications denied,11,
+us-ut-ffiec-hmda,county,49021,Iron County,Race or ethnicity not reported,Denial rate (%),7.6,
+us-ut-ffiec-hmda,county,49021,Iron County,"White, not Hispanic or Latino",Applications decided,729,
+us-ut-ffiec-hmda,county,49021,Iron County,"White, not Hispanic or Latino",Loans made,647,
+us-ut-ffiec-hmda,county,49021,Iron County,"White, not Hispanic or Latino",Applications denied,56,
+us-ut-ffiec-hmda,county,49021,Iron County,"White, not Hispanic or Latino",Denial rate (%),7.7,
+us-ut-ffiec-hmda,county,49023,Juab County,All applicants,Applications decided,162,
+us-ut-ffiec-hmda,county,49023,Juab County,All applicants,Loans made,141,
+us-ut-ffiec-hmda,county,49023,Juab County,All applicants,Applications denied,16,
+us-ut-ffiec-hmda,county,49023,Juab County,All applicants,Denial rate (%),9.9,
+us-ut-ffiec-hmda,county,49023,Juab County,Applicants of different races or ethnicities,Applications decided,12,
+us-ut-ffiec-hmda,county,49023,Juab County,Applicants of different races or ethnicities,Loans made,11,
+us-ut-ffiec-hmda,county,49023,Juab County,Applicants of different races or ethnicities,Applications denied,,1 to 4 applications: exact count left out to protect applicants
+us-ut-ffiec-hmda,county,49023,Juab County,Applicants of different races or ethnicities,Denial rate (%),,Fewer than 30 applications: too few for a fair rate
+us-ut-ffiec-hmda,county,49023,Juab County,Hispanic or Latino,Applications decided,7,
+us-ut-ffiec-hmda,county,49023,Juab County,Hispanic or Latino,Loans made,,1 to 4 applications: exact count left out to protect applicants
+us-ut-ffiec-hmda,county,49023,Juab County,Hispanic or Latino,Applications denied,,1 to 4 applications: exact count left out to protect applicants
+us-ut-ffiec-hmda,county,49023,Juab County,Hispanic or Latino,Denial rate (%),,Fewer than 30 applications: too few for a fair rate
+us-ut-ffiec-hmda,county,49023,Juab County,Race or ethnicity not reported,Applications decided,11,
+us-ut-ffiec-hmda,county,49023,Juab County,Race or ethnicity not reported,Loans made,7,
+us-ut-ffiec-hmda,county,49023,Juab County,Race or ethnicity not reported,Applications denied,,1 to 4 applications: exact count left out to protect applicants
+us-ut-ffiec-hmda,county,49023,Juab County,Race or ethnicity not reported,Denial rate (%),,Fewer than 30 applications: too few for a fair rate
+us-ut-ffiec-hmda,county,49023,Juab County,"White, not Hispanic or Latino",Applications decided,132,
+us-ut-ffiec-hmda,county,49023,Juab County,"White, not Hispanic or Latino",Loans made,120,
+us-ut-ffiec-hmda,county,49023,Juab County,"White, not Hispanic or Latino",Applications denied,9,
+us-ut-ffiec-hmda,county,49023,Juab County,"White, not Hispanic or Latino",Denial rate (%),6.8,
+us-ut-ffiec-hmda,county,49025,Kane County,All applicants,Applications decided,113,
+us-ut-ffiec-hmda,county,49025,Kane County,All applicants,Loans made,86,
+us-ut-ffiec-hmda,county,49025,Kane County,All applicants,Applications denied,16,
+us-ut-ffiec-hmda,county,49025,Kane County,All applicants,Denial rate (%),14.2,
+us-ut-ffiec-hmda,county,49025,Kane County,Applicants of different races or ethnicities,Applications decided,,1 to 4 applications: exact count left out to protect applicants
+us-ut-ffiec-hmda,county,49025,Kane County,Applicants of different races or ethnicities,Loans made,,1 to 4 applications: exact count left out to protect applicants
+us-ut-ffiec-hmda,county,49025,Kane County,Applicants of different races or ethnicities,Applications denied,,1 to 4 applications: exact count left out to protect applicants
+us-ut-ffiec-hmda,county,49025,Kane County,Applicants of different races or ethnicities,Denial rate (%),,Fewer than 30 applications: too few for a fair rate
+us-ut-ffiec-hmda,county,49025,Kane County,"Asian, not Hispanic or Latino",Applications decided,,1 to 4 applications: exact count left out to protect applicants
+us-ut-ffiec-hmda,county,49025,Kane County,"Asian, not Hispanic or Latino",Loans made,,1 to 4 applications: exact count left out to protect applicants
+us-ut-ffiec-hmda,county,49025,Kane County,"Asian, not Hispanic or Latino",Applications denied,0,
+us-ut-ffiec-hmda,county,49025,Kane County,"Asian, not Hispanic or Latino",Denial rate (%),,Fewer than 30 applications: too few for a fair rate
+us-ut-ffiec-hmda,county,49025,Kane County,Hispanic or Latino,Applications decided,,1 to 4 applications: exact count left out to protect applicants
+us-ut-ffiec-hmda,county,49025,Kane County,Hispanic or Latino,Loans made,,1 to 4 applications: exact count left out to protect applicants
+us-ut-ffiec-hmda,county,49025,Kane County,Hispanic or Latino,Applications denied,0,
+us-ut-ffiec-hmda,county,49025,Kane County,Hispanic or Latino,Denial rate (%),,Fewer than 30 applications: too few for a fair rate
+us-ut-ffiec-hmda,county,49025,Kane County,"Native Hawaiian or Other Pacific Islander, not Hispanic or Latino",Applications decided,,1 to 4 applications: exact count left out to protect applicants
+us-ut-ffiec-hmda,county,49025,Kane County,"Native Hawaiian or Other Pacific Islander, not Hispanic or Latino",Loans made,,1 to 4 applications: exact count left out to protect applicants
+us-ut-ffiec-hmda,county,49025,Kane County,"Native Hawaiian or Other Pacific Islander, not Hispanic or Latino",Applications denied,0,
+us-ut-ffiec-hmda,county,49025,Kane County,"Native Hawaiian or Other Pacific Islander, not Hispanic or Latino",Denial rate (%),,Fewer than 30 applications: too few for a fair rate
+us-ut-ffiec-hmda,county,49025,Kane County,Race or ethnicity not reported,Applications decided,23,
+us-ut-ffiec-hmda,county,49025,Kane County,Race or ethnicity not reported,Loans made,18,
+us-ut-ffiec-hmda,county,49025,Kane County,Race or ethnicity not reported,Applications denied,,1 to 4 applications: exact count left out to protect applicants
+us-ut-ffiec-hmda,county,49025,Kane County,Race or ethnicity not reported,Denial rate (%),,Fewer than 30 applications: too few for a fair rate
+us-ut-ffiec-hmda,county,49025,Kane County,"White, not Hispanic or Latino",Applications decided,83,
+us-ut-ffiec-hmda,county,49025,Kane County,"White, not Hispanic or Latino",Loans made,62,
+us-ut-ffiec-hmda,county,49025,Kane County,"White, not Hispanic or Latino",Applications denied,12,
+us-ut-ffiec-hmda,county,49025,Kane County,"White, not Hispanic or Latino",Denial rate (%),14.5,
+us-ut-ffiec-hmda,county,49027,Millard County,All applicants,Applications decided,129,
+us-ut-ffiec-hmda,county,49027,Millard County,All applicants,Loans made,105,
+us-ut-ffiec-hmda,county,49027,Millard County,All applicants,Applications denied,14,
+us-ut-ffiec-hmda,county,49027,Millard County,All applicants,Denial rate (%),10.9,
+us-ut-ffiec-hmda,county,49027,Millard County,"American Indian or Alaska Native, not Hispanic or Latino",Applications decided,,1 to 4 applications: exact count left out to protect applicants
+us-ut-ffiec-hmda,county,49027,Millard County,"American Indian or Alaska Native, not Hispanic or Latino",Loans made,,1 to 4 applications: exact count left out to protect applicants
+us-ut-ffiec-hmda,county,49027,Millard County,"American Indian or Alaska Native, not Hispanic or Latino",Applications denied,0,
+us-ut-ffiec-hmda,county,49027,Millard County,"American Indian or Alaska Native, not Hispanic or Latino",Denial rate (%),,Fewer than 30 applications: too few for a fair rate
+us-ut-ffiec-hmda,county,49027,Millard County,Applicants of different races or ethnicities,Applications decided,8,
+us-ut-ffiec-hmda,county,49027,Millard County,Applicants of different races or ethnicities,Loans made,5,
+us-ut-ffiec-hmda,county,49027,Millard County,Applicants of different races or ethnicities,Applications denied,,1 to 4 applications: exact count left out to protect applicants
+us-ut-ffiec-hmda,county,49027,Millard County,Applicants of different races or ethnicities,Denial rate (%),,Fewer than 30 applications: too few for a fair rate
+us-ut-ffiec-hmda,county,49027,Millard County,"Black or African American, not Hispanic or Latino",Applications decided,,1 to 4 applications: exact count left out to protect applicants
+us-ut-ffiec-hmda,county,49027,Millard County,"Black or African American, not Hispanic or Latino",Loans made,,1 to 4 applications: exact count left out to protect applicants
+us-ut-ffiec-hmda,county,49027,Millard County,"Black or African American, not Hispanic or Latino",Applications denied,0,
+us-ut-ffiec-hmda,county,49027,Millard County,"Black or African American, not Hispanic or Latino",Denial rate (%),,Fewer than 30 applications: too few for a fair rate
+us-ut-ffiec-hmda,county,49027,Millard County,Hispanic or Latino,Applications decided,9,
+us-ut-ffiec-hmda,county,49027,Millard County,Hispanic or Latino,Loans made,8,
+us-ut-ffiec-hmda,county,49027,Millard County,Hispanic or Latino,Applications denied,,1 to 4 applications: exact count left out to protect applicants
+us-ut-ffiec-hmda,county,49027,Millard County,Hispanic or Latino,Denial rate (%),,Fewer than 30 applications: too few for a fair rate
+us-ut-ffiec-hmda,county,49027,Millard County,Race or ethnicity not reported,Applications decided,22,
+us-ut-ffiec-hmda,county,49027,Millard County,Race or ethnicity not reported,Loans made,14,
+us-ut-ffiec-hmda,county,49027,Millard County,Race or ethnicity not reported,Applications denied,5,
+us-ut-ffiec-hmda,county,49027,Millard County,Race or ethnicity not reported,Denial rate (%),,Fewer than 30 applications: too few for a fair rate
+us-ut-ffiec-hmda,county,49027,Millard County,"White, not Hispanic or Latino",Applications decided,87,
+us-ut-ffiec-hmda,county,49027,Millard County,"White, not Hispanic or Latino",Loans made,75,
+us-ut-ffiec-hmda,county,49027,Millard County,"White, not Hispanic or Latino",Applications denied,6,
+us-ut-ffiec-hmda,county,49027,Millard County,"White, not Hispanic or Latino",Denial rate (%),6.9,
+us-ut-ffiec-hmda,county,49029,Morgan County,All applicants,Applications decided,181,
+us-ut-ffiec-hmda,county,49029,Morgan County,All applicants,Loans made,155,
+us-ut-ffiec-hmda,county,49029,Morgan County,All applicants,Applications denied,14,
+us-ut-ffiec-hmda,county,49029,Morgan County,All applicants,Denial rate (%),7.7,
+us-ut-ffiec-hmda,county,49029,Morgan County,Applicants of different races or ethnicities,Applications decided,7,
+us-ut-ffiec-hmda,county,49029,Morgan County,Applicants of different races or ethnicities,Loans made,7,
+us-ut-ffiec-hmda,county,49029,Morgan County,Applicants of different races or ethnicities,Applications denied,0,
+us-ut-ffiec-hmda,county,49029,Morgan County,Applicants of different races or ethnicities,Denial rate (%),,Fewer than 30 applications: too few for a fair rate
+us-ut-ffiec-hmda,county,49029,Morgan County,Hispanic or Latino,Applications decided,,1 to 4 applications: exact count left out to protect applicants
+us-ut-ffiec-hmda,county,49029,Morgan County,Hispanic or Latino,Loans made,,1 to 4 applications: exact count left out to protect applicants
+us-ut-ffiec-hmda,county,49029,Morgan County,Hispanic or Latino,Applications denied,0,
+us-ut-ffiec-hmda,county,49029,Morgan County,Hispanic or Latino,Denial rate (%),,Fewer than 30 applications: too few for a fair rate
+us-ut-ffiec-hmda,county,49029,Morgan County,Race or ethnicity not reported,Applications decided,20,
+us-ut-ffiec-hmda,county,49029,Morgan County,Race or ethnicity not reported,Loans made,15,
+us-ut-ffiec-hmda,county,49029,Morgan County,Race or ethnicity not reported,Applications denied,,1 to 4 applications: exact count left out to protect applicants
+us-ut-ffiec-hmda,county,49029,Morgan County,Race or ethnicity not reported,Denial rate (%),,Fewer than 30 applications: too few for a fair rate
+us-ut-ffiec-hmda,county,49029,Morgan County,"White, not Hispanic or Latino",Applications decided,153,
+us-ut-ffiec-hmda,county,49029,Morgan County,"White, not Hispanic or Latino",Loans made,132,
+us-ut-ffiec-hmda,county,49029,Morgan County,"White, not Hispanic or Latino",Applications denied,11,
+us-ut-ffiec-hmda,county,49029,Morgan County,"White, not Hispanic or Latino",Denial rate (%),7.2,
+us-ut-ffiec-hmda,county,49031,Piute County,All applicants,Applications decided,12,
+us-ut-ffiec-hmda,county,49031,Piute County,All applicants,Loans made,10,
+us-ut-ffiec-hmda,county,49031,Piute County,All applicants,Applications denied,,1 to 4 applications: exact count left out to protect applicants
+us-ut-ffiec-hmda,county,49031,Piute County,All applicants,Denial rate (%),,Fewer than 30 applications: too few for a fair rate
+us-ut-ffiec-hmda,county,49031,Piute County,"American Indian or Alaska Native, not Hispanic or Latino",Applications decided,,1 to 4 applications: exact count left out to protect applicants
+us-ut-ffiec-hmda,county,49031,Piute County,"American Indian or Alaska Native, not Hispanic or Latino",Loans made,,1 to 4 applications: exact count left out to protect applicants
+us-ut-ffiec-hmda,county,49031,Piute County,"American Indian or Alaska Native, not Hispanic or Latino",Applications denied,0,
+us-ut-ffiec-hmda,county,49031,Piute County,"American Indian or Alaska Native, not Hispanic or Latino",Denial rate (%),,Fewer than 30 applications: too few for a fair rate
+us-ut-ffiec-hmda,county,49031,Piute County,Applicants of different races or ethnicities,Applications decided,,1 to 4 applications: exact count left out to protect applicants
+us-ut-ffiec-hmda,county,49031,Piute County,Applicants of different races or ethnicities,Loans made,0,
+us-ut-ffiec-hmda,county,49031,Piute County,Applicants of different races or ethnicities,Applications denied,,1 to 4 applications: exact count left out to protect applicants
+us-ut-ffiec-hmda,county,49031,Piute County,Applicants of different races or ethnicities,Denial rate (%),,Fewer than 30 applications: too few for a fair rate
+us-ut-ffiec-hmda,county,49031,Piute County,"White, not Hispanic or Latino",Applications decided,10,
+us-ut-ffiec-hmda,county,49031,Piute County,"White, not Hispanic or Latino",Loans made,9,
+us-ut-ffiec-hmda,county,49031,Piute County,"White, not Hispanic or Latino",Applications denied,0,
+us-ut-ffiec-hmda,county,49031,Piute County,"White, not Hispanic or Latino",Denial rate (%),,Fewer than 30 applications: too few for a fair rate
+us-ut-ffiec-hmda,county,49033,Rich County,All applicants,Applications decided,36,
+us-ut-ffiec-hmda,county,49033,Rich County,All applicants,Loans made,28,
+us-ut-ffiec-hmda,county,49033,Rich County,All applicants,Applications denied,,1 to 4 applications: exact count left out to protect applicants
+us-ut-ffiec-hmda,county,49033,Rich County,All applicants,Denial rate (%),,1 to 4 applications: exact count left out to protect applicants
+us-ut-ffiec-hmda,county,49033,Rich County,Applicants of different races or ethnicities,Applications decided,,1 to 4 applications: exact count left out to protect applicants
+us-ut-ffiec-hmda,county,49033,Rich County,Applicants of different races or ethnicities,Loans made,,1 to 4 applications: exact count left out to protect applicants
+us-ut-ffiec-hmda,county,49033,Rich County,Applicants of different races or ethnicities,Applications denied,0,
+us-ut-ffiec-hmda,county,49033,Rich County,Applicants of different races or ethnicities,Denial rate (%),,Fewer than 30 applications: too few for a fair rate
+us-ut-ffiec-hmda,county,49033,Rich County,Hispanic or Latino,Applications decided,,1 to 4 applications: exact count left out to protect applicants
+us-ut-ffiec-hmda,county,49033,Rich County,Hispanic or Latino,Loans made,,1 to 4 applications: exact count left out to protect applicants
+us-ut-ffiec-hmda,county,49033,Rich County,Hispanic or Latino,Applications denied,0,
+us-ut-ffiec-hmda,county,49033,Rich County,Hispanic or Latino,Denial rate (%),,Fewer than 30 applications: too few for a fair rate
+us-ut-ffiec-hmda,county,49033,Rich County,Race or ethnicity not reported,Applications decided,,1 to 4 applications: exact count left out to protect applicants
+us-ut-ffiec-hmda,county,49033,Rich County,Race or ethnicity not reported,Loans made,,1 to 4 applications: exact count left out to protect applicants
+us-ut-ffiec-hmda,county,49033,Rich County,Race or ethnicity not reported,Applications denied,0,
+us-ut-ffiec-hmda,county,49033,Rich County,Race or ethnicity not reported,Denial rate (%),,Fewer than 30 applications: too few for a fair rate
+us-ut-ffiec-hmda,county,49033,Rich County,"White, not Hispanic or Latino",Applications decided,32,
+us-ut-ffiec-hmda,county,49033,Rich County,"White, not Hispanic or Latino",Loans made,25,
+us-ut-ffiec-hmda,county,49033,Rich County,"White, not Hispanic or Latino",Applications denied,,1 to 4 applications: exact count left out to protect applicants
+us-ut-ffiec-hmda,county,49033,Rich County,"White, not Hispanic or Latino",Denial rate (%),,1 to 4 applications: exact count left out to protect applicants
+us-ut-ffiec-hmda,county,49035,Salt Lake County,All applicants,Applications decided,11784,
+us-ut-ffiec-hmda,county,49035,Salt Lake County,All applicants,Loans made,10251,
+us-ut-ffiec-hmda,county,49035,Salt Lake County,All applicants,Applications denied,1110,
+us-ut-ffiec-hmda,county,49035,Salt Lake County,All applicants,Denial rate (%),9.4,
+us-ut-ffiec-hmda,county,49035,Salt Lake County,"2 or more minority races, not Hispanic or Latino",Applications decided,13,
+us-ut-ffiec-hmda,county,49035,Salt Lake County,"2 or more minority races, not Hispanic or Latino",Loans made,12,
+us-ut-ffiec-hmda,county,49035,Salt Lake County,"2 or more minority races, not Hispanic or Latino",Applications denied,0,
+us-ut-ffiec-hmda,county,49035,Salt Lake County,"2 or more minority races, not Hispanic or Latino",Denial rate (%),,Fewer than 30 applications: too few for a fair rate
+us-ut-ffiec-hmda,county,49035,Salt Lake County,"American Indian or Alaska Native, not Hispanic or Latino",Applications decided,27,
+us-ut-ffiec-hmda,county,49035,Salt Lake County,"American Indian or Alaska Native, not Hispanic or Latino",Loans made,24,
+us-ut-ffiec-hmda,county,49035,Salt Lake County,"American Indian or Alaska Native, not Hispanic or Latino",Applications denied,,1 to 4 applications: exact count left out to protect applicants
+us-ut-ffiec-hmda,county,49035,Salt Lake County,"American Indian or Alaska Native, not Hispanic or Latino",Denial rate (%),,Fewer than 30 applications: too few for a fair rate
+us-ut-ffiec-hmda,county,49035,Salt Lake County,Applicants of different races or ethnicities,Applications decided,880,
+us-ut-ffiec-hmda,county,49035,Salt Lake County,Applicants of different races or ethnicities,Loans made,783,
+us-ut-ffiec-hmda,county,49035,Salt Lake County,Applicants of different races or ethnicities,Applications denied,64,
+us-ut-ffiec-hmda,county,49035,Salt Lake County,Applicants of different races or ethnicities,Denial rate (%),7.3,
+us-ut-ffiec-hmda,county,49035,Salt Lake County,"Asian, not Hispanic or Latino",Applications decided,581,
+us-ut-ffiec-hmda,county,49035,Salt Lake County,"Asian, not Hispanic or Latino",Loans made,507,
+us-ut-ffiec-hmda,county,49035,Salt Lake County,"Asian, not Hispanic or Latino",Applications denied,50,
+us-ut-ffiec-hmda,county,49035,Salt Lake County,"Asian, not Hispanic or Latino",Denial rate (%),8.6,
+us-ut-ffiec-hmda,county,49035,Salt Lake County,"Black or African American, not Hispanic or Latino",Applications decided,112,
+us-ut-ffiec-hmda,county,49035,Salt Lake County,"Black or African American, not Hispanic or Latino",Loans made,101,
+us-ut-ffiec-hmda,county,49035,Salt Lake County,"Black or African American, not Hispanic or Latino",Applications denied,8,
+us-ut-ffiec-hmda,county,49035,Salt Lake County,"Black or African American, not Hispanic or Latino",Denial rate (%),7.1,
+us-ut-ffiec-hmda,county,49035,Salt Lake County,Hispanic or Latino,Applications decided,2267,
+us-ut-ffiec-hmda,county,49035,Salt Lake County,Hispanic or Latino,Loans made,1802,
+us-ut-ffiec-hmda,county,49035,Salt Lake County,Hispanic or Latino,Applications denied,390,
+us-ut-ffiec-hmda,county,49035,Salt Lake County,Hispanic or Latino,Denial rate (%),17.2,
+us-ut-ffiec-hmda,county,49035,Salt Lake County,"Native Hawaiian or Other Pacific Islander, not Hispanic or Latino",Applications decided,83,
+us-ut-ffiec-hmda,county,49035,Salt Lake County,"Native Hawaiian or Other Pacific Islander, not Hispanic or Latino",Loans made,67,
+us-ut-ffiec-hmda,county,49035,Salt Lake County,"Native Hawaiian or Other Pacific Islander, not Hispanic or Latino",Applications denied,14,
+us-ut-ffiec-hmda,county,49035,Salt Lake County,"Native Hawaiian or Other Pacific Islander, not Hispanic or Latino",Denial rate (%),16.9,
+us-ut-ffiec-hmda,county,49035,Salt Lake County,Race or ethnicity not reported,Applications decided,1424,
+us-ut-ffiec-hmda,county,49035,Salt Lake County,Race or ethnicity not reported,Loans made,1200,
+us-ut-ffiec-hmda,county,49035,Salt Lake County,Race or ethnicity not reported,Applications denied,160,
+us-ut-ffiec-hmda,county,49035,Salt Lake County,Race or ethnicity not reported,Denial rate (%),11.2,
+us-ut-ffiec-hmda,county,49035,Salt Lake County,"White, not Hispanic or Latino",Applications decided,6397,
+us-ut-ffiec-hmda,county,49035,Salt Lake County,"White, not Hispanic or Latino",Loans made,5755,
+us-ut-ffiec-hmda,county,49035,Salt Lake County,"White, not Hispanic or Latino",Applications denied,421,
+us-ut-ffiec-hmda,county,49035,Salt Lake County,"White, not Hispanic or Latino",Denial rate (%),6.6,
+us-ut-ffiec-hmda,county,49037,San Juan County,All applicants,Applications decided,92,
+us-ut-ffiec-hmda,county,49037,San Juan County,All applicants,Loans made,53,
+us-ut-ffiec-hmda,county,49037,San Juan County,All applicants,Applications denied,36,
+us-ut-ffiec-hmda,county,49037,San Juan County,All applicants,Denial rate (%),39.1,
+us-ut-ffiec-hmda,county,49037,San Juan County,"American Indian or Alaska Native, not Hispanic or Latino",Applications decided,19,
+us-ut-ffiec-hmda,county,49037,San Juan County,"American Indian or Alaska Native, not Hispanic or Latino",Loans made,,1 to 4 applications: exact count left out to protect applicants
+us-ut-ffiec-hmda,county,49037,San Juan County,"American Indian or Alaska Native, not Hispanic or Latino",Applications denied,14,
+us-ut-ffiec-hmda,county,49037,San Juan County,"American Indian or Alaska Native, not Hispanic or Latino",Denial rate (%),,Fewer than 30 applications: too few for a fair rate
+us-ut-ffiec-hmda,county,49037,San Juan County,Applicants of different races or ethnicities,Applications decided,5,
+us-ut-ffiec-hmda,county,49037,San Juan County,Applicants of different races or ethnicities,Loans made,,1 to 4 applications: exact count left out to protect applicants
+us-ut-ffiec-hmda,county,49037,San Juan County,Applicants of different races or ethnicities,Applications denied,,1 to 4 applications: exact count left out to protect applicants
+us-ut-ffiec-hmda,county,49037,San Juan County,Applicants of different races or ethnicities,Denial rate (%),,Fewer than 30 applications: too few for a fair rate
+us-ut-ffiec-hmda,county,49037,San Juan County,Hispanic or Latino,Applications decided,5,
+us-ut-ffiec-hmda,county,49037,San Juan County,Hispanic or Latino,Loans made,,1 to 4 applications: exact count left out to protect applicants
+us-ut-ffiec-hmda,county,49037,San Juan County,Hispanic or Latino,Applications denied,,1 to 4 applications: exact count left out to protect applicants
+us-ut-ffiec-hmda,county,49037,San Juan County,Hispanic or Latino,Denial rate (%),,Fewer than 30 applications: too few for a fair rate
+us-ut-ffiec-hmda,county,49037,San Juan County,Race or ethnicity not reported,Applications decided,19,
+us-ut-ffiec-hmda,county,49037,San Juan County,Race or ethnicity not reported,Loans made,6,
+us-ut-ffiec-hmda,county,49037,San Juan County,Race or ethnicity not reported,Applications denied,13,
+us-ut-ffiec-hmda,county,49037,San Juan County,Race or ethnicity not reported,Denial rate (%),,Fewer than 30 applications: too few for a fair rate
+us-ut-ffiec-hmda,county,49037,San Juan County,"White, not Hispanic or Latino",Applications decided,44,
+us-ut-ffiec-hmda,county,49037,San Juan County,"White, not Hispanic or Latino",Loans made,35,
+us-ut-ffiec-hmda,county,49037,San Juan County,"White, not Hispanic or Latino",Applications denied,7,
+us-ut-ffiec-hmda,county,49037,San Juan County,"White, not Hispanic or Latino",Denial rate (%),15.9,
+us-ut-ffiec-hmda,county,49039,Sanpete County,All applicants,Applications decided,297,
+us-ut-ffiec-hmda,county,49039,Sanpete County,All applicants,Loans made,258,
+us-ut-ffiec-hmda,county,49039,Sanpete County,All applicants,Applications denied,25,
+us-ut-ffiec-hmda,county,49039,Sanpete County,All applicants,Denial rate (%),8.4,
+us-ut-ffiec-hmda,county,49039,Sanpete County,"American Indian or Alaska Native, not Hispanic or Latino",Applications decided,,1 to 4 applications: exact count left out to protect applicants
+us-ut-ffiec-hmda,county,49039,Sanpete County,"American Indian or Alaska Native, not Hispanic or Latino",Loans made,,1 to 4 applications: exact count left out to protect applicants
+us-ut-ffiec-hmda,county,49039,Sanpete County,"American Indian or Alaska Native, not Hispanic or Latino",Applications denied,,1 to 4 applications: exact count left out to protect applicants
+us-ut-ffiec-hmda,county,49039,Sanpete County,"American Indian or Alaska Native, not Hispanic or Latino",Denial rate (%),,Fewer than 30 applications: too few for a fair rate
+us-ut-ffiec-hmda,county,49039,Sanpete County,Applicants of different races or ethnicities,Applications decided,12,
+us-ut-ffiec-hmda,county,49039,Sanpete County,Applicants of different races or ethnicities,Loans made,11,
+us-ut-ffiec-hmda,county,49039,Sanpete County,Applicants of different races or ethnicities,Applications denied,0,
+us-ut-ffiec-hmda,county,49039,Sanpete County,Applicants of different races or ethnicities,Denial rate (%),,Fewer than 30 applications: too few for a fair rate
+us-ut-ffiec-hmda,county,49039,Sanpete County,"Black or African American, not Hispanic or Latino",Applications decided,,1 to 4 applications: exact count left out to protect applicants
+us-ut-ffiec-hmda,county,49039,Sanpete County,"Black or African American, not Hispanic or Latino",Loans made,,1 to 4 applications: exact count left out to protect applicants
+us-ut-ffiec-hmda,county,49039,Sanpete County,"Black or African American, not Hispanic or Latino",Applications denied,0,
+us-ut-ffiec-hmda,county,49039,Sanpete County,"Black or African American, not Hispanic or Latino",Denial rate (%),,Fewer than 30 applications: too few for a fair rate
+us-ut-ffiec-hmda,county,49039,Sanpete County,Hispanic or Latino,Applications decided,11,
+us-ut-ffiec-hmda,county,49039,Sanpete County,Hispanic or Latino,Loans made,9,
+us-ut-ffiec-hmda,county,49039,Sanpete County,Hispanic or Latino,Applications denied,,1 to 4 applications: exact count left out to protect applicants
+us-ut-ffiec-hmda,county,49039,Sanpete County,Hispanic or Latino,Denial rate (%),,Fewer than 30 applications: too few for a fair rate
+us-ut-ffiec-hmda,county,49039,Sanpete County,Race or ethnicity not reported,Applications decided,28,
+us-ut-ffiec-hmda,county,49039,Sanpete County,Race or ethnicity not reported,Loans made,18,
+us-ut-ffiec-hmda,county,49039,Sanpete County,Race or ethnicity not reported,Applications denied,,1 to 4 applications: exact count left out to protect applicants
+us-ut-ffiec-hmda,county,49039,Sanpete County,Race or ethnicity not reported,Denial rate (%),,Fewer than 30 applications: too few for a fair rate
+us-ut-ffiec-hmda,county,49039,Sanpete County,"White, not Hispanic or Latino",Applications decided,243,
+us-ut-ffiec-hmda,county,49039,Sanpete County,"White, not Hispanic or Latino",Loans made,218,
+us-ut-ffiec-hmda,county,49039,Sanpete County,"White, not Hispanic or Latino",Applications denied,19,
+us-ut-ffiec-hmda,county,49039,Sanpete County,"White, not Hispanic or Latino",Denial rate (%),7.8,
+us-ut-ffiec-hmda,county,49041,Sevier County,All applicants,Applications decided,236,
+us-ut-ffiec-hmda,county,49041,Sevier County,All applicants,Loans made,211,
+us-ut-ffiec-hmda,county,49041,Sevier County,All applicants,Applications denied,14,
+us-ut-ffiec-hmda,county,49041,Sevier County,All applicants,Denial rate (%),5.9,
+us-ut-ffiec-hmda,county,49041,Sevier County,"American Indian or Alaska Native, not Hispanic or Latino",Applications decided,,1 to 4 applications: exact count left out to protect applicants
+us-ut-ffiec-hmda,county,49041,Sevier County,"American Indian or Alaska Native, not Hispanic or Latino",Loans made,,1 to 4 applications: exact count left out to protect applicants
+us-ut-ffiec-hmda,county,49041,Sevier County,"American Indian or Alaska Native, not Hispanic or Latino",Applications denied,0,
+us-ut-ffiec-hmda,county,49041,Sevier County,"American Indian or Alaska Native, not Hispanic or Latino",Denial rate (%),,Fewer than 30 applications: too few for a fair rate
+us-ut-ffiec-hmda,county,49041,Sevier County,Applicants of different races or ethnicities,Applications decided,6,
+us-ut-ffiec-hmda,county,49041,Sevier County,Applicants of different races or ethnicities,Loans made,5,
+us-ut-ffiec-hmda,county,49041,Sevier County,Applicants of different races or ethnicities,Applications denied,0,
+us-ut-ffiec-hmda,county,49041,Sevier County,Applicants of different races or ethnicities,Denial rate (%),,Fewer than 30 applications: too few for a fair rate
+us-ut-ffiec-hmda,county,49041,Sevier County,Hispanic or Latino,Applications decided,5,
+us-ut-ffiec-hmda,county,49041,Sevier County,Hispanic or Latino,Loans made,5,
+us-ut-ffiec-hmda,county,49041,Sevier County,Hispanic or Latino,Applications denied,0,
+us-ut-ffiec-hmda,county,49041,Sevier County,Hispanic or Latino,Denial rate (%),,Fewer than 30 applications: too few for a fair rate
+us-ut-ffiec-hmda,county,49041,Sevier County,"Native Hawaiian or Other Pacific Islander, not Hispanic or Latino",Applications decided,,1 to 4 applications: exact count left out to protect applicants
+us-ut-ffiec-hmda,county,49041,Sevier County,"Native Hawaiian or Other Pacific Islander, not Hispanic or Latino",Loans made,,1 to 4 applications: exact count left out to protect applicants
+us-ut-ffiec-hmda,county,49041,Sevier County,"Native Hawaiian or Other Pacific Islander, not Hispanic or Latino",Applications denied,0,
+us-ut-ffiec-hmda,county,49041,Sevier County,"Native Hawaiian or Other Pacific Islander, not Hispanic or Latino",Denial rate (%),,Fewer than 30 applications: too few for a fair rate
+us-ut-ffiec-hmda,county,49041,Sevier County,Race or ethnicity not reported,Applications decided,21,
+us-ut-ffiec-hmda,county,49041,Sevier County,Race or ethnicity not reported,Loans made,16,
+us-ut-ffiec-hmda,county,49041,Sevier County,Race or ethnicity not reported,Applications denied,,1 to 4 applications: exact count left out to protect applicants
+us-ut-ffiec-hmda,county,49041,Sevier County,Race or ethnicity not reported,Denial rate (%),,Fewer than 30 applications: too few for a fair rate
+us-ut-ffiec-hmda,county,49041,Sevier County,"White, not Hispanic or Latino",Applications decided,200,
+us-ut-ffiec-hmda,county,49041,Sevier County,"White, not Hispanic or Latino",Loans made,181,
+us-ut-ffiec-hmda,county,49041,Sevier County,"White, not Hispanic or Latino",Applications denied,13,
+us-ut-ffiec-hmda,county,49041,Sevier County,"White, not Hispanic or Latino",Denial rate (%),6.5,
+us-ut-ffiec-hmda,county,49043,Summit County,All applicants,Applications decided,475,
+us-ut-ffiec-hmda,county,49043,Summit County,All applicants,Loans made,411,
+us-ut-ffiec-hmda,county,49043,Summit County,All applicants,Applications denied,40,
+us-ut-ffiec-hmda,county,49043,Summit County,All applicants,Denial rate (%),8.4,
+us-ut-ffiec-hmda,county,49043,Summit County,"American Indian or Alaska Native, not Hispanic or Latino",Applications decided,,1 to 4 applications: exact count left out to protect applicants
+us-ut-ffiec-hmda,county,49043,Summit County,"American Indian or Alaska Native, not Hispanic or Latino",Loans made,,1 to 4 applications: exact count left out to protect applicants
+us-ut-ffiec-hmda,county,49043,Summit County,"American Indian or Alaska Native, not Hispanic or Latino",Applications denied,0,
+us-ut-ffiec-hmda,county,49043,Summit County,"American Indian or Alaska Native, not Hispanic or Latino",Denial rate (%),,Fewer than 30 applications: too few for a fair rate
+us-ut-ffiec-hmda,county,49043,Summit County,Applicants of different races or ethnicities,Applications decided,19,
+us-ut-ffiec-hmda,county,49043,Summit County,Applicants of different races or ethnicities,Loans made,17,
+us-ut-ffiec-hmda,county,49043,Summit County,Applicants of different races or ethnicities,Applications denied,,1 to 4 applications: exact count left out to protect applicants
+us-ut-ffiec-hmda,county,49043,Summit County,Applicants of different races or ethnicities,Denial rate (%),,Fewer than 30 applications: too few for a fair rate
+us-ut-ffiec-hmda,county,49043,Summit County,"Asian, not Hispanic or Latino",Applications decided,8,
+us-ut-ffiec-hmda,county,49043,Summit County,"Asian, not Hispanic or Latino",Loans made,8,
+us-ut-ffiec-hmda,county,49043,Summit County,"Asian, not Hispanic or Latino",Applications denied,0,
+us-ut-ffiec-hmda,county,49043,Summit County,"Asian, not Hispanic or Latino",Denial rate (%),,Fewer than 30 applications: too few for a fair rate
+us-ut-ffiec-hmda,county,49043,Summit County,Hispanic or Latino,Applications decided,20,
+us-ut-ffiec-hmda,county,49043,Summit County,Hispanic or Latino,Loans made,17,
+us-ut-ffiec-hmda,county,49043,Summit County,Hispanic or Latino,Applications denied,,1 to 4 applications: exact count left out to protect applicants
+us-ut-ffiec-hmda,county,49043,Summit County,Hispanic or Latino,Denial rate (%),,Fewer than 30 applications: too few for a fair rate
+us-ut-ffiec-hmda,county,49043,Summit County,Race or ethnicity not reported,Applications decided,70,
+us-ut-ffiec-hmda,county,49043,Summit County,Race or ethnicity not reported,Loans made,61,
+us-ut-ffiec-hmda,county,49043,Summit County,Race or ethnicity not reported,Applications denied,7,
+us-ut-ffiec-hmda,county,49043,Summit County,Race or ethnicity not reported,Denial rate (%),10.0,
+us-ut-ffiec-hmda,county,49043,Summit County,"White, not Hispanic or Latino",Applications decided,356,
+us-ut-ffiec-hmda,county,49043,Summit County,"White, not Hispanic or Latino",Loans made,306,
+us-ut-ffiec-hmda,county,49043,Summit County,"White, not Hispanic or Latino",Applications denied,29,
+us-ut-ffiec-hmda,county,49043,Summit County,"White, not Hispanic or Latino",Denial rate (%),8.1,
+us-ut-ffiec-hmda,county,49045,Tooele County,All applicants,Applications decided,1526,
+us-ut-ffiec-hmda,county,49045,Tooele County,All applicants,Loans made,1325,
+us-ut-ffiec-hmda,county,49045,Tooele County,All applicants,Applications denied,138,
+us-ut-ffiec-hmda,county,49045,Tooele County,All applicants,Denial rate (%),9.0,
+us-ut-ffiec-hmda,county,49045,Tooele County,"2 or more minority races, not Hispanic or Latino",Applications decided,,1 to 4 applications: exact count left out to protect applicants
+us-ut-ffiec-hmda,county,49045,Tooele County,"2 or more minority races, not Hispanic or Latino",Loans made,,1 to 4 applications: exact count left out to protect applicants
+us-ut-ffiec-hmda,county,49045,Tooele County,"2 or more minority races, not Hispanic or Latino",Applications denied,0,
+us-ut-ffiec-hmda,county,49045,Tooele County,"2 or more minority races, not Hispanic or Latino",Denial rate (%),,Fewer than 30 applications: too few for a fair rate
+us-ut-ffiec-hmda,county,49045,Tooele County,"American Indian or Alaska Native, not Hispanic or Latino",Applications decided,12,
+us-ut-ffiec-hmda,county,49045,Tooele County,"American Indian or Alaska Native, not Hispanic or Latino",Loans made,10,
+us-ut-ffiec-hmda,county,49045,Tooele County,"American Indian or Alaska Native, not Hispanic or Latino",Applications denied,,1 to 4 applications: exact count left out to protect applicants
+us-ut-ffiec-hmda,county,49045,Tooele County,"American Indian or Alaska Native, not Hispanic or Latino",Denial rate (%),,Fewer than 30 applications: too few for a fair rate
+us-ut-ffiec-hmda,county,49045,Tooele County,Applicants of different races or ethnicities,Applications decided,139,
+us-ut-ffiec-hmda,county,49045,Tooele County,Applicants of different races or ethnicities,Loans made,118,
+us-ut-ffiec-hmda,county,49045,Tooele County,Applicants of different races or ethnicities,Applications denied,11,
+us-ut-ffiec-hmda,county,49045,Tooele County,Applicants of different races or ethnicities,Denial rate (%),7.9,
+us-ut-ffiec-hmda,county,49045,Tooele County,"Asian, not Hispanic or Latino",Applications decided,14,
+us-ut-ffiec-hmda,county,49045,Tooele County,"Asian, not Hispanic or Latino",Loans made,14,
+us-ut-ffiec-hmda,county,49045,Tooele County,"Asian, not Hispanic or Latino",Applications denied,0,
+us-ut-ffiec-hmda,county,49045,Tooele County,"Asian, not Hispanic or Latino",Denial rate (%),,Fewer than 30 applications: too few for a fair rate
+us-ut-ffiec-hmda,county,49045,Tooele County,"Black or African American, not Hispanic or Latino",Applications decided,11,
+us-ut-ffiec-hmda,county,49045,Tooele County,"Black or African American, not Hispanic or Latino",Loans made,9,
+us-ut-ffiec-hmda,county,49045,Tooele County,"Black or African American, not Hispanic or Latino",Applications denied,,1 to 4 applications: exact count left out to protect applicants
+us-ut-ffiec-hmda,county,49045,Tooele County,"Black or African American, not Hispanic or Latino",Denial rate (%),,Fewer than 30 applications: too few for a fair rate
+us-ut-ffiec-hmda,county,49045,Tooele County,Hispanic or Latino,Applications decided,279,
+us-ut-ffiec-hmda,county,49045,Tooele County,Hispanic or Latino,Loans made,229,
+us-ut-ffiec-hmda,county,49045,Tooele County,Hispanic or Latino,Applications denied,38,
+us-ut-ffiec-hmda,county,49045,Tooele County,Hispanic or Latino,Denial rate (%),13.6,
+us-ut-ffiec-hmda,county,49045,Tooele County,"Native Hawaiian or Other Pacific Islander, not Hispanic or Latino",Applications decided,19,
+us-ut-ffiec-hmda,county,49045,Tooele County,"Native Hawaiian or Other Pacific Islander, not Hispanic or Latino",Loans made,15,
+us-ut-ffiec-hmda,county,49045,Tooele County,"Native Hawaiian or Other Pacific Islander, not Hispanic or Latino",Applications denied,,1 to 4 applications: exact count left out to protect applicants
+us-ut-ffiec-hmda,county,49045,Tooele County,"Native Hawaiian or Other Pacific Islander, not Hispanic or Latino",Denial rate (%),,Fewer than 30 applications: too few for a fair rate
+us-ut-ffiec-hmda,county,49045,Tooele County,Race or ethnicity not reported,Applications decided,139,
+us-ut-ffiec-hmda,county,49045,Tooele County,Race or ethnicity not reported,Loans made,124,
+us-ut-ffiec-hmda,county,49045,Tooele County,Race or ethnicity not reported,Applications denied,10,
+us-ut-ffiec-hmda,county,49045,Tooele County,Race or ethnicity not reported,Denial rate (%),7.2,
+us-ut-ffiec-hmda,county,49045,Tooele County,"White, not Hispanic or Latino",Applications decided,912,
+us-ut-ffiec-hmda,county,49045,Tooele County,"White, not Hispanic or Latino",Loans made,805,
+us-ut-ffiec-hmda,county,49045,Tooele County,"White, not Hispanic or Latino",Applications denied,72,
+us-ut-ffiec-hmda,county,49045,Tooele County,"White, not Hispanic or Latino",Denial rate (%),7.9,
+us-ut-ffiec-hmda,county,49047,Uintah County,All applicants,Applications decided,452,
+us-ut-ffiec-hmda,county,49047,Uintah County,All applicants,Loans made,373,
+us-ut-ffiec-hmda,county,49047,Uintah County,All applicants,Applications denied,55,
+us-ut-ffiec-hmda,county,49047,Uintah County,All applicants,Denial rate (%),12.2,
+us-ut-ffiec-hmda,county,49047,Uintah County,"American Indian or Alaska Native, not Hispanic or Latino",Applications decided,13,
+us-ut-ffiec-hmda,county,49047,Uintah County,"American Indian or Alaska Native, not Hispanic or Latino",Loans made,8,
+us-ut-ffiec-hmda,county,49047,Uintah County,"American Indian or Alaska Native, not Hispanic or Latino",Applications denied,,1 to 4 applications: exact count left out to protect applicants
+us-ut-ffiec-hmda,county,49047,Uintah County,"American Indian or Alaska Native, not Hispanic or Latino",Denial rate (%),,Fewer than 30 applications: too few for a fair rate
+us-ut-ffiec-hmda,county,49047,Uintah County,Applicants of different races or ethnicities,Applications decided,19,
+us-ut-ffiec-hmda,county,49047,Uintah County,Applicants of different races or ethnicities,Loans made,17,
+us-ut-ffiec-hmda,county,49047,Uintah County,Applicants of different races or ethnicities,Applications denied,,1 to 4 applications: exact count left out to protect applicants
+us-ut-ffiec-hmda,county,49047,Uintah County,Applicants of different races or ethnicities,Denial rate (%),,Fewer than 30 applications: too few for a fair rate
+us-ut-ffiec-hmda,county,49047,Uintah County,"Asian, not Hispanic or Latino",Applications decided,,1 to 4 applications: exact count left out to protect applicants
+us-ut-ffiec-hmda,county,49047,Uintah County,"Asian, not Hispanic or Latino",Loans made,,1 to 4 applications: exact count left out to protect applicants
+us-ut-ffiec-hmda,county,49047,Uintah County,"Asian, not Hispanic or Latino",Applications denied,0,
+us-ut-ffiec-hmda,county,49047,Uintah County,"Asian, not Hispanic or Latino",Denial rate (%),,Fewer than 30 applications: too few for a fair rate
+us-ut-ffiec-hmda,county,49047,Uintah County,Hispanic or Latino,Applications decided,22,
+us-ut-ffiec-hmda,county,49047,Uintah County,Hispanic or Latino,Loans made,17,
+us-ut-ffiec-hmda,county,49047,Uintah County,Hispanic or Latino,Applications denied,,1 to 4 applications: exact count left out to protect applicants
+us-ut-ffiec-hmda,county,49047,Uintah County,Hispanic or Latino,Denial rate (%),,Fewer than 30 applications: too few for a fair rate
+us-ut-ffiec-hmda,county,49047,Uintah County,"Native Hawaiian or Other Pacific Islander, not Hispanic or Latino",Applications decided,,1 to 4 applications: exact count left out to protect applicants
+us-ut-ffiec-hmda,county,49047,Uintah County,"Native Hawaiian or Other Pacific Islander, not Hispanic or Latino",Loans made,,1 to 4 applications: exact count left out to protect applicants
+us-ut-ffiec-hmda,county,49047,Uintah County,"Native Hawaiian or Other Pacific Islander, not Hispanic or Latino",Applications denied,0,
+us-ut-ffiec-hmda,county,49047,Uintah County,"Native Hawaiian or Other Pacific Islander, not Hispanic or Latino",Denial rate (%),,Fewer than 30 applications: too few for a fair rate
+us-ut-ffiec-hmda,county,49047,Uintah County,Race or ethnicity not reported,Applications decided,33,
+us-ut-ffiec-hmda,county,49047,Uintah County,Race or ethnicity not reported,Loans made,28,
+us-ut-ffiec-hmda,county,49047,Uintah County,Race or ethnicity not reported,Applications denied,,1 to 4 applications: exact count left out to protect applicants
+us-ut-ffiec-hmda,county,49047,Uintah County,Race or ethnicity not reported,Denial rate (%),,1 to 4 applications: exact count left out to protect applicants
+us-ut-ffiec-hmda,county,49047,Uintah County,"White, not Hispanic or Latino",Applications decided,362,
+us-ut-ffiec-hmda,county,49047,Uintah County,"White, not Hispanic or Latino",Loans made,300,
+us-ut-ffiec-hmda,county,49047,Uintah County,"White, not Hispanic or Latino",Applications denied,46,
+us-ut-ffiec-hmda,county,49047,Uintah County,"White, not Hispanic or Latino",Denial rate (%),12.7,
+us-ut-ffiec-hmda,county,49049,Utah County,All applicants,Applications decided,10215,
+us-ut-ffiec-hmda,county,49049,Utah County,All applicants,Loans made,9199,
+us-ut-ffiec-hmda,county,49049,Utah County,All applicants,Applications denied,752,
+us-ut-ffiec-hmda,county,49049,Utah County,All applicants,Denial rate (%),7.4,
+us-ut-ffiec-hmda,county,49049,Utah County,"2 or more minority races, not Hispanic or Latino",Applications decided,18,
+us-ut-ffiec-hmda,county,49049,Utah County,"2 or more minority races, not Hispanic or Latino",Loans made,17,
+us-ut-ffiec-hmda,county,49049,Utah County,"2 or more minority races, not Hispanic or Latino",Applications denied,0,
+us-ut-ffiec-hmda,county,49049,Utah County,"2 or more minority races, not Hispanic or Latino",Denial rate (%),,Fewer than 30 applications: too few for a fair rate
+us-ut-ffiec-hmda,county,49049,Utah County,"American Indian or Alaska Native, not Hispanic or Latino",Applications decided,27,
+us-ut-ffiec-hmda,county,49049,Utah County,"American Indian or Alaska Native, not Hispanic or Latino",Loans made,23,
+us-ut-ffiec-hmda,county,49049,Utah County,"American Indian or Alaska Native, not Hispanic or Latino",Applications denied,,1 to 4 applications: exact count left out to protect applicants
+us-ut-ffiec-hmda,county,49049,Utah County,"American Indian or Alaska Native, not Hispanic or Latino",Denial rate (%),,Fewer than 30 applications: too few for a fair rate
+us-ut-ffiec-hmda,county,49049,Utah County,Applicants of different races or ethnicities,Applications decided,765,
+us-ut-ffiec-hmda,county,49049,Utah County,Applicants of different races or ethnicities,Loans made,691,
+us-ut-ffiec-hmda,county,49049,Utah County,Applicants of different races or ethnicities,Applications denied,56,
+us-ut-ffiec-hmda,county,49049,Utah County,Applicants of different races or ethnicities,Denial rate (%),7.3,
+us-ut-ffiec-hmda,county,49049,Utah County,"Asian, not Hispanic or Latino",Applications decided,223,
+us-ut-ffiec-hmda,county,49049,Utah County,"Asian, not Hispanic or Latino",Loans made,192,
+us-ut-ffiec-hmda,county,49049,Utah County,"Asian, not Hispanic or Latino",Applications denied,20,
+us-ut-ffiec-hmda,county,49049,Utah County,"Asian, not Hispanic or Latino",Denial rate (%),9.0,
+us-ut-ffiec-hmda,county,49049,Utah County,"Black or African American, not Hispanic or Latino",Applications decided,44,
+us-ut-ffiec-hmda,county,49049,Utah County,"Black or African American, not Hispanic or Latino",Loans made,38,
+us-ut-ffiec-hmda,county,49049,Utah County,"Black or African American, not Hispanic or Latino",Applications denied,5,
+us-ut-ffiec-hmda,county,49049,Utah County,"Black or African American, not Hispanic or Latino",Denial rate (%),11.4,
+us-ut-ffiec-hmda,county,49049,Utah County,Hispanic or Latino,Applications decided,1457,
+us-ut-ffiec-hmda,county,49049,Utah County,Hispanic or Latino,Loans made,1241,
+us-ut-ffiec-hmda,county,49049,Utah County,Hispanic or Latino,Applications denied,189,
+us-ut-ffiec-hmda,county,49049,Utah County,Hispanic or Latino,Denial rate (%),13.0,
+us-ut-ffiec-hmda,county,49049,Utah County,"Native Hawaiian or Other Pacific Islander, not Hispanic or Latino",Applications decided,110,
+us-ut-ffiec-hmda,county,49049,Utah County,"Native Hawaiian or Other Pacific Islander, not Hispanic or Latino",Loans made,100,
+us-ut-ffiec-hmda,county,49049,Utah County,"Native Hawaiian or Other Pacific Islander, not Hispanic or Latino",Applications denied,9,
+us-ut-ffiec-hmda,county,49049,Utah County,"Native Hawaiian or Other Pacific Islander, not Hispanic or Latino",Denial rate (%),8.2,
+us-ut-ffiec-hmda,county,49049,Utah County,Race or ethnicity not reported,Applications decided,1055,
+us-ut-ffiec-hmda,county,49049,Utah County,Race or ethnicity not reported,Loans made,936,
+us-ut-ffiec-hmda,county,49049,Utah County,Race or ethnicity not reported,Applications denied,78,
+us-ut-ffiec-hmda,county,49049,Utah County,Race or ethnicity not reported,Denial rate (%),7.4,
+us-ut-ffiec-hmda,county,49049,Utah County,"White, not Hispanic or Latino",Applications decided,6516,
+us-ut-ffiec-hmda,county,49049,Utah County,"White, not Hispanic or Latino",Loans made,5961,
+us-ut-ffiec-hmda,county,49049,Utah County,"White, not Hispanic or Latino",Applications denied,392,
+us-ut-ffiec-hmda,county,49049,Utah County,"White, not Hispanic or Latino",Denial rate (%),6.0,
+us-ut-ffiec-hmda,county,49051,Wasatch County,All applicants,Applications decided,572,
+us-ut-ffiec-hmda,county,49051,Wasatch County,All applicants,Loans made,491,
+us-ut-ffiec-hmda,county,49051,Wasatch County,All applicants,Applications denied,57,
+us-ut-ffiec-hmda,county,49051,Wasatch County,All applicants,Denial rate (%),10.0,
+us-ut-ffiec-hmda,county,49051,Wasatch County,"American Indian or Alaska Native, not Hispanic or Latino",Applications decided,,1 to 4 applications: exact count left out to protect applicants
+us-ut-ffiec-hmda,county,49051,Wasatch County,"American Indian or Alaska Native, not Hispanic or Latino",Loans made,,1 to 4 applications: exact count left out to protect applicants
+us-ut-ffiec-hmda,county,49051,Wasatch County,"American Indian or Alaska Native, not Hispanic or Latino",Applications denied,0,
+us-ut-ffiec-hmda,county,49051,Wasatch County,"American Indian or Alaska Native, not Hispanic or Latino",Denial rate (%),,Fewer than 30 applications: too few for a fair rate
+us-ut-ffiec-hmda,county,49051,Wasatch County,Applicants of different races or ethnicities,Applications decided,26,
+us-ut-ffiec-hmda,county,49051,Wasatch County,Applicants of different races or ethnicities,Loans made,21,
+us-ut-ffiec-hmda,county,49051,Wasatch County,Applicants of different races or ethnicities,Applications denied,,1 to 4 applications: exact count left out to protect applicants
+us-ut-ffiec-hmda,county,49051,Wasatch County,Applicants of different races or ethnicities,Denial rate (%),,Fewer than 30 applications: too few for a fair rate
+us-ut-ffiec-hmda,county,49051,Wasatch County,"Asian, not Hispanic or Latino",Applications decided,6,
+us-ut-ffiec-hmda,county,49051,Wasatch County,"Asian, not Hispanic or Latino",Loans made,6,
+us-ut-ffiec-hmda,county,49051,Wasatch County,"Asian, not Hispanic or Latino",Applications denied,0,
+us-ut-ffiec-hmda,county,49051,Wasatch County,"Asian, not Hispanic or Latino",Denial rate (%),,Fewer than 30 applications: too few for a fair rate
+us-ut-ffiec-hmda,county,49051,Wasatch County,"Black or African American, not Hispanic or Latino",Applications decided,,1 to 4 applications: exact count left out to protect applicants
+us-ut-ffiec-hmda,county,49051,Wasatch County,"Black or African American, not Hispanic or Latino",Loans made,,1 to 4 applications: exact count left out to protect applicants
+us-ut-ffiec-hmda,county,49051,Wasatch County,"Black or African American, not Hispanic or Latino",Applications denied,0,
+us-ut-ffiec-hmda,county,49051,Wasatch County,"Black or African American, not Hispanic or Latino",Denial rate (%),,Fewer than 30 applications: too few for a fair rate
+us-ut-ffiec-hmda,county,49051,Wasatch County,Hispanic or Latino,Applications decided,56,
+us-ut-ffiec-hmda,county,49051,Wasatch County,Hispanic or Latino,Loans made,46,
+us-ut-ffiec-hmda,county,49051,Wasatch County,Hispanic or Latino,Applications denied,8,
+us-ut-ffiec-hmda,county,49051,Wasatch County,Hispanic or Latino,Denial rate (%),14.3,
+us-ut-ffiec-hmda,county,49051,Wasatch County,Race or ethnicity not reported,Applications decided,91,
+us-ut-ffiec-hmda,county,49051,Wasatch County,Race or ethnicity not reported,Loans made,76,
+us-ut-ffiec-hmda,county,49051,Wasatch County,Race or ethnicity not reported,Applications denied,12,
+us-ut-ffiec-hmda,county,49051,Wasatch County,Race or ethnicity not reported,Denial rate (%),13.2,
+us-ut-ffiec-hmda,county,49051,Wasatch County,"White, not Hispanic or Latino",Applications decided,391,
+us-ut-ffiec-hmda,county,49051,Wasatch County,"White, not Hispanic or Latino",Loans made,340,
+us-ut-ffiec-hmda,county,49051,Wasatch County,"White, not Hispanic or Latino",Applications denied,34,
+us-ut-ffiec-hmda,county,49051,Wasatch County,"White, not Hispanic or Latino",Denial rate (%),8.7,
+us-ut-ffiec-hmda,county,49053,Washington County,All applicants,Applications decided,3095,
+us-ut-ffiec-hmda,county,49053,Washington County,All applicants,Loans made,2769,
+us-ut-ffiec-hmda,county,49053,Washington County,All applicants,Applications denied,201,
+us-ut-ffiec-hmda,county,49053,Washington County,All applicants,Denial rate (%),6.5,
+us-ut-ffiec-hmda,county,49053,Washington County,"2 or more minority races, not Hispanic or Latino",Applications decided,,1 to 4 applications: exact count left out to protect applicants
+us-ut-ffiec-hmda,county,49053,Washington County,"2 or more minority races, not Hispanic or Latino",Loans made,,1 to 4 applications: exact count left out to protect applicants
+us-ut-ffiec-hmda,county,49053,Washington County,"2 or more minority races, not Hispanic or Latino",Applications denied,0,
+us-ut-ffiec-hmda,county,49053,Washington County,"2 or more minority races, not Hispanic or Latino",Denial rate (%),,Fewer than 30 applications: too few for a fair rate
+us-ut-ffiec-hmda,county,49053,Washington County,"American Indian or Alaska Native, not Hispanic or Latino",Applications decided,15,
+us-ut-ffiec-hmda,county,49053,Washington County,"American Indian or Alaska Native, not Hispanic or Latino",Loans made,11,
+us-ut-ffiec-hmda,county,49053,Washington County,"American Indian or Alaska Native, not Hispanic or Latino",Applications denied,,1 to 4 applications: exact count left out to protect applicants
+us-ut-ffiec-hmda,county,49053,Washington County,"American Indian or Alaska Native, not Hispanic or Latino",Denial rate (%),,Fewer than 30 applications: too few for a fair rate
+us-ut-ffiec-hmda,county,49053,Washington County,Applicants of different races or ethnicities,Applications decided,183,
+us-ut-ffiec-hmda,county,49053,Washington County,Applicants of different races or ethnicities,Loans made,161,
+us-ut-ffiec-hmda,county,49053,Washington County,Applicants of different races or ethnicities,Applications denied,18,
+us-ut-ffiec-hmda,county,49053,Washington County,Applicants of different races or ethnicities,Denial rate (%),9.8,
+us-ut-ffiec-hmda,county,49053,Washington County,"Asian, not Hispanic or Latino",Applications decided,22,
+us-ut-ffiec-hmda,county,49053,Washington County,"Asian, not Hispanic or Latino",Loans made,22,
+us-ut-ffiec-hmda,county,49053,Washington County,"Asian, not Hispanic or Latino",Applications denied,0,
+us-ut-ffiec-hmda,county,49053,Washington County,"Asian, not Hispanic or Latino",Denial rate (%),,Fewer than 30 applications: too few for a fair rate
+us-ut-ffiec-hmda,county,49053,Washington County,"Black or African American, not Hispanic or Latino",Applications decided,10,
+us-ut-ffiec-hmda,county,49053,Washington County,"Black or African American, not Hispanic or Latino",Loans made,9,
+us-ut-ffiec-hmda,county,49053,Washington County,"Black or African American, not Hispanic or Latino",Applications denied,,1 to 4 applications: exact count left out to protect applicants
+us-ut-ffiec-hmda,county,49053,Washington County,"Black or African American, not Hispanic or Latino",Denial rate (%),,Fewer than 30 applications: too few for a fair rate
+us-ut-ffiec-hmda,county,49053,Washington County,Hispanic or Latino,Applications decided,184,
+us-ut-ffiec-hmda,county,49053,Washington County,Hispanic or Latino,Loans made,157,
+us-ut-ffiec-hmda,county,49053,Washington County,Hispanic or Latino,Applications denied,23,
+us-ut-ffiec-hmda,county,49053,Washington County,Hispanic or Latino,Denial rate (%),12.5,
+us-ut-ffiec-hmda,county,49053,Washington County,"Native Hawaiian or Other Pacific Islander, not Hispanic or Latino",Applications decided,,1 to 4 applications: exact count left out to protect applicants
+us-ut-ffiec-hmda,county,49053,Washington County,"Native Hawaiian or Other Pacific Islander, not Hispanic or Latino",Loans made,,1 to 4 applications: exact count left out to protect applicants
+us-ut-ffiec-hmda,county,49053,Washington County,"Native Hawaiian or Other Pacific Islander, not Hispanic or Latino",Applications denied,0,
+us-ut-ffiec-hmda,county,49053,Washington County,"Native Hawaiian or Other Pacific Islander, not Hispanic or Latino",Denial rate (%),,Fewer than 30 applications: too few for a fair rate
+us-ut-ffiec-hmda,county,49053,Washington County,Race or ethnicity not reported,Applications decided,475,
+us-ut-ffiec-hmda,county,49053,Washington County,Race or ethnicity not reported,Loans made,420,
+us-ut-ffiec-hmda,county,49053,Washington County,Race or ethnicity not reported,Applications denied,32,
+us-ut-ffiec-hmda,county,49053,Washington County,Race or ethnicity not reported,Denial rate (%),6.7,
+us-ut-ffiec-hmda,county,49053,Washington County,"White, not Hispanic or Latino",Applications decided,2199,
+us-ut-ffiec-hmda,county,49053,Washington County,"White, not Hispanic or Latino",Loans made,1982,
+us-ut-ffiec-hmda,county,49053,Washington County,"White, not Hispanic or Latino",Applications denied,124,
+us-ut-ffiec-hmda,county,49053,Washington County,"White, not Hispanic or Latino",Denial rate (%),5.6,
+us-ut-ffiec-hmda,county,49055,Wayne County,All applicants,Applications decided,22,
+us-ut-ffiec-hmda,county,49055,Wayne County,All applicants,Loans made,15,
+us-ut-ffiec-hmda,county,49055,Wayne County,All applicants,Applications denied,5,
+us-ut-ffiec-hmda,county,49055,Wayne County,All applicants,Denial rate (%),,Fewer than 30 applications: too few for a fair rate
+us-ut-ffiec-hmda,county,49055,Wayne County,Race or ethnicity not reported,Applications decided,,1 to 4 applications: exact count left out to protect applicants
+us-ut-ffiec-hmda,county,49055,Wayne County,Race or ethnicity not reported,Loans made,,1 to 4 applications: exact count left out to protect applicants
+us-ut-ffiec-hmda,county,49055,Wayne County,Race or ethnicity not reported,Applications denied,0,
+us-ut-ffiec-hmda,county,49055,Wayne County,Race or ethnicity not reported,Denial rate (%),,Fewer than 30 applications: too few for a fair rate
+us-ut-ffiec-hmda,county,49055,Wayne County,"White, not Hispanic or Latino",Applications decided,20,
+us-ut-ffiec-hmda,county,49055,Wayne County,"White, not Hispanic or Latino",Loans made,13,
+us-ut-ffiec-hmda,county,49055,Wayne County,"White, not Hispanic or Latino",Applications denied,5,
+us-ut-ffiec-hmda,county,49055,Wayne County,"White, not Hispanic or Latino",Denial rate (%),,Fewer than 30 applications: too few for a fair rate
+us-ut-ffiec-hmda,county,49057,Weber County,All applicants,Applications decided,3865,
+us-ut-ffiec-hmda,county,49057,Weber County,All applicants,Loans made,3329,
+us-ut-ffiec-hmda,county,49057,Weber County,All applicants,Applications denied,346,
+us-ut-ffiec-hmda,county,49057,Weber County,All applicants,Denial rate (%),9.0,
+us-ut-ffiec-hmda,county,49057,Weber County,"2 or more minority races, not Hispanic or Latino",Applications decided,,1 to 4 applications: exact count left out to protect applicants
+us-ut-ffiec-hmda,county,49057,Weber County,"2 or more minority races, not Hispanic or Latino",Loans made,,1 to 4 applications: exact count left out to protect applicants
+us-ut-ffiec-hmda,county,49057,Weber County,"2 or more minority races, not Hispanic or Latino",Applications denied,,1 to 4 applications: exact count left out to protect applicants
+us-ut-ffiec-hmda,county,49057,Weber County,"2 or more minority races, not Hispanic or Latino",Denial rate (%),,Fewer than 30 applications: too few for a fair rate
+us-ut-ffiec-hmda,county,49057,Weber County,"American Indian or Alaska Native, not Hispanic or Latino",Applications decided,12,
+us-ut-ffiec-hmda,county,49057,Weber County,"American Indian or Alaska Native, not Hispanic or Latino",Loans made,12,
+us-ut-ffiec-hmda,county,49057,Weber County,"American Indian or Alaska Native, not Hispanic or Latino",Applications denied,0,
+us-ut-ffiec-hmda,county,49057,Weber County,"American Indian or Alaska Native, not Hispanic or Latino",Denial rate (%),,Fewer than 30 applications: too few for a fair rate
+us-ut-ffiec-hmda,county,49057,Weber County,Applicants of different races or ethnicities,Applications decided,276,
+us-ut-ffiec-hmda,county,49057,Weber County,Applicants of different races or ethnicities,Loans made,245,
+us-ut-ffiec-hmda,county,49057,Weber County,Applicants of different races or ethnicities,Applications denied,18,
+us-ut-ffiec-hmda,county,49057,Weber County,Applicants of different races or ethnicities,Denial rate (%),6.5,
+us-ut-ffiec-hmda,county,49057,Weber County,"Asian, not Hispanic or Latino",Applications decided,59,
+us-ut-ffiec-hmda,county,49057,Weber County,"Asian, not Hispanic or Latino",Loans made,53,
+us-ut-ffiec-hmda,county,49057,Weber County,"Asian, not Hispanic or Latino",Applications denied,,1 to 4 applications: exact count left out to protect applicants
+us-ut-ffiec-hmda,county,49057,Weber County,"Asian, not Hispanic or Latino",Denial rate (%),,1 to 4 applications: exact count left out to protect applicants
+us-ut-ffiec-hmda,county,49057,Weber County,"Black or African American, not Hispanic or Latino",Applications decided,26,
+us-ut-ffiec-hmda,county,49057,Weber County,"Black or African American, not Hispanic or Latino",Loans made,23,
+us-ut-ffiec-hmda,county,49057,Weber County,"Black or African American, not Hispanic or Latino",Applications denied,,1 to 4 applications: exact count left out to protect applicants
+us-ut-ffiec-hmda,county,49057,Weber County,"Black or African American, not Hispanic or Latino",Denial rate (%),,Fewer than 30 applications: too few for a fair rate
+us-ut-ffiec-hmda,county,49057,Weber County,Hispanic or Latino,Applications decided,550,
+us-ut-ffiec-hmda,county,49057,Weber County,Hispanic or Latino,Loans made,420,
+us-ut-ffiec-hmda,county,49057,Weber County,Hispanic or Latino,Applications denied,88,
+us-ut-ffiec-hmda,county,49057,Weber County,Hispanic or Latino,Denial rate (%),16.0,
+us-ut-ffiec-hmda,county,49057,Weber County,"Native Hawaiian or Other Pacific Islander, not Hispanic or Latino",Applications decided,6,
+us-ut-ffiec-hmda,county,49057,Weber County,"Native Hawaiian or Other Pacific Islander, not Hispanic or Latino",Loans made,6,
+us-ut-ffiec-hmda,county,49057,Weber County,"Native Hawaiian or Other Pacific Islander, not Hispanic or Latino",Applications denied,0,
+us-ut-ffiec-hmda,county,49057,Weber County,"Native Hawaiian or Other Pacific Islander, not Hispanic or Latino",Denial rate (%),,Fewer than 30 applications: too few for a fair rate
+us-ut-ffiec-hmda,county,49057,Weber County,Race or ethnicity not reported,Applications decided,431,
+us-ut-ffiec-hmda,county,49057,Weber County,Race or ethnicity not reported,Loans made,375,
+us-ut-ffiec-hmda,county,49057,Weber County,Race or ethnicity not reported,Applications denied,43,
+us-ut-ffiec-hmda,county,49057,Weber County,Race or ethnicity not reported,Denial rate (%),10.0,
+us-ut-ffiec-hmda,county,49057,Weber County,"White, not Hispanic or Latino",Applications decided,2502,
+us-ut-ffiec-hmda,county,49057,Weber County,"White, not Hispanic or Latino",Loans made,2193,
+us-ut-ffiec-hmda,county,49057,Weber County,"White, not Hispanic or Latino",Applications denied,190,
+us-ut-ffiec-hmda,county,49057,Weber County,"White, not Hispanic or Latino",Denial rate (%),7.6,

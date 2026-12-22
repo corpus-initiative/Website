@@ -1,7 +1,8 @@
 id: us-wy-nces-ccd
-title: Wyoming public school enrollment by race and ethnicity, every school (NCES Common Core of Data)
-description: Student counts for every Wyoming public school and district by grade, race and ethnicity and sex, plus school
-  locations and free or reduced-price lunch eligibility, from the U.S. Department of Education's Common Core of Data.
+title: Wyoming public school enrollment by race and ethnicity, by district (NCES Common Core of Data, 2024-25)
+description: How many students of each race and ethnicity attend Wyoming public schools, for the state and every school district
+  and charter agency, from the U.S. Department of Education's Common Core of Data. The state figures are also split by grade
+  and by sex. The owner's files go down to each school.
 layers:
 - education
 groups:
@@ -19,11 +20,10 @@ geography:
   levels:
   - state
   - district
-  - school
 time:
-  start: '1986'
+  start: '2024'
   end: '2025'
-  vintage: 2024-25 CCD universe files with enrollment by grade, race/ethnicity and sex (posted December 30, 2025)
+  vintage: School year 2024-25, counts as of July 30, 2025 (released December 2025). The owner's files go back to 1986.
   update_frequency: yearly
   published: '2025-12-30'
 owner:
@@ -40,16 +40,28 @@ license:
     published, linked to, or otherwise used without IES' permission. Credit the U.S. Department of Education, Institute of
     Education Sciences.
 distribution:
-  mode: link-only
+  mode: mirror
   access_url: https://nces.ed.gov/ccd/files.asp
+  fetch_script: tools/fetch_nces_ccd.py
+  files:
+  - path: data/enrollment.csv
+    format: text/csv
+    description: One row per place and group, with the number of students enrolled. State rows are also split by grade and by sex.
 source_url: https://nces.ed.gov/ccd/
 citation:
   text: U.S. Department of Education, National Center for Education Statistics. Common Core of Data (CCD), Public Elementary/Secondary
-    School Universe Survey, Wyoming, {year}. Retrieved {retrieved} from https://nces.ed.gov/ccd/
-  retrieved: null
+    School Universe Survey, Wyoming, 2024-25. Retrieved {retrieved} from https://nces.ed.gov/ccd/
+  retrieved: "2026-12-22"
 caveats:
-- Small counts can be suppressed or perturbed to protect student privacy.
-- Linked, not copied yet. Free to copy (public domain); a fetch script will mirror it into data/.
+- The owner reports girls and boys separately. Each group's total is the sum of the two, added up by the Corpus Initiative.
+- Schools run by the federal Bureau of Indian Education are not in the state figures. The owner counts them as a separate system,
+  so the American Indian or Alaska Native figures leave those students out.
+- Where the owner withheld a figure, the row is blank and the note column says so. In some states the district figures add up to
+  slightly less than the state figure.
+- Race and ethnicity are as reported by schools. Hispanic or Latino students are counted once, under that group, whatever their race.
+- Each state decides which prekindergarten students it counts, so compare states with care.
+- To protect students, district figures of 1 to 4 are left blank with a note, and figures for single schools are not copied here.
+  The owner's files have both.
 keywords:
 - Wyoming
 - schools
@@ -58,9 +70,9 @@ keywords:
 - NCES
 - race
 - ethnicity
-status: seeded
+status: mirrored
 checked:
-  date: '2026-12-19'
+  date: '2026-12-22'
   by: Claude (agent)
-  what: 'Copied on 2026-12-19 from the matching Utah card: same national source, owner and license. The data stays with the
-    owner; use the owner''s tool and filter to Wyoming.'
+  what: Read the IES permission statement (public domain, credit requested). Pulled the 2024-25 state and district files and
+    checked that the groups add up to the published total for the state and for every district with nothing withheld.

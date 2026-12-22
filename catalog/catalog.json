@@ -885,7 +885,7 @@
     },
     {
       "id": "us-ut-nces-ccd",
-      "title": "Utah public school enrollment by race and ethnicity, every school (NCES Common Core of Data)",
+      "title": "Utah public school enrollment by race and ethnicity, by district (NCES Common Core of Data, 2024-25)",
       "owner": "National Center for Education Statistics",
       "layers": [
         "education"
@@ -903,22 +903,21 @@
       "place": "Utah",
       "levels": [
         "state",
-        "district",
-        "school"
+        "district"
       ],
-      "time": "1986-2025",
+      "time": "2024-2025",
       "published": "2025-12-30",
-      "pulled": "",
-      "checked": "2026-12-18",
+      "pulled": "2026-12-22",
+      "checked": "2026-12-22",
       "license": "LicenseRef-US-Government-Public-Domain",
       "license_url": "https://nces.ed.gov/help",
       "redistribution": "allowed",
-      "mode": "link-only",
-      "status": "seeded",
+      "mode": "mirror",
+      "status": "mirrored",
       "source_url": "https://nces.ed.gov/ccd/",
       "page": "https://corpusinitiative.com/datasets/us/ut/nces-ccd-school-enrollment/",
       "path": "datasets/us/ut/nces-ccd-school-enrollment",
-      "citation": "U.S. Department of Education, National Center for Education Statistics. Common Core of Data (CCD), Public Elementary/Secondary School Universe Survey, Utah, {year}. Retrieved [date of retrieval] from https://nces.ed.gov/ccd/. Accessed via the Corpus Initiative, ID us-ut-nces-ccd."
+      "citation": "U.S. Department of Education, National Center for Education Statistics. Common Core of Data (CCD), Public Elementary/Secondary School Universe Survey, Utah, 2024-25. Retrieved 2026-12-22 from https://nces.ed.gov/ccd/. Accessed via the Corpus Initiative, ID us-ut-nces-ccd."
     },
     {
       "id": "us-ut-ugrc-county-boundaries",
@@ -1798,7 +1797,7 @@
     },
     {
       "id": "us-az-nces-ccd",
-      "title": "Arizona public school enrollment by race and ethnicity, every school (NCES Common Core of Data)",
+      "title": "Arizona public school enrollment by race and ethnicity, by district (NCES Common Core of Data, 2024-25)",
       "owner": "National Center for Education Statistics",
       "layers": [
         "education"
@@ -1816,22 +1815,21 @@
       "place": "Arizona",
       "levels": [
         "state",
-        "district",
-        "school"
+        "district"
       ],
-      "time": "1986-2025",
+      "time": "2024-2025",
       "published": "2025-12-30",
-      "pulled": "",
-      "checked": "2026-12-19",
+      "pulled": "2026-12-22",
+      "checked": "2026-12-22",
       "license": "LicenseRef-US-Government-Public-Domain",
       "license_url": "https://nces.ed.gov/help",
       "redistribution": "allowed",
-      "mode": "link-only",
-      "status": "seeded",
+      "mode": "mirror",
+      "status": "mirrored",
       "source_url": "https://nces.ed.gov/ccd/",
       "page": "https://corpusinitiative.com/datasets/us/az/nces-ccd-school-enrollment/",
       "path": "datasets/us/az/nces-ccd-school-enrollment",
-      "citation": "U.S. Department of Education, National Center for Education Statistics. Common Core of Data (CCD), Public Elementary/Secondary School Universe Survey, Arizona, {year}. Retrieved [date of retrieval] from https://nces.ed.gov/ccd/. Accessed via the Corpus Initiative, ID us-az-nces-ccd."
+      "citation": "U.S. Department of Education, National Center for Education Statistics. Common Core of Data (CCD), Public Elementary/Secondary School Universe Survey, Arizona, 2024-25. Retrieved 2026-12-22 from https://nces.ed.gov/ccd/. Accessed via the Corpus Initiative, ID us-az-nces-ccd."
     },
     {
       "id": "us-az-usda-agcensus-2022-race",
@@ -2680,7 +2678,7 @@
     },
     {
       "id": "us-co-nces-ccd",
-      "title": "Colorado public school enrollment by race and ethnicity, every school (NCES Common Core of Data)",
+      "title": "Colorado public school enrollment by race and ethnicity, by district (NCES Common Core of Data, 2024-25)",
       "owner": "National Center for Education Statistics",
       "layers": [
         "education"
@@ -2698,22 +2696,21 @@
       "place": "Colorado",
       "levels": [
         "state",
-        "district",
-        "school"
+        "district"
       ],
-      "time": "1986-2025",
+      "time": "2024-2025",
       "published": "2025-12-30",
-      "pulled": "",
-      "checked": "2026-12-19",
+      "pulled": "2026-12-22",
+      "checked": "2026-12-22",
       "license": "LicenseRef-US-Government-Public-Domain",
       "license_url": "https://nces.ed.gov/help",
       "redistribution": "allowed",
-      "mode": "link-only",
-      "status": "seeded",
+      "mode": "mirror",
+      "status": "mirrored",
       "source_url": "https://nces.ed.gov/ccd/",
       "page": "https://corpusinitiative.com/datasets/us/co/nces-ccd-school-enrollment/",
       "path": "datasets/us/co/nces-ccd-school-enrollment",
-      "citation": "U.S. Department of Education, National Center for Education Statistics. Common Core of Data (CCD), Public Elementary/Secondary School Universe Survey, Colorado, {year}. Retrieved [date of retrieval] from https://nces.ed.gov/ccd/. Accessed via the Corpus Initiative, ID us-co-nces-ccd."
+      "citation": "U.S. Department of Education, National Center for Education Statistics. Common Core of Data (CCD), Public Elementary/Secondary School Universe Survey, Colorado, 2024-25. Retrieved 2026-12-22 from https://nces.ed.gov/ccd/. Accessed via the Corpus Initiative, ID us-co-nces-ccd."
     },
     {
       "id": "us-co-usda-agcensus-2022-race",
@@ -3562,7 +3559,7 @@
     },
     {
       "id": "us-id-nces-ccd",
-      "title": "Idaho public school enrollment by race and ethnicity, every school (NCES Common Core of Data)",
+      "title": "Idaho public school enrollment by race and ethnicity, by district (NCES Common Core of Data, 2024-25)",
       "owner": "National Center for Education Statistics",
       "layers": [
         "education"
@@ -3580,22 +3577,21 @@
       "place": "Idaho",
       "levels": [
         "state",
-        "district",
-        "school"
+        "district"
       ],
-      "time": "1986-2025",
+      "time": "2024-2025",
       "published": "2025-12-30",
-      "pulled": "",
-      "checked": "2026-12-19",
+      "pulled": "2026-12-22",
+      "checked": "2026-12-22",
       "license": "LicenseRef-US-Government-Public-Domain",
       "license_url": "https://nces.ed.gov/help",
       "redistribution": "allowed",
-      "mode": "link-only",
-      "status": "seeded",
+      "mode": "mirror",
+      "status": "mirrored",
       "source_url": "https://nces.ed.gov/ccd/",
       "page": "https://corpusinitiative.com/datasets/us/id/nces-ccd-school-enrollment/",
       "path": "datasets/us/id/nces-ccd-school-enrollment",
-      "citation": "U.S. Department of Education, National Center for Education Statistics. Common Core of Data (CCD), Public Elementary/Secondary School Universe Survey, Idaho, {year}. Retrieved [date of retrieval] from https://nces.ed.gov/ccd/. Accessed via the Corpus Initiative, ID us-id-nces-ccd."
+      "citation": "U.S. Department of Education, National Center for Education Statistics. Common Core of Data (CCD), Public Elementary/Secondary School Universe Survey, Idaho, 2024-25. Retrieved 2026-12-22 from https://nces.ed.gov/ccd/. Accessed via the Corpus Initiative, ID us-id-nces-ccd."
     },
     {
       "id": "us-id-usda-agcensus-2022-race",
@@ -4444,7 +4440,7 @@
     },
     {
       "id": "us-wy-nces-ccd",
-      "title": "Wyoming public school enrollment by race and ethnicity, every school (NCES Common Core of Data)",
+      "title": "Wyoming public school enrollment by race and ethnicity, by district (NCES Common Core of Data, 2024-25)",
       "owner": "National Center for Education Statistics",
       "layers": [
         "education"
@@ -4462,22 +4458,21 @@
       "place": "Wyoming",
       "levels": [
         "state",
-        "district",
-        "school"
+        "district"
       ],
-      "time": "1986-2025",
+      "time": "2024-2025",
       "published": "2025-12-30",
-      "pulled": "",
-      "checked": "2026-12-19",
+      "pulled": "2026-12-22",
+      "checked": "2026-12-22",
       "license": "LicenseRef-US-Government-Public-Domain",
       "license_url": "https://nces.ed.gov/help",
       "redistribution": "allowed",
-      "mode": "link-only",
-      "status": "seeded",
+      "mode": "mirror",
+      "status": "mirrored",
       "source_url": "https://nces.ed.gov/ccd/",
       "page": "https://corpusinitiative.com/datasets/us/wy/nces-ccd-school-enrollment/",
       "path": "datasets/us/wy/nces-ccd-school-enrollment",
-      "citation": "U.S. Department of Education, National Center for Education Statistics. Common Core of Data (CCD), Public Elementary/Secondary School Universe Survey, Wyoming, {year}. Retrieved [date of retrieval] from https://nces.ed.gov/ccd/. Accessed via the Corpus Initiative, ID us-wy-nces-ccd."
+      "citation": "U.S. Department of Education, National Center for Education Statistics. Common Core of Data (CCD), Public Elementary/Secondary School Universe Survey, Wyoming, 2024-25. Retrieved 2026-12-22 from https://nces.ed.gov/ccd/. Accessed via the Corpus Initiative, ID us-wy-nces-ccd."
     },
     {
       "id": "us-wy-usda-agcensus-2022-race",

@@ -7,8 +7,8 @@
   "@type": "Dataset",
   "@id": "https://corpusinitiative.com/datasets/us/az/nces-ccd-school-enrollment/",
   "identifier": "us-az-nces-ccd",
-  "name": "Arizona public school enrollment by race and ethnicity, every school (NCES Common Core of Data)",
-  "description": "Student counts for every Arizona public school and district by grade, race and ethnicity and sex, plus school locations and free or reduced-price lunch eligibility, from the U.S. Department of Education's Common Core of Data.",
+  "name": "Arizona public school enrollment by race and ethnicity, by district (NCES Common Core of Data, 2024-25)",
+  "description": "How many students of each race and ethnicity attend Arizona public schools, for the state and every school district and charter agency, from the U.S. Department of Education's Common Core of Data. The state figures are also split by grade and by sex. The owner's files go down to each school.",
   "url": "https://corpusinitiative.com/datasets/us/az/nces-ccd-school-enrollment/",
   "sameAs": "https://nces.ed.gov/ccd/",
   "isBasedOn": "https://nces.ed.gov/ccd/",
@@ -27,8 +27,8 @@
     "url": "https://corpusinitiative.com"
   },
   "license": "https://nces.ed.gov/help",
-  "citation": "U.S. Department of Education, National Center for Education Statistics. Common Core of Data (CCD), Public Elementary/Secondary School Universe Survey, Arizona, {year}. Retrieved [date of retrieval] from https://nces.ed.gov/ccd/. Accessed via the Corpus Initiative, ID us-az-nces-ccd.",
-  "creditText": "U.S. Department of Education, National Center for Education Statistics. Common Core of Data (CCD), Public Elementary/Secondary School Universe Survey, Arizona, {year}. Retrieved [date of retrieval] from https://nces.ed.gov/ccd/. Accessed via the Corpus Initiative, ID us-az-nces-ccd.",
+  "citation": "U.S. Department of Education, National Center for Education Statistics. Common Core of Data (CCD), Public Elementary/Secondary School Universe Survey, Arizona, 2024-25. Retrieved 2026-12-22 from https://nces.ed.gov/ccd/. Accessed via the Corpus Initiative, ID us-az-nces-ccd.",
+  "creditText": "U.S. Department of Education, National Center for Education Statistics. Common Core of Data (CCD), Public Elementary/Secondary School Universe Survey, Arizona, 2024-25. Retrieved 2026-12-22 from https://nces.ed.gov/ccd/. Accessed via the Corpus Initiative, ID us-az-nces-ccd.",
   "keywords": [
     "Arizona",
     "schools",
@@ -51,17 +51,17 @@
     "name": "Arizona",
     "identifier": "US-AZ"
   },
-  "temporalCoverage": "1986/2025",
+  "temporalCoverage": "2024/2025",
   "datePublished": "2025-12-30",
+  "dateModified": "2026-12-22",
   "isAccessibleForFree": true,
   "dct:conformsTo": "http://mlcommons.org/croissant/1.0",
-  "cr:citeAs": "U.S. Department of Education, National Center for Education Statistics. Common Core of Data (CCD), Public Elementary/Secondary School Universe Survey, Arizona, {year}. Retrieved [date of retrieval] from https://nces.ed.gov/ccd/. Accessed via the Corpus Initiative, ID us-az-nces-ccd.",
+  "cr:citeAs": "U.S. Department of Education, National Center for Education Statistics. Common Core of Data (CCD), Public Elementary/Secondary School Universe Survey, Arizona, 2024-25. Retrieved 2026-12-22 from https://nces.ed.gov/ccd/. Accessed via the Corpus Initiative, ID us-az-nces-ccd.",
   "distribution": [
     {
       "@type": "DataDownload",
-      "contentUrl": "https://nces.ed.gov/ccd/files.asp",
-      "encodingFormat": "text/html",
-      "description": "Hosted by the owner (link-only)"
+      "contentUrl": "https://corpusinitiative.com/datasets/us/az/nces-ccd-school-enrollment/data/enrollment.csv",
+      "encodingFormat": "text/csv"
     }
   ]
 }

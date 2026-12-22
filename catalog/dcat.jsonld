@@ -483,7 +483,7 @@
       "@id": "https://corpusinitiative.com/datasets/us/ut/nces-ccd-school-enrollment/",
       "@type": "dcat:Dataset",
       "dct:identifier": "us-ut-nces-ccd",
-      "dct:title": "Utah public school enrollment by race and ethnicity, every school (NCES Common Core of Data)",
+      "dct:title": "Utah public school enrollment by race and ethnicity, by district (NCES Common Core of Data, 2024-25)",
       "dct:publisher": "National Center for Education Statistics",
       "dct:license": "https://nces.ed.gov/help",
       "dct:source": "https://nces.ed.gov/ccd/",
@@ -496,7 +496,7 @@
         "race",
         "ethnicity"
       ],
-      "dct:bibliographicCitation": "U.S. Department of Education, National Center for Education Statistics. Common Core of Data (CCD), Public Elementary/Secondary School Universe Survey, Utah, {year}. Retrieved [date of retrieval] from https://nces.ed.gov/ccd/. Accessed via the Corpus Initiative, ID us-ut-nces-ccd."
+      "dct:bibliographicCitation": "U.S. Department of Education, National Center for Education Statistics. Common Core of Data (CCD), Public Elementary/Secondary School Universe Survey, Utah, 2024-25. Retrieved 2026-12-22 from https://nces.ed.gov/ccd/. Accessed via the Corpus Initiative, ID us-ut-nces-ccd."
     },
     {
       "@id": "https://corpusinitiative.com/datasets/us/ut/ugrc-county-boundaries/",
@@ -975,7 +975,7 @@
       "@id": "https://corpusinitiative.com/datasets/us/az/nces-ccd-school-enrollment/",
       "@type": "dcat:Dataset",
       "dct:identifier": "us-az-nces-ccd",
-      "dct:title": "Arizona public school enrollment by race and ethnicity, every school (NCES Common Core of Data)",
+      "dct:title": "Arizona public school enrollment by race and ethnicity, by district (NCES Common Core of Data, 2024-25)",
       "dct:publisher": "National Center for Education Statistics",
       "dct:license": "https://nces.ed.gov/help",
       "dct:source": "https://nces.ed.gov/ccd/",
@@ -988,7 +988,7 @@
         "race",
         "ethnicity"
       ],
-      "dct:bibliographicCitation": "U.S. Department of Education, National Center for Education Statistics. Common Core of Data (CCD), Public Elementary/Secondary School Universe Survey, Arizona, {year}. Retrieved [date of retrieval] from https://nces.ed.gov/ccd/. Accessed via the Corpus Initiative, ID us-az-nces-ccd."
+      "dct:bibliographicCitation": "U.S. Department of Education, National Center for Education Statistics. Common Core of Data (CCD), Public Elementary/Secondary School Universe Survey, Arizona, 2024-25. Retrieved 2026-12-22 from https://nces.ed.gov/ccd/. Accessed via the Corpus Initiative, ID us-az-nces-ccd."
     },
     {
       "@id": "https://corpusinitiative.com/datasets/us/az/usda-agcensus-2022-producer-race/",
@@ -1449,7 +1449,7 @@
       "@id": "https://corpusinitiative.com/datasets/us/co/nces-ccd-school-enrollment/",
       "@type": "dcat:Dataset",
       "dct:identifier": "us-co-nces-ccd",
-      "dct:title": "Colorado public school enrollment by race and ethnicity, every school (NCES Common Core of Data)",
+      "dct:title": "Colorado public school enrollment by race and ethnicity, by district (NCES Common Core of Data, 2024-25)",
       "dct:publisher": "National Center for Education Statistics",
       "dct:license": "https://nces.ed.gov/help",
       "dct:source": "https://nces.ed.gov/ccd/",
@@ -1462,7 +1462,7 @@
         "race",
         "ethnicity"
       ],
-      "dct:bibliographicCitation": "U.S. Department of Education, National Center for Education Statistics. Common Core of Data (CCD), Public Elementary/Secondary School Universe Survey, Colorado, {year}. Retrieved [date of retrieval] from https://nces.ed.gov/ccd/. Accessed via the Corpus Initiative, ID us-co-nces-ccd."
+      "dct:bibliographicCitation": "U.S. Department of Education, National Center for Education Statistics. Common Core of Data (CCD), Public Elementary/Secondary School Universe Survey, Colorado, 2024-25. Retrieved 2026-12-22 from https://nces.ed.gov/ccd/. Accessed via the Corpus Initiative, ID us-co-nces-ccd."
     },
     {
       "@id": "https://corpusinitiative.com/datasets/us/co/usda-agcensus-2022-producer-race/",
@@ -1923,7 +1923,7 @@
       "@id": "https://corpusinitiative.com/datasets/us/id/nces-ccd-school-enrollment/",
       "@type": "dcat:Dataset",
       "dct:identifier": "us-id-nces-ccd",
-      "dct:title": "Idaho public school enrollment by race and ethnicity, every school (NCES Common Core of Data)",
+      "dct:title": "Idaho public school enrollment by race and ethnicity, by district (NCES Common Core of Data, 2024-25)",
       "dct:publisher": "National Center for Education Statistics",
       "dct:license": "https://nces.ed.gov/help",
       "dct:source": "https://nces.ed.gov/ccd/",
@@ -1936,7 +1936,7 @@
         "race",
         "ethnicity"
       ],
-      "dct:bibliographicCitation": "U.S. Department of Education, National Center for Education Statistics. Common Core of Data (CCD), Public Elementary/Secondary School Universe Survey, Idaho, {year}. Retrieved [date of retrieval] from https://nces.ed.gov/ccd/. Accessed via the Corpus Initiative, ID us-id-nces-ccd."
+      "dct:bibliographicCitation": "U.S. Department of Education, National Center for Education Statistics. Common Core of Data (CCD), Public Elementary/Secondary School Universe Survey, Idaho, 2024-25. Retrieved 2026-12-22 from https://nces.ed.gov/ccd/. Accessed via the Corpus Initiative, ID us-id-nces-ccd."
     },
     {
       "@id": "https://corpusinitiative.com/datasets/us/id/usda-agcensus-2022-producer-race/",
@@ -2397,7 +2397,7 @@
       "@id": "https://corpusinitiative.com/datasets/us/wy/nces-ccd-school-enrollment/",
       "@type": "dcat:Dataset",
       "dct:identifier": "us-wy-nces-ccd",
-      "dct:title": "Wyoming public school enrollment by race and ethnicity, every school (NCES Common Core of Data)",
+      "dct:title": "Wyoming public school enrollment by race and ethnicity, by district (NCES Common Core of Data, 2024-25)",
       "dct:publisher": "National Center for Education Statistics",
       "dct:license": "https://nces.ed.gov/help",
       "dct:source": "https://nces.ed.gov/ccd/",
@@ -2410,7 +2410,7 @@
         "race",
         "ethnicity"
       ],
-      "dct:bibliographicCitation": "U.S. Department of Education, National Center for Education Statistics. Common Core of Data (CCD), Public Elementary/Secondary School Universe Survey, Wyoming, {year}. Retrieved [date of retrieval] from https://nces.ed.gov/ccd/. Accessed via the Corpus Initiative, ID us-wy-nces-ccd."
+      "dct:bibliographicCitation": "U.S. Department of Education, National Center for Education Statistics. Common Core of Data (CCD), Public Elementary/Secondary School Universe Survey, Wyoming, 2024-25. Retrieved 2026-12-22 from https://nces.ed.gov/ccd/. Accessed via the Corpus Initiative, ID us-wy-nces-ccd."
     },
     {
       "@id": "https://corpusinitiative.com/datasets/us/wy/usda-agcensus-2022-producer-race/",

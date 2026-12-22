@@ -1,7 +1,7 @@
 {
   "name": "us-ut-nces-ccd",
-  "title": "Utah public school enrollment by race and ethnicity, every school (NCES Common Core of Data)",
-  "description": "Student counts for every Utah public school and district by grade, race and ethnicity and sex, plus school locations and free or reduced-price lunch eligibility, from the U.S. Department of Education's Common Core of Data.",
+  "title": "Utah public school enrollment by race and ethnicity, by district (NCES Common Core of Data, 2024-25)",
+  "description": "How many students of each race and ethnicity attend Utah public schools, for the state and every school district and charter agency, from the U.S. Department of Education's Common Core of Data. The state figures are also split by grade and by sex. The owner's files go down to each school.",
   "homepage": "https://corpusinitiative.com/datasets/us/ut/nces-ccd-school-enrollment/",
   "licenses": [
     {
@@ -16,7 +16,7 @@
       "path": "https://nces.ed.gov/ccd/"
     }
   ],
-  "citation": "U.S. Department of Education, National Center for Education Statistics. Common Core of Data (CCD), Public Elementary/Secondary School Universe Survey, Utah, {year}. Retrieved [date of retrieval] from https://nces.ed.gov/ccd/. Accessed via the Corpus Initiative, ID us-ut-nces-ccd.",
+  "citation": "U.S. Department of Education, National Center for Education Statistics. Common Core of Data (CCD), Public Elementary/Secondary School Universe Survey, Utah, 2024-25. Retrieved 2026-12-22 from https://nces.ed.gov/ccd/. Accessed via the Corpus Initiative, ID us-ut-nces-ccd.",
   "keywords": [
     "Utah",
     "schools",
@@ -26,5 +26,12 @@
     "race",
     "ethnicity"
   ],
-  "resources": []
+  "resources": [
+    {
+      "name": "enrollment",
+      "path": "data/enrollment.csv",
+      "mediatype": "text/csv",
+      "description": "One row per place and group, with the number of students enrolled. State rows are also split by grade and by sex."
+    }
+  ]
 }

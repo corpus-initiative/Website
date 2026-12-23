@@ -107,3 +107,70 @@
   };
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', initFilters); else initFilters();
 }
+
+/* Hero "living field" (2026-12-22): a fine dot screen with slow sky, sand and coral auras.
+   Drawn live: a small colour map is computed each frame, scaled up and masked by a dot pattern. */
+(function () {
+  const cv = document.getElementById('herofield');
+  if (!cv) return;
+  const ctx = cv.getContext('2d'), hero = cv.closest('.hero');
+  const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const STEP = 6;
+  let W, H, dpr, gw, gh, low, lx, img, dots, buf, bx, raf = 0, t0 = 0, visible = true;
+  const mouse = {x: .75, y: .5, on: false}, m = {x: .75, y: .5};
+  const blobs = [{x:.8, y:.4, r:.27, sx:.00011, sy:.00017, h:1.15}, {x:.62, y:.72, r:.21, sx:.00016, sy:.00009, h:.85},
+                 {x:.95, y:.18, r:.18, sx:.00008, sy:.00013, h:.75}, {x:.35, y:.85, r:.16, sx:.00013, sy:.0001, h:.6}];
+  const mk = (w, h) => Object.assign(document.createElement('canvas'), {width: w, height: h});
+  function setup() {
+    const r = hero.getBoundingClientRect();
+    dpr = Math.min(2, devicePixelRatio || 1); W = Math.max(1, Math.round(r.width)); H = Math.max(1, Math.round(r.height));
+    cv.width = W * dpr; cv.height = H * dpr;
+    gw = Math.ceil(W / STEP); gh = Math.ceil(H / STEP);
+    low = mk(gw, gh); lx = low.getContext('2d'); img = lx.createImageData(gw, gh);
+    const pc = mk(STEP * dpr, STEP * dpr), px = pc.getContext('2d');
+    px.fillStyle = '#fff'; px.beginPath(); px.arc(STEP / 2 * dpr, STEP / 2 * dpr, 1.05 * dpr, 0, 6.283); px.fill();
+    dots = mk(W * dpr, H * dpr); const dx = dots.getContext('2d'); dx.fillStyle = dx.createPattern(pc, 'repeat'); dx.fillRect(0, 0, W * dpr, H * dpr);
+    buf = mk(W * dpr, H * dpr); bx = buf.getContext('2d');
+  }
+  function frame(t) {
+    const d = img.data, ph = W < 760, asp = W / H;
+    if (mouse.on) { m.x += (mouse.x - m.x) * .06; m.y += (mouse.y - m.y) * .06; }
+    const bl = blobs.map((b, i) => ({x: (ph ? .6 : b.x * .85) + Math.sin(t * b.sx * 1.6 + i * 2) * .16, y: b.y + Math.cos(t * b.sy * 1.4 + i) * .2, r: b.r * (ph ? 1.5 : 1), h: b.h}));
+    bl.push({x: m.x, y: m.y, r: .1, h: mouse.on ? .55 : 0});
+    for (let j = 0; j < gh; j++) for (let i = 0; i < gw; i++) {
+      const u = i / gw, v = j / gh; let e = 0;
+      for (const b of bl) { const ex = (u - b.x) * asp, ey = v - b.y; e += b.h * Math.exp(-(ex * ex + ey * ey) / (b.r * b.r)); }
+      e += .06 * Math.sin(u * 13 + t / 1300) * Math.sin(v * 9 - t / 1700);
+      e = Math.max(0, Math.min(1.2, e));
+      let c;
+      if (e < .35) { const k = e / .35; c = [60 + 51 * k, 120 + 62 * k, 200 + 40 * k]; }
+      else if (e < .7) { const k = (e - .35) / .35; c = [111 + 144 * k, 182 + 26 * k, 240 - 70 * k]; }
+      else if (e < .95) { const k = (e - .7) / .25; c = [255, 208 - 98 * k, 170 - 80 * k]; }
+      else { const k = Math.min(1, (e - .95) / .25); c = [255, 110 + 130 * k, 90 + 130 * k]; }
+      const o = (j * gw + i) * 4; d[o] = c[0]; d[o + 1] = c[1]; d[o + 2] = c[2]; d[o + 3] = Math.min(255, 340 * e ** 1.5) * (ph ? .6 : 1);
+    }
+    lx.putImageData(img, 0, 0);
+    bx.globalCompositeOperation = 'source-over'; bx.clearRect(0, 0, W * dpr, H * dpr);
+    bx.drawImage(low, 0, 0, W * dpr, H * dpr);
+    bx.globalCompositeOperation = 'destination-in'; bx.drawImage(dots, 0, 0);
+    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    ctx.fillStyle = '#0A1524'; ctx.fillRect(0, 0, W, H);
+    ctx.globalAlpha = .22; ctx.filter = 'blur(40px)'; ctx.drawImage(low, 0, 0, W, H); ctx.filter = 'none'; ctx.globalAlpha = 1;
+    ctx.drawImage(buf, 0, 0, W, H);
+  }
+  function loop(now) { frame(now - t0); raf = visible ? requestAnimationFrame(loop) : 0; }
+  function start() {
+    cancelAnimationFrame(raf); setup(); t0 = performance.now();
+    if (still) { frame(9000); return; }
+    raf = requestAnimationFrame(loop);
+  }
+  hero.addEventListener('pointermove', e => { const r = hero.getBoundingClientRect(); mouse.x = (e.clientX - r.left) / r.width; mouse.y = (e.clientY - r.top) / r.height; mouse.on = true; });
+  hero.addEventListener('pointerleave', () => { mouse.on = false; });
+  let rt; addEventListener('resize', () => { clearTimeout(rt); rt = setTimeout(start, 200); });
+  // pause when the hero is scrolled out of view, to save battery
+  if ('IntersectionObserver' in window) {
+    const io = new IntersectionObserver(es => { visible = es[0].isIntersecting; if (visible && !raf && !still) raf = requestAnimationFrame(loop); });
+    io.observe(hero);
+  }
+  start();
+})();

@@ -301,3 +301,9 @@ footer .legal{grid-column:1/-1;border-top:1px solid #2B4256;padding-top:20px;dis
 /* People: Ed's portrait video in a navy frame (no vignette mask, no zoom) */
 .person .slot.video{background:#16283A!important;border-radius:24px;overflow:hidden}
 .person .slot.video video{-webkit-mask-image:none;mask-image:none;transform:none}
+/* hero v3 (2026-12-22): live "living field" canvas behind the copy */
+.hero2:has(.hero-bg.field){background:#0A1524}
+.hero2 .hero-bg.field canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
+.hero2 .hero-bg.field::after{display:none}
+.hero2:has(.hero-bg.field) h1.stagger{text-shadow:0 2px 4px rgba(8,16,28,.5),0 2px 30px rgba(8,16,28,.6)}
+.hero2:has(.hero-bg.field) .hero-foot .lede{text-shadow:0 1px 3px rgba(8,16,28,.9),0 1px 16px rgba(8,16,28,.85)}

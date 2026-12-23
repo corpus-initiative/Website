@@ -21,8 +21,11 @@
   const svg = $('#utmap');
   if (mapData && svg) {
     const D = JSON.parse(mapData.textContent);
-    const lo = [0xE6, 0xF0, 0xFA], hi = [0x2F, 0x4E, 0x66];
-    const mix = t => '#' + lo.map((c, i) => Math.round(c + (hi[i] - c) * t).toString(16).padStart(2, '0')).join('');
+    // colour ramp: deep navy (lowest county) through sky and cream to coral (highest county); square root so one outlier county does not flatten the rest
+    const RAMP = [[0x22, 0x39, 0x5A], [0x3F, 0x78, 0xA8], [0x9C, 0xC6, 0xEA], [0xF6, 0xE6, 0xD4], [0xF2, 0x6B, 0x5B]];
+    const mix = t => { t = Math.max(0, Math.min(1, t)) * (RAMP.length - 1); const i = Math.min(RAMP.length - 2, Math.floor(t)), f = t - i;
+      return '#' + RAMP[i].map((c, k) => Math.round(c + (RAMP[i + 1][k] - c) * f).toString(16).padStart(2, '0')).join(''); };
+    const minEl = $('#mapmin');
     const tip = $('#maptip'), bars = $('#mapbars'), max = $('#mapmax'), head = $('#maphead');
     const fmt = v => (v >= 10 ? v.toFixed(0) : v.toFixed(1)) + '%';
     let g = D.groups[0].key;
@@ -39,14 +42,16 @@
       const grp = D.groups.find(x => x.key === g);
       tell(grp);
       const vals = D.counties.map(c => c.share[g]);
-      const top = Math.max(...vals);
+      const top = Math.max(...vals), low = Math.min(...vals), span = top - low || 1;
+      const best = D.counties.reduce((a, b) => (b.share[g] > a.share[g] ? b : a));
       $$('path', svg).forEach(p => {
         const c = D.counties.find(x => x.fips === p.dataset.fips);
         const v = c ? c.share[g] : 0;
-        p.style.fill = mix(Math.sqrt(v / top));
+        p.style.fill = mix(Math.sqrt((v - low) / span));
+        p.classList.toggle('top', c === best);
         p.querySelector('title').textContent = `${c.name} County: ${fmt(v)} ${grp.label}`;
       });
-      max.textContent = fmt(top);
+      max.textContent = fmt(top); if (minEl) minEl.textContent = fmt(low);
       const ranked = [...D.counties].sort((a, b) => b.share[g] - a.share[g]);
       const lead = ranked[0];
       head.textContent = `${grp.label}: ${fmt(lead.share[g])} of ${lead.name} County, ${fmt(D.state[g])} of Utah.`;

@@ -328,3 +328,8 @@ footer .legal{grid-column:1/-1;border-top:1px solid #2B4256;padding-top:20px;dis
 /* readable coral buttons: navy text on coral (Ed, 2026-12-22; WCAG AA) */
 .btn.primary,nav.main a.btn.primary,button.btn,.cite button{color:#16283A}
 .btn.primary:hover,nav.main a.btn.primary:hover{background:#F68A7D;color:#16283A}
+/* map: stronger colour ramp, lowest to highest county per group (2026-12-22) */
+#utmap path{stroke:rgba(255,255,255,.55);stroke-width:1;transition:fill .6s ease}
+#utmap path.top{stroke:var(--coral);stroke-width:3}
+#utmap text{fill:#fff;stroke:#14222E;stroke-width:3px}
+.scale i{background:linear-gradient(90deg,#22395A,#3F78A8,#9CC6EA,#F6E6D4,#F26B5B)}

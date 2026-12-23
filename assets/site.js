@@ -147,7 +147,7 @@
       else if (e < .7) { const k = (e - .35) / .35; c = [111 + 144 * k, 182 + 26 * k, 240 - 70 * k]; }
       else if (e < .95) { const k = (e - .7) / .25; c = [255, 208 - 98 * k, 170 - 80 * k]; }
       else { const k = Math.min(1, (e - .95) / .25); c = [255, 110 + 130 * k, 90 + 130 * k]; }
-      const o = (j * gw + i) * 4; d[o] = c[0]; d[o + 1] = c[1]; d[o + 2] = c[2]; d[o + 3] = Math.min(255, 340 * e ** 1.5) * (ph ? .6 : 1);
+      const o = (j * gw + i) * 4; d[o] = c[0]; d[o + 1] = c[1]; d[o + 2] = c[2]; d[o + 3] = Math.min(255, 340 * e ** 1.5) * (ph ? .38 : 1);
     }
     lx.putImageData(img, 0, 0);
     bx.globalCompositeOperation = 'source-over'; bx.clearRect(0, 0, W * dpr, H * dpr);

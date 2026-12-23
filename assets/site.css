@@ -307,3 +307,21 @@ footer .legal{grid-column:1/-1;border-top:1px solid #2B4256;padding-top:20px;dis
 .hero2 .hero-bg.field::after{display:none}
 .hero2:has(.hero-bg.field) h1.stagger{text-shadow:0 2px 4px rgba(8,16,28,.5),0 2px 30px rgba(8,16,28,.6)}
 .hero2:has(.hero-bg.field) .hero-foot .lede{text-shadow:0 1px 3px rgba(8,16,28,.9),0 1px 16px rgba(8,16,28,.85)}
+/* custom dropdown arrow, inset from the edge (Ed, 2026-12-22) */
+.filters select{appearance:none;-webkit-appearance:none;padding-right:44px;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1.5l5 5 5-5' fill='none' stroke='%237F98AE' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 18px center;background-size:12px 8px;cursor:pointer}
+.filters select::-ms-expand{display:none}
+/* polish pass 2026-12-22 */
+.figs{grid-template-columns:repeat(auto-fit,minmax(min(100%,190px),1fr))!important}
+@media(max-width:600px){
+  header.top{position:relative}
+  header.top .wrap{min-height:0;gap:0}
+  header.top .wm{height:52px!important}
+  nav.main .btn.primary{display:none}
+  nav.main{padding-bottom:12px}
+  .filters{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px}
+  .filters input{grid-column:1/-1}
+  .filters select{width:100%}
+}
+.filters select{font-size:16px}
+@media(min-width:1000px){.figs:has(> .fig:nth-child(5):last-child){grid-template-columns:repeat(5,minmax(0,1fr))!important;column-gap:44px}}
+@media(max-width:600px){.filters select:nth-of-type(-n+2){grid-column:1/-1}}

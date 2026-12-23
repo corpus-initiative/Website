@@ -39,6 +39,41 @@
       "citation": "U.S. Census Bureau. (2021). Hispanic or Latino, and Not Hispanic or Latino by Race (Table P2), 2020 Census Redistricting Data (P.L. 94-171), Utah census tracts. Retrieved 2026-12-19 via the Census Bureau Data API. Accessed via the Corpus Initiative, ID us-ut-census-2020-pl-p2."
     },
     {
+      "id": "us-ut-census-abs-2024",
+      "title": "Utah businesses with employees: Hispanic-owned and other owners, by industry (Census ABS, 2024)",
+      "owner": "U.S. Census Bureau",
+      "layers": [
+        "economic"
+      ],
+      "groups": [
+        "hispanic-latino",
+        "american-indian-alaska-native",
+        "native-hawaiian-pacific-islander",
+        "black-african-american",
+        "asian"
+      ],
+      "region": "US-UT",
+      "place": "Utah",
+      "levels": [
+        "state",
+        "metro",
+        "county"
+      ],
+      "time": "2024-2024",
+      "published": "2026",
+      "pulled": "2026-12-23",
+      "checked": "2026-12-23",
+      "license": "LicenseRef-US-Government-Public-Domain",
+      "license_url": "https://census.gov/data/developers/terms-of-service.html",
+      "redistribution": "allowed",
+      "mode": "mirror",
+      "status": "mirrored",
+      "source_url": "https://www.census.gov/programs-surveys/abs.html",
+      "page": "https://corpusinitiative.com/datasets/us/ut/census-abs-hispanic-owned-employers-2024/",
+      "path": "datasets/us/ut/census-abs-hispanic-owned-employers-2024",
+      "citation": "U.S. Census Bureau. (2026). Annual Business Survey: Company Summary, 2024, Utah. Retrieved 2026-12-23 via the Census Bureau Data API. Accessed via the Corpus Initiative, ID us-ut-census-abs-2024."
+    },
+    {
       "id": "us-ut-census-acs5-b01001-race-2024",
       "title": "Utah counties: age and sex by race and Hispanic origin (ACS 5-year, 2020-2024)",
       "owner": "U.S. Census Bureau",
@@ -657,6 +692,41 @@
       "citation": "U.S. Census Bureau. (2026). Sex by Age by Veteran Status for the Civilian Population 18 Years and Over, by Race (Tables C21001B-I), American Community Survey 5-Year Estimates 2020-2024, Utah counties. Retrieved 2026-12-19 via the Census Bureau Data API. Accessed via the Corpus Initiative, ID us-ut-census-acs5-c21001-race-2024."
     },
     {
+      "id": "us-ut-census-nesd-2024",
+      "title": "Utah businesses without employees: Hispanic-owned and other owners, by industry (Census NES-D, 2024)",
+      "owner": "U.S. Census Bureau",
+      "layers": [
+        "economic"
+      ],
+      "groups": [
+        "hispanic-latino",
+        "american-indian-alaska-native",
+        "native-hawaiian-pacific-islander",
+        "black-african-american",
+        "asian"
+      ],
+      "region": "US-UT",
+      "place": "Utah",
+      "levels": [
+        "state",
+        "metro",
+        "county"
+      ],
+      "time": "2024-2024",
+      "published": "2026",
+      "pulled": "2026-12-23",
+      "checked": "2026-12-23",
+      "license": "LicenseRef-US-Government-Public-Domain",
+      "license_url": "https://census.gov/data/developers/terms-of-service.html",
+      "redistribution": "allowed",
+      "mode": "mirror",
+      "status": "mirrored",
+      "source_url": "https://www.census.gov/programs-surveys/abs/data/nesd.html",
+      "page": "https://corpusinitiative.com/datasets/us/ut/census-nesd-hispanic-owned-no-employees-2024/",
+      "path": "datasets/us/ut/census-nesd-hispanic-owned-no-employees-2024",
+      "citation": "U.S. Census Bureau. (2026). Nonemployer Statistics by Demographics, 2024, Utah. Retrieved 2026-12-23 via the Census Bureau Data API. Accessed via the Corpus Initiative, ID us-ut-census-nesd-2024."
+    },
+    {
       "id": "us-ut-ed-crdc",
       "title": "Utah students suspended from school by race and ethnicity, by district (Civil Rights Data Collection, 2023-24)",
       "owner": "U.S. Department of Education, Office for Civil Rights",
@@ -1018,6 +1088,41 @@
       "page": "https://corpusinitiative.com/datasets/us/az/census-2020-race-ethnicity-tracts/",
       "path": "datasets/us/az/census-2020-race-ethnicity-tracts",
       "citation": "U.S. Census Bureau. (2021). Hispanic or Latino, and Not Hispanic or Latino by Race (Table P2), 2020 Census Redistricting Data (P.L. 94-171), Arizona census tracts. Retrieved 2026-12-19 via the Census Bureau Data API. Accessed via the Corpus Initiative, ID us-az-census-2020-pl-p2."
+    },
+    {
+      "id": "us-az-census-abs-2024",
+      "title": "Arizona businesses with employees: Hispanic-owned and other owners, by industry (Census ABS, 2024)",
+      "owner": "U.S. Census Bureau",
+      "layers": [
+        "economic"
+      ],
+      "groups": [
+        "hispanic-latino",
+        "american-indian-alaska-native",
+        "native-hawaiian-pacific-islander",
+        "black-african-american",
+        "asian"
+      ],
+      "region": "US-AZ",
+      "place": "Arizona",
+      "levels": [
+        "state",
+        "metro",
+        "county"
+      ],
+      "time": "2024-2024",
+      "published": "2026",
+      "pulled": "2026-12-23",
+      "checked": "2026-12-23",
+      "license": "LicenseRef-US-Government-Public-Domain",
+      "license_url": "https://census.gov/data/developers/terms-of-service.html",
+      "redistribution": "allowed",
+      "mode": "mirror",
+      "status": "mirrored",
+      "source_url": "https://www.census.gov/programs-surveys/abs.html",
+      "page": "https://corpusinitiative.com/datasets/us/az/census-abs-hispanic-owned-employers-2024/",
+      "path": "datasets/us/az/census-abs-hispanic-owned-employers-2024",
+      "citation": "U.S. Census Bureau. (2026). Annual Business Survey: Company Summary, 2024, Arizona. Retrieved 2026-12-23 via the Census Bureau Data API. Accessed via the Corpus Initiative, ID us-az-census-abs-2024."
     },
     {
       "id": "us-az-census-acs5-b01001-race-2024",
@@ -1638,6 +1743,41 @@
       "citation": "U.S. Census Bureau. (2026). Sex by Age by Veteran Status for the Civilian Population 18 Years and Over, by Race (Tables C21001B-I), American Community Survey 5-Year Estimates 2020-2024, Arizona counties. Retrieved 2026-12-19 via the Census Bureau Data API. Accessed via the Corpus Initiative, ID us-az-census-acs5-c21001-race-2024."
     },
     {
+      "id": "us-az-census-nesd-2024",
+      "title": "Arizona businesses without employees: Hispanic-owned and other owners, by industry (Census NES-D, 2024)",
+      "owner": "U.S. Census Bureau",
+      "layers": [
+        "economic"
+      ],
+      "groups": [
+        "hispanic-latino",
+        "american-indian-alaska-native",
+        "native-hawaiian-pacific-islander",
+        "black-african-american",
+        "asian"
+      ],
+      "region": "US-AZ",
+      "place": "Arizona",
+      "levels": [
+        "state",
+        "metro",
+        "county"
+      ],
+      "time": "2024-2024",
+      "published": "2026",
+      "pulled": "2026-12-23",
+      "checked": "2026-12-23",
+      "license": "LicenseRef-US-Government-Public-Domain",
+      "license_url": "https://census.gov/data/developers/terms-of-service.html",
+      "redistribution": "allowed",
+      "mode": "mirror",
+      "status": "mirrored",
+      "source_url": "https://www.census.gov/programs-surveys/abs/data/nesd.html",
+      "page": "https://corpusinitiative.com/datasets/us/az/census-nesd-hispanic-owned-no-employees-2024/",
+      "path": "datasets/us/az/census-nesd-hispanic-owned-no-employees-2024",
+      "citation": "U.S. Census Bureau. (2026). Nonemployer Statistics by Demographics, 2024, Arizona. Retrieved 2026-12-23 via the Census Bureau Data API. Accessed via the Corpus Initiative, ID us-az-census-nesd-2024."
+    },
+    {
       "id": "us-az-ed-crdc",
       "title": "Arizona students suspended from school by race and ethnicity, by district (Civil Rights Data Collection, 2023-24)",
       "owner": "U.S. Department of Education, Office for Civil Rights",
@@ -1894,6 +2034,41 @@
       "page": "https://corpusinitiative.com/datasets/us/co/census-2020-race-ethnicity-tracts/",
       "path": "datasets/us/co/census-2020-race-ethnicity-tracts",
       "citation": "U.S. Census Bureau. (2021). Hispanic or Latino, and Not Hispanic or Latino by Race (Table P2), 2020 Census Redistricting Data (P.L. 94-171), Colorado census tracts. Retrieved 2026-12-19 via the Census Bureau Data API. Accessed via the Corpus Initiative, ID us-co-census-2020-pl-p2."
+    },
+    {
+      "id": "us-co-census-abs-2024",
+      "title": "Colorado businesses with employees: Hispanic-owned and other owners, by industry (Census ABS, 2024)",
+      "owner": "U.S. Census Bureau",
+      "layers": [
+        "economic"
+      ],
+      "groups": [
+        "hispanic-latino",
+        "american-indian-alaska-native",
+        "native-hawaiian-pacific-islander",
+        "black-african-american",
+        "asian"
+      ],
+      "region": "US-CO",
+      "place": "Colorado",
+      "levels": [
+        "state",
+        "metro",
+        "county"
+      ],
+      "time": "2024-2024",
+      "published": "2026",
+      "pulled": "2026-12-23",
+      "checked": "2026-12-23",
+      "license": "LicenseRef-US-Government-Public-Domain",
+      "license_url": "https://census.gov/data/developers/terms-of-service.html",
+      "redistribution": "allowed",
+      "mode": "mirror",
+      "status": "mirrored",
+      "source_url": "https://www.census.gov/programs-surveys/abs.html",
+      "page": "https://corpusinitiative.com/datasets/us/co/census-abs-hispanic-owned-employers-2024/",
+      "path": "datasets/us/co/census-abs-hispanic-owned-employers-2024",
+      "citation": "U.S. Census Bureau. (2026). Annual Business Survey: Company Summary, 2024, Colorado. Retrieved 2026-12-23 via the Census Bureau Data API. Accessed via the Corpus Initiative, ID us-co-census-abs-2024."
     },
     {
       "id": "us-co-census-acs5-b01001-race-2024",
@@ -2514,6 +2689,41 @@
       "citation": "U.S. Census Bureau. (2026). Sex by Age by Veteran Status for the Civilian Population 18 Years and Over, by Race (Tables C21001B-I), American Community Survey 5-Year Estimates 2020-2024, Colorado counties. Retrieved 2026-12-19 via the Census Bureau Data API. Accessed via the Corpus Initiative, ID us-co-census-acs5-c21001-race-2024."
     },
     {
+      "id": "us-co-census-nesd-2024",
+      "title": "Colorado businesses without employees: Hispanic-owned and other owners, by industry (Census NES-D, 2024)",
+      "owner": "U.S. Census Bureau",
+      "layers": [
+        "economic"
+      ],
+      "groups": [
+        "hispanic-latino",
+        "american-indian-alaska-native",
+        "native-hawaiian-pacific-islander",
+        "black-african-american",
+        "asian"
+      ],
+      "region": "US-CO",
+      "place": "Colorado",
+      "levels": [
+        "state",
+        "metro",
+        "county"
+      ],
+      "time": "2024-2024",
+      "published": "2026",
+      "pulled": "2026-12-23",
+      "checked": "2026-12-23",
+      "license": "LicenseRef-US-Government-Public-Domain",
+      "license_url": "https://census.gov/data/developers/terms-of-service.html",
+      "redistribution": "allowed",
+      "mode": "mirror",
+      "status": "mirrored",
+      "source_url": "https://www.census.gov/programs-surveys/abs/data/nesd.html",
+      "page": "https://corpusinitiative.com/datasets/us/co/census-nesd-hispanic-owned-no-employees-2024/",
+      "path": "datasets/us/co/census-nesd-hispanic-owned-no-employees-2024",
+      "citation": "U.S. Census Bureau. (2026). Nonemployer Statistics by Demographics, 2024, Colorado. Retrieved 2026-12-23 via the Census Bureau Data API. Accessed via the Corpus Initiative, ID us-co-census-nesd-2024."
+    },
+    {
       "id": "us-co-ed-crdc",
       "title": "Colorado students suspended from school by race and ethnicity, by district (Civil Rights Data Collection, 2023-24)",
       "owner": "U.S. Department of Education, Office for Civil Rights",
@@ -2770,6 +2980,41 @@
       "page": "https://corpusinitiative.com/datasets/us/id/census-2020-race-ethnicity-tracts/",
       "path": "datasets/us/id/census-2020-race-ethnicity-tracts",
       "citation": "U.S. Census Bureau. (2021). Hispanic or Latino, and Not Hispanic or Latino by Race (Table P2), 2020 Census Redistricting Data (P.L. 94-171), Idaho census tracts. Retrieved 2026-12-19 via the Census Bureau Data API. Accessed via the Corpus Initiative, ID us-id-census-2020-pl-p2."
+    },
+    {
+      "id": "us-id-census-abs-2024",
+      "title": "Idaho businesses with employees: Hispanic-owned and other owners, by industry (Census ABS, 2024)",
+      "owner": "U.S. Census Bureau",
+      "layers": [
+        "economic"
+      ],
+      "groups": [
+        "hispanic-latino",
+        "american-indian-alaska-native",
+        "native-hawaiian-pacific-islander",
+        "black-african-american",
+        "asian"
+      ],
+      "region": "US-ID",
+      "place": "Idaho",
+      "levels": [
+        "state",
+        "metro",
+        "county"
+      ],
+      "time": "2024-2024",
+      "published": "2026",
+      "pulled": "2026-12-23",
+      "checked": "2026-12-23",
+      "license": "LicenseRef-US-Government-Public-Domain",
+      "license_url": "https://census.gov/data/developers/terms-of-service.html",
+      "redistribution": "allowed",
+      "mode": "mirror",
+      "status": "mirrored",
+      "source_url": "https://www.census.gov/programs-surveys/abs.html",
+      "page": "https://corpusinitiative.com/datasets/us/id/census-abs-hispanic-owned-employers-2024/",
+      "path": "datasets/us/id/census-abs-hispanic-owned-employers-2024",
+      "citation": "U.S. Census Bureau. (2026). Annual Business Survey: Company Summary, 2024, Idaho. Retrieved 2026-12-23 via the Census Bureau Data API. Accessed via the Corpus Initiative, ID us-id-census-abs-2024."
     },
     {
       "id": "us-id-census-acs5-b01001-race-2024",
@@ -3390,6 +3635,41 @@
       "citation": "U.S. Census Bureau. (2026). Sex by Age by Veteran Status for the Civilian Population 18 Years and Over, by Race (Tables C21001B-I), American Community Survey 5-Year Estimates 2020-2024, Idaho counties. Retrieved 2026-12-19 via the Census Bureau Data API. Accessed via the Corpus Initiative, ID us-id-census-acs5-c21001-race-2024."
     },
     {
+      "id": "us-id-census-nesd-2024",
+      "title": "Idaho businesses without employees: Hispanic-owned and other owners, by industry (Census NES-D, 2024)",
+      "owner": "U.S. Census Bureau",
+      "layers": [
+        "economic"
+      ],
+      "groups": [
+        "hispanic-latino",
+        "american-indian-alaska-native",
+        "native-hawaiian-pacific-islander",
+        "black-african-american",
+        "asian"
+      ],
+      "region": "US-ID",
+      "place": "Idaho",
+      "levels": [
+        "state",
+        "metro",
+        "county"
+      ],
+      "time": "2024-2024",
+      "published": "2026",
+      "pulled": "2026-12-23",
+      "checked": "2026-12-23",
+      "license": "LicenseRef-US-Government-Public-Domain",
+      "license_url": "https://census.gov/data/developers/terms-of-service.html",
+      "redistribution": "allowed",
+      "mode": "mirror",
+      "status": "mirrored",
+      "source_url": "https://www.census.gov/programs-surveys/abs/data/nesd.html",
+      "page": "https://corpusinitiative.com/datasets/us/id/census-nesd-hispanic-owned-no-employees-2024/",
+      "path": "datasets/us/id/census-nesd-hispanic-owned-no-employees-2024",
+      "citation": "U.S. Census Bureau. (2026). Nonemployer Statistics by Demographics, 2024, Idaho. Retrieved 2026-12-23 via the Census Bureau Data API. Accessed via the Corpus Initiative, ID us-id-census-nesd-2024."
+    },
+    {
       "id": "us-id-ed-crdc",
       "title": "Idaho students suspended from school by race and ethnicity, by district (Civil Rights Data Collection, 2023-24)",
       "owner": "U.S. Department of Education, Office for Civil Rights",
@@ -3646,6 +3926,41 @@
       "page": "https://corpusinitiative.com/datasets/us/wy/census-2020-race-ethnicity-tracts/",
       "path": "datasets/us/wy/census-2020-race-ethnicity-tracts",
       "citation": "U.S. Census Bureau. (2021). Hispanic or Latino, and Not Hispanic or Latino by Race (Table P2), 2020 Census Redistricting Data (P.L. 94-171), Wyoming census tracts. Retrieved 2026-12-19 via the Census Bureau Data API. Accessed via the Corpus Initiative, ID us-wy-census-2020-pl-p2."
+    },
+    {
+      "id": "us-wy-census-abs-2024",
+      "title": "Wyoming businesses with employees: Hispanic-owned and other owners, by industry (Census ABS, 2024)",
+      "owner": "U.S. Census Bureau",
+      "layers": [
+        "economic"
+      ],
+      "groups": [
+        "hispanic-latino",
+        "american-indian-alaska-native",
+        "native-hawaiian-pacific-islander",
+        "black-african-american",
+        "asian"
+      ],
+      "region": "US-WY",
+      "place": "Wyoming",
+      "levels": [
+        "state",
+        "metro",
+        "county"
+      ],
+      "time": "2024-2024",
+      "published": "2026",
+      "pulled": "2026-12-23",
+      "checked": "2026-12-23",
+      "license": "LicenseRef-US-Government-Public-Domain",
+      "license_url": "https://census.gov/data/developers/terms-of-service.html",
+      "redistribution": "allowed",
+      "mode": "mirror",
+      "status": "mirrored",
+      "source_url": "https://www.census.gov/programs-surveys/abs.html",
+      "page": "https://corpusinitiative.com/datasets/us/wy/census-abs-hispanic-owned-employers-2024/",
+      "path": "datasets/us/wy/census-abs-hispanic-owned-employers-2024",
+      "citation": "U.S. Census Bureau. (2026). Annual Business Survey: Company Summary, 2024, Wyoming. Retrieved 2026-12-23 via the Census Bureau Data API. Accessed via the Corpus Initiative, ID us-wy-census-abs-2024."
     },
     {
       "id": "us-wy-census-acs5-b01001-race-2024",
@@ -4264,6 +4579,41 @@
       "page": "https://corpusinitiative.com/datasets/us/wy/census-acs5-veterans-by-race-2024/",
       "path": "datasets/us/wy/census-acs5-veterans-by-race-2024",
       "citation": "U.S. Census Bureau. (2026). Sex by Age by Veteran Status for the Civilian Population 18 Years and Over, by Race (Tables C21001B-I), American Community Survey 5-Year Estimates 2020-2024, Wyoming counties. Retrieved 2026-12-19 via the Census Bureau Data API. Accessed via the Corpus Initiative, ID us-wy-census-acs5-c21001-race-2024."
+    },
+    {
+      "id": "us-wy-census-nesd-2024",
+      "title": "Wyoming businesses without employees: Hispanic-owned and other owners, by industry (Census NES-D, 2024)",
+      "owner": "U.S. Census Bureau",
+      "layers": [
+        "economic"
+      ],
+      "groups": [
+        "hispanic-latino",
+        "american-indian-alaska-native",
+        "native-hawaiian-pacific-islander",
+        "black-african-american",
+        "asian"
+      ],
+      "region": "US-WY",
+      "place": "Wyoming",
+      "levels": [
+        "state",
+        "metro",
+        "county"
+      ],
+      "time": "2024-2024",
+      "published": "2026",
+      "pulled": "2026-12-23",
+      "checked": "2026-12-23",
+      "license": "LicenseRef-US-Government-Public-Domain",
+      "license_url": "https://census.gov/data/developers/terms-of-service.html",
+      "redistribution": "allowed",
+      "mode": "mirror",
+      "status": "mirrored",
+      "source_url": "https://www.census.gov/programs-surveys/abs/data/nesd.html",
+      "page": "https://corpusinitiative.com/datasets/us/wy/census-nesd-hispanic-owned-no-employees-2024/",
+      "path": "datasets/us/wy/census-nesd-hispanic-owned-no-employees-2024",
+      "citation": "U.S. Census Bureau. (2026). Nonemployer Statistics by Demographics, 2024, Wyoming. Retrieved 2026-12-23 via the Census Bureau Data API. Accessed via the Corpus Initiative, ID us-wy-census-nesd-2024."
     },
     {
       "id": "us-wy-ed-crdc",

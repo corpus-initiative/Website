@@ -1,0 +1,84 @@
+id: us-id-census-abs-2024
+title: 'Idaho businesses with employees: Hispanic-owned and other owners, by industry (Census ABS, 2024)'
+description: How many Idaho businesses with paid employees are Hispanic-owned, in which industries, and their sales, employees
+  and payroll. Also by owner's race and sex, size and years in business, for the state, its metro areas and its counties.
+layers:
+- economic
+groups:
+- hispanic-latino
+- american-indian-alaska-native
+- native-hawaiian-pacific-islander
+- black-african-american
+- asian
+geography:
+  country: US
+  region: US-ID
+  region_name: Idaho
+  levels:
+  - state
+  - metro
+  - county
+  notes: Metro areas that cross a state line are kept whole, so they include businesses in the neighboring state.
+time:
+  start: '2024'
+  end: '2024'
+  published: '2026'
+  vintage: 2025 Annual Business Survey, which covers 2024
+  update_frequency: yearly
+owner:
+  name: U.S. Census Bureau
+  group: U.S. Census Bureau
+  parent: U.S. Department of Commerce
+  url: https://www.census.gov/programs-surveys/abs.html
+  contact_url: https://www.census.gov/about/contact-us.html
+license:
+  spdx: LicenseRef-US-Government-Public-Domain
+  name: U.S. federal government work, public domain (17 U.S.C. 105)
+  url: https://census.gov/data/developers/terms-of-service.html
+  redistribution: allowed
+  required_notice: This product uses the Census Bureau Data API but is not endorsed or certified by the Census Bureau.
+  terms_quote: 'Services using the API should display: This product uses the Census Bureau Data API but is not endorsed or
+    certified by the Census Bureau.'
+distribution:
+  mode: mirror
+  access_url: https://data.census.gov/
+  api: https://api.census.gov/data/2024/abscs
+  fetch_script: tools/fetch_business_owners.py
+  files:
+  - path: data/businesses.csv
+    format: text/csv
+    description: One row per place, industry, owner group and measure, with the margin of error (90% confidence). The note
+      column says why a figure is missing.
+source_url: https://www.census.gov/programs-surveys/abs.html
+methodology_url: https://www.census.gov/programs-surveys/abs/technical-documentation/methodology.html
+citation:
+  text: 'U.S. Census Bureau. (2026). Annual Business Survey: Company Summary, 2024, Idaho. Retrieved {retrieved} via the Census
+    Bureau Data API.'
+  retrieved: "2026-12-23"
+caveats:
+- A business is Hispanic-owned when Hispanic or Latino owners hold more than half of it. Businesses owned half and half are
+  counted on their own line.
+- These are survey estimates. Keep the margin of error next to every figure. The Census Bureau withholds figures that are
+  not reliable enough, which is common for small groups, small counties and detailed industries.
+- Businesses without employees are not here. They are a separate dataset, and most Hispanic-owned businesses are of that kind.
+- Race and Hispanic origin are separate questions. A Hispanic owner is also counted under a race, so do not add Hispanic to
+  the race groups.
+- A business that works in several industries is counted in each, so industries can add up to more than the total.
+- A business counted with no employees had a payroll during the year, but nobody on it in mid-March, when employees are counted.
+- Farms, religious and civic organizations and government are not covered.
+keywords:
+- Idaho
+- business owners
+- Hispanic-owned businesses
+- Latino-owned businesses
+- industry
+- county
+- ethnicity
+- race
+- employers
+status: mirrored
+checked:
+  date: '2026-12-23'
+  by: Claude (agent)
+  what: 'Copied on 2026-12-23 from the matching Utah card: same national source, owner and license. The data stays with the
+    owner; use the owner''s tool and filter to Idaho.'

@@ -1,0 +1,67 @@
+{
+  "@context": {
+    "@vocab": "https://schema.org/",
+    "cr": "http://mlcommons.org/croissant/",
+    "dct": "http://purl.org/dc/terms/"
+  },
+  "@type": "Dataset",
+  "@id": "https://corpusinitiative.com/datasets/us/ut/census-nesd-hispanic-owned-no-employees-2024/",
+  "identifier": "us-ut-census-nesd-2024",
+  "name": "Utah businesses without employees: Hispanic-owned and other owners, by industry (Census NES-D, 2024)",
+  "description": "How many Utah businesses without paid employees, mostly people working for themselves, are Hispanic-owned, in which industries, and their sales. Also by owner's race and sex, yearly sales and legal form, for the state, its metro areas and its counties.",
+  "url": "https://corpusinitiative.com/datasets/us/ut/census-nesd-hispanic-owned-no-employees-2024/",
+  "sameAs": "https://www.census.gov/programs-surveys/abs/data/nesd.html",
+  "isBasedOn": "https://www.census.gov/programs-surveys/abs/data/nesd.html",
+  "creator": {
+    "@type": "Organization",
+    "name": "U.S. Census Bureau",
+    "url": "https://www.census.gov/programs-surveys/abs/data/nesd.html"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "U.S. Census Bureau"
+  },
+  "provider": {
+    "@type": "Organization",
+    "name": "Corpus Initiative",
+    "url": "https://corpusinitiative.com"
+  },
+  "license": "https://census.gov/data/developers/terms-of-service.html",
+  "citation": "U.S. Census Bureau. (2026). Nonemployer Statistics by Demographics, 2024, Utah. Retrieved 2026-12-23 via the Census Bureau Data API. Accessed via the Corpus Initiative, ID us-ut-census-nesd-2024.",
+  "creditText": "This product uses the Census Bureau Data API but is not endorsed or certified by the Census Bureau.",
+  "keywords": [
+    "Utah",
+    "business owners",
+    "Hispanic-owned businesses",
+    "Latino-owned businesses",
+    "industry",
+    "county",
+    "ethnicity",
+    "race",
+    "self-employed",
+    "economic",
+    "hispanic-latino",
+    "american-indian-alaska-native",
+    "native-hawaiian-pacific-islander",
+    "black-african-american",
+    "asian"
+  ],
+  "spatialCoverage": {
+    "@type": "Place",
+    "name": "Utah",
+    "identifier": "US-UT"
+  },
+  "temporalCoverage": "2024/2024",
+  "datePublished": "2026",
+  "dateModified": "2026-12-23",
+  "isAccessibleForFree": true,
+  "dct:conformsTo": "http://mlcommons.org/croissant/1.0",
+  "cr:citeAs": "U.S. Census Bureau. (2026). Nonemployer Statistics by Demographics, 2024, Utah. Retrieved 2026-12-23 via the Census Bureau Data API. Accessed via the Corpus Initiative, ID us-ut-census-nesd-2024.",
+  "distribution": [
+    {
+      "@type": "DataDownload",
+      "contentUrl": "https://corpusinitiative.com/datasets/us/ut/census-nesd-hispanic-owned-no-employees-2024/data/businesses.csv",
+      "encodingFormat": "text/csv"
+    }
+  ]
+}

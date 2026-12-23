@@ -325,3 +325,6 @@ footer .legal{grid-column:1/-1;border-top:1px solid #2B4256;padding-top:20px;dis
 .filters select{font-size:16px}
 @media(min-width:1000px){.figs:has(> .fig:nth-child(5):last-child){grid-template-columns:repeat(5,minmax(0,1fr))!important;column-gap:44px}}
 @media(max-width:600px){.filters select:nth-of-type(-n+2){grid-column:1/-1}}
+/* readable coral buttons: navy text on coral (Ed, 2026-12-22; WCAG AA) */
+.btn.primary,nav.main a.btn.primary,button.btn,.cite button{color:#16283A}
+.btn.primary:hover,nav.main a.btn.primary:hover{background:#F68A7D;color:#16283A}

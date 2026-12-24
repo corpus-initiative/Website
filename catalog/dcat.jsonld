@@ -592,6 +592,26 @@
       "dct:bibliographicCitation": "Federal Financial Institutions Examination Council. Home Mortgage Disclosure Act (HMDA) Public Data, Utah, 2025. Retrieved 2026-12-24 from https://ffiec.cfpb.gov/data-browser/. Accessed via the Corpus Initiative, ID us-ut-ffiec-hmda-loans-by-income-2025."
     },
     {
+      "@id": "https://corpusinitiative.com/datasets/us/ut/ffiec-hmda-loans-by-year/",
+      "@type": "dcat:Dataset",
+      "dct:identifier": "us-ut-ffiec-hmda-loans-by-year",
+      "dct:title": "Utah home purchase loans and denials by race and ethnicity, year by year (HMDA, 2018-2025)",
+      "dct:publisher": "Consumer Financial Protection Bureau, on behalf of the FFIEC",
+      "dct:license": "https://catalog-old.data.gov/dataset/hmda-public-data-starting-in-2017",
+      "dct:source": "https://ffiec.cfpb.gov/data-publication/",
+      "dcat:keyword": [
+        "Utah",
+        "HMDA",
+        "mortgage",
+        "lending",
+        "home ownership",
+        "change over time",
+        "race",
+        "ethnicity"
+      ],
+      "dct:bibliographicCitation": "Federal Financial Institutions Examination Council. Home Mortgage Disclosure Act (HMDA) Public Data, Utah, 2018 to 2025. Retrieved 2026-12-24 from https://ffiec.cfpb.gov/data-browser/. Accessed via the Corpus Initiative, ID us-ut-ffiec-hmda-loans-by-year."
+    },
+    {
       "@id": "https://corpusinitiative.com/datasets/us/ut/ffiec-hmda-mortgage-lending/",
       "@type": "dcat:Dataset",
       "dct:identifier": "us-ut-ffiec-hmda",
@@ -1309,6 +1329,26 @@
       "dct:bibliographicCitation": "Federal Financial Institutions Examination Council. Home Mortgage Disclosure Act (HMDA) Public Data, Arizona, 2025. Retrieved 2026-12-24 from https://ffiec.cfpb.gov/data-browser/. Accessed via the Corpus Initiative, ID us-az-ffiec-hmda-loans-by-income-2025."
     },
     {
+      "@id": "https://corpusinitiative.com/datasets/us/az/ffiec-hmda-loans-by-year/",
+      "@type": "dcat:Dataset",
+      "dct:identifier": "us-az-ffiec-hmda-loans-by-year",
+      "dct:title": "Arizona home purchase loans and denials by race and ethnicity, year by year (HMDA, 2018-2025)",
+      "dct:publisher": "Consumer Financial Protection Bureau, on behalf of the FFIEC",
+      "dct:license": "https://catalog-old.data.gov/dataset/hmda-public-data-starting-in-2017",
+      "dct:source": "https://ffiec.cfpb.gov/data-publication/",
+      "dcat:keyword": [
+        "Arizona",
+        "HMDA",
+        "mortgage",
+        "lending",
+        "home ownership",
+        "change over time",
+        "race",
+        "ethnicity"
+      ],
+      "dct:bibliographicCitation": "Federal Financial Institutions Examination Council. Home Mortgage Disclosure Act (HMDA) Public Data, Arizona, 2025. Retrieved 2026-12-24 from https://ffiec.cfpb.gov/data-browser/. Accessed via the Corpus Initiative, ID us-az-ffiec-hmda-loans-by-year."
+    },
+    {
       "@id": "https://corpusinitiative.com/datasets/us/az/ffiec-hmda-mortgage-lending/",
       "@type": "dcat:Dataset",
       "dct:identifier": "us-az-ffiec-hmda",
@@ -1969,6 +2009,26 @@
         "ethnicity"
       ],
       "dct:bibliographicCitation": "Federal Financial Institutions Examination Council. Home Mortgage Disclosure Act (HMDA) Public Data, Colorado, 2025. Retrieved 2026-12-24 from https://ffiec.cfpb.gov/data-browser/. Accessed via the Corpus Initiative, ID us-co-ffiec-hmda-loans-by-income-2025."
+    },
+    {
+      "@id": "https://corpusinitiative.com/datasets/us/co/ffiec-hmda-loans-by-year/",
+      "@type": "dcat:Dataset",
+      "dct:identifier": "us-co-ffiec-hmda-loans-by-year",
+      "dct:title": "Colorado home purchase loans and denials by race and ethnicity, year by year (HMDA, 2018-2025)",
+      "dct:publisher": "Consumer Financial Protection Bureau, on behalf of the FFIEC",
+      "dct:license": "https://catalog-old.data.gov/dataset/hmda-public-data-starting-in-2017",
+      "dct:source": "https://ffiec.cfpb.gov/data-publication/",
+      "dcat:keyword": [
+        "Colorado",
+        "HMDA",
+        "mortgage",
+        "lending",
+        "home ownership",
+        "change over time",
+        "race",
+        "ethnicity"
+      ],
+      "dct:bibliographicCitation": "Federal Financial Institutions Examination Council. Home Mortgage Disclosure Act (HMDA) Public Data, Colorado, 2025. Retrieved 2026-12-24 from https://ffiec.cfpb.gov/data-browser/. Accessed via the Corpus Initiative, ID us-co-ffiec-hmda-loans-by-year."
     },
     {
       "@id": "https://corpusinitiative.com/datasets/us/co/ffiec-hmda-mortgage-lending/",
@@ -2633,6 +2693,26 @@
       "dct:bibliographicCitation": "Federal Financial Institutions Examination Council. Home Mortgage Disclosure Act (HMDA) Public Data, Idaho, 2025. Retrieved 2026-12-24 from https://ffiec.cfpb.gov/data-browser/. Accessed via the Corpus Initiative, ID us-id-ffiec-hmda-loans-by-income-2025."
     },
     {
+      "@id": "https://corpusinitiative.com/datasets/us/id/ffiec-hmda-loans-by-year/",
+      "@type": "dcat:Dataset",
+      "dct:identifier": "us-id-ffiec-hmda-loans-by-year",
+      "dct:title": "Idaho home purchase loans and denials by race and ethnicity, year by year (HMDA, 2018-2025)",
+      "dct:publisher": "Consumer Financial Protection Bureau, on behalf of the FFIEC",
+      "dct:license": "https://catalog-old.data.gov/dataset/hmda-public-data-starting-in-2017",
+      "dct:source": "https://ffiec.cfpb.gov/data-publication/",
+      "dcat:keyword": [
+        "Idaho",
+        "HMDA",
+        "mortgage",
+        "lending",
+        "home ownership",
+        "change over time",
+        "race",
+        "ethnicity"
+      ],
+      "dct:bibliographicCitation": "Federal Financial Institutions Examination Council. Home Mortgage Disclosure Act (HMDA) Public Data, Idaho, 2025. Retrieved 2026-12-24 from https://ffiec.cfpb.gov/data-browser/. Accessed via the Corpus Initiative, ID us-id-ffiec-hmda-loans-by-year."
+    },
+    {
       "@id": "https://corpusinitiative.com/datasets/us/id/ffiec-hmda-mortgage-lending/",
       "@type": "dcat:Dataset",
       "dct:identifier": "us-id-ffiec-hmda",
@@ -3293,6 +3373,26 @@
         "ethnicity"
       ],
       "dct:bibliographicCitation": "Federal Financial Institutions Examination Council. Home Mortgage Disclosure Act (HMDA) Public Data, Wyoming, 2025. Retrieved 2026-12-24 from https://ffiec.cfpb.gov/data-browser/. Accessed via the Corpus Initiative, ID us-wy-ffiec-hmda-loans-by-income-2025."
+    },
+    {
+      "@id": "https://corpusinitiative.com/datasets/us/wy/ffiec-hmda-loans-by-year/",
+      "@type": "dcat:Dataset",
+      "dct:identifier": "us-wy-ffiec-hmda-loans-by-year",
+      "dct:title": "Wyoming home purchase loans and denials by race and ethnicity, year by year (HMDA, 2018-2025)",
+      "dct:publisher": "Consumer Financial Protection Bureau, on behalf of the FFIEC",
+      "dct:license": "https://catalog-old.data.gov/dataset/hmda-public-data-starting-in-2017",
+      "dct:source": "https://ffiec.cfpb.gov/data-publication/",
+      "dcat:keyword": [
+        "Wyoming",
+        "HMDA",
+        "mortgage",
+        "lending",
+        "home ownership",
+        "change over time",
+        "race",
+        "ethnicity"
+      ],
+      "dct:bibliographicCitation": "Federal Financial Institutions Examination Council. Home Mortgage Disclosure Act (HMDA) Public Data, Wyoming, 2025. Retrieved 2026-12-24 from https://ffiec.cfpb.gov/data-browser/. Accessed via the Corpus Initiative, ID us-wy-ffiec-hmda-loans-by-year."
     },
     {
       "@id": "https://corpusinitiative.com/datasets/us/wy/ffiec-hmda-mortgage-lending/",

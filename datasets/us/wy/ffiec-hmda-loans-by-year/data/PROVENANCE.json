@@ -1,0 +1,11 @@
+{
+  "retrieved": "2026-12-24",
+  "source_request": "https://ffiec.cfpb.gov/v2/data-browser-api/view/csv?states=WY&years=2018-2025&loan_purposes=1 (one request per year)",
+  "files": [
+    {
+      "path": "data/lending_by_year.csv",
+      "sha256": "3cc9b49574eb6bc2cc3b722178b72912dc4ab5094a37dc3412c73e757a80319d",
+      "bytes": 34811
+    }
+  ]
+}

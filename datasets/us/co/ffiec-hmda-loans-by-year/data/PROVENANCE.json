@@ -1,0 +1,11 @@
+{
+  "retrieved": "2026-12-24",
+  "source_request": "https://ffiec.cfpb.gov/v2/data-browser-api/view/csv?states=CO&years=2018-2025&loan_purposes=1 (one request per year)",
+  "files": [
+    {
+      "path": "data/lending_by_year.csv",
+      "sha256": "072315d6be6b18bda75edd29ca48ecaf172d90a57e9d7bedd58c2930a059cb7a",
+      "bytes": 33347
+    }
+  ]
+}

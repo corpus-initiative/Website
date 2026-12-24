@@ -1,0 +1,38 @@
+{
+  "name": "us-az-ffiec-hmda-loans-by-year",
+  "title": "Arizona home purchase loans and denials by race and ethnicity, year by year (HMDA, 2018-2025)",
+  "description": "Who applied for a loan to buy a home in Arizona, who got one and who was turned down, for every year since 2018. It counts applications the same way as our 2025 table by county, for the whole state.",
+  "homepage": "https://corpusinitiative.com/datasets/us/az/ffiec-hmda-loans-by-year/",
+  "licenses": [
+    {
+      "name": "LicenseRef-US-Government-Public-Domain",
+      "path": "https://catalog-old.data.gov/dataset/hmda-public-data-starting-in-2017",
+      "title": "U.S. Government Work, public domain (17 U.S.C. 105)"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Consumer Financial Protection Bureau, on behalf of the FFIEC",
+      "path": "https://ffiec.cfpb.gov/data-publication/"
+    }
+  ],
+  "citation": "Federal Financial Institutions Examination Council. Home Mortgage Disclosure Act (HMDA) Public Data, Arizona, 2025. Retrieved 2026-12-24 from https://ffiec.cfpb.gov/data-browser/. Accessed via the Corpus Initiative, ID us-az-ffiec-hmda-loans-by-year.",
+  "keywords": [
+    "Arizona",
+    "HMDA",
+    "mortgage",
+    "lending",
+    "home ownership",
+    "change over time",
+    "race",
+    "ethnicity"
+  ],
+  "resources": [
+    {
+      "name": "lending_by_year",
+      "path": "data/lending_by_year.csv",
+      "mediatype": "text/csv",
+      "description": "One row per year, group and measure (applications decided, loans made, applications denied, denial rate). Totals only, with no individual applications."
+    }
+  ]
+}

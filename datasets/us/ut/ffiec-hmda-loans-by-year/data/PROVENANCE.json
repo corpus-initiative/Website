@@ -1,0 +1,11 @@
+{
+  "retrieved": "2026-12-24",
+  "source_request": "https://ffiec.cfpb.gov/v2/data-browser-api/view/csv?states=UT&years=2018-2025&loan_purposes=1 (one request per year)",
+  "files": [
+    {
+      "path": "data/lending_by_year.csv",
+      "sha256": "33f7051ba685f987a92893c230ab64e6c77c21c7c55d17cb6990f6e8e8a61187",
+      "bytes": 32125
+    }
+  ]
+}

@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hispanic-owned business growth · Corpus Initiative</title>
+
+<meta name="description" content="Hispanic-owned businesses with employees more than doubled in the Mountain West. All businesses grew 12%. Hispanic-owned businesses with employees in Arizona, Colorado, Idaho, Utah and Wyoming, each year from 2017 to 2024.">
+<link rel="canonical" href="https://corpusinitiative.com/business-growth">
+<meta property="og:title" content="Hispanic-owned business growth · Corpus Initiative">
+<meta property="og:description" content="Hispanic-owned businesses with employees more than doubled in the Mountain West. All businesses grew 12%. Hispanic-owned businesses with employees in Arizona, Colorado, Idaho, Utah and Wyoming, each year from 2017 to 2024.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://corpusinitiative.com/charts/business-growth/share.jpg"><meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Roboto:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="assets/site.css?v=57c30be3">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="alternate" type="text/plain" href="llms.txt" title="llms.txt">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Hispanic-owned businesses with employees more than doubled in the Mountain West. All businesses grew 12%", "description": "Hispanic-owned businesses with employees in Arizona, Colorado, Idaho, Utah and Wyoming, each year from 2017 to 2024.", "url": "https://corpusinitiative.com/business-growth", "image": "https://corpusinitiative.com/charts/business-growth/share.jpg", "publisher": {"@type": "Organization", "name": "Corpus Initiative", "url": "https://corpusinitiative.com/"}}</script>
+</head>
+<body>
+<header class="top"><div class="wrap">
+<a class="brand" href="index.html"><svg class="wm" viewBox="595 50 835 490" style="height:84px;width:auto" role="img" aria-label="Corpus Initiative"><text transform="translate(608.3 273.7)" fill="var(--logo-ink)" style="font:262.2px 'Instrument Serif',Georgia,serif"><tspan x="0" y="0">Corpus</tspan><tspan x="0" y="207.8">Initiative</tspan></text></svg></a>
+<nav class="main" aria-label="Main"><a href="about.html">About</a><a href="data.html">Data</a><a href="charts.html">Charts</a><a href="sources.html">Sources</a><a href="people.html">People</a><a class="btn primary" href="share.html">Share your data</a></nav>
+</div></header>
+<main>
+<style>
+.chart{
+  &{color-scheme:dark;--bg:#0A1524;--ink:#E6F0FA;--soft:#A9BED0;--line:#2F4E66;--coral:#F26B5B;--blue:#4F97D1;--sand:#F2C9A0}
+  h1,h2{font-family:"Instrument Serif",Georgia,serif;font-weight:400;line-height:1.05;margin:0;text-wrap:balance}
+  h1{font-size:clamp(36px,5vw,68px);max-width:26ch}h2{font-size:32px;margin-bottom:14px}
+  header{display:grid;grid-template-columns:minmax(0,1.9fr) minmax(0,1fr);gap:20px 56px;align-items:end}
+  header p{margin:0;color:var(--soft);font-size:17px;max-width:52ch}
+  .scroll{overflow-x:auto}.hint{display:none;color:var(--soft);margin:20px 0 0;font-size:14px}
+  #fig{position:relative;min-width:960px;margin-top:32px;scroll-margin-top:120px}canvas{display:block;width:100%}
+  #fig span{position:absolute;font-size:14px;line-height:1.35;color:var(--soft);pointer-events:none}
+  #fig .ax{transform:translate(-100%,-50%);font-size:13px;font-variant-numeric:tabular-nums}#fig .yr{transform:translateX(-50%);font-size:14px}
+  #fig b,.mini b{color:var(--ink);font-weight:500}
+  #fig .big b{display:block;font-size:clamp(34px,3.4vw,48px);line-height:1.1}#fig .big b.s{font-size:clamp(24px,2.2vw,32px)}
+  #fig .tip{background:#13273b;border:1px solid var(--line);border-radius:8px;padding:8px 12px;z-index:2;width:270px;display:none}
+  .play{display:flex;align-items:center;gap:18px;margin-top:28px;max-width:620px}.play button{flex:none;min-width:148px;min-height:44px;padding:0 18px;border:0;border-radius:8px;background:var(--coral);color:#16283A;font:500 16px Roboto,system-ui,sans-serif;cursor:pointer}
+  .play button:focus-visible,.play input:focus-visible{outline:2px solid var(--sand);outline-offset:3px}.play input{flex:1;min-width:0;height:44px;accent-color:var(--sand);cursor:pointer}.play output{font-size:22px;font-weight:500;min-width:3ch;font-variant-numeric:tabular-nums}
+  .minis{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:28px;margin:36px 0 0}
+  .mini{display:flex;flex-direction:column;background:none;border:1px solid transparent;border-radius:10px;padding:8px;margin:-8px;color:var(--soft);font:14px/1.4 Roboto,system-ui,sans-serif;text-align:left;cursor:pointer}
+  .mini:hover{border-color:var(--line)}.mini[aria-pressed=true]{border-color:var(--sand)}.mini:focus-visible{outline:2px solid var(--sand)}
+  .mini b{display:block}.mini .p{font-size:32px;line-height:1.15;margin-top:8px}.mini .t{font-size:15px;margin-bottom:6px}
+  .rise{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px 40px;border-top:1px solid var(--line);padding-top:24px;margin-top:32px}
+  .rise p{margin:0;color:var(--soft);font-size:15px;line-height:1.4}.rise b{display:block;color:var(--ink);font-weight:500;font-size:clamp(28px,2.7vw,38px);line-height:1.2}
+  .read{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px 48px;border-top:1px solid var(--line);padding-top:24px;margin-top:28px}
+  .read p{margin:0;color:var(--soft)}.read b{color:var(--ink);font-weight:500}.read i{display:inline-block;width:11px;height:11px;border-radius:3px;margin-right:7px}
+  .credit,.key{color:var(--soft);font-size:13px;margin:24px 0 0}.key{font-size:15px;margin:0 0 16px;max-width:80ch}section{margin-top:56px}
+  table{border-collapse:collapse;width:100%;min-width:960px;font-size:14px}th,td{text-align:right;padding:8px 0 8px 14px;border-bottom:1px solid #1d3346;vertical-align:bottom;font-variant-numeric:tabular-nums}
+  th{font-weight:500;color:var(--soft);line-height:1.3}th:first-child{text-align:left;padding-left:0;position:sticky;left:0;background:var(--bg)}tbody th{color:var(--ink)}
+  td small{display:block;white-space:nowrap;font-size:13px;color:#8398ab}tbody th small{display:block;color:var(--soft);font-weight:400}
+  .notes{color:var(--soft);font-size:15px}.notes ul{columns:2 380px;column-gap:56px;margin:0;padding-left:20px}.notes li{break-inside:avoid;margin-bottom:8px}
+  @media(max-width:1060px){.hint{display:block}}
+  @media(max-width:760px){.hint{display:none}#fig{min-width:0}#fig .big{position:static;display:block;margin-top:18px}}
+  @media(max-width:1000px){.minis{grid-template-columns:repeat(3,minmax(0,1fr))}}
+  @media(max-width:800px){header,.read{grid-template-columns:minmax(0,1fr)}.rise{grid-template-columns:repeat(2,minmax(0,1fr))}}
+  @media(max-width:560px){.minis{grid-template-columns:repeat(2,minmax(0,1fr))}}
+}
+</style>
+<div class="chart">
+<div class="in" id="poster">
+<header><h1>Hispanic-owned businesses with employees more than doubled in the Mountain West. All businesses grew 12%</h1>
+<p>In seven years, they went from 16,760 to 35,627 across Arizona, Colorado, Idaho, Utah and Wyoming. That increase is about 44% of the region’s net gain in businesses with employees.</p><div class="poster-only mark"><svg class="wm" viewBox="595 50 835 490" style="height:104px;width:auto" role="img" aria-label="Corpus Initiative"><text transform="translate(608.3 273.7)" fill="var(--logo-ink)" style="font:262.2px 'Instrument Serif',Georgia,serif"><tspan x="0" y="0">Corpus</tspan><tspan x="0" y="207.8">Initiative</tspan></text></svg></div></header>
+<p class="hint">Swipe the chart sideways to see all of it.</p>
+<div class="play web-only"><button type="button" id="go">Play the years</button><input type="range" id="when" min="0" max="7" step="any" value="7" aria-label="Year shown"><output id="yr" for="when">2024</output></div>
+<div class="scroll" tabindex="0" aria-label="Chart, scrolls sideways on small screens"><div id="fig"><canvas id="c" role="img" aria-label="Hispanic-owned businesses with employees rise from 16,760 in 2017 to 35,627 in 2024. At the pace of all businesses they would have reached 18,723. All values are in the table below."></canvas></div></div>
+<div class="minis" id="minis" role="group" aria-label="Pick a state to see it in the large chart"></div>
+<div class="rise">
+<p><b>5% to 9%</b>Hispanic-owned share of all businesses with employees, 2017 to 2024</p>
+<p><b>253,000</b>people work at these businesses, up from 140,000 in 2017</p>
+<p><b>321,600</b>other Hispanic-owned businesses have no employees, up 46% since 2019</p>
+<p><b>24%</b>of the region’s residents are Hispanic, against 9% of its businesses with employees</p>
+</div>
+<div class="read">
+<p><b><i style="background:#4F97D1"></i>Blue strands.</b> Where Hispanic-owned businesses would be if they had grown at the same pace as all businesses.</p>
+<p><b><i style="background:#F26B5B"></i>Coral strands.</b> The growth beyond that pace. In the large chart, one strand is <span id="unit">10 businesses</span>.</p>
+<p><b>The white bars.</b> The survey’s margin of error for each year. These are estimates from a sample, not a full count.</p>
+</div>
+<p class="credit">Hispanic-owned means Hispanic or Latino owners hold more than half of the business. The small charts each have their own scale, so compare shapes, not heights. Mountain West here means the five states named above, not Montana, Nevada or New Mexico. The total has no 2023 point because Utah’s figure for that year was withheld. Source: U.S. Census Bureau, Annual Business Survey, data years 2017–2024; Nonemployer Statistics by Demographics, 2019 and 2024; American Community Survey 2020–2024, table B03002. This product uses the Census Bureau Data API but is not endorsed or certified by the Census Bureau. Chart: Corpus Initiative.</p>
+</div>
+<div class="ask"><div class="in">
+<div><h2>Help us show what this chart can’t</h2>
+<p>This chart can’t show who these owners are. By state, the survey does not publish their age or where they were born. If your organization holds data that would help, share it. You keep ownership, and we credit you by name everywhere it goes.</p>
+<p class="poster-only address">corpusinitiative.com/business-growth</p>
+<div class="actions web-only"><a class="btn primary" href="share.html">Share your data</a><a class="btn ghost" href="charts/business-growth/poster.pdf">Get the poster (PDF)</a></div></div>
+<div class="poster-only scan"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 33 33" class="segno"><path class="qrline" stroke="#16283a" d="M0 0.5h7m1 0h2m4 0h1m1 0h1m1 0h2m3 0h1m2 0h7m-33 1h1m5 0h1m2 0h3m3 0h1m1 0h1m4 0h3m1 0h1m5 0h1m-33 1h1m1 0h3m1 0h1m1 0h2m1 0h2m2 0h1m1 0h2m1 0h1m2 0h1m2 0h1m1 0h3m1 0h1m-33 1h1m1 0h3m1 0h1m1 0h1m1 0h2m4 0h2m1 0h1m3 0h2m1 0h1m1 0h3m1 0h1m-33 1h1m1 0h3m1 0h1m2 0h1m4 0h7m2 0h1m2 0h1m1 0h3m1 0h1m-33 1h1m5 0h1m1 0h2m2 0h4m3 0h2m3 0h1m1 0h1m5 0h1m-33 1h7m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h7m-25 1h2m1 0h1m3 0h4m2 0h1m-21 1h1m1 0h1m1 0h4m1 0h2m1 0h1m1 0h2m2 0h3m1 0h1m1 0h3m1 0h2m1 0h1m-30 1h2m2 0h4m1 0h3m3 0h1m1 0h1m3 0h4m3 0h2m-33 1h1m1 0h2m2 0h2m1 0h3m2 0h1m2 0h1m1 0h1m2 0h1m1 0h1m1 0h3m1 0h1m1 0h1m-33 1h1m1 0h2m5 0h2m2 0h2m2 0h1m1 0h4m3 0h1m1 0h2m1 0h1m-32 1h1m2 0h2m1 0h1m1 0h1m1 0h2m2 0h3m3 0h2m3 0h3m1 0h1m1 0h1m-31 1h1m1 0h1m1 0h1m2 0h1m2 0h1m1 0h1m1 0h3m1 0h2m1 0h1m1 0h3m1 0h2m1 0h2m-31 1h2m2 0h1m1 0h4m1 0h2m3 0h1m3 0h2m1 0h2m4 0h1m-31 1h1m1 0h1m3 0h1m1 0h2m1 0h3m1 0h1m2 0h6m1 0h2m3 0h1m-32 1h5m1 0h1m5 0h3m1 0h1m1 0h5m3 0h1m1 0h1m2 0h1m-32 1h3m2 0h1m2 0h4m1 0h2m3 0h1m2 0h1m1 0h3m1 0h1m1 0h1m1 0h1m-30 1h1m2 0h3m1 0h2m2 0h1m2 0h1m1 0h1m2 0h1m2 0h1m1 0h1m3 0h1m1 0h1m-30 1h2m3 0h2m1 0h2m2 0h3m3 0h1m3 0h3m3 0h1m-31 1h2m1 0h3m1 0h4m2 0h1m2 0h1m1 0h3m1 0h3m5 0h1m-27 1h1m3 0h1m1 0h1m1 0h2m1 0h1m3 0h1m1 0h1m1 0h3m3 0h3m-33 1h2m4 0h1m3 0h1m3 0h1m1 0h1m1 0h2m1 0h2m1 0h6m2 0h1m-32 1h5m2 0h3m1 0h2m2 0h1m1 0h1m2 0h1m1 0h2m3 0h2m1 0h2m-33 1h1m1 0h6m3 0h1m2 0h1m1 0h1m3 0h2m1 0h6m2 0h1m-24 1h1m1 0h2m2 0h3m1 0h5m1 0h1m3 0h2m2 0h1m-33 1h7m1 0h2m3 0h1m1 0h1m1 0h1m3 0h2m1 0h1m1 0h1m1 0h4m-32 1h1m5 0h1m1 0h1m2 0h4m3 0h4m2 0h1m3 0h1m2 0h2m-33 1h1m1 0h3m1 0h1m5 0h1m6 0h1m1 0h2m1 0h6m2 0h1m-33 1h1m1 0h3m1 0h1m1 0h1m1 0h2m2 0h2m7 0h2m1 0h1m1 0h4m-32 1h1m1 0h3m1 0h1m5 0h3m1 0h1m1 0h1m3 0h2m4 0h3m1 0h1m-33 1h1m5 0h1m1 0h6m2 0h1m2 0h3m1 0h2m1 0h1m2 0h1m-30 1h7m2 0h2m1 0h1m1 0h1m2 0h5m2 0h2m2 0h2m1 0h1"/></svg><p>Scan to see the figures and share your data</p></div>
+</div></div>
+<div class="in below">
+<section><h2>Every state, every year</h2>
+<p class="key">Businesses with employees, with the survey’s margin of error. A dash means the figure was withheld as not reliable enough to publish.</p>
+<div class="scroll" tabindex="0" aria-label="Table, scrolls sideways"><table><thead id="th"></thead><tbody id="tb"></tbody></table></div></section>
+<section class="notes"><h2>What to know before quoting it</h2><ul>
+<li>The Mountain West increase is 113%, give or take 13 points. The true figure is likely between about double and 2.3 times.</li>
+<li>State figures are less certain. Idaho’s, Utah’s and Wyoming’s margins are wide, so say “more than doubled” for those three, not an exact percentage.</li>
+<li>The owner question and the more-than-half rule are the same in 2017 and 2024, so the two years count the same thing.</li>
+<li>The survey’s sample does change: about 850,000 businesses nationwide for 2017 and 2022, and 222,000 for 2024. Comparing only the two large samples still shows a 76% rise, from 16,760 to 29,547.</li>
+<li>Some owners do not answer. The Census Bureau fills those gaps from earlier records or similar businesses, and the records it draws on have changed over the years.</li>
+<li>These are net changes. They do not show how many businesses opened, closed, or changed owners.</li>
+<li>Businesses owned half and half by Hispanic and non-Hispanic owners are not included. There were about 4,500 in 2017.</li>
+<li>All businesses includes companies with no main owner to classify, such as those listed on the stock market.</li>
+<li>Population explains only part of the rise. The region’s Hispanic population grew about 9% between the 2015–2019 and 2020–2024 surveys.</li>
+<li>The number of people employed is also an estimate: 81% more than in 2017, give or take 18 points. It rose 11% at all businesses.</li>
+<li>Businesses without employees are counted from tax and Census records, not this survey. All such businesses grew 18% from 2019 to 2024.</li>
+</ul></section>
+</div>
+</div>
+<script>{
+const D={"names":{"R":"Mountain West","AZ":"Arizona","CO":"Colorado","ID":"Idaho","UT":"Utah","WY":"Wyoming"},"years":[2017,2018,2019,2020,2021,2022,2023,2024],"firms":{"AZ":{"all":[[106063,349],[107152,1234],[108606,536],[111329,916],[114930,756],[116651,768],[119314,393],[120356,2178]],"hisp":[[7653,504],[7665,416],[8759,1009],[8623,1064],[9418,821],[11872,273],[13239,980],[14973,887]]},"CO":{"all":[[134869,444],[137165,903],[137866,1134],[138395,2049],[141957,701],[140676,694],[140658,463],[140327,1385]],"hisp":[[5779,352],[6539,516],[6201,663],[6966,1008],[8292,1132],[9993,559],[10698,915],[10989,904]]},"ID":{"all":[[38479,127],[39080,514],[41098,676],[42181,971],[44314,583],[44406,438],[46244,532],[46896,926]],"hisp":[[1101,143],[1686,455],[1608,384],[1452,542],[1704,409],[2536,175],[2724,600],[3269,618]]},"UT":{"all":[[65430,431],[66525,766],[69136,569],[70469,580],[74005,852],[74451,490],[76759,631],[77722,1151]],"hisp":[[1862,196],[2347,486],[2996,532],[2949,485],[3326,602],[4571,218],null,[5398,826]]},"WY":{"all":[[17548,173],[17113,591],[17750,584],[17162,508],[18280,331],[18249,210],[19113,377],[19522,450]],"hisp":[[365,41],[360,138],[496,145],[411,249],[559,189],[575,44],[807,252],[998,276]]},"R":{"all":[[362389,742],[367035,1881],[374456,1642],[379536,2564],[393486,1496],[394433,1244],[402088,1092],[404823,3007]],"hisp":[[16760,662],[18597,950],[20060,1381],[20401,1655],[23299,1588],[29547,684],null,[35627,1656]]}},"stats":{"AZ":{"all":{"a":106063,"b":120356,"pct":13.475952971347226,"moe":2.087011044791501},"hisp":{"a":7653,"b":14973,"pct":95.64876519012154,"moe":17.319776853495}},"CO":{"all":{"a":134869,"b":140327,"pct":4.046889945057797,"moe":1.0824927621979066},"hisp":{"a":5779,"b":10989,"pct":90.15400588337084,"moe":19.456770043229064}},"ID":{"all":{"a":38479,"b":46896,"pct":21.87426908183685,"moe":2.4389830609751995},"hisp":{"a":1101,"b":3269,"pct":196.9118982742961,"moe":68.14466539787038}},"UT":{"all":{"a":65430,"b":77722,"pct":18.78648937796119,"moe":1.9245039941725801},"hisp":{"a":1862,"b":5398,"pct":189.90332975295382,"moe":53.83801334242336}},"WY":{"all":{"a":17548,"b":19522,"pct":11.249145201732391,"moe":2.7874467361756405},"hisp":{"a":365,"b":998,"pct":173.4246575342466,"moe":81.51885014137568}},"R":{"all":{"a":362389,"b":404823,"pct":11.70951656921153,"moe":0.860795602168337},"hisp":{"a":16760,"b":35627,"pct":112.57159904534606,"moe":12.965800537669338}}},"facts":{"share":[4.6248644412495965,8.800636327481394],"gain":[18867,42434],"gain_share":44.46198802846774,"gain_share_moe":5.310576245355249,"staff":{"a":139617,"b":253108,"pct":81.28737904409921,"moe":17.519922228595625},"staff_all":{"a":6829158,"b":7583534,"pct":11.046398399334144,"moe":3.677059824458001},"solo":{"a":220800,"b":321600,"pct":45.652173913043484,"moe":0.0},"solo_all":{"a":1535500,"b":1819000,"pct":18.46304135460761,"moe":0.0},"big_sample_years":{"a":16760,"b":29547,"pct":76.29474940334129,"moe":8.067392677941964},"residents_share":23.500475221510246,"residents_growth":9.11292176184948}};
+const $=i=>document.getElementById(i),fig=$("fig"),cv=$("c"),num=n=>Math.round(n).toLocaleString("en-US"),pct=n=>(n<0?"−":"+")+Math.abs(Math.round(n))+"%";
+const S=["AZ","CO","ID","UT","WY"],UNIT={R:10,AZ:5,CO:5,ID:2,UT:2,WY:1},Y0=D.years[0],SPAN=D.years.length-1;
+// table
+$("th").innerHTML="<tr><th scope=col>Place</th>"+D.years.map(y=>`<th scope=col>${y}</th>`).join("")+"<th scope=col>Change</th></tr>";
+$("tb").innerHTML=["R",...S].flatMap(s=>[["hisp","Hispanic-owned"],["all","All businesses"]].map(([k,n])=>`<tr><th scope=row>${D.names[s]}<small>${n}</small></th>`+
+  D.firms[s][k].map(v=>v?`<td>${num(v[0])}<small>± ${num(v[1])}</small></td>`:"<td>–</td>").join("")+`<td>${pct(D.stats[s][k].pct)}<small>± ${Math.round(D.stats[s][k].moe)} points</small></td></tr>`)).join("");
+// smooth line through the published years that never overshoots them (monotone cubic)
+function curve(pts){
+  const n=pts.length,d=[],m=[];for(let i=0;i<n-1;i++)d.push((pts[i+1][1]-pts[i][1])/(pts[i+1][0]-pts[i][0]));
+  m[0]=d[0];m[n-1]=d[n-2];for(let i=1;i<n-1;i++)m[i]=d[i-1]*d[i]<=0?0:2*d[i-1]*d[i]/(d[i-1]+d[i]);
+  return t=>{let i=0;while(i<n-2&&t>pts[i+1][0])i++;const h=pts[i+1][0]-pts[i][0],u=(t-pts[i][0])/h,a=u*u,b=a*u;
+    return(2*b-3*a+1)*pts[i][1]+(b-2*a+u)*h*m[i]+(3*a-2*b)*pts[i+1][1]+(b-a)*h*m[i+1]}}
+const line=s=>{const f=D.firms[s],h0=f.hisp[0][0]/f.all[0][0];
+  return{n:curve(f.hisp.map((v,i)=>v&&[i,v[0]]).filter(Boolean)),e:curve(f.all.map((v,i)=>[i,v[0]*h0]))}};
+const rnd=s=>()=>{s|=0;s=s+0x6D2B79F5|0;let t=Math.imul(s^s>>>15,1|s);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296};
+const CORAL=["150,56,54","242,107,91","250,150,118","255,214,184"],BLUE=["34,78,124","79,151,209","130,186,232","205,230,250"];
+// Strands fill a band evenly, so at any moment (number of strands) x (unit) = the figure. New ones enter between the old ones.
+function band(g,lo,hi,unit,x,y,cols,seed,alpha,lw){
+  const T=[];for(let i=0;i<=140;i++)T.push(SPAN*i/140);
+  const n=T.map(t=>Math.max(0,Math.round((hi(t)-lo(t))/unit))),max=Math.max(...n),r=rnd(seed),u=[],c=[];
+  for(let j=0;j<max;j++){u.push(r());const q=r();c.push(cols[q<.28?0:q<.76?1:q<.94?2:3])}
+  const order=u.map((_,j)=>j).sort((a,b)=>u[a]-u[b]),P=u.map(()=>[]);
+  T.forEach((t,i)=>{let k=0;const a=lo(t),h=hi(t)-a;for(const j of order)P[j].push(j<n[i]?y(a+h*(k+++.5)/n[i]):null)});
+  g.lineWidth=lw;
+  for(let j=0;j<max;j++){g.strokeStyle=`rgba(${c[j]},${alpha})`;g.beginPath();let on=0;
+    P[j].forEach((v,i)=>{if(v==null)on=0;else{on?g.lineTo(x(T[i]),v):g.moveTo(x(T[i]),v);on=1}});g.stroke()}}
+function body(g,s,unit,x,y,alpha,lw){const l=line(s),e=t=>Math.min(l.e(t),l.n(t));band(g,()=>0,e,unit,x,y,BLUE,7,alpha,lw);band(g,e,l.n,unit,x,y,CORAL,21,alpha,lw);return l}
+let W,H,dpr,small,X0,X1,x,y,sel="R",tip,at=SPAN,full,ln,up,dn,later,anim=0;
+const add=(cls,px,py,html)=>{const e=document.createElement("span");e.className=cls;e.style.left=px+"px";e.style.top=py+"px";e.innerHTML=html;fig.append(e);return e};
+function draw(){
+  W=fig.clientWidth;dpr=Math.min(2,devicePixelRatio||1);small=W<700;H=small?420:Math.max(560,W*.5);cv.width=W*dpr;cv.height=H*dpr;cv.style.height=H+"px";
+  const f=D.firms[sel];fig.querySelectorAll("span").forEach(e=>e.remove());later=[];
+  X0=small?50:66;X1=small?W-16:W*.755;const top=Math.max(...f.hisp.map(v=>v?v[0]+v[1]:0)),B=H-34;
+  x=t=>X0+t/SPAN*(X1-X0);y=v=>B-v/top*(B-14);
+  const p=10**Math.floor(Math.log10(top/3));grid.step=[5,2,1].find(k=>k*p<=top/3)*p;grid.top=top;
+  for(let v=0;v<=top;v+=grid.step)add("ax",X0-10,y(v),num(v));
+  D.years.forEach((v,i)=>add("yr",x(i),B+10,small?"’"+v%100:v));
+  full=document.createElement("canvas");full.width=cv.width;full.height=cv.height;const g=full.getContext("2d");g.scale(dpr,dpr);
+  ln=body(g,sel,UNIT[sel],x,y,.5,.8);
+  // pace of all businesses
+  g.strokeStyle="#F2C9A0";g.lineWidth=2;g.setLineDash([7,5]);g.beginPath();for(let t=0;t<=SPAN+.001;t+=.05)g.lineTo(x(t),y(ln.e(t)));g.stroke();
+  add("",X0+10,y(f.hisp[0][0]+f.hisp[0][1])-(small?84:46),`<b>${num(f.hisp[0][0])}</b><br>in 2017`);
+  f.hisp.forEach((v,i)=>{if(v)return;const t=add("",x(i),y(ln.n(i))-62,`2023: no figure,<br>${sel=="R"?"Utah’s was withheld":"it was withheld"}`);t.style.cssText+="transform:translateX(-100%);text-align:right;white-space:nowrap";later.push([i,t])});
+  up=add("big",0,0,"");dn=add("big",0,0,"");
+  $("unit").textContent=UNIT[sel]==1?"1 business":UNIT[sel]+" businesses";tip=add("tip",0,0,"");frame()}
+const grid={};
+// the chart as it stood at moment "at", in years since 2017
+function frame(){
+  const g=cv.getContext("2d"),f=D.firms[sel],st=D.stats[sel],i=Math.floor(at+.001),end=i==SPAN,X=x(at);
+  g.setTransform(1,0,0,1,0,0);g.clearRect(0,0,cv.width,cv.height);g.scale(dpr,dpr);
+  g.strokeStyle="rgba(47,78,102,.55)";g.lineWidth=1;for(let v=0;v<=grid.top;v+=grid.step){g.beginPath();g.moveTo(X0,y(v));g.lineTo(X1,y(v));g.stroke()}
+  if(at>0)g.drawImage(full,0,0,(X+(end?2:0))*dpr,cv.height,0,0,X+(end?2:0),H);
+  if(!end){g.strokeStyle="#E6F0FA";g.lineWidth=1.5;g.beginPath();g.moveTo(X,y(ln.n(at)));g.lineTo(X,y(0));g.stroke()}
+  else if(!small){g.strokeStyle="#F2C9A0";g.lineWidth=2;g.beginPath();g.moveTo(X1+8,y(ln.e(SPAN)));g.lineTo(X1+16,y(ln.e(SPAN)));g.stroke()}
+  // the figures and their margins
+  f.hisp.forEach((v,k)=>{if(!v||k>at+.001)return;const X=x(k),a=y(v[0]+v[1]),b=y(v[0]-v[1]);g.strokeStyle="#fff";g.lineWidth=1.5;g.beginPath();g.moveTo(X,a);g.lineTo(X,b);g.moveTo(X-4,a);g.lineTo(X+4,a);g.moveTo(X-4,b);g.lineTo(X+4,b);g.stroke();
+    g.fillStyle="#fff";g.beginPath();g.arc(X,y(v[0]),4.5,0,7);g.fill()});
+  for(const[k,e]of later){const on=at>=k;e.style.display=on?"":"none";if(on){g.strokeStyle="rgba(169,190,208,.7)";g.lineWidth=1;g.beginPath();g.moveTo(x(k)-4,y(ln.n(k))-22);g.lineTo(x(k),y(ln.n(k))-5);g.stroke()}}
+  // only published figures are written out, never values between two years
+  const v=f.hisp[i],e=ln.e(i),yr=D.years[i],rx=X1+24,B=n=>`<b style="display:inline;font-size:inherit">${n}</b>`,since=(q,b)=>pct(100*(q/b-1)).replace("+","up ").replace("−","down ");
+  up.innerHTML=`<b>${v?num(v[0]):"No figure"}</b>Hispanic-owned businesses with employees${sel=="R"?"":" in "+D.names[sel]} in ${yr}`+(v&&i?", "+B(since(v[0],f.hisp[0][0])):"");
+  dn.innerHTML=i?`<b class="s">${num(e)}</b>if they had grown at the same pace as all businesses, ${B(end?Math.round(st.all.pct)+"%":since(f.all[i][0],f.all[0][0]))}`:"";
+  if(!small){for(const q of[up,dn]){q.style.left=rx+"px";q.style.width=W-rx+"px"}
+    const a=y(ln.n(at))-8;up.style.top=a+"px";dn.style.top=Math.max(y(ln.e(at))-18,a+up.offsetHeight+14)+"px"}
+  $("when").value=at;$("yr").textContent=yr}
+function stop(){cancelAnimationFrame(anim);anim=0;$("go").textContent="Play the years"}
+function play(){if(anim)return stop();if(at>=SPAN)at=0;$("go").textContent="Pause";let t0;
+  const go=t=>{at=Math.min(SPAN,at+(t0?Math.min(100,t-t0):0)/1100);t0=t;frame();at<SPAN?anim=requestAnimationFrame(go):stop()};anim=requestAnimationFrame(go)}
+$("go").onclick=play;$("when").oninput=e=>{stop();at=+e.target.value;frame()};
+$("when").onkeydown=e=>{const k={ArrowRight:1,ArrowUp:1,ArrowLeft:-1,ArrowDown:-1}[e.key];if(k){e.preventDefault();stop();at=Math.min(SPAN,Math.max(0,Math.round(at)+k));frame()}};
+function press(s){sel=s;for(const k of S)$("m-"+k).setAttribute("aria-pressed",k==sel);draw()}
+$("minis").innerHTML=S.map(s=>{const h=D.stats[s].hisp,a=D.stats[s].all;return`<button class="mini" id="m-${s}" type="button" aria-pressed="false"><b class="t">${D.names[s]}</b><canvas aria-hidden="true"></canvas><b class="p">${pct(h.pct)}</b><span>${num(h.a)} to ${num(h.b)}<br>All businesses ${pct(a.pct)}</span></button>`}).join("");
+for(const s of S)$("m-"+s).onclick=()=>{press(sel==s?"R":s);fig.scrollIntoView({behavior:"smooth",block:"nearest"})};
+function minis(){for(const s of S){const c=$("m-"+s).querySelector("canvas"),w=c.clientWidth,h=Math.round(Math.max(110,w*.62));c.width=w*dpr;c.height=h*dpr;c.style.height=h+"px";const g=c.getContext("2d");g.scale(dpr,dpr);
+  const m=Math.max(...D.firms[s].hisp.map(v=>v?v[0]:0)),X=t=>t/SPAN*w,Y=v=>h-1-v/m*(h-6),l=body(g,s,m/260,X,Y,.6,.7);
+  g.strokeStyle="#F2C9A0";g.lineWidth=1.5;g.setLineDash([4,3]);g.beginPath();for(let t=0;t<=SPAN;t+=.1)g.lineTo(X(t),Y(l.e(t)));g.stroke();g.setLineDash([])}}
+cv.onpointermove=e=>{const b=cv.getBoundingClientRect(),px=e.clientX-b.left,i=Math.round((px-X0)/(X1-X0)*SPAN);
+  if(i<0||i>SPAN||px>X1+20){tip.style.display="none";return}
+  if(i>at+.001){tip.style.display="none";return}
+  const f=D.firms[sel],v=f.hisp[i],a=f.all[i];
+  tip.innerHTML=`<b>${D.names[sel]}, ${D.years[i]}</b><br>`+(v?`<b>${num(v[0])}</b> ± ${num(v[1])} Hispanic-owned<br>${(100*v[0]/a[0]).toFixed(1)}% of `:"Hispanic-owned: withheld<br>")+`${num(a[0])} businesses with employees`;
+  tip.style.display="block";tip.style.left=Math.max(0,Math.min(W-270,x(i)+(i>4?-290:14)))+"px";tip.style.top=Math.max(0,e.clientY-b.top-90)+"px"};
+cv.onpointerleave=()=>tip.style.display="none";
+let last=0;new ResizeObserver(()=>{if(fig.clientWidth!=last){last=fig.clientWidth;draw();minis()}}).observe(fig);
+}</script>
+<section class="band"><div class="wrap"><h2>The data behind this chart</h2>
+<p class="lede">These datasets hold the 2024 figures. Every earlier year is in the table above, and is being added to the commons.</p>
+<div class="grid"><a class="card" href="datasets/us/az/census-abs-hispanic-owned-employers-2024/index.html" data-layers="economic" data-groups="hispanic-latino american-indian-alaska-native native-hawaiian-pacific-islander black-african-american asian" data-place="US-AZ" data-mode="mirror" data-text="arizona businesses with employees: hispanic-owned and other owners, by industry (census abs, 2024) u.s. census bureau how many arizona businesses with paid employees are hispanic-owned, in which industries, and their sales, employees and payroll. also by owner&#x27;s race and sex, size and years in business, for the state, its metro areas and its counties. arizona business owners hispanic-owned businesses latino-owned businesses industry county ethnicity race employers hispanic or latino american indian and alaska native native hawaiian and pacific islander black or african american asian"><span class="owner">U.S. Census Bureau</span><h3>Arizona businesses with employees: Hispanic-owned and other owners, by industry (Census ABS, 2024)</h3><p>How many Arizona businesses with paid employees are Hispanic-owned, in which industries, and their sales, employees and payroll.</p><div class="meta"><span class="pill in">In the corpus</span><span class="pill">Economic</span><span class="pill">2024</span></div></a><a class="card" href="datasets/us/co/census-abs-hispanic-owned-employers-2024/index.html" data-layers="economic" data-groups="hispanic-latino american-indian-alaska-native native-hawaiian-pacific-islander black-african-american asian" data-place="US-CO" data-mode="mirror" data-text="colorado businesses with employees: hispanic-owned and other owners, by industry (census abs, 2024) u.s. census bureau how many colorado businesses with paid employees are hispanic-owned, in which industries, and their sales, employees and payroll. also by owner&#x27;s race and sex, size and years in business, for the state, its metro areas and its counties. colorado business owners hispanic-owned businesses latino-owned businesses industry county ethnicity race employers hispanic or latino american indian and alaska native native hawaiian and pacific islander black or african american asian"><span class="owner">U.S. Census Bureau</span><h3>Colorado businesses with employees: Hispanic-owned and other owners, by industry (Census ABS, 2024)</h3><p>How many Colorado businesses with paid employees are Hispanic-owned, in which industries, and their sales, employees and payroll.</p><div class="meta"><span class="pill in">In the corpus</span><span class="pill">Economic</span><span class="pill">2024</span></div></a><a class="card" href="datasets/us/id/census-abs-hispanic-owned-employers-2024/index.html" data-layers="economic" data-groups="hispanic-latino american-indian-alaska-native native-hawaiian-pacific-islander black-african-american asian" data-place="US-ID" data-mode="mirror" data-text="idaho businesses with employees: hispanic-owned and other owners, by industry (census abs, 2024) u.s. census bureau how many idaho businesses with paid employees are hispanic-owned, in which industries, and their sales, employees and payroll. also by owner&#x27;s race and sex, size and years in business, for the state, its metro areas and its counties. idaho business owners hispanic-owned businesses latino-owned businesses industry county ethnicity race employers hispanic or latino american indian and alaska native native hawaiian and pacific islander black or african american asian"><span class="owner">U.S. Census Bureau</span><h3>Idaho businesses with employees: Hispanic-owned and other owners, by industry (Census ABS, 2024)</h3><p>How many Idaho businesses with paid employees are Hispanic-owned, in which industries, and their sales, employees and payroll.</p><div class="meta"><span class="pill in">In the corpus</span><span class="pill">Economic</span><span class="pill">2024</span></div></a><a class="card" href="datasets/us/ut/census-abs-hispanic-owned-employers-2024/index.html" data-layers="economic" data-groups="hispanic-latino american-indian-alaska-native native-hawaiian-pacific-islander black-african-american asian" data-place="US-UT" data-mode="mirror" data-text="utah businesses with employees: hispanic-owned and other owners, by industry (census abs, 2024) u.s. census bureau how many utah businesses with paid employees are hispanic-owned, in which industries, and their sales, employees and payroll. also by owner&#x27;s race and sex, size and years in business, for the state, its metro areas and its counties. utah business owners hispanic-owned businesses latino-owned businesses industry county ethnicity race employers hispanic or latino american indian and alaska native native hawaiian and pacific islander black or african american asian"><span class="owner">U.S. Census Bureau</span><h3>Utah businesses with employees: Hispanic-owned and other owners, by industry (Census ABS, 2024)</h3><p>How many Utah businesses with paid employees are Hispanic-owned, in which industries, and their sales, employees and payroll.</p><div class="meta"><span class="pill in">In the corpus</span><span class="pill">Economic</span><span class="pill">2024</span></div></a><a class="card" href="datasets/us/wy/census-abs-hispanic-owned-employers-2024/index.html" data-layers="economic" data-groups="hispanic-latino american-indian-alaska-native native-hawaiian-pacific-islander black-african-american asian" data-place="US-WY" data-mode="mirror" data-text="wyoming businesses with employees: hispanic-owned and other owners, by industry (census abs, 2024) u.s. census bureau how many wyoming businesses with paid employees are hispanic-owned, in which industries, and their sales, employees and payroll. also by owner&#x27;s race and sex, size and years in business, for the state, its metro areas and its counties. wyoming business owners hispanic-owned businesses latino-owned businesses industry county ethnicity race employers hispanic or latino american indian and alaska native native hawaiian and pacific islander black or african american asian"><span class="owner">U.S. Census Bureau</span><h3>Wyoming businesses with employees: Hispanic-owned and other owners, by industry (Census ABS, 2024)</h3><p>How many Wyoming businesses with paid employees are Hispanic-owned, in which industries, and their sales, employees and payroll.</p><div class="meta"><span class="pill in">In the corpus</span><span class="pill">Economic</span><span class="pill">2024</span></div></a></div></div></section>
+<img class="print-poster" alt="" data-src="charts/business-growth/poster.jpg">
+<script>addEventListener("load",()=>setTimeout(()=>{const i=document.querySelector(".print-poster");i.src=i.dataset.src},1500))</script>
+</main>
+<footer><div class="wrap">
+<div>
+<a class="brand" href="index.html"><svg class="wm" viewBox="595 50 835 490" style="height:96px;width:auto" role="img" aria-label="Corpus Initiative"><text transform="translate(608.3 273.7)" fill="var(--logo-ink)" style="font:262.2px 'Instrument Serif',Georgia,serif"><tspan x="0" y="0">Corpus</tspan><tspan x="0" y="207.8">Initiative</tspan></text></svg></a>
+<p style="margin-top:14px">No community lost in the average. An open data commons for underrepresented communities.</p>
+<div class="support">Supported by <a href="https://fisga.co" aria-label="Fisga"><span class="logo-slot has-img logo-fisga" style="width:92px;height:28px"><img src="assets/img/logo-fisga.svg" alt="Fisga logo for the &#x27;Supported by&#x27; line"></span></a></div>
+</div>
+<div><h4>Explore</h4><ul><li><a href="utah-averages.html">What Utah’s averages hide</a></li><li><a href="charts.html">Charts</a></li><li><a href="data.html">Data catalog</a></li><li><a href="sources.html">Sources and partners</a></li><li><a href="about.html#how-to-cite">How to cite</a></li></ul></div>
+<div><h4>Organization</h4><ul><li><a href="about.html">About</a></li><li><a href="people.html">People</a></li><li><a href="share.html">Share your data</a></li><li><a href="mailto:ed@fisga.co">ed@fisga.co</a></li></ul></div>
+<div><h4>For machines</h4><ul><li><a href="catalog/catalog.json">catalog.json</a></li><li><a href="catalog/catalog.csv">catalog.csv</a></li><li><a href="catalog/dcat.jsonld">DCAT catalog</a></li><li><a href="llms.txt">llms.txt</a></li><li><a href="sitemap.xml">sitemap.xml</a></li></ul></div>
+<div class="legal"><span>Our text and metadata: CC BY 4.0. Each dataset keeps its owner’s license.</span><span>This product uses the Census Bureau Data API but is not endorsed or certified by the Census Bureau.</span></div>
+</div></footer>
+<script src="assets/site.js?v=010f4a8d"></script>
+</body>
+</html>

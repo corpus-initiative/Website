@@ -1,0 +1,11 @@
+{
+  "retrieved": "2026-12-24",
+  "source_request": "https://www2.census.gov/programs-surveys/decennial/2020/data/01-Redistricting_File--PL_94-171/ | https://www2.census.gov/census_2010/01-Redistricting_File--PL_94-171/Arizona/az2010.pl.zip | https://www2.census.gov/census_2000/datasets/redistricting_file--pl_94-171/Arizona/az00001.upl.zip",
+  "files": [
+    {
+      "path": "data/map_cells.csv",
+      "sha256": "5be2fe5472c8fe529a0250d7d165aa04d3d095717a94d39396b69cbd021ad7e1",
+      "bytes": 3327655
+    }
+  ]
+}

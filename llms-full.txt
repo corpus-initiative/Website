@@ -106,7 +106,7 @@ license_link: https://census.gov/data/developers/terms-of-service.html
 
 **Corpus ID:** `us-ut-census-abs-2024`  
 **Status:** mirrored  
-**Data date:** Covers 2024 · published 2026 · copy pulled 2026-12-23
+**Data date:** Covers 2024 · published 2026 · copy pulled 2026-12-24
 
 How many Utah businesses with paid employees are Hispanic-owned, in which industries, and their sales, employees and payroll. Also by owner's race and sex, size and years in business, for the state, its metro areas and its counties.
 
@@ -117,7 +117,7 @@ How many Utah businesses with paid employees are Hispanic-owned, in which indust
 ## How to cite it
 
 ```
-U.S. Census Bureau. (2026). Annual Business Survey: Company Summary, 2024, Utah. Retrieved 2026-12-23 via the Census Bureau Data API. Accessed via the Corpus Initiative, ID us-ut-census-abs-2024.
+U.S. Census Bureau. (2026). Annual Business Survey: Company Summary, 2024, Utah. Retrieved 2026-12-24 via the Census Bureau Data API. Accessed via the Corpus Initiative, ID us-ut-census-abs-2024.
 ```
 
 Notice the owner requires with any reuse:
@@ -141,7 +141,7 @@ Owner's terms, as checked: "Services using the API should display: This product 
 
 - Period the data covers: 2024
 - Published by the owner: 2026
-- Our copy pulled: 2026-12-23
+- Our copy pulled: 2026-12-24
 - Owner updates it: yearly
 
 ## Get the data
@@ -256,6 +256,111 @@ Machine-readable versions: `source.yaml` (master), `dataset.jsonld` (schema.org 
 ---
 
 ---
+pretty_name: 'Utah and its counties: all residents together, to compare with each
+  community (ACS 5-year, 2020-2024)'
+license: other
+tags:
+- social
+- economic
+- education
+- housing
+- health
+- civic
+- all-residents
+language:
+- en
+corpus_source_id: us-ut-census-acs5-all-residents-2024
+license_name: licenseref-us-government-public-domain
+license_link: https://census.gov/data/developers/terms-of-service.html
+---
+
+# Utah and its counties: all residents together, to compare with each community (ACS 5-year, 2020-2024)
+
+**Corpus ID:** `us-ut-census-acs5-all-residents-2024`  
+**Status:** mirrored  
+**Data date:** Covers 2020 to 2024 · published 2026-01 · copy pulled 2026-12-24
+
+The same topics as our tables by race and Hispanic origin, for everyone together: age and sex, median age, citizenship, commuting, education, poverty, disability, median household income, earnings, veterans, jobs, homes, health insurance and internet. Use it as the whole when you work out a community’s share, or as the average to compare a community with.
+
+## Who owns this data
+
+[U.S. Census Bureau](https://www.census.gov/programs-surveys/acs), part of U.S. Department of Commerce.
+
+## How to cite it
+
+```
+U.S. Census Bureau. (2026). American Community Survey 5-Year Estimates 2020-2024, Tables B01001, B01002, B05003, B08301, B15002, B17001, B18101, B19013, B20004, B21001, B23025, B25003, B27001, B28005, Utah and its counties. Retrieved 2026-12-24 via the Census Bureau Data API. Accessed via the Corpus Initiative, ID us-ut-census-acs5-all-residents-2024.
+```
+
+Notice the owner requires with any reuse:
+
+> This product uses the Census Bureau Data API but is not endorsed or certified by the Census Bureau.
+
+## License
+
+[U.S. federal government work, public domain (17 U.S.C. 105)](https://census.gov/data/developers/terms-of-service.html). Redistribution: **allowed**.
+
+Owner's terms, as checked: "Services using the API should display: This product uses the Census Bureau Data API but is not endorsed or certified by the Census Bureau."
+
+## Coverage
+
+- Layers: social, economic, education, housing, health, civic
+- Communities: all-residents
+- Place: Utah (US-UT), at state, county level
+- Time: 2020 to 2024 (ACS 5-year 2020-2024 (released January 2026))
+
+## How old is this data
+
+- Period the data covers: 2020 to 2024
+- Published by the owner: 2026-01
+- Our copy pulled: 2026-12-24
+- Owner updates it: yearly (2021-2025 due January 2027)
+
+## Get the data
+
+We keep a copy here, pulled by `tools/fetch_census.py`. Every row carries `corpus_source_id`.
+
+- `data/census.csv`: One row per place and variable, for the state and each county, with label, estimate, margin of error and corpus_source_id.
+
+Original: https://data.census.gov/
+
+## Variables
+
+| Name | Meaning |
+|---|---|
+| `B01001` | Age and sex |
+| `B01002` | Median age |
+| `B05003` | Citizenship and birthplace |
+| `B08301` | How people get to work |
+| `B15002` | Education, adults 25 and over |
+| `B17001` | Poverty status |
+| `B18101` | Disability |
+| `B19013` | Median household income |
+| `B20004` | Median earnings by education |
+| `B21001` | Veterans |
+| `B23025` | Jobs and unemployment |
+| `B25003` | Homeowners and renters |
+| `B27001` | Health insurance |
+| `B28005` | Computer and internet at home |
+
+## Read before using
+
+- These are survey estimates. Keep the margin of error next to every figure; small groups in small places can have errors larger than the estimate.
+- Where the Census Bureau does not publish a figure, the row is blank and the note column says why.
+- Everyone is counted here, including each community. A community compared with this average is partly compared with itself.
+- The state figures are the Census Bureau’s own, not sums of counties.
+- Some tables count households (income, homes) or workers (commuting, earnings), not all residents.
+
+## Verification
+
+Checked 2026-12-24 by Claude (agent): Table list checked against the 2024 five-year files on census.gov. Census API terms read 2026-12-17.
+
+Machine-readable versions: `source.yaml` (master), `dataset.jsonld` (schema.org / Croissant), `datapackage.json` (Frictionless).
+
+
+---
+
+---
 pretty_name: 'Utah counties: Asian communities by group (Chinese, Vietnamese, Filipino
   and more) (ACS 5-year, 2020-2024)'
 license: other
@@ -329,6 +434,105 @@ Original: https://data.census.gov/
 ## Verification
 
 Checked 2026-12-17 by Claude (agent): License: Census Bureau API terms (federal public domain, API notice required), same as the other ACS cards. Data pulled by the fetch-census workflow on 2026-12-18; table IDs confirmed by a successful pull.
+
+Machine-readable versions: `source.yaml` (master), `dataset.jsonld` (schema.org / Croissant), `datapackage.json` (Frictionless).
+
+
+---
+
+---
+pretty_name: 'Utah cities and towns: residents, income, homes and education by race
+  and Hispanic origin (ACS 5-year, 2020-2024)'
+license: other
+tags:
+- social
+- economic
+- education
+- housing
+- hispanic-latino
+- american-indian-alaska-native
+- native-hawaiian-pacific-islander
+- black-african-american
+- asian
+- multiracial
+- white-non-hispanic
+- all-residents
+language:
+- en
+corpus_source_id: us-ut-census-acs5-cities-by-race-2024
+license_name: licenseref-us-government-public-domain
+license_link: https://census.gov/data/developers/terms-of-service.html
+---
+
+# Utah cities and towns: residents, income, homes and education by race and Hispanic origin (ACS 5-year, 2020-2024)
+
+**Corpus ID:** `us-ut-census-acs5-cities-by-race-2024`  
+**Status:** mirrored  
+**Data date:** Covers 2020 to 2024 · published 2026-01 · copy pulled 2026-12-24
+
+Who lives in each Utah city and town, and their median household income, homeownership and education, by race and Hispanic origin and for all residents.
+
+## Who owns this data
+
+[U.S. Census Bureau](https://www.census.gov/programs-surveys/acs), part of U.S. Department of Commerce.
+
+## How to cite it
+
+```
+U.S. Census Bureau. (2026). American Community Survey 5-Year Estimates 2020-2024, Tables B03002, B15002, B19013, B25003 and C15002 by race and Hispanic origin, Utah places. Retrieved 2026-12-24 via the Census Bureau Data API. Accessed via the Corpus Initiative, ID us-ut-census-acs5-cities-by-race-2024.
+```
+
+Notice the owner requires with any reuse:
+
+> This product uses the Census Bureau Data API but is not endorsed or certified by the Census Bureau.
+
+## License
+
+[U.S. federal government work, public domain (17 U.S.C. 105)](https://census.gov/data/developers/terms-of-service.html). Redistribution: **allowed**.
+
+Owner's terms, as checked: "Services using the API should display: This product uses the Census Bureau Data API but is not endorsed or certified by the Census Bureau."
+
+## Coverage
+
+- Layers: social, economic, education, housing
+- Communities: hispanic-latino, american-indian-alaska-native, native-hawaiian-pacific-islander, black-african-american, asian, multiracial, white-non-hispanic, all-residents
+- Place: Utah (US-UT), at city level
+- Time: 2020 to 2024 (ACS 5-year 2020-2024 (released January 2026))
+
+## How old is this data
+
+- Period the data covers: 2020 to 2024
+- Published by the owner: 2026-01
+- Our copy pulled: 2026-12-24
+- Owner updates it: yearly (2021-2025 due January 2027)
+
+## Get the data
+
+We keep a copy here, pulled by `tools/fetch_census.py`. Every row carries `corpus_source_id`.
+
+- `data/census.csv`: One row per city or town and variable, with label, estimate, margin of error and corpus_source_id.
+
+Original: https://data.census.gov/
+
+## Variables
+
+| Name | Meaning |
+|---|---|
+| `B03002` | Hispanic or Latino origin by race |
+| `B19013` | Median household income. A letter after the code is the race or Hispanic origin counted; the group column spells it out |
+| `B25003` | Homeowners and renters. A letter after the code is the race or Hispanic origin counted; the group column spells it out |
+| `B15002` | Education, adults 25 and over |
+| `C15002` | Education, adults 25 and over. A letter after the code is the race or Hispanic origin counted; the group column spells it out |
+
+## Read before using
+
+- These are survey estimates. Keep the margin of error next to every figure; small groups in small places can have errors larger than the estimate. In small towns most figures for a single group are too uncertain to use.
+- Where the Census Bureau does not publish a figure, the row is blank and the note column says why.
+- The cities do not add up to the state, because many people live outside any city or town.
+
+## Verification
+
+Checked 2026-12-24 by Claude (agent): Table list checked against the Census API on 2026-12-24. Census API terms read 2026-12-17.
 
 Machine-readable versions: `source.yaml` (master), `dataset.jsonld` (schema.org / Croissant), `datapackage.json` (Frictionless).
 
@@ -1437,6 +1641,115 @@ Machine-readable versions: `source.yaml` (master), `dataset.jsonld` (schema.org 
 ---
 
 ---
+pretty_name: 'Utah and its counties over ten years: income, homes, education, poverty,
+  insurance and age by race and Hispanic origin (ACS 5-year, 2010-2014 to 2020-2024)'
+license: other
+tags:
+- social
+- economic
+- education
+- housing
+- health
+- hispanic-latino
+- american-indian-alaska-native
+- native-hawaiian-pacific-islander
+- black-african-american
+- asian
+- multiracial
+- white-non-hispanic
+- all-residents
+language:
+- en
+corpus_source_id: us-ut-census-acs5-over-time
+license_name: licenseref-us-government-public-domain
+license_link: https://census.gov/data/developers/terms-of-service.html
+---
+
+# Utah and its counties over ten years: income, homes, education, poverty, insurance and age by race and Hispanic origin (ACS 5-year, 2010-2014 to 2020-2024)
+
+**Corpus ID:** `us-ut-census-acs5-over-time`  
+**Status:** mirrored  
+**Data date:** Covers 2010 to 2024 · published 2026-01 · copy pulled 2026-12-24
+
+The same Census survey figures for three periods that do not overlap: 2010 to 2014, 2015 to 2019 and 2020 to 2024. For each race and Hispanic origin and for all residents, so that change over time can be measured for a community and not only for the average.
+
+## Who owns this data
+
+[U.S. Census Bureau](https://www.census.gov/programs-surveys/acs), part of U.S. Department of Commerce.
+
+## How to cite it
+
+```
+U.S. Census Bureau. (2015, 2020, 2026). American Community Survey 5-Year Estimates 2010-2014, 2015-2019 and 2020-2024, tables by race and Hispanic origin, Utah and its counties. Retrieved 2026-12-24 via the Census Bureau Data API. Accessed via the Corpus Initiative, ID us-ut-census-acs5-over-time.
+```
+
+Notice the owner requires with any reuse:
+
+> This product uses the Census Bureau Data API but is not endorsed or certified by the Census Bureau.
+
+## License
+
+[U.S. federal government work, public domain (17 U.S.C. 105)](https://census.gov/data/developers/terms-of-service.html). Redistribution: **allowed**.
+
+Owner's terms, as checked: "Services using the API should display: This product uses the Census Bureau Data API but is not endorsed or certified by the Census Bureau."
+
+## Coverage
+
+- Layers: social, economic, education, housing, health
+- Communities: hispanic-latino, american-indian-alaska-native, native-hawaiian-pacific-islander, black-african-american, asian, multiracial, white-non-hispanic, all-residents
+- Place: Utah (US-UT), at state, county level
+- Time: 2010 to 2024 (ACS 5-year 2010-2014, 2015-2019 and 2020-2024)
+
+## How old is this data
+
+- Period the data covers: 2010 to 2024
+- Published by the owner: 2026-01
+- Our copy pulled: 2026-12-24
+- Owner updates it: yearly (2021-2025 due January 2027)
+
+## Get the data
+
+We keep a copy here, pulled by `tools/fetch_census.py`. Every row carries `corpus_source_id`.
+
+- `data/census.csv`: One row per period, place and variable, for the state and each county, with label, estimate, margin of error and corpus_source_id.
+
+Original: https://data.census.gov/
+
+## Variables
+
+| Name | Meaning |
+|---|---|
+| `B03002` | Hispanic or Latino origin by race |
+| `B19013` | Median household income. A letter after the code is the race or Hispanic origin counted; the group column spells it out |
+| `B25003` | Homeowners and renters. A letter after the code is the race or Hispanic origin counted; the group column spells it out |
+| `B01002` | Median age. A letter after the code is the race or Hispanic origin counted; the group column spells it out |
+| `B01001` | Age and sex. A letter after the code is the race or Hispanic origin counted; the group column spells it out |
+| `B15002` | Education, adults 25 and over |
+| `B17001` | Poverty status. A letter after the code is the race or Hispanic origin counted; the group column spells it out |
+| `B20004` | Median earnings by education |
+| `C15002` | Education, adults 25 and over. A letter after the code is the race or Hispanic origin counted; the group column spells it out |
+| `C27001` | Health insurance. A letter after the code is the race or Hispanic origin counted; the group column spells it out |
+
+## Read before using
+
+- A difference between two periods is a real change only when it is larger than the margins of error of both. Many differences for small groups are not.
+- Dollar figures are as published: each period is in the dollars of its last year (2014, 2019 or 2024). Adjust them for inflation before comparing.
+- In 2020 the Census Bureau changed how it asks about and records race. Far more people are now counted as two or more races or some other race, and fewer as one race alone. Part of any change for those groups comes from the question, not from people. Hispanic or Latino figures are less affected.
+- The insurance tables (C27001) split ages at 18 and 65 in 2010 to 2014, and at 19 and 65 later. The label column shows the ages for each period.
+- For poverty (B17001) only the total and the number below the poverty level are kept.
+- These are survey estimates. Keep the margin of error next to every figure; small groups in small places can have errors larger than the estimate.
+- Where the Census Bureau does not publish a figure, the row is blank and the note column says why.
+
+## Verification
+
+Checked 2026-12-24 by Claude (agent): The three periods are the Census Bureau’s own non-overlapping five-year files. Table list checked against the Census API on 2026-12-24.
+
+Machine-readable versions: `source.yaml` (master), `dataset.jsonld` (schema.org / Croissant), `datapackage.json` (Frictionless).
+
+
+---
+
+---
 pretty_name: 'Utah counties: Pacific Islander communities by group (Tongan, Samoan,
   Native Hawaiian and more) (ACS 5-year, 2020-2024)'
 license: other
@@ -1687,6 +2000,175 @@ Machine-readable versions: `source.yaml` (master), `dataset.jsonld` (schema.org 
 ---
 
 ---
+pretty_name: Utah business owners by race and Hispanic origin, year by year (Census
+  ABS and NES-D, 2017-2024)
+license: other
+tags:
+- economic
+- hispanic-latino
+- american-indian-alaska-native
+- native-hawaiian-pacific-islander
+- black-african-american
+- asian
+language:
+- en
+corpus_source_id: us-ut-census-business-owners-by-year
+license_name: licenseref-us-government-public-domain
+license_link: https://census.gov/data/developers/terms-of-service.html
+---
+
+# Utah business owners by race and Hispanic origin, year by year (Census ABS and NES-D, 2017-2024)
+
+**Corpus ID:** `us-ut-census-business-owners-by-year`  
+**Status:** mirrored  
+**Data date:** Covers 2017 to 2024 · published 2026 · copy pulled 2026-12-24
+
+How many Utah businesses each community owns, and their sales, employees and payroll, for every year the Census Bureau has published. Businesses with employees from 2017, businesses without employees from 2018.
+
+## Who owns this data
+
+[U.S. Census Bureau](https://www.census.gov/programs-surveys/abs.html), part of U.S. Department of Commerce.
+
+## How to cite it
+
+```
+U.S. Census Bureau. Annual Business Survey, 2017 to 2024, and Nonemployer Statistics by Demographics, 2018 to 2024, Utah. Retrieved 2026-12-24 via the Census Bureau Data API. Accessed via the Corpus Initiative, ID us-ut-census-business-owners-by-year.
+```
+
+Notice the owner requires with any reuse:
+
+> This product uses the Census Bureau Data API but is not endorsed or certified by the Census Bureau.
+
+## License
+
+[U.S. federal government work, public domain (17 U.S.C. 105)](https://census.gov/data/developers/terms-of-service.html). Redistribution: **allowed**.
+
+Owner's terms, as checked: "Services using the API should display: This product uses the Census Bureau Data API but is not endorsed or certified by the Census Bureau."
+
+## Coverage
+
+- Layers: economic
+- Communities: hispanic-latino, american-indian-alaska-native, native-hawaiian-pacific-islander, black-african-american, asian
+- Place: Utah (US-UT), at state level
+- Time: 2017 to 2024 (Annual Business Survey 2017 to 2024 and Nonemployer Statistics by Demographics 2018 to 2024 (years the data covers))
+
+## How old is this data
+
+- Period the data covers: 2017 to 2024
+- Published by the owner: 2026
+- Our copy pulled: 2026-12-24
+- Owner updates it: yearly
+
+## Get the data
+
+We keep a copy here, pulled by `tools/fetch_business_history.py`. Every row carries `corpus_source_id`.
+
+- `data/businesses_by_year.csv`: One row per year, kind of business (with or without employees), owner group and measure, with the margin of error (90% confidence) for surveyed figures. The note column says why a figure is missing.
+
+Original: https://data.census.gov/
+
+## Read before using
+
+- A business belongs to a group when people of that group own more than half of it. Businesses owned half and half by Hispanic and other owners are on their own line.
+- Race and Hispanic origin are separate questions. A Hispanic owner is also counted under a race, so do not add Hispanic to the race groups.
+- Businesses with employees come from a survey, so check the margin of error before calling a difference between years a change. Businesses without employees come from records.
+- Sales and payroll are as published, in thousands of dollars of each year. Adjust them for inflation before comparing.
+- The Census Bureau withholds figures that are not reliable enough, so some groups have gaps in some years.
+- Farms, religious and civic organizations and government are not covered.
+
+## Verification
+
+Checked 2026-12-24 by Claude (agent): Years available checked against the Census API on 2026-12-24: businesses without employees start in 2018.
+
+Machine-readable versions: `source.yaml` (master), `dataset.jsonld` (schema.org / Croissant), `datapackage.json` (Frictionless).
+
+
+---
+
+---
+pretty_name: 'Utah small areas: census counts by race and Hispanic origin in equal
+  10-square-mile cells (2000, 2010 and 2020)'
+license: other
+tags:
+- social
+- geography
+- hispanic-latino
+- american-indian-alaska-native
+- native-hawaiian-pacific-islander
+- black-african-american
+- asian
+- multiracial
+- white-non-hispanic
+language:
+- en
+corpus_source_id: us-ut-census-map-cells-2000-2020
+license_name: licenseref-us-government-public-domain
+license_link: https://census.gov/data/developers/terms-of-service.html
+---
+
+# Utah small areas: census counts by race and Hispanic origin in equal 10-square-mile cells (2000, 2010 and 2020)
+
+**Corpus ID:** `us-ut-census-map-cells-2000-2020`  
+**Status:** mirrored  
+**Data date:** Covers 2000 to 2020 · published not recorded · copy pulled 2026-12-24
+
+The census count of every block in Utah for 2000, 2010 and 2020, added up into equal six-sided cells of 10 square miles, with the center point of each. It shows where people live and how that changed, including on reservation land, where census tracts are very large.
+
+## Who owns this data
+
+[U.S. Census Bureau](https://www.census.gov/programs-surveys/decennial-census/about/rdo/summary-files.html), part of U.S. Department of Commerce.
+
+## How to cite it
+
+```
+U.S. Census Bureau. (2001, 2011, 2021). Census Redistricting Data (P.L. 94-171) for 2000, 2010 and 2020, Utah census blocks. Retrieved 2026-12-24 from https://www2.census.gov/. Added up into 10-square-mile cells by the Corpus Initiative. Accessed via the Corpus Initiative, ID us-ut-census-map-cells-2000-2020.
+```
+
+## License
+
+[U.S. federal government work, public domain (17 U.S.C. 105)](https://census.gov/data/developers/terms-of-service.html). Redistribution: **allowed**.
+
+## Coverage
+
+- Layers: social, geography
+- Communities: hispanic-latino, american-indian-alaska-native, native-hawaiian-pacific-islander, black-african-american, asian, multiracial, white-non-hispanic
+- Place: Utah (US-UT), at map-cell level
+- Time: 2000 to 2020 (Redistricting data of the 2000, 2010 and 2020 Census)
+
+## How old is this data
+
+- Period the data covers: 2000 to 2020
+- Published by the owner: not recorded
+- Our copy pulled: 2026-12-24
+- Owner updates it: every 10 years
+
+## Get the data
+
+We keep a copy here, pulled by `tools/fetch_map_cells.py`. Every row carries `corpus_source_id`.
+
+- `data/map_cells.csv`: One row per cell and census year: center point, area, all people and people in each group. Cells where nobody lived are included with zeros.
+
+Original: https://www2.census.gov/programs-surveys/decennial/2020/data/01-Redistricting_File--PL_94-171/
+
+## Read before using
+
+- The Census Bureau changes some block counts slightly on purpose to protect people’s privacy, most of all in 2020, so a single cell with few people is not exact. Read these cells as a map, and use the tract or county table for a precise figure.
+- In 2020 the Census Bureau changed how it asks about and records race, and the number of people of two or more races or some other race jumped partly for that reason. Be careful when comparing those groups, and single races, with 2000 and 2010.
+- Every block is placed at its center point, so all the people of a large rural block fall in one cell.
+- Cells on the edge of the state are not cut to the state line, so part of their area is outside it.
+- We publish cells instead of every block because single blocks are the least reliable counts. The original block files are at the source link.
+- The 2030 Census may drop race and ethnicity from the short form (proposal, September 2026). This snapshot may become the last full count by race at small-area level.
+
+## Verification
+
+Checked 2026-12-24 by Claude (agent): Added up from the Census Bureau’s block files. In each year the blocks add up to the published state total for every group, and the 2020 cells add up to our 2020 Census tract table.
+
+Machine-readable versions: `source.yaml` (master), `dataset.jsonld` (schema.org / Croissant), `datapackage.json` (Frictionless).
+
+
+---
+
+---
 pretty_name: 'Utah businesses without employees: Hispanic-owned and other owners,
   by industry (Census NES-D, 2024)'
 license: other
@@ -1708,7 +2190,7 @@ license_link: https://census.gov/data/developers/terms-of-service.html
 
 **Corpus ID:** `us-ut-census-nesd-2024`  
 **Status:** mirrored  
-**Data date:** Covers 2024 · published 2026 · copy pulled 2026-12-23
+**Data date:** Covers 2024 · published 2026 · copy pulled 2026-12-24
 
 How many Utah businesses without paid employees, mostly people working for themselves, are Hispanic-owned, in which industries, and their sales. Also by owner's race and sex, yearly sales and legal form, for the state, its metro areas and its counties.
 
@@ -1719,7 +2201,7 @@ How many Utah businesses without paid employees, mostly people working for thems
 ## How to cite it
 
 ```
-U.S. Census Bureau. (2026). Nonemployer Statistics by Demographics, 2024, Utah. Retrieved 2026-12-23 via the Census Bureau Data API. Accessed via the Corpus Initiative, ID us-ut-census-nesd-2024.
+U.S. Census Bureau. (2026). Nonemployer Statistics by Demographics, 2024, Utah. Retrieved 2026-12-24 via the Census Bureau Data API. Accessed via the Corpus Initiative, ID us-ut-census-nesd-2024.
 ```
 
 Notice the owner requires with any reuse:
@@ -1743,7 +2225,7 @@ Owner's terms, as checked: "Services using the API should display: This product 
 
 - Period the data covers: 2024
 - Published by the owner: 2026
-- Our copy pulled: 2026-12-23
+- Our copy pulled: 2026-12-24
 - Owner updates it: yearly
 
 ## Get the data
@@ -1936,6 +2418,93 @@ Original: https://cde.ucr.cjis.gov/LATEST/webapp/#/pages/downloads
 ## Verification
 
 Checked 2026-12-22 by Claude (agent): Read the data.gov record (public domain label). Counted the FBI incident file and checked that its 2025 total for the whole country, 10,881 incidents, equals the figure in the FBI's 2025 summary report.
+
+Machine-readable versions: `source.yaml` (master), `dataset.jsonld` (schema.org / Croissant), `datapackage.json` (Frictionless).
+
+
+---
+
+---
+pretty_name: Utah home purchase loans and denials by race and ethnicity, applicant
+  income and type of home (HMDA, 2025)
+license: other
+tags:
+- economic
+- housing
+- hispanic-latino
+- american-indian-alaska-native
+- native-hawaiian-pacific-islander
+- black-african-american
+- asian
+- multiracial
+- white-non-hispanic
+language:
+- en
+corpus_source_id: us-ut-ffiec-hmda-loans-by-income-2025
+license_name: licenseref-us-government-public-domain
+license_link: https://catalog-old.data.gov/dataset/hmda-public-data-starting-in-2017
+---
+
+# Utah home purchase loans and denials by race and ethnicity, applicant income and type of home (HMDA, 2025)
+
+**Corpus ID:** `us-ut-ffiec-hmda-loans-by-income-2025`  
+**Status:** mirrored  
+**Data date:** Covers 2025 · published 2026 · copy pulled 2026-12-24
+
+The same home loan applications as our table by county, split two more ways for the whole state: applicants with income under $100,000 or $100,000 and more, and homes built on site or manufactured. It lets a reader compare applicants with similar incomes buying the same type of home.
+
+## Who owns this data
+
+[Consumer Financial Protection Bureau, on behalf of the FFIEC](https://ffiec.cfpb.gov/data-publication/), part of Federal Financial Institutions Examination Council.
+
+## How to cite it
+
+```
+Federal Financial Institutions Examination Council. Home Mortgage Disclosure Act (HMDA) Public Data, Utah, 2025. Retrieved 2026-12-24 from https://ffiec.cfpb.gov/data-browser/. Accessed via the Corpus Initiative, ID us-ut-ffiec-hmda-loans-by-income-2025.
+```
+
+## License
+
+[U.S. Government Work, public domain (17 U.S.C. 105)](https://catalog-old.data.gov/dataset/hmda-public-data-starting-in-2017). Redistribution: **allowed**.
+
+Owner's terms, as checked: "data.gov record (publisher: Consumer Financial Protection Bureau): access level public; a work prepared by U.S. government employees as part of their official duties is a U.S. Government Work."
+
+## Coverage
+
+- Layers: economic, housing
+- Communities: hispanic-latino, american-indian-alaska-native, native-hawaiian-pacific-islander, black-african-american, asian, multiracial, white-non-hispanic
+- Place: Utah (US-UT), at state level
+- Time: 2025 to 2025 (Applications decided in 2025 (released 2026). The owner's data in this format goes back to 2018.)
+
+## How old is this data
+
+- Period the data covers: 2025
+- Published by the owner: 2026
+- Our copy pulled: 2026-12-24
+- Owner updates it: yearly
+
+## Get the data
+
+We keep a copy here, pulled by `tools/fetch_hmda_income.py`. Every row carries `corpus_source_id`.
+
+- `data/lending_by_income.csv`: One row per group, type of home, income and measure (applications decided, loans made, applications denied, denial rate). Totals only, with no individual applications.
+
+Original: https://ffiec.cfpb.gov/data-browser/
+
+## Read before using
+
+- Comparing similar incomes and homes still does not prove discrimination by itself. These figures do not account for debt, credit history, savings or the size of the loan.
+- Income is the total on the application, for everyone applying together, before taxes. About 1 in 100 applications has no income recorded; they are counted with the lower incomes.
+- The totals are added up by the Corpus Initiative. They cover first mortgages to buy a home of 1 to 4 units, manufactured homes included, that the buyer will live in. Refinancing, second homes, investments and withdrawn or incomplete applications are left out.
+- Denial rate is applications denied, divided by all applications the lender decided. It is left blank under 30 applications.
+- To protect applicants, counts of 1 to 4 are left blank with a note. Some larger figures next to them are blank too, so that a small count cannot be worked out by subtraction.
+- More than one race or ethnicity joins couples of different backgrounds with multiracial applicants.
+- Hispanic or Latino applicants are counted once, under that group, whatever their race. Many applications do not report race or ethnicity; they are counted as their own group.
+- In a state where a community has few applications, only its total is given, because a split would give small counts away.
+
+## Verification
+
+Checked 2026-12-24 by Claude (agent): Same owner file and license as the home loan table by county. The applications add up to that table and to the owner’s own totals.
 
 Machine-readable versions: `source.yaml` (master), `dataset.jsonld` (schema.org / Croissant), `datapackage.json` (Frictionless).
 
@@ -2629,7 +3198,7 @@ license_link: https://census.gov/data/developers/terms-of-service.html
 
 **Corpus ID:** `us-az-census-abs-2024`  
 **Status:** mirrored  
-**Data date:** Covers 2024 · published 2026 · copy pulled 2026-12-23
+**Data date:** Covers 2024 · published 2026 · copy pulled 2026-12-24
 
 How many Arizona businesses with paid employees are Hispanic-owned, in which industries, and their sales, employees and payroll. Also by owner's race and sex, size and years in business, for the state, its metro areas and its counties.
 
@@ -2640,7 +3209,7 @@ How many Arizona businesses with paid employees are Hispanic-owned, in which ind
 ## How to cite it
 
 ```
-U.S. Census Bureau. (2026). Annual Business Survey: Company Summary, 2024, Arizona. Retrieved 2026-12-23 via the Census Bureau Data API. Accessed via the Corpus Initiative, ID us-az-census-abs-2024.
+U.S. Census Bureau. (2026). Annual Business Survey: Company Summary, 2024, Arizona. Retrieved 2026-12-24 via the Census Bureau Data API. Accessed via the Corpus Initiative, ID us-az-census-abs-2024.
 ```
 
 Notice the owner requires with any reuse:
@@ -2664,7 +3233,7 @@ Owner's terms, as checked: "Services using the API should display: This product 
 
 - Period the data covers: 2024
 - Published by the owner: 2026
-- Our copy pulled: 2026-12-23
+- Our copy pulled: 2026-12-24
 - Owner updates it: yearly
 
 ## Get the data
@@ -2779,6 +3348,111 @@ Machine-readable versions: `source.yaml` (master), `dataset.jsonld` (schema.org 
 ---
 
 ---
+pretty_name: 'Arizona and its counties: all residents together, to compare with each
+  community (ACS 5-year, 2020-2024)'
+license: other
+tags:
+- social
+- economic
+- education
+- housing
+- health
+- civic
+- all-residents
+language:
+- en
+corpus_source_id: us-az-census-acs5-all-residents-2024
+license_name: licenseref-us-government-public-domain
+license_link: https://census.gov/data/developers/terms-of-service.html
+---
+
+# Arizona and its counties: all residents together, to compare with each community (ACS 5-year, 2020-2024)
+
+**Corpus ID:** `us-az-census-acs5-all-residents-2024`  
+**Status:** mirrored  
+**Data date:** Covers 2020 to 2024 · published 2026-01 · copy pulled 2026-12-24
+
+The same topics as our tables by race and Hispanic origin, for everyone together: age and sex, median age, citizenship, commuting, education, poverty, disability, median household income, earnings, veterans, jobs, homes, health insurance and internet. Use it as the whole when you work out a community’s share, or as the average to compare a community with.
+
+## Who owns this data
+
+[U.S. Census Bureau](https://www.census.gov/programs-surveys/acs), part of U.S. Department of Commerce.
+
+## How to cite it
+
+```
+U.S. Census Bureau. (2026). American Community Survey 5-Year Estimates 2020-2024, Tables B01001, B01002, B05003, B08301, B15002, B17001, B18101, B19013, B20004, B21001, B23025, B25003, B27001, B28005, Arizona and its counties. Retrieved 2026-12-24 via the Census Bureau Data API. Accessed via the Corpus Initiative, ID us-az-census-acs5-all-residents-2024.
+```
+
+Notice the owner requires with any reuse:
+
+> This product uses the Census Bureau Data API but is not endorsed or certified by the Census Bureau.
+
+## License
+
+[U.S. federal government work, public domain (17 U.S.C. 105)](https://census.gov/data/developers/terms-of-service.html). Redistribution: **allowed**.
+
+Owner's terms, as checked: "Services using the API should display: This product uses the Census Bureau Data API but is not endorsed or certified by the Census Bureau."
+
+## Coverage
+
+- Layers: social, economic, education, housing, health, civic
+- Communities: all-residents
+- Place: Arizona (US-AZ), at state, county level
+- Time: 2020 to 2024 (ACS 5-year 2020-2024 (released January 2026))
+
+## How old is this data
+
+- Period the data covers: 2020 to 2024
+- Published by the owner: 2026-01
+- Our copy pulled: 2026-12-24
+- Owner updates it: yearly (2021-2025 due January 2027)
+
+## Get the data
+
+We keep a copy here, pulled by `tools/fetch_census.py`. Every row carries `corpus_source_id`.
+
+- `data/census.csv`: One row per place and variable, for the state and each county, with label, estimate, margin of error and corpus_source_id.
+
+Original: https://data.census.gov/
+
+## Variables
+
+| Name | Meaning |
+|---|---|
+| `B01001` | Age and sex |
+| `B01002` | Median age |
+| `B05003` | Citizenship and birthplace |
+| `B08301` | How people get to work |
+| `B15002` | Education, adults 25 and over |
+| `B17001` | Poverty status |
+| `B18101` | Disability |
+| `B19013` | Median household income |
+| `B20004` | Median earnings by education |
+| `B21001` | Veterans |
+| `B23025` | Jobs and unemployment |
+| `B25003` | Homeowners and renters |
+| `B27001` | Health insurance |
+| `B28005` | Computer and internet at home |
+
+## Read before using
+
+- These are survey estimates. Keep the margin of error next to every figure; small groups in small places can have errors larger than the estimate.
+- Where the Census Bureau does not publish a figure, the row is blank and the note column says why.
+- Everyone is counted here, including each community. A community compared with this average is partly compared with itself.
+- The state figures are the Census Bureau’s own, not sums of counties.
+- Some tables count households (income, homes) or workers (commuting, earnings), not all residents.
+
+## Verification
+
+Checked 2026-12-24 by Claude (agent): Copied on 2026-12-24 from the matching Utah card (same Census table, same public-domain license and API notice), with the query changed to Arizona (state FIPS 04).
+
+Machine-readable versions: `source.yaml` (master), `dataset.jsonld` (schema.org / Croissant), `datapackage.json` (Frictionless).
+
+
+---
+
+---
 pretty_name: 'Arizona counties: Asian communities by group (Chinese, Vietnamese, Filipino
   and more) (ACS 5-year, 2020-2024)'
 license: other
@@ -2852,6 +3526,105 @@ Original: https://data.census.gov/
 ## Verification
 
 Checked 2026-12-19 by Claude (agent): Copied on 2026-12-19 from the matching Utah card (same Census table, same public-domain license and API notice), with the query changed to Arizona (state FIPS 04).
+
+Machine-readable versions: `source.yaml` (master), `dataset.jsonld` (schema.org / Croissant), `datapackage.json` (Frictionless).
+
+
+---
+
+---
+pretty_name: 'Arizona cities and towns: residents, income, homes and education by
+  race and Hispanic origin (ACS 5-year, 2020-2024)'
+license: other
+tags:
+- social
+- economic
+- education
+- housing
+- hispanic-latino
+- american-indian-alaska-native
+- native-hawaiian-pacific-islander
+- black-african-american
+- asian
+- multiracial
+- white-non-hispanic
+- all-residents
+language:
+- en
+corpus_source_id: us-az-census-acs5-cities-by-race-2024
+license_name: licenseref-us-government-public-domain
+license_link: https://census.gov/data/developers/terms-of-service.html
+---
+
+# Arizona cities and towns: residents, income, homes and education by race and Hispanic origin (ACS 5-year, 2020-2024)
+
+**Corpus ID:** `us-az-census-acs5-cities-by-race-2024`  
+**Status:** mirrored  
+**Data date:** Covers 2020 to 2024 · published 2026-01 · copy pulled 2026-12-24
+
+Who lives in each Arizona city and town, and their median household income, homeownership and education, by race and Hispanic origin and for all residents.
+
+## Who owns this data
+
+[U.S. Census Bureau](https://www.census.gov/programs-surveys/acs), part of U.S. Department of Commerce.
+
+## How to cite it
+
+```
+U.S. Census Bureau. (2026). American Community Survey 5-Year Estimates 2020-2024, Tables B03002, B15002, B19013, B25003 and C15002 by race and Hispanic origin, Arizona places. Retrieved 2026-12-24 via the Census Bureau Data API. Accessed via the Corpus Initiative, ID us-az-census-acs5-cities-by-race-2024.
+```
+
+Notice the owner requires with any reuse:
+
+> This product uses the Census Bureau Data API but is not endorsed or certified by the Census Bureau.
+
+## License
+
+[U.S. federal government work, public domain (17 U.S.C. 105)](https://census.gov/data/developers/terms-of-service.html). Redistribution: **allowed**.
+
+Owner's terms, as checked: "Services using the API should display: This product uses the Census Bureau Data API but is not endorsed or certified by the Census Bureau."
+
+## Coverage
+
+- Layers: social, economic, education, housing
+- Communities: hispanic-latino, american-indian-alaska-native, native-hawaiian-pacific-islander, black-african-american, asian, multiracial, white-non-hispanic, all-residents
+- Place: Arizona (US-AZ), at city level
+- Time: 2020 to 2024 (ACS 5-year 2020-2024 (released January 2026))
+
+## How old is this data
+
+- Period the data covers: 2020 to 2024
+- Published by the owner: 2026-01
+- Our copy pulled: 2026-12-24
+- Owner updates it: yearly (2021-2025 due January 2027)
+
+## Get the data
+
+We keep a copy here, pulled by `tools/fetch_census.py`. Every row carries `corpus_source_id`.
+
+- `data/census.csv`: One row per city or town and variable, with label, estimate, margin of error and corpus_source_id.
+
+Original: https://data.census.gov/
+
+## Variables
+
+| Name | Meaning |
+|---|---|
+| `B03002` | Hispanic or Latino origin by race |
+| `B19013` | Median household income. A letter after the code is the race or Hispanic origin counted; the group column spells it out |
+| `B25003` | Homeowners and renters. A letter after the code is the race or Hispanic origin counted; the group column spells it out |
+| `B15002` | Education, adults 25 and over |
+| `C15002` | Education, adults 25 and over. A letter after the code is the race or Hispanic origin counted; the group column spells it out |
+
+## Read before using
+
+- These are survey estimates. Keep the margin of error next to every figure; small groups in small places can have errors larger than the estimate. In small towns most figures for a single group are too uncertain to use.
+- Where the Census Bureau does not publish a figure, the row is blank and the note column says why.
+- The cities do not add up to the state, because many people live outside any city or town.
+
+## Verification
+
+Checked 2026-12-24 by Claude (agent): Copied on 2026-12-24 from the matching Utah card (same Census table, same public-domain license and API notice), with the query changed to Arizona (state FIPS 04).
 
 Machine-readable versions: `source.yaml` (master), `dataset.jsonld` (schema.org / Croissant), `datapackage.json` (Frictionless).
 
@@ -3960,6 +4733,115 @@ Machine-readable versions: `source.yaml` (master), `dataset.jsonld` (schema.org 
 ---
 
 ---
+pretty_name: 'Arizona and its counties over ten years: income, homes, education, poverty,
+  insurance and age by race and Hispanic origin (ACS 5-year, 2010-2014 to 2020-2024)'
+license: other
+tags:
+- social
+- economic
+- education
+- housing
+- health
+- hispanic-latino
+- american-indian-alaska-native
+- native-hawaiian-pacific-islander
+- black-african-american
+- asian
+- multiracial
+- white-non-hispanic
+- all-residents
+language:
+- en
+corpus_source_id: us-az-census-acs5-over-time
+license_name: licenseref-us-government-public-domain
+license_link: https://census.gov/data/developers/terms-of-service.html
+---
+
+# Arizona and its counties over ten years: income, homes, education, poverty, insurance and age by race and Hispanic origin (ACS 5-year, 2010-2014 to 2020-2024)
+
+**Corpus ID:** `us-az-census-acs5-over-time`  
+**Status:** mirrored  
+**Data date:** Covers 2010 to 2024 · published 2026-01 · copy pulled 2026-12-24
+
+The same Census survey figures for three periods that do not overlap: 2010 to 2014, 2015 to 2019 and 2020 to 2024. For each race and Hispanic origin and for all residents, so that change over time can be measured for a community and not only for the average.
+
+## Who owns this data
+
+[U.S. Census Bureau](https://www.census.gov/programs-surveys/acs), part of U.S. Department of Commerce.
+
+## How to cite it
+
+```
+U.S. Census Bureau. (2015, 2020, 2026). American Community Survey 5-Year Estimates 2010-2014, 2015-2019 and 2020-2024, tables by race and Hispanic origin, Arizona and its counties. Retrieved 2026-12-24 via the Census Bureau Data API. Accessed via the Corpus Initiative, ID us-az-census-acs5-over-time.
+```
+
+Notice the owner requires with any reuse:
+
+> This product uses the Census Bureau Data API but is not endorsed or certified by the Census Bureau.
+
+## License
+
+[U.S. federal government work, public domain (17 U.S.C. 105)](https://census.gov/data/developers/terms-of-service.html). Redistribution: **allowed**.
+
+Owner's terms, as checked: "Services using the API should display: This product uses the Census Bureau Data API but is not endorsed or certified by the Census Bureau."
+
+## Coverage
+
+- Layers: social, economic, education, housing, health
+- Communities: hispanic-latino, american-indian-alaska-native, native-hawaiian-pacific-islander, black-african-american, asian, multiracial, white-non-hispanic, all-residents
+- Place: Arizona (US-AZ), at state, county level
+- Time: 2010 to 2024 (ACS 5-year 2010-2014, 2015-2019 and 2020-2024)
+
+## How old is this data
+
+- Period the data covers: 2010 to 2024
+- Published by the owner: 2026-01
+- Our copy pulled: 2026-12-24
+- Owner updates it: yearly (2021-2025 due January 2027)
+
+## Get the data
+
+We keep a copy here, pulled by `tools/fetch_census.py`. Every row carries `corpus_source_id`.
+
+- `data/census.csv`: One row per period, place and variable, for the state and each county, with label, estimate, margin of error and corpus_source_id.
+
+Original: https://data.census.gov/
+
+## Variables
+
+| Name | Meaning |
+|---|---|
+| `B03002` | Hispanic or Latino origin by race |
+| `B19013` | Median household income. A letter after the code is the race or Hispanic origin counted; the group column spells it out |
+| `B25003` | Homeowners and renters. A letter after the code is the race or Hispanic origin counted; the group column spells it out |
+| `B01002` | Median age. A letter after the code is the race or Hispanic origin counted; the group column spells it out |
+| `B01001` | Age and sex. A letter after the code is the race or Hispanic origin counted; the group column spells it out |
+| `B15002` | Education, adults 25 and over |
+| `B17001` | Poverty status. A letter after the code is the race or Hispanic origin counted; the group column spells it out |
+| `B20004` | Median earnings by education |
+| `C15002` | Education, adults 25 and over. A letter after the code is the race or Hispanic origin counted; the group column spells it out |
+| `C27001` | Health insurance. A letter after the code is the race or Hispanic origin counted; the group column spells it out |
+
+## Read before using
+
+- A difference between two periods is a real change only when it is larger than the margins of error of both. Many differences for small groups are not.
+- Dollar figures are as published: each period is in the dollars of its last year (2014, 2019 or 2024). Adjust them for inflation before comparing.
+- In 2020 the Census Bureau changed how it asks about and records race. Far more people are now counted as two or more races or some other race, and fewer as one race alone. Part of any change for those groups comes from the question, not from people. Hispanic or Latino figures are less affected.
+- The insurance tables (C27001) split ages at 18 and 65 in 2010 to 2014, and at 19 and 65 later. The label column shows the ages for each period.
+- For poverty (B17001) only the total and the number below the poverty level are kept.
+- These are survey estimates. Keep the margin of error next to every figure; small groups in small places can have errors larger than the estimate.
+- Where the Census Bureau does not publish a figure, the row is blank and the note column says why.
+
+## Verification
+
+Checked 2026-12-24 by Claude (agent): Copied on 2026-12-24 from the matching Utah card (same Census table, same public-domain license and API notice), with the query changed to Arizona (state FIPS 04).
+
+Machine-readable versions: `source.yaml` (master), `dataset.jsonld` (schema.org / Croissant), `datapackage.json` (Frictionless).
+
+
+---
+
+---
 pretty_name: 'Arizona counties: Pacific Islander communities by group (Tongan, Samoan,
   Native Hawaiian and more) (ACS 5-year, 2020-2024)'
 license: other
@@ -4210,6 +5092,175 @@ Machine-readable versions: `source.yaml` (master), `dataset.jsonld` (schema.org 
 ---
 
 ---
+pretty_name: Arizona business owners by race and Hispanic origin, year by year (Census
+  ABS and NES-D, 2017-2024)
+license: other
+tags:
+- economic
+- hispanic-latino
+- american-indian-alaska-native
+- native-hawaiian-pacific-islander
+- black-african-american
+- asian
+language:
+- en
+corpus_source_id: us-az-census-business-owners-by-year
+license_name: licenseref-us-government-public-domain
+license_link: https://census.gov/data/developers/terms-of-service.html
+---
+
+# Arizona business owners by race and Hispanic origin, year by year (Census ABS and NES-D, 2017-2024)
+
+**Corpus ID:** `us-az-census-business-owners-by-year`  
+**Status:** mirrored  
+**Data date:** Covers 2017 to 2024 · published 2026 · copy pulled 2026-12-24
+
+How many Arizona businesses each community owns, and their sales, employees and payroll, for every year the Census Bureau has published. Businesses with employees from 2017, businesses without employees from 2018.
+
+## Who owns this data
+
+[U.S. Census Bureau](https://www.census.gov/programs-surveys/abs.html), part of U.S. Department of Commerce.
+
+## How to cite it
+
+```
+U.S. Census Bureau. Annual Business Survey, 2017 to 2024, and Nonemployer Statistics by Demographics, 2018 to 2024, Arizona. Retrieved 2026-12-24 via the Census Bureau Data API. Accessed via the Corpus Initiative, ID us-az-census-business-owners-by-year.
+```
+
+Notice the owner requires with any reuse:
+
+> This product uses the Census Bureau Data API but is not endorsed or certified by the Census Bureau.
+
+## License
+
+[U.S. federal government work, public domain (17 U.S.C. 105)](https://census.gov/data/developers/terms-of-service.html). Redistribution: **allowed**.
+
+Owner's terms, as checked: "Services using the API should display: This product uses the Census Bureau Data API but is not endorsed or certified by the Census Bureau."
+
+## Coverage
+
+- Layers: economic
+- Communities: hispanic-latino, american-indian-alaska-native, native-hawaiian-pacific-islander, black-african-american, asian
+- Place: Arizona (US-AZ), at state level
+- Time: 2017 to 2024 (Annual Business Survey 2017 to 2024 and Nonemployer Statistics by Demographics 2018 to 2024 (years the data covers))
+
+## How old is this data
+
+- Period the data covers: 2017 to 2024
+- Published by the owner: 2026
+- Our copy pulled: 2026-12-24
+- Owner updates it: yearly
+
+## Get the data
+
+We keep a copy here, pulled by `tools/fetch_business_history.py`. Every row carries `corpus_source_id`.
+
+- `data/businesses_by_year.csv`: One row per year, kind of business (with or without employees), owner group and measure, with the margin of error (90% confidence) for surveyed figures. The note column says why a figure is missing.
+
+Original: https://data.census.gov/
+
+## Read before using
+
+- A business belongs to a group when people of that group own more than half of it. Businesses owned half and half by Hispanic and other owners are on their own line.
+- Race and Hispanic origin are separate questions. A Hispanic owner is also counted under a race, so do not add Hispanic to the race groups.
+- Businesses with employees come from a survey, so check the margin of error before calling a difference between years a change. Businesses without employees come from records.
+- Sales and payroll are as published, in thousands of dollars of each year. Adjust them for inflation before comparing.
+- The Census Bureau withholds figures that are not reliable enough, so some groups have gaps in some years.
+- Farms, religious and civic organizations and government are not covered.
+
+## Verification
+
+Checked 2026-12-24 by Claude (agent): Copied on 2026-12-24 from the matching Utah card: same national source, owner and license. The data stays with the owner; use the owner's tool and filter to Arizona.
+
+Machine-readable versions: `source.yaml` (master), `dataset.jsonld` (schema.org / Croissant), `datapackage.json` (Frictionless).
+
+
+---
+
+---
+pretty_name: 'Arizona small areas: census counts by race and Hispanic origin in equal
+  10-square-mile cells (2000, 2010 and 2020)'
+license: other
+tags:
+- social
+- geography
+- hispanic-latino
+- american-indian-alaska-native
+- native-hawaiian-pacific-islander
+- black-african-american
+- asian
+- multiracial
+- white-non-hispanic
+language:
+- en
+corpus_source_id: us-az-census-map-cells-2000-2020
+license_name: licenseref-us-government-public-domain
+license_link: https://census.gov/data/developers/terms-of-service.html
+---
+
+# Arizona small areas: census counts by race and Hispanic origin in equal 10-square-mile cells (2000, 2010 and 2020)
+
+**Corpus ID:** `us-az-census-map-cells-2000-2020`  
+**Status:** mirrored  
+**Data date:** Covers 2000 to 2020 · published not recorded · copy pulled 2026-12-24
+
+The census count of every block in Arizona for 2000, 2010 and 2020, added up into equal six-sided cells of 10 square miles, with the center point of each. It shows where people live and how that changed, including on reservation land, where census tracts are very large.
+
+## Who owns this data
+
+[U.S. Census Bureau](https://www.census.gov/programs-surveys/decennial-census/about/rdo/summary-files.html), part of U.S. Department of Commerce.
+
+## How to cite it
+
+```
+U.S. Census Bureau. (2001, 2011, 2021). Census Redistricting Data (P.L. 94-171) for 2000, 2010 and 2020, Arizona census blocks. Retrieved 2026-12-24 from https://www2.census.gov/. Added up into 10-square-mile cells by the Corpus Initiative. Accessed via the Corpus Initiative, ID us-az-census-map-cells-2000-2020.
+```
+
+## License
+
+[U.S. federal government work, public domain (17 U.S.C. 105)](https://census.gov/data/developers/terms-of-service.html). Redistribution: **allowed**.
+
+## Coverage
+
+- Layers: social, geography
+- Communities: hispanic-latino, american-indian-alaska-native, native-hawaiian-pacific-islander, black-african-american, asian, multiracial, white-non-hispanic
+- Place: Arizona (US-AZ), at map-cell level
+- Time: 2000 to 2020 (Redistricting data of the 2000, 2010 and 2020 Census)
+
+## How old is this data
+
+- Period the data covers: 2000 to 2020
+- Published by the owner: not recorded
+- Our copy pulled: 2026-12-24
+- Owner updates it: every 10 years
+
+## Get the data
+
+We keep a copy here, pulled by `tools/fetch_map_cells.py`. Every row carries `corpus_source_id`.
+
+- `data/map_cells.csv`: One row per cell and census year: center point, area, all people and people in each group. Cells where nobody lived are included with zeros.
+
+Original: https://www2.census.gov/programs-surveys/decennial/2020/data/01-Redistricting_File--PL_94-171/
+
+## Read before using
+
+- The Census Bureau changes some block counts slightly on purpose to protect people’s privacy, most of all in 2020, so a single cell with few people is not exact. Read these cells as a map, and use the tract or county table for a precise figure.
+- In 2020 the Census Bureau changed how it asks about and records race, and the number of people of two or more races or some other race jumped partly for that reason. Be careful when comparing those groups, and single races, with 2000 and 2010.
+- Every block is placed at its center point, so all the people of a large rural block fall in one cell.
+- Cells on the edge of the state are not cut to the state line, so part of their area is outside it.
+- We publish cells instead of every block because single blocks are the least reliable counts. The original block files are at the source link.
+- The 2030 Census may drop race and ethnicity from the short form (proposal, September 2026). This snapshot may become the last full count by race at small-area level.
+
+## Verification
+
+Checked 2026-12-24 by Claude (agent): Added up from the Census Bureau’s block files. In each year the blocks add up to the published state total for every group, and the 2020 cells add up to our 2020 Census tract table.
+
+Machine-readable versions: `source.yaml` (master), `dataset.jsonld` (schema.org / Croissant), `datapackage.json` (Frictionless).
+
+
+---
+
+---
 pretty_name: 'Arizona businesses without employees: Hispanic-owned and other owners,
   by industry (Census NES-D, 2024)'
 license: other
@@ -4231,7 +5282,7 @@ license_link: https://census.gov/data/developers/terms-of-service.html
 
 **Corpus ID:** `us-az-census-nesd-2024`  
 **Status:** mirrored  
-**Data date:** Covers 2024 · published 2026 · copy pulled 2026-12-23
+**Data date:** Covers 2024 · published 2026 · copy pulled 2026-12-24
 
 How many Arizona businesses without paid employees, mostly people working for themselves, are Hispanic-owned, in which industries, and their sales. Also by owner's race and sex, yearly sales and legal form, for the state, its metro areas and its counties.
 
@@ -4242,7 +5293,7 @@ How many Arizona businesses without paid employees, mostly people working for th
 ## How to cite it
 
 ```
-U.S. Census Bureau. (2026). Nonemployer Statistics by Demographics, 2024, Arizona. Retrieved 2026-12-23 via the Census Bureau Data API. Accessed via the Corpus Initiative, ID us-az-census-nesd-2024.
+U.S. Census Bureau. (2026). Nonemployer Statistics by Demographics, 2024, Arizona. Retrieved 2026-12-24 via the Census Bureau Data API. Accessed via the Corpus Initiative, ID us-az-census-nesd-2024.
 ```
 
 Notice the owner requires with any reuse:
@@ -4266,7 +5317,7 @@ Owner's terms, as checked: "Services using the API should display: This product 
 
 - Period the data covers: 2024
 - Published by the owner: 2026
-- Our copy pulled: 2026-12-23
+- Our copy pulled: 2026-12-24
 - Owner updates it: yearly
 
 ## Get the data
@@ -4459,6 +5510,93 @@ Original: https://cde.ucr.cjis.gov/LATEST/webapp/#/pages/downloads
 ## Verification
 
 Checked 2026-12-22 by Claude (agent): Read the data.gov record (public domain label). Counted the FBI incident file and checked that its 2025 total for the whole country, 10,881 incidents, equals the figure in the FBI's 2025 summary report.
+
+Machine-readable versions: `source.yaml` (master), `dataset.jsonld` (schema.org / Croissant), `datapackage.json` (Frictionless).
+
+
+---
+
+---
+pretty_name: Arizona home purchase loans and denials by race and ethnicity, applicant
+  income and type of home (HMDA, 2025)
+license: other
+tags:
+- economic
+- housing
+- hispanic-latino
+- american-indian-alaska-native
+- native-hawaiian-pacific-islander
+- black-african-american
+- asian
+- multiracial
+- white-non-hispanic
+language:
+- en
+corpus_source_id: us-az-ffiec-hmda-loans-by-income-2025
+license_name: licenseref-us-government-public-domain
+license_link: https://catalog-old.data.gov/dataset/hmda-public-data-starting-in-2017
+---
+
+# Arizona home purchase loans and denials by race and ethnicity, applicant income and type of home (HMDA, 2025)
+
+**Corpus ID:** `us-az-ffiec-hmda-loans-by-income-2025`  
+**Status:** mirrored  
+**Data date:** Covers 2025 · published 2026 · copy pulled 2026-12-24
+
+The same home loan applications as our table by county, split two more ways for the whole state: applicants with income under $100,000 or $100,000 and more, and homes built on site or manufactured. It lets a reader compare applicants with similar incomes buying the same type of home.
+
+## Who owns this data
+
+[Consumer Financial Protection Bureau, on behalf of the FFIEC](https://ffiec.cfpb.gov/data-publication/), part of Federal Financial Institutions Examination Council.
+
+## How to cite it
+
+```
+Federal Financial Institutions Examination Council. Home Mortgage Disclosure Act (HMDA) Public Data, Arizona, 2025. Retrieved 2026-12-24 from https://ffiec.cfpb.gov/data-browser/. Accessed via the Corpus Initiative, ID us-az-ffiec-hmda-loans-by-income-2025.
+```
+
+## License
+
+[U.S. Government Work, public domain (17 U.S.C. 105)](https://catalog-old.data.gov/dataset/hmda-public-data-starting-in-2017). Redistribution: **allowed**.
+
+Owner's terms, as checked: "data.gov record (publisher: Consumer Financial Protection Bureau): access level public; a work prepared by U.S. government employees as part of their official duties is a U.S. Government Work."
+
+## Coverage
+
+- Layers: economic, housing
+- Communities: hispanic-latino, american-indian-alaska-native, native-hawaiian-pacific-islander, black-african-american, asian, multiracial, white-non-hispanic
+- Place: Arizona (US-AZ), at state level
+- Time: 2025 to 2025 (Applications decided in 2025 (released 2026). The owner's data in this format goes back to 2018.)
+
+## How old is this data
+
+- Period the data covers: 2025
+- Published by the owner: 2026
+- Our copy pulled: 2026-12-24
+- Owner updates it: yearly
+
+## Get the data
+
+We keep a copy here, pulled by `tools/fetch_hmda_income.py`. Every row carries `corpus_source_id`.
+
+- `data/lending_by_income.csv`: One row per group, type of home, income and measure (applications decided, loans made, applications denied, denial rate). Totals only, with no individual applications.
+
+Original: https://ffiec.cfpb.gov/data-browser/
+
+## Read before using
+
+- Comparing similar incomes and homes still does not prove discrimination by itself. These figures do not account for debt, credit history, savings or the size of the loan.
+- Income is the total on the application, for everyone applying together, before taxes. About 1 in 100 applications has no income recorded; they are counted with the lower incomes.
+- The totals are added up by the Corpus Initiative. They cover first mortgages to buy a home of 1 to 4 units, manufactured homes included, that the buyer will live in. Refinancing, second homes, investments and withdrawn or incomplete applications are left out.
+- Denial rate is applications denied, divided by all applications the lender decided. It is left blank under 30 applications.
+- To protect applicants, counts of 1 to 4 are left blank with a note. Some larger figures next to them are blank too, so that a small count cannot be worked out by subtraction.
+- More than one race or ethnicity joins couples of different backgrounds with multiracial applicants.
+- Hispanic or Latino applicants are counted once, under that group, whatever their race. Many applications do not report race or ethnicity; they are counted as their own group.
+- In a state where a community has few applications, only its total is given, because a split would give small counts away.
+
+## Verification
+
+Checked 2026-12-24 by Claude (agent): Copied on 2026-12-24 from the matching Utah card: same national source, owner and license. The data stays with the owner; use the owner's tool and filter to Arizona.
 
 Machine-readable versions: `source.yaml` (master), `dataset.jsonld` (schema.org / Croissant), `datapackage.json` (Frictionless).
 
@@ -4912,7 +6050,7 @@ license_link: https://census.gov/data/developers/terms-of-service.html
 
 **Corpus ID:** `us-co-census-abs-2024`  
 **Status:** mirrored  
-**Data date:** Covers 2024 · published 2026 · copy pulled 2026-12-23
+**Data date:** Covers 2024 · published 2026 · copy pulled 2026-12-24
 
 How many Colorado businesses with paid employees are Hispanic-owned, in which industries, and their sales, employees and payroll. Also by owner's race and sex, size and years in business, for the state, its metro areas and its counties.
 
@@ -4923,7 +6061,7 @@ How many Colorado businesses with paid employees are Hispanic-owned, in which in
 ## How to cite it
 
 ```
-U.S. Census Bureau. (2026). Annual Business Survey: Company Summary, 2024, Colorado. Retrieved 2026-12-23 via the Census Bureau Data API. Accessed via the Corpus Initiative, ID us-co-census-abs-2024.
+U.S. Census Bureau. (2026). Annual Business Survey: Company Summary, 2024, Colorado. Retrieved 2026-12-24 via the Census Bureau Data API. Accessed via the Corpus Initiative, ID us-co-census-abs-2024.
 ```
 
 Notice the owner requires with any reuse:
@@ -4947,7 +6085,7 @@ Owner's terms, as checked: "Services using the API should display: This product 
 
 - Period the data covers: 2024
 - Published by the owner: 2026
-- Our copy pulled: 2026-12-23
+- Our copy pulled: 2026-12-24
 - Owner updates it: yearly
 
 ## Get the data
@@ -5062,6 +6200,111 @@ Machine-readable versions: `source.yaml` (master), `dataset.jsonld` (schema.org 
 ---
 
 ---
+pretty_name: 'Colorado and its counties: all residents together, to compare with each
+  community (ACS 5-year, 2020-2024)'
+license: other
+tags:
+- social
+- economic
+- education
+- housing
+- health
+- civic
+- all-residents
+language:
+- en
+corpus_source_id: us-co-census-acs5-all-residents-2024
+license_name: licenseref-us-government-public-domain
+license_link: https://census.gov/data/developers/terms-of-service.html
+---
+
+# Colorado and its counties: all residents together, to compare with each community (ACS 5-year, 2020-2024)
+
+**Corpus ID:** `us-co-census-acs5-all-residents-2024`  
+**Status:** mirrored  
+**Data date:** Covers 2020 to 2024 · published 2026-01 · copy pulled 2026-12-24
+
+The same topics as our tables by race and Hispanic origin, for everyone together: age and sex, median age, citizenship, commuting, education, poverty, disability, median household income, earnings, veterans, jobs, homes, health insurance and internet. Use it as the whole when you work out a community’s share, or as the average to compare a community with.
+
+## Who owns this data
+
+[U.S. Census Bureau](https://www.census.gov/programs-surveys/acs), part of U.S. Department of Commerce.
+
+## How to cite it
+
+```
+U.S. Census Bureau. (2026). American Community Survey 5-Year Estimates 2020-2024, Tables B01001, B01002, B05003, B08301, B15002, B17001, B18101, B19013, B20004, B21001, B23025, B25003, B27001, B28005, Colorado and its counties. Retrieved 2026-12-24 via the Census Bureau Data API. Accessed via the Corpus Initiative, ID us-co-census-acs5-all-residents-2024.
+```
+
+Notice the owner requires with any reuse:
+
+> This product uses the Census Bureau Data API but is not endorsed or certified by the Census Bureau.
+
+## License
+
+[U.S. federal government work, public domain (17 U.S.C. 105)](https://census.gov/data/developers/terms-of-service.html). Redistribution: **allowed**.
+
+Owner's terms, as checked: "Services using the API should display: This product uses the Census Bureau Data API but is not endorsed or certified by the Census Bureau."
+
+## Coverage
+
+- Layers: social, economic, education, housing, health, civic
+- Communities: all-residents
+- Place: Colorado (US-CO), at state, county level
+- Time: 2020 to 2024 (ACS 5-year 2020-2024 (released January 2026))
+
+## How old is this data
+
+- Period the data covers: 2020 to 2024
+- Published by the owner: 2026-01
+- Our copy pulled: 2026-12-24
+- Owner updates it: yearly (2021-2025 due January 2027)
+
+## Get the data
+
+We keep a copy here, pulled by `tools/fetch_census.py`. Every row carries `corpus_source_id`.
+
+- `data/census.csv`: One row per place and variable, for the state and each county, with label, estimate, margin of error and corpus_source_id.
+
+Original: https://data.census.gov/
+
+## Variables
+
+| Name | Meaning |
+|---|---|
+| `B01001` | Age and sex |
+| `B01002` | Median age |
+| `B05003` | Citizenship and birthplace |
+| `B08301` | How people get to work |
+| `B15002` | Education, adults 25 and over |
+| `B17001` | Poverty status |
+| `B18101` | Disability |
+| `B19013` | Median household income |
+| `B20004` | Median earnings by education |
+| `B21001` | Veterans |
+| `B23025` | Jobs and unemployment |
+| `B25003` | Homeowners and renters |
+| `B27001` | Health insurance |
+| `B28005` | Computer and internet at home |
+
+## Read before using
+
+- These are survey estimates. Keep the margin of error next to every figure; small groups in small places can have errors larger than the estimate.
+- Where the Census Bureau does not publish a figure, the row is blank and the note column says why.
+- Everyone is counted here, including each community. A community compared with this average is partly compared with itself.
+- The state figures are the Census Bureau’s own, not sums of counties.
+- Some tables count households (income, homes) or workers (commuting, earnings), not all residents.
+
+## Verification
+
+Checked 2026-12-24 by Claude (agent): Copied on 2026-12-24 from the matching Utah card (same Census table, same public-domain license and API notice), with the query changed to Colorado (state FIPS 08).
+
+Machine-readable versions: `source.yaml` (master), `dataset.jsonld` (schema.org / Croissant), `datapackage.json` (Frictionless).
+
+
+---
+
+---
 pretty_name: 'Colorado counties: Asian communities by group (Chinese, Vietnamese,
   Filipino and more) (ACS 5-year, 2020-2024)'
 license: other
@@ -5135,6 +6378,105 @@ Original: https://data.census.gov/
 ## Verification
 
 Checked 2026-12-19 by Claude (agent): Copied on 2026-12-19 from the matching Utah card (same Census table, same public-domain license and API notice), with the query changed to Colorado (state FIPS 08).
+
+Machine-readable versions: `source.yaml` (master), `dataset.jsonld` (schema.org / Croissant), `datapackage.json` (Frictionless).
+
+
+---
+
+---
+pretty_name: 'Colorado cities and towns: residents, income, homes and education by
+  race and Hispanic origin (ACS 5-year, 2020-2024)'
+license: other
+tags:
+- social
+- economic
+- education
+- housing
+- hispanic-latino
+- american-indian-alaska-native
+- native-hawaiian-pacific-islander
+- black-african-american
+- asian
+- multiracial
+- white-non-hispanic
+- all-residents
+language:
+- en
+corpus_source_id: us-co-census-acs5-cities-by-race-2024
+license_name: licenseref-us-government-public-domain
+license_link: https://census.gov/data/developers/terms-of-service.html
+---
+
+# Colorado cities and towns: residents, income, homes and education by race and Hispanic origin (ACS 5-year, 2020-2024)
+
+**Corpus ID:** `us-co-census-acs5-cities-by-race-2024`  
+**Status:** mirrored  
+**Data date:** Covers 2020 to 2024 · published 2026-01 · copy pulled 2026-12-24
+
+Who lives in each Colorado city and town, and their median household income, homeownership and education, by race and Hispanic origin and for all residents.
+
+## Who owns this data
+
+[U.S. Census Bureau](https://www.census.gov/programs-surveys/acs), part of U.S. Department of Commerce.
+
+## How to cite it
+
+```
+U.S. Census Bureau. (2026). American Community Survey 5-Year Estimates 2020-2024, Tables B03002, B15002, B19013, B25003 and C15002 by race and Hispanic origin, Colorado places. Retrieved 2026-12-24 via the Census Bureau Data API. Accessed via the Corpus Initiative, ID us-co-census-acs5-cities-by-race-2024.
+```
+
+Notice the owner requires with any reuse:
+
+> This product uses the Census Bureau Data API but is not endorsed or certified by the Census Bureau.
+
+## License
+
+[U.S. federal government work, public domain (17 U.S.C. 105)](https://census.gov/data/developers/terms-of-service.html). Redistribution: **allowed**.
+
+Owner's terms, as checked: "Services using the API should display: This product uses the Census Bureau Data API but is not endorsed or certified by the Census Bureau."
+
+## Coverage
+
+- Layers: social, economic, education, housing
+- Communities: hispanic-latino, american-indian-alaska-native, native-hawaiian-pacific-islander, black-african-american, asian, multiracial, white-non-hispanic, all-residents
+- Place: Colorado (US-CO), at city level
+- Time: 2020 to 2024 (ACS 5-year 2020-2024 (released January 2026))
+
+## How old is this data
+
+- Period the data covers: 2020 to 2024
+- Published by the owner: 2026-01
+- Our copy pulled: 2026-12-24
+- Owner updates it: yearly (2021-2025 due January 2027)
+
+## Get the data
+
+We keep a copy here, pulled by `tools/fetch_census.py`. Every row carries `corpus_source_id`.
+
+- `data/census.csv`: One row per city or town and variable, with label, estimate, margin of error and corpus_source_id.
+
+Original: https://data.census.gov/
+
+## Variables
+
+| Name | Meaning |
+|---|---|
+| `B03002` | Hispanic or Latino origin by race |
+| `B19013` | Median household income. A letter after the code is the race or Hispanic origin counted; the group column spells it out |
+| `B25003` | Homeowners and renters. A letter after the code is the race or Hispanic origin counted; the group column spells it out |
+| `B15002` | Education, adults 25 and over |
+| `C15002` | Education, adults 25 and over. A letter after the code is the race or Hispanic origin counted; the group column spells it out |
+
+## Read before using
+
+- These are survey estimates. Keep the margin of error next to every figure; small groups in small places can have errors larger than the estimate. In small towns most figures for a single group are too uncertain to use.
+- Where the Census Bureau does not publish a figure, the row is blank and the note column says why.
+- The cities do not add up to the state, because many people live outside any city or town.
+
+## Verification
+
+Checked 2026-12-24 by Claude (agent): Copied on 2026-12-24 from the matching Utah card (same Census table, same public-domain license and API notice), with the query changed to Colorado (state FIPS 08).
 
 Machine-readable versions: `source.yaml` (master), `dataset.jsonld` (schema.org / Croissant), `datapackage.json` (Frictionless).
 
@@ -6243,6 +7585,116 @@ Machine-readable versions: `source.yaml` (master), `dataset.jsonld` (schema.org 
 ---
 
 ---
+pretty_name: 'Colorado and its counties over ten years: income, homes, education,
+  poverty, insurance and age by race and Hispanic origin (ACS 5-year, 2010-2014 to
+  2020-2024)'
+license: other
+tags:
+- social
+- economic
+- education
+- housing
+- health
+- hispanic-latino
+- american-indian-alaska-native
+- native-hawaiian-pacific-islander
+- black-african-american
+- asian
+- multiracial
+- white-non-hispanic
+- all-residents
+language:
+- en
+corpus_source_id: us-co-census-acs5-over-time
+license_name: licenseref-us-government-public-domain
+license_link: https://census.gov/data/developers/terms-of-service.html
+---
+
+# Colorado and its counties over ten years: income, homes, education, poverty, insurance and age by race and Hispanic origin (ACS 5-year, 2010-2014 to 2020-2024)
+
+**Corpus ID:** `us-co-census-acs5-over-time`  
+**Status:** mirrored  
+**Data date:** Covers 2010 to 2024 · published 2026-01 · copy pulled 2026-12-24
+
+The same Census survey figures for three periods that do not overlap: 2010 to 2014, 2015 to 2019 and 2020 to 2024. For each race and Hispanic origin and for all residents, so that change over time can be measured for a community and not only for the average.
+
+## Who owns this data
+
+[U.S. Census Bureau](https://www.census.gov/programs-surveys/acs), part of U.S. Department of Commerce.
+
+## How to cite it
+
+```
+U.S. Census Bureau. (2015, 2020, 2026). American Community Survey 5-Year Estimates 2010-2014, 2015-2019 and 2020-2024, tables by race and Hispanic origin, Colorado and its counties. Retrieved 2026-12-24 via the Census Bureau Data API. Accessed via the Corpus Initiative, ID us-co-census-acs5-over-time.
+```
+
+Notice the owner requires with any reuse:
+
+> This product uses the Census Bureau Data API but is not endorsed or certified by the Census Bureau.
+
+## License
+
+[U.S. federal government work, public domain (17 U.S.C. 105)](https://census.gov/data/developers/terms-of-service.html). Redistribution: **allowed**.
+
+Owner's terms, as checked: "Services using the API should display: This product uses the Census Bureau Data API but is not endorsed or certified by the Census Bureau."
+
+## Coverage
+
+- Layers: social, economic, education, housing, health
+- Communities: hispanic-latino, american-indian-alaska-native, native-hawaiian-pacific-islander, black-african-american, asian, multiracial, white-non-hispanic, all-residents
+- Place: Colorado (US-CO), at state, county level
+- Time: 2010 to 2024 (ACS 5-year 2010-2014, 2015-2019 and 2020-2024)
+
+## How old is this data
+
+- Period the data covers: 2010 to 2024
+- Published by the owner: 2026-01
+- Our copy pulled: 2026-12-24
+- Owner updates it: yearly (2021-2025 due January 2027)
+
+## Get the data
+
+We keep a copy here, pulled by `tools/fetch_census.py`. Every row carries `corpus_source_id`.
+
+- `data/census.csv`: One row per period, place and variable, for the state and each county, with label, estimate, margin of error and corpus_source_id.
+
+Original: https://data.census.gov/
+
+## Variables
+
+| Name | Meaning |
+|---|---|
+| `B03002` | Hispanic or Latino origin by race |
+| `B19013` | Median household income. A letter after the code is the race or Hispanic origin counted; the group column spells it out |
+| `B25003` | Homeowners and renters. A letter after the code is the race or Hispanic origin counted; the group column spells it out |
+| `B01002` | Median age. A letter after the code is the race or Hispanic origin counted; the group column spells it out |
+| `B01001` | Age and sex. A letter after the code is the race or Hispanic origin counted; the group column spells it out |
+| `B15002` | Education, adults 25 and over |
+| `B17001` | Poverty status. A letter after the code is the race or Hispanic origin counted; the group column spells it out |
+| `B20004` | Median earnings by education |
+| `C15002` | Education, adults 25 and over. A letter after the code is the race or Hispanic origin counted; the group column spells it out |
+| `C27001` | Health insurance. A letter after the code is the race or Hispanic origin counted; the group column spells it out |
+
+## Read before using
+
+- A difference between two periods is a real change only when it is larger than the margins of error of both. Many differences for small groups are not.
+- Dollar figures are as published: each period is in the dollars of its last year (2014, 2019 or 2024). Adjust them for inflation before comparing.
+- In 2020 the Census Bureau changed how it asks about and records race. Far more people are now counted as two or more races or some other race, and fewer as one race alone. Part of any change for those groups comes from the question, not from people. Hispanic or Latino figures are less affected.
+- The insurance tables (C27001) split ages at 18 and 65 in 2010 to 2014, and at 19 and 65 later. The label column shows the ages for each period.
+- For poverty (B17001) only the total and the number below the poverty level are kept.
+- These are survey estimates. Keep the margin of error next to every figure; small groups in small places can have errors larger than the estimate.
+- Where the Census Bureau does not publish a figure, the row is blank and the note column says why.
+
+## Verification
+
+Checked 2026-12-24 by Claude (agent): Copied on 2026-12-24 from the matching Utah card (same Census table, same public-domain license and API notice), with the query changed to Colorado (state FIPS 08).
+
+Machine-readable versions: `source.yaml` (master), `dataset.jsonld` (schema.org / Croissant), `datapackage.json` (Frictionless).
+
+
+---
+
+---
 pretty_name: 'Colorado counties: Pacific Islander communities by group (Tongan, Samoan,
   Native Hawaiian and more) (ACS 5-year, 2020-2024)'
 license: other
@@ -6493,6 +7945,175 @@ Machine-readable versions: `source.yaml` (master), `dataset.jsonld` (schema.org 
 ---
 
 ---
+pretty_name: Colorado business owners by race and Hispanic origin, year by year (Census
+  ABS and NES-D, 2017-2024)
+license: other
+tags:
+- economic
+- hispanic-latino
+- american-indian-alaska-native
+- native-hawaiian-pacific-islander
+- black-african-american
+- asian
+language:
+- en
+corpus_source_id: us-co-census-business-owners-by-year
+license_name: licenseref-us-government-public-domain
+license_link: https://census.gov/data/developers/terms-of-service.html
+---
+
+# Colorado business owners by race and Hispanic origin, year by year (Census ABS and NES-D, 2017-2024)
+
+**Corpus ID:** `us-co-census-business-owners-by-year`  
+**Status:** mirrored  
+**Data date:** Covers 2017 to 2024 · published 2026 · copy pulled 2026-12-24
+
+How many Colorado businesses each community owns, and their sales, employees and payroll, for every year the Census Bureau has published. Businesses with employees from 2017, businesses without employees from 2018.
+
+## Who owns this data
+
+[U.S. Census Bureau](https://www.census.gov/programs-surveys/abs.html), part of U.S. Department of Commerce.
+
+## How to cite it
+
+```
+U.S. Census Bureau. Annual Business Survey, 2017 to 2024, and Nonemployer Statistics by Demographics, 2018 to 2024, Colorado. Retrieved 2026-12-24 via the Census Bureau Data API. Accessed via the Corpus Initiative, ID us-co-census-business-owners-by-year.
+```
+
+Notice the owner requires with any reuse:
+
+> This product uses the Census Bureau Data API but is not endorsed or certified by the Census Bureau.
+
+## License
+
+[U.S. federal government work, public domain (17 U.S.C. 105)](https://census.gov/data/developers/terms-of-service.html). Redistribution: **allowed**.
+
+Owner's terms, as checked: "Services using the API should display: This product uses the Census Bureau Data API but is not endorsed or certified by the Census Bureau."
+
+## Coverage
+
+- Layers: economic
+- Communities: hispanic-latino, american-indian-alaska-native, native-hawaiian-pacific-islander, black-african-american, asian
+- Place: Colorado (US-CO), at state level
+- Time: 2017 to 2024 (Annual Business Survey 2017 to 2024 and Nonemployer Statistics by Demographics 2018 to 2024 (years the data covers))
+
+## How old is this data
+
+- Period the data covers: 2017 to 2024
+- Published by the owner: 2026
+- Our copy pulled: 2026-12-24
+- Owner updates it: yearly
+
+## Get the data
+
+We keep a copy here, pulled by `tools/fetch_business_history.py`. Every row carries `corpus_source_id`.
+
+- `data/businesses_by_year.csv`: One row per year, kind of business (with or without employees), owner group and measure, with the margin of error (90% confidence) for surveyed figures. The note column says why a figure is missing.
+
+Original: https://data.census.gov/
+
+## Read before using
+
+- A business belongs to a group when people of that group own more than half of it. Businesses owned half and half by Hispanic and other owners are on their own line.
+- Race and Hispanic origin are separate questions. A Hispanic owner is also counted under a race, so do not add Hispanic to the race groups.
+- Businesses with employees come from a survey, so check the margin of error before calling a difference between years a change. Businesses without employees come from records.
+- Sales and payroll are as published, in thousands of dollars of each year. Adjust them for inflation before comparing.
+- The Census Bureau withholds figures that are not reliable enough, so some groups have gaps in some years.
+- Farms, religious and civic organizations and government are not covered.
+
+## Verification
+
+Checked 2026-12-24 by Claude (agent): Copied on 2026-12-24 from the matching Utah card: same national source, owner and license. The data stays with the owner; use the owner's tool and filter to Colorado.
+
+Machine-readable versions: `source.yaml` (master), `dataset.jsonld` (schema.org / Croissant), `datapackage.json` (Frictionless).
+
+
+---
+
+---
+pretty_name: 'Colorado small areas: census counts by race and Hispanic origin in equal
+  10-square-mile cells (2000, 2010 and 2020)'
+license: other
+tags:
+- social
+- geography
+- hispanic-latino
+- american-indian-alaska-native
+- native-hawaiian-pacific-islander
+- black-african-american
+- asian
+- multiracial
+- white-non-hispanic
+language:
+- en
+corpus_source_id: us-co-census-map-cells-2000-2020
+license_name: licenseref-us-government-public-domain
+license_link: https://census.gov/data/developers/terms-of-service.html
+---
+
+# Colorado small areas: census counts by race and Hispanic origin in equal 10-square-mile cells (2000, 2010 and 2020)
+
+**Corpus ID:** `us-co-census-map-cells-2000-2020`  
+**Status:** mirrored  
+**Data date:** Covers 2000 to 2020 · published not recorded · copy pulled 2026-12-24
+
+The census count of every block in Colorado for 2000, 2010 and 2020, added up into equal six-sided cells of 10 square miles, with the center point of each. It shows where people live and how that changed, including on reservation land, where census tracts are very large.
+
+## Who owns this data
+
+[U.S. Census Bureau](https://www.census.gov/programs-surveys/decennial-census/about/rdo/summary-files.html), part of U.S. Department of Commerce.
+
+## How to cite it
+
+```
+U.S. Census Bureau. (2001, 2011, 2021). Census Redistricting Data (P.L. 94-171) for 2000, 2010 and 2020, Colorado census blocks. Retrieved 2026-12-24 from https://www2.census.gov/. Added up into 10-square-mile cells by the Corpus Initiative. Accessed via the Corpus Initiative, ID us-co-census-map-cells-2000-2020.
+```
+
+## License
+
+[U.S. federal government work, public domain (17 U.S.C. 105)](https://census.gov/data/developers/terms-of-service.html). Redistribution: **allowed**.
+
+## Coverage
+
+- Layers: social, geography
+- Communities: hispanic-latino, american-indian-alaska-native, native-hawaiian-pacific-islander, black-african-american, asian, multiracial, white-non-hispanic
+- Place: Colorado (US-CO), at map-cell level
+- Time: 2000 to 2020 (Redistricting data of the 2000, 2010 and 2020 Census)
+
+## How old is this data
+
+- Period the data covers: 2000 to 2020
+- Published by the owner: not recorded
+- Our copy pulled: 2026-12-24
+- Owner updates it: every 10 years
+
+## Get the data
+
+We keep a copy here, pulled by `tools/fetch_map_cells.py`. Every row carries `corpus_source_id`.
+
+- `data/map_cells.csv`: One row per cell and census year: center point, area, all people and people in each group. Cells where nobody lived are included with zeros.
+
+Original: https://www2.census.gov/programs-surveys/decennial/2020/data/01-Redistricting_File--PL_94-171/
+
+## Read before using
+
+- The Census Bureau changes some block counts slightly on purpose to protect people’s privacy, most of all in 2020, so a single cell with few people is not exact. Read these cells as a map, and use the tract or county table for a precise figure.
+- In 2020 the Census Bureau changed how it asks about and records race, and the number of people of two or more races or some other race jumped partly for that reason. Be careful when comparing those groups, and single races, with 2000 and 2010.
+- Every block is placed at its center point, so all the people of a large rural block fall in one cell.
+- Cells on the edge of the state are not cut to the state line, so part of their area is outside it.
+- We publish cells instead of every block because single blocks are the least reliable counts. The original block files are at the source link.
+- The 2030 Census may drop race and ethnicity from the short form (proposal, September 2026). This snapshot may become the last full count by race at small-area level.
+
+## Verification
+
+Checked 2026-12-24 by Claude (agent): Added up from the Census Bureau’s block files. In each year the blocks add up to the published state total for every group, and the 2020 cells add up to our 2020 Census tract table.
+
+Machine-readable versions: `source.yaml` (master), `dataset.jsonld` (schema.org / Croissant), `datapackage.json` (Frictionless).
+
+
+---
+
+---
 pretty_name: 'Colorado businesses without employees: Hispanic-owned and other owners,
   by industry (Census NES-D, 2024)'
 license: other
@@ -6514,7 +8135,7 @@ license_link: https://census.gov/data/developers/terms-of-service.html
 
 **Corpus ID:** `us-co-census-nesd-2024`  
 **Status:** mirrored  
-**Data date:** Covers 2024 · published 2026 · copy pulled 2026-12-23
+**Data date:** Covers 2024 · published 2026 · copy pulled 2026-12-24
 
 How many Colorado businesses without paid employees, mostly people working for themselves, are Hispanic-owned, in which industries, and their sales. Also by owner's race and sex, yearly sales and legal form, for the state, its metro areas and its counties.
 
@@ -6525,7 +8146,7 @@ How many Colorado businesses without paid employees, mostly people working for t
 ## How to cite it
 
 ```
-U.S. Census Bureau. (2026). Nonemployer Statistics by Demographics, 2024, Colorado. Retrieved 2026-12-23 via the Census Bureau Data API. Accessed via the Corpus Initiative, ID us-co-census-nesd-2024.
+U.S. Census Bureau. (2026). Nonemployer Statistics by Demographics, 2024, Colorado. Retrieved 2026-12-24 via the Census Bureau Data API. Accessed via the Corpus Initiative, ID us-co-census-nesd-2024.
 ```
 
 Notice the owner requires with any reuse:
@@ -6549,7 +8170,7 @@ Owner's terms, as checked: "Services using the API should display: This product 
 
 - Period the data covers: 2024
 - Published by the owner: 2026
-- Our copy pulled: 2026-12-23
+- Our copy pulled: 2026-12-24
 - Owner updates it: yearly
 
 ## Get the data
@@ -6742,6 +8363,93 @@ Original: https://cde.ucr.cjis.gov/LATEST/webapp/#/pages/downloads
 ## Verification
 
 Checked 2026-12-22 by Claude (agent): Read the data.gov record (public domain label). Counted the FBI incident file and checked that its 2025 total for the whole country, 10,881 incidents, equals the figure in the FBI's 2025 summary report.
+
+Machine-readable versions: `source.yaml` (master), `dataset.jsonld` (schema.org / Croissant), `datapackage.json` (Frictionless).
+
+
+---
+
+---
+pretty_name: Colorado home purchase loans and denials by race and ethnicity, applicant
+  income and type of home (HMDA, 2025)
+license: other
+tags:
+- economic
+- housing
+- hispanic-latino
+- american-indian-alaska-native
+- native-hawaiian-pacific-islander
+- black-african-american
+- asian
+- multiracial
+- white-non-hispanic
+language:
+- en
+corpus_source_id: us-co-ffiec-hmda-loans-by-income-2025
+license_name: licenseref-us-government-public-domain
+license_link: https://catalog-old.data.gov/dataset/hmda-public-data-starting-in-2017
+---
+
+# Colorado home purchase loans and denials by race and ethnicity, applicant income and type of home (HMDA, 2025)
+
+**Corpus ID:** `us-co-ffiec-hmda-loans-by-income-2025`  
+**Status:** mirrored  
+**Data date:** Covers 2025 · published 2026 · copy pulled 2026-12-24
+
+The same home loan applications as our table by county, split two more ways for the whole state: applicants with income under $100,000 or $100,000 and more, and homes built on site or manufactured. It lets a reader compare applicants with similar incomes buying the same type of home.
+
+## Who owns this data
+
+[Consumer Financial Protection Bureau, on behalf of the FFIEC](https://ffiec.cfpb.gov/data-publication/), part of Federal Financial Institutions Examination Council.
+
+## How to cite it
+
+```
+Federal Financial Institutions Examination Council. Home Mortgage Disclosure Act (HMDA) Public Data, Colorado, 2025. Retrieved 2026-12-24 from https://ffiec.cfpb.gov/data-browser/. Accessed via the Corpus Initiative, ID us-co-ffiec-hmda-loans-by-income-2025.
+```
+
+## License
+
+[U.S. Government Work, public domain (17 U.S.C. 105)](https://catalog-old.data.gov/dataset/hmda-public-data-starting-in-2017). Redistribution: **allowed**.
+
+Owner's terms, as checked: "data.gov record (publisher: Consumer Financial Protection Bureau): access level public; a work prepared by U.S. government employees as part of their official duties is a U.S. Government Work."
+
+## Coverage
+
+- Layers: economic, housing
+- Communities: hispanic-latino, american-indian-alaska-native, native-hawaiian-pacific-islander, black-african-american, asian, multiracial, white-non-hispanic
+- Place: Colorado (US-CO), at state level
+- Time: 2025 to 2025 (Applications decided in 2025 (released 2026). The owner's data in this format goes back to 2018.)
+
+## How old is this data
+
+- Period the data covers: 2025
+- Published by the owner: 2026
+- Our copy pulled: 2026-12-24
+- Owner updates it: yearly
+
+## Get the data
+
+We keep a copy here, pulled by `tools/fetch_hmda_income.py`. Every row carries `corpus_source_id`.
+
+- `data/lending_by_income.csv`: One row per group, type of home, income and measure (applications decided, loans made, applications denied, denial rate). Totals only, with no individual applications.
+
+Original: https://ffiec.cfpb.gov/data-browser/
+
+## Read before using
+
+- Comparing similar incomes and homes still does not prove discrimination by itself. These figures do not account for debt, credit history, savings or the size of the loan.
+- Income is the total on the application, for everyone applying together, before taxes. About 1 in 100 applications has no income recorded; they are counted with the lower incomes.
+- The totals are added up by the Corpus Initiative. They cover first mortgages to buy a home of 1 to 4 units, manufactured homes included, that the buyer will live in. Refinancing, second homes, investments and withdrawn or incomplete applications are left out.
+- Denial rate is applications denied, divided by all applications the lender decided. It is left blank under 30 applications.
+- To protect applicants, counts of 1 to 4 are left blank with a note. Some larger figures next to them are blank too, so that a small count cannot be worked out by subtraction.
+- More than one race or ethnicity joins couples of different backgrounds with multiracial applicants.
+- Hispanic or Latino applicants are counted once, under that group, whatever their race. Many applications do not report race or ethnicity; they are counted as their own group.
+- In a state where a community has few applications, only its total is given, because a split would give small counts away.
+
+## Verification
+
+Checked 2026-12-24 by Claude (agent): Copied on 2026-12-24 from the matching Utah card: same national source, owner and license. The data stays with the owner; use the owner's tool and filter to Colorado.
 
 Machine-readable versions: `source.yaml` (master), `dataset.jsonld` (schema.org / Croissant), `datapackage.json` (Frictionless).
 
@@ -7195,7 +8903,7 @@ license_link: https://census.gov/data/developers/terms-of-service.html
 
 **Corpus ID:** `us-id-census-abs-2024`  
 **Status:** mirrored  
-**Data date:** Covers 2024 · published 2026 · copy pulled 2026-12-23
+**Data date:** Covers 2024 · published 2026 · copy pulled 2026-12-24
 
 How many Idaho businesses with paid employees are Hispanic-owned, in which industries, and their sales, employees and payroll. Also by owner's race and sex, size and years in business, for the state, its metro areas and its counties.
 
@@ -7206,7 +8914,7 @@ How many Idaho businesses with paid employees are Hispanic-owned, in which indus
 ## How to cite it
 
 ```
-U.S. Census Bureau. (2026). Annual Business Survey: Company Summary, 2024, Idaho. Retrieved 2026-12-23 via the Census Bureau Data API. Accessed via the Corpus Initiative, ID us-id-census-abs-2024.
+U.S. Census Bureau. (2026). Annual Business Survey: Company Summary, 2024, Idaho. Retrieved 2026-12-24 via the Census Bureau Data API. Accessed via the Corpus Initiative, ID us-id-census-abs-2024.
 ```
 
 Notice the owner requires with any reuse:
@@ -7230,7 +8938,7 @@ Owner's terms, as checked: "Services using the API should display: This product 
 
 - Period the data covers: 2024
 - Published by the owner: 2026
-- Our copy pulled: 2026-12-23
+- Our copy pulled: 2026-12-24
 - Owner updates it: yearly
 
 ## Get the data
@@ -7345,6 +9053,111 @@ Machine-readable versions: `source.yaml` (master), `dataset.jsonld` (schema.org 
 ---
 
 ---
+pretty_name: 'Idaho and its counties: all residents together, to compare with each
+  community (ACS 5-year, 2020-2024)'
+license: other
+tags:
+- social
+- economic
+- education
+- housing
+- health
+- civic
+- all-residents
+language:
+- en
+corpus_source_id: us-id-census-acs5-all-residents-2024
+license_name: licenseref-us-government-public-domain
+license_link: https://census.gov/data/developers/terms-of-service.html
+---
+
+# Idaho and its counties: all residents together, to compare with each community (ACS 5-year, 2020-2024)
+
+**Corpus ID:** `us-id-census-acs5-all-residents-2024`  
+**Status:** mirrored  
+**Data date:** Covers 2020 to 2024 · published 2026-01 · copy pulled 2026-12-24
+
+The same topics as our tables by race and Hispanic origin, for everyone together: age and sex, median age, citizenship, commuting, education, poverty, disability, median household income, earnings, veterans, jobs, homes, health insurance and internet. Use it as the whole when you work out a community’s share, or as the average to compare a community with.
+
+## Who owns this data
+
+[U.S. Census Bureau](https://www.census.gov/programs-surveys/acs), part of U.S. Department of Commerce.
+
+## How to cite it
+
+```
+U.S. Census Bureau. (2026). American Community Survey 5-Year Estimates 2020-2024, Tables B01001, B01002, B05003, B08301, B15002, B17001, B18101, B19013, B20004, B21001, B23025, B25003, B27001, B28005, Idaho and its counties. Retrieved 2026-12-24 via the Census Bureau Data API. Accessed via the Corpus Initiative, ID us-id-census-acs5-all-residents-2024.
+```
+
+Notice the owner requires with any reuse:
+
+> This product uses the Census Bureau Data API but is not endorsed or certified by the Census Bureau.
+
+## License
+
+[U.S. federal government work, public domain (17 U.S.C. 105)](https://census.gov/data/developers/terms-of-service.html). Redistribution: **allowed**.
+
+Owner's terms, as checked: "Services using the API should display: This product uses the Census Bureau Data API but is not endorsed or certified by the Census Bureau."
+
+## Coverage
+
+- Layers: social, economic, education, housing, health, civic
+- Communities: all-residents
+- Place: Idaho (US-ID), at state, county level
+- Time: 2020 to 2024 (ACS 5-year 2020-2024 (released January 2026))
+
+## How old is this data
+
+- Period the data covers: 2020 to 2024
+- Published by the owner: 2026-01
+- Our copy pulled: 2026-12-24
+- Owner updates it: yearly (2021-2025 due January 2027)
+
+## Get the data
+
+We keep a copy here, pulled by `tools/fetch_census.py`. Every row carries `corpus_source_id`.
+
+- `data/census.csv`: One row per place and variable, for the state and each county, with label, estimate, margin of error and corpus_source_id.
+
+Original: https://data.census.gov/
+
+## Variables
+
+| Name | Meaning |
+|---|---|
+| `B01001` | Age and sex |
+| `B01002` | Median age |
+| `B05003` | Citizenship and birthplace |
+| `B08301` | How people get to work |
+| `B15002` | Education, adults 25 and over |
+| `B17001` | Poverty status |
+| `B18101` | Disability |
+| `B19013` | Median household income |
+| `B20004` | Median earnings by education |
+| `B21001` | Veterans |
+| `B23025` | Jobs and unemployment |
+| `B25003` | Homeowners and renters |
+| `B27001` | Health insurance |
+| `B28005` | Computer and internet at home |
+
+## Read before using
+
+- These are survey estimates. Keep the margin of error next to every figure; small groups in small places can have errors larger than the estimate.
+- Where the Census Bureau does not publish a figure, the row is blank and the note column says why.
+- Everyone is counted here, including each community. A community compared with this average is partly compared with itself.
+- The state figures are the Census Bureau’s own, not sums of counties.
+- Some tables count households (income, homes) or workers (commuting, earnings), not all residents.
+
+## Verification
+
+Checked 2026-12-24 by Claude (agent): Copied on 2026-12-24 from the matching Utah card (same Census table, same public-domain license and API notice), with the query changed to Idaho (state FIPS 16).
+
+Machine-readable versions: `source.yaml` (master), `dataset.jsonld` (schema.org / Croissant), `datapackage.json` (Frictionless).
+
+
+---
+
+---
 pretty_name: 'Idaho counties: Asian communities by group (Chinese, Vietnamese, Filipino
   and more) (ACS 5-year, 2020-2024)'
 license: other
@@ -7418,6 +9231,105 @@ Original: https://data.census.gov/
 ## Verification
 
 Checked 2026-12-19 by Claude (agent): Copied on 2026-12-19 from the matching Utah card (same Census table, same public-domain license and API notice), with the query changed to Idaho (state FIPS 16).
+
+Machine-readable versions: `source.yaml` (master), `dataset.jsonld` (schema.org / Croissant), `datapackage.json` (Frictionless).
+
+
+---
+
+---
+pretty_name: 'Idaho cities and towns: residents, income, homes and education by race
+  and Hispanic origin (ACS 5-year, 2020-2024)'
+license: other
+tags:
+- social
+- economic
+- education
+- housing
+- hispanic-latino
+- american-indian-alaska-native
+- native-hawaiian-pacific-islander
+- black-african-american
+- asian
+- multiracial
+- white-non-hispanic
+- all-residents
+language:
+- en
+corpus_source_id: us-id-census-acs5-cities-by-race-2024
+license_name: licenseref-us-government-public-domain
+license_link: https://census.gov/data/developers/terms-of-service.html
+---
+
+# Idaho cities and towns: residents, income, homes and education by race and Hispanic origin (ACS 5-year, 2020-2024)
+
+**Corpus ID:** `us-id-census-acs5-cities-by-race-2024`  
+**Status:** mirrored  
+**Data date:** Covers 2020 to 2024 · published 2026-01 · copy pulled 2026-12-24
+
+Who lives in each Idaho city and town, and their median household income, homeownership and education, by race and Hispanic origin and for all residents.
+
+## Who owns this data
+
+[U.S. Census Bureau](https://www.census.gov/programs-surveys/acs), part of U.S. Department of Commerce.
+
+## How to cite it
+
+```
+U.S. Census Bureau. (2026). American Community Survey 5-Year Estimates 2020-2024, Tables B03002, B15002, B19013, B25003 and C15002 by race and Hispanic origin, Idaho places. Retrieved 2026-12-24 via the Census Bureau Data API. Accessed via the Corpus Initiative, ID us-id-census-acs5-cities-by-race-2024.
+```
+
+Notice the owner requires with any reuse:
+
+> This product uses the Census Bureau Data API but is not endorsed or certified by the Census Bureau.
+
+## License
+
+[U.S. federal government work, public domain (17 U.S.C. 105)](https://census.gov/data/developers/terms-of-service.html). Redistribution: **allowed**.
+
+Owner's terms, as checked: "Services using the API should display: This product uses the Census Bureau Data API but is not endorsed or certified by the Census Bureau."
+
+## Coverage
+
+- Layers: social, economic, education, housing
+- Communities: hispanic-latino, american-indian-alaska-native, native-hawaiian-pacific-islander, black-african-american, asian, multiracial, white-non-hispanic, all-residents
+- Place: Idaho (US-ID), at city level
+- Time: 2020 to 2024 (ACS 5-year 2020-2024 (released January 2026))
+
+## How old is this data
+
+- Period the data covers: 2020 to 2024
+- Published by the owner: 2026-01
+- Our copy pulled: 2026-12-24
+- Owner updates it: yearly (2021-2025 due January 2027)
+
+## Get the data
+
+We keep a copy here, pulled by `tools/fetch_census.py`. Every row carries `corpus_source_id`.
+
+- `data/census.csv`: One row per city or town and variable, with label, estimate, margin of error and corpus_source_id.
+
+Original: https://data.census.gov/
+
+## Variables
+
+| Name | Meaning |
+|---|---|
+| `B03002` | Hispanic or Latino origin by race |
+| `B19013` | Median household income. A letter after the code is the race or Hispanic origin counted; the group column spells it out |
+| `B25003` | Homeowners and renters. A letter after the code is the race or Hispanic origin counted; the group column spells it out |
+| `B15002` | Education, adults 25 and over |
+| `C15002` | Education, adults 25 and over. A letter after the code is the race or Hispanic origin counted; the group column spells it out |
+
+## Read before using
+
+- These are survey estimates. Keep the margin of error next to every figure; small groups in small places can have errors larger than the estimate. In small towns most figures for a single group are too uncertain to use.
+- Where the Census Bureau does not publish a figure, the row is blank and the note column says why.
+- The cities do not add up to the state, because many people live outside any city or town.
+
+## Verification
+
+Checked 2026-12-24 by Claude (agent): Copied on 2026-12-24 from the matching Utah card (same Census table, same public-domain license and API notice), with the query changed to Idaho (state FIPS 16).
 
 Machine-readable versions: `source.yaml` (master), `dataset.jsonld` (schema.org / Croissant), `datapackage.json` (Frictionless).
 
@@ -8526,6 +10438,115 @@ Machine-readable versions: `source.yaml` (master), `dataset.jsonld` (schema.org 
 ---
 
 ---
+pretty_name: 'Idaho and its counties over ten years: income, homes, education, poverty,
+  insurance and age by race and Hispanic origin (ACS 5-year, 2010-2014 to 2020-2024)'
+license: other
+tags:
+- social
+- economic
+- education
+- housing
+- health
+- hispanic-latino
+- american-indian-alaska-native
+- native-hawaiian-pacific-islander
+- black-african-american
+- asian
+- multiracial
+- white-non-hispanic
+- all-residents
+language:
+- en
+corpus_source_id: us-id-census-acs5-over-time
+license_name: licenseref-us-government-public-domain
+license_link: https://census.gov/data/developers/terms-of-service.html
+---
+
+# Idaho and its counties over ten years: income, homes, education, poverty, insurance and age by race and Hispanic origin (ACS 5-year, 2010-2014 to 2020-2024)
+
+**Corpus ID:** `us-id-census-acs5-over-time`  
+**Status:** mirrored  
+**Data date:** Covers 2010 to 2024 · published 2026-01 · copy pulled 2026-12-24
+
+The same Census survey figures for three periods that do not overlap: 2010 to 2014, 2015 to 2019 and 2020 to 2024. For each race and Hispanic origin and for all residents, so that change over time can be measured for a community and not only for the average.
+
+## Who owns this data
+
+[U.S. Census Bureau](https://www.census.gov/programs-surveys/acs), part of U.S. Department of Commerce.
+
+## How to cite it
+
+```
+U.S. Census Bureau. (2015, 2020, 2026). American Community Survey 5-Year Estimates 2010-2014, 2015-2019 and 2020-2024, tables by race and Hispanic origin, Idaho and its counties. Retrieved 2026-12-24 via the Census Bureau Data API. Accessed via the Corpus Initiative, ID us-id-census-acs5-over-time.
+```
+
+Notice the owner requires with any reuse:
+
+> This product uses the Census Bureau Data API but is not endorsed or certified by the Census Bureau.
+
+## License
+
+[U.S. federal government work, public domain (17 U.S.C. 105)](https://census.gov/data/developers/terms-of-service.html). Redistribution: **allowed**.
+
+Owner's terms, as checked: "Services using the API should display: This product uses the Census Bureau Data API but is not endorsed or certified by the Census Bureau."
+
+## Coverage
+
+- Layers: social, economic, education, housing, health
+- Communities: hispanic-latino, american-indian-alaska-native, native-hawaiian-pacific-islander, black-african-american, asian, multiracial, white-non-hispanic, all-residents
+- Place: Idaho (US-ID), at state, county level
+- Time: 2010 to 2024 (ACS 5-year 2010-2014, 2015-2019 and 2020-2024)
+
+## How old is this data
+
+- Period the data covers: 2010 to 2024
+- Published by the owner: 2026-01
+- Our copy pulled: 2026-12-24
+- Owner updates it: yearly (2021-2025 due January 2027)
+
+## Get the data
+
+We keep a copy here, pulled by `tools/fetch_census.py`. Every row carries `corpus_source_id`.
+
+- `data/census.csv`: One row per period, place and variable, for the state and each county, with label, estimate, margin of error and corpus_source_id.
+
+Original: https://data.census.gov/
+
+## Variables
+
+| Name | Meaning |
+|---|---|
+| `B03002` | Hispanic or Latino origin by race |
+| `B19013` | Median household income. A letter after the code is the race or Hispanic origin counted; the group column spells it out |
+| `B25003` | Homeowners and renters. A letter after the code is the race or Hispanic origin counted; the group column spells it out |
+| `B01002` | Median age. A letter after the code is the race or Hispanic origin counted; the group column spells it out |
+| `B01001` | Age and sex. A letter after the code is the race or Hispanic origin counted; the group column spells it out |
+| `B15002` | Education, adults 25 and over |
+| `B17001` | Poverty status. A letter after the code is the race or Hispanic origin counted; the group column spells it out |
+| `B20004` | Median earnings by education |
+| `C15002` | Education, adults 25 and over. A letter after the code is the race or Hispanic origin counted; the group column spells it out |
+| `C27001` | Health insurance. A letter after the code is the race or Hispanic origin counted; the group column spells it out |
+
+## Read before using
+
+- A difference between two periods is a real change only when it is larger than the margins of error of both. Many differences for small groups are not.
+- Dollar figures are as published: each period is in the dollars of its last year (2014, 2019 or 2024). Adjust them for inflation before comparing.
+- In 2020 the Census Bureau changed how it asks about and records race. Far more people are now counted as two or more races or some other race, and fewer as one race alone. Part of any change for those groups comes from the question, not from people. Hispanic or Latino figures are less affected.
+- The insurance tables (C27001) split ages at 18 and 65 in 2010 to 2014, and at 19 and 65 later. The label column shows the ages for each period.
+- For poverty (B17001) only the total and the number below the poverty level are kept.
+- These are survey estimates. Keep the margin of error next to every figure; small groups in small places can have errors larger than the estimate.
+- Where the Census Bureau does not publish a figure, the row is blank and the note column says why.
+
+## Verification
+
+Checked 2026-12-24 by Claude (agent): Copied on 2026-12-24 from the matching Utah card (same Census table, same public-domain license and API notice), with the query changed to Idaho (state FIPS 16).
+
+Machine-readable versions: `source.yaml` (master), `dataset.jsonld` (schema.org / Croissant), `datapackage.json` (Frictionless).
+
+
+---
+
+---
 pretty_name: 'Idaho counties: Pacific Islander communities by group (Tongan, Samoan,
   Native Hawaiian and more) (ACS 5-year, 2020-2024)'
 license: other
@@ -8776,6 +10797,175 @@ Machine-readable versions: `source.yaml` (master), `dataset.jsonld` (schema.org 
 ---
 
 ---
+pretty_name: Idaho business owners by race and Hispanic origin, year by year (Census
+  ABS and NES-D, 2017-2024)
+license: other
+tags:
+- economic
+- hispanic-latino
+- american-indian-alaska-native
+- native-hawaiian-pacific-islander
+- black-african-american
+- asian
+language:
+- en
+corpus_source_id: us-id-census-business-owners-by-year
+license_name: licenseref-us-government-public-domain
+license_link: https://census.gov/data/developers/terms-of-service.html
+---
+
+# Idaho business owners by race and Hispanic origin, year by year (Census ABS and NES-D, 2017-2024)
+
+**Corpus ID:** `us-id-census-business-owners-by-year`  
+**Status:** mirrored  
+**Data date:** Covers 2017 to 2024 · published 2026 · copy pulled 2026-12-24
+
+How many Idaho businesses each community owns, and their sales, employees and payroll, for every year the Census Bureau has published. Businesses with employees from 2017, businesses without employees from 2018.
+
+## Who owns this data
+
+[U.S. Census Bureau](https://www.census.gov/programs-surveys/abs.html), part of U.S. Department of Commerce.
+
+## How to cite it
+
+```
+U.S. Census Bureau. Annual Business Survey, 2017 to 2024, and Nonemployer Statistics by Demographics, 2018 to 2024, Idaho. Retrieved 2026-12-24 via the Census Bureau Data API. Accessed via the Corpus Initiative, ID us-id-census-business-owners-by-year.
+```
+
+Notice the owner requires with any reuse:
+
+> This product uses the Census Bureau Data API but is not endorsed or certified by the Census Bureau.
+
+## License
+
+[U.S. federal government work, public domain (17 U.S.C. 105)](https://census.gov/data/developers/terms-of-service.html). Redistribution: **allowed**.
+
+Owner's terms, as checked: "Services using the API should display: This product uses the Census Bureau Data API but is not endorsed or certified by the Census Bureau."
+
+## Coverage
+
+- Layers: economic
+- Communities: hispanic-latino, american-indian-alaska-native, native-hawaiian-pacific-islander, black-african-american, asian
+- Place: Idaho (US-ID), at state level
+- Time: 2017 to 2024 (Annual Business Survey 2017 to 2024 and Nonemployer Statistics by Demographics 2018 to 2024 (years the data covers))
+
+## How old is this data
+
+- Period the data covers: 2017 to 2024
+- Published by the owner: 2026
+- Our copy pulled: 2026-12-24
+- Owner updates it: yearly
+
+## Get the data
+
+We keep a copy here, pulled by `tools/fetch_business_history.py`. Every row carries `corpus_source_id`.
+
+- `data/businesses_by_year.csv`: One row per year, kind of business (with or without employees), owner group and measure, with the margin of error (90% confidence) for surveyed figures. The note column says why a figure is missing.
+
+Original: https://data.census.gov/
+
+## Read before using
+
+- A business belongs to a group when people of that group own more than half of it. Businesses owned half and half by Hispanic and other owners are on their own line.
+- Race and Hispanic origin are separate questions. A Hispanic owner is also counted under a race, so do not add Hispanic to the race groups.
+- Businesses with employees come from a survey, so check the margin of error before calling a difference between years a change. Businesses without employees come from records.
+- Sales and payroll are as published, in thousands of dollars of each year. Adjust them for inflation before comparing.
+- The Census Bureau withholds figures that are not reliable enough, so some groups have gaps in some years.
+- Farms, religious and civic organizations and government are not covered.
+
+## Verification
+
+Checked 2026-12-24 by Claude (agent): Copied on 2026-12-24 from the matching Utah card: same national source, owner and license. The data stays with the owner; use the owner's tool and filter to Idaho.
+
+Machine-readable versions: `source.yaml` (master), `dataset.jsonld` (schema.org / Croissant), `datapackage.json` (Frictionless).
+
+
+---
+
+---
+pretty_name: 'Idaho small areas: census counts by race and Hispanic origin in equal
+  10-square-mile cells (2000, 2010 and 2020)'
+license: other
+tags:
+- social
+- geography
+- hispanic-latino
+- american-indian-alaska-native
+- native-hawaiian-pacific-islander
+- black-african-american
+- asian
+- multiracial
+- white-non-hispanic
+language:
+- en
+corpus_source_id: us-id-census-map-cells-2000-2020
+license_name: licenseref-us-government-public-domain
+license_link: https://census.gov/data/developers/terms-of-service.html
+---
+
+# Idaho small areas: census counts by race and Hispanic origin in equal 10-square-mile cells (2000, 2010 and 2020)
+
+**Corpus ID:** `us-id-census-map-cells-2000-2020`  
+**Status:** mirrored  
+**Data date:** Covers 2000 to 2020 · published not recorded · copy pulled 2026-12-24
+
+The census count of every block in Idaho for 2000, 2010 and 2020, added up into equal six-sided cells of 10 square miles, with the center point of each. It shows where people live and how that changed, including on reservation land, where census tracts are very large.
+
+## Who owns this data
+
+[U.S. Census Bureau](https://www.census.gov/programs-surveys/decennial-census/about/rdo/summary-files.html), part of U.S. Department of Commerce.
+
+## How to cite it
+
+```
+U.S. Census Bureau. (2001, 2011, 2021). Census Redistricting Data (P.L. 94-171) for 2000, 2010 and 2020, Idaho census blocks. Retrieved 2026-12-24 from https://www2.census.gov/. Added up into 10-square-mile cells by the Corpus Initiative. Accessed via the Corpus Initiative, ID us-id-census-map-cells-2000-2020.
+```
+
+## License
+
+[U.S. federal government work, public domain (17 U.S.C. 105)](https://census.gov/data/developers/terms-of-service.html). Redistribution: **allowed**.
+
+## Coverage
+
+- Layers: social, geography
+- Communities: hispanic-latino, american-indian-alaska-native, native-hawaiian-pacific-islander, black-african-american, asian, multiracial, white-non-hispanic
+- Place: Idaho (US-ID), at map-cell level
+- Time: 2000 to 2020 (Redistricting data of the 2000, 2010 and 2020 Census)
+
+## How old is this data
+
+- Period the data covers: 2000 to 2020
+- Published by the owner: not recorded
+- Our copy pulled: 2026-12-24
+- Owner updates it: every 10 years
+
+## Get the data
+
+We keep a copy here, pulled by `tools/fetch_map_cells.py`. Every row carries `corpus_source_id`.
+
+- `data/map_cells.csv`: One row per cell and census year: center point, area, all people and people in each group. Cells where nobody lived are included with zeros.
+
+Original: https://www2.census.gov/programs-surveys/decennial/2020/data/01-Redistricting_File--PL_94-171/
+
+## Read before using
+
+- The Census Bureau changes some block counts slightly on purpose to protect people’s privacy, most of all in 2020, so a single cell with few people is not exact. Read these cells as a map, and use the tract or county table for a precise figure.
+- In 2020 the Census Bureau changed how it asks about and records race, and the number of people of two or more races or some other race jumped partly for that reason. Be careful when comparing those groups, and single races, with 2000 and 2010.
+- Every block is placed at its center point, so all the people of a large rural block fall in one cell.
+- Cells on the edge of the state are not cut to the state line, so part of their area is outside it.
+- We publish cells instead of every block because single blocks are the least reliable counts. The original block files are at the source link.
+- The 2030 Census may drop race and ethnicity from the short form (proposal, September 2026). This snapshot may become the last full count by race at small-area level.
+
+## Verification
+
+Checked 2026-12-24 by Claude (agent): Added up from the Census Bureau’s block files. In each year the blocks add up to the published state total for every group, and the 2020 cells add up to our 2020 Census tract table.
+
+Machine-readable versions: `source.yaml` (master), `dataset.jsonld` (schema.org / Croissant), `datapackage.json` (Frictionless).
+
+
+---
+
+---
 pretty_name: 'Idaho businesses without employees: Hispanic-owned and other owners,
   by industry (Census NES-D, 2024)'
 license: other
@@ -8797,7 +10987,7 @@ license_link: https://census.gov/data/developers/terms-of-service.html
 
 **Corpus ID:** `us-id-census-nesd-2024`  
 **Status:** mirrored  
-**Data date:** Covers 2024 · published 2026 · copy pulled 2026-12-23
+**Data date:** Covers 2024 · published 2026 · copy pulled 2026-12-24
 
 How many Idaho businesses without paid employees, mostly people working for themselves, are Hispanic-owned, in which industries, and their sales. Also by owner's race and sex, yearly sales and legal form, for the state, its metro areas and its counties.
 
@@ -8808,7 +10998,7 @@ How many Idaho businesses without paid employees, mostly people working for them
 ## How to cite it
 
 ```
-U.S. Census Bureau. (2026). Nonemployer Statistics by Demographics, 2024, Idaho. Retrieved 2026-12-23 via the Census Bureau Data API. Accessed via the Corpus Initiative, ID us-id-census-nesd-2024.
+U.S. Census Bureau. (2026). Nonemployer Statistics by Demographics, 2024, Idaho. Retrieved 2026-12-24 via the Census Bureau Data API. Accessed via the Corpus Initiative, ID us-id-census-nesd-2024.
 ```
 
 Notice the owner requires with any reuse:
@@ -8832,7 +11022,7 @@ Owner's terms, as checked: "Services using the API should display: This product 
 
 - Period the data covers: 2024
 - Published by the owner: 2026
-- Our copy pulled: 2026-12-23
+- Our copy pulled: 2026-12-24
 - Owner updates it: yearly
 
 ## Get the data
@@ -9025,6 +11215,93 @@ Original: https://cde.ucr.cjis.gov/LATEST/webapp/#/pages/downloads
 ## Verification
 
 Checked 2026-12-22 by Claude (agent): Read the data.gov record (public domain label). Counted the FBI incident file and checked that its 2025 total for the whole country, 10,881 incidents, equals the figure in the FBI's 2025 summary report.
+
+Machine-readable versions: `source.yaml` (master), `dataset.jsonld` (schema.org / Croissant), `datapackage.json` (Frictionless).
+
+
+---
+
+---
+pretty_name: Idaho home purchase loans and denials by race and ethnicity, applicant
+  income and type of home (HMDA, 2025)
+license: other
+tags:
+- economic
+- housing
+- hispanic-latino
+- american-indian-alaska-native
+- native-hawaiian-pacific-islander
+- black-african-american
+- asian
+- multiracial
+- white-non-hispanic
+language:
+- en
+corpus_source_id: us-id-ffiec-hmda-loans-by-income-2025
+license_name: licenseref-us-government-public-domain
+license_link: https://catalog-old.data.gov/dataset/hmda-public-data-starting-in-2017
+---
+
+# Idaho home purchase loans and denials by race and ethnicity, applicant income and type of home (HMDA, 2025)
+
+**Corpus ID:** `us-id-ffiec-hmda-loans-by-income-2025`  
+**Status:** mirrored  
+**Data date:** Covers 2025 · published 2026 · copy pulled 2026-12-24
+
+The same home loan applications as our table by county, split two more ways for the whole state: applicants with income under $100,000 or $100,000 and more, and homes built on site or manufactured. It lets a reader compare applicants with similar incomes buying the same type of home.
+
+## Who owns this data
+
+[Consumer Financial Protection Bureau, on behalf of the FFIEC](https://ffiec.cfpb.gov/data-publication/), part of Federal Financial Institutions Examination Council.
+
+## How to cite it
+
+```
+Federal Financial Institutions Examination Council. Home Mortgage Disclosure Act (HMDA) Public Data, Idaho, 2025. Retrieved 2026-12-24 from https://ffiec.cfpb.gov/data-browser/. Accessed via the Corpus Initiative, ID us-id-ffiec-hmda-loans-by-income-2025.
+```
+
+## License
+
+[U.S. Government Work, public domain (17 U.S.C. 105)](https://catalog-old.data.gov/dataset/hmda-public-data-starting-in-2017). Redistribution: **allowed**.
+
+Owner's terms, as checked: "data.gov record (publisher: Consumer Financial Protection Bureau): access level public; a work prepared by U.S. government employees as part of their official duties is a U.S. Government Work."
+
+## Coverage
+
+- Layers: economic, housing
+- Communities: hispanic-latino, american-indian-alaska-native, native-hawaiian-pacific-islander, black-african-american, asian, multiracial, white-non-hispanic
+- Place: Idaho (US-ID), at state level
+- Time: 2025 to 2025 (Applications decided in 2025 (released 2026). The owner's data in this format goes back to 2018.)
+
+## How old is this data
+
+- Period the data covers: 2025
+- Published by the owner: 2026
+- Our copy pulled: 2026-12-24
+- Owner updates it: yearly
+
+## Get the data
+
+We keep a copy here, pulled by `tools/fetch_hmda_income.py`. Every row carries `corpus_source_id`.
+
+- `data/lending_by_income.csv`: One row per group, type of home, income and measure (applications decided, loans made, applications denied, denial rate). Totals only, with no individual applications.
+
+Original: https://ffiec.cfpb.gov/data-browser/
+
+## Read before using
+
+- Comparing similar incomes and homes still does not prove discrimination by itself. These figures do not account for debt, credit history, savings or the size of the loan.
+- Income is the total on the application, for everyone applying together, before taxes. About 1 in 100 applications has no income recorded; they are counted with the lower incomes.
+- The totals are added up by the Corpus Initiative. They cover first mortgages to buy a home of 1 to 4 units, manufactured homes included, that the buyer will live in. Refinancing, second homes, investments and withdrawn or incomplete applications are left out.
+- Denial rate is applications denied, divided by all applications the lender decided. It is left blank under 30 applications.
+- To protect applicants, counts of 1 to 4 are left blank with a note. Some larger figures next to them are blank too, so that a small count cannot be worked out by subtraction.
+- More than one race or ethnicity joins couples of different backgrounds with multiracial applicants.
+- Hispanic or Latino applicants are counted once, under that group, whatever their race. Many applications do not report race or ethnicity; they are counted as their own group.
+- In a state where a community has few applications, only its total is given, because a split would give small counts away.
+
+## Verification
+
+Checked 2026-12-24 by Claude (agent): Copied on 2026-12-24 from the matching Utah card: same national source, owner and license. The data stays with the owner; use the owner's tool and filter to Idaho.
 
 Machine-readable versions: `source.yaml` (master), `dataset.jsonld` (schema.org / Croissant), `datapackage.json` (Frictionless).
 
@@ -9478,7 +11755,7 @@ license_link: https://census.gov/data/developers/terms-of-service.html
 
 **Corpus ID:** `us-wy-census-abs-2024`  
 **Status:** mirrored  
-**Data date:** Covers 2024 · published 2026 · copy pulled 2026-12-23
+**Data date:** Covers 2024 · published 2026 · copy pulled 2026-12-24
 
 How many Wyoming businesses with paid employees are Hispanic-owned, in which industries, and their sales, employees and payroll. Also by owner's race and sex, size and years in business, for the state, its metro areas and its counties.
 
@@ -9489,7 +11766,7 @@ How many Wyoming businesses with paid employees are Hispanic-owned, in which ind
 ## How to cite it
 
 ```
-U.S. Census Bureau. (2026). Annual Business Survey: Company Summary, 2024, Wyoming. Retrieved 2026-12-23 via the Census Bureau Data API. Accessed via the Corpus Initiative, ID us-wy-census-abs-2024.
+U.S. Census Bureau. (2026). Annual Business Survey: Company Summary, 2024, Wyoming. Retrieved 2026-12-24 via the Census Bureau Data API. Accessed via the Corpus Initiative, ID us-wy-census-abs-2024.
 ```
 
 Notice the owner requires with any reuse:
@@ -9513,7 +11790,7 @@ Owner's terms, as checked: "Services using the API should display: This product 
 
 - Period the data covers: 2024
 - Published by the owner: 2026
-- Our copy pulled: 2026-12-23
+- Our copy pulled: 2026-12-24
 - Owner updates it: yearly
 
 ## Get the data
@@ -9628,6 +11905,111 @@ Machine-readable versions: `source.yaml` (master), `dataset.jsonld` (schema.org 
 ---
 
 ---
+pretty_name: 'Wyoming and its counties: all residents together, to compare with each
+  community (ACS 5-year, 2020-2024)'
+license: other
+tags:
+- social
+- economic
+- education
+- housing
+- health
+- civic
+- all-residents
+language:
+- en
+corpus_source_id: us-wy-census-acs5-all-residents-2024
+license_name: licenseref-us-government-public-domain
+license_link: https://census.gov/data/developers/terms-of-service.html
+---
+
+# Wyoming and its counties: all residents together, to compare with each community (ACS 5-year, 2020-2024)
+
+**Corpus ID:** `us-wy-census-acs5-all-residents-2024`  
+**Status:** mirrored  
+**Data date:** Covers 2020 to 2024 · published 2026-01 · copy pulled 2026-12-24
+
+The same topics as our tables by race and Hispanic origin, for everyone together: age and sex, median age, citizenship, commuting, education, poverty, disability, median household income, earnings, veterans, jobs, homes, health insurance and internet. Use it as the whole when you work out a community’s share, or as the average to compare a community with.
+
+## Who owns this data
+
+[U.S. Census Bureau](https://www.census.gov/programs-surveys/acs), part of U.S. Department of Commerce.
+
+## How to cite it
+
+```
+U.S. Census Bureau. (2026). American Community Survey 5-Year Estimates 2020-2024, Tables B01001, B01002, B05003, B08301, B15002, B17001, B18101, B19013, B20004, B21001, B23025, B25003, B27001, B28005, Wyoming and its counties. Retrieved 2026-12-24 via the Census Bureau Data API. Accessed via the Corpus Initiative, ID us-wy-census-acs5-all-residents-2024.
+```
+
+Notice the owner requires with any reuse:
+
+> This product uses the Census Bureau Data API but is not endorsed or certified by the Census Bureau.
+
+## License
+
+[U.S. federal government work, public domain (17 U.S.C. 105)](https://census.gov/data/developers/terms-of-service.html). Redistribution: **allowed**.
+
+Owner's terms, as checked: "Services using the API should display: This product uses the Census Bureau Data API but is not endorsed or certified by the Census Bureau."
+
+## Coverage
+
+- Layers: social, economic, education, housing, health, civic
+- Communities: all-residents
+- Place: Wyoming (US-WY), at state, county level
+- Time: 2020 to 2024 (ACS 5-year 2020-2024 (released January 2026))
+
+## How old is this data
+
+- Period the data covers: 2020 to 2024
+- Published by the owner: 2026-01
+- Our copy pulled: 2026-12-24
+- Owner updates it: yearly (2021-2025 due January 2027)
+
+## Get the data
+
+We keep a copy here, pulled by `tools/fetch_census.py`. Every row carries `corpus_source_id`.
+
+- `data/census.csv`: One row per place and variable, for the state and each county, with label, estimate, margin of error and corpus_source_id.
+
+Original: https://data.census.gov/
+
+## Variables
+
+| Name | Meaning |
+|---|---|
+| `B01001` | Age and sex |
+| `B01002` | Median age |
+| `B05003` | Citizenship and birthplace |
+| `B08301` | How people get to work |
+| `B15002` | Education, adults 25 and over |
+| `B17001` | Poverty status |
+| `B18101` | Disability |
+| `B19013` | Median household income |
+| `B20004` | Median earnings by education |
+| `B21001` | Veterans |
+| `B23025` | Jobs and unemployment |
+| `B25003` | Homeowners and renters |
+| `B27001` | Health insurance |
+| `B28005` | Computer and internet at home |
+
+## Read before using
+
+- These are survey estimates. Keep the margin of error next to every figure; small groups in small places can have errors larger than the estimate.
+- Where the Census Bureau does not publish a figure, the row is blank and the note column says why.
+- Everyone is counted here, including each community. A community compared with this average is partly compared with itself.
+- The state figures are the Census Bureau’s own, not sums of counties.
+- Some tables count households (income, homes) or workers (commuting, earnings), not all residents.
+
+## Verification
+
+Checked 2026-12-24 by Claude (agent): Copied on 2026-12-24 from the matching Utah card (same Census table, same public-domain license and API notice), with the query changed to Wyoming (state FIPS 56).
+
+Machine-readable versions: `source.yaml` (master), `dataset.jsonld` (schema.org / Croissant), `datapackage.json` (Frictionless).
+
+
+---
+
+---
 pretty_name: 'Wyoming counties: Asian communities by group (Chinese, Vietnamese, Filipino
   and more) (ACS 5-year, 2020-2024)'
 license: other
@@ -9701,6 +12083,105 @@ Original: https://data.census.gov/
 ## Verification
 
 Checked 2026-12-19 by Claude (agent): Copied on 2026-12-19 from the matching Utah card (same Census table, same public-domain license and API notice), with the query changed to Wyoming (state FIPS 56).
+
+Machine-readable versions: `source.yaml` (master), `dataset.jsonld` (schema.org / Croissant), `datapackage.json` (Frictionless).
+
+
+---
+
+---
+pretty_name: 'Wyoming cities and towns: residents, income, homes and education by
+  race and Hispanic origin (ACS 5-year, 2020-2024)'
+license: other
+tags:
+- social
+- economic
+- education
+- housing
+- hispanic-latino
+- american-indian-alaska-native
+- native-hawaiian-pacific-islander
+- black-african-american
+- asian
+- multiracial
+- white-non-hispanic
+- all-residents
+language:
+- en
+corpus_source_id: us-wy-census-acs5-cities-by-race-2024
+license_name: licenseref-us-government-public-domain
+license_link: https://census.gov/data/developers/terms-of-service.html
+---
+
+# Wyoming cities and towns: residents, income, homes and education by race and Hispanic origin (ACS 5-year, 2020-2024)
+
+**Corpus ID:** `us-wy-census-acs5-cities-by-race-2024`  
+**Status:** mirrored  
+**Data date:** Covers 2020 to 2024 · published 2026-01 · copy pulled 2026-12-24
+
+Who lives in each Wyoming city and town, and their median household income, homeownership and education, by race and Hispanic origin and for all residents.
+
+## Who owns this data
+
+[U.S. Census Bureau](https://www.census.gov/programs-surveys/acs), part of U.S. Department of Commerce.
+
+## How to cite it
+
+```
+U.S. Census Bureau. (2026). American Community Survey 5-Year Estimates 2020-2024, Tables B03002, B15002, B19013, B25003 and C15002 by race and Hispanic origin, Wyoming places. Retrieved 2026-12-24 via the Census Bureau Data API. Accessed via the Corpus Initiative, ID us-wy-census-acs5-cities-by-race-2024.
+```
+
+Notice the owner requires with any reuse:
+
+> This product uses the Census Bureau Data API but is not endorsed or certified by the Census Bureau.
+
+## License
+
+[U.S. federal government work, public domain (17 U.S.C. 105)](https://census.gov/data/developers/terms-of-service.html). Redistribution: **allowed**.
+
+Owner's terms, as checked: "Services using the API should display: This product uses the Census Bureau Data API but is not endorsed or certified by the Census Bureau."
+
+## Coverage
+
+- Layers: social, economic, education, housing
+- Communities: hispanic-latino, american-indian-alaska-native, native-hawaiian-pacific-islander, black-african-american, asian, multiracial, white-non-hispanic, all-residents
+- Place: Wyoming (US-WY), at city level
+- Time: 2020 to 2024 (ACS 5-year 2020-2024 (released January 2026))
+
+## How old is this data
+
+- Period the data covers: 2020 to 2024
+- Published by the owner: 2026-01
+- Our copy pulled: 2026-12-24
+- Owner updates it: yearly (2021-2025 due January 2027)
+
+## Get the data
+
+We keep a copy here, pulled by `tools/fetch_census.py`. Every row carries `corpus_source_id`.
+
+- `data/census.csv`: One row per city or town and variable, with label, estimate, margin of error and corpus_source_id.
+
+Original: https://data.census.gov/
+
+## Variables
+
+| Name | Meaning |
+|---|---|
+| `B03002` | Hispanic or Latino origin by race |
+| `B19013` | Median household income. A letter after the code is the race or Hispanic origin counted; the group column spells it out |
+| `B25003` | Homeowners and renters. A letter after the code is the race or Hispanic origin counted; the group column spells it out |
+| `B15002` | Education, adults 25 and over |
+| `C15002` | Education, adults 25 and over. A letter after the code is the race or Hispanic origin counted; the group column spells it out |
+
+## Read before using
+
+- These are survey estimates. Keep the margin of error next to every figure; small groups in small places can have errors larger than the estimate. In small towns most figures for a single group are too uncertain to use.
+- Where the Census Bureau does not publish a figure, the row is blank and the note column says why.
+- The cities do not add up to the state, because many people live outside any city or town.
+
+## Verification
+
+Checked 2026-12-24 by Claude (agent): Copied on 2026-12-24 from the matching Utah card (same Census table, same public-domain license and API notice), with the query changed to Wyoming (state FIPS 56).
 
 Machine-readable versions: `source.yaml` (master), `dataset.jsonld` (schema.org / Croissant), `datapackage.json` (Frictionless).
 
@@ -10809,6 +13290,115 @@ Machine-readable versions: `source.yaml` (master), `dataset.jsonld` (schema.org 
 ---
 
 ---
+pretty_name: 'Wyoming and its counties over ten years: income, homes, education, poverty,
+  insurance and age by race and Hispanic origin (ACS 5-year, 2010-2014 to 2020-2024)'
+license: other
+tags:
+- social
+- economic
+- education
+- housing
+- health
+- hispanic-latino
+- american-indian-alaska-native
+- native-hawaiian-pacific-islander
+- black-african-american
+- asian
+- multiracial
+- white-non-hispanic
+- all-residents
+language:
+- en
+corpus_source_id: us-wy-census-acs5-over-time
+license_name: licenseref-us-government-public-domain
+license_link: https://census.gov/data/developers/terms-of-service.html
+---
+
+# Wyoming and its counties over ten years: income, homes, education, poverty, insurance and age by race and Hispanic origin (ACS 5-year, 2010-2014 to 2020-2024)
+
+**Corpus ID:** `us-wy-census-acs5-over-time`  
+**Status:** mirrored  
+**Data date:** Covers 2010 to 2024 · published 2026-01 · copy pulled 2026-12-24
+
+The same Census survey figures for three periods that do not overlap: 2010 to 2014, 2015 to 2019 and 2020 to 2024. For each race and Hispanic origin and for all residents, so that change over time can be measured for a community and not only for the average.
+
+## Who owns this data
+
+[U.S. Census Bureau](https://www.census.gov/programs-surveys/acs), part of U.S. Department of Commerce.
+
+## How to cite it
+
+```
+U.S. Census Bureau. (2015, 2020, 2026). American Community Survey 5-Year Estimates 2010-2014, 2015-2019 and 2020-2024, tables by race and Hispanic origin, Wyoming and its counties. Retrieved 2026-12-24 via the Census Bureau Data API. Accessed via the Corpus Initiative, ID us-wy-census-acs5-over-time.
+```
+
+Notice the owner requires with any reuse:
+
+> This product uses the Census Bureau Data API but is not endorsed or certified by the Census Bureau.
+
+## License
+
+[U.S. federal government work, public domain (17 U.S.C. 105)](https://census.gov/data/developers/terms-of-service.html). Redistribution: **allowed**.
+
+Owner's terms, as checked: "Services using the API should display: This product uses the Census Bureau Data API but is not endorsed or certified by the Census Bureau."
+
+## Coverage
+
+- Layers: social, economic, education, housing, health
+- Communities: hispanic-latino, american-indian-alaska-native, native-hawaiian-pacific-islander, black-african-american, asian, multiracial, white-non-hispanic, all-residents
+- Place: Wyoming (US-WY), at state, county level
+- Time: 2010 to 2024 (ACS 5-year 2010-2014, 2015-2019 and 2020-2024)
+
+## How old is this data
+
+- Period the data covers: 2010 to 2024
+- Published by the owner: 2026-01
+- Our copy pulled: 2026-12-24
+- Owner updates it: yearly (2021-2025 due January 2027)
+
+## Get the data
+
+We keep a copy here, pulled by `tools/fetch_census.py`. Every row carries `corpus_source_id`.
+
+- `data/census.csv`: One row per period, place and variable, for the state and each county, with label, estimate, margin of error and corpus_source_id.
+
+Original: https://data.census.gov/
+
+## Variables
+
+| Name | Meaning |
+|---|---|
+| `B03002` | Hispanic or Latino origin by race |
+| `B19013` | Median household income. A letter after the code is the race or Hispanic origin counted; the group column spells it out |
+| `B25003` | Homeowners and renters. A letter after the code is the race or Hispanic origin counted; the group column spells it out |
+| `B01002` | Median age. A letter after the code is the race or Hispanic origin counted; the group column spells it out |
+| `B01001` | Age and sex. A letter after the code is the race or Hispanic origin counted; the group column spells it out |
+| `B15002` | Education, adults 25 and over |
+| `B17001` | Poverty status. A letter after the code is the race or Hispanic origin counted; the group column spells it out |
+| `B20004` | Median earnings by education |
+| `C15002` | Education, adults 25 and over. A letter after the code is the race or Hispanic origin counted; the group column spells it out |
+| `C27001` | Health insurance. A letter after the code is the race or Hispanic origin counted; the group column spells it out |
+
+## Read before using
+
+- A difference between two periods is a real change only when it is larger than the margins of error of both. Many differences for small groups are not.
+- Dollar figures are as published: each period is in the dollars of its last year (2014, 2019 or 2024). Adjust them for inflation before comparing.
+- In 2020 the Census Bureau changed how it asks about and records race. Far more people are now counted as two or more races or some other race, and fewer as one race alone. Part of any change for those groups comes from the question, not from people. Hispanic or Latino figures are less affected.
+- The insurance tables (C27001) split ages at 18 and 65 in 2010 to 2014, and at 19 and 65 later. The label column shows the ages for each period.
+- For poverty (B17001) only the total and the number below the poverty level are kept.
+- These are survey estimates. Keep the margin of error next to every figure; small groups in small places can have errors larger than the estimate.
+- Where the Census Bureau does not publish a figure, the row is blank and the note column says why.
+
+## Verification
+
+Checked 2026-12-24 by Claude (agent): Copied on 2026-12-24 from the matching Utah card (same Census table, same public-domain license and API notice), with the query changed to Wyoming (state FIPS 56).
+
+Machine-readable versions: `source.yaml` (master), `dataset.jsonld` (schema.org / Croissant), `datapackage.json` (Frictionless).
+
+
+---
+
+---
 pretty_name: 'Wyoming counties: Pacific Islander communities by group (Tongan, Samoan,
   Native Hawaiian and more) (ACS 5-year, 2020-2024)'
 license: other
@@ -11059,6 +13649,175 @@ Machine-readable versions: `source.yaml` (master), `dataset.jsonld` (schema.org 
 ---
 
 ---
+pretty_name: Wyoming business owners by race and Hispanic origin, year by year (Census
+  ABS and NES-D, 2017-2024)
+license: other
+tags:
+- economic
+- hispanic-latino
+- american-indian-alaska-native
+- native-hawaiian-pacific-islander
+- black-african-american
+- asian
+language:
+- en
+corpus_source_id: us-wy-census-business-owners-by-year
+license_name: licenseref-us-government-public-domain
+license_link: https://census.gov/data/developers/terms-of-service.html
+---
+
+# Wyoming business owners by race and Hispanic origin, year by year (Census ABS and NES-D, 2017-2024)
+
+**Corpus ID:** `us-wy-census-business-owners-by-year`  
+**Status:** mirrored  
+**Data date:** Covers 2017 to 2024 · published 2026 · copy pulled 2026-12-24
+
+How many Wyoming businesses each community owns, and their sales, employees and payroll, for every year the Census Bureau has published. Businesses with employees from 2017, businesses without employees from 2018.
+
+## Who owns this data
+
+[U.S. Census Bureau](https://www.census.gov/programs-surveys/abs.html), part of U.S. Department of Commerce.
+
+## How to cite it
+
+```
+U.S. Census Bureau. Annual Business Survey, 2017 to 2024, and Nonemployer Statistics by Demographics, 2018 to 2024, Wyoming. Retrieved 2026-12-24 via the Census Bureau Data API. Accessed via the Corpus Initiative, ID us-wy-census-business-owners-by-year.
+```
+
+Notice the owner requires with any reuse:
+
+> This product uses the Census Bureau Data API but is not endorsed or certified by the Census Bureau.
+
+## License
+
+[U.S. federal government work, public domain (17 U.S.C. 105)](https://census.gov/data/developers/terms-of-service.html). Redistribution: **allowed**.
+
+Owner's terms, as checked: "Services using the API should display: This product uses the Census Bureau Data API but is not endorsed or certified by the Census Bureau."
+
+## Coverage
+
+- Layers: economic
+- Communities: hispanic-latino, american-indian-alaska-native, native-hawaiian-pacific-islander, black-african-american, asian
+- Place: Wyoming (US-WY), at state level
+- Time: 2017 to 2024 (Annual Business Survey 2017 to 2024 and Nonemployer Statistics by Demographics 2018 to 2024 (years the data covers))
+
+## How old is this data
+
+- Period the data covers: 2017 to 2024
+- Published by the owner: 2026
+- Our copy pulled: 2026-12-24
+- Owner updates it: yearly
+
+## Get the data
+
+We keep a copy here, pulled by `tools/fetch_business_history.py`. Every row carries `corpus_source_id`.
+
+- `data/businesses_by_year.csv`: One row per year, kind of business (with or without employees), owner group and measure, with the margin of error (90% confidence) for surveyed figures. The note column says why a figure is missing.
+
+Original: https://data.census.gov/
+
+## Read before using
+
+- A business belongs to a group when people of that group own more than half of it. Businesses owned half and half by Hispanic and other owners are on their own line.
+- Race and Hispanic origin are separate questions. A Hispanic owner is also counted under a race, so do not add Hispanic to the race groups.
+- Businesses with employees come from a survey, so check the margin of error before calling a difference between years a change. Businesses without employees come from records.
+- Sales and payroll are as published, in thousands of dollars of each year. Adjust them for inflation before comparing.
+- The Census Bureau withholds figures that are not reliable enough, so some groups have gaps in some years.
+- Farms, religious and civic organizations and government are not covered.
+
+## Verification
+
+Checked 2026-12-24 by Claude (agent): Copied on 2026-12-24 from the matching Utah card: same national source, owner and license. The data stays with the owner; use the owner's tool and filter to Wyoming.
+
+Machine-readable versions: `source.yaml` (master), `dataset.jsonld` (schema.org / Croissant), `datapackage.json` (Frictionless).
+
+
+---
+
+---
+pretty_name: 'Wyoming small areas: census counts by race and Hispanic origin in equal
+  10-square-mile cells (2000, 2010 and 2020)'
+license: other
+tags:
+- social
+- geography
+- hispanic-latino
+- american-indian-alaska-native
+- native-hawaiian-pacific-islander
+- black-african-american
+- asian
+- multiracial
+- white-non-hispanic
+language:
+- en
+corpus_source_id: us-wy-census-map-cells-2000-2020
+license_name: licenseref-us-government-public-domain
+license_link: https://census.gov/data/developers/terms-of-service.html
+---
+
+# Wyoming small areas: census counts by race and Hispanic origin in equal 10-square-mile cells (2000, 2010 and 2020)
+
+**Corpus ID:** `us-wy-census-map-cells-2000-2020`  
+**Status:** mirrored  
+**Data date:** Covers 2000 to 2020 · published not recorded · copy pulled 2026-12-24
+
+The census count of every block in Wyoming for 2000, 2010 and 2020, added up into equal six-sided cells of 10 square miles, with the center point of each. It shows where people live and how that changed, including on reservation land, where census tracts are very large.
+
+## Who owns this data
+
+[U.S. Census Bureau](https://www.census.gov/programs-surveys/decennial-census/about/rdo/summary-files.html), part of U.S. Department of Commerce.
+
+## How to cite it
+
+```
+U.S. Census Bureau. (2001, 2011, 2021). Census Redistricting Data (P.L. 94-171) for 2000, 2010 and 2020, Wyoming census blocks. Retrieved 2026-12-24 from https://www2.census.gov/. Added up into 10-square-mile cells by the Corpus Initiative. Accessed via the Corpus Initiative, ID us-wy-census-map-cells-2000-2020.
+```
+
+## License
+
+[U.S. federal government work, public domain (17 U.S.C. 105)](https://census.gov/data/developers/terms-of-service.html). Redistribution: **allowed**.
+
+## Coverage
+
+- Layers: social, geography
+- Communities: hispanic-latino, american-indian-alaska-native, native-hawaiian-pacific-islander, black-african-american, asian, multiracial, white-non-hispanic
+- Place: Wyoming (US-WY), at map-cell level
+- Time: 2000 to 2020 (Redistricting data of the 2000, 2010 and 2020 Census)
+
+## How old is this data
+
+- Period the data covers: 2000 to 2020
+- Published by the owner: not recorded
+- Our copy pulled: 2026-12-24
+- Owner updates it: every 10 years
+
+## Get the data
+
+We keep a copy here, pulled by `tools/fetch_map_cells.py`. Every row carries `corpus_source_id`.
+
+- `data/map_cells.csv`: One row per cell and census year: center point, area, all people and people in each group. Cells where nobody lived are included with zeros.
+
+Original: https://www2.census.gov/programs-surveys/decennial/2020/data/01-Redistricting_File--PL_94-171/
+
+## Read before using
+
+- The Census Bureau changes some block counts slightly on purpose to protect people’s privacy, most of all in 2020, so a single cell with few people is not exact. Read these cells as a map, and use the tract or county table for a precise figure.
+- In 2020 the Census Bureau changed how it asks about and records race, and the number of people of two or more races or some other race jumped partly for that reason. Be careful when comparing those groups, and single races, with 2000 and 2010.
+- Every block is placed at its center point, so all the people of a large rural block fall in one cell.
+- Cells on the edge of the state are not cut to the state line, so part of their area is outside it.
+- We publish cells instead of every block because single blocks are the least reliable counts. The original block files are at the source link.
+- The 2030 Census may drop race and ethnicity from the short form (proposal, September 2026). This snapshot may become the last full count by race at small-area level.
+
+## Verification
+
+Checked 2026-12-24 by Claude (agent): Added up from the Census Bureau’s block files. In each year the blocks add up to the published state total for every group, and the 2020 cells add up to our 2020 Census tract table.
+
+Machine-readable versions: `source.yaml` (master), `dataset.jsonld` (schema.org / Croissant), `datapackage.json` (Frictionless).
+
+
+---
+
+---
 pretty_name: 'Wyoming businesses without employees: Hispanic-owned and other owners,
   by industry (Census NES-D, 2024)'
 license: other
@@ -11080,7 +13839,7 @@ license_link: https://census.gov/data/developers/terms-of-service.html
 
 **Corpus ID:** `us-wy-census-nesd-2024`  
 **Status:** mirrored  
-**Data date:** Covers 2024 · published 2026 · copy pulled 2026-12-23
+**Data date:** Covers 2024 · published 2026 · copy pulled 2026-12-24
 
 How many Wyoming businesses without paid employees, mostly people working for themselves, are Hispanic-owned, in which industries, and their sales. Also by owner's race and sex, yearly sales and legal form, for the state, its metro areas and its counties.
 
@@ -11091,7 +13850,7 @@ How many Wyoming businesses without paid employees, mostly people working for th
 ## How to cite it
 
 ```
-U.S. Census Bureau. (2026). Nonemployer Statistics by Demographics, 2024, Wyoming. Retrieved 2026-12-23 via the Census Bureau Data API. Accessed via the Corpus Initiative, ID us-wy-census-nesd-2024.
+U.S. Census Bureau. (2026). Nonemployer Statistics by Demographics, 2024, Wyoming. Retrieved 2026-12-24 via the Census Bureau Data API. Accessed via the Corpus Initiative, ID us-wy-census-nesd-2024.
 ```
 
 Notice the owner requires with any reuse:
@@ -11115,7 +13874,7 @@ Owner's terms, as checked: "Services using the API should display: This product 
 
 - Period the data covers: 2024
 - Published by the owner: 2026
-- Our copy pulled: 2026-12-23
+- Our copy pulled: 2026-12-24
 - Owner updates it: yearly
 
 ## Get the data
@@ -11308,6 +14067,93 @@ Original: https://cde.ucr.cjis.gov/LATEST/webapp/#/pages/downloads
 ## Verification
 
 Checked 2026-12-22 by Claude (agent): Read the data.gov record (public domain label). Counted the FBI incident file and checked that its 2025 total for the whole country, 10,881 incidents, equals the figure in the FBI's 2025 summary report.
+
+Machine-readable versions: `source.yaml` (master), `dataset.jsonld` (schema.org / Croissant), `datapackage.json` (Frictionless).
+
+
+---
+
+---
+pretty_name: Wyoming home purchase loans and denials by race and ethnicity, applicant
+  income and type of home (HMDA, 2025)
+license: other
+tags:
+- economic
+- housing
+- hispanic-latino
+- american-indian-alaska-native
+- native-hawaiian-pacific-islander
+- black-african-american
+- asian
+- multiracial
+- white-non-hispanic
+language:
+- en
+corpus_source_id: us-wy-ffiec-hmda-loans-by-income-2025
+license_name: licenseref-us-government-public-domain
+license_link: https://catalog-old.data.gov/dataset/hmda-public-data-starting-in-2017
+---
+
+# Wyoming home purchase loans and denials by race and ethnicity, applicant income and type of home (HMDA, 2025)
+
+**Corpus ID:** `us-wy-ffiec-hmda-loans-by-income-2025`  
+**Status:** mirrored  
+**Data date:** Covers 2025 · published 2026 · copy pulled 2026-12-24
+
+The same home loan applications as our table by county, split two more ways for the whole state: applicants with income under $100,000 or $100,000 and more, and homes built on site or manufactured. It lets a reader compare applicants with similar incomes buying the same type of home.
+
+## Who owns this data
+
+[Consumer Financial Protection Bureau, on behalf of the FFIEC](https://ffiec.cfpb.gov/data-publication/), part of Federal Financial Institutions Examination Council.
+
+## How to cite it
+
+```
+Federal Financial Institutions Examination Council. Home Mortgage Disclosure Act (HMDA) Public Data, Wyoming, 2025. Retrieved 2026-12-24 from https://ffiec.cfpb.gov/data-browser/. Accessed via the Corpus Initiative, ID us-wy-ffiec-hmda-loans-by-income-2025.
+```
+
+## License
+
+[U.S. Government Work, public domain (17 U.S.C. 105)](https://catalog-old.data.gov/dataset/hmda-public-data-starting-in-2017). Redistribution: **allowed**.
+
+Owner's terms, as checked: "data.gov record (publisher: Consumer Financial Protection Bureau): access level public; a work prepared by U.S. government employees as part of their official duties is a U.S. Government Work."
+
+## Coverage
+
+- Layers: economic, housing
+- Communities: hispanic-latino, american-indian-alaska-native, native-hawaiian-pacific-islander, black-african-american, asian, multiracial, white-non-hispanic
+- Place: Wyoming (US-WY), at state level
+- Time: 2025 to 2025 (Applications decided in 2025 (released 2026). The owner's data in this format goes back to 2018.)
+
+## How old is this data
+
+- Period the data covers: 2025
+- Published by the owner: 2026
+- Our copy pulled: 2026-12-24
+- Owner updates it: yearly
+
+## Get the data
+
+We keep a copy here, pulled by `tools/fetch_hmda_income.py`. Every row carries `corpus_source_id`.
+
+- `data/lending_by_income.csv`: One row per group, type of home, income and measure (applications decided, loans made, applications denied, denial rate). Totals only, with no individual applications.
+
+Original: https://ffiec.cfpb.gov/data-browser/
+
+## Read before using
+
+- Comparing similar incomes and homes still does not prove discrimination by itself. These figures do not account for debt, credit history, savings or the size of the loan.
+- Income is the total on the application, for everyone applying together, before taxes. About 1 in 100 applications has no income recorded; they are counted with the lower incomes.
+- The totals are added up by the Corpus Initiative. They cover first mortgages to buy a home of 1 to 4 units, manufactured homes included, that the buyer will live in. Refinancing, second homes, investments and withdrawn or incomplete applications are left out.
+- Denial rate is applications denied, divided by all applications the lender decided. It is left blank under 30 applications.
+- To protect applicants, counts of 1 to 4 are left blank with a note. Some larger figures next to them are blank too, so that a small count cannot be worked out by subtraction.
+- More than one race or ethnicity joins couples of different backgrounds with multiracial applicants.
+- Hispanic or Latino applicants are counted once, under that group, whatever their race. Many applications do not report race or ethnicity; they are counted as their own group.
+- In a state where a community has few applications, only its total is given, because a split would give small counts away.
+
+## Verification
+
+Checked 2026-12-24 by Claude (agent): Copied on 2026-12-24 from the matching Utah card: same national source, owner and license. The data stays with the owner; use the owner's tool and filter to Wyoming.
 
 Machine-readable versions: `source.yaml` (master), `dataset.jsonld` (schema.org / Croissant), `datapackage.json` (Frictionless).
 

@@ -20,7 +20,7 @@ license_link: https://census.gov/data/developers/terms-of-service.html
 
 **Corpus ID:** `us-az-census-abs-2024`  
 **Status:** mirrored  
-**Data date:** Covers 2024 · published 2026 · copy pulled 2026-12-23
+**Data date:** Covers 2024 · published 2026 · copy pulled 2026-12-24
 
 How many Arizona businesses with paid employees are Hispanic-owned, in which industries, and their sales, employees and payroll. Also by owner's race and sex, size and years in business, for the state, its metro areas and its counties.
 
@@ -31,7 +31,7 @@ How many Arizona businesses with paid employees are Hispanic-owned, in which ind
 ## How to cite it
 
 ```
-U.S. Census Bureau. (2026). Annual Business Survey: Company Summary, 2024, Arizona. Retrieved 2026-12-23 via the Census Bureau Data API. Accessed via the Corpus Initiative, ID us-az-census-abs-2024.
+U.S. Census Bureau. (2026). Annual Business Survey: Company Summary, 2024, Arizona. Retrieved 2026-12-24 via the Census Bureau Data API. Accessed via the Corpus Initiative, ID us-az-census-abs-2024.
 ```
 
 Notice the owner requires with any reuse:
@@ -55,7 +55,7 @@ Owner's terms, as checked: "Services using the API should display: This product 
 
 - Period the data covers: 2024
 - Published by the owner: 2026
-- Our copy pulled: 2026-12-23
+- Our copy pulled: 2026-12-24
 - Owner updates it: yearly
 
 ## Get the data

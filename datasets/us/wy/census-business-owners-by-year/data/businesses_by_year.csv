@@ -1,0 +1,415 @@
+corpus_source_id,year,kind,geoid,place,group,measure,value,relative_standard_error,moe,note
+us-wy-census-business-owners-by-year,2017,With employees,56,Wyoming,All businesses,Businesses,17548,0.6,173,
+us-wy-census-business-owners-by-year,2017,With employees,56,Wyoming,All businesses,Sales (thousand dollars),58954397,3.6,3491279,
+us-wy-census-business-owners-by-year,2017,With employees,56,Wyoming,All businesses,Employees,193023,2.2,6986,
+us-wy-census-business-owners-by-year,2017,With employees,56,Wyoming,All businesses,Annual payroll (thousand dollars),9004227,3.2,473983,
+us-wy-census-business-owners-by-year,2017,With employees,56,Wyoming,Hispanic or Latino,Businesses,365,6.8,41,
+us-wy-census-business-owners-by-year,2017,With employees,56,Wyoming,Hispanic or Latino,Sales (thousand dollars),280623,11.1,51240,
+us-wy-census-business-owners-by-year,2017,With employees,56,Wyoming,Hispanic or Latino,Employees,2254,10.5,389,
+us-wy-census-business-owners-by-year,2017,With employees,56,Wyoming,Hispanic or Latino,Annual payroll (thousand dollars),74442,12.8,15675,
+us-wy-census-business-owners-by-year,2017,With employees,56,Wyoming,Equally Hispanic and non-Hispanic,Businesses,127,23.2,48,
+us-wy-census-business-owners-by-year,2017,With employees,56,Wyoming,Equally Hispanic and non-Hispanic,Sales (thousand dollars),68965,17.3,19626,
+us-wy-census-business-owners-by-year,2017,With employees,56,Wyoming,Equally Hispanic and non-Hispanic,Employees,572,19.5,183,
+us-wy-census-business-owners-by-year,2017,With employees,56,Wyoming,Equally Hispanic and non-Hispanic,Annual payroll (thousand dollars),17858,10.1,2967,
+us-wy-census-business-owners-by-year,2017,With employees,56,Wyoming,Not Hispanic,Businesses,15466,0.8,204,
+us-wy-census-business-owners-by-year,2017,With employees,56,Wyoming,Not Hispanic,Sales (thousand dollars),26580095,3.5,1530349,
+us-wy-census-business-owners-by-year,2017,With employees,56,Wyoming,Not Hispanic,Employees,114861,4.2,7936,
+us-wy-census-business-owners-by-year,2017,With employees,56,Wyoming,Not Hispanic,Annual payroll (thousand dollars),4781210,6.6,519096,
+us-wy-census-business-owners-by-year,2017,With employees,56,Wyoming,White,Businesses,15394,0.8,203,
+us-wy-census-business-owners-by-year,2017,With employees,56,Wyoming,White,Sales (thousand dollars),26518658,3.6,1570435,
+us-wy-census-business-owners-by-year,2017,With employees,56,Wyoming,White,Employees,113132,4.2,7816,
+us-wy-census-business-owners-by-year,2017,With employees,56,Wyoming,White,Annual payroll (thousand dollars),4763390,6.6,517161,
+us-wy-census-business-owners-by-year,2017,With employees,56,Wyoming,Black or African American,Businesses,,,,Withheld by the owner: not reliable enough to publish
+us-wy-census-business-owners-by-year,2017,With employees,56,Wyoming,Black or African American,Sales (thousand dollars),,,,Withheld by the owner: not reliable enough to publish
+us-wy-census-business-owners-by-year,2017,With employees,56,Wyoming,Black or African American,Employees,,,,Published only as a range: 250 to 499
+us-wy-census-business-owners-by-year,2017,With employees,56,Wyoming,Black or African American,Annual payroll (thousand dollars),,,,Withheld by the owner: not reliable enough to publish
+us-wy-census-business-owners-by-year,2017,With employees,56,Wyoming,American Indian and Alaska Native,Businesses,126,23.3,48,
+us-wy-census-business-owners-by-year,2017,With employees,56,Wyoming,American Indian and Alaska Native,Sales (thousand dollars),106967,34.6,60882,
+us-wy-census-business-owners-by-year,2017,With employees,56,Wyoming,American Indian and Alaska Native,Employees,876,42.8,617,
+us-wy-census-business-owners-by-year,2017,With employees,56,Wyoming,American Indian and Alaska Native,Annual payroll (thousand dollars),26383,47.1,20441,
+us-wy-census-business-owners-by-year,2017,With employees,56,Wyoming,Asian,Businesses,357,11.8,69,
+us-wy-census-business-owners-by-year,2017,With employees,56,Wyoming,Asian,Sales (thousand dollars),284599,12.1,56648,
+us-wy-census-business-owners-by-year,2017,With employees,56,Wyoming,Asian,Employees,3007,14.2,702,
+us-wy-census-business-owners-by-year,2017,With employees,56,Wyoming,Asian,Annual payroll (thousand dollars),78124,10.5,13494,
+us-wy-census-business-owners-by-year,2017,With employees,56,Wyoming,Native Hawaiian and Other Pacific Islander,Businesses,14,0,0,
+us-wy-census-business-owners-by-year,2017,With employees,56,Wyoming,Native Hawaiian and Other Pacific Islander,Sales (thousand dollars),3666,1.3,78,
+us-wy-census-business-owners-by-year,2017,With employees,56,Wyoming,Native Hawaiian and Other Pacific Islander,Employees,14,19.8,5,
+us-wy-census-business-owners-by-year,2017,With employees,56,Wyoming,Native Hawaiian and Other Pacific Islander,Annual payroll (thousand dollars),758,0.9,11,
+us-wy-census-business-owners-by-year,2018,With employees,56,Wyoming,All businesses,Businesses,17113,2.1,591,
+us-wy-census-business-owners-by-year,2018,With employees,56,Wyoming,All businesses,Sales (thousand dollars),,,,Not published by the owner
+us-wy-census-business-owners-by-year,2018,With employees,56,Wyoming,All businesses,Employees,210845,12.1,41968,
+us-wy-census-business-owners-by-year,2018,With employees,56,Wyoming,All businesses,Annual payroll (thousand dollars),9624017,11.3,1788960,
+us-wy-census-business-owners-by-year,2018,With employees,56,Wyoming,Hispanic or Latino,Businesses,360,23.3,138,
+us-wy-census-business-owners-by-year,2018,With employees,56,Wyoming,Hispanic or Latino,Sales (thousand dollars),,,,Not published by the owner
+us-wy-census-business-owners-by-year,2018,With employees,56,Wyoming,Hispanic or Latino,Employees,2004,36.2,1193,
+us-wy-census-business-owners-by-year,2018,With employees,56,Wyoming,Hispanic or Latino,Annual payroll (thousand dollars),73650,44.5,53914,
+us-wy-census-business-owners-by-year,2018,With employees,56,Wyoming,Equally Hispanic and non-Hispanic,Businesses,,,,Withheld by the owner: not reliable enough to publish
+us-wy-census-business-owners-by-year,2018,With employees,56,Wyoming,Equally Hispanic and non-Hispanic,Sales (thousand dollars),,,,Withheld by the owner: not reliable enough to publish
+us-wy-census-business-owners-by-year,2018,With employees,56,Wyoming,Equally Hispanic and non-Hispanic,Employees,,,,Published only as a range: 500 to 999
+us-wy-census-business-owners-by-year,2018,With employees,56,Wyoming,Equally Hispanic and non-Hispanic,Annual payroll (thousand dollars),,,,Withheld by the owner: not reliable enough to publish
+us-wy-census-business-owners-by-year,2018,With employees,56,Wyoming,Not Hispanic,Businesses,15142,3,747,
+us-wy-census-business-owners-by-year,2018,With employees,56,Wyoming,Not Hispanic,Sales (thousand dollars),,,,Not published by the owner
+us-wy-census-business-owners-by-year,2018,With employees,56,Wyoming,Not Hispanic,Employees,134345,20.4,45083,
+us-wy-census-business-owners-by-year,2018,With employees,56,Wyoming,Not Hispanic,Annual payroll (thousand dollars),5448240,21.1,1891057,
+us-wy-census-business-owners-by-year,2018,With employees,56,Wyoming,White,Businesses,15150,2.8,698,
+us-wy-census-business-owners-by-year,2018,With employees,56,Wyoming,White,Sales (thousand dollars),,,,Not published by the owner
+us-wy-census-business-owners-by-year,2018,With employees,56,Wyoming,White,Employees,133409,20.6,45208,
+us-wy-census-business-owners-by-year,2018,With employees,56,Wyoming,White,Annual payroll (thousand dollars),5423381,21.1,1882428,
+us-wy-census-business-owners-by-year,2018,With employees,56,Wyoming,Black or African American,Businesses,,,,Withheld by the owner: not reliable enough to publish
+us-wy-census-business-owners-by-year,2018,With employees,56,Wyoming,Black or African American,Sales (thousand dollars),,,,Withheld by the owner: not reliable enough to publish
+us-wy-census-business-owners-by-year,2018,With employees,56,Wyoming,Black or African American,Employees,,,,Published only as a range: 250 to 499
+us-wy-census-business-owners-by-year,2018,With employees,56,Wyoming,Black or African American,Annual payroll (thousand dollars),,,,Withheld by the owner: not reliable enough to publish
+us-wy-census-business-owners-by-year,2018,With employees,56,Wyoming,American Indian and Alaska Native,Businesses,100,59.2,97,
+us-wy-census-business-owners-by-year,2018,With employees,56,Wyoming,American Indian and Alaska Native,Sales (thousand dollars),,,,Not published by the owner
+us-wy-census-business-owners-by-year,2018,With employees,56,Wyoming,American Indian and Alaska Native,Employees,280,65.7,303,
+us-wy-census-business-owners-by-year,2018,With employees,56,Wyoming,American Indian and Alaska Native,Annual payroll (thousand dollars),11656,40.7,7804,
+us-wy-census-business-owners-by-year,2018,With employees,56,Wyoming,Asian,Businesses,,,,Withheld by the owner: not reliable enough to publish
+us-wy-census-business-owners-by-year,2018,With employees,56,Wyoming,Asian,Sales (thousand dollars),,,,Withheld by the owner: not reliable enough to publish
+us-wy-census-business-owners-by-year,2018,With employees,56,Wyoming,Asian,Employees,,,,"Published only as a range: 2,500 to 4,999"
+us-wy-census-business-owners-by-year,2018,With employees,56,Wyoming,Asian,Annual payroll (thousand dollars),,,,Withheld by the owner: not reliable enough to publish
+us-wy-census-business-owners-by-year,2018,With employees,56,Wyoming,Native Hawaiian and Other Pacific Islander,Businesses,,,,Withheld by the owner to protect individual businesses
+us-wy-census-business-owners-by-year,2018,With employees,56,Wyoming,Native Hawaiian and Other Pacific Islander,Sales (thousand dollars),,,,Withheld by the owner to protect individual businesses
+us-wy-census-business-owners-by-year,2018,With employees,56,Wyoming,Native Hawaiian and Other Pacific Islander,Employees,,,,Published only as a range: 0 to 19
+us-wy-census-business-owners-by-year,2018,With employees,56,Wyoming,Native Hawaiian and Other Pacific Islander,Annual payroll (thousand dollars),,,,Withheld by the owner to protect individual businesses
+us-wy-census-business-owners-by-year,2019,With employees,56,Wyoming,All businesses,Businesses,17750,2,584,
+us-wy-census-business-owners-by-year,2019,With employees,56,Wyoming,All businesses,Sales (thousand dollars),,,,Not published by the owner
+us-wy-census-business-owners-by-year,2019,With employees,56,Wyoming,All businesses,Employees,191167,7.9,24843,
+us-wy-census-business-owners-by-year,2019,With employees,56,Wyoming,All businesses,Annual payroll (thousand dollars),9229682,6.7,1017249,
+us-wy-census-business-owners-by-year,2019,With employees,56,Wyoming,Hispanic or Latino,Businesses,496,17.8,145,
+us-wy-census-business-owners-by-year,2019,With employees,56,Wyoming,Hispanic or Latino,Sales (thousand dollars),,,,Not published by the owner
+us-wy-census-business-owners-by-year,2019,With employees,56,Wyoming,Hispanic or Latino,Employees,2083,41.7,1429,
+us-wy-census-business-owners-by-year,2019,With employees,56,Wyoming,Hispanic or Latino,Annual payroll (thousand dollars),102837,47.5,80354,
+us-wy-census-business-owners-by-year,2019,With employees,56,Wyoming,Equally Hispanic and non-Hispanic,Businesses,,,,Withheld by the owner: not reliable enough to publish
+us-wy-census-business-owners-by-year,2019,With employees,56,Wyoming,Equally Hispanic and non-Hispanic,Sales (thousand dollars),,,,Withheld by the owner: not reliable enough to publish
+us-wy-census-business-owners-by-year,2019,With employees,56,Wyoming,Equally Hispanic and non-Hispanic,Employees,,,,Published only as a range: 500 to 999
+us-wy-census-business-owners-by-year,2019,With employees,56,Wyoming,Equally Hispanic and non-Hispanic,Annual payroll (thousand dollars),,,,Withheld by the owner: not reliable enough to publish
+us-wy-census-business-owners-by-year,2019,With employees,56,Wyoming,Not Hispanic,Businesses,15669,1.9,490,
+us-wy-census-business-owners-by-year,2019,With employees,56,Wyoming,Not Hispanic,Sales (thousand dollars),,,,Not published by the owner
+us-wy-census-business-owners-by-year,2019,With employees,56,Wyoming,Not Hispanic,Employees,119797,12.1,23845,
+us-wy-census-business-owners-by-year,2019,With employees,56,Wyoming,Not Hispanic,Annual payroll (thousand dollars),5307587,10.7,934215,
+us-wy-census-business-owners-by-year,2019,With employees,56,Wyoming,White,Businesses,15829,1.7,443,
+us-wy-census-business-owners-by-year,2019,With employees,56,Wyoming,White,Sales (thousand dollars),,,,Not published by the owner
+us-wy-census-business-owners-by-year,2019,With employees,56,Wyoming,White,Employees,118454,12.3,23967,
+us-wy-census-business-owners-by-year,2019,With employees,56,Wyoming,White,Annual payroll (thousand dollars),5297957,11,958665,
+us-wy-census-business-owners-by-year,2019,With employees,56,Wyoming,Black or African American,Businesses,,,,Withheld by the owner: not reliable enough to publish
+us-wy-census-business-owners-by-year,2019,With employees,56,Wyoming,Black or African American,Sales (thousand dollars),,,,Withheld by the owner: not reliable enough to publish
+us-wy-census-business-owners-by-year,2019,With employees,56,Wyoming,Black or African American,Employees,,,,Published only as a range: 100 to 249
+us-wy-census-business-owners-by-year,2019,With employees,56,Wyoming,Black or African American,Annual payroll (thousand dollars),,,,Withheld by the owner: not reliable enough to publish
+us-wy-census-business-owners-by-year,2019,With employees,56,Wyoming,American Indian and Alaska Native,Businesses,65,31.9,34,
+us-wy-census-business-owners-by-year,2019,With employees,56,Wyoming,American Indian and Alaska Native,Sales (thousand dollars),,,,Not published by the owner
+us-wy-census-business-owners-by-year,2019,With employees,56,Wyoming,American Indian and Alaska Native,Employees,255,39.7,167,
+us-wy-census-business-owners-by-year,2019,With employees,56,Wyoming,American Indian and Alaska Native,Annual payroll (thousand dollars),11626,53.7,10270,
+us-wy-census-business-owners-by-year,2019,With employees,56,Wyoming,Asian,Businesses,321,20.5,108,
+us-wy-census-business-owners-by-year,2019,With employees,56,Wyoming,Asian,Sales (thousand dollars),,,,Not published by the owner
+us-wy-census-business-owners-by-year,2019,With employees,56,Wyoming,Asian,Employees,3268,27.5,1478,
+us-wy-census-business-owners-by-year,2019,With employees,56,Wyoming,Asian,Annual payroll (thousand dollars),106556,23.1,40491,
+us-wy-census-business-owners-by-year,2019,With employees,56,Wyoming,Native Hawaiian and Other Pacific Islander,Businesses,,,,Withheld by the owner to protect individual businesses
+us-wy-census-business-owners-by-year,2019,With employees,56,Wyoming,Native Hawaiian and Other Pacific Islander,Sales (thousand dollars),,,,Withheld by the owner to protect individual businesses
+us-wy-census-business-owners-by-year,2019,With employees,56,Wyoming,Native Hawaiian and Other Pacific Islander,Employees,,,,Published only as a range: 0 to 19
+us-wy-census-business-owners-by-year,2019,With employees,56,Wyoming,Native Hawaiian and Other Pacific Islander,Annual payroll (thousand dollars),,,,Withheld by the owner to protect individual businesses
+us-wy-census-business-owners-by-year,2020,With employees,56,Wyoming,All businesses,Businesses,17162,1.8,508,
+us-wy-census-business-owners-by-year,2020,With employees,56,Wyoming,All businesses,Sales (thousand dollars),,,,Not published by the owner
+us-wy-census-business-owners-by-year,2020,With employees,56,Wyoming,All businesses,Employees,173163,4.7,13388,
+us-wy-census-business-owners-by-year,2020,With employees,56,Wyoming,All businesses,Annual payroll (thousand dollars),8190618,5.4,727573,
+us-wy-census-business-owners-by-year,2020,With employees,56,Wyoming,Hispanic or Latino,Businesses,411,36.8,249,
+us-wy-census-business-owners-by-year,2020,With employees,56,Wyoming,Hispanic or Latino,Sales (thousand dollars),,,,Not published by the owner
+us-wy-census-business-owners-by-year,2020,With employees,56,Wyoming,Hispanic or Latino,Employees,2004,45.9,1513,
+us-wy-census-business-owners-by-year,2020,With employees,56,Wyoming,Hispanic or Latino,Annual payroll (thousand dollars),70302,54.9,63490,
+us-wy-census-business-owners-by-year,2020,With employees,56,Wyoming,Equally Hispanic and non-Hispanic,Businesses,,,,Withheld by the owner: not reliable enough to publish
+us-wy-census-business-owners-by-year,2020,With employees,56,Wyoming,Equally Hispanic and non-Hispanic,Sales (thousand dollars),,,,Withheld by the owner: not reliable enough to publish
+us-wy-census-business-owners-by-year,2020,With employees,56,Wyoming,Equally Hispanic and non-Hispanic,Employees,,,,Published only as a range: 250 to 499
+us-wy-census-business-owners-by-year,2020,With employees,56,Wyoming,Equally Hispanic and non-Hispanic,Annual payroll (thousand dollars),,,,Withheld by the owner: not reliable enough to publish
+us-wy-census-business-owners-by-year,2020,With employees,56,Wyoming,Not Hispanic,Businesses,15156,2.9,723,
+us-wy-census-business-owners-by-year,2020,With employees,56,Wyoming,Not Hispanic,Sales (thousand dollars),,,,Not published by the owner
+us-wy-census-business-owners-by-year,2020,With employees,56,Wyoming,Not Hispanic,Employees,101506,7.9,13191,
+us-wy-census-business-owners-by-year,2020,With employees,56,Wyoming,Not Hispanic,Annual payroll (thousand dollars),4333494,9.3,662960,
+us-wy-census-business-owners-by-year,2020,With employees,56,Wyoming,White,Businesses,15111,3,746,
+us-wy-census-business-owners-by-year,2020,With employees,56,Wyoming,White,Sales (thousand dollars),,,,Not published by the owner
+us-wy-census-business-owners-by-year,2020,With employees,56,Wyoming,White,Employees,100951,8.3,13783,
+us-wy-census-business-owners-by-year,2020,With employees,56,Wyoming,White,Annual payroll (thousand dollars),4351197,9.3,665668,
+us-wy-census-business-owners-by-year,2020,With employees,56,Wyoming,Black or African American,Businesses,107,65.4,115,
+us-wy-census-business-owners-by-year,2020,With employees,56,Wyoming,Black or African American,Sales (thousand dollars),,,,Not published by the owner
+us-wy-census-business-owners-by-year,2020,With employees,56,Wyoming,Black or African American,Employees,435,47.5,340,
+us-wy-census-business-owners-by-year,2020,With employees,56,Wyoming,Black or African American,Annual payroll (thousand dollars),12090,35.2,7001,
+us-wy-census-business-owners-by-year,2020,With employees,56,Wyoming,American Indian and Alaska Native,Businesses,217,45.9,164,
+us-wy-census-business-owners-by-year,2020,With employees,56,Wyoming,American Indian and Alaska Native,Sales (thousand dollars),,,,Not published by the owner
+us-wy-census-business-owners-by-year,2020,With employees,56,Wyoming,American Indian and Alaska Native,Employees,959,60.6,956,
+us-wy-census-business-owners-by-year,2020,With employees,56,Wyoming,American Indian and Alaska Native,Annual payroll (thousand dollars),19229,34.5,10913,
+us-wy-census-business-owners-by-year,2020,With employees,56,Wyoming,Asian,Businesses,358,31.6,186,
+us-wy-census-business-owners-by-year,2020,With employees,56,Wyoming,Asian,Sales (thousand dollars),,,,Not published by the owner
+us-wy-census-business-owners-by-year,2020,With employees,56,Wyoming,Asian,Employees,2237,59.2,2178,
+us-wy-census-business-owners-by-year,2020,With employees,56,Wyoming,Asian,Annual payroll (thousand dollars),45538,37.2,27867,
+us-wy-census-business-owners-by-year,2020,With employees,56,Wyoming,Native Hawaiian and Other Pacific Islander,Businesses,,,,Withheld by the owner: not reliable enough to publish
+us-wy-census-business-owners-by-year,2020,With employees,56,Wyoming,Native Hawaiian and Other Pacific Islander,Sales (thousand dollars),,,,Withheld by the owner: not reliable enough to publish
+us-wy-census-business-owners-by-year,2020,With employees,56,Wyoming,Native Hawaiian and Other Pacific Islander,Employees,,,,Published only as a range: 0 to 19
+us-wy-census-business-owners-by-year,2020,With employees,56,Wyoming,Native Hawaiian and Other Pacific Islander,Annual payroll (thousand dollars),,,,Withheld by the owner: not reliable enough to publish
+us-wy-census-business-owners-by-year,2021,With employees,56,Wyoming,All businesses,Businesses,18280,1.1,331,
+us-wy-census-business-owners-by-year,2021,With employees,56,Wyoming,All businesses,Sales (thousand dollars),,,,Not published by the owner
+us-wy-census-business-owners-by-year,2021,With employees,56,Wyoming,All businesses,Employees,194976,10.1,32394,
+us-wy-census-business-owners-by-year,2021,With employees,56,Wyoming,All businesses,Annual payroll (thousand dollars),9274538,6.1,930654,
+us-wy-census-business-owners-by-year,2021,With employees,56,Wyoming,Hispanic or Latino,Businesses,559,20.6,189,
+us-wy-census-business-owners-by-year,2021,With employees,56,Wyoming,Hispanic or Latino,Sales (thousand dollars),,,,Not published by the owner
+us-wy-census-business-owners-by-year,2021,With employees,56,Wyoming,Hispanic or Latino,Employees,3230,29,1541,
+us-wy-census-business-owners-by-year,2021,With employees,56,Wyoming,Hispanic or Latino,Annual payroll (thousand dollars),116928,23.9,45971,
+us-wy-census-business-owners-by-year,2021,With employees,56,Wyoming,Equally Hispanic and non-Hispanic,Businesses,,,,Withheld by the owner: not reliable enough to publish
+us-wy-census-business-owners-by-year,2021,With employees,56,Wyoming,Equally Hispanic and non-Hispanic,Sales (thousand dollars),,,,Withheld by the owner: not reliable enough to publish
+us-wy-census-business-owners-by-year,2021,With employees,56,Wyoming,Equally Hispanic and non-Hispanic,Employees,,,,"Published only as a range: 1,000 to 2,499"
+us-wy-census-business-owners-by-year,2021,With employees,56,Wyoming,Equally Hispanic and non-Hispanic,Annual payroll (thousand dollars),,,,Withheld by the owner: not reliable enough to publish
+us-wy-census-business-owners-by-year,2021,With employees,56,Wyoming,Not Hispanic,Businesses,16196,1.6,426,
+us-wy-census-business-owners-by-year,2021,With employees,56,Wyoming,Not Hispanic,Sales (thousand dollars),,,,Not published by the owner
+us-wy-census-business-owners-by-year,2021,With employees,56,Wyoming,Not Hispanic,Employees,125440,16.1,33222,
+us-wy-census-business-owners-by-year,2021,With employees,56,Wyoming,Not Hispanic,Annual payroll (thousand dollars),5418639,10.7,953762,
+us-wy-census-business-owners-by-year,2021,With employees,56,Wyoming,White,Businesses,16159,1.6,425,
+us-wy-census-business-owners-by-year,2021,With employees,56,Wyoming,White,Sales (thousand dollars),,,,Not published by the owner
+us-wy-census-business-owners-by-year,2021,With employees,56,Wyoming,White,Employees,125919,16.4,33970,
+us-wy-census-business-owners-by-year,2021,With employees,56,Wyoming,White,Annual payroll (thousand dollars),5438434,10.9,975138,
+us-wy-census-business-owners-by-year,2021,With employees,56,Wyoming,Black or African American,Businesses,111,30.3,55,
+us-wy-census-business-owners-by-year,2021,With employees,56,Wyoming,Black or African American,Sales (thousand dollars),,,,Not published by the owner
+us-wy-census-business-owners-by-year,2021,With employees,56,Wyoming,Black or African American,Employees,481,57.1,452,
+us-wy-census-business-owners-by-year,2021,With employees,56,Wyoming,Black or African American,Annual payroll (thousand dollars),15349,36.9,9317,
+us-wy-census-business-owners-by-year,2021,With employees,56,Wyoming,American Indian and Alaska Native,Businesses,,,,Withheld by the owner: not reliable enough to publish
+us-wy-census-business-owners-by-year,2021,With employees,56,Wyoming,American Indian and Alaska Native,Sales (thousand dollars),,,,Withheld by the owner: not reliable enough to publish
+us-wy-census-business-owners-by-year,2021,With employees,56,Wyoming,American Indian and Alaska Native,Employees,,,,"Published only as a range: 1,000 to 2,499"
+us-wy-census-business-owners-by-year,2021,With employees,56,Wyoming,American Indian and Alaska Native,Annual payroll (thousand dollars),,,,Withheld by the owner: not reliable enough to publish
+us-wy-census-business-owners-by-year,2021,With employees,56,Wyoming,Asian,Businesses,543,15.7,140,
+us-wy-census-business-owners-by-year,2021,With employees,56,Wyoming,Asian,Sales (thousand dollars),,,,Not published by the owner
+us-wy-census-business-owners-by-year,2021,With employees,56,Wyoming,Asian,Employees,3008,31.1,1539,
+us-wy-census-business-owners-by-year,2021,With employees,56,Wyoming,Asian,Annual payroll (thousand dollars),111046,31.4,57359,
+us-wy-census-business-owners-by-year,2021,With employees,56,Wyoming,Native Hawaiian and Other Pacific Islander,Businesses,,,,Withheld by the owner: not reliable enough to publish
+us-wy-census-business-owners-by-year,2021,With employees,56,Wyoming,Native Hawaiian and Other Pacific Islander,Sales (thousand dollars),,,,Withheld by the owner: not reliable enough to publish
+us-wy-census-business-owners-by-year,2021,With employees,56,Wyoming,Native Hawaiian and Other Pacific Islander,Employees,,,,Published only as a range: 100 to 249
+us-wy-census-business-owners-by-year,2021,With employees,56,Wyoming,Native Hawaiian and Other Pacific Islander,Annual payroll (thousand dollars),,,,Withheld by the owner: not reliable enough to publish
+us-wy-census-business-owners-by-year,2022,With employees,56,Wyoming,All businesses,Businesses,18249,0.7,210,
+us-wy-census-business-owners-by-year,2022,With employees,56,Wyoming,All businesses,Sales (thousand dollars),73726136,2.3,2789428,
+us-wy-census-business-owners-by-year,2022,With employees,56,Wyoming,All businesses,Employees,191850,2,6312,
+us-wy-census-business-owners-by-year,2022,With employees,56,Wyoming,All businesses,Annual payroll (thousand dollars),10015943,1.8,296572,
+us-wy-census-business-owners-by-year,2022,With employees,56,Wyoming,Hispanic or Latino,Businesses,575,4.6,44,
+us-wy-census-business-owners-by-year,2022,With employees,56,Wyoming,Hispanic or Latino,Sales (thousand dollars),481173,11.9,94192,
+us-wy-census-business-owners-by-year,2022,With employees,56,Wyoming,Hispanic or Latino,Employees,2988,11.1,546,
+us-wy-census-business-owners-by-year,2022,With employees,56,Wyoming,Hispanic or Latino,Annual payroll (thousand dollars),120496,14,27750,
+us-wy-census-business-owners-by-year,2022,With employees,56,Wyoming,Equally Hispanic and non-Hispanic,Businesses,207,17.2,59,
+us-wy-census-business-owners-by-year,2022,With employees,56,Wyoming,Equally Hispanic and non-Hispanic,Sales (thousand dollars),191849,13.6,42920,
+us-wy-census-business-owners-by-year,2022,With employees,56,Wyoming,Equally Hispanic and non-Hispanic,Employees,1088,17.2,308,
+us-wy-census-business-owners-by-year,2022,With employees,56,Wyoming,Equally Hispanic and non-Hispanic,Annual payroll (thousand dollars),41407,23,15666,
+us-wy-census-business-owners-by-year,2022,With employees,56,Wyoming,Not Hispanic,Businesses,15956,0.9,236,
+us-wy-census-business-owners-by-year,2022,With employees,56,Wyoming,Not Hispanic,Sales (thousand dollars),32292107,4.9,2602905,
+us-wy-census-business-owners-by-year,2022,With employees,56,Wyoming,Not Hispanic,Employees,117679,3.5,6775,
+us-wy-census-business-owners-by-year,2022,With employees,56,Wyoming,Not Hispanic,Annual payroll (thousand dollars),5705111,3.1,290932,
+us-wy-census-business-owners-by-year,2022,With employees,56,Wyoming,White,Businesses,15885,0.9,235,
+us-wy-census-business-owners-by-year,2022,With employees,56,Wyoming,White,Sales (thousand dollars),32240916,4.9,2598779,
+us-wy-census-business-owners-by-year,2022,With employees,56,Wyoming,White,Employees,116928,3.5,6732,
+us-wy-census-business-owners-by-year,2022,With employees,56,Wyoming,White,Annual payroll (thousand dollars),5699725,3,281281,
+us-wy-census-business-owners-by-year,2022,With employees,56,Wyoming,Black or African American,Businesses,129,21,45,
+us-wy-census-business-owners-by-year,2022,With employees,56,Wyoming,Black or African American,Sales (thousand dollars),69989,10.2,11743,
+us-wy-census-business-owners-by-year,2022,With employees,56,Wyoming,Black or African American,Employees,470,35.3,273,
+us-wy-census-business-owners-by-year,2022,With employees,56,Wyoming,Black or African American,Annual payroll (thousand dollars),14386,16.4,3881,
+us-wy-census-business-owners-by-year,2022,With employees,56,Wyoming,American Indian and Alaska Native,Businesses,183,24.8,75,
+us-wy-census-business-owners-by-year,2022,With employees,56,Wyoming,American Indian and Alaska Native,Sales (thousand dollars),106832,31.1,54655,
+us-wy-census-business-owners-by-year,2022,With employees,56,Wyoming,American Indian and Alaska Native,Employees,748,33,406,
+us-wy-census-business-owners-by-year,2022,With employees,56,Wyoming,American Indian and Alaska Native,Annual payroll (thousand dollars),33204,56.8,31024,
+us-wy-census-business-owners-by-year,2022,With employees,56,Wyoming,Asian,Businesses,552,9.1,83,
+us-wy-census-business-owners-by-year,2022,With employees,56,Wyoming,Asian,Sales (thousand dollars),516237,13.2,112096,
+us-wy-census-business-owners-by-year,2022,With employees,56,Wyoming,Asian,Employees,3518,14.9,862,
+us-wy-census-business-owners-by-year,2022,With employees,56,Wyoming,Asian,Annual payroll (thousand dollars),119856,9.2,18139,
+us-wy-census-business-owners-by-year,2022,With employees,56,Wyoming,Native Hawaiian and Other Pacific Islander,Businesses,,,,Withheld by the owner: not reliable enough to publish
+us-wy-census-business-owners-by-year,2022,With employees,56,Wyoming,Native Hawaiian and Other Pacific Islander,Sales (thousand dollars),,,,Withheld by the owner: not reliable enough to publish
+us-wy-census-business-owners-by-year,2022,With employees,56,Wyoming,Native Hawaiian and Other Pacific Islander,Employees,,,,Published only as a range: 0 to 19
+us-wy-census-business-owners-by-year,2022,With employees,56,Wyoming,Native Hawaiian and Other Pacific Islander,Annual payroll (thousand dollars),,,,Withheld by the owner: not reliable enough to publish
+us-wy-census-business-owners-by-year,2023,With employees,56,Wyoming,All businesses,Businesses,19113,1.2,377,
+us-wy-census-business-owners-by-year,2023,With employees,56,Wyoming,All businesses,Sales (thousand dollars),76327252,3.6,4520100,
+us-wy-census-business-owners-by-year,2023,With employees,56,Wyoming,All businesses,Employees,201105,4.1,13564,
+us-wy-census-business-owners-by-year,2023,With employees,56,Wyoming,All businesses,Annual payroll (thousand dollars),11102014,5.5,1004455,
+us-wy-census-business-owners-by-year,2023,With employees,56,Wyoming,Hispanic or Latino,Businesses,807,19,252,
+us-wy-census-business-owners-by-year,2023,With employees,56,Wyoming,Hispanic or Latino,Sales (thousand dollars),983362,43.8,708522,
+us-wy-census-business-owners-by-year,2023,With employees,56,Wyoming,Hispanic or Latino,Employees,6910,76.8,8730,
+us-wy-census-business-owners-by-year,2023,With employees,56,Wyoming,Hispanic or Latino,Annual payroll (thousand dollars),214203,43.9,154688,
+us-wy-census-business-owners-by-year,2023,With employees,56,Wyoming,Equally Hispanic and non-Hispanic,Businesses,165,32.9,89,
+us-wy-census-business-owners-by-year,2023,With employees,56,Wyoming,Equally Hispanic and non-Hispanic,Sales (thousand dollars),127860,29.1,61206,
+us-wy-census-business-owners-by-year,2023,With employees,56,Wyoming,Equally Hispanic and non-Hispanic,Employees,903,29.6,440,
+us-wy-census-business-owners-by-year,2023,With employees,56,Wyoming,Equally Hispanic and non-Hispanic,Annual payroll (thousand dollars),29040,25,11943,
+us-wy-census-business-owners-by-year,2023,With employees,56,Wyoming,Not Hispanic,Businesses,16585,1.5,409,
+us-wy-census-business-owners-by-year,2023,With employees,56,Wyoming,Not Hispanic,Sales (thousand dollars),36463590,8.1,4858591,
+us-wy-census-business-owners-by-year,2023,With employees,56,Wyoming,Not Hispanic,Employees,127214,8,16741,
+us-wy-census-business-owners-by-year,2023,With employees,56,Wyoming,Not Hispanic,Annual payroll (thousand dollars),6647021,10.2,1115304,
+us-wy-census-business-owners-by-year,2023,With employees,56,Wyoming,White,Businesses,16629,1.6,438,
+us-wy-census-business-owners-by-year,2023,With employees,56,Wyoming,White,Sales (thousand dollars),36705698,7.2,4347423,
+us-wy-census-business-owners-by-year,2023,With employees,56,Wyoming,White,Employees,128772,6.5,13769,
+us-wy-census-business-owners-by-year,2023,With employees,56,Wyoming,White,Annual payroll (thousand dollars),6679562,9,988909,
+us-wy-census-business-owners-by-year,2023,With employees,56,Wyoming,Black or African American,Businesses,,,,Withheld by the owner: not reliable enough to publish
+us-wy-census-business-owners-by-year,2023,With employees,56,Wyoming,Black or African American,Sales (thousand dollars),,,,Withheld by the owner: not reliable enough to publish
+us-wy-census-business-owners-by-year,2023,With employees,56,Wyoming,Black or African American,Employees,,,,Published only as a range: 500 to 999
+us-wy-census-business-owners-by-year,2023,With employees,56,Wyoming,Black or African American,Annual payroll (thousand dollars),,,,Withheld by the owner: not reliable enough to publish
+us-wy-census-business-owners-by-year,2023,With employees,56,Wyoming,American Indian and Alaska Native,Businesses,146,37.8,91,
+us-wy-census-business-owners-by-year,2023,With employees,56,Wyoming,American Indian and Alaska Native,Sales (thousand dollars),94757,38.3,59700,
+us-wy-census-business-owners-by-year,2023,With employees,56,Wyoming,American Indian and Alaska Native,Employees,373,36.4,223,
+us-wy-census-business-owners-by-year,2023,With employees,56,Wyoming,American Indian and Alaska Native,Annual payroll (thousand dollars),20779,41.9,14322,
+us-wy-census-business-owners-by-year,2023,With employees,56,Wyoming,Asian,Businesses,595,8.5,83,
+us-wy-census-business-owners-by-year,2023,With employees,56,Wyoming,Asian,Sales (thousand dollars),725282,14.7,175384,
+us-wy-census-business-owners-by-year,2023,With employees,56,Wyoming,Asian,Employees,4882,25.7,2064,
+us-wy-census-business-owners-by-year,2023,With employees,56,Wyoming,Asian,Annual payroll (thousand dollars),178311,18.3,53678,
+us-wy-census-business-owners-by-year,2023,With employees,56,Wyoming,Native Hawaiian and Other Pacific Islander,Businesses,,,,Withheld by the owner: not reliable enough to publish
+us-wy-census-business-owners-by-year,2023,With employees,56,Wyoming,Native Hawaiian and Other Pacific Islander,Sales (thousand dollars),,,,Withheld by the owner: not reliable enough to publish
+us-wy-census-business-owners-by-year,2023,With employees,56,Wyoming,Native Hawaiian and Other Pacific Islander,Employees,,,,Published only as a range: 20 to 99
+us-wy-census-business-owners-by-year,2023,With employees,56,Wyoming,Native Hawaiian and Other Pacific Islander,Annual payroll (thousand dollars),,,,Withheld by the owner: not reliable enough to publish
+us-wy-census-business-owners-by-year,2024,With employees,56,Wyoming,All businesses,Businesses,19522,1.4,450,
+us-wy-census-business-owners-by-year,2024,With employees,56,Wyoming,All businesses,Sales (thousand dollars),82159813,9.2,12434066,
+us-wy-census-business-owners-by-year,2024,With employees,56,Wyoming,All businesses,Employees,190380,4,12527,
+us-wy-census-business-owners-by-year,2024,With employees,56,Wyoming,All businesses,Annual payroll (thousand dollars),11239745,3.9,721086,
+us-wy-census-business-owners-by-year,2024,With employees,56,Wyoming,Hispanic or Latino,Businesses,998,16.8,276,
+us-wy-census-business-owners-by-year,2024,With employees,56,Wyoming,Hispanic or Latino,Sales (thousand dollars),811391,33.2,443133,
+us-wy-census-business-owners-by-year,2024,With employees,56,Wyoming,Hispanic or Latino,Employees,4106,28.3,1911,
+us-wy-census-business-owners-by-year,2024,With employees,56,Wyoming,Hispanic or Latino,Annual payroll (thousand dollars),183251,22.3,67223,
+us-wy-census-business-owners-by-year,2024,With employees,56,Wyoming,Equally Hispanic and non-Hispanic,Businesses,144,6.2,15,
+us-wy-census-business-owners-by-year,2024,With employees,56,Wyoming,Equally Hispanic and non-Hispanic,Sales (thousand dollars),157980,2.7,7017,
+us-wy-census-business-owners-by-year,2024,With employees,56,Wyoming,Equally Hispanic and non-Hispanic,Employees,848,3.2,45,
+us-wy-census-business-owners-by-year,2024,With employees,56,Wyoming,Equally Hispanic and non-Hispanic,Annual payroll (thousand dollars),33231,2.5,1367,
+us-wy-census-business-owners-by-year,2024,With employees,56,Wyoming,Not Hispanic,Businesses,16601,1.3,355,
+us-wy-census-business-owners-by-year,2024,With employees,56,Wyoming,Not Hispanic,Sales (thousand dollars),39508482,19.4,12608342,
+us-wy-census-business-owners-by-year,2024,With employees,56,Wyoming,Not Hispanic,Employees,116944,6.7,12889,
+us-wy-census-business-owners-by-year,2024,With employees,56,Wyoming,Not Hispanic,Annual payroll (thousand dollars),6384452,7.2,756174,
+us-wy-census-business-owners-by-year,2024,With employees,56,Wyoming,White,Businesses,16823,1.9,526,
+us-wy-census-business-owners-by-year,2024,With employees,56,Wyoming,White,Sales (thousand dollars),39625247,18.9,12319687,
+us-wy-census-business-owners-by-year,2024,With employees,56,Wyoming,White,Employees,117064,5.4,10399,
+us-wy-census-business-owners-by-year,2024,With employees,56,Wyoming,White,Annual payroll (thousand dollars),6393279,6.6,694118,
+us-wy-census-business-owners-by-year,2024,With employees,56,Wyoming,Black or African American,Businesses,176,32.8,95,
+us-wy-census-business-owners-by-year,2024,With employees,56,Wyoming,Black or African American,Sales (thousand dollars),87787,1.8,2599,
+us-wy-census-business-owners-by-year,2024,With employees,56,Wyoming,Black or African American,Employees,459,12.7,96,
+us-wy-census-business-owners-by-year,2024,With employees,56,Wyoming,Black or African American,Annual payroll (thousand dollars),17956,21.6,6380,
+us-wy-census-business-owners-by-year,2024,With employees,56,Wyoming,American Indian and Alaska Native,Businesses,132,7.2,16,
+us-wy-census-business-owners-by-year,2024,With employees,56,Wyoming,American Indian and Alaska Native,Sales (thousand dollars),79705,2.2,2885,
+us-wy-census-business-owners-by-year,2024,With employees,56,Wyoming,American Indian and Alaska Native,Employees,457,3.2,24,
+us-wy-census-business-owners-by-year,2024,With employees,56,Wyoming,American Indian and Alaska Native,Annual payroll (thousand dollars),20889,2.9,997,
+us-wy-census-business-owners-by-year,2024,With employees,56,Wyoming,Asian,Businesses,634,14.2,148,
+us-wy-census-business-owners-by-year,2024,With employees,56,Wyoming,Asian,Sales (thousand dollars),649584,31.7,338735,
+us-wy-census-business-owners-by-year,2024,With employees,56,Wyoming,Asian,Employees,3708,56.7,3459,
+us-wy-census-business-owners-by-year,2024,With employees,56,Wyoming,Asian,Annual payroll (thousand dollars),157761,34.7,90052,
+us-wy-census-business-owners-by-year,2024,With employees,56,Wyoming,Native Hawaiian and Other Pacific Islander,Businesses,9,16.4,2,
+us-wy-census-business-owners-by-year,2024,With employees,56,Wyoming,Native Hawaiian and Other Pacific Islander,Sales (thousand dollars),12270,6.2,1251,
+us-wy-census-business-owners-by-year,2024,With employees,56,Wyoming,Native Hawaiian and Other Pacific Islander,Employees,39,4.7,3,
+us-wy-census-business-owners-by-year,2024,With employees,56,Wyoming,Native Hawaiian and Other Pacific Islander,Annual payroll (thousand dollars),1670,5.5,151,
+us-wy-census-business-owners-by-year,2018,Without employees,56,Wyoming,All businesses,Businesses,53000,,,
+us-wy-census-business-owners-by-year,2018,Without employees,56,Wyoming,All businesses,Sales (thousand dollars),2778948,,,
+us-wy-census-business-owners-by-year,2018,Without employees,56,Wyoming,Hispanic or Latino,Businesses,2400,,,
+us-wy-census-business-owners-by-year,2018,Without employees,56,Wyoming,Hispanic or Latino,Sales (thousand dollars),93009,,,
+us-wy-census-business-owners-by-year,2018,Without employees,56,Wyoming,Equally Hispanic and non-Hispanic,Businesses,200,,,
+us-wy-census-business-owners-by-year,2018,Without employees,56,Wyoming,Equally Hispanic and non-Hispanic,Sales (thousand dollars),20341,,,
+us-wy-census-business-owners-by-year,2018,Without employees,56,Wyoming,Not Hispanic,Businesses,47500,,,
+us-wy-census-business-owners-by-year,2018,Without employees,56,Wyoming,Not Hispanic,Sales (thousand dollars),2272489,,,
+us-wy-census-business-owners-by-year,2018,Without employees,56,Wyoming,White,Businesses,48500,,,
+us-wy-census-business-owners-by-year,2018,Without employees,56,Wyoming,White,Sales (thousand dollars),2294349,,,
+us-wy-census-business-owners-by-year,2018,Without employees,56,Wyoming,Black or African American,Businesses,300,,,
+us-wy-census-business-owners-by-year,2018,Without employees,56,Wyoming,Black or African American,Sales (thousand dollars),12882,,,
+us-wy-census-business-owners-by-year,2018,Without employees,56,Wyoming,American Indian and Alaska Native,Businesses,200,,,
+us-wy-census-business-owners-by-year,2018,Without employees,56,Wyoming,American Indian and Alaska Native,Sales (thousand dollars),4788,,,
+us-wy-census-business-owners-by-year,2018,Without employees,56,Wyoming,Asian,Businesses,800,,,
+us-wy-census-business-owners-by-year,2018,Without employees,56,Wyoming,Asian,Sales (thousand dollars),59882,,,
+us-wy-census-business-owners-by-year,2018,Without employees,56,Wyoming,Native Hawaiian and Other Pacific Islander,Businesses,50,,,
+us-wy-census-business-owners-by-year,2018,Without employees,56,Wyoming,Native Hawaiian and Other Pacific Islander,Sales (thousand dollars),2233,,,
+us-wy-census-business-owners-by-year,2019,Without employees,56,Wyoming,All businesses,Businesses,54500,,,
+us-wy-census-business-owners-by-year,2019,Without employees,56,Wyoming,All businesses,Sales (thousand dollars),3039399,,,
+us-wy-census-business-owners-by-year,2019,Without employees,56,Wyoming,Hispanic or Latino,Businesses,2600,,,
+us-wy-census-business-owners-by-year,2019,Without employees,56,Wyoming,Hispanic or Latino,Sales (thousand dollars),109769,,,
+us-wy-census-business-owners-by-year,2019,Without employees,56,Wyoming,Equally Hispanic and non-Hispanic,Businesses,250,,,
+us-wy-census-business-owners-by-year,2019,Without employees,56,Wyoming,Equally Hispanic and non-Hispanic,Sales (thousand dollars),21562,,,
+us-wy-census-business-owners-by-year,2019,Without employees,56,Wyoming,Not Hispanic,Businesses,48000,,,
+us-wy-census-business-owners-by-year,2019,Without employees,56,Wyoming,Not Hispanic,Sales (thousand dollars),2447318,,,
+us-wy-census-business-owners-by-year,2019,Without employees,56,Wyoming,White,Businesses,49000,,,
+us-wy-census-business-owners-by-year,2019,Without employees,56,Wyoming,White,Sales (thousand dollars),2463014,,,
+us-wy-census-business-owners-by-year,2019,Without employees,56,Wyoming,Black or African American,Businesses,350,,,
+us-wy-census-business-owners-by-year,2019,Without employees,56,Wyoming,Black or African American,Sales (thousand dollars),17198,,,
+us-wy-census-business-owners-by-year,2019,Without employees,56,Wyoming,American Indian and Alaska Native,Businesses,750,,,
+us-wy-census-business-owners-by-year,2019,Without employees,56,Wyoming,American Indian and Alaska Native,Sales (thousand dollars),21119,,,
+us-wy-census-business-owners-by-year,2019,Without employees,56,Wyoming,Asian,Businesses,950,,,
+us-wy-census-business-owners-by-year,2019,Without employees,56,Wyoming,Asian,Sales (thousand dollars),72443,,,
+us-wy-census-business-owners-by-year,2019,Without employees,56,Wyoming,Native Hawaiian and Other Pacific Islander,Businesses,60,,,
+us-wy-census-business-owners-by-year,2019,Without employees,56,Wyoming,Native Hawaiian and Other Pacific Islander,Sales (thousand dollars),3255,,,
+us-wy-census-business-owners-by-year,2020,Without employees,56,Wyoming,All businesses,Businesses,55500,,,
+us-wy-census-business-owners-by-year,2020,Without employees,56,Wyoming,All businesses,Sales (thousand dollars),3216494,,,
+us-wy-census-business-owners-by-year,2020,Without employees,56,Wyoming,Hispanic or Latino,Businesses,2800,,,
+us-wy-census-business-owners-by-year,2020,Without employees,56,Wyoming,Hispanic or Latino,Sales (thousand dollars),122336,,,
+us-wy-census-business-owners-by-year,2020,Without employees,56,Wyoming,Equally Hispanic and non-Hispanic,Businesses,250,,,
+us-wy-census-business-owners-by-year,2020,Without employees,56,Wyoming,Equally Hispanic and non-Hispanic,Sales (thousand dollars),18659,,,
+us-wy-census-business-owners-by-year,2020,Without employees,56,Wyoming,Not Hispanic,Businesses,48000,,,
+us-wy-census-business-owners-by-year,2020,Without employees,56,Wyoming,Not Hispanic,Sales (thousand dollars),2488853,,,
+us-wy-census-business-owners-by-year,2020,Without employees,56,Wyoming,White,Businesses,49000,,,
+us-wy-census-business-owners-by-year,2020,Without employees,56,Wyoming,White,Sales (thousand dollars),2505798,,,
+us-wy-census-business-owners-by-year,2020,Without employees,56,Wyoming,Black or African American,Businesses,500,,,
+us-wy-census-business-owners-by-year,2020,Without employees,56,Wyoming,Black or African American,Sales (thousand dollars),21009,,,
+us-wy-census-business-owners-by-year,2020,Without employees,56,Wyoming,American Indian and Alaska Native,Businesses,850,,,
+us-wy-census-business-owners-by-year,2020,Without employees,56,Wyoming,American Indian and Alaska Native,Sales (thousand dollars),23602,,,
+us-wy-census-business-owners-by-year,2020,Without employees,56,Wyoming,Asian,Businesses,1000,,,
+us-wy-census-business-owners-by-year,2020,Without employees,56,Wyoming,Asian,Sales (thousand dollars),78401,,,
+us-wy-census-business-owners-by-year,2020,Without employees,56,Wyoming,Native Hawaiian and Other Pacific Islander,Businesses,70,,,
+us-wy-census-business-owners-by-year,2020,Without employees,56,Wyoming,Native Hawaiian and Other Pacific Islander,Sales (thousand dollars),2606,,,
+us-wy-census-business-owners-by-year,2021,Without employees,56,Wyoming,All businesses,Businesses,59000,,,
+us-wy-census-business-owners-by-year,2021,Without employees,56,Wyoming,All businesses,Sales (thousand dollars),3705884,,,
+us-wy-census-business-owners-by-year,2021,Without employees,56,Wyoming,Hispanic or Latino,Businesses,3100,,,
+us-wy-census-business-owners-by-year,2021,Without employees,56,Wyoming,Hispanic or Latino,Sales (thousand dollars),152497,,,
+us-wy-census-business-owners-by-year,2021,Without employees,56,Wyoming,Equally Hispanic and non-Hispanic,Businesses,350,,,
+us-wy-census-business-owners-by-year,2021,Without employees,56,Wyoming,Equally Hispanic and non-Hispanic,Sales (thousand dollars),35349,,,
+us-wy-census-business-owners-by-year,2021,Without employees,56,Wyoming,Not Hispanic,Businesses,51000,,,
+us-wy-census-business-owners-by-year,2021,Without employees,56,Wyoming,Not Hispanic,Sales (thousand dollars),2852758,,,
+us-wy-census-business-owners-by-year,2021,Without employees,56,Wyoming,White,Businesses,52000,,,
+us-wy-census-business-owners-by-year,2021,Without employees,56,Wyoming,White,Sales (thousand dollars),2864180,,,
+us-wy-census-business-owners-by-year,2021,Without employees,56,Wyoming,Black or African American,Businesses,550,,,
+us-wy-census-business-owners-by-year,2021,Without employees,56,Wyoming,Black or African American,Sales (thousand dollars),26620,,,
+us-wy-census-business-owners-by-year,2021,Without employees,56,Wyoming,American Indian and Alaska Native,Businesses,850,,,
+us-wy-census-business-owners-by-year,2021,Without employees,56,Wyoming,American Indian and Alaska Native,Sales (thousand dollars),31472,,,
+us-wy-census-business-owners-by-year,2021,Without employees,56,Wyoming,Asian,Businesses,1300,,,
+us-wy-census-business-owners-by-year,2021,Without employees,56,Wyoming,Asian,Sales (thousand dollars),118462,,,
+us-wy-census-business-owners-by-year,2021,Without employees,56,Wyoming,Native Hawaiian and Other Pacific Islander,Businesses,90,,,
+us-wy-census-business-owners-by-year,2021,Without employees,56,Wyoming,Native Hawaiian and Other Pacific Islander,Sales (thousand dollars),3875,,,
+us-wy-census-business-owners-by-year,2022,Without employees,56,Wyoming,All businesses,Businesses,63000,,,
+us-wy-census-business-owners-by-year,2022,Without employees,56,Wyoming,All businesses,Sales (thousand dollars),4682092,,,
+us-wy-census-business-owners-by-year,2022,Without employees,56,Wyoming,Hispanic or Latino,Businesses,3500,,,
+us-wy-census-business-owners-by-year,2022,Without employees,56,Wyoming,Hispanic or Latino,Sales (thousand dollars),205792,,,
+us-wy-census-business-owners-by-year,2022,Without employees,56,Wyoming,Equally Hispanic and non-Hispanic,Businesses,400,,,
+us-wy-census-business-owners-by-year,2022,Without employees,56,Wyoming,Equally Hispanic and non-Hispanic,Sales (thousand dollars),46532,,,
+us-wy-census-business-owners-by-year,2022,Without employees,56,Wyoming,Not Hispanic,Businesses,53500,,,
+us-wy-census-business-owners-by-year,2022,Without employees,56,Wyoming,Not Hispanic,Sales (thousand dollars),3396970,,,
+us-wy-census-business-owners-by-year,2022,Without employees,56,Wyoming,White,Businesses,54500,,,
+us-wy-census-business-owners-by-year,2022,Without employees,56,Wyoming,White,Sales (thousand dollars),3383787,,,
+us-wy-census-business-owners-by-year,2022,Without employees,56,Wyoming,Black or African American,Businesses,600,,,
+us-wy-census-business-owners-by-year,2022,Without employees,56,Wyoming,Black or African American,Sales (thousand dollars),38097,,,
+us-wy-census-business-owners-by-year,2022,Without employees,56,Wyoming,American Indian and Alaska Native,Businesses,850,,,
+us-wy-census-business-owners-by-year,2022,Without employees,56,Wyoming,American Indian and Alaska Native,Sales (thousand dollars),38421,,,
+us-wy-census-business-owners-by-year,2022,Without employees,56,Wyoming,Asian,Businesses,1600,,,
+us-wy-census-business-owners-by-year,2022,Without employees,56,Wyoming,Asian,Sales (thousand dollars),173551,,,
+us-wy-census-business-owners-by-year,2022,Without employees,56,Wyoming,Native Hawaiian and Other Pacific Islander,Businesses,100,,,
+us-wy-census-business-owners-by-year,2022,Without employees,56,Wyoming,Native Hawaiian and Other Pacific Islander,Sales (thousand dollars),4586,,,
+us-wy-census-business-owners-by-year,2023,Without employees,56,Wyoming,All businesses,Businesses,66000,,,
+us-wy-census-business-owners-by-year,2023,Without employees,56,Wyoming,All businesses,Sales (thousand dollars),5209012,,,
+us-wy-census-business-owners-by-year,2023,Without employees,56,Wyoming,Hispanic or Latino,Businesses,3600,,,
+us-wy-census-business-owners-by-year,2023,Without employees,56,Wyoming,Hispanic or Latino,Sales (thousand dollars),217408,,,
+us-wy-census-business-owners-by-year,2023,Without employees,56,Wyoming,Equally Hispanic and non-Hispanic,Businesses,350,,,
+us-wy-census-business-owners-by-year,2023,Without employees,56,Wyoming,Equally Hispanic and non-Hispanic,Sales (thousand dollars),42865,,,
+us-wy-census-business-owners-by-year,2023,Without employees,56,Wyoming,Not Hispanic,Businesses,55500,,,
+us-wy-census-business-owners-by-year,2023,Without employees,56,Wyoming,Not Hispanic,Sales (thousand dollars),3677193,,,
+us-wy-census-business-owners-by-year,2023,Without employees,56,Wyoming,White,Businesses,56500,,,
+us-wy-census-business-owners-by-year,2023,Without employees,56,Wyoming,White,Sales (thousand dollars),3621292,,,
+us-wy-census-business-owners-by-year,2023,Without employees,56,Wyoming,Black or African American,Businesses,750,,,
+us-wy-census-business-owners-by-year,2023,Without employees,56,Wyoming,Black or African American,Sales (thousand dollars),47234,,,
+us-wy-census-business-owners-by-year,2023,Without employees,56,Wyoming,American Indian and Alaska Native,Businesses,900,,,
+us-wy-census-business-owners-by-year,2023,Without employees,56,Wyoming,American Indian and Alaska Native,Sales (thousand dollars),39538,,,
+us-wy-census-business-owners-by-year,2023,Without employees,56,Wyoming,Asian,Businesses,1800,,,
+us-wy-census-business-owners-by-year,2023,Without employees,56,Wyoming,Asian,Sales (thousand dollars),201923,,,
+us-wy-census-business-owners-by-year,2023,Without employees,56,Wyoming,Native Hawaiian and Other Pacific Islander,Businesses,100,,,
+us-wy-census-business-owners-by-year,2023,Without employees,56,Wyoming,Native Hawaiian and Other Pacific Islander,Sales (thousand dollars),4093,,,
+us-wy-census-business-owners-by-year,2024,Without employees,56,Wyoming,All businesses,Businesses,70000,,,
+us-wy-census-business-owners-by-year,2024,Without employees,56,Wyoming,All businesses,Sales (thousand dollars),6028658,,,
+us-wy-census-business-owners-by-year,2024,Without employees,56,Wyoming,Hispanic or Latino,Businesses,4100,,,
+us-wy-census-business-owners-by-year,2024,Without employees,56,Wyoming,Hispanic or Latino,Sales (thousand dollars),256911,,,
+us-wy-census-business-owners-by-year,2024,Without employees,56,Wyoming,Equally Hispanic and non-Hispanic,Businesses,450,,,
+us-wy-census-business-owners-by-year,2024,Without employees,56,Wyoming,Equally Hispanic and non-Hispanic,Sales (thousand dollars),58373,,,
+us-wy-census-business-owners-by-year,2024,Without employees,56,Wyoming,Not Hispanic,Businesses,58000,,,
+us-wy-census-business-owners-by-year,2024,Without employees,56,Wyoming,Not Hispanic,Sales (thousand dollars),4140171,,,
+us-wy-census-business-owners-by-year,2024,Without employees,56,Wyoming,White,Businesses,58500,,,
+us-wy-census-business-owners-by-year,2024,Without employees,56,Wyoming,White,Sales (thousand dollars),4056338,,,
+us-wy-census-business-owners-by-year,2024,Without employees,56,Wyoming,Black or African American,Businesses,900,,,
+us-wy-census-business-owners-by-year,2024,Without employees,56,Wyoming,Black or African American,Sales (thousand dollars),63137,,,
+us-wy-census-business-owners-by-year,2024,Without employees,56,Wyoming,American Indian and Alaska Native,Businesses,1000,,,
+us-wy-census-business-owners-by-year,2024,Without employees,56,Wyoming,American Indian and Alaska Native,Sales (thousand dollars),39658,,,
+us-wy-census-business-owners-by-year,2024,Without employees,56,Wyoming,Asian,Businesses,2200,,,
+us-wy-census-business-owners-by-year,2024,Without employees,56,Wyoming,Asian,Sales (thousand dollars),267772,,,
+us-wy-census-business-owners-by-year,2024,Without employees,56,Wyoming,Native Hawaiian and Other Pacific Islander,Businesses,100,,,
+us-wy-census-business-owners-by-year,2024,Without employees,56,Wyoming,Native Hawaiian and Other Pacific Islander,Sales (thousand dollars),6206,,,

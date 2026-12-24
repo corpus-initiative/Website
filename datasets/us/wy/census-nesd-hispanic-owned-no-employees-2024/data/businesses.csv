@@ -27,7 +27,7 @@ us-wy-census-nesd-2024,state,56,Wyoming,11,"Agriculture, forestry, fishing and h
 us-wy-census-nesd-2024,state,56,Wyoming,11,"Agriculture, forestry, fishing and hunting",White,,Sales (thousand dollars),75691,,,
 us-wy-census-nesd-2024,state,56,Wyoming,11,"Agriculture, forestry, fishing and hunting",American Indian and Alaska Native,,Businesses,40,,,
 us-wy-census-nesd-2024,state,56,Wyoming,11,"Agriculture, forestry, fishing and hunting",American Indian and Alaska Native,,Sales (thousand dollars),1050,,,
-us-wy-census-nesd-2024,state,56,Wyoming,11,"Agriculture, forestry, fishing and hunting",Asian,,Businesses,,,,"No figure published, usually because there are very few"
+us-wy-census-nesd-2024,state,56,Wyoming,11,"Agriculture, forestry, fishing and hunting",Asian,,Businesses,,,,Not published by the owner
 us-wy-census-nesd-2024,state,56,Wyoming,11,"Agriculture, forestry, fishing and hunting",Asian,,Sales (thousand dollars),330,,,
 us-wy-census-nesd-2024,state,56,Wyoming,113,Forestry and Logging,All businesses,,Businesses,80,,,
 us-wy-census-nesd-2024,state,56,Wyoming,113,Forestry and Logging,All businesses,,Sales (thousand dollars),4447,,,
@@ -43,7 +43,7 @@ us-wy-census-nesd-2024,state,56,Wyoming,114,"Fishing, Hunting and Trapping",Not 
 us-wy-census-nesd-2024,state,56,Wyoming,114,"Fishing, Hunting and Trapping",Not Hispanic,,Sales (thousand dollars),25788,,,
 us-wy-census-nesd-2024,state,56,Wyoming,114,"Fishing, Hunting and Trapping",White,,Businesses,500,,,
 us-wy-census-nesd-2024,state,56,Wyoming,114,"Fishing, Hunting and Trapping",White,,Sales (thousand dollars),26829,,,
-us-wy-census-nesd-2024,state,56,Wyoming,114,"Fishing, Hunting and Trapping",American Indian and Alaska Native,,Businesses,,,,"No figure published, usually because there are very few"
+us-wy-census-nesd-2024,state,56,Wyoming,114,"Fishing, Hunting and Trapping",American Indian and Alaska Native,,Businesses,,,,Not published by the owner
 us-wy-census-nesd-2024,state,56,Wyoming,114,"Fishing, Hunting and Trapping",American Indian and Alaska Native,,Sales (thousand dollars),251,,,
 us-wy-census-nesd-2024,state,56,Wyoming,1141,Fishing,All businesses,,Businesses,200,,,
 us-wy-census-nesd-2024,state,56,Wyoming,1141,Fishing,All businesses,,Sales (thousand dollars),7488,,,
@@ -145,33 +145,33 @@ us-wy-census-nesd-2024,state,56,Wyoming,21,"Mining, quarrying, and oil and gas e
 us-wy-census-nesd-2024,state,56,Wyoming,21,"Mining, quarrying, and oil and gas extraction",Native Hawaiian and Other Pacific Islander,,Sales (thousand dollars),,,,Not applicable
 us-wy-census-nesd-2024,state,56,Wyoming,211,Oil and Gas Extraction,All businesses,,Businesses,500,,,
 us-wy-census-nesd-2024,state,56,Wyoming,211,Oil and Gas Extraction,All businesses,,Sales (thousand dollars),51261,,,
-us-wy-census-nesd-2024,state,56,Wyoming,211,Oil and Gas Extraction,Hispanic or Latino,,Businesses,,,,"No figure published, usually because there are very few"
+us-wy-census-nesd-2024,state,56,Wyoming,211,Oil and Gas Extraction,Hispanic or Latino,,Businesses,,,,Not published by the owner
 us-wy-census-nesd-2024,state,56,Wyoming,211,Oil and Gas Extraction,Hispanic or Latino,,Sales (thousand dollars),1066,,,
 us-wy-census-nesd-2024,state,56,Wyoming,211,Oil and Gas Extraction,Not Hispanic,,Businesses,450,,,
 us-wy-census-nesd-2024,state,56,Wyoming,211,Oil and Gas Extraction,Not Hispanic,,Sales (thousand dollars),40634,,,
 us-wy-census-nesd-2024,state,56,Wyoming,211,Oil and Gas Extraction,White,,Businesses,450,,,
 us-wy-census-nesd-2024,state,56,Wyoming,211,Oil and Gas Extraction,White,,Sales (thousand dollars),40679,,,
-us-wy-census-nesd-2024,state,56,Wyoming,211,Oil and Gas Extraction,American Indian and Alaska Native,,Businesses,,,,"No figure published, usually because there are very few"
+us-wy-census-nesd-2024,state,56,Wyoming,211,Oil and Gas Extraction,American Indian and Alaska Native,,Businesses,,,,Not published by the owner
 us-wy-census-nesd-2024,state,56,Wyoming,211,Oil and Gas Extraction,American Indian and Alaska Native,,Sales (thousand dollars),571,,,
 us-wy-census-nesd-2024,state,56,Wyoming,2111,Oil and Gas Extraction,All businesses,,Businesses,500,,,
 us-wy-census-nesd-2024,state,56,Wyoming,2111,Oil and Gas Extraction,All businesses,,Sales (thousand dollars),51261,,,
-us-wy-census-nesd-2024,state,56,Wyoming,2111,Oil and Gas Extraction,Hispanic or Latino,,Businesses,,,,"No figure published, usually because there are very few"
+us-wy-census-nesd-2024,state,56,Wyoming,2111,Oil and Gas Extraction,Hispanic or Latino,,Businesses,,,,Not published by the owner
 us-wy-census-nesd-2024,state,56,Wyoming,2111,Oil and Gas Extraction,Hispanic or Latino,,Sales (thousand dollars),1066,,,
 us-wy-census-nesd-2024,state,56,Wyoming,2111,Oil and Gas Extraction,Not Hispanic,,Businesses,450,,,
 us-wy-census-nesd-2024,state,56,Wyoming,2111,Oil and Gas Extraction,Not Hispanic,,Sales (thousand dollars),40634,,,
 us-wy-census-nesd-2024,state,56,Wyoming,2111,Oil and Gas Extraction,White,,Businesses,450,,,
 us-wy-census-nesd-2024,state,56,Wyoming,2111,Oil and Gas Extraction,White,,Sales (thousand dollars),40679,,,
-us-wy-census-nesd-2024,state,56,Wyoming,2111,Oil and Gas Extraction,American Indian and Alaska Native,,Businesses,,,,"No figure published, usually because there are very few"
+us-wy-census-nesd-2024,state,56,Wyoming,2111,Oil and Gas Extraction,American Indian and Alaska Native,,Businesses,,,,Not published by the owner
 us-wy-census-nesd-2024,state,56,Wyoming,2111,Oil and Gas Extraction,American Indian and Alaska Native,,Sales (thousand dollars),571,,,
 us-wy-census-nesd-2024,state,56,Wyoming,21112,Crude Petroleum Extraction,All businesses,,Businesses,450,,,
 us-wy-census-nesd-2024,state,56,Wyoming,21112,Crude Petroleum Extraction,All businesses,,Sales (thousand dollars),44156,,,
-us-wy-census-nesd-2024,state,56,Wyoming,21112,Crude Petroleum Extraction,Hispanic or Latino,,Businesses,,,,"No figure published, usually because there are very few"
+us-wy-census-nesd-2024,state,56,Wyoming,21112,Crude Petroleum Extraction,Hispanic or Latino,,Businesses,,,,Not published by the owner
 us-wy-census-nesd-2024,state,56,Wyoming,21112,Crude Petroleum Extraction,Hispanic or Latino,,Sales (thousand dollars),754,,,
 us-wy-census-nesd-2024,state,56,Wyoming,21112,Crude Petroleum Extraction,Not Hispanic,,Businesses,400,,,
 us-wy-census-nesd-2024,state,56,Wyoming,21112,Crude Petroleum Extraction,Not Hispanic,,Sales (thousand dollars),36644,,,
 us-wy-census-nesd-2024,state,56,Wyoming,21112,Crude Petroleum Extraction,White,,Businesses,400,,,
 us-wy-census-nesd-2024,state,56,Wyoming,21112,Crude Petroleum Extraction,White,,Sales (thousand dollars),36490,,,
-us-wy-census-nesd-2024,state,56,Wyoming,21112,Crude Petroleum Extraction,American Indian and Alaska Native,,Businesses,,,,"No figure published, usually because there are very few"
+us-wy-census-nesd-2024,state,56,Wyoming,21112,Crude Petroleum Extraction,American Indian and Alaska Native,,Businesses,,,,Not published by the owner
 us-wy-census-nesd-2024,state,56,Wyoming,21112,Crude Petroleum Extraction,American Indian and Alaska Native,,Sales (thousand dollars),458,,,
 us-wy-census-nesd-2024,state,56,Wyoming,21113,Natural Gas Extraction,All businesses,,Businesses,70,,,
 us-wy-census-nesd-2024,state,56,Wyoming,21113,Natural Gas Extraction,All businesses,,Sales (thousand dollars),7105,,,
@@ -187,11 +187,11 @@ us-wy-census-nesd-2024,state,56,Wyoming,212,Mining (except Oil and Gas),Not Hisp
 us-wy-census-nesd-2024,state,56,Wyoming,212,Mining (except Oil and Gas),Not Hispanic,,Sales (thousand dollars),2707,,,
 us-wy-census-nesd-2024,state,56,Wyoming,212,Mining (except Oil and Gas),White,,Businesses,40,,,
 us-wy-census-nesd-2024,state,56,Wyoming,212,Mining (except Oil and Gas),White,,Sales (thousand dollars),2668,,,
-us-wy-census-nesd-2024,state,56,Wyoming,2122,Metal ore mining,All businesses,,Businesses,,,,"No figure published, usually because there are very few"
+us-wy-census-nesd-2024,state,56,Wyoming,2122,Metal ore mining,All businesses,,Businesses,,,,Not published by the owner
 us-wy-census-nesd-2024,state,56,Wyoming,2122,Metal ore mining,All businesses,,Sales (thousand dollars),617,,,
-us-wy-census-nesd-2024,state,56,Wyoming,2122,Metal ore mining,Not Hispanic,,Businesses,,,,"No figure published, usually because there are very few"
+us-wy-census-nesd-2024,state,56,Wyoming,2122,Metal ore mining,Not Hispanic,,Businesses,,,,Not published by the owner
 us-wy-census-nesd-2024,state,56,Wyoming,2122,Metal ore mining,Not Hispanic,,Sales (thousand dollars),429,,,
-us-wy-census-nesd-2024,state,56,Wyoming,2122,Metal ore mining,White,,Businesses,,,,"No figure published, usually because there are very few"
+us-wy-census-nesd-2024,state,56,Wyoming,2122,Metal ore mining,White,,Businesses,,,,Not published by the owner
 us-wy-census-nesd-2024,state,56,Wyoming,2122,Metal ore mining,White,,Sales (thousand dollars),429,,,
 us-wy-census-nesd-2024,state,56,Wyoming,2123,Nonmetallic Mineral Mining and Quarrying,All businesses,,Businesses,30,,,
 us-wy-census-nesd-2024,state,56,Wyoming,2123,Nonmetallic Mineral Mining and Quarrying,All businesses,,Sales (thousand dollars),2380,,,
@@ -257,7 +257,7 @@ us-wy-census-nesd-2024,state,56,Wyoming,23,Construction,American Indian and Alas
 us-wy-census-nesd-2024,state,56,Wyoming,23,Construction,American Indian and Alaska Native,,Sales (thousand dollars),7838,,,
 us-wy-census-nesd-2024,state,56,Wyoming,23,Construction,Asian,,Businesses,40,,,
 us-wy-census-nesd-2024,state,56,Wyoming,23,Construction,Asian,,Sales (thousand dollars),2922,,,
-us-wy-census-nesd-2024,state,56,Wyoming,23,Construction,Native Hawaiian and Other Pacific Islander,,Businesses,,,,"No figure published, usually because there are very few"
+us-wy-census-nesd-2024,state,56,Wyoming,23,Construction,Native Hawaiian and Other Pacific Islander,,Businesses,,,,Not published by the owner
 us-wy-census-nesd-2024,state,56,Wyoming,23,Construction,Native Hawaiian and Other Pacific Islander,,Sales (thousand dollars),1006,,,
 us-wy-census-nesd-2024,state,56,Wyoming,236,Construction of Buildings,All businesses,,Businesses,1700,,,
 us-wy-census-nesd-2024,state,56,Wyoming,236,Construction of Buildings,All businesses,,Sales (thousand dollars),230635,,,
@@ -295,7 +295,7 @@ us-wy-census-nesd-2024,state,56,Wyoming,2362,Nonresidential building constructio
 us-wy-census-nesd-2024,state,56,Wyoming,2362,Nonresidential building construction,White,,Sales (thousand dollars),33442,,,
 us-wy-census-nesd-2024,state,56,Wyoming,237,Heavy and Civil Engineering Construction,All businesses,,Businesses,150,,,
 us-wy-census-nesd-2024,state,56,Wyoming,237,Heavy and Civil Engineering Construction,All businesses,,Sales (thousand dollars),18134,,,
-us-wy-census-nesd-2024,state,56,Wyoming,237,Heavy and Civil Engineering Construction,Hispanic or Latino,,Businesses,,,,"No figure published, usually because there are very few"
+us-wy-census-nesd-2024,state,56,Wyoming,237,Heavy and Civil Engineering Construction,Hispanic or Latino,,Businesses,,,,Not published by the owner
 us-wy-census-nesd-2024,state,56,Wyoming,237,Heavy and Civil Engineering Construction,Hispanic or Latino,,Sales (thousand dollars),1189,,,
 us-wy-census-nesd-2024,state,56,Wyoming,237,Heavy and Civil Engineering Construction,Not Hispanic,,Businesses,100,,,
 us-wy-census-nesd-2024,state,56,Wyoming,237,Heavy and Civil Engineering Construction,Not Hispanic,,Sales (thousand dollars),13382,,,
@@ -351,7 +351,7 @@ us-wy-census-nesd-2024,state,56,Wyoming,238,Specialty Trade Contractors,All busi
 us-wy-census-nesd-2024,state,56,Wyoming,238,Specialty Trade Contractors,All businesses,,Sales (thousand dollars),270730,,,
 us-wy-census-nesd-2024,state,56,Wyoming,238,Specialty Trade Contractors,Hispanic or Latino,,Businesses,400,,,
 us-wy-census-nesd-2024,state,56,Wyoming,238,Specialty Trade Contractors,Hispanic or Latino,,Sales (thousand dollars),34770,,,
-us-wy-census-nesd-2024,state,56,Wyoming,238,Specialty Trade Contractors,Equally Hispanic and non-Hispanic,,Businesses,,,,"No figure published, usually because there are very few"
+us-wy-census-nesd-2024,state,56,Wyoming,238,Specialty Trade Contractors,Equally Hispanic and non-Hispanic,,Businesses,,,,Not published by the owner
 us-wy-census-nesd-2024,state,56,Wyoming,238,Specialty Trade Contractors,Equally Hispanic and non-Hispanic,,Sales (thousand dollars),1330,,,
 us-wy-census-nesd-2024,state,56,Wyoming,238,Specialty Trade Contractors,Not Hispanic,,Businesses,3300,,,
 us-wy-census-nesd-2024,state,56,Wyoming,238,Specialty Trade Contractors,Not Hispanic,,Sales (thousand dollars),225232,,,
@@ -371,7 +371,7 @@ us-wy-census-nesd-2024,state,56,Wyoming,2381,"Foundation, structure, and buildin
 us-wy-census-nesd-2024,state,56,Wyoming,2381,"Foundation, structure, and building exterior contractors",Not Hispanic,,Sales (thousand dollars),30436,,,
 us-wy-census-nesd-2024,state,56,Wyoming,2381,"Foundation, structure, and building exterior contractors",White,,Businesses,550,,,
 us-wy-census-nesd-2024,state,56,Wyoming,2381,"Foundation, structure, and building exterior contractors",White,,Sales (thousand dollars),38873,,,
-us-wy-census-nesd-2024,state,56,Wyoming,2381,"Foundation, structure, and building exterior contractors",Black or African American,,Businesses,,,,"No figure published, usually because there are very few"
+us-wy-census-nesd-2024,state,56,Wyoming,2381,"Foundation, structure, and building exterior contractors",Black or African American,,Businesses,,,,Not published by the owner
 us-wy-census-nesd-2024,state,56,Wyoming,2381,"Foundation, structure, and building exterior contractors",Black or African American,,Sales (thousand dollars),684,,,
 us-wy-census-nesd-2024,state,56,Wyoming,2381,"Foundation, structure, and building exterior contractors",American Indian and Alaska Native,,Businesses,20,,,
 us-wy-census-nesd-2024,state,56,Wyoming,2381,"Foundation, structure, and building exterior contractors",American Indian and Alaska Native,,Sales (thousand dollars),718,,,
@@ -383,7 +383,7 @@ us-wy-census-nesd-2024,state,56,Wyoming,2382,Building Equipment Contractors,Not 
 us-wy-census-nesd-2024,state,56,Wyoming,2382,Building Equipment Contractors,Not Hispanic,,Sales (thousand dollars),33473,,,
 us-wy-census-nesd-2024,state,56,Wyoming,2382,Building Equipment Contractors,White,,Businesses,500,,,
 us-wy-census-nesd-2024,state,56,Wyoming,2382,Building Equipment Contractors,White,,Sales (thousand dollars),36584,,,
-us-wy-census-nesd-2024,state,56,Wyoming,2382,Building Equipment Contractors,American Indian and Alaska Native,,Businesses,,,,"No figure published, usually because there are very few"
+us-wy-census-nesd-2024,state,56,Wyoming,2382,Building Equipment Contractors,American Indian and Alaska Native,,Businesses,,,,Not published by the owner
 us-wy-census-nesd-2024,state,56,Wyoming,2382,Building Equipment Contractors,American Indian and Alaska Native,,Sales (thousand dollars),1080,,,
 us-wy-census-nesd-2024,state,56,Wyoming,23821,Electrical Contractors and Other Wiring Installation Contractors,All businesses,,Businesses,200,,,
 us-wy-census-nesd-2024,state,56,Wyoming,23821,Electrical Contractors and Other Wiring Installation Contractors,All businesses,,Sales (thousand dollars),12988,,,
@@ -421,7 +421,7 @@ us-wy-census-nesd-2024,state,56,Wyoming,2383,Building finishing contractors,Whit
 us-wy-census-nesd-2024,state,56,Wyoming,2383,Building finishing contractors,White,,Sales (thousand dollars),69320,,,
 us-wy-census-nesd-2024,state,56,Wyoming,2383,Building finishing contractors,American Indian and Alaska Native,,Businesses,20,,,
 us-wy-census-nesd-2024,state,56,Wyoming,2383,Building finishing contractors,American Indian and Alaska Native,,Sales (thousand dollars),712,,,
-us-wy-census-nesd-2024,state,56,Wyoming,2383,Building finishing contractors,Asian,,Businesses,,,,"No figure published, usually because there are very few"
+us-wy-census-nesd-2024,state,56,Wyoming,2383,Building finishing contractors,Asian,,Businesses,,,,Not published by the owner
 us-wy-census-nesd-2024,state,56,Wyoming,2383,Building finishing contractors,Asian,,Sales (thousand dollars),643,,,
 us-wy-census-nesd-2024,state,56,Wyoming,2389,Other Specialty Trade Contractors,All businesses,,Businesses,1500,,,
 us-wy-census-nesd-2024,state,56,Wyoming,2389,Other Specialty Trade Contractors,All businesses,,Sales (thousand dollars),120797,,,
@@ -431,7 +431,7 @@ us-wy-census-nesd-2024,state,56,Wyoming,2389,Other Specialty Trade Contractors,N
 us-wy-census-nesd-2024,state,56,Wyoming,2389,Other Specialty Trade Contractors,Not Hispanic,,Sales (thousand dollars),105405,,,
 us-wy-census-nesd-2024,state,56,Wyoming,2389,Other Specialty Trade Contractors,White,,Businesses,1500,,,
 us-wy-census-nesd-2024,state,56,Wyoming,2389,Other Specialty Trade Contractors,White,,Sales (thousand dollars),110139,,,
-us-wy-census-nesd-2024,state,56,Wyoming,2389,Other Specialty Trade Contractors,Black or African American,,Businesses,,,,"No figure published, usually because there are very few"
+us-wy-census-nesd-2024,state,56,Wyoming,2389,Other Specialty Trade Contractors,Black or African American,,Businesses,,,,Not published by the owner
 us-wy-census-nesd-2024,state,56,Wyoming,2389,Other Specialty Trade Contractors,Black or African American,,Sales (thousand dollars),592,,,
 us-wy-census-nesd-2024,state,56,Wyoming,2389,Other Specialty Trade Contractors,American Indian and Alaska Native,,Businesses,30,,,
 us-wy-census-nesd-2024,state,56,Wyoming,2389,Other Specialty Trade Contractors,American Indian and Alaska Native,,Sales (thousand dollars),2614,,,
@@ -439,13 +439,13 @@ us-wy-census-nesd-2024,state,56,Wyoming,31-33,Manufacturing,All businesses,,Busi
 us-wy-census-nesd-2024,state,56,Wyoming,31-33,Manufacturing,All businesses,,Sales (thousand dollars),75118,,,
 us-wy-census-nesd-2024,state,56,Wyoming,31-33,Manufacturing,Hispanic or Latino,,Businesses,50,,,
 us-wy-census-nesd-2024,state,56,Wyoming,31-33,Manufacturing,Hispanic or Latino,,Sales (thousand dollars),2226,,,
-us-wy-census-nesd-2024,state,56,Wyoming,31-33,Manufacturing,Equally Hispanic and non-Hispanic,,Businesses,,,,"No figure published, usually because there are very few"
+us-wy-census-nesd-2024,state,56,Wyoming,31-33,Manufacturing,Equally Hispanic and non-Hispanic,,Businesses,,,,Not published by the owner
 us-wy-census-nesd-2024,state,56,Wyoming,31-33,Manufacturing,Equally Hispanic and non-Hispanic,,Sales (thousand dollars),581,,,
 us-wy-census-nesd-2024,state,56,Wyoming,31-33,Manufacturing,Not Hispanic,,Businesses,1100,,,
 us-wy-census-nesd-2024,state,56,Wyoming,31-33,Manufacturing,Not Hispanic,,Sales (thousand dollars),62561,,,
 us-wy-census-nesd-2024,state,56,Wyoming,31-33,Manufacturing,White,,Businesses,1100,,,
 us-wy-census-nesd-2024,state,56,Wyoming,31-33,Manufacturing,White,,Sales (thousand dollars),60809,,,
-us-wy-census-nesd-2024,state,56,Wyoming,31-33,Manufacturing,Black or African American,,Businesses,,,,"No figure published, usually because there are very few"
+us-wy-census-nesd-2024,state,56,Wyoming,31-33,Manufacturing,Black or African American,,Businesses,,,,Not published by the owner
 us-wy-census-nesd-2024,state,56,Wyoming,31-33,Manufacturing,Black or African American,,Sales (thousand dollars),1661,,,
 us-wy-census-nesd-2024,state,56,Wyoming,31-33,Manufacturing,American Indian and Alaska Native,,Businesses,20,,,
 us-wy-census-nesd-2024,state,56,Wyoming,31-33,Manufacturing,American Indian and Alaska Native,,Sales (thousand dollars),971,,,
@@ -453,23 +453,23 @@ us-wy-census-nesd-2024,state,56,Wyoming,31-33,Manufacturing,Asian,,Businesses,20
 us-wy-census-nesd-2024,state,56,Wyoming,31-33,Manufacturing,Asian,,Sales (thousand dollars),2567,,,
 us-wy-census-nesd-2024,state,56,Wyoming,311,Food Manufacturing,All businesses,,Businesses,200,,,
 us-wy-census-nesd-2024,state,56,Wyoming,311,Food Manufacturing,All businesses,,Sales (thousand dollars),10155,,,
-us-wy-census-nesd-2024,state,56,Wyoming,311,Food Manufacturing,Hispanic or Latino,,Businesses,,,,"No figure published, usually because there are very few"
+us-wy-census-nesd-2024,state,56,Wyoming,311,Food Manufacturing,Hispanic or Latino,,Businesses,,,,Not published by the owner
 us-wy-census-nesd-2024,state,56,Wyoming,311,Food Manufacturing,Hispanic or Latino,,Sales (thousand dollars),602,,,
 us-wy-census-nesd-2024,state,56,Wyoming,311,Food Manufacturing,Not Hispanic,,Businesses,150,,,
 us-wy-census-nesd-2024,state,56,Wyoming,311,Food Manufacturing,Not Hispanic,,Sales (thousand dollars),7476,,,
 us-wy-census-nesd-2024,state,56,Wyoming,311,Food Manufacturing,White,,Businesses,200,,,
 us-wy-census-nesd-2024,state,56,Wyoming,311,Food Manufacturing,White,,Sales (thousand dollars),7419,,,
-us-wy-census-nesd-2024,state,56,Wyoming,3113,Sugar and Confectionery Product Manufacturing,All businesses,,Businesses,,,,"No figure published, usually because there are very few"
+us-wy-census-nesd-2024,state,56,Wyoming,3113,Sugar and Confectionery Product Manufacturing,All businesses,,Businesses,,,,Not published by the owner
 us-wy-census-nesd-2024,state,56,Wyoming,3113,Sugar and Confectionery Product Manufacturing,All businesses,,Sales (thousand dollars),533,,,
-us-wy-census-nesd-2024,state,56,Wyoming,3113,Sugar and Confectionery Product Manufacturing,Not Hispanic,,Businesses,,,,"No figure published, usually because there are very few"
+us-wy-census-nesd-2024,state,56,Wyoming,3113,Sugar and Confectionery Product Manufacturing,Not Hispanic,,Businesses,,,,Not published by the owner
 us-wy-census-nesd-2024,state,56,Wyoming,3113,Sugar and Confectionery Product Manufacturing,Not Hispanic,,Sales (thousand dollars),530,,,
-us-wy-census-nesd-2024,state,56,Wyoming,3113,Sugar and Confectionery Product Manufacturing,White,,Businesses,,,,"No figure published, usually because there are very few"
+us-wy-census-nesd-2024,state,56,Wyoming,3113,Sugar and Confectionery Product Manufacturing,White,,Businesses,,,,Not published by the owner
 us-wy-census-nesd-2024,state,56,Wyoming,3113,Sugar and Confectionery Product Manufacturing,White,,Sales (thousand dollars),308,,,
 us-wy-census-nesd-2024,state,56,Wyoming,3114,Fruit and Vegetable Preserving and Specialty Food Manufacturing,All businesses,,Businesses,20,,,
 us-wy-census-nesd-2024,state,56,Wyoming,3114,Fruit and Vegetable Preserving and Specialty Food Manufacturing,All businesses,,Sales (thousand dollars),586,,,
 us-wy-census-nesd-2024,state,56,Wyoming,3114,Fruit and Vegetable Preserving and Specialty Food Manufacturing,Not Hispanic,,Businesses,20,,,
 us-wy-census-nesd-2024,state,56,Wyoming,3114,Fruit and Vegetable Preserving and Specialty Food Manufacturing,Not Hispanic,,Sales (thousand dollars),460,,,
-us-wy-census-nesd-2024,state,56,Wyoming,3114,Fruit and Vegetable Preserving and Specialty Food Manufacturing,White,,Businesses,,,,"No figure published, usually because there are very few"
+us-wy-census-nesd-2024,state,56,Wyoming,3114,Fruit and Vegetable Preserving and Specialty Food Manufacturing,White,,Businesses,,,,Not published by the owner
 us-wy-census-nesd-2024,state,56,Wyoming,3114,Fruit and Vegetable Preserving and Specialty Food Manufacturing,White,,Sales (thousand dollars),401,,,
 us-wy-census-nesd-2024,state,56,Wyoming,3116,Animal Slaughtering and Processing,All businesses,,Businesses,20,,,
 us-wy-census-nesd-2024,state,56,Wyoming,3116,Animal Slaughtering and Processing,All businesses,,Sales (thousand dollars),1624,,,
@@ -515,7 +515,7 @@ us-wy-census-nesd-2024,state,56,Wyoming,314,Textile Product Mills,All businesses
 us-wy-census-nesd-2024,state,56,Wyoming,314,Textile Product Mills,All businesses,,Sales (thousand dollars),206,,,
 us-wy-census-nesd-2024,state,56,Wyoming,314,Textile Product Mills,Not Hispanic,,Businesses,20,,,
 us-wy-census-nesd-2024,state,56,Wyoming,314,Textile Product Mills,Not Hispanic,,Sales (thousand dollars),168,,,
-us-wy-census-nesd-2024,state,56,Wyoming,314,Textile Product Mills,White,,Businesses,,,,"No figure published, usually because there are very few"
+us-wy-census-nesd-2024,state,56,Wyoming,314,Textile Product Mills,White,,Businesses,,,,Not published by the owner
 us-wy-census-nesd-2024,state,56,Wyoming,314,Textile Product Mills,White,,Sales (thousand dollars),128,,,
 us-wy-census-nesd-2024,state,56,Wyoming,315,Apparel Manufacturing,All businesses,,Businesses,70,,,
 us-wy-census-nesd-2024,state,56,Wyoming,315,Apparel Manufacturing,All businesses,,Sales (thousand dollars),3600,,,
@@ -575,9 +575,9 @@ us-wy-census-nesd-2024,state,56,Wyoming,3231,Printing and Related Support Activi
 us-wy-census-nesd-2024,state,56,Wyoming,3231,Printing and Related Support Activities,Not Hispanic,,Sales (thousand dollars),1702,,,
 us-wy-census-nesd-2024,state,56,Wyoming,3231,Printing and Related Support Activities,White,,Businesses,50,,,
 us-wy-census-nesd-2024,state,56,Wyoming,3231,Printing and Related Support Activities,White,,Sales (thousand dollars),1537,,,
-us-wy-census-nesd-2024,state,56,Wyoming,324,Petroleum and Coal Products Manufacturing,All businesses,,Businesses,,,,"No figure published, usually because there are very few"
+us-wy-census-nesd-2024,state,56,Wyoming,324,Petroleum and Coal Products Manufacturing,All businesses,,Businesses,,,,Not published by the owner
 us-wy-census-nesd-2024,state,56,Wyoming,324,Petroleum and Coal Products Manufacturing,All businesses,,Sales (thousand dollars),1648,,,
-us-wy-census-nesd-2024,state,56,Wyoming,3241,Petroleum and Coal Products Manufacturing,All businesses,,Businesses,,,,"No figure published, usually because there are very few"
+us-wy-census-nesd-2024,state,56,Wyoming,3241,Petroleum and Coal Products Manufacturing,All businesses,,Businesses,,,,Not published by the owner
 us-wy-census-nesd-2024,state,56,Wyoming,3241,Petroleum and Coal Products Manufacturing,All businesses,,Sales (thousand dollars),1648,,,
 us-wy-census-nesd-2024,state,56,Wyoming,325,Chemical Manufacturing,All businesses,,Businesses,50,,,
 us-wy-census-nesd-2024,state,56,Wyoming,325,Chemical Manufacturing,All businesses,,Sales (thousand dollars),4445,,,
@@ -585,9 +585,9 @@ us-wy-census-nesd-2024,state,56,Wyoming,325,Chemical Manufacturing,Not Hispanic,
 us-wy-census-nesd-2024,state,56,Wyoming,325,Chemical Manufacturing,Not Hispanic,,Sales (thousand dollars),2872,,,
 us-wy-census-nesd-2024,state,56,Wyoming,325,Chemical Manufacturing,White,,Businesses,40,,,
 us-wy-census-nesd-2024,state,56,Wyoming,325,Chemical Manufacturing,White,,Sales (thousand dollars),3245,,,
-us-wy-census-nesd-2024,state,56,Wyoming,3254,Pharmaceutical and Medicine Manufacturing,All businesses,,Businesses,,,,"No figure published, usually because there are very few"
+us-wy-census-nesd-2024,state,56,Wyoming,3254,Pharmaceutical and Medicine Manufacturing,All businesses,,Businesses,,,,Not published by the owner
 us-wy-census-nesd-2024,state,56,Wyoming,3254,Pharmaceutical and Medicine Manufacturing,All businesses,,Sales (thousand dollars),1395,,,
-us-wy-census-nesd-2024,state,56,Wyoming,32541,Pharmaceutical and medicine manufacturing,All businesses,,Businesses,,,,"No figure published, usually because there are very few"
+us-wy-census-nesd-2024,state,56,Wyoming,32541,Pharmaceutical and medicine manufacturing,All businesses,,Businesses,,,,Not published by the owner
 us-wy-census-nesd-2024,state,56,Wyoming,32541,Pharmaceutical and medicine manufacturing,All businesses,,Sales (thousand dollars),1395,,,
 us-wy-census-nesd-2024,state,56,Wyoming,3256,"Soap, Cleaning Compound, and Toilet Preparation Manufacturing",All businesses,,Businesses,20,,,
 us-wy-census-nesd-2024,state,56,Wyoming,3256,"Soap, Cleaning Compound, and Toilet Preparation Manufacturing",All businesses,,Sales (thousand dollars),127,,,
@@ -621,11 +621,11 @@ us-wy-census-nesd-2024,state,56,Wyoming,32721,Glass and Glass Product Manufactur
 us-wy-census-nesd-2024,state,56,Wyoming,32721,Glass and Glass Product Manufacturing,Asian,,Sales (thousand dollars),,,,Not applicable
 us-wy-census-nesd-2024,state,56,Wyoming,3274,Lime and Gypsum Product Manufacturing,All businesses,,Businesses,,,,Not applicable
 us-wy-census-nesd-2024,state,56,Wyoming,3274,Lime and Gypsum Product Manufacturing,All businesses,,Sales (thousand dollars),,,,Not applicable
-us-wy-census-nesd-2024,state,56,Wyoming,331,Primary Metal Manufacturing,All businesses,,Businesses,,,,"No figure published, usually because there are very few"
+us-wy-census-nesd-2024,state,56,Wyoming,331,Primary Metal Manufacturing,All businesses,,Businesses,,,,Not published by the owner
 us-wy-census-nesd-2024,state,56,Wyoming,331,Primary Metal Manufacturing,All businesses,,Sales (thousand dollars),489,,,
-us-wy-census-nesd-2024,state,56,Wyoming,331,Primary Metal Manufacturing,Not Hispanic,,Businesses,,,,"No figure published, usually because there are very few"
+us-wy-census-nesd-2024,state,56,Wyoming,331,Primary Metal Manufacturing,Not Hispanic,,Businesses,,,,Not published by the owner
 us-wy-census-nesd-2024,state,56,Wyoming,331,Primary Metal Manufacturing,Not Hispanic,,Sales (thousand dollars),456,,,
-us-wy-census-nesd-2024,state,56,Wyoming,331,Primary Metal Manufacturing,White,,Businesses,,,,"No figure published, usually because there are very few"
+us-wy-census-nesd-2024,state,56,Wyoming,331,Primary Metal Manufacturing,White,,Businesses,,,,Not published by the owner
 us-wy-census-nesd-2024,state,56,Wyoming,331,Primary Metal Manufacturing,White,,Sales (thousand dollars),460,,,
 us-wy-census-nesd-2024,state,56,Wyoming,332,Fabricated Metal Product Manufacturing,All businesses,,Businesses,200,,,
 us-wy-census-nesd-2024,state,56,Wyoming,332,Fabricated Metal Product Manufacturing,All businesses,,Sales (thousand dollars),12980,,,
@@ -641,19 +641,19 @@ us-wy-census-nesd-2024,state,56,Wyoming,333,Machinery Manufacturing,White,,Busin
 us-wy-census-nesd-2024,state,56,Wyoming,333,Machinery Manufacturing,White,,Sales (thousand dollars),4255,,,
 us-wy-census-nesd-2024,state,56,Wyoming,334,Computer and Electronic Product Manufacturing,All businesses,,Businesses,20,,,
 us-wy-census-nesd-2024,state,56,Wyoming,334,Computer and Electronic Product Manufacturing,All businesses,,Sales (thousand dollars),2269,,,
-us-wy-census-nesd-2024,state,56,Wyoming,334,Computer and Electronic Product Manufacturing,Not Hispanic,,Businesses,,,,"No figure published, usually because there are very few"
+us-wy-census-nesd-2024,state,56,Wyoming,334,Computer and Electronic Product Manufacturing,Not Hispanic,,Businesses,,,,Not published by the owner
 us-wy-census-nesd-2024,state,56,Wyoming,334,Computer and Electronic Product Manufacturing,Not Hispanic,,Sales (thousand dollars),1710,,,
 us-wy-census-nesd-2024,state,56,Wyoming,335,"Electrical Equipment, Appliance, and Component Manufacturing",All businesses,,Businesses,20,,,
 us-wy-census-nesd-2024,state,56,Wyoming,335,"Electrical Equipment, Appliance, and Component Manufacturing",All businesses,,Sales (thousand dollars),2714,,,
-us-wy-census-nesd-2024,state,56,Wyoming,335,"Electrical Equipment, Appliance, and Component Manufacturing",Not Hispanic,,Businesses,,,,"No figure published, usually because there are very few"
+us-wy-census-nesd-2024,state,56,Wyoming,335,"Electrical Equipment, Appliance, and Component Manufacturing",Not Hispanic,,Businesses,,,,Not published by the owner
 us-wy-census-nesd-2024,state,56,Wyoming,335,"Electrical Equipment, Appliance, and Component Manufacturing",Not Hispanic,,Sales (thousand dollars),1802,,,
-us-wy-census-nesd-2024,state,56,Wyoming,335,"Electrical Equipment, Appliance, and Component Manufacturing",White,,Businesses,,,,"No figure published, usually because there are very few"
+us-wy-census-nesd-2024,state,56,Wyoming,335,"Electrical Equipment, Appliance, and Component Manufacturing",White,,Businesses,,,,Not published by the owner
 us-wy-census-nesd-2024,state,56,Wyoming,335,"Electrical Equipment, Appliance, and Component Manufacturing",White,,Sales (thousand dollars),1485,,,
-us-wy-census-nesd-2024,state,56,Wyoming,336,Transportation Equipment Manufacturing,All businesses,,Businesses,,,,"No figure published, usually because there are very few"
+us-wy-census-nesd-2024,state,56,Wyoming,336,Transportation Equipment Manufacturing,All businesses,,Businesses,,,,Not published by the owner
 us-wy-census-nesd-2024,state,56,Wyoming,336,Transportation Equipment Manufacturing,All businesses,,Sales (thousand dollars),1682,,,
-us-wy-census-nesd-2024,state,56,Wyoming,336,Transportation Equipment Manufacturing,Not Hispanic,,Businesses,,,,"No figure published, usually because there are very few"
+us-wy-census-nesd-2024,state,56,Wyoming,336,Transportation Equipment Manufacturing,Not Hispanic,,Businesses,,,,Not published by the owner
 us-wy-census-nesd-2024,state,56,Wyoming,336,Transportation Equipment Manufacturing,Not Hispanic,,Sales (thousand dollars),1323,,,
-us-wy-census-nesd-2024,state,56,Wyoming,336,Transportation Equipment Manufacturing,White,,Businesses,,,,"No figure published, usually because there are very few"
+us-wy-census-nesd-2024,state,56,Wyoming,336,Transportation Equipment Manufacturing,White,,Businesses,,,,Not published by the owner
 us-wy-census-nesd-2024,state,56,Wyoming,336,Transportation Equipment Manufacturing,White,,Sales (thousand dollars),1323,,,
 us-wy-census-nesd-2024,state,56,Wyoming,337,Furniture and Related Product Manufacturing,All businesses,,Businesses,70,,,
 us-wy-census-nesd-2024,state,56,Wyoming,337,Furniture and Related Product Manufacturing,All businesses,,Sales (thousand dollars),4020,,,
@@ -663,7 +663,7 @@ us-wy-census-nesd-2024,state,56,Wyoming,337,Furniture and Related Product Manufa
 us-wy-census-nesd-2024,state,56,Wyoming,337,Furniture and Related Product Manufacturing,White,,Sales (thousand dollars),4001,,,
 us-wy-census-nesd-2024,state,56,Wyoming,339,Miscellaneous Manufacturing,All businesses,,Businesses,250,,,
 us-wy-census-nesd-2024,state,56,Wyoming,339,Miscellaneous Manufacturing,All businesses,,Sales (thousand dollars),12610,,,
-us-wy-census-nesd-2024,state,56,Wyoming,339,Miscellaneous Manufacturing,Hispanic or Latino,,Businesses,,,,"No figure published, usually because there are very few"
+us-wy-census-nesd-2024,state,56,Wyoming,339,Miscellaneous Manufacturing,Hispanic or Latino,,Businesses,,,,Not published by the owner
 us-wy-census-nesd-2024,state,56,Wyoming,339,Miscellaneous Manufacturing,Hispanic or Latino,,Sales (thousand dollars),268,,,
 us-wy-census-nesd-2024,state,56,Wyoming,339,Miscellaneous Manufacturing,Not Hispanic,,Businesses,200,,,
 us-wy-census-nesd-2024,state,56,Wyoming,339,Miscellaneous Manufacturing,Not Hispanic,,Sales (thousand dollars),10104,,,
@@ -671,15 +671,15 @@ us-wy-census-nesd-2024,state,56,Wyoming,339,Miscellaneous Manufacturing,White,,B
 us-wy-census-nesd-2024,state,56,Wyoming,339,Miscellaneous Manufacturing,White,,Sales (thousand dollars),9179,,,
 us-wy-census-nesd-2024,state,56,Wyoming,3391,Medical Equipment and Supplies Manufacturing,All businesses,,Businesses,20,,,
 us-wy-census-nesd-2024,state,56,Wyoming,3391,Medical Equipment and Supplies Manufacturing,All businesses,,Sales (thousand dollars),2758,,,
-us-wy-census-nesd-2024,state,56,Wyoming,3391,Medical Equipment and Supplies Manufacturing,Not Hispanic,,Businesses,,,,"No figure published, usually because there are very few"
+us-wy-census-nesd-2024,state,56,Wyoming,3391,Medical Equipment and Supplies Manufacturing,Not Hispanic,,Businesses,,,,Not published by the owner
 us-wy-census-nesd-2024,state,56,Wyoming,3391,Medical Equipment and Supplies Manufacturing,Not Hispanic,,Sales (thousand dollars),1658,,,
-us-wy-census-nesd-2024,state,56,Wyoming,3391,Medical Equipment and Supplies Manufacturing,White,,Businesses,,,,"No figure published, usually because there are very few"
+us-wy-census-nesd-2024,state,56,Wyoming,3391,Medical Equipment and Supplies Manufacturing,White,,Businesses,,,,Not published by the owner
 us-wy-census-nesd-2024,state,56,Wyoming,3391,Medical Equipment and Supplies Manufacturing,White,,Sales (thousand dollars),1607,,,
 us-wy-census-nesd-2024,state,56,Wyoming,33911,Medical Equipment and Supplies Manufacturing,All businesses,,Businesses,20,,,
 us-wy-census-nesd-2024,state,56,Wyoming,33911,Medical Equipment and Supplies Manufacturing,All businesses,,Sales (thousand dollars),2758,,,
-us-wy-census-nesd-2024,state,56,Wyoming,33911,Medical Equipment and Supplies Manufacturing,Not Hispanic,,Businesses,,,,"No figure published, usually because there are very few"
+us-wy-census-nesd-2024,state,56,Wyoming,33911,Medical Equipment and Supplies Manufacturing,Not Hispanic,,Businesses,,,,Not published by the owner
 us-wy-census-nesd-2024,state,56,Wyoming,33911,Medical Equipment and Supplies Manufacturing,Not Hispanic,,Sales (thousand dollars),1658,,,
-us-wy-census-nesd-2024,state,56,Wyoming,33911,Medical Equipment and Supplies Manufacturing,White,,Businesses,,,,"No figure published, usually because there are very few"
+us-wy-census-nesd-2024,state,56,Wyoming,33911,Medical Equipment and Supplies Manufacturing,White,,Businesses,,,,Not published by the owner
 us-wy-census-nesd-2024,state,56,Wyoming,33911,Medical Equipment and Supplies Manufacturing,White,,Sales (thousand dollars),1607,,,
 us-wy-census-nesd-2024,state,56,Wyoming,3399,Other Miscellaneous Manufacturing,All businesses,,Businesses,200,,,
 us-wy-census-nesd-2024,state,56,Wyoming,3399,Other Miscellaneous Manufacturing,All businesses,,Sales (thousand dollars),9852,,,
@@ -691,7 +691,7 @@ us-wy-census-nesd-2024,state,56,Wyoming,42,Wholesale trade,All businesses,,Busin
 us-wy-census-nesd-2024,state,56,Wyoming,42,Wholesale trade,All businesses,,Sales (thousand dollars),267275,,,
 us-wy-census-nesd-2024,state,56,Wyoming,42,Wholesale trade,Hispanic or Latino,,Businesses,60,,,
 us-wy-census-nesd-2024,state,56,Wyoming,42,Wholesale trade,Hispanic or Latino,,Sales (thousand dollars),9411,,,
-us-wy-census-nesd-2024,state,56,Wyoming,42,Wholesale trade,Equally Hispanic and non-Hispanic,,Businesses,,,,"No figure published, usually because there are very few"
+us-wy-census-nesd-2024,state,56,Wyoming,42,Wholesale trade,Equally Hispanic and non-Hispanic,,Businesses,,,,Not published by the owner
 us-wy-census-nesd-2024,state,56,Wyoming,42,Wholesale trade,Equally Hispanic and non-Hispanic,,Sales (thousand dollars),2028,,,
 us-wy-census-nesd-2024,state,56,Wyoming,42,Wholesale trade,Not Hispanic,,Businesses,950,,,
 us-wy-census-nesd-2024,state,56,Wyoming,42,Wholesale trade,Not Hispanic,,Sales (thousand dollars),135999,,,
@@ -751,7 +751,7 @@ us-wy-census-nesd-2024,state,56,Wyoming,4236,Household Appliances and Electrical
 us-wy-census-nesd-2024,state,56,Wyoming,4236,Household Appliances and Electrical and Electronic Goods Merchant Wholesalers,All businesses,,Sales (thousand dollars),9943,,,
 us-wy-census-nesd-2024,state,56,Wyoming,4236,Household Appliances and Electrical and Electronic Goods Merchant Wholesalers,Hispanic or Latino,,Businesses,,,,Not applicable
 us-wy-census-nesd-2024,state,56,Wyoming,4236,Household Appliances and Electrical and Electronic Goods Merchant Wholesalers,Hispanic or Latino,,Sales (thousand dollars),,,,Not applicable
-us-wy-census-nesd-2024,state,56,Wyoming,4237,"Hardware, and Plumbing and Heating Equipment and Supplies Merchant Wholesalers",All businesses,,Businesses,,,,"No figure published, usually because there are very few"
+us-wy-census-nesd-2024,state,56,Wyoming,4237,"Hardware, and Plumbing and Heating Equipment and Supplies Merchant Wholesalers",All businesses,,Businesses,,,,Not published by the owner
 us-wy-census-nesd-2024,state,56,Wyoming,4237,"Hardware, and Plumbing and Heating Equipment and Supplies Merchant Wholesalers",All businesses,,Sales (thousand dollars),2715,,,
 us-wy-census-nesd-2024,state,56,Wyoming,4238,"Machinery, Equipment, and Supplies Merchant Wholesalers",All businesses,,Businesses,60,,,
 us-wy-census-nesd-2024,state,56,Wyoming,4238,"Machinery, Equipment, and Supplies Merchant Wholesalers",All businesses,,Sales (thousand dollars),13031,,,
@@ -785,11 +785,11 @@ us-wy-census-nesd-2024,state,56,Wyoming,42392,Toy and hobby goods and supplies m
 us-wy-census-nesd-2024,state,56,Wyoming,42392,Toy and hobby goods and supplies merchant wholesalers,Not Hispanic,,Sales (thousand dollars),503,,,
 us-wy-census-nesd-2024,state,56,Wyoming,42392,Toy and hobby goods and supplies merchant wholesalers,White,,Businesses,30,,,
 us-wy-census-nesd-2024,state,56,Wyoming,42392,Toy and hobby goods and supplies merchant wholesalers,White,,Sales (thousand dollars),657,,,
-us-wy-census-nesd-2024,state,56,Wyoming,42393,Recyclable Material Merchant Wholesalers,All businesses,,Businesses,,,,"No figure published, usually because there are very few"
+us-wy-census-nesd-2024,state,56,Wyoming,42393,Recyclable Material Merchant Wholesalers,All businesses,,Businesses,,,,Not published by the owner
 us-wy-census-nesd-2024,state,56,Wyoming,42393,Recyclable Material Merchant Wholesalers,All businesses,,Sales (thousand dollars),511,,,
-us-wy-census-nesd-2024,state,56,Wyoming,42393,Recyclable Material Merchant Wholesalers,Not Hispanic,,Businesses,,,,"No figure published, usually because there are very few"
+us-wy-census-nesd-2024,state,56,Wyoming,42393,Recyclable Material Merchant Wholesalers,Not Hispanic,,Businesses,,,,Not published by the owner
 us-wy-census-nesd-2024,state,56,Wyoming,42393,Recyclable Material Merchant Wholesalers,Not Hispanic,,Sales (thousand dollars),395,,,
-us-wy-census-nesd-2024,state,56,Wyoming,42393,Recyclable Material Merchant Wholesalers,White,,Businesses,,,,"No figure published, usually because there are very few"
+us-wy-census-nesd-2024,state,56,Wyoming,42393,Recyclable Material Merchant Wholesalers,White,,Businesses,,,,Not published by the owner
 us-wy-census-nesd-2024,state,56,Wyoming,42393,Recyclable Material Merchant Wholesalers,White,,Sales (thousand dollars),395,,,
 us-wy-census-nesd-2024,state,56,Wyoming,42394,"Jewelry, Watch, Precious Stone, and Precious Metal Merchant Wholesalers",All businesses,,Businesses,60,,,
 us-wy-census-nesd-2024,state,56,Wyoming,42394,"Jewelry, Watch, Precious Stone, and Precious Metal Merchant Wholesalers",All businesses,,Sales (thousand dollars),15196,,,
@@ -799,13 +799,13 @@ us-wy-census-nesd-2024,state,56,Wyoming,42394,"Jewelry, Watch, Precious Stone, a
 us-wy-census-nesd-2024,state,56,Wyoming,42394,"Jewelry, Watch, Precious Stone, and Precious Metal Merchant Wholesalers",White,,Sales (thousand dollars),12476,,,
 us-wy-census-nesd-2024,state,56,Wyoming,42399,Other Miscellaneous Durable Goods Merchant Wholesalers,All businesses,,Businesses,250,,,
 us-wy-census-nesd-2024,state,56,Wyoming,42399,Other Miscellaneous Durable Goods Merchant Wholesalers,All businesses,,Sales (thousand dollars),57448,,,
-us-wy-census-nesd-2024,state,56,Wyoming,42399,Other Miscellaneous Durable Goods Merchant Wholesalers,Hispanic or Latino,,Businesses,,,,"No figure published, usually because there are very few"
+us-wy-census-nesd-2024,state,56,Wyoming,42399,Other Miscellaneous Durable Goods Merchant Wholesalers,Hispanic or Latino,,Businesses,,,,Not published by the owner
 us-wy-census-nesd-2024,state,56,Wyoming,42399,Other Miscellaneous Durable Goods Merchant Wholesalers,Hispanic or Latino,,Sales (thousand dollars),1723,,,
 us-wy-census-nesd-2024,state,56,Wyoming,42399,Other Miscellaneous Durable Goods Merchant Wholesalers,Not Hispanic,,Businesses,150,,,
 us-wy-census-nesd-2024,state,56,Wyoming,42399,Other Miscellaneous Durable Goods Merchant Wholesalers,Not Hispanic,,Sales (thousand dollars),21066,,,
 us-wy-census-nesd-2024,state,56,Wyoming,42399,Other Miscellaneous Durable Goods Merchant Wholesalers,White,,Businesses,150,,,
 us-wy-census-nesd-2024,state,56,Wyoming,42399,Other Miscellaneous Durable Goods Merchant Wholesalers,White,,Sales (thousand dollars),20924,,,
-us-wy-census-nesd-2024,state,56,Wyoming,42399,Other Miscellaneous Durable Goods Merchant Wholesalers,Asian,,Businesses,,,,"No figure published, usually because there are very few"
+us-wy-census-nesd-2024,state,56,Wyoming,42399,Other Miscellaneous Durable Goods Merchant Wholesalers,Asian,,Businesses,,,,Not published by the owner
 us-wy-census-nesd-2024,state,56,Wyoming,42399,Other Miscellaneous Durable Goods Merchant Wholesalers,Asian,,Sales (thousand dollars),4153,,,
 us-wy-census-nesd-2024,state,56,Wyoming,424,"Merchant Wholesalers, Nondurable Goods",All businesses,,Businesses,500,,,
 us-wy-census-nesd-2024,state,56,Wyoming,424,"Merchant Wholesalers, Nondurable Goods",All businesses,,Sales (thousand dollars),84340,,,
@@ -839,7 +839,7 @@ us-wy-census-nesd-2024,state,56,Wyoming,4243,"Apparel, Piece Goods, and Notions 
 us-wy-census-nesd-2024,state,56,Wyoming,4243,"Apparel, Piece Goods, and Notions Merchant Wholesalers",White,,Sales (thousand dollars),3728,,,
 us-wy-census-nesd-2024,state,56,Wyoming,4244,Grocery and Related Product Merchant Wholesalers,All businesses,,Businesses,80,,,
 us-wy-census-nesd-2024,state,56,Wyoming,4244,Grocery and Related Product Merchant Wholesalers,All businesses,,Sales (thousand dollars),11199,,,
-us-wy-census-nesd-2024,state,56,Wyoming,4244,Grocery and Related Product Merchant Wholesalers,Hispanic or Latino,,Businesses,,,,"No figure published, usually because there are very few"
+us-wy-census-nesd-2024,state,56,Wyoming,4244,Grocery and Related Product Merchant Wholesalers,Hispanic or Latino,,Businesses,,,,Not published by the owner
 us-wy-census-nesd-2024,state,56,Wyoming,4244,Grocery and Related Product Merchant Wholesalers,Hispanic or Latino,,Sales (thousand dollars),1793,,,
 us-wy-census-nesd-2024,state,56,Wyoming,4244,Grocery and Related Product Merchant Wholesalers,Not Hispanic,,Businesses,60,,,
 us-wy-census-nesd-2024,state,56,Wyoming,4244,Grocery and Related Product Merchant Wholesalers,Not Hispanic,,Sales (thousand dollars),8145,,,
@@ -851,7 +851,7 @@ us-wy-census-nesd-2024,state,56,Wyoming,4245,Farm Product Raw Material Merchant 
 us-wy-census-nesd-2024,state,56,Wyoming,4245,Farm Product Raw Material Merchant Wholesalers,Not Hispanic,,Sales (thousand dollars),2285,,,
 us-wy-census-nesd-2024,state,56,Wyoming,4245,Farm Product Raw Material Merchant Wholesalers,White,,Businesses,20,,,
 us-wy-census-nesd-2024,state,56,Wyoming,4245,Farm Product Raw Material Merchant Wholesalers,White,,Sales (thousand dollars),2209,,,
-us-wy-census-nesd-2024,state,56,Wyoming,4246,Chemical and Allied Products Merchant Wholesalers,All businesses,,Businesses,,,,"No figure published, usually because there are very few"
+us-wy-census-nesd-2024,state,56,Wyoming,4246,Chemical and Allied Products Merchant Wholesalers,All businesses,,Businesses,,,,Not published by the owner
 us-wy-census-nesd-2024,state,56,Wyoming,4246,Chemical and Allied Products Merchant Wholesalers,All businesses,,Sales (thousand dollars),6755,,,
 us-wy-census-nesd-2024,state,56,Wyoming,4247,Petroleum and Petroleum Products Merchant Wholesalers,All businesses,,Businesses,20,,,
 us-wy-census-nesd-2024,state,56,Wyoming,4247,Petroleum and Petroleum Products Merchant Wholesalers,All businesses,,Sales (thousand dollars),6617,,,
@@ -867,13 +867,13 @@ us-wy-census-nesd-2024,state,56,Wyoming,4248,"Beer, Wine, and Distilled Alcoholi
 us-wy-census-nesd-2024,state,56,Wyoming,4248,"Beer, Wine, and Distilled Alcoholic Beverage Merchant Wholesalers",White,,Sales (thousand dollars),1429,,,
 us-wy-census-nesd-2024,state,56,Wyoming,4249,Miscellaneous Nondurable Goods Merchant Wholesalers,All businesses,,Businesses,250,,,
 us-wy-census-nesd-2024,state,56,Wyoming,4249,Miscellaneous Nondurable Goods Merchant Wholesalers,All businesses,,Sales (thousand dollars),36372,,,
-us-wy-census-nesd-2024,state,56,Wyoming,4249,Miscellaneous Nondurable Goods Merchant Wholesalers,Hispanic or Latino,,Businesses,,,,"No figure published, usually because there are very few"
+us-wy-census-nesd-2024,state,56,Wyoming,4249,Miscellaneous Nondurable Goods Merchant Wholesalers,Hispanic or Latino,,Businesses,,,,Not published by the owner
 us-wy-census-nesd-2024,state,56,Wyoming,4249,Miscellaneous Nondurable Goods Merchant Wholesalers,Hispanic or Latino,,Sales (thousand dollars),853,,,
 us-wy-census-nesd-2024,state,56,Wyoming,4249,Miscellaneous Nondurable Goods Merchant Wholesalers,Not Hispanic,,Businesses,150,,,
 us-wy-census-nesd-2024,state,56,Wyoming,4249,Miscellaneous Nondurable Goods Merchant Wholesalers,Not Hispanic,,Sales (thousand dollars),22462,,,
 us-wy-census-nesd-2024,state,56,Wyoming,4249,Miscellaneous Nondurable Goods Merchant Wholesalers,White,,Businesses,150,,,
 us-wy-census-nesd-2024,state,56,Wyoming,4249,Miscellaneous Nondurable Goods Merchant Wholesalers,White,,Sales (thousand dollars),18971,,,
-us-wy-census-nesd-2024,state,56,Wyoming,4249,Miscellaneous Nondurable Goods Merchant Wholesalers,Asian,,Businesses,,,,"No figure published, usually because there are very few"
+us-wy-census-nesd-2024,state,56,Wyoming,4249,Miscellaneous Nondurable Goods Merchant Wholesalers,Asian,,Businesses,,,,Not published by the owner
 us-wy-census-nesd-2024,state,56,Wyoming,4249,Miscellaneous Nondurable Goods Merchant Wholesalers,Asian,,Sales (thousand dollars),4380,,,
 us-wy-census-nesd-2024,state,56,Wyoming,42491,Farm Supplies Merchant Wholesalers,All businesses,,Businesses,20,,,
 us-wy-census-nesd-2024,state,56,Wyoming,42491,Farm Supplies Merchant Wholesalers,All businesses,,Sales (thousand dollars),2989,,,
@@ -965,11 +965,11 @@ us-wy-census-nesd-2024,state,56,Wyoming,4412,Other motor vehicle dealers,Not His
 us-wy-census-nesd-2024,state,56,Wyoming,4412,Other motor vehicle dealers,Not Hispanic,,Sales (thousand dollars),1389,,,
 us-wy-census-nesd-2024,state,56,Wyoming,4412,Other motor vehicle dealers,White,,Businesses,30,,,
 us-wy-census-nesd-2024,state,56,Wyoming,4412,Other motor vehicle dealers,White,,Sales (thousand dollars),1457,,,
-us-wy-census-nesd-2024,state,56,Wyoming,44121,Recreational Vehicle Dealers,All businesses,,Businesses,,,,"No figure published, usually because there are very few"
+us-wy-census-nesd-2024,state,56,Wyoming,44121,Recreational Vehicle Dealers,All businesses,,Businesses,,,,Not published by the owner
 us-wy-census-nesd-2024,state,56,Wyoming,44121,Recreational Vehicle Dealers,All businesses,,Sales (thousand dollars),948,,,
-us-wy-census-nesd-2024,state,56,Wyoming,44121,Recreational Vehicle Dealers,Not Hispanic,,Businesses,,,,"No figure published, usually because there are very few"
+us-wy-census-nesd-2024,state,56,Wyoming,44121,Recreational Vehicle Dealers,Not Hispanic,,Businesses,,,,Not published by the owner
 us-wy-census-nesd-2024,state,56,Wyoming,44121,Recreational Vehicle Dealers,Not Hispanic,,Sales (thousand dollars),793,,,
-us-wy-census-nesd-2024,state,56,Wyoming,44121,Recreational Vehicle Dealers,White,,Businesses,,,,"No figure published, usually because there are very few"
+us-wy-census-nesd-2024,state,56,Wyoming,44121,Recreational Vehicle Dealers,White,,Businesses,,,,Not published by the owner
 us-wy-census-nesd-2024,state,56,Wyoming,44121,Recreational Vehicle Dealers,White,,Sales (thousand dollars),936,,,
 us-wy-census-nesd-2024,state,56,Wyoming,44122,"Motorcycle, Boat, and Other Motor Vehicle Dealers",All businesses,,Businesses,20,,,
 us-wy-census-nesd-2024,state,56,Wyoming,44122,"Motorcycle, Boat, and Other Motor Vehicle Dealers",All businesses,,Sales (thousand dollars),596,,,
@@ -985,7 +985,7 @@ us-wy-census-nesd-2024,state,56,Wyoming,441227,"Motorcycle, ATV, and All Other M
 us-wy-census-nesd-2024,state,56,Wyoming,441227,"Motorcycle, ATV, and All Other Motor Vehicle Dealers",Hispanic or Latino,,Sales (thousand dollars),,,,Not applicable
 us-wy-census-nesd-2024,state,56,Wyoming,441227,"Motorcycle, ATV, and All Other Motor Vehicle Dealers",Not Hispanic,,Businesses,20,,,
 us-wy-census-nesd-2024,state,56,Wyoming,441227,"Motorcycle, ATV, and All Other Motor Vehicle Dealers",Not Hispanic,,Sales (thousand dollars),589,,,
-us-wy-census-nesd-2024,state,56,Wyoming,441227,"Motorcycle, ATV, and All Other Motor Vehicle Dealers",White,,Businesses,,,,"No figure published, usually because there are very few"
+us-wy-census-nesd-2024,state,56,Wyoming,441227,"Motorcycle, ATV, and All Other Motor Vehicle Dealers",White,,Businesses,,,,Not published by the owner
 us-wy-census-nesd-2024,state,56,Wyoming,441227,"Motorcycle, ATV, and All Other Motor Vehicle Dealers",White,,Sales (thousand dollars),514,,,
 us-wy-census-nesd-2024,state,56,Wyoming,4413,"Automotive Parts, Accessories, and Tire Retailers",All businesses,,Businesses,100,,,
 us-wy-census-nesd-2024,state,56,Wyoming,4413,"Automotive Parts, Accessories, and Tire Retailers",All businesses,,Sales (thousand dollars),20465,,,
@@ -1009,7 +1009,7 @@ us-wy-census-nesd-2024,state,56,Wyoming,4441,Building material and supplies deal
 us-wy-census-nesd-2024,state,56,Wyoming,4441,Building material and supplies dealers,Not Hispanic,,Sales (thousand dollars),4954,,,
 us-wy-census-nesd-2024,state,56,Wyoming,4441,Building material and supplies dealers,White,,Businesses,40,,,
 us-wy-census-nesd-2024,state,56,Wyoming,4441,Building material and supplies dealers,White,,Sales (thousand dollars),4997,,,
-us-wy-census-nesd-2024,state,56,Wyoming,44414,Hardware Retailers,All businesses,,Businesses,,,,"No figure published, usually because there are very few"
+us-wy-census-nesd-2024,state,56,Wyoming,44414,Hardware Retailers,All businesses,,Businesses,,,,Not published by the owner
 us-wy-census-nesd-2024,state,56,Wyoming,44414,Hardware Retailers,All businesses,,Sales (thousand dollars),667,,,
 us-wy-census-nesd-2024,state,56,Wyoming,44414,Hardware Retailers,Asian,,Businesses,,,,Not applicable
 us-wy-census-nesd-2024,state,56,Wyoming,44414,Hardware Retailers,Asian,,Sales (thousand dollars),,,,Not applicable
@@ -1035,7 +1035,7 @@ us-wy-census-nesd-2024,state,56,Wyoming,445,Food and Beverage Retailers,Not Hisp
 us-wy-census-nesd-2024,state,56,Wyoming,445,Food and Beverage Retailers,Not Hispanic,,Sales (thousand dollars),18045,,,
 us-wy-census-nesd-2024,state,56,Wyoming,445,Food and Beverage Retailers,White,,Businesses,300,,,
 us-wy-census-nesd-2024,state,56,Wyoming,445,Food and Beverage Retailers,White,,Sales (thousand dollars),15954,,,
-us-wy-census-nesd-2024,state,56,Wyoming,445,Food and Beverage Retailers,Asian,,Businesses,,,,"No figure published, usually because there are very few"
+us-wy-census-nesd-2024,state,56,Wyoming,445,Food and Beverage Retailers,Asian,,Businesses,,,,Not published by the owner
 us-wy-census-nesd-2024,state,56,Wyoming,445,Food and Beverage Retailers,Asian,,Sales (thousand dollars),4091,,,
 us-wy-census-nesd-2024,state,56,Wyoming,4451,Grocery and Convenience Retailers,All businesses,,Businesses,100,,,
 us-wy-census-nesd-2024,state,56,Wyoming,4451,Grocery and Convenience Retailers,All businesses,,Sales (thousand dollars),7115,,,
@@ -1069,13 +1069,13 @@ us-wy-census-nesd-2024,state,56,Wyoming,44523,Fruit and Vegetable Retailers,Not 
 us-wy-census-nesd-2024,state,56,Wyoming,44523,Fruit and Vegetable Retailers,Not Hispanic,,Sales (thousand dollars),345,,,
 us-wy-census-nesd-2024,state,56,Wyoming,44523,Fruit and Vegetable Retailers,White,,Businesses,30,,,
 us-wy-census-nesd-2024,state,56,Wyoming,44523,Fruit and Vegetable Retailers,White,,Sales (thousand dollars),349,,,
-us-wy-census-nesd-2024,state,56,Wyoming,44524,Meat Retailers,All businesses,,Businesses,,,,"No figure published, usually because there are very few"
+us-wy-census-nesd-2024,state,56,Wyoming,44524,Meat Retailers,All businesses,,Businesses,,,,Not published by the owner
 us-wy-census-nesd-2024,state,56,Wyoming,44524,Meat Retailers,All businesses,,Sales (thousand dollars),2432,,,
 us-wy-census-nesd-2024,state,56,Wyoming,44524,Meat Retailers,Hispanic or Latino,,Businesses,,,,Not applicable
 us-wy-census-nesd-2024,state,56,Wyoming,44524,Meat Retailers,Hispanic or Latino,,Sales (thousand dollars),,,,Not applicable
-us-wy-census-nesd-2024,state,56,Wyoming,44524,Meat Retailers,Not Hispanic,,Businesses,,,,"No figure published, usually because there are very few"
+us-wy-census-nesd-2024,state,56,Wyoming,44524,Meat Retailers,Not Hispanic,,Businesses,,,,Not published by the owner
 us-wy-census-nesd-2024,state,56,Wyoming,44524,Meat Retailers,Not Hispanic,,Sales (thousand dollars),2432,,,
-us-wy-census-nesd-2024,state,56,Wyoming,44524,Meat Retailers,White,,Businesses,,,,"No figure published, usually because there are very few"
+us-wy-census-nesd-2024,state,56,Wyoming,44524,Meat Retailers,White,,Businesses,,,,Not published by the owner
 us-wy-census-nesd-2024,state,56,Wyoming,44524,Meat Retailers,White,,Sales (thousand dollars),768,,,
 us-wy-census-nesd-2024,state,56,Wyoming,44529,Other Specialty Food Retailers,All businesses,,Businesses,200,,,
 us-wy-census-nesd-2024,state,56,Wyoming,44529,Other Specialty Food Retailers,All businesses,,Sales (thousand dollars),14150,,,
@@ -1085,13 +1085,13 @@ us-wy-census-nesd-2024,state,56,Wyoming,44529,Other Specialty Food Retailers,Not
 us-wy-census-nesd-2024,state,56,Wyoming,44529,Other Specialty Food Retailers,Not Hispanic,,Sales (thousand dollars),8283,,,
 us-wy-census-nesd-2024,state,56,Wyoming,44529,Other Specialty Food Retailers,White,,Businesses,200,,,
 us-wy-census-nesd-2024,state,56,Wyoming,44529,Other Specialty Food Retailers,White,,Sales (thousand dollars),8835,,,
-us-wy-census-nesd-2024,state,56,Wyoming,4453,"Beer, Wine, and Liquor Retailers",All businesses,,Businesses,,,,"No figure published, usually because there are very few"
+us-wy-census-nesd-2024,state,56,Wyoming,4453,"Beer, Wine, and Liquor Retailers",All businesses,,Businesses,,,,Not published by the owner
 us-wy-census-nesd-2024,state,56,Wyoming,4453,"Beer, Wine, and Liquor Retailers",All businesses,,Sales (thousand dollars),1799,,,
-us-wy-census-nesd-2024,state,56,Wyoming,44532,"Beer, Wine, and Liquor Retailers",All businesses,,Businesses,,,,"No figure published, usually because there are very few"
+us-wy-census-nesd-2024,state,56,Wyoming,44532,"Beer, Wine, and Liquor Retailers",All businesses,,Businesses,,,,Not published by the owner
 us-wy-census-nesd-2024,state,56,Wyoming,44532,"Beer, Wine, and Liquor Retailers",All businesses,,Sales (thousand dollars),1799,,,
 us-wy-census-nesd-2024,state,56,Wyoming,449,"Furniture, Home Furnishings, Electronics, and Appliance Retailers",All businesses,,Businesses,250,,,
 us-wy-census-nesd-2024,state,56,Wyoming,449,"Furniture, Home Furnishings, Electronics, and Appliance Retailers",All businesses,,Sales (thousand dollars),50248,,,
-us-wy-census-nesd-2024,state,56,Wyoming,449,"Furniture, Home Furnishings, Electronics, and Appliance Retailers",Hispanic or Latino,,Businesses,,,,"No figure published, usually because there are very few"
+us-wy-census-nesd-2024,state,56,Wyoming,449,"Furniture, Home Furnishings, Electronics, and Appliance Retailers",Hispanic or Latino,,Businesses,,,,Not published by the owner
 us-wy-census-nesd-2024,state,56,Wyoming,449,"Furniture, Home Furnishings, Electronics, and Appliance Retailers",Hispanic or Latino,,Sales (thousand dollars),859,,,
 us-wy-census-nesd-2024,state,56,Wyoming,449,"Furniture, Home Furnishings, Electronics, and Appliance Retailers",Equally Hispanic and non-Hispanic,,Businesses,,,,Not applicable
 us-wy-census-nesd-2024,state,56,Wyoming,449,"Furniture, Home Furnishings, Electronics, and Appliance Retailers",Equally Hispanic and non-Hispanic,,Sales (thousand dollars),,,,Not applicable
@@ -1099,11 +1099,11 @@ us-wy-census-nesd-2024,state,56,Wyoming,449,"Furniture, Home Furnishings, Electr
 us-wy-census-nesd-2024,state,56,Wyoming,449,"Furniture, Home Furnishings, Electronics, and Appliance Retailers",Not Hispanic,,Sales (thousand dollars),22692,,,
 us-wy-census-nesd-2024,state,56,Wyoming,449,"Furniture, Home Furnishings, Electronics, and Appliance Retailers",White,,Businesses,200,,,
 us-wy-census-nesd-2024,state,56,Wyoming,449,"Furniture, Home Furnishings, Electronics, and Appliance Retailers",White,,Sales (thousand dollars),17106,,,
-us-wy-census-nesd-2024,state,56,Wyoming,449,"Furniture, Home Furnishings, Electronics, and Appliance Retailers",Asian,,Businesses,,,,"No figure published, usually because there are very few"
+us-wy-census-nesd-2024,state,56,Wyoming,449,"Furniture, Home Furnishings, Electronics, and Appliance Retailers",Asian,,Businesses,,,,Not published by the owner
 us-wy-census-nesd-2024,state,56,Wyoming,449,"Furniture, Home Furnishings, Electronics, and Appliance Retailers",Asian,,Sales (thousand dollars),5989,,,
 us-wy-census-nesd-2024,state,56,Wyoming,4491,Furniture and Home Furnishings Retailers,All businesses,,Businesses,150,,,
 us-wy-census-nesd-2024,state,56,Wyoming,4491,Furniture and Home Furnishings Retailers,All businesses,,Sales (thousand dollars),23167,,,
-us-wy-census-nesd-2024,state,56,Wyoming,4491,Furniture and Home Furnishings Retailers,Hispanic or Latino,,Businesses,,,,"No figure published, usually because there are very few"
+us-wy-census-nesd-2024,state,56,Wyoming,4491,Furniture and Home Furnishings Retailers,Hispanic or Latino,,Businesses,,,,Not published by the owner
 us-wy-census-nesd-2024,state,56,Wyoming,4491,Furniture and Home Furnishings Retailers,Hispanic or Latino,,Sales (thousand dollars),788,,,
 us-wy-census-nesd-2024,state,56,Wyoming,4491,Furniture and Home Furnishings Retailers,Equally Hispanic and non-Hispanic,,Businesses,,,,Not applicable
 us-wy-census-nesd-2024,state,56,Wyoming,4491,Furniture and Home Furnishings Retailers,Equally Hispanic and non-Hispanic,,Sales (thousand dollars),,,,Not applicable
@@ -1147,7 +1147,7 @@ us-wy-census-nesd-2024,state,56,Wyoming,455,General Merchandise Retailers,Not Hi
 us-wy-census-nesd-2024,state,56,Wyoming,455,General Merchandise Retailers,Not Hispanic,,Sales (thousand dollars),43579,,,
 us-wy-census-nesd-2024,state,56,Wyoming,455,General Merchandise Retailers,White,,Businesses,350,,,
 us-wy-census-nesd-2024,state,56,Wyoming,455,General Merchandise Retailers,White,,Sales (thousand dollars),37049,,,
-us-wy-census-nesd-2024,state,56,Wyoming,455,General Merchandise Retailers,Black or African American,,Businesses,,,,"No figure published, usually because there are very few"
+us-wy-census-nesd-2024,state,56,Wyoming,455,General Merchandise Retailers,Black or African American,,Businesses,,,,Not published by the owner
 us-wy-census-nesd-2024,state,56,Wyoming,455,General Merchandise Retailers,Black or African American,,Sales (thousand dollars),110,,,
 us-wy-census-nesd-2024,state,56,Wyoming,455,General Merchandise Retailers,Asian,,Businesses,30,,,
 us-wy-census-nesd-2024,state,56,Wyoming,455,General Merchandise Retailers,Asian,,Sales (thousand dollars),4326,,,
@@ -1161,9 +1161,9 @@ us-wy-census-nesd-2024,state,56,Wyoming,456,Health and Personal Care Retailers,N
 us-wy-census-nesd-2024,state,56,Wyoming,456,Health and Personal Care Retailers,Not Hispanic,,Sales (thousand dollars),39245,,,
 us-wy-census-nesd-2024,state,56,Wyoming,456,Health and Personal Care Retailers,White,,Businesses,700,,,
 us-wy-census-nesd-2024,state,56,Wyoming,456,Health and Personal Care Retailers,White,,Sales (thousand dollars),32564,,,
-us-wy-census-nesd-2024,state,56,Wyoming,456,Health and Personal Care Retailers,Black or African American,,Businesses,,,,"No figure published, usually because there are very few"
+us-wy-census-nesd-2024,state,56,Wyoming,456,Health and Personal Care Retailers,Black or African American,,Businesses,,,,Not published by the owner
 us-wy-census-nesd-2024,state,56,Wyoming,456,Health and Personal Care Retailers,Black or African American,,Sales (thousand dollars),826,,,
-us-wy-census-nesd-2024,state,56,Wyoming,456,Health and Personal Care Retailers,American Indian and Alaska Native,,Businesses,,,,"No figure published, usually because there are very few"
+us-wy-census-nesd-2024,state,56,Wyoming,456,Health and Personal Care Retailers,American Indian and Alaska Native,,Businesses,,,,Not published by the owner
 us-wy-census-nesd-2024,state,56,Wyoming,456,Health and Personal Care Retailers,American Indian and Alaska Native,,Sales (thousand dollars),93,,,
 us-wy-census-nesd-2024,state,56,Wyoming,456,Health and Personal Care Retailers,Asian,,Businesses,30,,,
 us-wy-census-nesd-2024,state,56,Wyoming,456,Health and Personal Care Retailers,Asian,,Sales (thousand dollars),6447,,,
@@ -1175,9 +1175,9 @@ us-wy-census-nesd-2024,state,56,Wyoming,4561,Health and Personal Care Retailers,
 us-wy-census-nesd-2024,state,56,Wyoming,4561,Health and Personal Care Retailers,Not Hispanic,,Sales (thousand dollars),39245,,,
 us-wy-census-nesd-2024,state,56,Wyoming,4561,Health and Personal Care Retailers,White,,Businesses,700,,,
 us-wy-census-nesd-2024,state,56,Wyoming,4561,Health and Personal Care Retailers,White,,Sales (thousand dollars),32564,,,
-us-wy-census-nesd-2024,state,56,Wyoming,4561,Health and Personal Care Retailers,Black or African American,,Businesses,,,,"No figure published, usually because there are very few"
+us-wy-census-nesd-2024,state,56,Wyoming,4561,Health and Personal Care Retailers,Black or African American,,Businesses,,,,Not published by the owner
 us-wy-census-nesd-2024,state,56,Wyoming,4561,Health and Personal Care Retailers,Black or African American,,Sales (thousand dollars),826,,,
-us-wy-census-nesd-2024,state,56,Wyoming,4561,Health and Personal Care Retailers,American Indian and Alaska Native,,Businesses,,,,"No figure published, usually because there are very few"
+us-wy-census-nesd-2024,state,56,Wyoming,4561,Health and Personal Care Retailers,American Indian and Alaska Native,,Businesses,,,,Not published by the owner
 us-wy-census-nesd-2024,state,56,Wyoming,4561,Health and Personal Care Retailers,American Indian and Alaska Native,,Sales (thousand dollars),93,,,
 us-wy-census-nesd-2024,state,56,Wyoming,4561,Health and Personal Care Retailers,Asian,,Businesses,30,,,
 us-wy-census-nesd-2024,state,56,Wyoming,4561,Health and Personal Care Retailers,Asian,,Sales (thousand dollars),6447,,,
@@ -1195,7 +1195,7 @@ us-wy-census-nesd-2024,state,56,Wyoming,45612,"Cosmetics, Beauty Supplies, and P
 us-wy-census-nesd-2024,state,56,Wyoming,45612,"Cosmetics, Beauty Supplies, and Perfume Retailers",Not Hispanic,,Sales (thousand dollars),8846,,,
 us-wy-census-nesd-2024,state,56,Wyoming,45612,"Cosmetics, Beauty Supplies, and Perfume Retailers",White,,Businesses,350,,,
 us-wy-census-nesd-2024,state,56,Wyoming,45612,"Cosmetics, Beauty Supplies, and Perfume Retailers",White,,Sales (thousand dollars),7174,,,
-us-wy-census-nesd-2024,state,56,Wyoming,45612,"Cosmetics, Beauty Supplies, and Perfume Retailers",Asian,,Businesses,,,,"No figure published, usually because there are very few"
+us-wy-census-nesd-2024,state,56,Wyoming,45612,"Cosmetics, Beauty Supplies, and Perfume Retailers",Asian,,Businesses,,,,Not published by the owner
 us-wy-census-nesd-2024,state,56,Wyoming,45612,"Cosmetics, Beauty Supplies, and Perfume Retailers",Asian,,Sales (thousand dollars),1828,,,
 us-wy-census-nesd-2024,state,56,Wyoming,45619,Other Health and Personal Care Retailers,All businesses,,Businesses,450,,,
 us-wy-census-nesd-2024,state,56,Wyoming,45619,Other Health and Personal Care Retailers,All businesses,,Sales (thousand dollars),76231,,,
@@ -1219,11 +1219,11 @@ us-wy-census-nesd-2024,state,56,Wyoming,457,Gasoline Stations and Fuel Dealers,B
 us-wy-census-nesd-2024,state,56,Wyoming,457,Gasoline Stations and Fuel Dealers,Black or African American,,Sales (thousand dollars),,,,Not applicable
 us-wy-census-nesd-2024,state,56,Wyoming,457,Gasoline Stations and Fuel Dealers,Asian,,Businesses,,,,Not applicable
 us-wy-census-nesd-2024,state,56,Wyoming,457,Gasoline Stations and Fuel Dealers,Asian,,Sales (thousand dollars),,,,Not applicable
-us-wy-census-nesd-2024,state,56,Wyoming,4571,Gasoline Stations,All businesses,,Businesses,,,,"No figure published, usually because there are very few"
+us-wy-census-nesd-2024,state,56,Wyoming,4571,Gasoline Stations,All businesses,,Businesses,,,,Not published by the owner
 us-wy-census-nesd-2024,state,56,Wyoming,4571,Gasoline Stations,All businesses,,Sales (thousand dollars),4606,,,
 us-wy-census-nesd-2024,state,56,Wyoming,4571,Gasoline Stations,Equally Hispanic and non-Hispanic,,Businesses,,,,Not applicable
 us-wy-census-nesd-2024,state,56,Wyoming,4571,Gasoline Stations,Equally Hispanic and non-Hispanic,,Sales (thousand dollars),,,,Not applicable
-us-wy-census-nesd-2024,state,56,Wyoming,4571,Gasoline Stations,White,,Businesses,,,,"No figure published, usually because there are very few"
+us-wy-census-nesd-2024,state,56,Wyoming,4571,Gasoline Stations,White,,Businesses,,,,Not published by the owner
 us-wy-census-nesd-2024,state,56,Wyoming,4571,Gasoline Stations,White,,Sales (thousand dollars),3099,,,
 us-wy-census-nesd-2024,state,56,Wyoming,4571,Gasoline Stations,Black or African American,,Businesses,,,,Not applicable
 us-wy-census-nesd-2024,state,56,Wyoming,4571,Gasoline Stations,Black or African American,,Sales (thousand dollars),,,,Not applicable
@@ -1231,13 +1231,13 @@ us-wy-census-nesd-2024,state,56,Wyoming,4571,Gasoline Stations,Asian,,Businesses
 us-wy-census-nesd-2024,state,56,Wyoming,4571,Gasoline Stations,Asian,,Sales (thousand dollars),,,,Not applicable
 us-wy-census-nesd-2024,state,56,Wyoming,4572,Fuel Dealers,All businesses,,Businesses,20,,,
 us-wy-census-nesd-2024,state,56,Wyoming,4572,Fuel Dealers,All businesses,,Sales (thousand dollars),1301,,,
-us-wy-census-nesd-2024,state,56,Wyoming,4572,Fuel Dealers,Not Hispanic,,Businesses,,,,"No figure published, usually because there are very few"
+us-wy-census-nesd-2024,state,56,Wyoming,4572,Fuel Dealers,Not Hispanic,,Businesses,,,,Not published by the owner
 us-wy-census-nesd-2024,state,56,Wyoming,4572,Fuel Dealers,Not Hispanic,,Sales (thousand dollars),1151,,,
 us-wy-census-nesd-2024,state,56,Wyoming,4572,Fuel Dealers,White,,Businesses,20,,,
 us-wy-census-nesd-2024,state,56,Wyoming,4572,Fuel Dealers,White,,Sales (thousand dollars),1301,,,
 us-wy-census-nesd-2024,state,56,Wyoming,45721,Fuel Dealers,All businesses,,Businesses,20,,,
 us-wy-census-nesd-2024,state,56,Wyoming,45721,Fuel Dealers,All businesses,,Sales (thousand dollars),1301,,,
-us-wy-census-nesd-2024,state,56,Wyoming,45721,Fuel Dealers,Not Hispanic,,Businesses,,,,"No figure published, usually because there are very few"
+us-wy-census-nesd-2024,state,56,Wyoming,45721,Fuel Dealers,Not Hispanic,,Businesses,,,,Not published by the owner
 us-wy-census-nesd-2024,state,56,Wyoming,45721,Fuel Dealers,Not Hispanic,,Sales (thousand dollars),1151,,,
 us-wy-census-nesd-2024,state,56,Wyoming,45721,Fuel Dealers,White,,Businesses,20,,,
 us-wy-census-nesd-2024,state,56,Wyoming,45721,Fuel Dealers,White,,Sales (thousand dollars),1301,,,
@@ -1249,9 +1249,9 @@ us-wy-census-nesd-2024,state,56,Wyoming,458,"Clothing, Clothing Accessories, Sho
 us-wy-census-nesd-2024,state,56,Wyoming,458,"Clothing, Clothing Accessories, Shoe, and Jewelry Retailers",Not Hispanic,,Sales (thousand dollars),35553,,,
 us-wy-census-nesd-2024,state,56,Wyoming,458,"Clothing, Clothing Accessories, Shoe, and Jewelry Retailers",White,,Businesses,500,,,
 us-wy-census-nesd-2024,state,56,Wyoming,458,"Clothing, Clothing Accessories, Shoe, and Jewelry Retailers",White,,Sales (thousand dollars),35028,,,
-us-wy-census-nesd-2024,state,56,Wyoming,458,"Clothing, Clothing Accessories, Shoe, and Jewelry Retailers",Black or African American,,Businesses,,,,"No figure published, usually because there are very few"
+us-wy-census-nesd-2024,state,56,Wyoming,458,"Clothing, Clothing Accessories, Shoe, and Jewelry Retailers",Black or African American,,Businesses,,,,Not published by the owner
 us-wy-census-nesd-2024,state,56,Wyoming,458,"Clothing, Clothing Accessories, Shoe, and Jewelry Retailers",Black or African American,,Sales (thousand dollars),1288,,,
-us-wy-census-nesd-2024,state,56,Wyoming,458,"Clothing, Clothing Accessories, Shoe, and Jewelry Retailers",American Indian and Alaska Native,,Businesses,,,,"No figure published, usually because there are very few"
+us-wy-census-nesd-2024,state,56,Wyoming,458,"Clothing, Clothing Accessories, Shoe, and Jewelry Retailers",American Indian and Alaska Native,,Businesses,,,,Not published by the owner
 us-wy-census-nesd-2024,state,56,Wyoming,458,"Clothing, Clothing Accessories, Shoe, and Jewelry Retailers",American Indian and Alaska Native,,Sales (thousand dollars),321,,,
 us-wy-census-nesd-2024,state,56,Wyoming,458,"Clothing, Clothing Accessories, Shoe, and Jewelry Retailers",Asian,,Businesses,20,,,
 us-wy-census-nesd-2024,state,56,Wyoming,458,"Clothing, Clothing Accessories, Shoe, and Jewelry Retailers",Asian,,Sales (thousand dollars),1312,,,
@@ -1275,9 +1275,9 @@ us-wy-census-nesd-2024,state,56,Wyoming,45811,Clothing and Clothing Accessories 
 us-wy-census-nesd-2024,state,56,Wyoming,45811,Clothing and Clothing Accessories Retailers,White,,Sales (thousand dollars),24525,,,
 us-wy-census-nesd-2024,state,56,Wyoming,45811,Clothing and Clothing Accessories Retailers,Asian,,Businesses,20,,,
 us-wy-census-nesd-2024,state,56,Wyoming,45811,Clothing and Clothing Accessories Retailers,Asian,,Sales (thousand dollars),324,,,
-us-wy-census-nesd-2024,state,56,Wyoming,4582,Shoe Retailers,All businesses,,Businesses,,,,"No figure published, usually because there are very few"
+us-wy-census-nesd-2024,state,56,Wyoming,4582,Shoe Retailers,All businesses,,Businesses,,,,Not published by the owner
 us-wy-census-nesd-2024,state,56,Wyoming,4582,Shoe Retailers,All businesses,,Sales (thousand dollars),9371,,,
-us-wy-census-nesd-2024,state,56,Wyoming,45821,Shoe Retailers,All businesses,,Businesses,,,,"No figure published, usually because there are very few"
+us-wy-census-nesd-2024,state,56,Wyoming,45821,Shoe Retailers,All businesses,,Businesses,,,,Not published by the owner
 us-wy-census-nesd-2024,state,56,Wyoming,45821,Shoe Retailers,All businesses,,Sales (thousand dollars),9371,,,
 us-wy-census-nesd-2024,state,56,Wyoming,4583,"Jewelry, Luggage, and Leather Goods Retailers",All businesses,,Businesses,150,,,
 us-wy-census-nesd-2024,state,56,Wyoming,4583,"Jewelry, Luggage, and Leather Goods Retailers",All businesses,,Sales (thousand dollars),17080,,,
@@ -1293,9 +1293,9 @@ us-wy-census-nesd-2024,state,56,Wyoming,45831,Jewelry Retailers,White,,Businesse
 us-wy-census-nesd-2024,state,56,Wyoming,45831,Jewelry Retailers,White,,Sales (thousand dollars),7406,,,
 us-wy-census-nesd-2024,state,56,Wyoming,45832,Luggage and Leather Goods Retailers,All businesses,,Businesses,20,,,
 us-wy-census-nesd-2024,state,56,Wyoming,45832,Luggage and Leather Goods Retailers,All businesses,,Sales (thousand dollars),3164,,,
-us-wy-census-nesd-2024,state,56,Wyoming,45832,Luggage and Leather Goods Retailers,Not Hispanic,,Businesses,,,,"No figure published, usually because there are very few"
+us-wy-census-nesd-2024,state,56,Wyoming,45832,Luggage and Leather Goods Retailers,Not Hispanic,,Businesses,,,,Not published by the owner
 us-wy-census-nesd-2024,state,56,Wyoming,45832,Luggage and Leather Goods Retailers,Not Hispanic,,Sales (thousand dollars),1517,,,
-us-wy-census-nesd-2024,state,56,Wyoming,45832,Luggage and Leather Goods Retailers,White,,Businesses,,,,"No figure published, usually because there are very few"
+us-wy-census-nesd-2024,state,56,Wyoming,45832,Luggage and Leather Goods Retailers,White,,Businesses,,,,Not published by the owner
 us-wy-census-nesd-2024,state,56,Wyoming,45832,Luggage and Leather Goods Retailers,White,,Sales (thousand dollars),1073,,,
 us-wy-census-nesd-2024,state,56,Wyoming,459,"Sporting Goods, Hobby, Musical Instrument, Book, and Miscellaneous Retailers",All businesses,,Businesses,2400,,,
 us-wy-census-nesd-2024,state,56,Wyoming,459,"Sporting Goods, Hobby, Musical Instrument, Book, and Miscellaneous Retailers",All businesses,,Sales (thousand dollars),360860,,,
@@ -1389,9 +1389,9 @@ us-wy-census-nesd-2024,state,56,Wyoming,4594,"Office Supplies, Stationery, and G
 us-wy-census-nesd-2024,state,56,Wyoming,4594,"Office Supplies, Stationery, and Gift Retailers",White,,Sales (thousand dollars),14367,,,
 us-wy-census-nesd-2024,state,56,Wyoming,45941,Office Supplies and Stationery Retailers,All businesses,,Businesses,20,,,
 us-wy-census-nesd-2024,state,56,Wyoming,45941,Office Supplies and Stationery Retailers,All businesses,,Sales (thousand dollars),1494,,,
-us-wy-census-nesd-2024,state,56,Wyoming,45941,Office Supplies and Stationery Retailers,Not Hispanic,,Businesses,,,,"No figure published, usually because there are very few"
+us-wy-census-nesd-2024,state,56,Wyoming,45941,Office Supplies and Stationery Retailers,Not Hispanic,,Businesses,,,,Not published by the owner
 us-wy-census-nesd-2024,state,56,Wyoming,45941,Office Supplies and Stationery Retailers,Not Hispanic,,Sales (thousand dollars),1185,,,
-us-wy-census-nesd-2024,state,56,Wyoming,45941,Office Supplies and Stationery Retailers,White,,Businesses,,,,"No figure published, usually because there are very few"
+us-wy-census-nesd-2024,state,56,Wyoming,45941,Office Supplies and Stationery Retailers,White,,Businesses,,,,Not published by the owner
 us-wy-census-nesd-2024,state,56,Wyoming,45941,Office Supplies and Stationery Retailers,White,,Sales (thousand dollars),288,,,
 us-wy-census-nesd-2024,state,56,Wyoming,45942,"Gift, Novelty, and Souvenir Retailers",All businesses,,Businesses,350,,,
 us-wy-census-nesd-2024,state,56,Wyoming,45942,"Gift, Novelty, and Souvenir Retailers",All businesses,,Sales (thousand dollars),19593,,,
@@ -1473,7 +1473,7 @@ us-wy-census-nesd-2024,state,56,Wyoming,48-49,Transportation and warehousing,Ame
 us-wy-census-nesd-2024,state,56,Wyoming,48-49,Transportation and warehousing,American Indian and Alaska Native,,Sales (thousand dollars),2527,,,
 us-wy-census-nesd-2024,state,56,Wyoming,48-49,Transportation and warehousing,Asian,,Businesses,100,,,
 us-wy-census-nesd-2024,state,56,Wyoming,48-49,Transportation and warehousing,Asian,,Sales (thousand dollars),8322,,,
-us-wy-census-nesd-2024,state,56,Wyoming,48-49,Transportation and warehousing,Native Hawaiian and Other Pacific Islander,,Businesses,,,,"No figure published, usually because there are very few"
+us-wy-census-nesd-2024,state,56,Wyoming,48-49,Transportation and warehousing,Native Hawaiian and Other Pacific Islander,,Businesses,,,,Not published by the owner
 us-wy-census-nesd-2024,state,56,Wyoming,48-49,Transportation and warehousing,Native Hawaiian and Other Pacific Islander,,Sales (thousand dollars),86,,,
 us-wy-census-nesd-2024,state,56,Wyoming,481,Air Transportation,All businesses,,Businesses,100,,,
 us-wy-census-nesd-2024,state,56,Wyoming,481,Air Transportation,All businesses,,Sales (thousand dollars),15139,,,
@@ -1491,7 +1491,7 @@ us-wy-census-nesd-2024,state,56,Wyoming,484,Truck Transportation,All businesses,
 us-wy-census-nesd-2024,state,56,Wyoming,484,Truck Transportation,All businesses,,Sales (thousand dollars),165388,,,
 us-wy-census-nesd-2024,state,56,Wyoming,484,Truck Transportation,Hispanic or Latino,,Businesses,90,,,
 us-wy-census-nesd-2024,state,56,Wyoming,484,Truck Transportation,Hispanic or Latino,,Sales (thousand dollars),16580,,,
-us-wy-census-nesd-2024,state,56,Wyoming,484,Truck Transportation,Equally Hispanic and non-Hispanic,,Businesses,,,,"No figure published, usually because there are very few"
+us-wy-census-nesd-2024,state,56,Wyoming,484,Truck Transportation,Equally Hispanic and non-Hispanic,,Businesses,,,,Not published by the owner
 us-wy-census-nesd-2024,state,56,Wyoming,484,Truck Transportation,Equally Hispanic and non-Hispanic,,Sales (thousand dollars),2030,,,
 us-wy-census-nesd-2024,state,56,Wyoming,484,Truck Transportation,Not Hispanic,,Businesses,1000,,,
 us-wy-census-nesd-2024,state,56,Wyoming,484,Truck Transportation,Not Hispanic,,Sales (thousand dollars),135394,,,
@@ -1533,9 +1533,9 @@ us-wy-census-nesd-2024,state,56,Wyoming,48412,"General Freight Trucking, Long-Di
 us-wy-census-nesd-2024,state,56,Wyoming,48412,"General Freight Trucking, Long-Distance",Not Hispanic,,Sales (thousand dollars),75469,,,
 us-wy-census-nesd-2024,state,56,Wyoming,48412,"General Freight Trucking, Long-Distance",White,,Businesses,550,,,
 us-wy-census-nesd-2024,state,56,Wyoming,48412,"General Freight Trucking, Long-Distance",White,,Sales (thousand dollars),81150,,,
-us-wy-census-nesd-2024,state,56,Wyoming,48412,"General Freight Trucking, Long-Distance",Black or African American,,Businesses,,,,"No figure published, usually because there are very few"
+us-wy-census-nesd-2024,state,56,Wyoming,48412,"General Freight Trucking, Long-Distance",Black or African American,,Businesses,,,,Not published by the owner
 us-wy-census-nesd-2024,state,56,Wyoming,48412,"General Freight Trucking, Long-Distance",Black or African American,,Sales (thousand dollars),978,,,
-us-wy-census-nesd-2024,state,56,Wyoming,48412,"General Freight Trucking, Long-Distance",American Indian and Alaska Native,,Businesses,,,,"No figure published, usually because there are very few"
+us-wy-census-nesd-2024,state,56,Wyoming,48412,"General Freight Trucking, Long-Distance",American Indian and Alaska Native,,Businesses,,,,Not published by the owner
 us-wy-census-nesd-2024,state,56,Wyoming,48412,"General Freight Trucking, Long-Distance",American Indian and Alaska Native,,Sales (thousand dollars),789,,,
 us-wy-census-nesd-2024,state,56,Wyoming,48412,"General Freight Trucking, Long-Distance",Asian,,Businesses,20,,,
 us-wy-census-nesd-2024,state,56,Wyoming,48412,"General Freight Trucking, Long-Distance",Asian,,Sales (thousand dollars),2943,,,
@@ -1579,7 +1579,7 @@ us-wy-census-nesd-2024,state,56,Wyoming,4853,Taxi and Limousine Service,Asian,,B
 us-wy-census-nesd-2024,state,56,Wyoming,4853,Taxi and Limousine Service,Asian,,Sales (thousand dollars),430,,,
 us-wy-census-nesd-2024,state,56,Wyoming,4859,Other Transit and Ground Passenger Transportation,All businesses,,Businesses,100,,,
 us-wy-census-nesd-2024,state,56,Wyoming,4859,Other Transit and Ground Passenger Transportation,All businesses,,Sales (thousand dollars),2744,,,
-us-wy-census-nesd-2024,state,56,Wyoming,4859,Other Transit and Ground Passenger Transportation,Hispanic or Latino,,Businesses,,,,"No figure published, usually because there are very few"
+us-wy-census-nesd-2024,state,56,Wyoming,4859,Other Transit and Ground Passenger Transportation,Hispanic or Latino,,Businesses,,,,Not published by the owner
 us-wy-census-nesd-2024,state,56,Wyoming,4859,Other Transit and Ground Passenger Transportation,Hispanic or Latino,,Sales (thousand dollars),94,,,
 us-wy-census-nesd-2024,state,56,Wyoming,4859,Other Transit and Ground Passenger Transportation,Not Hispanic,,Businesses,90,,,
 us-wy-census-nesd-2024,state,56,Wyoming,4859,Other Transit and Ground Passenger Transportation,Not Hispanic,,Sales (thousand dollars),2576,,,
@@ -1587,7 +1587,7 @@ us-wy-census-nesd-2024,state,56,Wyoming,4859,Other Transit and Ground Passenger 
 us-wy-census-nesd-2024,state,56,Wyoming,4859,Other Transit and Ground Passenger Transportation,White,,Sales (thousand dollars),2317,,,
 us-wy-census-nesd-2024,state,56,Wyoming,48599,Other Transit and Ground Passenger Transportation,All businesses,,Businesses,100,,,
 us-wy-census-nesd-2024,state,56,Wyoming,48599,Other Transit and Ground Passenger Transportation,All businesses,,Sales (thousand dollars),2744,,,
-us-wy-census-nesd-2024,state,56,Wyoming,48599,Other Transit and Ground Passenger Transportation,Hispanic or Latino,,Businesses,,,,"No figure published, usually because there are very few"
+us-wy-census-nesd-2024,state,56,Wyoming,48599,Other Transit and Ground Passenger Transportation,Hispanic or Latino,,Businesses,,,,Not published by the owner
 us-wy-census-nesd-2024,state,56,Wyoming,48599,Other Transit and Ground Passenger Transportation,Hispanic or Latino,,Sales (thousand dollars),94,,,
 us-wy-census-nesd-2024,state,56,Wyoming,48599,Other Transit and Ground Passenger Transportation,Not Hispanic,,Businesses,90,,,
 us-wy-census-nesd-2024,state,56,Wyoming,48599,Other Transit and Ground Passenger Transportation,Not Hispanic,,Sales (thousand dollars),2576,,,
@@ -1603,7 +1603,7 @@ us-wy-census-nesd-2024,state,56,Wyoming,487,Scenic and Sightseeing Transportatio
 us-wy-census-nesd-2024,state,56,Wyoming,487,Scenic and Sightseeing Transportation,White,,Sales (thousand dollars),685,,,
 us-wy-census-nesd-2024,state,56,Wyoming,488,Support Activities for Transportation,All businesses,,Businesses,250,,,
 us-wy-census-nesd-2024,state,56,Wyoming,488,Support Activities for Transportation,All businesses,,Sales (thousand dollars),38963,,,
-us-wy-census-nesd-2024,state,56,Wyoming,488,Support Activities for Transportation,Hispanic or Latino,,Businesses,,,,"No figure published, usually because there are very few"
+us-wy-census-nesd-2024,state,56,Wyoming,488,Support Activities for Transportation,Hispanic or Latino,,Businesses,,,,Not published by the owner
 us-wy-census-nesd-2024,state,56,Wyoming,488,Support Activities for Transportation,Hispanic or Latino,,Sales (thousand dollars),1149,,,
 us-wy-census-nesd-2024,state,56,Wyoming,488,Support Activities for Transportation,Not Hispanic,,Businesses,200,,,
 us-wy-census-nesd-2024,state,56,Wyoming,488,Support Activities for Transportation,Not Hispanic,,Sales (thousand dollars),28244,,,
@@ -1651,13 +1651,13 @@ us-wy-census-nesd-2024,state,56,Wyoming,51,Information,Asian,,Businesses,40,,,
 us-wy-census-nesd-2024,state,56,Wyoming,51,Information,Asian,,Sales (thousand dollars),4371,,,
 us-wy-census-nesd-2024,state,56,Wyoming,512,Motion Picture and Sound Recording Industries,All businesses,,Businesses,250,,,
 us-wy-census-nesd-2024,state,56,Wyoming,512,Motion Picture and Sound Recording Industries,All businesses,,Sales (thousand dollars),18941,,,
-us-wy-census-nesd-2024,state,56,Wyoming,512,Motion Picture and Sound Recording Industries,Hispanic or Latino,,Businesses,,,,"No figure published, usually because there are very few"
+us-wy-census-nesd-2024,state,56,Wyoming,512,Motion Picture and Sound Recording Industries,Hispanic or Latino,,Businesses,,,,Not published by the owner
 us-wy-census-nesd-2024,state,56,Wyoming,512,Motion Picture and Sound Recording Industries,Hispanic or Latino,,Sales (thousand dollars),622,,,
 us-wy-census-nesd-2024,state,56,Wyoming,512,Motion Picture and Sound Recording Industries,Not Hispanic,,Businesses,200,,,
 us-wy-census-nesd-2024,state,56,Wyoming,512,Motion Picture and Sound Recording Industries,Not Hispanic,,Sales (thousand dollars),10641,,,
 us-wy-census-nesd-2024,state,56,Wyoming,512,Motion Picture and Sound Recording Industries,White,,Businesses,200,,,
 us-wy-census-nesd-2024,state,56,Wyoming,512,Motion Picture and Sound Recording Industries,White,,Sales (thousand dollars),11226,,,
-us-wy-census-nesd-2024,state,56,Wyoming,512,Motion Picture and Sound Recording Industries,Black or African American,,Businesses,,,,"No figure published, usually because there are very few"
+us-wy-census-nesd-2024,state,56,Wyoming,512,Motion Picture and Sound Recording Industries,Black or African American,,Businesses,,,,Not published by the owner
 us-wy-census-nesd-2024,state,56,Wyoming,512,Motion Picture and Sound Recording Industries,Black or African American,,Sales (thousand dollars),292,,,
 us-wy-census-nesd-2024,state,56,Wyoming,5121,Motion picture and video industries,All businesses,,Businesses,200,,,
 us-wy-census-nesd-2024,state,56,Wyoming,5121,Motion picture and video industries,All businesses,,Sales (thousand dollars),15954,,,
@@ -1693,7 +1693,7 @@ us-wy-census-nesd-2024,state,56,Wyoming,517,Telecommunications,White,,Businesses
 us-wy-census-nesd-2024,state,56,Wyoming,517,Telecommunications,White,,Sales (thousand dollars),6357,,,
 us-wy-census-nesd-2024,state,56,Wyoming,518,"Computing Infrastructure Providers, Data Processing, Web Hosting, and Related Services",All businesses,,Businesses,250,,,
 us-wy-census-nesd-2024,state,56,Wyoming,518,"Computing Infrastructure Providers, Data Processing, Web Hosting, and Related Services",All businesses,,Sales (thousand dollars),33845,,,
-us-wy-census-nesd-2024,state,56,Wyoming,518,"Computing Infrastructure Providers, Data Processing, Web Hosting, and Related Services",Hispanic or Latino,,Businesses,,,,"No figure published, usually because there are very few"
+us-wy-census-nesd-2024,state,56,Wyoming,518,"Computing Infrastructure Providers, Data Processing, Web Hosting, and Related Services",Hispanic or Latino,,Businesses,,,,Not published by the owner
 us-wy-census-nesd-2024,state,56,Wyoming,518,"Computing Infrastructure Providers, Data Processing, Web Hosting, and Related Services",Hispanic or Latino,,Sales (thousand dollars),160,,,
 us-wy-census-nesd-2024,state,56,Wyoming,518,"Computing Infrastructure Providers, Data Processing, Web Hosting, and Related Services",Not Hispanic,,Businesses,150,,,
 us-wy-census-nesd-2024,state,56,Wyoming,518,"Computing Infrastructure Providers, Data Processing, Web Hosting, and Related Services",Not Hispanic,,Sales (thousand dollars),16916,,,
@@ -1701,7 +1701,7 @@ us-wy-census-nesd-2024,state,56,Wyoming,518,"Computing Infrastructure Providers,
 us-wy-census-nesd-2024,state,56,Wyoming,518,"Computing Infrastructure Providers, Data Processing, Web Hosting, and Related Services",White,,Sales (thousand dollars),15657,,,
 us-wy-census-nesd-2024,state,56,Wyoming,5182,"Computing Infrastructure Providers, Data Processing, Web Hosting, and Related Services",All businesses,,Businesses,250,,,
 us-wy-census-nesd-2024,state,56,Wyoming,5182,"Computing Infrastructure Providers, Data Processing, Web Hosting, and Related Services",All businesses,,Sales (thousand dollars),33845,,,
-us-wy-census-nesd-2024,state,56,Wyoming,5182,"Computing Infrastructure Providers, Data Processing, Web Hosting, and Related Services",Hispanic or Latino,,Businesses,,,,"No figure published, usually because there are very few"
+us-wy-census-nesd-2024,state,56,Wyoming,5182,"Computing Infrastructure Providers, Data Processing, Web Hosting, and Related Services",Hispanic or Latino,,Businesses,,,,Not published by the owner
 us-wy-census-nesd-2024,state,56,Wyoming,5182,"Computing Infrastructure Providers, Data Processing, Web Hosting, and Related Services",Hispanic or Latino,,Sales (thousand dollars),160,,,
 us-wy-census-nesd-2024,state,56,Wyoming,5182,"Computing Infrastructure Providers, Data Processing, Web Hosting, and Related Services",Not Hispanic,,Businesses,150,,,
 us-wy-census-nesd-2024,state,56,Wyoming,5182,"Computing Infrastructure Providers, Data Processing, Web Hosting, and Related Services",Not Hispanic,,Sales (thousand dollars),16916,,,
@@ -1709,7 +1709,7 @@ us-wy-census-nesd-2024,state,56,Wyoming,5182,"Computing Infrastructure Providers
 us-wy-census-nesd-2024,state,56,Wyoming,5182,"Computing Infrastructure Providers, Data Processing, Web Hosting, and Related Services",White,,Sales (thousand dollars),15657,,,
 us-wy-census-nesd-2024,state,56,Wyoming,51821,"Computing Infrastructure Providers, Data Processing, Web Hosting, and Related Services",All businesses,,Businesses,250,,,
 us-wy-census-nesd-2024,state,56,Wyoming,51821,"Computing Infrastructure Providers, Data Processing, Web Hosting, and Related Services",All businesses,,Sales (thousand dollars),33845,,,
-us-wy-census-nesd-2024,state,56,Wyoming,51821,"Computing Infrastructure Providers, Data Processing, Web Hosting, and Related Services",Hispanic or Latino,,Businesses,,,,"No figure published, usually because there are very few"
+us-wy-census-nesd-2024,state,56,Wyoming,51821,"Computing Infrastructure Providers, Data Processing, Web Hosting, and Related Services",Hispanic or Latino,,Businesses,,,,Not published by the owner
 us-wy-census-nesd-2024,state,56,Wyoming,51821,"Computing Infrastructure Providers, Data Processing, Web Hosting, and Related Services",Hispanic or Latino,,Sales (thousand dollars),160,,,
 us-wy-census-nesd-2024,state,56,Wyoming,51821,"Computing Infrastructure Providers, Data Processing, Web Hosting, and Related Services",Not Hispanic,,Businesses,150,,,
 us-wy-census-nesd-2024,state,56,Wyoming,51821,"Computing Infrastructure Providers, Data Processing, Web Hosting, and Related Services",Not Hispanic,,Sales (thousand dollars),16916,,,
@@ -1785,7 +1785,7 @@ us-wy-census-nesd-2024,state,56,Wyoming,523,"Securities, commodity contracts, an
 us-wy-census-nesd-2024,state,56,Wyoming,523,"Securities, commodity contracts, and other financial investments and related activities",White,,Sales (thousand dollars),136521,,,
 us-wy-census-nesd-2024,state,56,Wyoming,523,"Securities, commodity contracts, and other financial investments and related activities",Black or African American,,Businesses,20,,,
 us-wy-census-nesd-2024,state,56,Wyoming,523,"Securities, commodity contracts, and other financial investments and related activities",Black or African American,,Sales (thousand dollars),1049,,,
-us-wy-census-nesd-2024,state,56,Wyoming,523,"Securities, commodity contracts, and other financial investments and related activities",American Indian and Alaska Native,,Businesses,,,,"No figure published, usually because there are very few"
+us-wy-census-nesd-2024,state,56,Wyoming,523,"Securities, commodity contracts, and other financial investments and related activities",American Indian and Alaska Native,,Businesses,,,,Not published by the owner
 us-wy-census-nesd-2024,state,56,Wyoming,523,"Securities, commodity contracts, and other financial investments and related activities",American Indian and Alaska Native,,Sales (thousand dollars),1341,,,
 us-wy-census-nesd-2024,state,56,Wyoming,523,"Securities, commodity contracts, and other financial investments and related activities",Asian,,Businesses,100,,,
 us-wy-census-nesd-2024,state,56,Wyoming,523,"Securities, commodity contracts, and other financial investments and related activities",Asian,,Sales (thousand dollars),9965,,,
@@ -1827,7 +1827,7 @@ us-wy-census-nesd-2024,state,56,Wyoming,5239,Other financial investment activiti
 us-wy-census-nesd-2024,state,56,Wyoming,5239,Other financial investment activities,White,,Sales (thousand dollars),125792,,,
 us-wy-census-nesd-2024,state,56,Wyoming,5239,Other financial investment activities,Black or African American,,Businesses,20,,,
 us-wy-census-nesd-2024,state,56,Wyoming,5239,Other financial investment activities,Black or African American,,Sales (thousand dollars),1047,,,
-us-wy-census-nesd-2024,state,56,Wyoming,5239,Other financial investment activities,American Indian and Alaska Native,,Businesses,,,,"No figure published, usually because there are very few"
+us-wy-census-nesd-2024,state,56,Wyoming,5239,Other financial investment activities,American Indian and Alaska Native,,Businesses,,,,Not published by the owner
 us-wy-census-nesd-2024,state,56,Wyoming,5239,Other financial investment activities,American Indian and Alaska Native,,Sales (thousand dollars),1341,,,
 us-wy-census-nesd-2024,state,56,Wyoming,5239,Other financial investment activities,Asian,,Businesses,100,,,
 us-wy-census-nesd-2024,state,56,Wyoming,5239,Other financial investment activities,Asian,,Sales (thousand dollars),9767,,,
@@ -1937,11 +1937,11 @@ us-wy-census-nesd-2024,state,56,Wyoming,5312,Offices of Real Estate Agents and B
 us-wy-census-nesd-2024,state,56,Wyoming,5312,Offices of Real Estate Agents and Brokers,Not Hispanic,,Sales (thousand dollars),112401,,,
 us-wy-census-nesd-2024,state,56,Wyoming,5312,Offices of Real Estate Agents and Brokers,White,,Businesses,1200,,,
 us-wy-census-nesd-2024,state,56,Wyoming,5312,Offices of Real Estate Agents and Brokers,White,,Sales (thousand dollars),115502,,,
-us-wy-census-nesd-2024,state,56,Wyoming,5312,Offices of Real Estate Agents and Brokers,Black or African American,,Businesses,,,,"No figure published, usually because there are very few"
+us-wy-census-nesd-2024,state,56,Wyoming,5312,Offices of Real Estate Agents and Brokers,Black or African American,,Businesses,,,,Not published by the owner
 us-wy-census-nesd-2024,state,56,Wyoming,5312,Offices of Real Estate Agents and Brokers,Black or African American,,Sales (thousand dollars),1354,,,
-us-wy-census-nesd-2024,state,56,Wyoming,5312,Offices of Real Estate Agents and Brokers,American Indian and Alaska Native,,Businesses,,,,"No figure published, usually because there are very few"
+us-wy-census-nesd-2024,state,56,Wyoming,5312,Offices of Real Estate Agents and Brokers,American Indian and Alaska Native,,Businesses,,,,Not published by the owner
 us-wy-census-nesd-2024,state,56,Wyoming,5312,Offices of Real Estate Agents and Brokers,American Indian and Alaska Native,,Sales (thousand dollars),448,,,
-us-wy-census-nesd-2024,state,56,Wyoming,5312,Offices of Real Estate Agents and Brokers,Asian,,Businesses,,,,"No figure published, usually because there are very few"
+us-wy-census-nesd-2024,state,56,Wyoming,5312,Offices of Real Estate Agents and Brokers,Asian,,Businesses,,,,Not published by the owner
 us-wy-census-nesd-2024,state,56,Wyoming,5312,Offices of Real Estate Agents and Brokers,Asian,,Sales (thousand dollars),944,,,
 us-wy-census-nesd-2024,state,56,Wyoming,53121,Offices of Real Estate Agents and Brokers,All businesses,,Businesses,1300,,,
 us-wy-census-nesd-2024,state,56,Wyoming,53121,Offices of Real Estate Agents and Brokers,All businesses,,Sales (thousand dollars),123066,,,
@@ -1951,11 +1951,11 @@ us-wy-census-nesd-2024,state,56,Wyoming,53121,Offices of Real Estate Agents and 
 us-wy-census-nesd-2024,state,56,Wyoming,53121,Offices of Real Estate Agents and Brokers,Not Hispanic,,Sales (thousand dollars),112401,,,
 us-wy-census-nesd-2024,state,56,Wyoming,53121,Offices of Real Estate Agents and Brokers,White,,Businesses,1200,,,
 us-wy-census-nesd-2024,state,56,Wyoming,53121,Offices of Real Estate Agents and Brokers,White,,Sales (thousand dollars),115502,,,
-us-wy-census-nesd-2024,state,56,Wyoming,53121,Offices of Real Estate Agents and Brokers,Black or African American,,Businesses,,,,"No figure published, usually because there are very few"
+us-wy-census-nesd-2024,state,56,Wyoming,53121,Offices of Real Estate Agents and Brokers,Black or African American,,Businesses,,,,Not published by the owner
 us-wy-census-nesd-2024,state,56,Wyoming,53121,Offices of Real Estate Agents and Brokers,Black or African American,,Sales (thousand dollars),1354,,,
-us-wy-census-nesd-2024,state,56,Wyoming,53121,Offices of Real Estate Agents and Brokers,American Indian and Alaska Native,,Businesses,,,,"No figure published, usually because there are very few"
+us-wy-census-nesd-2024,state,56,Wyoming,53121,Offices of Real Estate Agents and Brokers,American Indian and Alaska Native,,Businesses,,,,Not published by the owner
 us-wy-census-nesd-2024,state,56,Wyoming,53121,Offices of Real Estate Agents and Brokers,American Indian and Alaska Native,,Sales (thousand dollars),448,,,
-us-wy-census-nesd-2024,state,56,Wyoming,53121,Offices of Real Estate Agents and Brokers,Asian,,Businesses,,,,"No figure published, usually because there are very few"
+us-wy-census-nesd-2024,state,56,Wyoming,53121,Offices of Real Estate Agents and Brokers,Asian,,Businesses,,,,Not published by the owner
 us-wy-census-nesd-2024,state,56,Wyoming,53121,Offices of Real Estate Agents and Brokers,Asian,,Sales (thousand dollars),944,,,
 us-wy-census-nesd-2024,state,56,Wyoming,5313,Activities Related to Real Estate,All businesses,,Businesses,3700,,,
 us-wy-census-nesd-2024,state,56,Wyoming,5313,Activities Related to Real Estate,All businesses,,Sales (thousand dollars),338893,,,
@@ -1973,7 +1973,7 @@ us-wy-census-nesd-2024,state,56,Wyoming,5313,Activities Related to Real Estate,A
 us-wy-census-nesd-2024,state,56,Wyoming,5313,Activities Related to Real Estate,American Indian and Alaska Native,,Sales (thousand dollars),2066,,,
 us-wy-census-nesd-2024,state,56,Wyoming,5313,Activities Related to Real Estate,Asian,,Businesses,300,,,
 us-wy-census-nesd-2024,state,56,Wyoming,5313,Activities Related to Real Estate,Asian,,Sales (thousand dollars),29551,,,
-us-wy-census-nesd-2024,state,56,Wyoming,5313,Activities Related to Real Estate,Native Hawaiian and Other Pacific Islander,,Businesses,,,,"No figure published, usually because there are very few"
+us-wy-census-nesd-2024,state,56,Wyoming,5313,Activities Related to Real Estate,Native Hawaiian and Other Pacific Islander,,Businesses,,,,Not published by the owner
 us-wy-census-nesd-2024,state,56,Wyoming,5313,Activities Related to Real Estate,Native Hawaiian and Other Pacific Islander,,Sales (thousand dollars),1482,,,
 us-wy-census-nesd-2024,state,56,Wyoming,53131,Real Estate Property Managers,All businesses,,Businesses,1100,,,
 us-wy-census-nesd-2024,state,56,Wyoming,53131,Real Estate Property Managers,All businesses,,Sales (thousand dollars),81277,,,
@@ -2019,11 +2019,11 @@ us-wy-census-nesd-2024,state,56,Wyoming,532,Rental and Leasing Services,Not Hisp
 us-wy-census-nesd-2024,state,56,Wyoming,532,Rental and Leasing Services,Not Hispanic,,Sales (thousand dollars),50861,,,
 us-wy-census-nesd-2024,state,56,Wyoming,532,Rental and Leasing Services,White,,Businesses,550,,,
 us-wy-census-nesd-2024,state,56,Wyoming,532,Rental and Leasing Services,White,,Sales (thousand dollars),49483,,,
-us-wy-census-nesd-2024,state,56,Wyoming,532,Rental and Leasing Services,Asian,,Businesses,,,,"No figure published, usually because there are very few"
+us-wy-census-nesd-2024,state,56,Wyoming,532,Rental and Leasing Services,Asian,,Businesses,,,,Not published by the owner
 us-wy-census-nesd-2024,state,56,Wyoming,532,Rental and Leasing Services,Asian,,Sales (thousand dollars),2229,,,
 us-wy-census-nesd-2024,state,56,Wyoming,5321,Automotive Equipment Rental and Leasing,All businesses,,Businesses,200,,,
 us-wy-census-nesd-2024,state,56,Wyoming,5321,Automotive Equipment Rental and Leasing,All businesses,,Sales (thousand dollars),11438,,,
-us-wy-census-nesd-2024,state,56,Wyoming,5321,Automotive Equipment Rental and Leasing,Hispanic or Latino,,Businesses,,,,"No figure published, usually because there are very few"
+us-wy-census-nesd-2024,state,56,Wyoming,5321,Automotive Equipment Rental and Leasing,Hispanic or Latino,,Businesses,,,,Not published by the owner
 us-wy-census-nesd-2024,state,56,Wyoming,5321,Automotive Equipment Rental and Leasing,Hispanic or Latino,,Sales (thousand dollars),200,,,
 us-wy-census-nesd-2024,state,56,Wyoming,5321,Automotive Equipment Rental and Leasing,Not Hispanic,,Businesses,150,,,
 us-wy-census-nesd-2024,state,56,Wyoming,5321,Automotive Equipment Rental and Leasing,Not Hispanic,,Sales (thousand dollars),10786,,,
@@ -2079,19 +2079,19 @@ us-wy-census-nesd-2024,state,56,Wyoming,533,Lessors of Nonfinancial Intangible A
 us-wy-census-nesd-2024,state,56,Wyoming,533,Lessors of Nonfinancial Intangible Assets (except Copyrighted Works),All businesses,,Sales (thousand dollars),3826,,,
 us-wy-census-nesd-2024,state,56,Wyoming,533,Lessors of Nonfinancial Intangible Assets (except Copyrighted Works),Equally Hispanic and non-Hispanic,,Businesses,,,,Not applicable
 us-wy-census-nesd-2024,state,56,Wyoming,533,Lessors of Nonfinancial Intangible Assets (except Copyrighted Works),Equally Hispanic and non-Hispanic,,Sales (thousand dollars),,,,Not applicable
-us-wy-census-nesd-2024,state,56,Wyoming,533,Lessors of Nonfinancial Intangible Assets (except Copyrighted Works),Not Hispanic,,Businesses,,,,"No figure published, usually because there are very few"
+us-wy-census-nesd-2024,state,56,Wyoming,533,Lessors of Nonfinancial Intangible Assets (except Copyrighted Works),Not Hispanic,,Businesses,,,,Not published by the owner
 us-wy-census-nesd-2024,state,56,Wyoming,533,Lessors of Nonfinancial Intangible Assets (except Copyrighted Works),Not Hispanic,,Sales (thousand dollars),3357,,,
 us-wy-census-nesd-2024,state,56,Wyoming,5331,Lessors of Nonfinancial Intangible Assets (except Copyrighted Works),All businesses,,Businesses,20,,,
 us-wy-census-nesd-2024,state,56,Wyoming,5331,Lessors of Nonfinancial Intangible Assets (except Copyrighted Works),All businesses,,Sales (thousand dollars),3826,,,
 us-wy-census-nesd-2024,state,56,Wyoming,5331,Lessors of Nonfinancial Intangible Assets (except Copyrighted Works),Equally Hispanic and non-Hispanic,,Businesses,,,,Not applicable
 us-wy-census-nesd-2024,state,56,Wyoming,5331,Lessors of Nonfinancial Intangible Assets (except Copyrighted Works),Equally Hispanic and non-Hispanic,,Sales (thousand dollars),,,,Not applicable
-us-wy-census-nesd-2024,state,56,Wyoming,5331,Lessors of Nonfinancial Intangible Assets (except Copyrighted Works),Not Hispanic,,Businesses,,,,"No figure published, usually because there are very few"
+us-wy-census-nesd-2024,state,56,Wyoming,5331,Lessors of Nonfinancial Intangible Assets (except Copyrighted Works),Not Hispanic,,Businesses,,,,Not published by the owner
 us-wy-census-nesd-2024,state,56,Wyoming,5331,Lessors of Nonfinancial Intangible Assets (except Copyrighted Works),Not Hispanic,,Sales (thousand dollars),3357,,,
 us-wy-census-nesd-2024,state,56,Wyoming,53311,Lessors of Nonfinancial Intangible Assets (except Copyrighted Works),All businesses,,Businesses,20,,,
 us-wy-census-nesd-2024,state,56,Wyoming,53311,Lessors of Nonfinancial Intangible Assets (except Copyrighted Works),All businesses,,Sales (thousand dollars),3826,,,
 us-wy-census-nesd-2024,state,56,Wyoming,53311,Lessors of Nonfinancial Intangible Assets (except Copyrighted Works),Equally Hispanic and non-Hispanic,,Businesses,,,,Not applicable
 us-wy-census-nesd-2024,state,56,Wyoming,53311,Lessors of Nonfinancial Intangible Assets (except Copyrighted Works),Equally Hispanic and non-Hispanic,,Sales (thousand dollars),,,,Not applicable
-us-wy-census-nesd-2024,state,56,Wyoming,53311,Lessors of Nonfinancial Intangible Assets (except Copyrighted Works),Not Hispanic,,Businesses,,,,"No figure published, usually because there are very few"
+us-wy-census-nesd-2024,state,56,Wyoming,53311,Lessors of Nonfinancial Intangible Assets (except Copyrighted Works),Not Hispanic,,Businesses,,,,Not published by the owner
 us-wy-census-nesd-2024,state,56,Wyoming,53311,Lessors of Nonfinancial Intangible Assets (except Copyrighted Works),Not Hispanic,,Sales (thousand dollars),3357,,,
 us-wy-census-nesd-2024,state,56,Wyoming,54,"Professional, scientific, and technical services",All businesses,,Businesses,11000,,,
 us-wy-census-nesd-2024,state,56,Wyoming,54,"Professional, scientific, and technical services",All businesses,,Sales (thousand dollars),1267373,,,
@@ -2137,7 +2137,7 @@ us-wy-census-nesd-2024,state,56,Wyoming,5411,Legal Services,Not Hispanic,,Busine
 us-wy-census-nesd-2024,state,56,Wyoming,5411,Legal Services,Not Hispanic,,Sales (thousand dollars),31384,,,
 us-wy-census-nesd-2024,state,56,Wyoming,5411,Legal Services,White,,Businesses,500,,,
 us-wy-census-nesd-2024,state,56,Wyoming,5411,Legal Services,White,,Sales (thousand dollars),32668,,,
-us-wy-census-nesd-2024,state,56,Wyoming,5411,Legal Services,Black or African American,,Businesses,,,,"No figure published, usually because there are very few"
+us-wy-census-nesd-2024,state,56,Wyoming,5411,Legal Services,Black or African American,,Businesses,,,,Not published by the owner
 us-wy-census-nesd-2024,state,56,Wyoming,5411,Legal Services,Black or African American,,Sales (thousand dollars),796,,,
 us-wy-census-nesd-2024,state,56,Wyoming,5412,"Accounting, Tax Preparation, Bookkeeping, and Payroll Services",All businesses,,Businesses,1000,,,
 us-wy-census-nesd-2024,state,56,Wyoming,5412,"Accounting, Tax Preparation, Bookkeeping, and Payroll Services",All businesses,,Sales (thousand dollars),38174,,,
@@ -2149,7 +2149,7 @@ us-wy-census-nesd-2024,state,56,Wyoming,5412,"Accounting, Tax Preparation, Bookk
 us-wy-census-nesd-2024,state,56,Wyoming,5412,"Accounting, Tax Preparation, Bookkeeping, and Payroll Services",Not Hispanic,,Sales (thousand dollars),26823,,,
 us-wy-census-nesd-2024,state,56,Wyoming,5412,"Accounting, Tax Preparation, Bookkeeping, and Payroll Services",White,,Businesses,900,,,
 us-wy-census-nesd-2024,state,56,Wyoming,5412,"Accounting, Tax Preparation, Bookkeeping, and Payroll Services",White,,Sales (thousand dollars),27289,,,
-us-wy-census-nesd-2024,state,56,Wyoming,5412,"Accounting, Tax Preparation, Bookkeeping, and Payroll Services",American Indian and Alaska Native,,Businesses,,,,"No figure published, usually because there are very few"
+us-wy-census-nesd-2024,state,56,Wyoming,5412,"Accounting, Tax Preparation, Bookkeeping, and Payroll Services",American Indian and Alaska Native,,Businesses,,,,Not published by the owner
 us-wy-census-nesd-2024,state,56,Wyoming,5412,"Accounting, Tax Preparation, Bookkeeping, and Payroll Services",American Indian and Alaska Native,,Sales (thousand dollars),228,,,
 us-wy-census-nesd-2024,state,56,Wyoming,5412,"Accounting, Tax Preparation, Bookkeeping, and Payroll Services",Asian,,Businesses,20,,,
 us-wy-census-nesd-2024,state,56,Wyoming,5412,"Accounting, Tax Preparation, Bookkeeping, and Payroll Services",Asian,,Sales (thousand dollars),1201,,,
@@ -2163,7 +2163,7 @@ us-wy-census-nesd-2024,state,56,Wyoming,54121,"Accounting, Tax Preparation, Book
 us-wy-census-nesd-2024,state,56,Wyoming,54121,"Accounting, Tax Preparation, Bookkeeping, and Payroll Services",Not Hispanic,,Sales (thousand dollars),26823,,,
 us-wy-census-nesd-2024,state,56,Wyoming,54121,"Accounting, Tax Preparation, Bookkeeping, and Payroll Services",White,,Businesses,900,,,
 us-wy-census-nesd-2024,state,56,Wyoming,54121,"Accounting, Tax Preparation, Bookkeeping, and Payroll Services",White,,Sales (thousand dollars),27289,,,
-us-wy-census-nesd-2024,state,56,Wyoming,54121,"Accounting, Tax Preparation, Bookkeeping, and Payroll Services",American Indian and Alaska Native,,Businesses,,,,"No figure published, usually because there are very few"
+us-wy-census-nesd-2024,state,56,Wyoming,54121,"Accounting, Tax Preparation, Bookkeeping, and Payroll Services",American Indian and Alaska Native,,Businesses,,,,Not published by the owner
 us-wy-census-nesd-2024,state,56,Wyoming,54121,"Accounting, Tax Preparation, Bookkeeping, and Payroll Services",American Indian and Alaska Native,,Sales (thousand dollars),228,,,
 us-wy-census-nesd-2024,state,56,Wyoming,54121,"Accounting, Tax Preparation, Bookkeeping, and Payroll Services",Asian,,Businesses,20,,,
 us-wy-census-nesd-2024,state,56,Wyoming,54121,"Accounting, Tax Preparation, Bookkeeping, and Payroll Services",Asian,,Sales (thousand dollars),1201,,,
@@ -2181,11 +2181,11 @@ us-wy-census-nesd-2024,state,56,Wyoming,541213,Tax Preparation Services,Not Hisp
 us-wy-census-nesd-2024,state,56,Wyoming,541213,Tax Preparation Services,Not Hispanic,,Sales (thousand dollars),2701,,,
 us-wy-census-nesd-2024,state,56,Wyoming,541213,Tax Preparation Services,White,,Businesses,90,,,
 us-wy-census-nesd-2024,state,56,Wyoming,541213,Tax Preparation Services,White,,Sales (thousand dollars),2966,,,
-us-wy-census-nesd-2024,state,56,Wyoming,541214,Payroll Services,All businesses,,Businesses,,,,"No figure published, usually because there are very few"
+us-wy-census-nesd-2024,state,56,Wyoming,541214,Payroll Services,All businesses,,Businesses,,,,Not published by the owner
 us-wy-census-nesd-2024,state,56,Wyoming,541214,Payroll Services,All businesses,,Sales (thousand dollars),262,,,
-us-wy-census-nesd-2024,state,56,Wyoming,541214,Payroll Services,Not Hispanic,,Businesses,,,,"No figure published, usually because there are very few"
+us-wy-census-nesd-2024,state,56,Wyoming,541214,Payroll Services,Not Hispanic,,Businesses,,,,Not published by the owner
 us-wy-census-nesd-2024,state,56,Wyoming,541214,Payroll Services,Not Hispanic,,Sales (thousand dollars),183,,,
-us-wy-census-nesd-2024,state,56,Wyoming,541214,Payroll Services,White,,Businesses,,,,"No figure published, usually because there are very few"
+us-wy-census-nesd-2024,state,56,Wyoming,541214,Payroll Services,White,,Businesses,,,,Not published by the owner
 us-wy-census-nesd-2024,state,56,Wyoming,541214,Payroll Services,White,,Sales (thousand dollars),175,,,
 us-wy-census-nesd-2024,state,56,Wyoming,541219,Other Accounting Services,All businesses,,Businesses,800,,,
 us-wy-census-nesd-2024,state,56,Wyoming,541219,Other Accounting Services,All businesses,,Sales (thousand dollars),28623,,,
@@ -2197,9 +2197,9 @@ us-wy-census-nesd-2024,state,56,Wyoming,541219,Other Accounting Services,Not His
 us-wy-census-nesd-2024,state,56,Wyoming,541219,Other Accounting Services,Not Hispanic,,Sales (thousand dollars),19342,,,
 us-wy-census-nesd-2024,state,56,Wyoming,541219,Other Accounting Services,White,,Businesses,750,,,
 us-wy-census-nesd-2024,state,56,Wyoming,541219,Other Accounting Services,White,,Sales (thousand dollars),19519,,,
-us-wy-census-nesd-2024,state,56,Wyoming,541219,Other Accounting Services,American Indian and Alaska Native,,Businesses,,,,"No figure published, usually because there are very few"
+us-wy-census-nesd-2024,state,56,Wyoming,541219,Other Accounting Services,American Indian and Alaska Native,,Businesses,,,,Not published by the owner
 us-wy-census-nesd-2024,state,56,Wyoming,541219,Other Accounting Services,American Indian and Alaska Native,,Sales (thousand dollars),208,,,
-us-wy-census-nesd-2024,state,56,Wyoming,541219,Other Accounting Services,Asian,,Businesses,,,,"No figure published, usually because there are very few"
+us-wy-census-nesd-2024,state,56,Wyoming,541219,Other Accounting Services,Asian,,Businesses,,,,Not published by the owner
 us-wy-census-nesd-2024,state,56,Wyoming,541219,Other Accounting Services,Asian,,Sales (thousand dollars),1172,,,
 us-wy-census-nesd-2024,state,56,Wyoming,5413,"Architectural, Engineering, and Related Services",All businesses,,Businesses,500,,,
 us-wy-census-nesd-2024,state,56,Wyoming,5413,"Architectural, Engineering, and Related Services",All businesses,,Sales (thousand dollars),33061,,,
@@ -2209,7 +2209,7 @@ us-wy-census-nesd-2024,state,56,Wyoming,5413,"Architectural, Engineering, and Re
 us-wy-census-nesd-2024,state,56,Wyoming,5413,"Architectural, Engineering, and Related Services",Not Hispanic,,Sales (thousand dollars),26607,,,
 us-wy-census-nesd-2024,state,56,Wyoming,5413,"Architectural, Engineering, and Related Services",White,,Businesses,450,,,
 us-wy-census-nesd-2024,state,56,Wyoming,5413,"Architectural, Engineering, and Related Services",White,,Sales (thousand dollars),27465,,,
-us-wy-census-nesd-2024,state,56,Wyoming,5413,"Architectural, Engineering, and Related Services",Asian,,Businesses,,,,"No figure published, usually because there are very few"
+us-wy-census-nesd-2024,state,56,Wyoming,5413,"Architectural, Engineering, and Related Services",Asian,,Businesses,,,,Not published by the owner
 us-wy-census-nesd-2024,state,56,Wyoming,5413,"Architectural, Engineering, and Related Services",Asian,,Sales (thousand dollars),1260,,,
 us-wy-census-nesd-2024,state,56,Wyoming,54131,Architectural Services,All businesses,,Businesses,60,,,
 us-wy-census-nesd-2024,state,56,Wyoming,54131,Architectural Services,All businesses,,Sales (thousand dollars),6453,,,
@@ -2229,7 +2229,7 @@ us-wy-census-nesd-2024,state,56,Wyoming,54132,Landscape Architectural Services,A
 us-wy-census-nesd-2024,state,56,Wyoming,54132,Landscape Architectural Services,Asian,,Sales (thousand dollars),,,,Not applicable
 us-wy-census-nesd-2024,state,56,Wyoming,54133,Engineering Services,All businesses,,Businesses,200,,,
 us-wy-census-nesd-2024,state,56,Wyoming,54133,Engineering Services,All businesses,,Sales (thousand dollars),16018,,,
-us-wy-census-nesd-2024,state,56,Wyoming,54133,Engineering Services,Hispanic or Latino,,Businesses,,,,"No figure published, usually because there are very few"
+us-wy-census-nesd-2024,state,56,Wyoming,54133,Engineering Services,Hispanic or Latino,,Businesses,,,,Not published by the owner
 us-wy-census-nesd-2024,state,56,Wyoming,54133,Engineering Services,Hispanic or Latino,,Sales (thousand dollars),518,,,
 us-wy-census-nesd-2024,state,56,Wyoming,54133,Engineering Services,Not Hispanic,,Businesses,200,,,
 us-wy-census-nesd-2024,state,56,Wyoming,54133,Engineering Services,Not Hispanic,,Sales (thousand dollars),12707,,,
@@ -2251,9 +2251,9 @@ us-wy-census-nesd-2024,state,56,Wyoming,54135,Building Inspection Services,White
 us-wy-census-nesd-2024,state,56,Wyoming,54135,Building Inspection Services,White,,Sales (thousand dollars),2928,,,
 us-wy-census-nesd-2024,state,56,Wyoming,54136,Geophysical Surveying and Mapping Services,All businesses,,Businesses,20,,,
 us-wy-census-nesd-2024,state,56,Wyoming,54136,Geophysical Surveying and Mapping Services,All businesses,,Sales (thousand dollars),401,,,
-us-wy-census-nesd-2024,state,56,Wyoming,54136,Geophysical Surveying and Mapping Services,Not Hispanic,,Businesses,,,,"No figure published, usually because there are very few"
+us-wy-census-nesd-2024,state,56,Wyoming,54136,Geophysical Surveying and Mapping Services,Not Hispanic,,Businesses,,,,Not published by the owner
 us-wy-census-nesd-2024,state,56,Wyoming,54136,Geophysical Surveying and Mapping Services,Not Hispanic,,Sales (thousand dollars),380,,,
-us-wy-census-nesd-2024,state,56,Wyoming,54136,Geophysical Surveying and Mapping Services,White,,Businesses,,,,"No figure published, usually because there are very few"
+us-wy-census-nesd-2024,state,56,Wyoming,54136,Geophysical Surveying and Mapping Services,White,,Businesses,,,,Not published by the owner
 us-wy-census-nesd-2024,state,56,Wyoming,54136,Geophysical Surveying and Mapping Services,White,,Sales (thousand dollars),337,,,
 us-wy-census-nesd-2024,state,56,Wyoming,54137,Surveying and Mapping (except Geophysical) Services,All businesses,,Businesses,40,,,
 us-wy-census-nesd-2024,state,56,Wyoming,54137,Surveying and Mapping (except Geophysical) Services,All businesses,,Sales (thousand dollars),759,,,
@@ -2265,9 +2265,9 @@ us-wy-census-nesd-2024,state,56,Wyoming,54137,Surveying and Mapping (except Geop
 us-wy-census-nesd-2024,state,56,Wyoming,54137,Surveying and Mapping (except Geophysical) Services,American Indian and Alaska Native,,Sales (thousand dollars),,,,Not applicable
 us-wy-census-nesd-2024,state,56,Wyoming,54138,Testing Laboratories and Services,All businesses,,Businesses,20,,,
 us-wy-census-nesd-2024,state,56,Wyoming,54138,Testing Laboratories and Services,All businesses,,Sales (thousand dollars),1222,,,
-us-wy-census-nesd-2024,state,56,Wyoming,54138,Testing Laboratories and Services,Not Hispanic,,Businesses,,,,"No figure published, usually because there are very few"
+us-wy-census-nesd-2024,state,56,Wyoming,54138,Testing Laboratories and Services,Not Hispanic,,Businesses,,,,Not published by the owner
 us-wy-census-nesd-2024,state,56,Wyoming,54138,Testing Laboratories and Services,Not Hispanic,,Sales (thousand dollars),515,,,
-us-wy-census-nesd-2024,state,56,Wyoming,54138,Testing Laboratories and Services,White,,Businesses,,,,"No figure published, usually because there are very few"
+us-wy-census-nesd-2024,state,56,Wyoming,54138,Testing Laboratories and Services,White,,Businesses,,,,Not published by the owner
 us-wy-census-nesd-2024,state,56,Wyoming,54138,Testing Laboratories and Services,White,,Sales (thousand dollars),951,,,
 us-wy-census-nesd-2024,state,56,Wyoming,5414,Specialized design services,All businesses,,Businesses,400,,,
 us-wy-census-nesd-2024,state,56,Wyoming,5414,Specialized design services,All businesses,,Sales (thousand dollars),30404,,,
@@ -2327,7 +2327,7 @@ us-wy-census-nesd-2024,state,56,Wyoming,5418,"Advertising, Public Relations, and
 us-wy-census-nesd-2024,state,56,Wyoming,5418,"Advertising, Public Relations, and Related Services",All businesses,,Sales (thousand dollars),146620,,,
 us-wy-census-nesd-2024,state,56,Wyoming,5418,"Advertising, Public Relations, and Related Services",Hispanic or Latino,,Businesses,30,,,
 us-wy-census-nesd-2024,state,56,Wyoming,5418,"Advertising, Public Relations, and Related Services",Hispanic or Latino,,Sales (thousand dollars),5035,,,
-us-wy-census-nesd-2024,state,56,Wyoming,5418,"Advertising, Public Relations, and Related Services",Equally Hispanic and non-Hispanic,,Businesses,,,,"No figure published, usually because there are very few"
+us-wy-census-nesd-2024,state,56,Wyoming,5418,"Advertising, Public Relations, and Related Services",Equally Hispanic and non-Hispanic,,Businesses,,,,Not published by the owner
 us-wy-census-nesd-2024,state,56,Wyoming,5418,"Advertising, Public Relations, and Related Services",Equally Hispanic and non-Hispanic,,Sales (thousand dollars),1660,,,
 us-wy-census-nesd-2024,state,56,Wyoming,5418,"Advertising, Public Relations, and Related Services",Not Hispanic,,Businesses,500,,,
 us-wy-census-nesd-2024,state,56,Wyoming,5418,"Advertising, Public Relations, and Related Services",Not Hispanic,,Sales (thousand dollars),72655,,,
@@ -2367,9 +2367,9 @@ us-wy-census-nesd-2024,state,56,Wyoming,54192,Photographic Services,Not Hispanic
 us-wy-census-nesd-2024,state,56,Wyoming,54192,Photographic Services,Not Hispanic,,Sales (thousand dollars),15933,,,
 us-wy-census-nesd-2024,state,56,Wyoming,54192,Photographic Services,White,,Businesses,550,,,
 us-wy-census-nesd-2024,state,56,Wyoming,54192,Photographic Services,White,,Sales (thousand dollars),14662,,,
-us-wy-census-nesd-2024,state,56,Wyoming,54192,Photographic Services,Black or African American,,Businesses,,,,"No figure published, usually because there are very few"
+us-wy-census-nesd-2024,state,56,Wyoming,54192,Photographic Services,Black or African American,,Businesses,,,,Not published by the owner
 us-wy-census-nesd-2024,state,56,Wyoming,54192,Photographic Services,Black or African American,,Sales (thousand dollars),292,,,
-us-wy-census-nesd-2024,state,56,Wyoming,54192,Photographic Services,Asian,,Businesses,,,,"No figure published, usually because there are very few"
+us-wy-census-nesd-2024,state,56,Wyoming,54192,Photographic Services,Asian,,Businesses,,,,Not published by the owner
 us-wy-census-nesd-2024,state,56,Wyoming,54192,Photographic Services,Asian,,Sales (thousand dollars),1407,,,
 us-wy-census-nesd-2024,state,56,Wyoming,54193,Translation and Interpretation Services,All businesses,,Businesses,60,,,
 us-wy-census-nesd-2024,state,56,Wyoming,54193,Translation and Interpretation Services,All businesses,,Sales (thousand dollars),3398,,,
@@ -2405,7 +2405,7 @@ us-wy-census-nesd-2024,state,56,Wyoming,56,Administrative and support and waste 
 us-wy-census-nesd-2024,state,56,Wyoming,56,Administrative and support and waste management and remediation services,All businesses,,Sales (thousand dollars),207050,,,
 us-wy-census-nesd-2024,state,56,Wyoming,56,Administrative and support and waste management and remediation services,Hispanic or Latino,,Businesses,550,,,
 us-wy-census-nesd-2024,state,56,Wyoming,56,Administrative and support and waste management and remediation services,Hispanic or Latino,,Sales (thousand dollars),14870,,,
-us-wy-census-nesd-2024,state,56,Wyoming,56,Administrative and support and waste management and remediation services,Equally Hispanic and non-Hispanic,,Businesses,,,,"No figure published, usually because there are very few"
+us-wy-census-nesd-2024,state,56,Wyoming,56,Administrative and support and waste management and remediation services,Equally Hispanic and non-Hispanic,,Businesses,,,,Not published by the owner
 us-wy-census-nesd-2024,state,56,Wyoming,56,Administrative and support and waste management and remediation services,Equally Hispanic and non-Hispanic,,Sales (thousand dollars),919,,,
 us-wy-census-nesd-2024,state,56,Wyoming,56,Administrative and support and waste management and remediation services,Not Hispanic,,Businesses,4100,,,
 us-wy-census-nesd-2024,state,56,Wyoming,56,Administrative and support and waste management and remediation services,Not Hispanic,,Sales (thousand dollars),136395,,,
@@ -2421,7 +2421,7 @@ us-wy-census-nesd-2024,state,56,Wyoming,561,Administrative and Support Services,
 us-wy-census-nesd-2024,state,56,Wyoming,561,Administrative and Support Services,All businesses,,Sales (thousand dollars),200468,,,
 us-wy-census-nesd-2024,state,56,Wyoming,561,Administrative and Support Services,Hispanic or Latino,,Businesses,550,,,
 us-wy-census-nesd-2024,state,56,Wyoming,561,Administrative and Support Services,Hispanic or Latino,,Sales (thousand dollars),14703,,,
-us-wy-census-nesd-2024,state,56,Wyoming,561,Administrative and Support Services,Equally Hispanic and non-Hispanic,,Businesses,,,,"No figure published, usually because there are very few"
+us-wy-census-nesd-2024,state,56,Wyoming,561,Administrative and Support Services,Equally Hispanic and non-Hispanic,,Businesses,,,,Not published by the owner
 us-wy-census-nesd-2024,state,56,Wyoming,561,Administrative and Support Services,Equally Hispanic and non-Hispanic,,Sales (thousand dollars),919,,,
 us-wy-census-nesd-2024,state,56,Wyoming,561,Administrative and Support Services,Not Hispanic,,Businesses,4100,,,
 us-wy-census-nesd-2024,state,56,Wyoming,561,Administrative and Support Services,Not Hispanic,,Sales (thousand dollars),130171,,,
@@ -2485,7 +2485,7 @@ us-wy-census-nesd-2024,state,56,Wyoming,5614,Business Support Services,Not Hispa
 us-wy-census-nesd-2024,state,56,Wyoming,5614,Business Support Services,Not Hispanic,,Sales (thousand dollars),20042,,,
 us-wy-census-nesd-2024,state,56,Wyoming,5614,Business Support Services,White,,Businesses,400,,,
 us-wy-census-nesd-2024,state,56,Wyoming,5614,Business Support Services,White,,Sales (thousand dollars),19796,,,
-us-wy-census-nesd-2024,state,56,Wyoming,5614,Business Support Services,American Indian and Alaska Native,,Businesses,,,,"No figure published, usually because there are very few"
+us-wy-census-nesd-2024,state,56,Wyoming,5614,Business Support Services,American Indian and Alaska Native,,Businesses,,,,Not published by the owner
 us-wy-census-nesd-2024,state,56,Wyoming,5614,Business Support Services,American Indian and Alaska Native,,Sales (thousand dollars),196,,,
 us-wy-census-nesd-2024,state,56,Wyoming,5614,Business Support Services,Asian,,Businesses,20,,,
 us-wy-census-nesd-2024,state,56,Wyoming,5614,Business Support Services,Asian,,Sales (thousand dollars),804,,,
@@ -2519,13 +2519,13 @@ us-wy-census-nesd-2024,state,56,Wyoming,56144,Collection Agencies,Asian,,Busines
 us-wy-census-nesd-2024,state,56,Wyoming,56144,Collection Agencies,Asian,,Sales (thousand dollars),,,,Not applicable
 us-wy-census-nesd-2024,state,56,Wyoming,56149,Other Business Support Services,All businesses,,Businesses,300,,,
 us-wy-census-nesd-2024,state,56,Wyoming,56149,Other Business Support Services,All businesses,,Sales (thousand dollars),26438,,,
-us-wy-census-nesd-2024,state,56,Wyoming,56149,Other Business Support Services,Hispanic or Latino,,Businesses,,,,"No figure published, usually because there are very few"
+us-wy-census-nesd-2024,state,56,Wyoming,56149,Other Business Support Services,Hispanic or Latino,,Businesses,,,,Not published by the owner
 us-wy-census-nesd-2024,state,56,Wyoming,56149,Other Business Support Services,Hispanic or Latino,,Sales (thousand dollars),641,,,
 us-wy-census-nesd-2024,state,56,Wyoming,56149,Other Business Support Services,Not Hispanic,,Businesses,250,,,
 us-wy-census-nesd-2024,state,56,Wyoming,56149,Other Business Support Services,Not Hispanic,,Sales (thousand dollars),15275,,,
 us-wy-census-nesd-2024,state,56,Wyoming,56149,Other Business Support Services,White,,Businesses,250,,,
 us-wy-census-nesd-2024,state,56,Wyoming,56149,Other Business Support Services,White,,Sales (thousand dollars),14975,,,
-us-wy-census-nesd-2024,state,56,Wyoming,56149,Other Business Support Services,Asian,,Businesses,,,,"No figure published, usually because there are very few"
+us-wy-census-nesd-2024,state,56,Wyoming,56149,Other Business Support Services,Asian,,Businesses,,,,Not published by the owner
 us-wy-census-nesd-2024,state,56,Wyoming,56149,Other Business Support Services,Asian,,Sales (thousand dollars),644,,,
 us-wy-census-nesd-2024,state,56,Wyoming,5615,Travel Arrangement and Reservation Services,All businesses,,Businesses,250,,,
 us-wy-census-nesd-2024,state,56,Wyoming,5615,Travel Arrangement and Reservation Services,All businesses,,Sales (thousand dollars),23392,,,
@@ -2597,13 +2597,13 @@ us-wy-census-nesd-2024,state,56,Wyoming,56179,Other Services to Buildings and Dw
 us-wy-census-nesd-2024,state,56,Wyoming,56179,Other Services to Buildings and Dwellings,White,,Sales (thousand dollars),5613,,,
 us-wy-census-nesd-2024,state,56,Wyoming,5619,Other support services,All businesses,,Businesses,300,,,
 us-wy-census-nesd-2024,state,56,Wyoming,5619,Other support services,All businesses,,Sales (thousand dollars),23363,,,
-us-wy-census-nesd-2024,state,56,Wyoming,5619,Other support services,Hispanic or Latino,,Businesses,,,,"No figure published, usually because there are very few"
+us-wy-census-nesd-2024,state,56,Wyoming,5619,Other support services,Hispanic or Latino,,Businesses,,,,Not published by the owner
 us-wy-census-nesd-2024,state,56,Wyoming,5619,Other support services,Hispanic or Latino,,Sales (thousand dollars),243,,,
 us-wy-census-nesd-2024,state,56,Wyoming,5619,Other support services,Not Hispanic,,Businesses,200,,,
 us-wy-census-nesd-2024,state,56,Wyoming,5619,Other support services,Not Hispanic,,Sales (thousand dollars),13631,,,
 us-wy-census-nesd-2024,state,56,Wyoming,5619,Other support services,White,,Businesses,200,,,
 us-wy-census-nesd-2024,state,56,Wyoming,5619,Other support services,White,,Sales (thousand dollars),12736,,,
-us-wy-census-nesd-2024,state,56,Wyoming,5619,Other support services,Asian,,Businesses,,,,"No figure published, usually because there are very few"
+us-wy-census-nesd-2024,state,56,Wyoming,5619,Other support services,Asian,,Businesses,,,,Not published by the owner
 us-wy-census-nesd-2024,state,56,Wyoming,5619,Other support services,Asian,,Sales (thousand dollars),1450,,,
 us-wy-census-nesd-2024,state,56,Wyoming,562,Waste Management and Remediation Services,All businesses,,Businesses,60,,,
 us-wy-census-nesd-2024,state,56,Wyoming,562,Waste Management and Remediation Services,All businesses,,Sales (thousand dollars),6582,,,
@@ -2621,7 +2621,7 @@ us-wy-census-nesd-2024,state,56,Wyoming,61,Educational services,Not Hispanic,,Bu
 us-wy-census-nesd-2024,state,56,Wyoming,61,Educational services,Not Hispanic,,Sales (thousand dollars),34526,,,
 us-wy-census-nesd-2024,state,56,Wyoming,61,Educational services,White,,Businesses,1600,,,
 us-wy-census-nesd-2024,state,56,Wyoming,61,Educational services,White,,Sales (thousand dollars),34473,,,
-us-wy-census-nesd-2024,state,56,Wyoming,61,Educational services,Black or African American,,Businesses,,,,"No figure published, usually because there are very few"
+us-wy-census-nesd-2024,state,56,Wyoming,61,Educational services,Black or African American,,Businesses,,,,Not published by the owner
 us-wy-census-nesd-2024,state,56,Wyoming,61,Educational services,Black or African American,,Sales (thousand dollars),203,,,
 us-wy-census-nesd-2024,state,56,Wyoming,61,Educational services,American Indian and Alaska Native,,Businesses,30,,,
 us-wy-census-nesd-2024,state,56,Wyoming,61,Educational services,American Indian and Alaska Native,,Sales (thousand dollars),680,,,
@@ -2635,7 +2635,7 @@ us-wy-census-nesd-2024,state,56,Wyoming,611,Educational Services,Not Hispanic,,B
 us-wy-census-nesd-2024,state,56,Wyoming,611,Educational Services,Not Hispanic,,Sales (thousand dollars),34526,,,
 us-wy-census-nesd-2024,state,56,Wyoming,611,Educational Services,White,,Businesses,1600,,,
 us-wy-census-nesd-2024,state,56,Wyoming,611,Educational Services,White,,Sales (thousand dollars),34473,,,
-us-wy-census-nesd-2024,state,56,Wyoming,611,Educational Services,Black or African American,,Businesses,,,,"No figure published, usually because there are very few"
+us-wy-census-nesd-2024,state,56,Wyoming,611,Educational Services,Black or African American,,Businesses,,,,Not published by the owner
 us-wy-census-nesd-2024,state,56,Wyoming,611,Educational Services,Black or African American,,Sales (thousand dollars),203,,,
 us-wy-census-nesd-2024,state,56,Wyoming,611,Educational Services,American Indian and Alaska Native,,Businesses,30,,,
 us-wy-census-nesd-2024,state,56,Wyoming,611,Educational Services,American Indian and Alaska Native,,Sales (thousand dollars),680,,,
@@ -2765,7 +2765,7 @@ us-wy-census-nesd-2024,state,56,Wyoming,62133,Offices of Mental Health Practitio
 us-wy-census-nesd-2024,state,56,Wyoming,62133,Offices of Mental Health Practitioners (except Physicians),White,,Sales (thousand dollars),18612,,,
 us-wy-census-nesd-2024,state,56,Wyoming,62134,"Offices of Physical, Occupational and Speech Therapists, and Audiologists",All businesses,,Businesses,200,,,
 us-wy-census-nesd-2024,state,56,Wyoming,62134,"Offices of Physical, Occupational and Speech Therapists, and Audiologists",All businesses,,Sales (thousand dollars),9880,,,
-us-wy-census-nesd-2024,state,56,Wyoming,62134,"Offices of Physical, Occupational and Speech Therapists, and Audiologists",Hispanic or Latino,,Businesses,,,,"No figure published, usually because there are very few"
+us-wy-census-nesd-2024,state,56,Wyoming,62134,"Offices of Physical, Occupational and Speech Therapists, and Audiologists",Hispanic or Latino,,Businesses,,,,Not published by the owner
 us-wy-census-nesd-2024,state,56,Wyoming,62134,"Offices of Physical, Occupational and Speech Therapists, and Audiologists",Hispanic or Latino,,Sales (thousand dollars),614,,,
 us-wy-census-nesd-2024,state,56,Wyoming,62134,"Offices of Physical, Occupational and Speech Therapists, and Audiologists",Not Hispanic,,Businesses,150,,,
 us-wy-census-nesd-2024,state,56,Wyoming,62134,"Offices of Physical, Occupational and Speech Therapists, and Audiologists",Not Hispanic,,Sales (thousand dollars),8086,,,
@@ -2841,7 +2841,7 @@ us-wy-census-nesd-2024,state,56,Wyoming,6219,Other ambulatory health care servic
 us-wy-census-nesd-2024,state,56,Wyoming,6219,Other ambulatory health care services,White,,Sales (thousand dollars),4093,,,
 us-wy-census-nesd-2024,state,56,Wyoming,623,Nursing and Residential Care Facilities,All businesses,,Businesses,150,,,
 us-wy-census-nesd-2024,state,56,Wyoming,623,Nursing and Residential Care Facilities,All businesses,,Sales (thousand dollars),6397,,,
-us-wy-census-nesd-2024,state,56,Wyoming,623,Nursing and Residential Care Facilities,Hispanic or Latino,,Businesses,,,,"No figure published, usually because there are very few"
+us-wy-census-nesd-2024,state,56,Wyoming,623,Nursing and Residential Care Facilities,Hispanic or Latino,,Businesses,,,,Not published by the owner
 us-wy-census-nesd-2024,state,56,Wyoming,623,Nursing and Residential Care Facilities,Hispanic or Latino,,Sales (thousand dollars),528,,,
 us-wy-census-nesd-2024,state,56,Wyoming,623,Nursing and Residential Care Facilities,Equally Hispanic and non-Hispanic,,Businesses,,,,Not applicable
 us-wy-census-nesd-2024,state,56,Wyoming,623,Nursing and Residential Care Facilities,Equally Hispanic and non-Hispanic,,Sales (thousand dollars),,,,Not applicable
@@ -2875,13 +2875,13 @@ us-wy-census-nesd-2024,state,56,Wyoming,6241,Individual and Family Services,Not 
 us-wy-census-nesd-2024,state,56,Wyoming,6241,Individual and Family Services,Not Hispanic,,Sales (thousand dollars),18289,,,
 us-wy-census-nesd-2024,state,56,Wyoming,6241,Individual and Family Services,White,,Businesses,400,,,
 us-wy-census-nesd-2024,state,56,Wyoming,6241,Individual and Family Services,White,,Sales (thousand dollars),18625,,,
-us-wy-census-nesd-2024,state,56,Wyoming,6241,Individual and Family Services,American Indian and Alaska Native,,Businesses,,,,"No figure published, usually because there are very few"
+us-wy-census-nesd-2024,state,56,Wyoming,6241,Individual and Family Services,American Indian and Alaska Native,,Businesses,,,,Not published by the owner
 us-wy-census-nesd-2024,state,56,Wyoming,6241,Individual and Family Services,American Indian and Alaska Native,,Sales (thousand dollars),398,,,
-us-wy-census-nesd-2024,state,56,Wyoming,6242,"Community Food and Housing, and Emergency and Other Relief Services",All businesses,,Businesses,,,,"No figure published, usually because there are very few"
+us-wy-census-nesd-2024,state,56,Wyoming,6242,"Community Food and Housing, and Emergency and Other Relief Services",All businesses,,Businesses,,,,Not published by the owner
 us-wy-census-nesd-2024,state,56,Wyoming,6242,"Community Food and Housing, and Emergency and Other Relief Services",All businesses,,Sales (thousand dollars),185,,,
-us-wy-census-nesd-2024,state,56,Wyoming,6242,"Community Food and Housing, and Emergency and Other Relief Services",Not Hispanic,,Businesses,,,,"No figure published, usually because there are very few"
+us-wy-census-nesd-2024,state,56,Wyoming,6242,"Community Food and Housing, and Emergency and Other Relief Services",Not Hispanic,,Businesses,,,,Not published by the owner
 us-wy-census-nesd-2024,state,56,Wyoming,6242,"Community Food and Housing, and Emergency and Other Relief Services",Not Hispanic,,Sales (thousand dollars),144,,,
-us-wy-census-nesd-2024,state,56,Wyoming,6242,"Community Food and Housing, and Emergency and Other Relief Services",White,,Businesses,,,,"No figure published, usually because there are very few"
+us-wy-census-nesd-2024,state,56,Wyoming,6242,"Community Food and Housing, and Emergency and Other Relief Services",White,,Businesses,,,,Not published by the owner
 us-wy-census-nesd-2024,state,56,Wyoming,6242,"Community Food and Housing, and Emergency and Other Relief Services",White,,Sales (thousand dollars),162,,,
 us-wy-census-nesd-2024,state,56,Wyoming,6243,Vocational Rehabilitation Services,All businesses,,Businesses,30,,,
 us-wy-census-nesd-2024,state,56,Wyoming,6243,Vocational Rehabilitation Services,All businesses,,Sales (thousand dollars),1503,,,
@@ -2907,7 +2907,7 @@ us-wy-census-nesd-2024,state,56,Wyoming,6244,Child Care Services,White,,Business
 us-wy-census-nesd-2024,state,56,Wyoming,6244,Child Care Services,White,,Sales (thousand dollars),16078,,,
 us-wy-census-nesd-2024,state,56,Wyoming,6244,Child Care Services,American Indian and Alaska Native,,Businesses,30,,,
 us-wy-census-nesd-2024,state,56,Wyoming,6244,Child Care Services,American Indian and Alaska Native,,Sales (thousand dollars),549,,,
-us-wy-census-nesd-2024,state,56,Wyoming,6244,Child Care Services,Asian,,Businesses,,,,"No figure published, usually because there are very few"
+us-wy-census-nesd-2024,state,56,Wyoming,6244,Child Care Services,Asian,,Businesses,,,,Not published by the owner
 us-wy-census-nesd-2024,state,56,Wyoming,6244,Child Care Services,Asian,,Sales (thousand dollars),243,,,
 us-wy-census-nesd-2024,state,56,Wyoming,62441,Child Care Services,All businesses,,Businesses,750,,,
 us-wy-census-nesd-2024,state,56,Wyoming,62441,Child Care Services,All businesses,,Sales (thousand dollars),17194,,,
@@ -2921,7 +2921,7 @@ us-wy-census-nesd-2024,state,56,Wyoming,62441,Child Care Services,White,,Busines
 us-wy-census-nesd-2024,state,56,Wyoming,62441,Child Care Services,White,,Sales (thousand dollars),16078,,,
 us-wy-census-nesd-2024,state,56,Wyoming,62441,Child Care Services,American Indian and Alaska Native,,Businesses,30,,,
 us-wy-census-nesd-2024,state,56,Wyoming,62441,Child Care Services,American Indian and Alaska Native,,Sales (thousand dollars),549,,,
-us-wy-census-nesd-2024,state,56,Wyoming,62441,Child Care Services,Asian,,Businesses,,,,"No figure published, usually because there are very few"
+us-wy-census-nesd-2024,state,56,Wyoming,62441,Child Care Services,Asian,,Businesses,,,,Not published by the owner
 us-wy-census-nesd-2024,state,56,Wyoming,62441,Child Care Services,Asian,,Sales (thousand dollars),243,,,
 us-wy-census-nesd-2024,state,56,Wyoming,71,"Arts, entertainment, and recreation",All businesses,,Businesses,3800,,,
 us-wy-census-nesd-2024,state,56,Wyoming,71,"Arts, entertainment, and recreation",All businesses,,Sales (thousand dollars),169169,,,
@@ -2937,7 +2937,7 @@ us-wy-census-nesd-2024,state,56,Wyoming,71,"Arts, entertainment, and recreation"
 us-wy-census-nesd-2024,state,56,Wyoming,71,"Arts, entertainment, and recreation",American Indian and Alaska Native,,Sales (thousand dollars),880,,,
 us-wy-census-nesd-2024,state,56,Wyoming,71,"Arts, entertainment, and recreation",Asian,,Businesses,70,,,
 us-wy-census-nesd-2024,state,56,Wyoming,71,"Arts, entertainment, and recreation",Asian,,Sales (thousand dollars),2756,,,
-us-wy-census-nesd-2024,state,56,Wyoming,71,"Arts, entertainment, and recreation",Native Hawaiian and Other Pacific Islander,,Businesses,,,,"No figure published, usually because there are very few"
+us-wy-census-nesd-2024,state,56,Wyoming,71,"Arts, entertainment, and recreation",Native Hawaiian and Other Pacific Islander,,Businesses,,,,Not published by the owner
 us-wy-census-nesd-2024,state,56,Wyoming,71,"Arts, entertainment, and recreation",Native Hawaiian and Other Pacific Islander,,Sales (thousand dollars),791,,,
 us-wy-census-nesd-2024,state,56,Wyoming,711,"Performing Arts, Spectator Sports, and Related Industries",All businesses,,Businesses,3300,,,
 us-wy-census-nesd-2024,state,56,Wyoming,711,"Performing Arts, Spectator Sports, and Related Industries",All businesses,,Sales (thousand dollars),128184,,,
@@ -2953,7 +2953,7 @@ us-wy-census-nesd-2024,state,56,Wyoming,711,"Performing Arts, Spectator Sports, 
 us-wy-census-nesd-2024,state,56,Wyoming,711,"Performing Arts, Spectator Sports, and Related Industries",American Indian and Alaska Native,,Sales (thousand dollars),801,,,
 us-wy-census-nesd-2024,state,56,Wyoming,711,"Performing Arts, Spectator Sports, and Related Industries",Asian,,Businesses,60,,,
 us-wy-census-nesd-2024,state,56,Wyoming,711,"Performing Arts, Spectator Sports, and Related Industries",Asian,,Sales (thousand dollars),2427,,,
-us-wy-census-nesd-2024,state,56,Wyoming,711,"Performing Arts, Spectator Sports, and Related Industries",Native Hawaiian and Other Pacific Islander,,Businesses,,,,"No figure published, usually because there are very few"
+us-wy-census-nesd-2024,state,56,Wyoming,711,"Performing Arts, Spectator Sports, and Related Industries",Native Hawaiian and Other Pacific Islander,,Businesses,,,,Not published by the owner
 us-wy-census-nesd-2024,state,56,Wyoming,711,"Performing Arts, Spectator Sports, and Related Industries",Native Hawaiian and Other Pacific Islander,,Sales (thousand dollars),782,,,
 us-wy-census-nesd-2024,state,56,Wyoming,7111,Performing arts companies,All businesses,,Businesses,200,,,
 us-wy-census-nesd-2024,state,56,Wyoming,7111,Performing arts companies,All businesses,,Sales (thousand dollars),7088,,,
@@ -2973,7 +2973,7 @@ us-wy-census-nesd-2024,state,56,Wyoming,7112,Spectator Sports,Not Hispanic,,Busi
 us-wy-census-nesd-2024,state,56,Wyoming,7112,Spectator Sports,Not Hispanic,,Sales (thousand dollars),12950,,,
 us-wy-census-nesd-2024,state,56,Wyoming,7112,Spectator Sports,White,,Businesses,850,,,
 us-wy-census-nesd-2024,state,56,Wyoming,7112,Spectator Sports,White,,Sales (thousand dollars),13330,,,
-us-wy-census-nesd-2024,state,56,Wyoming,7112,Spectator Sports,Black or African American,,Businesses,,,,"No figure published, usually because there are very few"
+us-wy-census-nesd-2024,state,56,Wyoming,7112,Spectator Sports,Black or African American,,Businesses,,,,Not published by the owner
 us-wy-census-nesd-2024,state,56,Wyoming,7112,Spectator Sports,Black or African American,,Sales (thousand dollars),56,,,
 us-wy-census-nesd-2024,state,56,Wyoming,7112,Spectator Sports,American Indian and Alaska Native,,Businesses,20,,,
 us-wy-census-nesd-2024,state,56,Wyoming,7112,Spectator Sports,American Indian and Alaska Native,,Sales (thousand dollars),129,,,
@@ -2985,7 +2985,7 @@ us-wy-census-nesd-2024,state,56,Wyoming,71121,Spectator Sports,Not Hispanic,,Bus
 us-wy-census-nesd-2024,state,56,Wyoming,71121,Spectator Sports,Not Hispanic,,Sales (thousand dollars),12950,,,
 us-wy-census-nesd-2024,state,56,Wyoming,71121,Spectator Sports,White,,Businesses,850,,,
 us-wy-census-nesd-2024,state,56,Wyoming,71121,Spectator Sports,White,,Sales (thousand dollars),13330,,,
-us-wy-census-nesd-2024,state,56,Wyoming,71121,Spectator Sports,Black or African American,,Businesses,,,,"No figure published, usually because there are very few"
+us-wy-census-nesd-2024,state,56,Wyoming,71121,Spectator Sports,Black or African American,,Businesses,,,,Not published by the owner
 us-wy-census-nesd-2024,state,56,Wyoming,71121,Spectator Sports,Black or African American,,Sales (thousand dollars),56,,,
 us-wy-census-nesd-2024,state,56,Wyoming,71121,Spectator Sports,American Indian and Alaska Native,,Businesses,20,,,
 us-wy-census-nesd-2024,state,56,Wyoming,71121,Spectator Sports,American Indian and Alaska Native,,Sales (thousand dollars),129,,,
@@ -3035,17 +3035,17 @@ us-wy-census-nesd-2024,state,56,Wyoming,71151,"Independent Artists, Writers, and
 us-wy-census-nesd-2024,state,56,Wyoming,71151,"Independent Artists, Writers, and Performers",American Indian and Alaska Native,,Sales (thousand dollars),639,,,
 us-wy-census-nesd-2024,state,56,Wyoming,71151,"Independent Artists, Writers, and Performers",Asian,,Businesses,40,,,
 us-wy-census-nesd-2024,state,56,Wyoming,71151,"Independent Artists, Writers, and Performers",Asian,,Sales (thousand dollars),1930,,,
-us-wy-census-nesd-2024,state,56,Wyoming,712,"Museums, historical sites, and similar institutions",All businesses,,Businesses,,,,"No figure published, usually because there are very few"
+us-wy-census-nesd-2024,state,56,Wyoming,712,"Museums, historical sites, and similar institutions",All businesses,,Businesses,,,,Not published by the owner
 us-wy-census-nesd-2024,state,56,Wyoming,712,"Museums, historical sites, and similar institutions",All businesses,,Sales (thousand dollars),843,,,
-us-wy-census-nesd-2024,state,56,Wyoming,712,"Museums, historical sites, and similar institutions",Not Hispanic,,Businesses,,,,"No figure published, usually because there are very few"
+us-wy-census-nesd-2024,state,56,Wyoming,712,"Museums, historical sites, and similar institutions",Not Hispanic,,Businesses,,,,Not published by the owner
 us-wy-census-nesd-2024,state,56,Wyoming,712,"Museums, historical sites, and similar institutions",Not Hispanic,,Sales (thousand dollars),187,,,
-us-wy-census-nesd-2024,state,56,Wyoming,712,"Museums, historical sites, and similar institutions",White,,Businesses,,,,"No figure published, usually because there are very few"
+us-wy-census-nesd-2024,state,56,Wyoming,712,"Museums, historical sites, and similar institutions",White,,Businesses,,,,Not published by the owner
 us-wy-census-nesd-2024,state,56,Wyoming,712,"Museums, historical sites, and similar institutions",White,,Sales (thousand dollars),791,,,
-us-wy-census-nesd-2024,state,56,Wyoming,7121,"Museums, Historical Sites, and Similar Institutions",All businesses,,Businesses,,,,"No figure published, usually because there are very few"
+us-wy-census-nesd-2024,state,56,Wyoming,7121,"Museums, Historical Sites, and Similar Institutions",All businesses,,Businesses,,,,Not published by the owner
 us-wy-census-nesd-2024,state,56,Wyoming,7121,"Museums, Historical Sites, and Similar Institutions",All businesses,,Sales (thousand dollars),843,,,
-us-wy-census-nesd-2024,state,56,Wyoming,7121,"Museums, Historical Sites, and Similar Institutions",Not Hispanic,,Businesses,,,,"No figure published, usually because there are very few"
+us-wy-census-nesd-2024,state,56,Wyoming,7121,"Museums, Historical Sites, and Similar Institutions",Not Hispanic,,Businesses,,,,Not published by the owner
 us-wy-census-nesd-2024,state,56,Wyoming,7121,"Museums, Historical Sites, and Similar Institutions",Not Hispanic,,Sales (thousand dollars),187,,,
-us-wy-census-nesd-2024,state,56,Wyoming,7121,"Museums, Historical Sites, and Similar Institutions",White,,Businesses,,,,"No figure published, usually because there are very few"
+us-wy-census-nesd-2024,state,56,Wyoming,7121,"Museums, Historical Sites, and Similar Institutions",White,,Businesses,,,,Not published by the owner
 us-wy-census-nesd-2024,state,56,Wyoming,7121,"Museums, Historical Sites, and Similar Institutions",White,,Sales (thousand dollars),791,,,
 us-wy-census-nesd-2024,state,56,Wyoming,713,"Amusement, Gambling, and Recreation Industries",All businesses,,Businesses,500,,,
 us-wy-census-nesd-2024,state,56,Wyoming,713,"Amusement, Gambling, and Recreation Industries",All businesses,,Sales (thousand dollars),40142,,,
@@ -3057,7 +3057,7 @@ us-wy-census-nesd-2024,state,56,Wyoming,713,"Amusement, Gambling, and Recreation
 us-wy-census-nesd-2024,state,56,Wyoming,713,"Amusement, Gambling, and Recreation Industries",Not Hispanic,,Sales (thousand dollars),31278,,,
 us-wy-census-nesd-2024,state,56,Wyoming,713,"Amusement, Gambling, and Recreation Industries",White,,Businesses,450,,,
 us-wy-census-nesd-2024,state,56,Wyoming,713,"Amusement, Gambling, and Recreation Industries",White,,Sales (thousand dollars),31080,,,
-us-wy-census-nesd-2024,state,56,Wyoming,713,"Amusement, Gambling, and Recreation Industries",Asian,,Businesses,,,,"No figure published, usually because there are very few"
+us-wy-census-nesd-2024,state,56,Wyoming,713,"Amusement, Gambling, and Recreation Industries",Asian,,Businesses,,,,Not published by the owner
 us-wy-census-nesd-2024,state,56,Wyoming,713,"Amusement, Gambling, and Recreation Industries",Asian,,Sales (thousand dollars),329,,,
 us-wy-census-nesd-2024,state,56,Wyoming,7132,Gambling Industries,All businesses,,Businesses,20,,,
 us-wy-census-nesd-2024,state,56,Wyoming,7132,Gambling Industries,All businesses,,Sales (thousand dollars),18327,,,
@@ -3149,7 +3149,7 @@ us-wy-census-nesd-2024,state,56,Wyoming,722,Food Services and Drinking Places,Wh
 us-wy-census-nesd-2024,state,56,Wyoming,722,Food Services and Drinking Places,White,,Sales (thousand dollars),27355,,,
 us-wy-census-nesd-2024,state,56,Wyoming,722,Food Services and Drinking Places,Black or African American,,Businesses,20,,,
 us-wy-census-nesd-2024,state,56,Wyoming,722,Food Services and Drinking Places,Black or African American,,Sales (thousand dollars),890,,,
-us-wy-census-nesd-2024,state,56,Wyoming,722,Food Services and Drinking Places,American Indian and Alaska Native,,Businesses,,,,"No figure published, usually because there are very few"
+us-wy-census-nesd-2024,state,56,Wyoming,722,Food Services and Drinking Places,American Indian and Alaska Native,,Businesses,,,,Not published by the owner
 us-wy-census-nesd-2024,state,56,Wyoming,722,Food Services and Drinking Places,American Indian and Alaska Native,,Sales (thousand dollars),376,,,
 us-wy-census-nesd-2024,state,56,Wyoming,722,Food Services and Drinking Places,Asian,,Businesses,50,,,
 us-wy-census-nesd-2024,state,56,Wyoming,722,Food Services and Drinking Places,Asian,,Sales (thousand dollars),7299,,,
@@ -3217,9 +3217,9 @@ us-wy-census-nesd-2024,state,56,Wyoming,722513,Limited-Service Restaurants,White
 us-wy-census-nesd-2024,state,56,Wyoming,722513,Limited-Service Restaurants,White,,Sales (thousand dollars),2672,,,
 us-wy-census-nesd-2024,state,56,Wyoming,722513,Limited-Service Restaurants,American Indian and Alaska Native,,Businesses,,,,Not applicable
 us-wy-census-nesd-2024,state,56,Wyoming,722513,Limited-Service Restaurants,American Indian and Alaska Native,,Sales (thousand dollars),,,,Not applicable
-us-wy-census-nesd-2024,state,56,Wyoming,722514,"Cafeterias, Grill Buffets, and Buffets",All businesses,,Businesses,,,,"No figure published, usually because there are very few"
+us-wy-census-nesd-2024,state,56,Wyoming,722514,"Cafeterias, Grill Buffets, and Buffets",All businesses,,Businesses,,,,Not published by the owner
 us-wy-census-nesd-2024,state,56,Wyoming,722514,"Cafeterias, Grill Buffets, and Buffets",All businesses,,Sales (thousand dollars),521,,,
-us-wy-census-nesd-2024,state,56,Wyoming,722514,"Cafeterias, Grill Buffets, and Buffets",White,,Businesses,,,,"No figure published, usually because there are very few"
+us-wy-census-nesd-2024,state,56,Wyoming,722514,"Cafeterias, Grill Buffets, and Buffets",White,,Businesses,,,,Not published by the owner
 us-wy-census-nesd-2024,state,56,Wyoming,722514,"Cafeterias, Grill Buffets, and Buffets",White,,Sales (thousand dollars),434,,,
 us-wy-census-nesd-2024,state,56,Wyoming,722514,"Cafeterias, Grill Buffets, and Buffets",Asian,,Businesses,,,,Not applicable
 us-wy-census-nesd-2024,state,56,Wyoming,722514,"Cafeterias, Grill Buffets, and Buffets",Asian,,Sales (thousand dollars),,,,Not applicable
@@ -3255,7 +3255,7 @@ us-wy-census-nesd-2024,state,56,Wyoming,811,Repair and Maintenance,Not Hispanic,
 us-wy-census-nesd-2024,state,56,Wyoming,811,Repair and Maintenance,Not Hispanic,,Sales (thousand dollars),66670,,,
 us-wy-census-nesd-2024,state,56,Wyoming,811,Repair and Maintenance,White,,Businesses,1200,,,
 us-wy-census-nesd-2024,state,56,Wyoming,811,Repair and Maintenance,White,,Sales (thousand dollars),69386,,,
-us-wy-census-nesd-2024,state,56,Wyoming,811,Repair and Maintenance,Black or African American,,Businesses,,,,"No figure published, usually because there are very few"
+us-wy-census-nesd-2024,state,56,Wyoming,811,Repair and Maintenance,Black or African American,,Businesses,,,,Not published by the owner
 us-wy-census-nesd-2024,state,56,Wyoming,811,Repair and Maintenance,Black or African American,,Sales (thousand dollars),670,,,
 us-wy-census-nesd-2024,state,56,Wyoming,811,Repair and Maintenance,American Indian and Alaska Native,,Businesses,20,,,
 us-wy-census-nesd-2024,state,56,Wyoming,811,Repair and Maintenance,American Indian and Alaska Native,,Sales (thousand dollars),1082,,,
@@ -3269,7 +3269,7 @@ us-wy-census-nesd-2024,state,56,Wyoming,8111,Automotive repair and maintenance,N
 us-wy-census-nesd-2024,state,56,Wyoming,8111,Automotive repair and maintenance,Not Hispanic,,Sales (thousand dollars),43119,,,
 us-wy-census-nesd-2024,state,56,Wyoming,8111,Automotive repair and maintenance,White,,Businesses,700,,,
 us-wy-census-nesd-2024,state,56,Wyoming,8111,Automotive repair and maintenance,White,,Sales (thousand dollars),46230,,,
-us-wy-census-nesd-2024,state,56,Wyoming,8111,Automotive repair and maintenance,American Indian and Alaska Native,,Businesses,,,,"No figure published, usually because there are very few"
+us-wy-census-nesd-2024,state,56,Wyoming,8111,Automotive repair and maintenance,American Indian and Alaska Native,,Businesses,,,,Not published by the owner
 us-wy-census-nesd-2024,state,56,Wyoming,8111,Automotive repair and maintenance,American Indian and Alaska Native,,Sales (thousand dollars),551,,,
 us-wy-census-nesd-2024,state,56,Wyoming,81111,Automotive Mechanical and Electrical Repair and Maintenance,All businesses,,Businesses,450,,,
 us-wy-census-nesd-2024,state,56,Wyoming,81111,Automotive Mechanical and Electrical Repair and Maintenance,All businesses,,Sales (thousand dollars),30565,,,
@@ -3289,7 +3289,7 @@ us-wy-census-nesd-2024,state,56,Wyoming,81112,"Automotive Body, Paint, Interior,
 us-wy-census-nesd-2024,state,56,Wyoming,81112,"Automotive Body, Paint, Interior, and Glass Repair",White,,Sales (thousand dollars),7830,,,
 us-wy-census-nesd-2024,state,56,Wyoming,81119,Other Automotive Repair and Maintenance,All businesses,,Businesses,150,,,
 us-wy-census-nesd-2024,state,56,Wyoming,81119,Other Automotive Repair and Maintenance,All businesses,,Sales (thousand dollars),11753,,,
-us-wy-census-nesd-2024,state,56,Wyoming,81119,Other Automotive Repair and Maintenance,Hispanic or Latino,,Businesses,,,,"No figure published, usually because there are very few"
+us-wy-census-nesd-2024,state,56,Wyoming,81119,Other Automotive Repair and Maintenance,Hispanic or Latino,,Businesses,,,,Not published by the owner
 us-wy-census-nesd-2024,state,56,Wyoming,81119,Other Automotive Repair and Maintenance,Hispanic or Latino,,Sales (thousand dollars),821,,,
 us-wy-census-nesd-2024,state,56,Wyoming,81119,Other Automotive Repair and Maintenance,Not Hispanic,,Businesses,150,,,
 us-wy-census-nesd-2024,state,56,Wyoming,81119,Other Automotive Repair and Maintenance,Not Hispanic,,Sales (thousand dollars),8612,,,
@@ -3339,11 +3339,11 @@ us-wy-census-nesd-2024,state,56,Wyoming,81142,Reupholstery and Furniture Repair,
 us-wy-census-nesd-2024,state,56,Wyoming,81142,Reupholstery and Furniture Repair,Not Hispanic,,Sales (thousand dollars),800,,,
 us-wy-census-nesd-2024,state,56,Wyoming,81142,Reupholstery and Furniture Repair,White,,Businesses,30,,,
 us-wy-census-nesd-2024,state,56,Wyoming,81142,Reupholstery and Furniture Repair,White,,Sales (thousand dollars),804,,,
-us-wy-census-nesd-2024,state,56,Wyoming,81143,Footwear and Leather Goods Repair,All businesses,,Businesses,,,,"No figure published, usually because there are very few"
+us-wy-census-nesd-2024,state,56,Wyoming,81143,Footwear and Leather Goods Repair,All businesses,,Businesses,,,,Not published by the owner
 us-wy-census-nesd-2024,state,56,Wyoming,81143,Footwear and Leather Goods Repair,All businesses,,Sales (thousand dollars),229,,,
-us-wy-census-nesd-2024,state,56,Wyoming,81143,Footwear and Leather Goods Repair,Not Hispanic,,Businesses,,,,"No figure published, usually because there are very few"
+us-wy-census-nesd-2024,state,56,Wyoming,81143,Footwear and Leather Goods Repair,Not Hispanic,,Businesses,,,,Not published by the owner
 us-wy-census-nesd-2024,state,56,Wyoming,81143,Footwear and Leather Goods Repair,Not Hispanic,,Sales (thousand dollars),195,,,
-us-wy-census-nesd-2024,state,56,Wyoming,81143,Footwear and Leather Goods Repair,White,,Businesses,,,,"No figure published, usually because there are very few"
+us-wy-census-nesd-2024,state,56,Wyoming,81143,Footwear and Leather Goods Repair,White,,Businesses,,,,Not published by the owner
 us-wy-census-nesd-2024,state,56,Wyoming,81143,Footwear and Leather Goods Repair,White,,Sales (thousand dollars),196,,,
 us-wy-census-nesd-2024,state,56,Wyoming,81149,Other Personal and Household Goods Repair and Maintenance,All businesses,,Businesses,200,,,
 us-wy-census-nesd-2024,state,56,Wyoming,81149,Other Personal and Household Goods Repair and Maintenance,All businesses,,Sales (thousand dollars),10347,,,
@@ -3355,7 +3355,7 @@ us-wy-census-nesd-2024,state,56,Wyoming,812,Personal and Laundry Services,All bu
 us-wy-census-nesd-2024,state,56,Wyoming,812,Personal and Laundry Services,All businesses,,Sales (thousand dollars),155412,,,
 us-wy-census-nesd-2024,state,56,Wyoming,812,Personal and Laundry Services,Hispanic or Latino,,Businesses,300,,,
 us-wy-census-nesd-2024,state,56,Wyoming,812,Personal and Laundry Services,Hispanic or Latino,,Sales (thousand dollars),12250,,,
-us-wy-census-nesd-2024,state,56,Wyoming,812,Personal and Laundry Services,Equally Hispanic and non-Hispanic,,Businesses,,,,"No figure published, usually because there are very few"
+us-wy-census-nesd-2024,state,56,Wyoming,812,Personal and Laundry Services,Equally Hispanic and non-Hispanic,,Businesses,,,,Not published by the owner
 us-wy-census-nesd-2024,state,56,Wyoming,812,Personal and Laundry Services,Equally Hispanic and non-Hispanic,,Sales (thousand dollars),4314,,,
 us-wy-census-nesd-2024,state,56,Wyoming,812,Personal and Laundry Services,Not Hispanic,,Businesses,3500,,,
 us-wy-census-nesd-2024,state,56,Wyoming,812,Personal and Laundry Services,Not Hispanic,,Sales (thousand dollars),123452,,,
@@ -3445,11 +3445,11 @@ us-wy-census-nesd-2024,state,56,Wyoming,8122,Death Care Services,Not Hispanic,,B
 us-wy-census-nesd-2024,state,56,Wyoming,8122,Death Care Services,Not Hispanic,,Sales (thousand dollars),1071,,,
 us-wy-census-nesd-2024,state,56,Wyoming,8122,Death Care Services,White,,Businesses,20,,,
 us-wy-census-nesd-2024,state,56,Wyoming,8122,Death Care Services,White,,Sales (thousand dollars),1011,,,
-us-wy-census-nesd-2024,state,56,Wyoming,81221,Funeral Homes and Funeral Services,All businesses,,Businesses,,,,"No figure published, usually because there are very few"
+us-wy-census-nesd-2024,state,56,Wyoming,81221,Funeral Homes and Funeral Services,All businesses,,Businesses,,,,Not published by the owner
 us-wy-census-nesd-2024,state,56,Wyoming,81221,Funeral Homes and Funeral Services,All businesses,,Sales (thousand dollars),909,,,
-us-wy-census-nesd-2024,state,56,Wyoming,81221,Funeral Homes and Funeral Services,Not Hispanic,,Businesses,,,,"No figure published, usually because there are very few"
+us-wy-census-nesd-2024,state,56,Wyoming,81221,Funeral Homes and Funeral Services,Not Hispanic,,Businesses,,,,Not published by the owner
 us-wy-census-nesd-2024,state,56,Wyoming,81221,Funeral Homes and Funeral Services,Not Hispanic,,Sales (thousand dollars),832,,,
-us-wy-census-nesd-2024,state,56,Wyoming,81221,Funeral Homes and Funeral Services,White,,Businesses,,,,"No figure published, usually because there are very few"
+us-wy-census-nesd-2024,state,56,Wyoming,81221,Funeral Homes and Funeral Services,White,,Businesses,,,,Not published by the owner
 us-wy-census-nesd-2024,state,56,Wyoming,81221,Funeral Homes and Funeral Services,White,,Sales (thousand dollars),772,,,
 us-wy-census-nesd-2024,state,56,Wyoming,8123,Drycleaning and Laundry Services,All businesses,,Businesses,40,,,
 us-wy-census-nesd-2024,state,56,Wyoming,8123,Drycleaning and Laundry Services,All businesses,,Sales (thousand dollars),2404,,,
@@ -3469,11 +3469,11 @@ us-wy-census-nesd-2024,state,56,Wyoming,81231,Coin-Operated Laundries and Drycle
 us-wy-census-nesd-2024,state,56,Wyoming,81231,Coin-Operated Laundries and Drycleaners,White,,Sales (thousand dollars),1950,,,
 us-wy-census-nesd-2024,state,56,Wyoming,81231,Coin-Operated Laundries and Drycleaners,American Indian and Alaska Native,,Businesses,,,,Not applicable
 us-wy-census-nesd-2024,state,56,Wyoming,81231,Coin-Operated Laundries and Drycleaners,American Indian and Alaska Native,,Sales (thousand dollars),,,,Not applicable
-us-wy-census-nesd-2024,state,56,Wyoming,81232,Drycleaning and Laundry Services (except Coin-Operated),All businesses,,Businesses,,,,"No figure published, usually because there are very few"
+us-wy-census-nesd-2024,state,56,Wyoming,81232,Drycleaning and Laundry Services (except Coin-Operated),All businesses,,Businesses,,,,Not published by the owner
 us-wy-census-nesd-2024,state,56,Wyoming,81232,Drycleaning and Laundry Services (except Coin-Operated),All businesses,,Sales (thousand dollars),454,,,
-us-wy-census-nesd-2024,state,56,Wyoming,81232,Drycleaning and Laundry Services (except Coin-Operated),Not Hispanic,,Businesses,,,,"No figure published, usually because there are very few"
+us-wy-census-nesd-2024,state,56,Wyoming,81232,Drycleaning and Laundry Services (except Coin-Operated),Not Hispanic,,Businesses,,,,Not published by the owner
 us-wy-census-nesd-2024,state,56,Wyoming,81232,Drycleaning and Laundry Services (except Coin-Operated),Not Hispanic,,Sales (thousand dollars),431,,,
-us-wy-census-nesd-2024,state,56,Wyoming,81232,Drycleaning and Laundry Services (except Coin-Operated),White,,Businesses,,,,"No figure published, usually because there are very few"
+us-wy-census-nesd-2024,state,56,Wyoming,81232,Drycleaning and Laundry Services (except Coin-Operated),White,,Businesses,,,,Not published by the owner
 us-wy-census-nesd-2024,state,56,Wyoming,81232,Drycleaning and Laundry Services (except Coin-Operated),White,,Sales (thousand dollars),454,,,
 us-wy-census-nesd-2024,state,56,Wyoming,81232,Drycleaning and Laundry Services (except Coin-Operated),Black or African American,,Businesses,,,,Not applicable
 us-wy-census-nesd-2024,state,56,Wyoming,81232,Drycleaning and Laundry Services (except Coin-Operated),Black or African American,,Sales (thousand dollars),,,,Not applicable
@@ -3489,7 +3489,7 @@ us-wy-census-nesd-2024,state,56,Wyoming,8129,Other personal services,All busines
 us-wy-census-nesd-2024,state,56,Wyoming,8129,Other personal services,All businesses,,Sales (thousand dollars),71462,,,
 us-wy-census-nesd-2024,state,56,Wyoming,8129,Other personal services,Hispanic or Latino,,Businesses,100,,,
 us-wy-census-nesd-2024,state,56,Wyoming,8129,Other personal services,Hispanic or Latino,,Sales (thousand dollars),5167,,,
-us-wy-census-nesd-2024,state,56,Wyoming,8129,Other personal services,Equally Hispanic and non-Hispanic,,Businesses,,,,"No figure published, usually because there are very few"
+us-wy-census-nesd-2024,state,56,Wyoming,8129,Other personal services,Equally Hispanic and non-Hispanic,,Businesses,,,,Not published by the owner
 us-wy-census-nesd-2024,state,56,Wyoming,8129,Other personal services,Equally Hispanic and non-Hispanic,,Sales (thousand dollars),4202,,,
 us-wy-census-nesd-2024,state,56,Wyoming,8129,Other personal services,Not Hispanic,,Businesses,1500,,,
 us-wy-census-nesd-2024,state,56,Wyoming,8129,Other personal services,Not Hispanic,,Sales (thousand dollars),47497,,,
@@ -3503,7 +3503,7 @@ us-wy-census-nesd-2024,state,56,Wyoming,8129,Other personal services,Asian,,Busi
 us-wy-census-nesd-2024,state,56,Wyoming,8129,Other personal services,Asian,,Sales (thousand dollars),2168,,,
 us-wy-census-nesd-2024,state,56,Wyoming,81291,Pet Care (except Veterinary) Services,All businesses,,Businesses,300,,,
 us-wy-census-nesd-2024,state,56,Wyoming,81291,Pet Care (except Veterinary) Services,All businesses,,Sales (thousand dollars),9084,,,
-us-wy-census-nesd-2024,state,56,Wyoming,81291,Pet Care (except Veterinary) Services,Hispanic or Latino,,Businesses,,,,"No figure published, usually because there are very few"
+us-wy-census-nesd-2024,state,56,Wyoming,81291,Pet Care (except Veterinary) Services,Hispanic or Latino,,Businesses,,,,Not published by the owner
 us-wy-census-nesd-2024,state,56,Wyoming,81291,Pet Care (except Veterinary) Services,Hispanic or Latino,,Sales (thousand dollars),310,,,
 us-wy-census-nesd-2024,state,56,Wyoming,81291,Pet Care (except Veterinary) Services,Not Hispanic,,Businesses,300,,,
 us-wy-census-nesd-2024,state,56,Wyoming,81291,Pet Care (except Veterinary) Services,Not Hispanic,,Sales (thousand dollars),8608,,,
@@ -3519,7 +3519,7 @@ us-wy-census-nesd-2024,state,56,Wyoming,81299,All Other Personal Services,All bu
 us-wy-census-nesd-2024,state,56,Wyoming,81299,All Other Personal Services,All businesses,,Sales (thousand dollars),62009,,,
 us-wy-census-nesd-2024,state,56,Wyoming,81299,All Other Personal Services,Hispanic or Latino,,Businesses,100,,,
 us-wy-census-nesd-2024,state,56,Wyoming,81299,All Other Personal Services,Hispanic or Latino,,Sales (thousand dollars),4857,,,
-us-wy-census-nesd-2024,state,56,Wyoming,81299,All Other Personal Services,Equally Hispanic and non-Hispanic,,Businesses,,,,"No figure published, usually because there are very few"
+us-wy-census-nesd-2024,state,56,Wyoming,81299,All Other Personal Services,Equally Hispanic and non-Hispanic,,Businesses,,,,Not published by the owner
 us-wy-census-nesd-2024,state,56,Wyoming,81299,All Other Personal Services,Equally Hispanic and non-Hispanic,,Sales (thousand dollars),4202,,,
 us-wy-census-nesd-2024,state,56,Wyoming,81299,All Other Personal Services,Not Hispanic,,Businesses,1200,,,
 us-wy-census-nesd-2024,state,56,Wyoming,81299,All Other Personal Services,Not Hispanic,,Sales (thousand dollars),38520,,,
@@ -3539,7 +3539,7 @@ us-wy-census-nesd-2024,state,56,Wyoming,813,"Religious, Grantmaking, Civic, Prof
 us-wy-census-nesd-2024,state,56,Wyoming,813,"Religious, Grantmaking, Civic, Professional, and Similar Organizations",Not Hispanic,,Sales (thousand dollars),5850,,,
 us-wy-census-nesd-2024,state,56,Wyoming,813,"Religious, Grantmaking, Civic, Professional, and Similar Organizations",White,,Businesses,350,,,
 us-wy-census-nesd-2024,state,56,Wyoming,813,"Religious, Grantmaking, Civic, Professional, and Similar Organizations",White,,Sales (thousand dollars),5657,,,
-us-wy-census-nesd-2024,state,56,Wyoming,813,"Religious, Grantmaking, Civic, Professional, and Similar Organizations",Asian,,Businesses,,,,"No figure published, usually because there are very few"
+us-wy-census-nesd-2024,state,56,Wyoming,813,"Religious, Grantmaking, Civic, Professional, and Similar Organizations",Asian,,Businesses,,,,Not published by the owner
 us-wy-census-nesd-2024,state,56,Wyoming,813,"Religious, Grantmaking, Civic, Professional, and Similar Organizations",Asian,,Sales (thousand dollars),368,,,
 us-wy-census-nesd-2024,state,56,Wyoming,00,Total for all sectors,All businesses,Owner's sex: Female,Businesses,24500,,,
 us-wy-census-nesd-2024,state,56,Wyoming,00,Total for all sectors,All businesses,Owner's sex: Female,Sales (thousand dollars),986087,,,

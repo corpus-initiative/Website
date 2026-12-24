@@ -1,0 +1,130 @@
+id: us-ut-census-acs5-all-residents-2024
+title: 'Utah and its counties: all residents together, to compare with each community (ACS 5-year, 2020-2024)'
+description: 'The same topics as our tables by race and Hispanic origin, for everyone together: age and sex, median age, citizenship,
+  commuting, education, poverty, disability, median household income, earnings, veterans, jobs, homes, health insurance and
+  internet. Use it as the whole when you work out a community’s share, or as the average to compare a community with.'
+layers:
+- social
+- economic
+- education
+- housing
+- health
+- civic
+groups:
+- all-residents
+geography:
+  country: US
+  region: US-UT
+  region_name: Utah
+  levels:
+  - state
+  - county
+time:
+  start: '2020'
+  end: '2024'
+  published: 2026-01
+  vintage: ACS 5-year 2020-2024 (released January 2026)
+  update_frequency: yearly (2021-2025 due January 2027)
+owner:
+  name: U.S. Census Bureau
+  group: U.S. Census Bureau
+  parent: U.S. Department of Commerce
+  url: https://www.census.gov/programs-surveys/acs
+  contact_url: https://www.census.gov/about/contact-us.html
+license:
+  spdx: LicenseRef-US-Government-Public-Domain
+  name: U.S. federal government work, public domain (17 U.S.C. 105)
+  url: https://census.gov/data/developers/terms-of-service.html
+  redistribution: allowed
+  required_notice: This product uses the Census Bureau Data API but is not endorsed or certified by the Census Bureau.
+  terms_quote: 'Services using the API should display: This product uses the Census Bureau Data API but is not endorsed or
+    certified by the Census Bureau.'
+distribution:
+  mode: mirror
+  access_url: https://data.census.gov/
+  api: https://api.census.gov/data/2024/acs/acs5
+  fetch_script: tools/fetch_census.py
+  files:
+  - path: data/census.csv
+    format: text/csv
+    description: One row per place and variable, for the state and each county, with label, estimate, margin of error and
+      corpus_source_id.
+variables:
+- name: B01001
+  description: Age and sex
+- name: B01002
+  description: Median age
+- name: B05003
+  description: Citizenship and birthplace
+- name: B08301
+  description: How people get to work
+- name: B15002
+  description: Education, adults 25 and over
+- name: B17001
+  description: Poverty status
+- name: B18101
+  description: Disability
+- name: B19013
+  description: Median household income
+- name: B20004
+  description: Median earnings by education
+- name: B21001
+  description: Veterans
+- name: B23025
+  description: Jobs and unemployment
+- name: B25003
+  description: Homeowners and renters
+- name: B27001
+  description: Health insurance
+- name: B28005
+  description: Computer and internet at home
+source_url: https://www.census.gov/programs-surveys/acs
+methodology_url: https://www.census.gov/programs-surveys/acs/methodology.html
+citation:
+  text: U.S. Census Bureau. (2026). American Community Survey 5-Year Estimates 2020-2024, Tables B01001, B01002, B05003, B08301,
+    B15002, B17001, B18101, B19013, B20004, B21001, B23025, B25003, B27001, B28005, Utah and its counties. Retrieved {retrieved}
+    via the Census Bureau Data API.
+  retrieved: '2026-12-24'
+caveats:
+- These are survey estimates. Keep the margin of error next to every figure; small groups in small places can have errors
+  larger than the estimate.
+- Where the Census Bureau does not publish a figure, the row is blank and the note column says why.
+- Everyone is counted here, including each community. A community compared with this average is partly compared with itself.
+- The state figures are the Census Bureau’s own, not sums of counties.
+- Some tables count households (income, homes) or workers (commuting, earnings), not all residents.
+keywords:
+- Utah
+- ACS
+- county
+- all residents
+- total population
+- median household income
+- average
+status: mirrored
+checked:
+  date: '2026-12-24'
+  by: Claude (agent)
+  what: Table list checked against the 2024 five-year files on census.gov. Census API terms read 2026-12-17.
+census:
+  dataset: acs/acs5
+  year: '2024'
+  groups:
+  - B01001
+  - B01002
+  - B05003
+  - B08301
+  - B15002
+  - B17001
+  - B18101
+  - B19013
+  - B20004
+  - B21001
+  - B23025
+  - B25003
+  - B27001
+  - B28005
+  for: county:*
+  in: state:49
+  also:
+  - for: state:49
+  output: data/census.csv

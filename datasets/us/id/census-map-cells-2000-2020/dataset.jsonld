@@ -1,0 +1,70 @@
+{
+  "@context": {
+    "@vocab": "https://schema.org/",
+    "cr": "http://mlcommons.org/croissant/",
+    "dct": "http://purl.org/dc/terms/"
+  },
+  "@type": "Dataset",
+  "@id": "https://corpusinitiative.com/datasets/us/id/census-map-cells-2000-2020/",
+  "identifier": "us-id-census-map-cells-2000-2020",
+  "name": "Idaho small areas: census counts by race and Hispanic origin in equal 10-square-mile cells (2000, 2010 and 2020)",
+  "description": "The census count of every block in Idaho for 2000, 2010 and 2020, added up into equal six-sided cells of 10 square miles, with the center point of each. It shows where people live and how that changed, including on reservation land, where census tracts are very large.",
+  "url": "https://corpusinitiative.com/datasets/us/id/census-map-cells-2000-2020/",
+  "sameAs": "https://www.census.gov/programs-surveys/decennial-census/about/rdo/summary-files.html",
+  "isBasedOn": "https://www.census.gov/programs-surveys/decennial-census/about/rdo/summary-files.html",
+  "creator": {
+    "@type": "Organization",
+    "name": "U.S. Census Bureau",
+    "url": "https://www.census.gov/programs-surveys/decennial-census/about/rdo/summary-files.html"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "U.S. Census Bureau"
+  },
+  "provider": {
+    "@type": "Organization",
+    "name": "Corpus Initiative",
+    "url": "https://corpusinitiative.com"
+  },
+  "license": "https://census.gov/data/developers/terms-of-service.html",
+  "citation": "U.S. Census Bureau. (2001, 2011, 2021). Census Redistricting Data (P.L. 94-171) for 2000, 2010 and 2020, Idaho census blocks. Retrieved 2026-12-24 from https://www2.census.gov/. Added up into 10-square-mile cells by the Corpus Initiative. Accessed via the Corpus Initiative, ID us-id-census-map-cells-2000-2020.",
+  "creditText": "U.S. Census Bureau. (2001, 2011, 2021). Census Redistricting Data (P.L. 94-171) for 2000, 2010 and 2020, Idaho census blocks. Retrieved 2026-12-24 from https://www2.census.gov/. Added up into 10-square-mile cells by the Corpus Initiative. Accessed via the Corpus Initiative, ID us-id-census-map-cells-2000-2020.",
+  "keywords": [
+    "Idaho",
+    "census 2000 2010 2020",
+    "small areas",
+    "blocks",
+    "map",
+    "race",
+    "ethnicity",
+    "reservation",
+    "full count",
+    "change over time",
+    "social",
+    "geography",
+    "hispanic-latino",
+    "american-indian-alaska-native",
+    "native-hawaiian-pacific-islander",
+    "black-african-american",
+    "asian",
+    "multiracial",
+    "white-non-hispanic"
+  ],
+  "spatialCoverage": {
+    "@type": "Place",
+    "name": "Idaho",
+    "identifier": "US-ID"
+  },
+  "temporalCoverage": "2000/2020",
+  "dateModified": "2026-12-24",
+  "isAccessibleForFree": true,
+  "dct:conformsTo": "http://mlcommons.org/croissant/1.0",
+  "cr:citeAs": "U.S. Census Bureau. (2001, 2011, 2021). Census Redistricting Data (P.L. 94-171) for 2000, 2010 and 2020, Idaho census blocks. Retrieved 2026-12-24 from https://www2.census.gov/. Added up into 10-square-mile cells by the Corpus Initiative. Accessed via the Corpus Initiative, ID us-id-census-map-cells-2000-2020.",
+  "distribution": [
+    {
+      "@type": "DataDownload",
+      "contentUrl": "https://corpusinitiative.com/datasets/us/id/census-map-cells-2000-2020/data/map_cells.csv",
+      "encodingFormat": "text/csv"
+    }
+  ]
+}

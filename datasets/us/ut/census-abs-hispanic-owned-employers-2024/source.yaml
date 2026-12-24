@@ -54,7 +54,7 @@ methodology_url: https://www.census.gov/programs-surveys/abs/technical-documenta
 citation:
   text: 'U.S. Census Bureau. (2026). Annual Business Survey: Company Summary, 2024, Utah. Retrieved {retrieved} via the Census
     Bureau Data API.'
-  retrieved: "2026-12-23"
+  retrieved: "2026-12-24"
 caveats:
 - A business is Hispanic-owned when Hispanic or Latino owners hold more than half of it. Businesses owned half and half are
   counted on their own line.

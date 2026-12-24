@@ -1,0 +1,65 @@
+{
+  "@context": {
+    "@vocab": "https://schema.org/",
+    "cr": "http://mlcommons.org/croissant/",
+    "dct": "http://purl.org/dc/terms/"
+  },
+  "@type": "Dataset",
+  "@id": "https://corpusinitiative.com/datasets/us/wy/census-business-owners-by-year/",
+  "identifier": "us-wy-census-business-owners-by-year",
+  "name": "Wyoming business owners by race and Hispanic origin, year by year (Census ABS and NES-D, 2017-2024)",
+  "description": "How many Wyoming businesses each community owns, and their sales, employees and payroll, for every year the Census Bureau has published. Businesses with employees from 2017, businesses without employees from 2018.",
+  "url": "https://corpusinitiative.com/datasets/us/wy/census-business-owners-by-year/",
+  "sameAs": "https://www.census.gov/programs-surveys/abs.html",
+  "isBasedOn": "https://www.census.gov/programs-surveys/abs.html",
+  "creator": {
+    "@type": "Organization",
+    "name": "U.S. Census Bureau",
+    "url": "https://www.census.gov/programs-surveys/abs.html"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "U.S. Census Bureau"
+  },
+  "provider": {
+    "@type": "Organization",
+    "name": "Corpus Initiative",
+    "url": "https://corpusinitiative.com"
+  },
+  "license": "https://census.gov/data/developers/terms-of-service.html",
+  "citation": "U.S. Census Bureau. Annual Business Survey, 2017 to 2024, and Nonemployer Statistics by Demographics, 2018 to 2024, Wyoming. Retrieved 2026-12-24 via the Census Bureau Data API. Accessed via the Corpus Initiative, ID us-wy-census-business-owners-by-year.",
+  "creditText": "This product uses the Census Bureau Data API but is not endorsed or certified by the Census Bureau.",
+  "keywords": [
+    "Wyoming",
+    "business owners",
+    "Hispanic-owned businesses",
+    "Black-owned businesses",
+    "Native American-owned businesses",
+    "Asian-owned businesses",
+    "change over time",
+    "economic",
+    "hispanic-latino",
+    "american-indian-alaska-native",
+    "native-hawaiian-pacific-islander",
+    "black-african-american",
+    "asian"
+  ],
+  "spatialCoverage": {
+    "@type": "Place",
+    "name": "Wyoming",
+    "identifier": "US-WY"
+  },
+  "temporalCoverage": "2017/2024",
+  "datePublished": "2026",
+  "dateModified": "2026-12-24",
+  "isAccessibleForFree": true,
+  "dct:conformsTo": "http://mlcommons.org/croissant/1.0",
+  "cr:citeAs": "U.S. Census Bureau. Annual Business Survey, 2017 to 2024, and Nonemployer Statistics by Demographics, 2018 to 2024, Wyoming. Retrieved 2026-12-24 via the Census Bureau Data API. Accessed via the Corpus Initiative, ID us-wy-census-business-owners-by-year.",
+  "distribution": [
+    {
+      "@type": "DataDownload",
+      "contentUrl": "https://corpusinitiative.com/datasets/us/wy/census-business-owners-by-year/data/businesses_by_year.csv",
+      "encodingFormat": "text/csv"
+    }
+  ]
+}

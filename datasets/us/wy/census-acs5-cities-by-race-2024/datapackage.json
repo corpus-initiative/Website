@@ -1,0 +1,40 @@
+{
+  "name": "us-wy-census-acs5-cities-by-race-2024",
+  "title": "Wyoming cities and towns: residents, income, homes and education by race and Hispanic origin (ACS 5-year, 2020-2024)",
+  "description": "Who lives in each Wyoming city and town, and their median household income, homeownership and education, by race and Hispanic origin and for all residents.",
+  "homepage": "https://corpusinitiative.com/datasets/us/wy/census-acs5-cities-by-race-2024/",
+  "licenses": [
+    {
+      "name": "LicenseRef-US-Government-Public-Domain",
+      "path": "https://census.gov/data/developers/terms-of-service.html",
+      "title": "U.S. federal government work, public domain (17 U.S.C. 105)"
+    }
+  ],
+  "sources": [
+    {
+      "title": "U.S. Census Bureau",
+      "path": "https://www.census.gov/programs-surveys/acs"
+    }
+  ],
+  "citation": "U.S. Census Bureau. (2026). American Community Survey 5-Year Estimates 2020-2024, Tables B03002, B15002, B19013, B25003 and C15002 by race and Hispanic origin, Wyoming places. Retrieved 2026-12-24 via the Census Bureau Data API. Accessed via the Corpus Initiative, ID us-wy-census-acs5-cities-by-race-2024.",
+  "keywords": [
+    "Wyoming",
+    "ACS",
+    "cities",
+    "towns",
+    "places",
+    "race",
+    "ethnicity",
+    "income",
+    "homeownership",
+    "education"
+  ],
+  "resources": [
+    {
+      "name": "census",
+      "path": "data/census.csv",
+      "mediatype": "text/csv",
+      "description": "One row per city or town and variable, with label, estimate, margin of error and corpus_source_id."
+    }
+  ]
+}

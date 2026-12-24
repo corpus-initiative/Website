@@ -1,0 +1,226 @@
+id: us-az-census-acs5-over-time
+title: 'Arizona and its counties over ten years: income, homes, education, poverty, insurance and age by race and Hispanic
+  origin (ACS 5-year, 2010-2014 to 2020-2024)'
+description: 'The same Census survey figures for three periods that do not overlap: 2010 to 2014, 2015 to 2019 and 2020 to
+  2024. For each race and Hispanic origin and for all residents, so that change over time can be measured for a community
+  and not only for the average.'
+layers:
+- social
+- economic
+- education
+- housing
+- health
+groups:
+- hispanic-latino
+- american-indian-alaska-native
+- native-hawaiian-pacific-islander
+- black-african-american
+- asian
+- multiracial
+- white-non-hispanic
+- all-residents
+geography:
+  country: US
+  region: US-AZ
+  region_name: Arizona
+  levels:
+  - state
+  - county
+time:
+  start: '2010'
+  end: '2024'
+  published: 2026-01
+  vintage: ACS 5-year 2010-2014, 2015-2019 and 2020-2024
+  update_frequency: yearly (2021-2025 due January 2027)
+owner:
+  name: U.S. Census Bureau
+  group: U.S. Census Bureau
+  parent: U.S. Department of Commerce
+  url: https://www.census.gov/programs-surveys/acs
+  contact_url: https://www.census.gov/about/contact-us.html
+license:
+  spdx: LicenseRef-US-Government-Public-Domain
+  name: U.S. federal government work, public domain (17 U.S.C. 105)
+  url: https://census.gov/data/developers/terms-of-service.html
+  redistribution: allowed
+  required_notice: This product uses the Census Bureau Data API but is not endorsed or certified by the Census Bureau.
+  terms_quote: 'Services using the API should display: This product uses the Census Bureau Data API but is not endorsed or
+    certified by the Census Bureau.'
+distribution:
+  mode: mirror
+  access_url: https://data.census.gov/
+  api: https://api.census.gov/data.html
+  fetch_script: tools/fetch_census.py
+  files:
+  - path: data/census.csv
+    format: text/csv
+    description: One row per period, place and variable, for the state and each county, with label, estimate, margin of error
+      and corpus_source_id.
+variables:
+- name: B03002
+  description: Hispanic or Latino origin by race
+- name: B19013
+  description: Median household income. A letter after the code is the race or Hispanic origin counted; the group column spells
+    it out
+- name: B25003
+  description: Homeowners and renters. A letter after the code is the race or Hispanic origin counted; the group column spells
+    it out
+- name: B01002
+  description: Median age. A letter after the code is the race or Hispanic origin counted; the group column spells it out
+- name: B01001
+  description: Age and sex. A letter after the code is the race or Hispanic origin counted; the group column spells it out
+- name: B15002
+  description: Education, adults 25 and over
+- name: B17001
+  description: Poverty status. A letter after the code is the race or Hispanic origin counted; the group column spells it
+    out
+- name: B20004
+  description: Median earnings by education
+- name: C15002
+  description: Education, adults 25 and over. A letter after the code is the race or Hispanic origin counted; the group column
+    spells it out
+- name: C27001
+  description: Health insurance. A letter after the code is the race or Hispanic origin counted; the group column spells it
+    out
+source_url: https://www.census.gov/programs-surveys/acs
+methodology_url: https://www.census.gov/programs-surveys/acs/methodology.html
+citation:
+  text: U.S. Census Bureau. (2015, 2020, 2026). American Community Survey 5-Year Estimates 2010-2014, 2015-2019 and 2020-2024,
+    tables by race and Hispanic origin, Arizona and its counties. Retrieved {retrieved} via the Census Bureau Data API.
+  retrieved: '2026-12-24'
+caveats:
+- A difference between two periods is a real change only when it is larger than the margins of error of both. Many differences
+  for small groups are not.
+- 'Dollar figures are as published: each period is in the dollars of its last year (2014, 2019 or 2024). Adjust them for inflation
+  before comparing.'
+- In 2020 the Census Bureau changed how it asks about and records race. Far more people are now counted as two or more races
+  or some other race, and fewer as one race alone. Part of any change for those groups comes from the question, not from people.
+  Hispanic or Latino figures are less affected.
+- The insurance tables (C27001) split ages at 18 and 65 in 2010 to 2014, and at 19 and 65 later. The label column shows the
+  ages for each period.
+- For poverty (B17001) only the total and the number below the poverty level are kept.
+- These are survey estimates. Keep the margin of error next to every figure; small groups in small places can have errors
+  larger than the estimate.
+- Where the Census Bureau does not publish a figure, the row is blank and the note column says why.
+keywords:
+- Arizona
+- ACS
+- county
+- race
+- ethnicity
+- change over time
+- trend
+- income
+- homeownership
+- education
+status: mirrored
+checked:
+  date: '2026-12-24'
+  by: Claude (agent)
+  what: Copied on 2026-12-24 from the matching Utah card (same Census table, same public-domain license and API notice), with
+    the query changed to Arizona (state FIPS 04).
+census:
+  dataset: acs/acs5
+  year: '2024'
+  years:
+  - '2014'
+  - '2019'
+  - '2024'
+  groups:
+  - B03002
+  - B19013
+  - B25003
+  - B01002
+  - B01001
+  - B15002
+  - B17001
+  - B20004
+  - B19013B
+  - B19013C
+  - B19013D
+  - B19013E
+  - B19013F
+  - B19013G
+  - B19013H
+  - B19013I
+  - B25003B
+  - B25003C
+  - B25003D
+  - B25003E
+  - B25003F
+  - B25003G
+  - B25003H
+  - B25003I
+  - B01002B
+  - B01002C
+  - B01002D
+  - B01002E
+  - B01002F
+  - B01002G
+  - B01002H
+  - B01002I
+  - B01001B
+  - B01001C
+  - B01001D
+  - B01001E
+  - B01001F
+  - B01001G
+  - B01001H
+  - B01001I
+  - C15002B
+  - C15002C
+  - C15002D
+  - C15002E
+  - C15002F
+  - C15002G
+  - C15002H
+  - C15002I
+  - B17001B
+  - B17001C
+  - B17001D
+  - B17001E
+  - B17001F
+  - B17001G
+  - B17001H
+  - B17001I
+  - C27001B
+  - C27001C
+  - C27001D
+  - C27001E
+  - C27001F
+  - C27001G
+  - C27001H
+  - C27001I
+  lines:
+    B17001:
+    - 1
+    - 2
+    B17001B:
+    - 1
+    - 2
+    B17001C:
+    - 1
+    - 2
+    B17001D:
+    - 1
+    - 2
+    B17001E:
+    - 1
+    - 2
+    B17001F:
+    - 1
+    - 2
+    B17001G:
+    - 1
+    - 2
+    B17001H:
+    - 1
+    - 2
+    B17001I:
+    - 1
+    - 2
+  for: county:*
+  in: state:04
+  also:
+  - for: state:04
+  output: data/census.csv

@@ -44,7 +44,7 @@
         "race",
         "employers"
       ],
-      "dct:bibliographicCitation": "U.S. Census Bureau. (2026). Annual Business Survey: Company Summary, 2024, Utah. Retrieved 2026-12-23 via the Census Bureau Data API. Accessed via the Corpus Initiative, ID us-ut-census-abs-2024."
+      "dct:bibliographicCitation": "U.S. Census Bureau. (2026). Annual Business Survey: Company Summary, 2024, Utah. Retrieved 2026-12-24 via the Census Bureau Data API. Accessed via the Corpus Initiative, ID us-ut-census-abs-2024."
     },
     {
       "@id": "https://corpusinitiative.com/datasets/us/ut/census-acs5-age-sex-by-race-2024/",
@@ -66,6 +66,25 @@
       "dct:bibliographicCitation": "U.S. Census Bureau. (2026). Sex by Age, by Race (Tables B01001B-I), American Community Survey 5-Year Estimates 2020-2024, Utah counties. Retrieved 2026-12-19 via the Census Bureau Data API. Accessed via the Corpus Initiative, ID us-ut-census-acs5-b01001-race-2024."
     },
     {
+      "@id": "https://corpusinitiative.com/datasets/us/ut/census-acs5-all-residents-2024/",
+      "@type": "dcat:Dataset",
+      "dct:identifier": "us-ut-census-acs5-all-residents-2024",
+      "dct:title": "Utah and its counties: all residents together, to compare with each community (ACS 5-year, 2020-2024)",
+      "dct:publisher": "U.S. Census Bureau",
+      "dct:license": "https://census.gov/data/developers/terms-of-service.html",
+      "dct:source": "https://www.census.gov/programs-surveys/acs",
+      "dcat:keyword": [
+        "Utah",
+        "ACS",
+        "county",
+        "all residents",
+        "total population",
+        "median household income",
+        "average"
+      ],
+      "dct:bibliographicCitation": "U.S. Census Bureau. (2026). American Community Survey 5-Year Estimates 2020-2024, Tables B01001, B01002, B05003, B08301, B15002, B17001, B18101, B19013, B20004, B21001, B23025, B25003, B27001, B28005, Utah and its counties. Retrieved 2026-12-24 via the Census Bureau Data API. Accessed via the Corpus Initiative, ID us-ut-census-acs5-all-residents-2024."
+    },
+    {
       "@id": "https://corpusinitiative.com/datasets/us/ut/census-acs5-asian-groups-2024/",
       "@type": "dcat:Dataset",
       "dct:identifier": "us-ut-census-acs5-b02015-b02018-2024",
@@ -83,6 +102,28 @@
         "Filipino"
       ],
       "dct:bibliographicCitation": "U.S. Census Bureau. (2026). Asian Alone, and Alone or in Any Combination, by Selected Groups (Tables B02015, B02018), American Community Survey 5-Year Estimates 2020-2024, Utah counties. Retrieved 2026-12-19 via the Census Bureau Data API. Accessed via the Corpus Initiative, ID us-ut-census-acs5-b02015-b02018-2024."
+    },
+    {
+      "@id": "https://corpusinitiative.com/datasets/us/ut/census-acs5-cities-by-race-2024/",
+      "@type": "dcat:Dataset",
+      "dct:identifier": "us-ut-census-acs5-cities-by-race-2024",
+      "dct:title": "Utah cities and towns: residents, income, homes and education by race and Hispanic origin (ACS 5-year, 2020-2024)",
+      "dct:publisher": "U.S. Census Bureau",
+      "dct:license": "https://census.gov/data/developers/terms-of-service.html",
+      "dct:source": "https://www.census.gov/programs-surveys/acs",
+      "dcat:keyword": [
+        "Utah",
+        "ACS",
+        "cities",
+        "towns",
+        "places",
+        "race",
+        "ethnicity",
+        "income",
+        "homeownership",
+        "education"
+      ],
+      "dct:bibliographicCitation": "U.S. Census Bureau. (2026). American Community Survey 5-Year Estimates 2020-2024, Tables B03002, B15002, B19013, B25003 and C15002 by race and Hispanic origin, Utah places. Retrieved 2026-12-24 via the Census Bureau Data API. Accessed via the Corpus Initiative, ID us-ut-census-acs5-cities-by-race-2024."
     },
     {
       "@id": "https://corpusinitiative.com/datasets/us/ut/census-acs5-commute-by-race-2024/",
@@ -333,6 +374,28 @@
       "dct:bibliographicCitation": "U.S. Census Bureau. (2026). Sex by Age by Nativity and Citizenship Status, by Race (Tables B05003B-I), American Community Survey 5-Year Estimates 2020-2024, Utah counties. Retrieved 2026-12-19 via the Census Bureau Data API. Accessed via the Corpus Initiative, ID us-ut-census-acs5-b05003-race-2024."
     },
     {
+      "@id": "https://corpusinitiative.com/datasets/us/ut/census-acs5-over-time/",
+      "@type": "dcat:Dataset",
+      "dct:identifier": "us-ut-census-acs5-over-time",
+      "dct:title": "Utah and its counties over ten years: income, homes, education, poverty, insurance and age by race and Hispanic origin (ACS 5-year, 2010-2014 to 2020-2024)",
+      "dct:publisher": "U.S. Census Bureau",
+      "dct:license": "https://census.gov/data/developers/terms-of-service.html",
+      "dct:source": "https://www.census.gov/programs-surveys/acs",
+      "dcat:keyword": [
+        "Utah",
+        "ACS",
+        "county",
+        "race",
+        "ethnicity",
+        "change over time",
+        "trend",
+        "income",
+        "homeownership",
+        "education"
+      ],
+      "dct:bibliographicCitation": "U.S. Census Bureau. (2015, 2020, 2026). American Community Survey 5-Year Estimates 2010-2014, 2015-2019 and 2020-2024, tables by race and Hispanic origin, Utah and its counties. Retrieved 2026-12-24 via the Census Bureau Data API. Accessed via the Corpus Initiative, ID us-ut-census-acs5-over-time."
+    },
+    {
       "@id": "https://corpusinitiative.com/datasets/us/ut/census-acs5-pacific-islander-groups-2024/",
       "@type": "dcat:Dataset",
       "dct:identifier": "us-ut-census-acs5-b02016-b02019-2024",
@@ -389,6 +452,47 @@
       "dct:bibliographicCitation": "U.S. Census Bureau. (2026). Sex by Age by Veteran Status for the Civilian Population 18 Years and Over, by Race (Tables C21001B-I), American Community Survey 5-Year Estimates 2020-2024, Utah counties. Retrieved 2026-12-19 via the Census Bureau Data API. Accessed via the Corpus Initiative, ID us-ut-census-acs5-c21001-race-2024."
     },
     {
+      "@id": "https://corpusinitiative.com/datasets/us/ut/census-business-owners-by-year/",
+      "@type": "dcat:Dataset",
+      "dct:identifier": "us-ut-census-business-owners-by-year",
+      "dct:title": "Utah business owners by race and Hispanic origin, year by year (Census ABS and NES-D, 2017-2024)",
+      "dct:publisher": "U.S. Census Bureau",
+      "dct:license": "https://census.gov/data/developers/terms-of-service.html",
+      "dct:source": "https://www.census.gov/programs-surveys/abs.html",
+      "dcat:keyword": [
+        "Utah",
+        "business owners",
+        "Hispanic-owned businesses",
+        "Black-owned businesses",
+        "Native American-owned businesses",
+        "Asian-owned businesses",
+        "change over time"
+      ],
+      "dct:bibliographicCitation": "U.S. Census Bureau. Annual Business Survey, 2017 to 2024, and Nonemployer Statistics by Demographics, 2018 to 2024, Utah. Retrieved 2026-12-24 via the Census Bureau Data API. Accessed via the Corpus Initiative, ID us-ut-census-business-owners-by-year."
+    },
+    {
+      "@id": "https://corpusinitiative.com/datasets/us/ut/census-map-cells-2000-2020/",
+      "@type": "dcat:Dataset",
+      "dct:identifier": "us-ut-census-map-cells-2000-2020",
+      "dct:title": "Utah small areas: census counts by race and Hispanic origin in equal 10-square-mile cells (2000, 2010 and 2020)",
+      "dct:publisher": "U.S. Census Bureau",
+      "dct:license": "https://census.gov/data/developers/terms-of-service.html",
+      "dct:source": "https://www.census.gov/programs-surveys/decennial-census/about/rdo/summary-files.html",
+      "dcat:keyword": [
+        "Utah",
+        "census 2000 2010 2020",
+        "small areas",
+        "blocks",
+        "map",
+        "race",
+        "ethnicity",
+        "reservation",
+        "full count",
+        "change over time"
+      ],
+      "dct:bibliographicCitation": "U.S. Census Bureau. (2001, 2011, 2021). Census Redistricting Data (P.L. 94-171) for 2000, 2010 and 2020, Utah census blocks. Retrieved 2026-12-24 from https://www2.census.gov/. Added up into 10-square-mile cells by the Corpus Initiative. Accessed via the Corpus Initiative, ID us-ut-census-map-cells-2000-2020."
+    },
+    {
       "@id": "https://corpusinitiative.com/datasets/us/ut/census-nesd-hispanic-owned-no-employees-2024/",
       "@type": "dcat:Dataset",
       "dct:identifier": "us-ut-census-nesd-2024",
@@ -407,7 +511,7 @@
         "race",
         "self-employed"
       ],
-      "dct:bibliographicCitation": "U.S. Census Bureau. (2026). Nonemployer Statistics by Demographics, 2024, Utah. Retrieved 2026-12-23 via the Census Bureau Data API. Accessed via the Corpus Initiative, ID us-ut-census-nesd-2024."
+      "dct:bibliographicCitation": "U.S. Census Bureau. (2026). Nonemployer Statistics by Demographics, 2024, Utah. Retrieved 2026-12-24 via the Census Bureau Data API. Accessed via the Corpus Initiative, ID us-ut-census-nesd-2024."
     },
     {
       "@id": "https://corpusinitiative.com/datasets/us/ut/ed-crdc-civil-rights-schools/",
@@ -444,6 +548,27 @@
         "civil rights"
       ],
       "dct:bibliographicCitation": "Federal Bureau of Investigation. Hate Crime Statistics, Utah, 1991 to 2025. Uniform Crime Reporting Program. Retrieved 2026-12-22 from https://cde.ucr.cjis.gov/. Accessed via the Corpus Initiative, ID us-ut-fbi-hate-crime."
+    },
+    {
+      "@id": "https://corpusinitiative.com/datasets/us/ut/ffiec-hmda-loans-by-income-2025/",
+      "@type": "dcat:Dataset",
+      "dct:identifier": "us-ut-ffiec-hmda-loans-by-income-2025",
+      "dct:title": "Utah home purchase loans and denials by race and ethnicity, applicant income and type of home (HMDA, 2025)",
+      "dct:publisher": "Consumer Financial Protection Bureau, on behalf of the FFIEC",
+      "dct:license": "https://catalog-old.data.gov/dataset/hmda-public-data-starting-in-2017",
+      "dct:source": "https://ffiec.cfpb.gov/data-publication/",
+      "dcat:keyword": [
+        "Utah",
+        "HMDA",
+        "mortgage",
+        "lending",
+        "home ownership",
+        "income",
+        "manufactured homes",
+        "race",
+        "ethnicity"
+      ],
+      "dct:bibliographicCitation": "Federal Financial Institutions Examination Council. Home Mortgage Disclosure Act (HMDA) Public Data, Utah, 2025. Retrieved 2026-12-24 from https://ffiec.cfpb.gov/data-browser/. Accessed via the Corpus Initiative, ID us-ut-ffiec-hmda-loans-by-income-2025."
     },
     {
       "@id": "https://corpusinitiative.com/datasets/us/ut/ffiec-hmda-mortgage-lending/",
@@ -615,7 +740,7 @@
         "race",
         "employers"
       ],
-      "dct:bibliographicCitation": "U.S. Census Bureau. (2026). Annual Business Survey: Company Summary, 2024, Arizona. Retrieved 2026-12-23 via the Census Bureau Data API. Accessed via the Corpus Initiative, ID us-az-census-abs-2024."
+      "dct:bibliographicCitation": "U.S. Census Bureau. (2026). Annual Business Survey: Company Summary, 2024, Arizona. Retrieved 2026-12-24 via the Census Bureau Data API. Accessed via the Corpus Initiative, ID us-az-census-abs-2024."
     },
     {
       "@id": "https://corpusinitiative.com/datasets/us/az/census-acs5-age-sex-by-race-2024/",
@@ -637,6 +762,25 @@
       "dct:bibliographicCitation": "U.S. Census Bureau. (2026). Sex by Age, by Race (Tables B01001B-I), American Community Survey 5-Year Estimates 2020-2024, Arizona counties. Retrieved 2026-12-19 via the Census Bureau Data API. Accessed via the Corpus Initiative, ID us-az-census-acs5-b01001-race-2024."
     },
     {
+      "@id": "https://corpusinitiative.com/datasets/us/az/census-acs5-all-residents-2024/",
+      "@type": "dcat:Dataset",
+      "dct:identifier": "us-az-census-acs5-all-residents-2024",
+      "dct:title": "Arizona and its counties: all residents together, to compare with each community (ACS 5-year, 2020-2024)",
+      "dct:publisher": "U.S. Census Bureau",
+      "dct:license": "https://census.gov/data/developers/terms-of-service.html",
+      "dct:source": "https://www.census.gov/programs-surveys/acs",
+      "dcat:keyword": [
+        "Arizona",
+        "ACS",
+        "county",
+        "all residents",
+        "total population",
+        "median household income",
+        "average"
+      ],
+      "dct:bibliographicCitation": "U.S. Census Bureau. (2026). American Community Survey 5-Year Estimates 2020-2024, Tables B01001, B01002, B05003, B08301, B15002, B17001, B18101, B19013, B20004, B21001, B23025, B25003, B27001, B28005, Arizona and its counties. Retrieved 2026-12-24 via the Census Bureau Data API. Accessed via the Corpus Initiative, ID us-az-census-acs5-all-residents-2024."
+    },
+    {
       "@id": "https://corpusinitiative.com/datasets/us/az/census-acs5-asian-groups-2024/",
       "@type": "dcat:Dataset",
       "dct:identifier": "us-az-census-acs5-b02015-b02018-2024",
@@ -654,6 +798,28 @@
         "Filipino"
       ],
       "dct:bibliographicCitation": "U.S. Census Bureau. (2026). Asian Alone, and Alone or in Any Combination, by Selected Groups (Tables B02015, B02018), American Community Survey 5-Year Estimates 2020-2024, Arizona counties. Retrieved 2026-12-19 via the Census Bureau Data API. Accessed via the Corpus Initiative, ID us-az-census-acs5-b02015-b02018-2024."
+    },
+    {
+      "@id": "https://corpusinitiative.com/datasets/us/az/census-acs5-cities-by-race-2024/",
+      "@type": "dcat:Dataset",
+      "dct:identifier": "us-az-census-acs5-cities-by-race-2024",
+      "dct:title": "Arizona cities and towns: residents, income, homes and education by race and Hispanic origin (ACS 5-year, 2020-2024)",
+      "dct:publisher": "U.S. Census Bureau",
+      "dct:license": "https://census.gov/data/developers/terms-of-service.html",
+      "dct:source": "https://www.census.gov/programs-surveys/acs",
+      "dcat:keyword": [
+        "Arizona",
+        "ACS",
+        "cities",
+        "towns",
+        "places",
+        "race",
+        "ethnicity",
+        "income",
+        "homeownership",
+        "education"
+      ],
+      "dct:bibliographicCitation": "U.S. Census Bureau. (2026). American Community Survey 5-Year Estimates 2020-2024, Tables B03002, B15002, B19013, B25003 and C15002 by race and Hispanic origin, Arizona places. Retrieved 2026-12-24 via the Census Bureau Data API. Accessed via the Corpus Initiative, ID us-az-census-acs5-cities-by-race-2024."
     },
     {
       "@id": "https://corpusinitiative.com/datasets/us/az/census-acs5-commute-by-race-2024/",
@@ -904,6 +1070,28 @@
       "dct:bibliographicCitation": "U.S. Census Bureau. (2026). Sex by Age by Nativity and Citizenship Status, by Race (Tables B05003B-I), American Community Survey 5-Year Estimates 2020-2024, Arizona counties. Retrieved 2026-12-19 via the Census Bureau Data API. Accessed via the Corpus Initiative, ID us-az-census-acs5-b05003-race-2024."
     },
     {
+      "@id": "https://corpusinitiative.com/datasets/us/az/census-acs5-over-time/",
+      "@type": "dcat:Dataset",
+      "dct:identifier": "us-az-census-acs5-over-time",
+      "dct:title": "Arizona and its counties over ten years: income, homes, education, poverty, insurance and age by race and Hispanic origin (ACS 5-year, 2010-2014 to 2020-2024)",
+      "dct:publisher": "U.S. Census Bureau",
+      "dct:license": "https://census.gov/data/developers/terms-of-service.html",
+      "dct:source": "https://www.census.gov/programs-surveys/acs",
+      "dcat:keyword": [
+        "Arizona",
+        "ACS",
+        "county",
+        "race",
+        "ethnicity",
+        "change over time",
+        "trend",
+        "income",
+        "homeownership",
+        "education"
+      ],
+      "dct:bibliographicCitation": "U.S. Census Bureau. (2015, 2020, 2026). American Community Survey 5-Year Estimates 2010-2014, 2015-2019 and 2020-2024, tables by race and Hispanic origin, Arizona and its counties. Retrieved 2026-12-24 via the Census Bureau Data API. Accessed via the Corpus Initiative, ID us-az-census-acs5-over-time."
+    },
+    {
       "@id": "https://corpusinitiative.com/datasets/us/az/census-acs5-pacific-islander-groups-2024/",
       "@type": "dcat:Dataset",
       "dct:identifier": "us-az-census-acs5-b02016-b02019-2024",
@@ -960,6 +1148,47 @@
       "dct:bibliographicCitation": "U.S. Census Bureau. (2026). Sex by Age by Veteran Status for the Civilian Population 18 Years and Over, by Race (Tables C21001B-I), American Community Survey 5-Year Estimates 2020-2024, Arizona counties. Retrieved 2026-12-19 via the Census Bureau Data API. Accessed via the Corpus Initiative, ID us-az-census-acs5-c21001-race-2024."
     },
     {
+      "@id": "https://corpusinitiative.com/datasets/us/az/census-business-owners-by-year/",
+      "@type": "dcat:Dataset",
+      "dct:identifier": "us-az-census-business-owners-by-year",
+      "dct:title": "Arizona business owners by race and Hispanic origin, year by year (Census ABS and NES-D, 2017-2024)",
+      "dct:publisher": "U.S. Census Bureau",
+      "dct:license": "https://census.gov/data/developers/terms-of-service.html",
+      "dct:source": "https://www.census.gov/programs-surveys/abs.html",
+      "dcat:keyword": [
+        "Arizona",
+        "business owners",
+        "Hispanic-owned businesses",
+        "Black-owned businesses",
+        "Native American-owned businesses",
+        "Asian-owned businesses",
+        "change over time"
+      ],
+      "dct:bibliographicCitation": "U.S. Census Bureau. Annual Business Survey, 2017 to 2024, and Nonemployer Statistics by Demographics, 2018 to 2024, Arizona. Retrieved 2026-12-24 via the Census Bureau Data API. Accessed via the Corpus Initiative, ID us-az-census-business-owners-by-year."
+    },
+    {
+      "@id": "https://corpusinitiative.com/datasets/us/az/census-map-cells-2000-2020/",
+      "@type": "dcat:Dataset",
+      "dct:identifier": "us-az-census-map-cells-2000-2020",
+      "dct:title": "Arizona small areas: census counts by race and Hispanic origin in equal 10-square-mile cells (2000, 2010 and 2020)",
+      "dct:publisher": "U.S. Census Bureau",
+      "dct:license": "https://census.gov/data/developers/terms-of-service.html",
+      "dct:source": "https://www.census.gov/programs-surveys/decennial-census/about/rdo/summary-files.html",
+      "dcat:keyword": [
+        "Arizona",
+        "census 2000 2010 2020",
+        "small areas",
+        "blocks",
+        "map",
+        "race",
+        "ethnicity",
+        "reservation",
+        "full count",
+        "change over time"
+      ],
+      "dct:bibliographicCitation": "U.S. Census Bureau. (2001, 2011, 2021). Census Redistricting Data (P.L. 94-171) for 2000, 2010 and 2020, Arizona census blocks. Retrieved 2026-12-24 from https://www2.census.gov/. Added up into 10-square-mile cells by the Corpus Initiative. Accessed via the Corpus Initiative, ID us-az-census-map-cells-2000-2020."
+    },
+    {
       "@id": "https://corpusinitiative.com/datasets/us/az/census-nesd-hispanic-owned-no-employees-2024/",
       "@type": "dcat:Dataset",
       "dct:identifier": "us-az-census-nesd-2024",
@@ -978,7 +1207,7 @@
         "race",
         "self-employed"
       ],
-      "dct:bibliographicCitation": "U.S. Census Bureau. (2026). Nonemployer Statistics by Demographics, 2024, Arizona. Retrieved 2026-12-23 via the Census Bureau Data API. Accessed via the Corpus Initiative, ID us-az-census-nesd-2024."
+      "dct:bibliographicCitation": "U.S. Census Bureau. (2026). Nonemployer Statistics by Demographics, 2024, Arizona. Retrieved 2026-12-24 via the Census Bureau Data API. Accessed via the Corpus Initiative, ID us-az-census-nesd-2024."
     },
     {
       "@id": "https://corpusinitiative.com/datasets/us/az/ed-crdc-civil-rights-schools/",
@@ -1015,6 +1244,27 @@
         "civil rights"
       ],
       "dct:bibliographicCitation": "Federal Bureau of Investigation. Hate Crime Statistics, Arizona, 1991 to 2025. Uniform Crime Reporting Program. Retrieved 2026-12-22 from https://cde.ucr.cjis.gov/. Accessed via the Corpus Initiative, ID us-az-fbi-hate-crime."
+    },
+    {
+      "@id": "https://corpusinitiative.com/datasets/us/az/ffiec-hmda-loans-by-income-2025/",
+      "@type": "dcat:Dataset",
+      "dct:identifier": "us-az-ffiec-hmda-loans-by-income-2025",
+      "dct:title": "Arizona home purchase loans and denials by race and ethnicity, applicant income and type of home (HMDA, 2025)",
+      "dct:publisher": "Consumer Financial Protection Bureau, on behalf of the FFIEC",
+      "dct:license": "https://catalog-old.data.gov/dataset/hmda-public-data-starting-in-2017",
+      "dct:source": "https://ffiec.cfpb.gov/data-publication/",
+      "dcat:keyword": [
+        "Arizona",
+        "HMDA",
+        "mortgage",
+        "lending",
+        "home ownership",
+        "income",
+        "manufactured homes",
+        "race",
+        "ethnicity"
+      ],
+      "dct:bibliographicCitation": "Federal Financial Institutions Examination Council. Home Mortgage Disclosure Act (HMDA) Public Data, Arizona, 2025. Retrieved 2026-12-24 from https://ffiec.cfpb.gov/data-browser/. Accessed via the Corpus Initiative, ID us-az-ffiec-hmda-loans-by-income-2025."
     },
     {
       "@id": "https://corpusinitiative.com/datasets/us/az/ffiec-hmda-mortgage-lending/",
@@ -1131,7 +1381,7 @@
         "race",
         "employers"
       ],
-      "dct:bibliographicCitation": "U.S. Census Bureau. (2026). Annual Business Survey: Company Summary, 2024, Colorado. Retrieved 2026-12-23 via the Census Bureau Data API. Accessed via the Corpus Initiative, ID us-co-census-abs-2024."
+      "dct:bibliographicCitation": "U.S. Census Bureau. (2026). Annual Business Survey: Company Summary, 2024, Colorado. Retrieved 2026-12-24 via the Census Bureau Data API. Accessed via the Corpus Initiative, ID us-co-census-abs-2024."
     },
     {
       "@id": "https://corpusinitiative.com/datasets/us/co/census-acs5-age-sex-by-race-2024/",
@@ -1153,6 +1403,25 @@
       "dct:bibliographicCitation": "U.S. Census Bureau. (2026). Sex by Age, by Race (Tables B01001B-I), American Community Survey 5-Year Estimates 2020-2024, Colorado counties. Retrieved 2026-12-19 via the Census Bureau Data API. Accessed via the Corpus Initiative, ID us-co-census-acs5-b01001-race-2024."
     },
     {
+      "@id": "https://corpusinitiative.com/datasets/us/co/census-acs5-all-residents-2024/",
+      "@type": "dcat:Dataset",
+      "dct:identifier": "us-co-census-acs5-all-residents-2024",
+      "dct:title": "Colorado and its counties: all residents together, to compare with each community (ACS 5-year, 2020-2024)",
+      "dct:publisher": "U.S. Census Bureau",
+      "dct:license": "https://census.gov/data/developers/terms-of-service.html",
+      "dct:source": "https://www.census.gov/programs-surveys/acs",
+      "dcat:keyword": [
+        "Colorado",
+        "ACS",
+        "county",
+        "all residents",
+        "total population",
+        "median household income",
+        "average"
+      ],
+      "dct:bibliographicCitation": "U.S. Census Bureau. (2026). American Community Survey 5-Year Estimates 2020-2024, Tables B01001, B01002, B05003, B08301, B15002, B17001, B18101, B19013, B20004, B21001, B23025, B25003, B27001, B28005, Colorado and its counties. Retrieved 2026-12-24 via the Census Bureau Data API. Accessed via the Corpus Initiative, ID us-co-census-acs5-all-residents-2024."
+    },
+    {
       "@id": "https://corpusinitiative.com/datasets/us/co/census-acs5-asian-groups-2024/",
       "@type": "dcat:Dataset",
       "dct:identifier": "us-co-census-acs5-b02015-b02018-2024",
@@ -1170,6 +1439,28 @@
         "Filipino"
       ],
       "dct:bibliographicCitation": "U.S. Census Bureau. (2026). Asian Alone, and Alone or in Any Combination, by Selected Groups (Tables B02015, B02018), American Community Survey 5-Year Estimates 2020-2024, Colorado counties. Retrieved 2026-12-19 via the Census Bureau Data API. Accessed via the Corpus Initiative, ID us-co-census-acs5-b02015-b02018-2024."
+    },
+    {
+      "@id": "https://corpusinitiative.com/datasets/us/co/census-acs5-cities-by-race-2024/",
+      "@type": "dcat:Dataset",
+      "dct:identifier": "us-co-census-acs5-cities-by-race-2024",
+      "dct:title": "Colorado cities and towns: residents, income, homes and education by race and Hispanic origin (ACS 5-year, 2020-2024)",
+      "dct:publisher": "U.S. Census Bureau",
+      "dct:license": "https://census.gov/data/developers/terms-of-service.html",
+      "dct:source": "https://www.census.gov/programs-surveys/acs",
+      "dcat:keyword": [
+        "Colorado",
+        "ACS",
+        "cities",
+        "towns",
+        "places",
+        "race",
+        "ethnicity",
+        "income",
+        "homeownership",
+        "education"
+      ],
+      "dct:bibliographicCitation": "U.S. Census Bureau. (2026). American Community Survey 5-Year Estimates 2020-2024, Tables B03002, B15002, B19013, B25003 and C15002 by race and Hispanic origin, Colorado places. Retrieved 2026-12-24 via the Census Bureau Data API. Accessed via the Corpus Initiative, ID us-co-census-acs5-cities-by-race-2024."
     },
     {
       "@id": "https://corpusinitiative.com/datasets/us/co/census-acs5-commute-by-race-2024/",
@@ -1420,6 +1711,28 @@
       "dct:bibliographicCitation": "U.S. Census Bureau. (2026). Sex by Age by Nativity and Citizenship Status, by Race (Tables B05003B-I), American Community Survey 5-Year Estimates 2020-2024, Colorado counties. Retrieved 2026-12-19 via the Census Bureau Data API. Accessed via the Corpus Initiative, ID us-co-census-acs5-b05003-race-2024."
     },
     {
+      "@id": "https://corpusinitiative.com/datasets/us/co/census-acs5-over-time/",
+      "@type": "dcat:Dataset",
+      "dct:identifier": "us-co-census-acs5-over-time",
+      "dct:title": "Colorado and its counties over ten years: income, homes, education, poverty, insurance and age by race and Hispanic origin (ACS 5-year, 2010-2014 to 2020-2024)",
+      "dct:publisher": "U.S. Census Bureau",
+      "dct:license": "https://census.gov/data/developers/terms-of-service.html",
+      "dct:source": "https://www.census.gov/programs-surveys/acs",
+      "dcat:keyword": [
+        "Colorado",
+        "ACS",
+        "county",
+        "race",
+        "ethnicity",
+        "change over time",
+        "trend",
+        "income",
+        "homeownership",
+        "education"
+      ],
+      "dct:bibliographicCitation": "U.S. Census Bureau. (2015, 2020, 2026). American Community Survey 5-Year Estimates 2010-2014, 2015-2019 and 2020-2024, tables by race and Hispanic origin, Colorado and its counties. Retrieved 2026-12-24 via the Census Bureau Data API. Accessed via the Corpus Initiative, ID us-co-census-acs5-over-time."
+    },
+    {
       "@id": "https://corpusinitiative.com/datasets/us/co/census-acs5-pacific-islander-groups-2024/",
       "@type": "dcat:Dataset",
       "dct:identifier": "us-co-census-acs5-b02016-b02019-2024",
@@ -1476,6 +1789,47 @@
       "dct:bibliographicCitation": "U.S. Census Bureau. (2026). Sex by Age by Veteran Status for the Civilian Population 18 Years and Over, by Race (Tables C21001B-I), American Community Survey 5-Year Estimates 2020-2024, Colorado counties. Retrieved 2026-12-19 via the Census Bureau Data API. Accessed via the Corpus Initiative, ID us-co-census-acs5-c21001-race-2024."
     },
     {
+      "@id": "https://corpusinitiative.com/datasets/us/co/census-business-owners-by-year/",
+      "@type": "dcat:Dataset",
+      "dct:identifier": "us-co-census-business-owners-by-year",
+      "dct:title": "Colorado business owners by race and Hispanic origin, year by year (Census ABS and NES-D, 2017-2024)",
+      "dct:publisher": "U.S. Census Bureau",
+      "dct:license": "https://census.gov/data/developers/terms-of-service.html",
+      "dct:source": "https://www.census.gov/programs-surveys/abs.html",
+      "dcat:keyword": [
+        "Colorado",
+        "business owners",
+        "Hispanic-owned businesses",
+        "Black-owned businesses",
+        "Native American-owned businesses",
+        "Asian-owned businesses",
+        "change over time"
+      ],
+      "dct:bibliographicCitation": "U.S. Census Bureau. Annual Business Survey, 2017 to 2024, and Nonemployer Statistics by Demographics, 2018 to 2024, Colorado. Retrieved 2026-12-24 via the Census Bureau Data API. Accessed via the Corpus Initiative, ID us-co-census-business-owners-by-year."
+    },
+    {
+      "@id": "https://corpusinitiative.com/datasets/us/co/census-map-cells-2000-2020/",
+      "@type": "dcat:Dataset",
+      "dct:identifier": "us-co-census-map-cells-2000-2020",
+      "dct:title": "Colorado small areas: census counts by race and Hispanic origin in equal 10-square-mile cells (2000, 2010 and 2020)",
+      "dct:publisher": "U.S. Census Bureau",
+      "dct:license": "https://census.gov/data/developers/terms-of-service.html",
+      "dct:source": "https://www.census.gov/programs-surveys/decennial-census/about/rdo/summary-files.html",
+      "dcat:keyword": [
+        "Colorado",
+        "census 2000 2010 2020",
+        "small areas",
+        "blocks",
+        "map",
+        "race",
+        "ethnicity",
+        "reservation",
+        "full count",
+        "change over time"
+      ],
+      "dct:bibliographicCitation": "U.S. Census Bureau. (2001, 2011, 2021). Census Redistricting Data (P.L. 94-171) for 2000, 2010 and 2020, Colorado census blocks. Retrieved 2026-12-24 from https://www2.census.gov/. Added up into 10-square-mile cells by the Corpus Initiative. Accessed via the Corpus Initiative, ID us-co-census-map-cells-2000-2020."
+    },
+    {
       "@id": "https://corpusinitiative.com/datasets/us/co/census-nesd-hispanic-owned-no-employees-2024/",
       "@type": "dcat:Dataset",
       "dct:identifier": "us-co-census-nesd-2024",
@@ -1494,7 +1848,7 @@
         "race",
         "self-employed"
       ],
-      "dct:bibliographicCitation": "U.S. Census Bureau. (2026). Nonemployer Statistics by Demographics, 2024, Colorado. Retrieved 2026-12-23 via the Census Bureau Data API. Accessed via the Corpus Initiative, ID us-co-census-nesd-2024."
+      "dct:bibliographicCitation": "U.S. Census Bureau. (2026). Nonemployer Statistics by Demographics, 2024, Colorado. Retrieved 2026-12-24 via the Census Bureau Data API. Accessed via the Corpus Initiative, ID us-co-census-nesd-2024."
     },
     {
       "@id": "https://corpusinitiative.com/datasets/us/co/ed-crdc-civil-rights-schools/",
@@ -1531,6 +1885,27 @@
         "civil rights"
       ],
       "dct:bibliographicCitation": "Federal Bureau of Investigation. Hate Crime Statistics, Colorado, 1991 to 2025. Uniform Crime Reporting Program. Retrieved 2026-12-22 from https://cde.ucr.cjis.gov/. Accessed via the Corpus Initiative, ID us-co-fbi-hate-crime."
+    },
+    {
+      "@id": "https://corpusinitiative.com/datasets/us/co/ffiec-hmda-loans-by-income-2025/",
+      "@type": "dcat:Dataset",
+      "dct:identifier": "us-co-ffiec-hmda-loans-by-income-2025",
+      "dct:title": "Colorado home purchase loans and denials by race and ethnicity, applicant income and type of home (HMDA, 2025)",
+      "dct:publisher": "Consumer Financial Protection Bureau, on behalf of the FFIEC",
+      "dct:license": "https://catalog-old.data.gov/dataset/hmda-public-data-starting-in-2017",
+      "dct:source": "https://ffiec.cfpb.gov/data-publication/",
+      "dcat:keyword": [
+        "Colorado",
+        "HMDA",
+        "mortgage",
+        "lending",
+        "home ownership",
+        "income",
+        "manufactured homes",
+        "race",
+        "ethnicity"
+      ],
+      "dct:bibliographicCitation": "Federal Financial Institutions Examination Council. Home Mortgage Disclosure Act (HMDA) Public Data, Colorado, 2025. Retrieved 2026-12-24 from https://ffiec.cfpb.gov/data-browser/. Accessed via the Corpus Initiative, ID us-co-ffiec-hmda-loans-by-income-2025."
     },
     {
       "@id": "https://corpusinitiative.com/datasets/us/co/ffiec-hmda-mortgage-lending/",
@@ -1647,7 +2022,7 @@
         "race",
         "employers"
       ],
-      "dct:bibliographicCitation": "U.S. Census Bureau. (2026). Annual Business Survey: Company Summary, 2024, Idaho. Retrieved 2026-12-23 via the Census Bureau Data API. Accessed via the Corpus Initiative, ID us-id-census-abs-2024."
+      "dct:bibliographicCitation": "U.S. Census Bureau. (2026). Annual Business Survey: Company Summary, 2024, Idaho. Retrieved 2026-12-24 via the Census Bureau Data API. Accessed via the Corpus Initiative, ID us-id-census-abs-2024."
     },
     {
       "@id": "https://corpusinitiative.com/datasets/us/id/census-acs5-age-sex-by-race-2024/",
@@ -1669,6 +2044,25 @@
       "dct:bibliographicCitation": "U.S. Census Bureau. (2026). Sex by Age, by Race (Tables B01001B-I), American Community Survey 5-Year Estimates 2020-2024, Idaho counties. Retrieved 2026-12-19 via the Census Bureau Data API. Accessed via the Corpus Initiative, ID us-id-census-acs5-b01001-race-2024."
     },
     {
+      "@id": "https://corpusinitiative.com/datasets/us/id/census-acs5-all-residents-2024/",
+      "@type": "dcat:Dataset",
+      "dct:identifier": "us-id-census-acs5-all-residents-2024",
+      "dct:title": "Idaho and its counties: all residents together, to compare with each community (ACS 5-year, 2020-2024)",
+      "dct:publisher": "U.S. Census Bureau",
+      "dct:license": "https://census.gov/data/developers/terms-of-service.html",
+      "dct:source": "https://www.census.gov/programs-surveys/acs",
+      "dcat:keyword": [
+        "Idaho",
+        "ACS",
+        "county",
+        "all residents",
+        "total population",
+        "median household income",
+        "average"
+      ],
+      "dct:bibliographicCitation": "U.S. Census Bureau. (2026). American Community Survey 5-Year Estimates 2020-2024, Tables B01001, B01002, B05003, B08301, B15002, B17001, B18101, B19013, B20004, B21001, B23025, B25003, B27001, B28005, Idaho and its counties. Retrieved 2026-12-24 via the Census Bureau Data API. Accessed via the Corpus Initiative, ID us-id-census-acs5-all-residents-2024."
+    },
+    {
       "@id": "https://corpusinitiative.com/datasets/us/id/census-acs5-asian-groups-2024/",
       "@type": "dcat:Dataset",
       "dct:identifier": "us-id-census-acs5-b02015-b02018-2024",
@@ -1686,6 +2080,28 @@
         "Filipino"
       ],
       "dct:bibliographicCitation": "U.S. Census Bureau. (2026). Asian Alone, and Alone or in Any Combination, by Selected Groups (Tables B02015, B02018), American Community Survey 5-Year Estimates 2020-2024, Idaho counties. Retrieved 2026-12-19 via the Census Bureau Data API. Accessed via the Corpus Initiative, ID us-id-census-acs5-b02015-b02018-2024."
+    },
+    {
+      "@id": "https://corpusinitiative.com/datasets/us/id/census-acs5-cities-by-race-2024/",
+      "@type": "dcat:Dataset",
+      "dct:identifier": "us-id-census-acs5-cities-by-race-2024",
+      "dct:title": "Idaho cities and towns: residents, income, homes and education by race and Hispanic origin (ACS 5-year, 2020-2024)",
+      "dct:publisher": "U.S. Census Bureau",
+      "dct:license": "https://census.gov/data/developers/terms-of-service.html",
+      "dct:source": "https://www.census.gov/programs-surveys/acs",
+      "dcat:keyword": [
+        "Idaho",
+        "ACS",
+        "cities",
+        "towns",
+        "places",
+        "race",
+        "ethnicity",
+        "income",
+        "homeownership",
+        "education"
+      ],
+      "dct:bibliographicCitation": "U.S. Census Bureau. (2026). American Community Survey 5-Year Estimates 2020-2024, Tables B03002, B15002, B19013, B25003 and C15002 by race and Hispanic origin, Idaho places. Retrieved 2026-12-24 via the Census Bureau Data API. Accessed via the Corpus Initiative, ID us-id-census-acs5-cities-by-race-2024."
     },
     {
       "@id": "https://corpusinitiative.com/datasets/us/id/census-acs5-commute-by-race-2024/",
@@ -1936,6 +2352,28 @@
       "dct:bibliographicCitation": "U.S. Census Bureau. (2026). Sex by Age by Nativity and Citizenship Status, by Race (Tables B05003B-I), American Community Survey 5-Year Estimates 2020-2024, Idaho counties. Retrieved 2026-12-19 via the Census Bureau Data API. Accessed via the Corpus Initiative, ID us-id-census-acs5-b05003-race-2024."
     },
     {
+      "@id": "https://corpusinitiative.com/datasets/us/id/census-acs5-over-time/",
+      "@type": "dcat:Dataset",
+      "dct:identifier": "us-id-census-acs5-over-time",
+      "dct:title": "Idaho and its counties over ten years: income, homes, education, poverty, insurance and age by race and Hispanic origin (ACS 5-year, 2010-2014 to 2020-2024)",
+      "dct:publisher": "U.S. Census Bureau",
+      "dct:license": "https://census.gov/data/developers/terms-of-service.html",
+      "dct:source": "https://www.census.gov/programs-surveys/acs",
+      "dcat:keyword": [
+        "Idaho",
+        "ACS",
+        "county",
+        "race",
+        "ethnicity",
+        "change over time",
+        "trend",
+        "income",
+        "homeownership",
+        "education"
+      ],
+      "dct:bibliographicCitation": "U.S. Census Bureau. (2015, 2020, 2026). American Community Survey 5-Year Estimates 2010-2014, 2015-2019 and 2020-2024, tables by race and Hispanic origin, Idaho and its counties. Retrieved 2026-12-24 via the Census Bureau Data API. Accessed via the Corpus Initiative, ID us-id-census-acs5-over-time."
+    },
+    {
       "@id": "https://corpusinitiative.com/datasets/us/id/census-acs5-pacific-islander-groups-2024/",
       "@type": "dcat:Dataset",
       "dct:identifier": "us-id-census-acs5-b02016-b02019-2024",
@@ -1992,6 +2430,47 @@
       "dct:bibliographicCitation": "U.S. Census Bureau. (2026). Sex by Age by Veteran Status for the Civilian Population 18 Years and Over, by Race (Tables C21001B-I), American Community Survey 5-Year Estimates 2020-2024, Idaho counties. Retrieved 2026-12-19 via the Census Bureau Data API. Accessed via the Corpus Initiative, ID us-id-census-acs5-c21001-race-2024."
     },
     {
+      "@id": "https://corpusinitiative.com/datasets/us/id/census-business-owners-by-year/",
+      "@type": "dcat:Dataset",
+      "dct:identifier": "us-id-census-business-owners-by-year",
+      "dct:title": "Idaho business owners by race and Hispanic origin, year by year (Census ABS and NES-D, 2017-2024)",
+      "dct:publisher": "U.S. Census Bureau",
+      "dct:license": "https://census.gov/data/developers/terms-of-service.html",
+      "dct:source": "https://www.census.gov/programs-surveys/abs.html",
+      "dcat:keyword": [
+        "Idaho",
+        "business owners",
+        "Hispanic-owned businesses",
+        "Black-owned businesses",
+        "Native American-owned businesses",
+        "Asian-owned businesses",
+        "change over time"
+      ],
+      "dct:bibliographicCitation": "U.S. Census Bureau. Annual Business Survey, 2017 to 2024, and Nonemployer Statistics by Demographics, 2018 to 2024, Idaho. Retrieved 2026-12-24 via the Census Bureau Data API. Accessed via the Corpus Initiative, ID us-id-census-business-owners-by-year."
+    },
+    {
+      "@id": "https://corpusinitiative.com/datasets/us/id/census-map-cells-2000-2020/",
+      "@type": "dcat:Dataset",
+      "dct:identifier": "us-id-census-map-cells-2000-2020",
+      "dct:title": "Idaho small areas: census counts by race and Hispanic origin in equal 10-square-mile cells (2000, 2010 and 2020)",
+      "dct:publisher": "U.S. Census Bureau",
+      "dct:license": "https://census.gov/data/developers/terms-of-service.html",
+      "dct:source": "https://www.census.gov/programs-surveys/decennial-census/about/rdo/summary-files.html",
+      "dcat:keyword": [
+        "Idaho",
+        "census 2000 2010 2020",
+        "small areas",
+        "blocks",
+        "map",
+        "race",
+        "ethnicity",
+        "reservation",
+        "full count",
+        "change over time"
+      ],
+      "dct:bibliographicCitation": "U.S. Census Bureau. (2001, 2011, 2021). Census Redistricting Data (P.L. 94-171) for 2000, 2010 and 2020, Idaho census blocks. Retrieved 2026-12-24 from https://www2.census.gov/. Added up into 10-square-mile cells by the Corpus Initiative. Accessed via the Corpus Initiative, ID us-id-census-map-cells-2000-2020."
+    },
+    {
       "@id": "https://corpusinitiative.com/datasets/us/id/census-nesd-hispanic-owned-no-employees-2024/",
       "@type": "dcat:Dataset",
       "dct:identifier": "us-id-census-nesd-2024",
@@ -2010,7 +2489,7 @@
         "race",
         "self-employed"
       ],
-      "dct:bibliographicCitation": "U.S. Census Bureau. (2026). Nonemployer Statistics by Demographics, 2024, Idaho. Retrieved 2026-12-23 via the Census Bureau Data API. Accessed via the Corpus Initiative, ID us-id-census-nesd-2024."
+      "dct:bibliographicCitation": "U.S. Census Bureau. (2026). Nonemployer Statistics by Demographics, 2024, Idaho. Retrieved 2026-12-24 via the Census Bureau Data API. Accessed via the Corpus Initiative, ID us-id-census-nesd-2024."
     },
     {
       "@id": "https://corpusinitiative.com/datasets/us/id/ed-crdc-civil-rights-schools/",
@@ -2047,6 +2526,27 @@
         "civil rights"
       ],
       "dct:bibliographicCitation": "Federal Bureau of Investigation. Hate Crime Statistics, Idaho, 1991 to 2025. Uniform Crime Reporting Program. Retrieved 2026-12-22 from https://cde.ucr.cjis.gov/. Accessed via the Corpus Initiative, ID us-id-fbi-hate-crime."
+    },
+    {
+      "@id": "https://corpusinitiative.com/datasets/us/id/ffiec-hmda-loans-by-income-2025/",
+      "@type": "dcat:Dataset",
+      "dct:identifier": "us-id-ffiec-hmda-loans-by-income-2025",
+      "dct:title": "Idaho home purchase loans and denials by race and ethnicity, applicant income and type of home (HMDA, 2025)",
+      "dct:publisher": "Consumer Financial Protection Bureau, on behalf of the FFIEC",
+      "dct:license": "https://catalog-old.data.gov/dataset/hmda-public-data-starting-in-2017",
+      "dct:source": "https://ffiec.cfpb.gov/data-publication/",
+      "dcat:keyword": [
+        "Idaho",
+        "HMDA",
+        "mortgage",
+        "lending",
+        "home ownership",
+        "income",
+        "manufactured homes",
+        "race",
+        "ethnicity"
+      ],
+      "dct:bibliographicCitation": "Federal Financial Institutions Examination Council. Home Mortgage Disclosure Act (HMDA) Public Data, Idaho, 2025. Retrieved 2026-12-24 from https://ffiec.cfpb.gov/data-browser/. Accessed via the Corpus Initiative, ID us-id-ffiec-hmda-loans-by-income-2025."
     },
     {
       "@id": "https://corpusinitiative.com/datasets/us/id/ffiec-hmda-mortgage-lending/",
@@ -2163,7 +2663,7 @@
         "race",
         "employers"
       ],
-      "dct:bibliographicCitation": "U.S. Census Bureau. (2026). Annual Business Survey: Company Summary, 2024, Wyoming. Retrieved 2026-12-23 via the Census Bureau Data API. Accessed via the Corpus Initiative, ID us-wy-census-abs-2024."
+      "dct:bibliographicCitation": "U.S. Census Bureau. (2026). Annual Business Survey: Company Summary, 2024, Wyoming. Retrieved 2026-12-24 via the Census Bureau Data API. Accessed via the Corpus Initiative, ID us-wy-census-abs-2024."
     },
     {
       "@id": "https://corpusinitiative.com/datasets/us/wy/census-acs5-age-sex-by-race-2024/",
@@ -2185,6 +2685,25 @@
       "dct:bibliographicCitation": "U.S. Census Bureau. (2026). Sex by Age, by Race (Tables B01001B-I), American Community Survey 5-Year Estimates 2020-2024, Wyoming counties. Retrieved 2026-12-19 via the Census Bureau Data API. Accessed via the Corpus Initiative, ID us-wy-census-acs5-b01001-race-2024."
     },
     {
+      "@id": "https://corpusinitiative.com/datasets/us/wy/census-acs5-all-residents-2024/",
+      "@type": "dcat:Dataset",
+      "dct:identifier": "us-wy-census-acs5-all-residents-2024",
+      "dct:title": "Wyoming and its counties: all residents together, to compare with each community (ACS 5-year, 2020-2024)",
+      "dct:publisher": "U.S. Census Bureau",
+      "dct:license": "https://census.gov/data/developers/terms-of-service.html",
+      "dct:source": "https://www.census.gov/programs-surveys/acs",
+      "dcat:keyword": [
+        "Wyoming",
+        "ACS",
+        "county",
+        "all residents",
+        "total population",
+        "median household income",
+        "average"
+      ],
+      "dct:bibliographicCitation": "U.S. Census Bureau. (2026). American Community Survey 5-Year Estimates 2020-2024, Tables B01001, B01002, B05003, B08301, B15002, B17001, B18101, B19013, B20004, B21001, B23025, B25003, B27001, B28005, Wyoming and its counties. Retrieved 2026-12-24 via the Census Bureau Data API. Accessed via the Corpus Initiative, ID us-wy-census-acs5-all-residents-2024."
+    },
+    {
       "@id": "https://corpusinitiative.com/datasets/us/wy/census-acs5-asian-groups-2024/",
       "@type": "dcat:Dataset",
       "dct:identifier": "us-wy-census-acs5-b02015-b02018-2024",
@@ -2202,6 +2721,28 @@
         "Filipino"
       ],
       "dct:bibliographicCitation": "U.S. Census Bureau. (2026). Asian Alone, and Alone or in Any Combination, by Selected Groups (Tables B02015, B02018), American Community Survey 5-Year Estimates 2020-2024, Wyoming counties. Retrieved 2026-12-19 via the Census Bureau Data API. Accessed via the Corpus Initiative, ID us-wy-census-acs5-b02015-b02018-2024."
+    },
+    {
+      "@id": "https://corpusinitiative.com/datasets/us/wy/census-acs5-cities-by-race-2024/",
+      "@type": "dcat:Dataset",
+      "dct:identifier": "us-wy-census-acs5-cities-by-race-2024",
+      "dct:title": "Wyoming cities and towns: residents, income, homes and education by race and Hispanic origin (ACS 5-year, 2020-2024)",
+      "dct:publisher": "U.S. Census Bureau",
+      "dct:license": "https://census.gov/data/developers/terms-of-service.html",
+      "dct:source": "https://www.census.gov/programs-surveys/acs",
+      "dcat:keyword": [
+        "Wyoming",
+        "ACS",
+        "cities",
+        "towns",
+        "places",
+        "race",
+        "ethnicity",
+        "income",
+        "homeownership",
+        "education"
+      ],
+      "dct:bibliographicCitation": "U.S. Census Bureau. (2026). American Community Survey 5-Year Estimates 2020-2024, Tables B03002, B15002, B19013, B25003 and C15002 by race and Hispanic origin, Wyoming places. Retrieved 2026-12-24 via the Census Bureau Data API. Accessed via the Corpus Initiative, ID us-wy-census-acs5-cities-by-race-2024."
     },
     {
       "@id": "https://corpusinitiative.com/datasets/us/wy/census-acs5-commute-by-race-2024/",
@@ -2452,6 +2993,28 @@
       "dct:bibliographicCitation": "U.S. Census Bureau. (2026). Sex by Age by Nativity and Citizenship Status, by Race (Tables B05003B-I), American Community Survey 5-Year Estimates 2020-2024, Wyoming counties. Retrieved 2026-12-19 via the Census Bureau Data API. Accessed via the Corpus Initiative, ID us-wy-census-acs5-b05003-race-2024."
     },
     {
+      "@id": "https://corpusinitiative.com/datasets/us/wy/census-acs5-over-time/",
+      "@type": "dcat:Dataset",
+      "dct:identifier": "us-wy-census-acs5-over-time",
+      "dct:title": "Wyoming and its counties over ten years: income, homes, education, poverty, insurance and age by race and Hispanic origin (ACS 5-year, 2010-2014 to 2020-2024)",
+      "dct:publisher": "U.S. Census Bureau",
+      "dct:license": "https://census.gov/data/developers/terms-of-service.html",
+      "dct:source": "https://www.census.gov/programs-surveys/acs",
+      "dcat:keyword": [
+        "Wyoming",
+        "ACS",
+        "county",
+        "race",
+        "ethnicity",
+        "change over time",
+        "trend",
+        "income",
+        "homeownership",
+        "education"
+      ],
+      "dct:bibliographicCitation": "U.S. Census Bureau. (2015, 2020, 2026). American Community Survey 5-Year Estimates 2010-2014, 2015-2019 and 2020-2024, tables by race and Hispanic origin, Wyoming and its counties. Retrieved 2026-12-24 via the Census Bureau Data API. Accessed via the Corpus Initiative, ID us-wy-census-acs5-over-time."
+    },
+    {
       "@id": "https://corpusinitiative.com/datasets/us/wy/census-acs5-pacific-islander-groups-2024/",
       "@type": "dcat:Dataset",
       "dct:identifier": "us-wy-census-acs5-b02016-b02019-2024",
@@ -2508,6 +3071,47 @@
       "dct:bibliographicCitation": "U.S. Census Bureau. (2026). Sex by Age by Veteran Status for the Civilian Population 18 Years and Over, by Race (Tables C21001B-I), American Community Survey 5-Year Estimates 2020-2024, Wyoming counties. Retrieved 2026-12-19 via the Census Bureau Data API. Accessed via the Corpus Initiative, ID us-wy-census-acs5-c21001-race-2024."
     },
     {
+      "@id": "https://corpusinitiative.com/datasets/us/wy/census-business-owners-by-year/",
+      "@type": "dcat:Dataset",
+      "dct:identifier": "us-wy-census-business-owners-by-year",
+      "dct:title": "Wyoming business owners by race and Hispanic origin, year by year (Census ABS and NES-D, 2017-2024)",
+      "dct:publisher": "U.S. Census Bureau",
+      "dct:license": "https://census.gov/data/developers/terms-of-service.html",
+      "dct:source": "https://www.census.gov/programs-surveys/abs.html",
+      "dcat:keyword": [
+        "Wyoming",
+        "business owners",
+        "Hispanic-owned businesses",
+        "Black-owned businesses",
+        "Native American-owned businesses",
+        "Asian-owned businesses",
+        "change over time"
+      ],
+      "dct:bibliographicCitation": "U.S. Census Bureau. Annual Business Survey, 2017 to 2024, and Nonemployer Statistics by Demographics, 2018 to 2024, Wyoming. Retrieved 2026-12-24 via the Census Bureau Data API. Accessed via the Corpus Initiative, ID us-wy-census-business-owners-by-year."
+    },
+    {
+      "@id": "https://corpusinitiative.com/datasets/us/wy/census-map-cells-2000-2020/",
+      "@type": "dcat:Dataset",
+      "dct:identifier": "us-wy-census-map-cells-2000-2020",
+      "dct:title": "Wyoming small areas: census counts by race and Hispanic origin in equal 10-square-mile cells (2000, 2010 and 2020)",
+      "dct:publisher": "U.S. Census Bureau",
+      "dct:license": "https://census.gov/data/developers/terms-of-service.html",
+      "dct:source": "https://www.census.gov/programs-surveys/decennial-census/about/rdo/summary-files.html",
+      "dcat:keyword": [
+        "Wyoming",
+        "census 2000 2010 2020",
+        "small areas",
+        "blocks",
+        "map",
+        "race",
+        "ethnicity",
+        "reservation",
+        "full count",
+        "change over time"
+      ],
+      "dct:bibliographicCitation": "U.S. Census Bureau. (2001, 2011, 2021). Census Redistricting Data (P.L. 94-171) for 2000, 2010 and 2020, Wyoming census blocks. Retrieved 2026-12-24 from https://www2.census.gov/. Added up into 10-square-mile cells by the Corpus Initiative. Accessed via the Corpus Initiative, ID us-wy-census-map-cells-2000-2020."
+    },
+    {
       "@id": "https://corpusinitiative.com/datasets/us/wy/census-nesd-hispanic-owned-no-employees-2024/",
       "@type": "dcat:Dataset",
       "dct:identifier": "us-wy-census-nesd-2024",
@@ -2526,7 +3130,7 @@
         "race",
         "self-employed"
       ],
-      "dct:bibliographicCitation": "U.S. Census Bureau. (2026). Nonemployer Statistics by Demographics, 2024, Wyoming. Retrieved 2026-12-23 via the Census Bureau Data API. Accessed via the Corpus Initiative, ID us-wy-census-nesd-2024."
+      "dct:bibliographicCitation": "U.S. Census Bureau. (2026). Nonemployer Statistics by Demographics, 2024, Wyoming. Retrieved 2026-12-24 via the Census Bureau Data API. Accessed via the Corpus Initiative, ID us-wy-census-nesd-2024."
     },
     {
       "@id": "https://corpusinitiative.com/datasets/us/wy/ed-crdc-civil-rights-schools/",
@@ -2563,6 +3167,27 @@
         "civil rights"
       ],
       "dct:bibliographicCitation": "Federal Bureau of Investigation. Hate Crime Statistics, Wyoming, 1991 to 2025. Uniform Crime Reporting Program. Retrieved 2026-12-22 from https://cde.ucr.cjis.gov/. Accessed via the Corpus Initiative, ID us-wy-fbi-hate-crime."
+    },
+    {
+      "@id": "https://corpusinitiative.com/datasets/us/wy/ffiec-hmda-loans-by-income-2025/",
+      "@type": "dcat:Dataset",
+      "dct:identifier": "us-wy-ffiec-hmda-loans-by-income-2025",
+      "dct:title": "Wyoming home purchase loans and denials by race and ethnicity, applicant income and type of home (HMDA, 2025)",
+      "dct:publisher": "Consumer Financial Protection Bureau, on behalf of the FFIEC",
+      "dct:license": "https://catalog-old.data.gov/dataset/hmda-public-data-starting-in-2017",
+      "dct:source": "https://ffiec.cfpb.gov/data-publication/",
+      "dcat:keyword": [
+        "Wyoming",
+        "HMDA",
+        "mortgage",
+        "lending",
+        "home ownership",
+        "income",
+        "manufactured homes",
+        "race",
+        "ethnicity"
+      ],
+      "dct:bibliographicCitation": "Federal Financial Institutions Examination Council. Home Mortgage Disclosure Act (HMDA) Public Data, Wyoming, 2025. Retrieved 2026-12-24 from https://ffiec.cfpb.gov/data-browser/. Accessed via the Corpus Initiative, ID us-wy-ffiec-hmda-loans-by-income-2025."
     },
     {
       "@id": "https://corpusinitiative.com/datasets/us/wy/ffiec-hmda-mortgage-lending/",

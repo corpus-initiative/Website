@@ -31,7 +31,7 @@ us-ut-census-nesd-2024,state,49,Utah,11,"Agriculture, forestry, fishing and hunt
 us-ut-census-nesd-2024,state,49,Utah,11,"Agriculture, forestry, fishing and hunting",Asian,,Sales (thousand dollars),295,,,
 us-ut-census-nesd-2024,state,49,Utah,113,Forestry and Logging,All businesses,,Businesses,100,,,
 us-ut-census-nesd-2024,state,49,Utah,113,Forestry and Logging,All businesses,,Sales (thousand dollars),5854,,,
-us-ut-census-nesd-2024,state,49,Utah,113,Forestry and Logging,Hispanic or Latino,,Businesses,,,,"No figure published, usually because there are very few"
+us-ut-census-nesd-2024,state,49,Utah,113,Forestry and Logging,Hispanic or Latino,,Businesses,,,,Not published by the owner
 us-ut-census-nesd-2024,state,49,Utah,113,Forestry and Logging,Hispanic or Latino,,Sales (thousand dollars),912,,,
 us-ut-census-nesd-2024,state,49,Utah,113,Forestry and Logging,Not Hispanic,,Businesses,100,,,
 us-ut-census-nesd-2024,state,49,Utah,113,Forestry and Logging,Not Hispanic,,Sales (thousand dollars),4228,,,
@@ -39,7 +39,7 @@ us-ut-census-nesd-2024,state,49,Utah,113,Forestry and Logging,White,,Businesses,
 us-ut-census-nesd-2024,state,49,Utah,113,Forestry and Logging,White,,Sales (thousand dollars),5086,,,
 us-ut-census-nesd-2024,state,49,Utah,114,"Fishing, Hunting and Trapping",All businesses,,Businesses,650,,,
 us-ut-census-nesd-2024,state,49,Utah,114,"Fishing, Hunting and Trapping",All businesses,,Sales (thousand dollars),26080,,,
-us-ut-census-nesd-2024,state,49,Utah,114,"Fishing, Hunting and Trapping",Hispanic or Latino,,Businesses,,,,"No figure published, usually because there are very few"
+us-ut-census-nesd-2024,state,49,Utah,114,"Fishing, Hunting and Trapping",Hispanic or Latino,,Businesses,,,,Not published by the owner
 us-ut-census-nesd-2024,state,49,Utah,114,"Fishing, Hunting and Trapping",Hispanic or Latino,,Sales (thousand dollars),91,,,
 us-ut-census-nesd-2024,state,49,Utah,114,"Fishing, Hunting and Trapping",Not Hispanic,,Businesses,650,,,
 us-ut-census-nesd-2024,state,49,Utah,114,"Fishing, Hunting and Trapping",Not Hispanic,,Sales (thousand dollars),24582,,,
@@ -185,7 +185,7 @@ us-ut-census-nesd-2024,state,49,Utah,2123,Nonmetallic Mineral Mining and Quarryi
 us-ut-census-nesd-2024,state,49,Utah,2123,Nonmetallic Mineral Mining and Quarrying,Native Hawaiian and Other Pacific Islander,,Sales (thousand dollars),,,,Not applicable
 us-ut-census-nesd-2024,state,49,Utah,213,Support Activities for Mining,All businesses,,Businesses,250,,,
 us-ut-census-nesd-2024,state,49,Utah,213,Support Activities for Mining,All businesses,,Sales (thousand dollars),31024,,,
-us-ut-census-nesd-2024,state,49,Utah,213,Support Activities for Mining,Hispanic or Latino,,Businesses,,,,"No figure published, usually because there are very few"
+us-ut-census-nesd-2024,state,49,Utah,213,Support Activities for Mining,Hispanic or Latino,,Businesses,,,,Not published by the owner
 us-ut-census-nesd-2024,state,49,Utah,213,Support Activities for Mining,Hispanic or Latino,,Sales (thousand dollars),1301,,,
 us-ut-census-nesd-2024,state,49,Utah,213,Support Activities for Mining,Not Hispanic,,Businesses,200,,,
 us-ut-census-nesd-2024,state,49,Utah,213,Support Activities for Mining,Not Hispanic,,Sales (thousand dollars),26953,,,
@@ -195,7 +195,7 @@ us-ut-census-nesd-2024,state,49,Utah,213,Support Activities for Mining,Asian,,Bu
 us-ut-census-nesd-2024,state,49,Utah,213,Support Activities for Mining,Asian,,Sales (thousand dollars),,,,Not applicable
 us-ut-census-nesd-2024,state,49,Utah,2131,Support Activities for Mining,All businesses,,Businesses,250,,,
 us-ut-census-nesd-2024,state,49,Utah,2131,Support Activities for Mining,All businesses,,Sales (thousand dollars),31024,,,
-us-ut-census-nesd-2024,state,49,Utah,2131,Support Activities for Mining,Hispanic or Latino,,Businesses,,,,"No figure published, usually because there are very few"
+us-ut-census-nesd-2024,state,49,Utah,2131,Support Activities for Mining,Hispanic or Latino,,Businesses,,,,Not published by the owner
 us-ut-census-nesd-2024,state,49,Utah,2131,Support Activities for Mining,Hispanic or Latino,,Sales (thousand dollars),1301,,,
 us-ut-census-nesd-2024,state,49,Utah,2131,Support Activities for Mining,Not Hispanic,,Businesses,200,,,
 us-ut-census-nesd-2024,state,49,Utah,2131,Support Activities for Mining,Not Hispanic,,Sales (thousand dollars),26953,,,
@@ -205,7 +205,7 @@ us-ut-census-nesd-2024,state,49,Utah,2131,Support Activities for Mining,Asian,,B
 us-ut-census-nesd-2024,state,49,Utah,2131,Support Activities for Mining,Asian,,Sales (thousand dollars),,,,Not applicable
 us-ut-census-nesd-2024,state,49,Utah,21311,Support Activities for Mining,All businesses,,Businesses,250,,,
 us-ut-census-nesd-2024,state,49,Utah,21311,Support Activities for Mining,All businesses,,Sales (thousand dollars),31024,,,
-us-ut-census-nesd-2024,state,49,Utah,21311,Support Activities for Mining,Hispanic or Latino,,Businesses,,,,"No figure published, usually because there are very few"
+us-ut-census-nesd-2024,state,49,Utah,21311,Support Activities for Mining,Hispanic or Latino,,Businesses,,,,Not published by the owner
 us-ut-census-nesd-2024,state,49,Utah,21311,Support Activities for Mining,Hispanic or Latino,,Sales (thousand dollars),1301,,,
 us-ut-census-nesd-2024,state,49,Utah,21311,Support Activities for Mining,Not Hispanic,,Businesses,200,,,
 us-ut-census-nesd-2024,state,49,Utah,21311,Support Activities for Mining,Not Hispanic,,Sales (thousand dollars),26953,,,
@@ -287,13 +287,13 @@ us-ut-census-nesd-2024,state,49,Utah,2362,Nonresidential building construction,A
 us-ut-census-nesd-2024,state,49,Utah,2362,Nonresidential building construction,All businesses,,Sales (thousand dollars),165560,,,
 us-ut-census-nesd-2024,state,49,Utah,2362,Nonresidential building construction,Hispanic or Latino,,Businesses,250,,,
 us-ut-census-nesd-2024,state,49,Utah,2362,Nonresidential building construction,Hispanic or Latino,,Sales (thousand dollars),23100,,,
-us-ut-census-nesd-2024,state,49,Utah,2362,Nonresidential building construction,Equally Hispanic and non-Hispanic,,Businesses,,,,"No figure published, usually because there are very few"
+us-ut-census-nesd-2024,state,49,Utah,2362,Nonresidential building construction,Equally Hispanic and non-Hispanic,,Businesses,,,,Not published by the owner
 us-ut-census-nesd-2024,state,49,Utah,2362,Nonresidential building construction,Equally Hispanic and non-Hispanic,,Sales (thousand dollars),1265,,,
 us-ut-census-nesd-2024,state,49,Utah,2362,Nonresidential building construction,Not Hispanic,,Businesses,750,,,
 us-ut-census-nesd-2024,state,49,Utah,2362,Nonresidential building construction,Not Hispanic,,Sales (thousand dollars),106158,,,
 us-ut-census-nesd-2024,state,49,Utah,2362,Nonresidential building construction,White,,Businesses,900,,,
 us-ut-census-nesd-2024,state,49,Utah,2362,Nonresidential building construction,White,,Sales (thousand dollars),122520,,,
-us-ut-census-nesd-2024,state,49,Utah,2362,Nonresidential building construction,Black or African American,,Businesses,,,,"No figure published, usually because there are very few"
+us-ut-census-nesd-2024,state,49,Utah,2362,Nonresidential building construction,Black or African American,,Businesses,,,,Not published by the owner
 us-ut-census-nesd-2024,state,49,Utah,2362,Nonresidential building construction,Black or African American,,Sales (thousand dollars),3270,,,
 us-ut-census-nesd-2024,state,49,Utah,2362,Nonresidential building construction,American Indian and Alaska Native,,Businesses,20,,,
 us-ut-census-nesd-2024,state,49,Utah,2362,Nonresidential building construction,American Indian and Alaska Native,,Sales (thousand dollars),1209,,,
@@ -313,7 +313,7 @@ us-ut-census-nesd-2024,state,49,Utah,237,Heavy and Civil Engineering Constructio
 us-ut-census-nesd-2024,state,49,Utah,237,Heavy and Civil Engineering Construction,White,,Sales (thousand dollars),69456,,,
 us-ut-census-nesd-2024,state,49,Utah,2371,Utility system construction,All businesses,,Businesses,100,,,
 us-ut-census-nesd-2024,state,49,Utah,2371,Utility system construction,All businesses,,Sales (thousand dollars),8436,,,
-us-ut-census-nesd-2024,state,49,Utah,2371,Utility system construction,Hispanic or Latino,,Businesses,,,,"No figure published, usually because there are very few"
+us-ut-census-nesd-2024,state,49,Utah,2371,Utility system construction,Hispanic or Latino,,Businesses,,,,Not published by the owner
 us-ut-census-nesd-2024,state,49,Utah,2371,Utility system construction,Hispanic or Latino,,Sales (thousand dollars),252,,,
 us-ut-census-nesd-2024,state,49,Utah,2371,Utility system construction,Equally Hispanic and non-Hispanic,,Businesses,,,,Not applicable
 us-ut-census-nesd-2024,state,49,Utah,2371,Utility system construction,Equally Hispanic and non-Hispanic,,Sales (thousand dollars),,,,Not applicable
@@ -327,7 +327,7 @@ us-ut-census-nesd-2024,state,49,Utah,2371,Utility system construction,Asian,,Bus
 us-ut-census-nesd-2024,state,49,Utah,2371,Utility system construction,Asian,,Sales (thousand dollars),,,,Not applicable
 us-ut-census-nesd-2024,state,49,Utah,2372,Land Subdivision,All businesses,,Businesses,150,,,
 us-ut-census-nesd-2024,state,49,Utah,2372,Land Subdivision,All businesses,,Sales (thousand dollars),61796,,,
-us-ut-census-nesd-2024,state,49,Utah,2372,Land Subdivision,Hispanic or Latino,,Businesses,,,,"No figure published, usually because there are very few"
+us-ut-census-nesd-2024,state,49,Utah,2372,Land Subdivision,Hispanic or Latino,,Businesses,,,,Not published by the owner
 us-ut-census-nesd-2024,state,49,Utah,2372,Land Subdivision,Hispanic or Latino,,Sales (thousand dollars),1720,,,
 us-ut-census-nesd-2024,state,49,Utah,2372,Land Subdivision,Not Hispanic,,Businesses,100,,,
 us-ut-census-nesd-2024,state,49,Utah,2372,Land Subdivision,Not Hispanic,,Sales (thousand dollars),40747,,,
@@ -335,7 +335,7 @@ us-ut-census-nesd-2024,state,49,Utah,2372,Land Subdivision,White,,Businesses,100
 us-ut-census-nesd-2024,state,49,Utah,2372,Land Subdivision,White,,Sales (thousand dollars),42426,,,
 us-ut-census-nesd-2024,state,49,Utah,23721,Land Subdivision,All businesses,,Businesses,150,,,
 us-ut-census-nesd-2024,state,49,Utah,23721,Land Subdivision,All businesses,,Sales (thousand dollars),61796,,,
-us-ut-census-nesd-2024,state,49,Utah,23721,Land Subdivision,Hispanic or Latino,,Businesses,,,,"No figure published, usually because there are very few"
+us-ut-census-nesd-2024,state,49,Utah,23721,Land Subdivision,Hispanic or Latino,,Businesses,,,,Not published by the owner
 us-ut-census-nesd-2024,state,49,Utah,23721,Land Subdivision,Hispanic or Latino,,Sales (thousand dollars),1720,,,
 us-ut-census-nesd-2024,state,49,Utah,23721,Land Subdivision,Not Hispanic,,Businesses,100,,,
 us-ut-census-nesd-2024,state,49,Utah,23721,Land Subdivision,Not Hispanic,,Sales (thousand dollars),40747,,,
@@ -363,7 +363,7 @@ us-ut-census-nesd-2024,state,49,Utah,23731,"Highway, Street, and Bridge Construc
 us-ut-census-nesd-2024,state,49,Utah,23731,"Highway, Street, and Bridge Construction",American Indian and Alaska Native,,Sales (thousand dollars),,,,Not applicable
 us-ut-census-nesd-2024,state,49,Utah,2379,Other Heavy and Civil Engineering Construction,All businesses,,Businesses,150,,,
 us-ut-census-nesd-2024,state,49,Utah,2379,Other Heavy and Civil Engineering Construction,All businesses,,Sales (thousand dollars),16184,,,
-us-ut-census-nesd-2024,state,49,Utah,2379,Other Heavy and Civil Engineering Construction,Hispanic or Latino,,Businesses,,,,"No figure published, usually because there are very few"
+us-ut-census-nesd-2024,state,49,Utah,2379,Other Heavy and Civil Engineering Construction,Hispanic or Latino,,Businesses,,,,Not published by the owner
 us-ut-census-nesd-2024,state,49,Utah,2379,Other Heavy and Civil Engineering Construction,Hispanic or Latino,,Sales (thousand dollars),775,,,
 us-ut-census-nesd-2024,state,49,Utah,2379,Other Heavy and Civil Engineering Construction,Not Hispanic,,Businesses,150,,,
 us-ut-census-nesd-2024,state,49,Utah,2379,Other Heavy and Civil Engineering Construction,Not Hispanic,,Sales (thousand dollars),14908,,,
@@ -371,7 +371,7 @@ us-ut-census-nesd-2024,state,49,Utah,2379,Other Heavy and Civil Engineering Cons
 us-ut-census-nesd-2024,state,49,Utah,2379,Other Heavy and Civil Engineering Construction,White,,Sales (thousand dollars),15478,,,
 us-ut-census-nesd-2024,state,49,Utah,23799,Other Heavy and Civil Engineering Construction,All businesses,,Businesses,150,,,
 us-ut-census-nesd-2024,state,49,Utah,23799,Other Heavy and Civil Engineering Construction,All businesses,,Sales (thousand dollars),16184,,,
-us-ut-census-nesd-2024,state,49,Utah,23799,Other Heavy and Civil Engineering Construction,Hispanic or Latino,,Businesses,,,,"No figure published, usually because there are very few"
+us-ut-census-nesd-2024,state,49,Utah,23799,Other Heavy and Civil Engineering Construction,Hispanic or Latino,,Businesses,,,,Not published by the owner
 us-ut-census-nesd-2024,state,49,Utah,23799,Other Heavy and Civil Engineering Construction,Hispanic or Latino,,Sales (thousand dollars),775,,,
 us-ut-census-nesd-2024,state,49,Utah,23799,Other Heavy and Civil Engineering Construction,Not Hispanic,,Businesses,150,,,
 us-ut-census-nesd-2024,state,49,Utah,23799,Other Heavy and Civil Engineering Construction,Not Hispanic,,Sales (thousand dollars),14908,,,
@@ -415,7 +415,7 @@ us-ut-census-nesd-2024,state,49,Utah,2382,Building Equipment Contractors,All bus
 us-ut-census-nesd-2024,state,49,Utah,2382,Building Equipment Contractors,All businesses,,Sales (thousand dollars),195283,,,
 us-ut-census-nesd-2024,state,49,Utah,2382,Building Equipment Contractors,Hispanic or Latino,,Businesses,400,,,
 us-ut-census-nesd-2024,state,49,Utah,2382,Building Equipment Contractors,Hispanic or Latino,,Sales (thousand dollars),23209,,,
-us-ut-census-nesd-2024,state,49,Utah,2382,Building Equipment Contractors,Equally Hispanic and non-Hispanic,,Businesses,,,,"No figure published, usually because there are very few"
+us-ut-census-nesd-2024,state,49,Utah,2382,Building Equipment Contractors,Equally Hispanic and non-Hispanic,,Businesses,,,,Not published by the owner
 us-ut-census-nesd-2024,state,49,Utah,2382,Building Equipment Contractors,Equally Hispanic and non-Hispanic,,Sales (thousand dollars),865,,,
 us-ut-census-nesd-2024,state,49,Utah,2382,Building Equipment Contractors,Not Hispanic,,Businesses,2400,,,
 us-ut-census-nesd-2024,state,49,Utah,2382,Building Equipment Contractors,Not Hispanic,,Sales (thousand dollars),164941,,,
@@ -441,9 +441,9 @@ us-ut-census-nesd-2024,state,49,Utah,23821,Electrical Contractors and Other Wiri
 us-ut-census-nesd-2024,state,49,Utah,23821,Electrical Contractors and Other Wiring Installation Contractors,Black or African American,,Sales (thousand dollars),200,,,
 us-ut-census-nesd-2024,state,49,Utah,23821,Electrical Contractors and Other Wiring Installation Contractors,American Indian and Alaska Native,,Businesses,20,,,
 us-ut-census-nesd-2024,state,49,Utah,23821,Electrical Contractors and Other Wiring Installation Contractors,American Indian and Alaska Native,,Sales (thousand dollars),503,,,
-us-ut-census-nesd-2024,state,49,Utah,23821,Electrical Contractors and Other Wiring Installation Contractors,Asian,,Businesses,,,,"No figure published, usually because there are very few"
+us-ut-census-nesd-2024,state,49,Utah,23821,Electrical Contractors and Other Wiring Installation Contractors,Asian,,Businesses,,,,Not published by the owner
 us-ut-census-nesd-2024,state,49,Utah,23821,Electrical Contractors and Other Wiring Installation Contractors,Asian,,Sales (thousand dollars),671,,,
-us-ut-census-nesd-2024,state,49,Utah,23821,Electrical Contractors and Other Wiring Installation Contractors,Native Hawaiian and Other Pacific Islander,,Businesses,,,,"No figure published, usually because there are very few"
+us-ut-census-nesd-2024,state,49,Utah,23821,Electrical Contractors and Other Wiring Installation Contractors,Native Hawaiian and Other Pacific Islander,,Businesses,,,,Not published by the owner
 us-ut-census-nesd-2024,state,49,Utah,23821,Electrical Contractors and Other Wiring Installation Contractors,Native Hawaiian and Other Pacific Islander,,Sales (thousand dollars),488,,,
 us-ut-census-nesd-2024,state,49,Utah,23822,"Plumbing, Heating, and Air-Conditioning Contractors",All businesses,,Businesses,1400,,,
 us-ut-census-nesd-2024,state,49,Utah,23822,"Plumbing, Heating, and Air-Conditioning Contractors",All businesses,,Sales (thousand dollars),103763,,,
@@ -453,11 +453,11 @@ us-ut-census-nesd-2024,state,49,Utah,23822,"Plumbing, Heating, and Air-Condition
 us-ut-census-nesd-2024,state,49,Utah,23822,"Plumbing, Heating, and Air-Conditioning Contractors",Not Hispanic,,Sales (thousand dollars),90194,,,
 us-ut-census-nesd-2024,state,49,Utah,23822,"Plumbing, Heating, and Air-Conditioning Contractors",White,,Businesses,1300,,,
 us-ut-census-nesd-2024,state,49,Utah,23822,"Plumbing, Heating, and Air-Conditioning Contractors",White,,Sales (thousand dollars),99213,,,
-us-ut-census-nesd-2024,state,49,Utah,23822,"Plumbing, Heating, and Air-Conditioning Contractors",Black or African American,,Businesses,,,,"No figure published, usually because there are very few"
+us-ut-census-nesd-2024,state,49,Utah,23822,"Plumbing, Heating, and Air-Conditioning Contractors",Black or African American,,Businesses,,,,Not published by the owner
 us-ut-census-nesd-2024,state,49,Utah,23822,"Plumbing, Heating, and Air-Conditioning Contractors",Black or African American,,Sales (thousand dollars),214,,,
 us-ut-census-nesd-2024,state,49,Utah,23822,"Plumbing, Heating, and Air-Conditioning Contractors",Asian,,Businesses,30,,,
 us-ut-census-nesd-2024,state,49,Utah,23822,"Plumbing, Heating, and Air-Conditioning Contractors",Asian,,Sales (thousand dollars),1489,,,
-us-ut-census-nesd-2024,state,49,Utah,23822,"Plumbing, Heating, and Air-Conditioning Contractors",Native Hawaiian and Other Pacific Islander,,Businesses,,,,"No figure published, usually because there are very few"
+us-ut-census-nesd-2024,state,49,Utah,23822,"Plumbing, Heating, and Air-Conditioning Contractors",Native Hawaiian and Other Pacific Islander,,Businesses,,,,Not published by the owner
 us-ut-census-nesd-2024,state,49,Utah,23822,"Plumbing, Heating, and Air-Conditioning Contractors",Native Hawaiian and Other Pacific Islander,,Sales (thousand dollars),486,,,
 us-ut-census-nesd-2024,state,49,Utah,23829,Other Building Equipment Contractors,All businesses,,Businesses,250,,,
 us-ut-census-nesd-2024,state,49,Utah,23829,Other Building Equipment Contractors,All businesses,,Sales (thousand dollars),24449,,,
@@ -529,11 +529,11 @@ us-ut-census-nesd-2024,state,49,Utah,311,Food Manufacturing,Not Hispanic,,Busine
 us-ut-census-nesd-2024,state,49,Utah,311,Food Manufacturing,Not Hispanic,,Sales (thousand dollars),23388,,,
 us-ut-census-nesd-2024,state,49,Utah,311,Food Manufacturing,White,,Businesses,700,,,
 us-ut-census-nesd-2024,state,49,Utah,311,Food Manufacturing,White,,Sales (thousand dollars),25715,,,
-us-ut-census-nesd-2024,state,49,Utah,311,Food Manufacturing,Black or African American,,Businesses,,,,"No figure published, usually because there are very few"
+us-ut-census-nesd-2024,state,49,Utah,311,Food Manufacturing,Black or African American,,Businesses,,,,Not published by the owner
 us-ut-census-nesd-2024,state,49,Utah,311,Food Manufacturing,Black or African American,,Sales (thousand dollars),114,,,
 us-ut-census-nesd-2024,state,49,Utah,311,Food Manufacturing,Asian,,Businesses,40,,,
 us-ut-census-nesd-2024,state,49,Utah,311,Food Manufacturing,Asian,,Sales (thousand dollars),1739,,,
-us-ut-census-nesd-2024,state,49,Utah,311,Food Manufacturing,Native Hawaiian and Other Pacific Islander,,Businesses,,,,"No figure published, usually because there are very few"
+us-ut-census-nesd-2024,state,49,Utah,311,Food Manufacturing,Native Hawaiian and Other Pacific Islander,,Businesses,,,,Not published by the owner
 us-ut-census-nesd-2024,state,49,Utah,311,Food Manufacturing,Native Hawaiian and Other Pacific Islander,,Sales (thousand dollars),324,,,
 us-ut-census-nesd-2024,state,49,Utah,3111,Animal Food Manufacturing,All businesses,,Businesses,30,,,
 us-ut-census-nesd-2024,state,49,Utah,3111,Animal Food Manufacturing,All businesses,,Sales (thousand dollars),1313,,,
@@ -581,17 +581,17 @@ us-ut-census-nesd-2024,state,49,Utah,31161,Animal Slaughtering and Processing,Wh
 us-ut-census-nesd-2024,state,49,Utah,31161,Animal Slaughtering and Processing,White,,Sales (thousand dollars),1883,,,
 us-ut-census-nesd-2024,state,49,Utah,31161,Animal Slaughtering and Processing,Native Hawaiian and Other Pacific Islander,,Businesses,,,,Not applicable
 us-ut-census-nesd-2024,state,49,Utah,31161,Animal Slaughtering and Processing,Native Hawaiian and Other Pacific Islander,,Sales (thousand dollars),,,,Not applicable
-us-ut-census-nesd-2024,state,49,Utah,3117,Seafood Product Preparation and Packaging,All businesses,,Businesses,,,,"No figure published, usually because there are very few"
+us-ut-census-nesd-2024,state,49,Utah,3117,Seafood Product Preparation and Packaging,All businesses,,Businesses,,,,Not published by the owner
 us-ut-census-nesd-2024,state,49,Utah,3117,Seafood Product Preparation and Packaging,All businesses,,Sales (thousand dollars),1624,,,
-us-ut-census-nesd-2024,state,49,Utah,3117,Seafood Product Preparation and Packaging,Not Hispanic,,Businesses,,,,"No figure published, usually because there are very few"
+us-ut-census-nesd-2024,state,49,Utah,3117,Seafood Product Preparation and Packaging,Not Hispanic,,Businesses,,,,Not published by the owner
 us-ut-census-nesd-2024,state,49,Utah,3117,Seafood Product Preparation and Packaging,Not Hispanic,,Sales (thousand dollars),1624,,,
-us-ut-census-nesd-2024,state,49,Utah,3117,Seafood Product Preparation and Packaging,Asian,,Businesses,,,,"No figure published, usually because there are very few"
+us-ut-census-nesd-2024,state,49,Utah,3117,Seafood Product Preparation and Packaging,Asian,,Businesses,,,,Not published by the owner
 us-ut-census-nesd-2024,state,49,Utah,3117,Seafood Product Preparation and Packaging,Asian,,Sales (thousand dollars),1249,,,
-us-ut-census-nesd-2024,state,49,Utah,31171,Seafood Product Preparation and Packaging,All businesses,,Businesses,,,,"No figure published, usually because there are very few"
+us-ut-census-nesd-2024,state,49,Utah,31171,Seafood Product Preparation and Packaging,All businesses,,Businesses,,,,Not published by the owner
 us-ut-census-nesd-2024,state,49,Utah,31171,Seafood Product Preparation and Packaging,All businesses,,Sales (thousand dollars),1624,,,
-us-ut-census-nesd-2024,state,49,Utah,31171,Seafood Product Preparation and Packaging,Not Hispanic,,Businesses,,,,"No figure published, usually because there are very few"
+us-ut-census-nesd-2024,state,49,Utah,31171,Seafood Product Preparation and Packaging,Not Hispanic,,Businesses,,,,Not published by the owner
 us-ut-census-nesd-2024,state,49,Utah,31171,Seafood Product Preparation and Packaging,Not Hispanic,,Sales (thousand dollars),1624,,,
-us-ut-census-nesd-2024,state,49,Utah,31171,Seafood Product Preparation and Packaging,Asian,,Businesses,,,,"No figure published, usually because there are very few"
+us-ut-census-nesd-2024,state,49,Utah,31171,Seafood Product Preparation and Packaging,Asian,,Businesses,,,,Not published by the owner
 us-ut-census-nesd-2024,state,49,Utah,31171,Seafood Product Preparation and Packaging,Asian,,Sales (thousand dollars),1249,,,
 us-ut-census-nesd-2024,state,49,Utah,3118,Bakeries and Tortilla Manufacturing,All businesses,,Businesses,300,,,
 us-ut-census-nesd-2024,state,49,Utah,3118,Bakeries and Tortilla Manufacturing,All businesses,,Sales (thousand dollars),9167,,,
@@ -601,7 +601,7 @@ us-ut-census-nesd-2024,state,49,Utah,3118,Bakeries and Tortilla Manufacturing,No
 us-ut-census-nesd-2024,state,49,Utah,3118,Bakeries and Tortilla Manufacturing,Not Hispanic,,Sales (thousand dollars),6785,,,
 us-ut-census-nesd-2024,state,49,Utah,3118,Bakeries and Tortilla Manufacturing,White,,Businesses,300,,,
 us-ut-census-nesd-2024,state,49,Utah,3118,Bakeries and Tortilla Manufacturing,White,,Sales (thousand dollars),8759,,,
-us-ut-census-nesd-2024,state,49,Utah,3118,Bakeries and Tortilla Manufacturing,Asian,,Businesses,,,,"No figure published, usually because there are very few"
+us-ut-census-nesd-2024,state,49,Utah,3118,Bakeries and Tortilla Manufacturing,Asian,,Businesses,,,,Not published by the owner
 us-ut-census-nesd-2024,state,49,Utah,3118,Bakeries and Tortilla Manufacturing,Asian,,Sales (thousand dollars),169,,,
 us-ut-census-nesd-2024,state,49,Utah,3119,Other Food Manufacturing,All businesses,,Businesses,250,,,
 us-ut-census-nesd-2024,state,49,Utah,3119,Other Food Manufacturing,All businesses,,Sales (thousand dollars),9910,,,
@@ -627,7 +627,7 @@ us-ut-census-nesd-2024,state,49,Utah,313,Textile Mills,White,,Businesses,30,,,
 us-ut-census-nesd-2024,state,49,Utah,313,Textile Mills,White,,Sales (thousand dollars),1316,,,
 us-ut-census-nesd-2024,state,49,Utah,314,Textile Product Mills,All businesses,,Businesses,100,,,
 us-ut-census-nesd-2024,state,49,Utah,314,Textile Product Mills,All businesses,,Sales (thousand dollars),1709,,,
-us-ut-census-nesd-2024,state,49,Utah,314,Textile Product Mills,Hispanic or Latino,,Businesses,,,,"No figure published, usually because there are very few"
+us-ut-census-nesd-2024,state,49,Utah,314,Textile Product Mills,Hispanic or Latino,,Businesses,,,,Not published by the owner
 us-ut-census-nesd-2024,state,49,Utah,314,Textile Product Mills,Hispanic or Latino,,Sales (thousand dollars),297,,,
 us-ut-census-nesd-2024,state,49,Utah,314,Textile Product Mills,Not Hispanic,,Businesses,100,,,
 us-ut-census-nesd-2024,state,49,Utah,314,Textile Product Mills,Not Hispanic,,Sales (thousand dollars),1412,,,
@@ -641,7 +641,7 @@ us-ut-census-nesd-2024,state,49,Utah,315,Apparel Manufacturing,Not Hispanic,,Bus
 us-ut-census-nesd-2024,state,49,Utah,315,Apparel Manufacturing,Not Hispanic,,Sales (thousand dollars),13121,,,
 us-ut-census-nesd-2024,state,49,Utah,315,Apparel Manufacturing,White,,Businesses,400,,,
 us-ut-census-nesd-2024,state,49,Utah,315,Apparel Manufacturing,White,,Sales (thousand dollars),13887,,,
-us-ut-census-nesd-2024,state,49,Utah,315,Apparel Manufacturing,Asian,,Businesses,,,,"No figure published, usually because there are very few"
+us-ut-census-nesd-2024,state,49,Utah,315,Apparel Manufacturing,Asian,,Businesses,,,,Not published by the owner
 us-ut-census-nesd-2024,state,49,Utah,315,Apparel Manufacturing,Asian,,Sales (thousand dollars),220,,,
 us-ut-census-nesd-2024,state,49,Utah,316,Leather and Allied Product Manufacturing,All businesses,,Businesses,100,,,
 us-ut-census-nesd-2024,state,49,Utah,316,Leather and Allied Product Manufacturing,All businesses,,Sales (thousand dollars),3727,,,
@@ -661,13 +661,13 @@ us-ut-census-nesd-2024,state,49,Utah,31611,Leather and hide tanning and finishin
 us-ut-census-nesd-2024,state,49,Utah,31611,Leather and hide tanning and finishing,Not Hispanic,,Sales (thousand dollars),906,,,
 us-ut-census-nesd-2024,state,49,Utah,31611,Leather and hide tanning and finishing,White,,Businesses,30,,,
 us-ut-census-nesd-2024,state,49,Utah,31611,Leather and hide tanning and finishing,White,,Sales (thousand dollars),906,,,
-us-ut-census-nesd-2024,state,49,Utah,3162,Footwear Manufacturing,All businesses,,Businesses,,,,"No figure published, usually because there are very few"
+us-ut-census-nesd-2024,state,49,Utah,3162,Footwear Manufacturing,All businesses,,Businesses,,,,Not published by the owner
 us-ut-census-nesd-2024,state,49,Utah,3162,Footwear Manufacturing,All businesses,,Sales (thousand dollars),115,,,
-us-ut-census-nesd-2024,state,49,Utah,3162,Footwear Manufacturing,White,,Businesses,,,,"No figure published, usually because there are very few"
+us-ut-census-nesd-2024,state,49,Utah,3162,Footwear Manufacturing,White,,Businesses,,,,Not published by the owner
 us-ut-census-nesd-2024,state,49,Utah,3162,Footwear Manufacturing,White,,Sales (thousand dollars),115,,,
-us-ut-census-nesd-2024,state,49,Utah,31621,Footwear Manufacturing,All businesses,,Businesses,,,,"No figure published, usually because there are very few"
+us-ut-census-nesd-2024,state,49,Utah,31621,Footwear Manufacturing,All businesses,,Businesses,,,,Not published by the owner
 us-ut-census-nesd-2024,state,49,Utah,31621,Footwear Manufacturing,All businesses,,Sales (thousand dollars),115,,,
-us-ut-census-nesd-2024,state,49,Utah,31621,Footwear Manufacturing,White,,Businesses,,,,"No figure published, usually because there are very few"
+us-ut-census-nesd-2024,state,49,Utah,31621,Footwear Manufacturing,White,,Businesses,,,,Not published by the owner
 us-ut-census-nesd-2024,state,49,Utah,31621,Footwear Manufacturing,White,,Sales (thousand dollars),115,,,
 us-ut-census-nesd-2024,state,49,Utah,3169,Other Leather and Allied Product Manufacturing,All businesses,,Businesses,80,,,
 us-ut-census-nesd-2024,state,49,Utah,3169,Other Leather and Allied Product Manufacturing,All businesses,,Sales (thousand dollars),2706,,,
@@ -691,9 +691,9 @@ us-ut-census-nesd-2024,state,49,Utah,321,Wood Product Manufacturing,White,,Busin
 us-ut-census-nesd-2024,state,49,Utah,321,Wood Product Manufacturing,White,,Sales (thousand dollars),16787,,,
 us-ut-census-nesd-2024,state,49,Utah,321,Wood Product Manufacturing,Black or African American,,Businesses,,,,Not applicable
 us-ut-census-nesd-2024,state,49,Utah,321,Wood Product Manufacturing,Black or African American,,Sales (thousand dollars),,,,Not applicable
-us-ut-census-nesd-2024,state,49,Utah,322,Paper Manufacturing,All businesses,,Businesses,,,,"No figure published, usually because there are very few"
+us-ut-census-nesd-2024,state,49,Utah,322,Paper Manufacturing,All businesses,,Businesses,,,,Not published by the owner
 us-ut-census-nesd-2024,state,49,Utah,322,Paper Manufacturing,All businesses,,Sales (thousand dollars),1065,,,
-us-ut-census-nesd-2024,state,49,Utah,322,Paper Manufacturing,White,,Businesses,,,,"No figure published, usually because there are very few"
+us-ut-census-nesd-2024,state,49,Utah,322,Paper Manufacturing,White,,Businesses,,,,Not published by the owner
 us-ut-census-nesd-2024,state,49,Utah,322,Paper Manufacturing,White,,Sales (thousand dollars),1056,,,
 us-ut-census-nesd-2024,state,49,Utah,323,Printing and Related Support Activities,All businesses,,Businesses,450,,,
 us-ut-census-nesd-2024,state,49,Utah,323,Printing and Related Support Activities,All businesses,,Sales (thousand dollars),17074,,,
@@ -703,7 +703,7 @@ us-ut-census-nesd-2024,state,49,Utah,323,Printing and Related Support Activities
 us-ut-census-nesd-2024,state,49,Utah,323,Printing and Related Support Activities,Not Hispanic,,Sales (thousand dollars),15020,,,
 us-ut-census-nesd-2024,state,49,Utah,323,Printing and Related Support Activities,White,,Businesses,400,,,
 us-ut-census-nesd-2024,state,49,Utah,323,Printing and Related Support Activities,White,,Sales (thousand dollars),15277,,,
-us-ut-census-nesd-2024,state,49,Utah,323,Printing and Related Support Activities,Asian,,Businesses,,,,"No figure published, usually because there are very few"
+us-ut-census-nesd-2024,state,49,Utah,323,Printing and Related Support Activities,Asian,,Businesses,,,,Not published by the owner
 us-ut-census-nesd-2024,state,49,Utah,323,Printing and Related Support Activities,Asian,,Sales (thousand dollars),1099,,,
 us-ut-census-nesd-2024,state,49,Utah,3231,Printing and Related Support Activities,All businesses,,Businesses,450,,,
 us-ut-census-nesd-2024,state,49,Utah,3231,Printing and Related Support Activities,All businesses,,Sales (thousand dollars),17074,,,
@@ -713,7 +713,7 @@ us-ut-census-nesd-2024,state,49,Utah,3231,Printing and Related Support Activitie
 us-ut-census-nesd-2024,state,49,Utah,3231,Printing and Related Support Activities,Not Hispanic,,Sales (thousand dollars),15020,,,
 us-ut-census-nesd-2024,state,49,Utah,3231,Printing and Related Support Activities,White,,Businesses,400,,,
 us-ut-census-nesd-2024,state,49,Utah,3231,Printing and Related Support Activities,White,,Sales (thousand dollars),15277,,,
-us-ut-census-nesd-2024,state,49,Utah,3231,Printing and Related Support Activities,Asian,,Businesses,,,,"No figure published, usually because there are very few"
+us-ut-census-nesd-2024,state,49,Utah,3231,Printing and Related Support Activities,Asian,,Businesses,,,,Not published by the owner
 us-ut-census-nesd-2024,state,49,Utah,3231,Printing and Related Support Activities,Asian,,Sales (thousand dollars),1099,,,
 us-ut-census-nesd-2024,state,49,Utah,324,Petroleum and Coal Products Manufacturing,All businesses,,Businesses,20,,,
 us-ut-census-nesd-2024,state,49,Utah,324,Petroleum and Coal Products Manufacturing,All businesses,,Sales (thousand dollars),1916,,,
@@ -735,7 +735,7 @@ us-ut-census-nesd-2024,state,49,Utah,325,Chemical Manufacturing,Not Hispanic,,Bu
 us-ut-census-nesd-2024,state,49,Utah,325,Chemical Manufacturing,Not Hispanic,,Sales (thousand dollars),8283,,,
 us-ut-census-nesd-2024,state,49,Utah,325,Chemical Manufacturing,White,,Businesses,200,,,
 us-ut-census-nesd-2024,state,49,Utah,325,Chemical Manufacturing,White,,Sales (thousand dollars),9962,,,
-us-ut-census-nesd-2024,state,49,Utah,325,Chemical Manufacturing,Asian,,Businesses,,,,"No figure published, usually because there are very few"
+us-ut-census-nesd-2024,state,49,Utah,325,Chemical Manufacturing,Asian,,Businesses,,,,Not published by the owner
 us-ut-census-nesd-2024,state,49,Utah,325,Chemical Manufacturing,Asian,,Sales (thousand dollars),334,,,
 us-ut-census-nesd-2024,state,49,Utah,3252,"Resin, Synthetic Rubber, and Artificial and Synthetic Fibers and Filaments Manufacturing",All businesses,,Businesses,20,,,
 us-ut-census-nesd-2024,state,49,Utah,3252,"Resin, Synthetic Rubber, and Artificial and Synthetic Fibers and Filaments Manufacturing",All businesses,,Sales (thousand dollars),833,,,
@@ -767,7 +767,7 @@ us-ut-census-nesd-2024,state,49,Utah,32541,Pharmaceutical and medicine manufactu
 us-ut-census-nesd-2024,state,49,Utah,32541,Pharmaceutical and medicine manufacturing,White,,Sales (thousand dollars),1637,,,
 us-ut-census-nesd-2024,state,49,Utah,3255,"Paint, Coating, and Adhesive Manufacturing",All businesses,,Businesses,40,,,
 us-ut-census-nesd-2024,state,49,Utah,3255,"Paint, Coating, and Adhesive Manufacturing",All businesses,,Sales (thousand dollars),1925,,,
-us-ut-census-nesd-2024,state,49,Utah,3255,"Paint, Coating, and Adhesive Manufacturing",Hispanic or Latino,,Businesses,,,,"No figure published, usually because there are very few"
+us-ut-census-nesd-2024,state,49,Utah,3255,"Paint, Coating, and Adhesive Manufacturing",Hispanic or Latino,,Businesses,,,,Not published by the owner
 us-ut-census-nesd-2024,state,49,Utah,3255,"Paint, Coating, and Adhesive Manufacturing",Hispanic or Latino,,Sales (thousand dollars),973,,,
 us-ut-census-nesd-2024,state,49,Utah,3255,"Paint, Coating, and Adhesive Manufacturing",Not Hispanic,,Businesses,20,,,
 us-ut-census-nesd-2024,state,49,Utah,3255,"Paint, Coating, and Adhesive Manufacturing",Not Hispanic,,Sales (thousand dollars),917,,,
@@ -865,7 +865,7 @@ us-ut-census-nesd-2024,state,49,Utah,332,Fabricated Metal Product Manufacturing,
 us-ut-census-nesd-2024,state,49,Utah,332,Fabricated Metal Product Manufacturing,Not Hispanic,,Sales (thousand dollars),39631,,,
 us-ut-census-nesd-2024,state,49,Utah,332,Fabricated Metal Product Manufacturing,White,,Businesses,650,,,
 us-ut-census-nesd-2024,state,49,Utah,332,Fabricated Metal Product Manufacturing,White,,Sales (thousand dollars),42724,,,
-us-ut-census-nesd-2024,state,49,Utah,332,Fabricated Metal Product Manufacturing,Asian,,Businesses,,,,"No figure published, usually because there are very few"
+us-ut-census-nesd-2024,state,49,Utah,332,Fabricated Metal Product Manufacturing,Asian,,Businesses,,,,Not published by the owner
 us-ut-census-nesd-2024,state,49,Utah,332,Fabricated Metal Product Manufacturing,Asian,,Sales (thousand dollars),251,,,
 us-ut-census-nesd-2024,state,49,Utah,333,Machinery Manufacturing,All businesses,,Businesses,200,,,
 us-ut-census-nesd-2024,state,49,Utah,333,Machinery Manufacturing,All businesses,,Sales (thousand dollars),15448,,,
@@ -885,7 +885,7 @@ us-ut-census-nesd-2024,state,49,Utah,334,Computer and Electronic Product Manufac
 us-ut-census-nesd-2024,state,49,Utah,334,Computer and Electronic Product Manufacturing,White,,Sales (thousand dollars),9270,,,
 us-ut-census-nesd-2024,state,49,Utah,335,"Electrical Equipment, Appliance, and Component Manufacturing",All businesses,,Businesses,100,,,
 us-ut-census-nesd-2024,state,49,Utah,335,"Electrical Equipment, Appliance, and Component Manufacturing",All businesses,,Sales (thousand dollars),8307,,,
-us-ut-census-nesd-2024,state,49,Utah,335,"Electrical Equipment, Appliance, and Component Manufacturing",Hispanic or Latino,,Businesses,,,,"No figure published, usually because there are very few"
+us-ut-census-nesd-2024,state,49,Utah,335,"Electrical Equipment, Appliance, and Component Manufacturing",Hispanic or Latino,,Businesses,,,,Not published by the owner
 us-ut-census-nesd-2024,state,49,Utah,335,"Electrical Equipment, Appliance, and Component Manufacturing",Hispanic or Latino,,Sales (thousand dollars),1352,,,
 us-ut-census-nesd-2024,state,49,Utah,335,"Electrical Equipment, Appliance, and Component Manufacturing",Equally Hispanic and non-Hispanic,,Businesses,,,,Not applicable
 us-ut-census-nesd-2024,state,49,Utah,335,"Electrical Equipment, Appliance, and Component Manufacturing",Equally Hispanic and non-Hispanic,,Sales (thousand dollars),,,,Not applicable
@@ -919,7 +919,7 @@ us-ut-census-nesd-2024,state,49,Utah,339,Miscellaneous Manufacturing,Not Hispani
 us-ut-census-nesd-2024,state,49,Utah,339,Miscellaneous Manufacturing,Not Hispanic,,Sales (thousand dollars),70976,,,
 us-ut-census-nesd-2024,state,49,Utah,339,Miscellaneous Manufacturing,White,,Businesses,1100,,,
 us-ut-census-nesd-2024,state,49,Utah,339,Miscellaneous Manufacturing,White,,Sales (thousand dollars),71149,,,
-us-ut-census-nesd-2024,state,49,Utah,339,Miscellaneous Manufacturing,American Indian and Alaska Native,,Businesses,,,,"No figure published, usually because there are very few"
+us-ut-census-nesd-2024,state,49,Utah,339,Miscellaneous Manufacturing,American Indian and Alaska Native,,Businesses,,,,Not published by the owner
 us-ut-census-nesd-2024,state,49,Utah,339,Miscellaneous Manufacturing,American Indian and Alaska Native,,Sales (thousand dollars),220,,,
 us-ut-census-nesd-2024,state,49,Utah,339,Miscellaneous Manufacturing,Asian,,Businesses,30,,,
 us-ut-census-nesd-2024,state,49,Utah,339,Miscellaneous Manufacturing,Asian,,Sales (thousand dollars),2927,,,
@@ -943,7 +943,7 @@ us-ut-census-nesd-2024,state,49,Utah,3399,Other Miscellaneous Manufacturing,Not 
 us-ut-census-nesd-2024,state,49,Utah,3399,Other Miscellaneous Manufacturing,Not Hispanic,,Sales (thousand dollars),56936,,,
 us-ut-census-nesd-2024,state,49,Utah,3399,Other Miscellaneous Manufacturing,White,,Businesses,1000,,,
 us-ut-census-nesd-2024,state,49,Utah,3399,Other Miscellaneous Manufacturing,White,,Sales (thousand dollars),57267,,,
-us-ut-census-nesd-2024,state,49,Utah,3399,Other Miscellaneous Manufacturing,American Indian and Alaska Native,,Businesses,,,,"No figure published, usually because there are very few"
+us-ut-census-nesd-2024,state,49,Utah,3399,Other Miscellaneous Manufacturing,American Indian and Alaska Native,,Businesses,,,,Not published by the owner
 us-ut-census-nesd-2024,state,49,Utah,3399,Other Miscellaneous Manufacturing,American Indian and Alaska Native,,Sales (thousand dollars),220,,,
 us-ut-census-nesd-2024,state,49,Utah,3399,Other Miscellaneous Manufacturing,Asian,,Businesses,20,,,
 us-ut-census-nesd-2024,state,49,Utah,3399,Other Miscellaneous Manufacturing,Asian,,Sales (thousand dollars),2402,,,
@@ -993,7 +993,7 @@ us-ut-census-nesd-2024,state,49,Utah,4231,Motor Vehicle and Motor Vehicle Parts 
 us-ut-census-nesd-2024,state,49,Utah,4231,Motor Vehicle and Motor Vehicle Parts and Supplies Merchant Wholesalers,White,,Sales (thousand dollars),20630,,,
 us-ut-census-nesd-2024,state,49,Utah,4232,Furniture and Home Furnishing Merchant Wholesalers,All businesses,,Businesses,150,,,
 us-ut-census-nesd-2024,state,49,Utah,4232,Furniture and Home Furnishing Merchant Wholesalers,All businesses,,Sales (thousand dollars),13923,,,
-us-ut-census-nesd-2024,state,49,Utah,4232,Furniture and Home Furnishing Merchant Wholesalers,Hispanic or Latino,,Businesses,,,,"No figure published, usually because there are very few"
+us-ut-census-nesd-2024,state,49,Utah,4232,Furniture and Home Furnishing Merchant Wholesalers,Hispanic or Latino,,Businesses,,,,Not published by the owner
 us-ut-census-nesd-2024,state,49,Utah,4232,Furniture and Home Furnishing Merchant Wholesalers,Hispanic or Latino,,Sales (thousand dollars),614,,,
 us-ut-census-nesd-2024,state,49,Utah,4232,Furniture and Home Furnishing Merchant Wholesalers,Not Hispanic,,Businesses,100,,,
 us-ut-census-nesd-2024,state,49,Utah,4232,Furniture and Home Furnishing Merchant Wholesalers,Not Hispanic,,Sales (thousand dollars),10478,,,
@@ -1007,7 +1007,7 @@ us-ut-census-nesd-2024,state,49,Utah,4233,Lumber and Other Construction Material
 us-ut-census-nesd-2024,state,49,Utah,4233,Lumber and Other Construction Materials Merchant Wholesalers,White,,Sales (thousand dollars),11265,,,
 us-ut-census-nesd-2024,state,49,Utah,4234,Professional and Commercial Equipment and Supplies Merchant Wholesalers,All businesses,,Businesses,150,,,
 us-ut-census-nesd-2024,state,49,Utah,4234,Professional and Commercial Equipment and Supplies Merchant Wholesalers,All businesses,,Sales (thousand dollars),17597,,,
-us-ut-census-nesd-2024,state,49,Utah,4234,Professional and Commercial Equipment and Supplies Merchant Wholesalers,Hispanic or Latino,,Businesses,,,,"No figure published, usually because there are very few"
+us-ut-census-nesd-2024,state,49,Utah,4234,Professional and Commercial Equipment and Supplies Merchant Wholesalers,Hispanic or Latino,,Businesses,,,,Not published by the owner
 us-ut-census-nesd-2024,state,49,Utah,4234,Professional and Commercial Equipment and Supplies Merchant Wholesalers,Hispanic or Latino,,Sales (thousand dollars),1307,,,
 us-ut-census-nesd-2024,state,49,Utah,4234,Professional and Commercial Equipment and Supplies Merchant Wholesalers,Not Hispanic,,Businesses,150,,,
 us-ut-census-nesd-2024,state,49,Utah,4234,Professional and Commercial Equipment and Supplies Merchant Wholesalers,Not Hispanic,,Sales (thousand dollars),15112,,,
@@ -1041,7 +1041,7 @@ us-ut-census-nesd-2024,state,49,Utah,4237,"Hardware, and Plumbing and Heating Eq
 us-ut-census-nesd-2024,state,49,Utah,4237,"Hardware, and Plumbing and Heating Equipment and Supplies Merchant Wholesalers",Asian,,Sales (thousand dollars),,,,Not applicable
 us-ut-census-nesd-2024,state,49,Utah,4238,"Machinery, Equipment, and Supplies Merchant Wholesalers",All businesses,,Businesses,200,,,
 us-ut-census-nesd-2024,state,49,Utah,4238,"Machinery, Equipment, and Supplies Merchant Wholesalers",All businesses,,Sales (thousand dollars),27093,,,
-us-ut-census-nesd-2024,state,49,Utah,4238,"Machinery, Equipment, and Supplies Merchant Wholesalers",Hispanic or Latino,,Businesses,,,,"No figure published, usually because there are very few"
+us-ut-census-nesd-2024,state,49,Utah,4238,"Machinery, Equipment, and Supplies Merchant Wholesalers",Hispanic or Latino,,Businesses,,,,Not published by the owner
 us-ut-census-nesd-2024,state,49,Utah,4238,"Machinery, Equipment, and Supplies Merchant Wholesalers",Hispanic or Latino,,Sales (thousand dollars),248,,,
 us-ut-census-nesd-2024,state,49,Utah,4238,"Machinery, Equipment, and Supplies Merchant Wholesalers",Equally Hispanic and non-Hispanic,,Businesses,,,,Not applicable
 us-ut-census-nesd-2024,state,49,Utah,4238,"Machinery, Equipment, and Supplies Merchant Wholesalers",Equally Hispanic and non-Hispanic,,Sales (thousand dollars),,,,Not applicable
@@ -1063,7 +1063,7 @@ us-ut-census-nesd-2024,state,49,Utah,4239,Miscellaneous Durable Goods Merchant W
 us-ut-census-nesd-2024,state,49,Utah,4239,Miscellaneous Durable Goods Merchant Wholesalers,American Indian and Alaska Native,,Sales (thousand dollars),578,,,
 us-ut-census-nesd-2024,state,49,Utah,4239,Miscellaneous Durable Goods Merchant Wholesalers,Asian,,Businesses,70,,,
 us-ut-census-nesd-2024,state,49,Utah,4239,Miscellaneous Durable Goods Merchant Wholesalers,Asian,,Sales (thousand dollars),13873,,,
-us-ut-census-nesd-2024,state,49,Utah,4239,Miscellaneous Durable Goods Merchant Wholesalers,Native Hawaiian and Other Pacific Islander,,Businesses,,,,"No figure published, usually because there are very few"
+us-ut-census-nesd-2024,state,49,Utah,4239,Miscellaneous Durable Goods Merchant Wholesalers,Native Hawaiian and Other Pacific Islander,,Businesses,,,,Not published by the owner
 us-ut-census-nesd-2024,state,49,Utah,4239,Miscellaneous Durable Goods Merchant Wholesalers,Native Hawaiian and Other Pacific Islander,,Sales (thousand dollars),1076,,,
 us-ut-census-nesd-2024,state,49,Utah,42391,Sporting and Recreational Goods and Supplies Merchant Wholesalers,All businesses,,Businesses,300,,,
 us-ut-census-nesd-2024,state,49,Utah,42391,Sporting and Recreational Goods and Supplies Merchant Wholesalers,All businesses,,Sales (thousand dollars),31609,,,
@@ -1071,7 +1071,7 @@ us-ut-census-nesd-2024,state,49,Utah,42391,Sporting and Recreational Goods and S
 us-ut-census-nesd-2024,state,49,Utah,42391,Sporting and Recreational Goods and Supplies Merchant Wholesalers,Not Hispanic,,Sales (thousand dollars),27071,,,
 us-ut-census-nesd-2024,state,49,Utah,42391,Sporting and Recreational Goods and Supplies Merchant Wholesalers,White,,Businesses,300,,,
 us-ut-census-nesd-2024,state,49,Utah,42391,Sporting and Recreational Goods and Supplies Merchant Wholesalers,White,,Sales (thousand dollars),26229,,,
-us-ut-census-nesd-2024,state,49,Utah,42391,Sporting and Recreational Goods and Supplies Merchant Wholesalers,Asian,,Businesses,,,,"No figure published, usually because there are very few"
+us-ut-census-nesd-2024,state,49,Utah,42391,Sporting and Recreational Goods and Supplies Merchant Wholesalers,Asian,,Businesses,,,,Not published by the owner
 us-ut-census-nesd-2024,state,49,Utah,42391,Sporting and Recreational Goods and Supplies Merchant Wholesalers,Asian,,Sales (thousand dollars),2249,,,
 us-ut-census-nesd-2024,state,49,Utah,42392,Toy and hobby goods and supplies merchant wholesalers,All businesses,,Businesses,200,,,
 us-ut-census-nesd-2024,state,49,Utah,42392,Toy and hobby goods and supplies merchant wholesalers,All businesses,,Sales (thousand dollars),12358,,,
@@ -1095,7 +1095,7 @@ us-ut-census-nesd-2024,state,49,Utah,42394,"Jewelry, Watch, Precious Stone, and 
 us-ut-census-nesd-2024,state,49,Utah,42394,"Jewelry, Watch, Precious Stone, and Precious Metal Merchant Wholesalers",Not Hispanic,,Sales (thousand dollars),21990,,,
 us-ut-census-nesd-2024,state,49,Utah,42394,"Jewelry, Watch, Precious Stone, and Precious Metal Merchant Wholesalers",White,,Businesses,250,,,
 us-ut-census-nesd-2024,state,49,Utah,42394,"Jewelry, Watch, Precious Stone, and Precious Metal Merchant Wholesalers",White,,Sales (thousand dollars),22249,,,
-us-ut-census-nesd-2024,state,49,Utah,42394,"Jewelry, Watch, Precious Stone, and Precious Metal Merchant Wholesalers",American Indian and Alaska Native,,Businesses,,,,"No figure published, usually because there are very few"
+us-ut-census-nesd-2024,state,49,Utah,42394,"Jewelry, Watch, Precious Stone, and Precious Metal Merchant Wholesalers",American Indian and Alaska Native,,Businesses,,,,Not published by the owner
 us-ut-census-nesd-2024,state,49,Utah,42394,"Jewelry, Watch, Precious Stone, and Precious Metal Merchant Wholesalers",American Indian and Alaska Native,,Sales (thousand dollars),408,,,
 us-ut-census-nesd-2024,state,49,Utah,42399,Other Miscellaneous Durable Goods Merchant Wholesalers,All businesses,,Businesses,950,,,
 us-ut-census-nesd-2024,state,49,Utah,42399,Other Miscellaneous Durable Goods Merchant Wholesalers,All businesses,,Sales (thousand dollars),102534,,,
@@ -1123,7 +1123,7 @@ us-ut-census-nesd-2024,state,49,Utah,424,"Merchant Wholesalers, Nondurable Goods
 us-ut-census-nesd-2024,state,49,Utah,424,"Merchant Wholesalers, Nondurable Goods",American Indian and Alaska Native,,Sales (thousand dollars),231,,,
 us-ut-census-nesd-2024,state,49,Utah,424,"Merchant Wholesalers, Nondurable Goods",Asian,,Businesses,60,,,
 us-ut-census-nesd-2024,state,49,Utah,424,"Merchant Wholesalers, Nondurable Goods",Asian,,Sales (thousand dollars),9290,,,
-us-ut-census-nesd-2024,state,49,Utah,424,"Merchant Wholesalers, Nondurable Goods",Native Hawaiian and Other Pacific Islander,,Businesses,,,,"No figure published, usually because there are very few"
+us-ut-census-nesd-2024,state,49,Utah,424,"Merchant Wholesalers, Nondurable Goods",Native Hawaiian and Other Pacific Islander,,Businesses,,,,Not published by the owner
 us-ut-census-nesd-2024,state,49,Utah,424,"Merchant Wholesalers, Nondurable Goods",Native Hawaiian and Other Pacific Islander,,Sales (thousand dollars),129,,,
 us-ut-census-nesd-2024,state,49,Utah,4241,Paper and Paper Product Merchant Wholesalers,All businesses,,Businesses,40,,,
 us-ut-census-nesd-2024,state,49,Utah,4241,Paper and Paper Product Merchant Wholesalers,All businesses,,Sales (thousand dollars),6317,,,
@@ -1153,7 +1153,7 @@ us-ut-census-nesd-2024,state,49,Utah,4243,"Apparel, Piece Goods, and Notions Mer
 us-ut-census-nesd-2024,state,49,Utah,4243,"Apparel, Piece Goods, and Notions Merchant Wholesalers",Not Hispanic,,Sales (thousand dollars),14327,,,
 us-ut-census-nesd-2024,state,49,Utah,4243,"Apparel, Piece Goods, and Notions Merchant Wholesalers",White,,Businesses,300,,,
 us-ut-census-nesd-2024,state,49,Utah,4243,"Apparel, Piece Goods, and Notions Merchant Wholesalers",White,,Sales (thousand dollars),14674,,,
-us-ut-census-nesd-2024,state,49,Utah,4243,"Apparel, Piece Goods, and Notions Merchant Wholesalers",Asian,,Businesses,,,,"No figure published, usually because there are very few"
+us-ut-census-nesd-2024,state,49,Utah,4243,"Apparel, Piece Goods, and Notions Merchant Wholesalers",Asian,,Businesses,,,,Not published by the owner
 us-ut-census-nesd-2024,state,49,Utah,4243,"Apparel, Piece Goods, and Notions Merchant Wholesalers",Asian,,Sales (thousand dollars),380,,,
 us-ut-census-nesd-2024,state,49,Utah,4244,Grocery and Related Product Merchant Wholesalers,All businesses,,Businesses,200,,,
 us-ut-census-nesd-2024,state,49,Utah,4244,Grocery and Related Product Merchant Wholesalers,All businesses,,Sales (thousand dollars),22727,,,
@@ -1163,7 +1163,7 @@ us-ut-census-nesd-2024,state,49,Utah,4244,Grocery and Related Product Merchant W
 us-ut-census-nesd-2024,state,49,Utah,4244,Grocery and Related Product Merchant Wholesalers,Not Hispanic,,Sales (thousand dollars),14952,,,
 us-ut-census-nesd-2024,state,49,Utah,4244,Grocery and Related Product Merchant Wholesalers,White,,Businesses,150,,,
 us-ut-census-nesd-2024,state,49,Utah,4244,Grocery and Related Product Merchant Wholesalers,White,,Sales (thousand dollars),15992,,,
-us-ut-census-nesd-2024,state,49,Utah,4244,Grocery and Related Product Merchant Wholesalers,Asian,,Businesses,,,,"No figure published, usually because there are very few"
+us-ut-census-nesd-2024,state,49,Utah,4244,Grocery and Related Product Merchant Wholesalers,Asian,,Businesses,,,,Not published by the owner
 us-ut-census-nesd-2024,state,49,Utah,4244,Grocery and Related Product Merchant Wholesalers,Asian,,Sales (thousand dollars),1641,,,
 us-ut-census-nesd-2024,state,49,Utah,4245,Farm Product Raw Material Merchant Wholesalers,All businesses,,Businesses,60,,,
 us-ut-census-nesd-2024,state,49,Utah,4245,Farm Product Raw Material Merchant Wholesalers,All businesses,,Sales (thousand dollars),3181,,,
@@ -1197,7 +1197,7 @@ us-ut-census-nesd-2024,state,49,Utah,4249,Miscellaneous Nondurable Goods Merchan
 us-ut-census-nesd-2024,state,49,Utah,4249,Miscellaneous Nondurable Goods Merchant Wholesalers,Not Hispanic,,Sales (thousand dollars),70736,,,
 us-ut-census-nesd-2024,state,49,Utah,4249,Miscellaneous Nondurable Goods Merchant Wholesalers,White,,Businesses,850,,,
 us-ut-census-nesd-2024,state,49,Utah,4249,Miscellaneous Nondurable Goods Merchant Wholesalers,White,,Sales (thousand dollars),71760,,,
-us-ut-census-nesd-2024,state,49,Utah,4249,Miscellaneous Nondurable Goods Merchant Wholesalers,Black or African American,,Businesses,,,,"No figure published, usually because there are very few"
+us-ut-census-nesd-2024,state,49,Utah,4249,Miscellaneous Nondurable Goods Merchant Wholesalers,Black or African American,,Businesses,,,,Not published by the owner
 us-ut-census-nesd-2024,state,49,Utah,4249,Miscellaneous Nondurable Goods Merchant Wholesalers,Black or African American,,Sales (thousand dollars),372,,,
 us-ut-census-nesd-2024,state,49,Utah,4249,Miscellaneous Nondurable Goods Merchant Wholesalers,Asian,,Businesses,30,,,
 us-ut-census-nesd-2024,state,49,Utah,4249,Miscellaneous Nondurable Goods Merchant Wholesalers,Asian,,Sales (thousand dollars),5244,,,
@@ -1225,11 +1225,11 @@ us-ut-census-nesd-2024,state,49,Utah,42494,Tobacco Product and Electronic Cigare
 us-ut-census-nesd-2024,state,49,Utah,42494,Tobacco Product and Electronic Cigarette Merchant Wholesalers,All businesses,,Sales (thousand dollars),3890,,,
 us-ut-census-nesd-2024,state,49,Utah,42494,Tobacco Product and Electronic Cigarette Merchant Wholesalers,Not Hispanic,,Businesses,20,,,
 us-ut-census-nesd-2024,state,49,Utah,42494,Tobacco Product and Electronic Cigarette Merchant Wholesalers,Not Hispanic,,Sales (thousand dollars),3788,,,
-us-ut-census-nesd-2024,state,49,Utah,42494,Tobacco Product and Electronic Cigarette Merchant Wholesalers,White,,Businesses,,,,"No figure published, usually because there are very few"
+us-ut-census-nesd-2024,state,49,Utah,42494,Tobacco Product and Electronic Cigarette Merchant Wholesalers,White,,Businesses,,,,Not published by the owner
 us-ut-census-nesd-2024,state,49,Utah,42494,Tobacco Product and Electronic Cigarette Merchant Wholesalers,White,,Sales (thousand dollars),2589,,,
 us-ut-census-nesd-2024,state,49,Utah,42495,"Paint, Varnish, and Supplies Merchant Wholesalers",All businesses,,Businesses,20,,,
 us-ut-census-nesd-2024,state,49,Utah,42495,"Paint, Varnish, and Supplies Merchant Wholesalers",All businesses,,Sales (thousand dollars),1169,,,
-us-ut-census-nesd-2024,state,49,Utah,42495,"Paint, Varnish, and Supplies Merchant Wholesalers",Not Hispanic,,Businesses,,,,"No figure published, usually because there are very few"
+us-ut-census-nesd-2024,state,49,Utah,42495,"Paint, Varnish, and Supplies Merchant Wholesalers",Not Hispanic,,Businesses,,,,Not published by the owner
 us-ut-census-nesd-2024,state,49,Utah,42495,"Paint, Varnish, and Supplies Merchant Wholesalers",Not Hispanic,,Sales (thousand dollars),683,,,
 us-ut-census-nesd-2024,state,49,Utah,42495,"Paint, Varnish, and Supplies Merchant Wholesalers",White,,Businesses,20,,,
 us-ut-census-nesd-2024,state,49,Utah,42495,"Paint, Varnish, and Supplies Merchant Wholesalers",White,,Sales (thousand dollars),1169,,,
@@ -1301,7 +1301,7 @@ us-ut-census-nesd-2024,state,49,Utah,441,Motor Vehicle and Parts Dealers,All bus
 us-ut-census-nesd-2024,state,49,Utah,441,Motor Vehicle and Parts Dealers,All businesses,,Sales (thousand dollars),393990,,,
 us-ut-census-nesd-2024,state,49,Utah,441,Motor Vehicle and Parts Dealers,Hispanic or Latino,,Businesses,400,,,
 us-ut-census-nesd-2024,state,49,Utah,441,Motor Vehicle and Parts Dealers,Hispanic or Latino,,Sales (thousand dollars),85693,,,
-us-ut-census-nesd-2024,state,49,Utah,441,Motor Vehicle and Parts Dealers,Equally Hispanic and non-Hispanic,,Businesses,,,,"No figure published, usually because there are very few"
+us-ut-census-nesd-2024,state,49,Utah,441,Motor Vehicle and Parts Dealers,Equally Hispanic and non-Hispanic,,Businesses,,,,Not published by the owner
 us-ut-census-nesd-2024,state,49,Utah,441,Motor Vehicle and Parts Dealers,Equally Hispanic and non-Hispanic,,Sales (thousand dollars),8164,,,
 us-ut-census-nesd-2024,state,49,Utah,441,Motor Vehicle and Parts Dealers,Not Hispanic,,Businesses,2000,,,
 us-ut-census-nesd-2024,state,49,Utah,441,Motor Vehicle and Parts Dealers,Not Hispanic,,Sales (thousand dollars),281127,,,
@@ -1325,7 +1325,7 @@ us-ut-census-nesd-2024,state,49,Utah,4411,Automobile dealers,White,,Businesses,1
 us-ut-census-nesd-2024,state,49,Utah,4411,Automobile dealers,White,,Sales (thousand dollars),266831,,,
 us-ut-census-nesd-2024,state,49,Utah,4411,Automobile dealers,Black or African American,,Businesses,20,,,
 us-ut-census-nesd-2024,state,49,Utah,4411,Automobile dealers,Black or African American,,Sales (thousand dollars),1366,,,
-us-ut-census-nesd-2024,state,49,Utah,4411,Automobile dealers,American Indian and Alaska Native,,Businesses,,,,"No figure published, usually because there are very few"
+us-ut-census-nesd-2024,state,49,Utah,4411,Automobile dealers,American Indian and Alaska Native,,Businesses,,,,Not published by the owner
 us-ut-census-nesd-2024,state,49,Utah,4411,Automobile dealers,American Indian and Alaska Native,,Sales (thousand dollars),1430,,,
 us-ut-census-nesd-2024,state,49,Utah,4411,Automobile dealers,Asian,,Businesses,60,,,
 us-ut-census-nesd-2024,state,49,Utah,4411,Automobile dealers,Asian,,Sales (thousand dollars),14928,,,
@@ -1341,7 +1341,7 @@ us-ut-census-nesd-2024,state,49,Utah,44112,Used Car Dealers,White,,Businesses,13
 us-ut-census-nesd-2024,state,49,Utah,44112,Used Car Dealers,White,,Sales (thousand dollars),266831,,,
 us-ut-census-nesd-2024,state,49,Utah,44112,Used Car Dealers,Black or African American,,Businesses,20,,,
 us-ut-census-nesd-2024,state,49,Utah,44112,Used Car Dealers,Black or African American,,Sales (thousand dollars),1366,,,
-us-ut-census-nesd-2024,state,49,Utah,44112,Used Car Dealers,American Indian and Alaska Native,,Businesses,,,,"No figure published, usually because there are very few"
+us-ut-census-nesd-2024,state,49,Utah,44112,Used Car Dealers,American Indian and Alaska Native,,Businesses,,,,Not published by the owner
 us-ut-census-nesd-2024,state,49,Utah,44112,Used Car Dealers,American Indian and Alaska Native,,Sales (thousand dollars),1430,,,
 us-ut-census-nesd-2024,state,49,Utah,44112,Used Car Dealers,Asian,,Businesses,60,,,
 us-ut-census-nesd-2024,state,49,Utah,44112,Used Car Dealers,Asian,,Sales (thousand dollars),14928,,,
@@ -1357,7 +1357,7 @@ us-ut-census-nesd-2024,state,49,Utah,4412,Other motor vehicle dealers,White,,Bus
 us-ut-census-nesd-2024,state,49,Utah,4412,Other motor vehicle dealers,White,,Sales (thousand dollars),29952,,,
 us-ut-census-nesd-2024,state,49,Utah,44121,Recreational Vehicle Dealers,All businesses,,Businesses,90,,,
 us-ut-census-nesd-2024,state,49,Utah,44121,Recreational Vehicle Dealers,All businesses,,Sales (thousand dollars),11775,,,
-us-ut-census-nesd-2024,state,49,Utah,44121,Recreational Vehicle Dealers,Hispanic or Latino,,Businesses,,,,"No figure published, usually because there are very few"
+us-ut-census-nesd-2024,state,49,Utah,44121,Recreational Vehicle Dealers,Hispanic or Latino,,Businesses,,,,Not published by the owner
 us-ut-census-nesd-2024,state,49,Utah,44121,Recreational Vehicle Dealers,Hispanic or Latino,,Sales (thousand dollars),695,,,
 us-ut-census-nesd-2024,state,49,Utah,44121,Recreational Vehicle Dealers,Not Hispanic,,Businesses,80,,,
 us-ut-census-nesd-2024,state,49,Utah,44121,Recreational Vehicle Dealers,Not Hispanic,,Sales (thousand dollars),10639,,,
@@ -1393,7 +1393,7 @@ us-ut-census-nesd-2024,state,49,Utah,4413,"Automotive Parts, Accessories, and Ti
 us-ut-census-nesd-2024,state,49,Utah,4413,"Automotive Parts, Accessories, and Tire Retailers",Not Hispanic,,Sales (thousand dollars),49933,,,
 us-ut-census-nesd-2024,state,49,Utah,4413,"Automotive Parts, Accessories, and Tire Retailers",White,,Businesses,700,,,
 us-ut-census-nesd-2024,state,49,Utah,4413,"Automotive Parts, Accessories, and Tire Retailers",White,,Sales (thousand dollars),57190,,,
-us-ut-census-nesd-2024,state,49,Utah,4413,"Automotive Parts, Accessories, and Tire Retailers",Black or African American,,Businesses,,,,"No figure published, usually because there are very few"
+us-ut-census-nesd-2024,state,49,Utah,4413,"Automotive Parts, Accessories, and Tire Retailers",Black or African American,,Businesses,,,,Not published by the owner
 us-ut-census-nesd-2024,state,49,Utah,4413,"Automotive Parts, Accessories, and Tire Retailers",Black or African American,,Sales (thousand dollars),710,,,
 us-ut-census-nesd-2024,state,49,Utah,4413,"Automotive Parts, Accessories, and Tire Retailers",Asian,,Businesses,30,,,
 us-ut-census-nesd-2024,state,49,Utah,4413,"Automotive Parts, Accessories, and Tire Retailers",Asian,,Sales (thousand dollars),2643,,,
@@ -1405,7 +1405,7 @@ us-ut-census-nesd-2024,state,49,Utah,444,Building Material and Garden Equipment 
 us-ut-census-nesd-2024,state,49,Utah,444,Building Material and Garden Equipment and Supplies Dealers,Not Hispanic,,Sales (thousand dollars),37723,,,
 us-ut-census-nesd-2024,state,49,Utah,444,Building Material and Garden Equipment and Supplies Dealers,White,,Businesses,600,,,
 us-ut-census-nesd-2024,state,49,Utah,444,Building Material and Garden Equipment and Supplies Dealers,White,,Sales (thousand dollars),40252,,,
-us-ut-census-nesd-2024,state,49,Utah,444,Building Material and Garden Equipment and Supplies Dealers,Asian,,Businesses,,,,"No figure published, usually because there are very few"
+us-ut-census-nesd-2024,state,49,Utah,444,Building Material and Garden Equipment and Supplies Dealers,Asian,,Businesses,,,,Not published by the owner
 us-ut-census-nesd-2024,state,49,Utah,444,Building Material and Garden Equipment and Supplies Dealers,Asian,,Sales (thousand dollars),262,,,
 us-ut-census-nesd-2024,state,49,Utah,4441,Building material and supplies dealers,All businesses,,Businesses,450,,,
 us-ut-census-nesd-2024,state,49,Utah,4441,Building material and supplies dealers,All businesses,,Sales (thousand dollars),37977,,,
@@ -1577,7 +1577,7 @@ us-ut-census-nesd-2024,state,49,Utah,449,"Furniture, Home Furnishings, Electroni
 us-ut-census-nesd-2024,state,49,Utah,449,"Furniture, Home Furnishings, Electronics, and Appliance Retailers",Black or African American,,Sales (thousand dollars),338,,,
 us-ut-census-nesd-2024,state,49,Utah,449,"Furniture, Home Furnishings, Electronics, and Appliance Retailers",Asian,,Businesses,40,,,
 us-ut-census-nesd-2024,state,49,Utah,449,"Furniture, Home Furnishings, Electronics, and Appliance Retailers",Asian,,Sales (thousand dollars),2897,,,
-us-ut-census-nesd-2024,state,49,Utah,449,"Furniture, Home Furnishings, Electronics, and Appliance Retailers",Native Hawaiian and Other Pacific Islander,,Businesses,,,,"No figure published, usually because there are very few"
+us-ut-census-nesd-2024,state,49,Utah,449,"Furniture, Home Furnishings, Electronics, and Appliance Retailers",Native Hawaiian and Other Pacific Islander,,Businesses,,,,Not published by the owner
 us-ut-census-nesd-2024,state,49,Utah,449,"Furniture, Home Furnishings, Electronics, and Appliance Retailers",Native Hawaiian and Other Pacific Islander,,Sales (thousand dollars),276,,,
 us-ut-census-nesd-2024,state,49,Utah,4491,Furniture and Home Furnishings Retailers,All businesses,,Businesses,800,,,
 us-ut-census-nesd-2024,state,49,Utah,4491,Furniture and Home Furnishings Retailers,All businesses,,Sales (thousand dollars),56661,,,
@@ -1587,11 +1587,11 @@ us-ut-census-nesd-2024,state,49,Utah,4491,Furniture and Home Furnishings Retaile
 us-ut-census-nesd-2024,state,49,Utah,4491,Furniture and Home Furnishings Retailers,Not Hispanic,,Sales (thousand dollars),43033,,,
 us-ut-census-nesd-2024,state,49,Utah,4491,Furniture and Home Furnishings Retailers,White,,Businesses,750,,,
 us-ut-census-nesd-2024,state,49,Utah,4491,Furniture and Home Furnishings Retailers,White,,Sales (thousand dollars),46471,,,
-us-ut-census-nesd-2024,state,49,Utah,4491,Furniture and Home Furnishings Retailers,Black or African American,,Businesses,,,,"No figure published, usually because there are very few"
+us-ut-census-nesd-2024,state,49,Utah,4491,Furniture and Home Furnishings Retailers,Black or African American,,Businesses,,,,Not published by the owner
 us-ut-census-nesd-2024,state,49,Utah,4491,Furniture and Home Furnishings Retailers,Black or African American,,Sales (thousand dollars),302,,,
 us-ut-census-nesd-2024,state,49,Utah,4491,Furniture and Home Furnishings Retailers,Asian,,Businesses,20,,,
 us-ut-census-nesd-2024,state,49,Utah,4491,Furniture and Home Furnishings Retailers,Asian,,Sales (thousand dollars),1334,,,
-us-ut-census-nesd-2024,state,49,Utah,4491,Furniture and Home Furnishings Retailers,Native Hawaiian and Other Pacific Islander,,Businesses,,,,"No figure published, usually because there are very few"
+us-ut-census-nesd-2024,state,49,Utah,4491,Furniture and Home Furnishings Retailers,Native Hawaiian and Other Pacific Islander,,Businesses,,,,Not published by the owner
 us-ut-census-nesd-2024,state,49,Utah,4491,Furniture and Home Furnishings Retailers,Native Hawaiian and Other Pacific Islander,,Sales (thousand dollars),272,,,
 us-ut-census-nesd-2024,state,49,Utah,44911,Furniture Retailers,All businesses,,Businesses,200,,,
 us-ut-census-nesd-2024,state,49,Utah,44911,Furniture Retailers,All businesses,,Sales (thousand dollars),16311,,,
@@ -1611,11 +1611,11 @@ us-ut-census-nesd-2024,state,49,Utah,44912,Home Furnishings Retailers,Not Hispan
 us-ut-census-nesd-2024,state,49,Utah,44912,Home Furnishings Retailers,Not Hispanic,,Sales (thousand dollars),30722,,,
 us-ut-census-nesd-2024,state,49,Utah,44912,Home Furnishings Retailers,White,,Businesses,600,,,
 us-ut-census-nesd-2024,state,49,Utah,44912,Home Furnishings Retailers,White,,Sales (thousand dollars),31914,,,
-us-ut-census-nesd-2024,state,49,Utah,44912,Home Furnishings Retailers,Black or African American,,Businesses,,,,"No figure published, usually because there are very few"
+us-ut-census-nesd-2024,state,49,Utah,44912,Home Furnishings Retailers,Black or African American,,Businesses,,,,Not published by the owner
 us-ut-census-nesd-2024,state,49,Utah,44912,Home Furnishings Retailers,Black or African American,,Sales (thousand dollars),112,,,
 us-ut-census-nesd-2024,state,49,Utah,44912,Home Furnishings Retailers,Asian,,Businesses,20,,,
 us-ut-census-nesd-2024,state,49,Utah,44912,Home Furnishings Retailers,Asian,,Sales (thousand dollars),862,,,
-us-ut-census-nesd-2024,state,49,Utah,44912,Home Furnishings Retailers,Native Hawaiian and Other Pacific Islander,,Businesses,,,,"No figure published, usually because there are very few"
+us-ut-census-nesd-2024,state,49,Utah,44912,Home Furnishings Retailers,Native Hawaiian and Other Pacific Islander,,Businesses,,,,Not published by the owner
 us-ut-census-nesd-2024,state,49,Utah,44912,Home Furnishings Retailers,Native Hawaiian and Other Pacific Islander,,Sales (thousand dollars),267,,,
 us-ut-census-nesd-2024,state,49,Utah,4492,Electronics and Appliance Retailers,All businesses,,Businesses,400,,,
 us-ut-census-nesd-2024,state,49,Utah,4492,Electronics and Appliance Retailers,All businesses,,Sales (thousand dollars),37752,,,
@@ -1769,7 +1769,7 @@ us-ut-census-nesd-2024,state,49,Utah,458,"Clothing, Clothing Accessories, Shoe, 
 us-ut-census-nesd-2024,state,49,Utah,458,"Clothing, Clothing Accessories, Shoe, and Jewelry Retailers",All businesses,,Sales (thousand dollars),147953,,,
 us-ut-census-nesd-2024,state,49,Utah,458,"Clothing, Clothing Accessories, Shoe, and Jewelry Retailers",Hispanic or Latino,,Businesses,300,,,
 us-ut-census-nesd-2024,state,49,Utah,458,"Clothing, Clothing Accessories, Shoe, and Jewelry Retailers",Hispanic or Latino,,Sales (thousand dollars),10885,,,
-us-ut-census-nesd-2024,state,49,Utah,458,"Clothing, Clothing Accessories, Shoe, and Jewelry Retailers",Equally Hispanic and non-Hispanic,,Businesses,,,,"No figure published, usually because there are very few"
+us-ut-census-nesd-2024,state,49,Utah,458,"Clothing, Clothing Accessories, Shoe, and Jewelry Retailers",Equally Hispanic and non-Hispanic,,Businesses,,,,Not published by the owner
 us-ut-census-nesd-2024,state,49,Utah,458,"Clothing, Clothing Accessories, Shoe, and Jewelry Retailers",Equally Hispanic and non-Hispanic,,Sales (thousand dollars),1133,,,
 us-ut-census-nesd-2024,state,49,Utah,458,"Clothing, Clothing Accessories, Shoe, and Jewelry Retailers",Not Hispanic,,Businesses,2700,,,
 us-ut-census-nesd-2024,state,49,Utah,458,"Clothing, Clothing Accessories, Shoe, and Jewelry Retailers",Not Hispanic,,Sales (thousand dollars),128693,,,
@@ -1787,7 +1787,7 @@ us-ut-census-nesd-2024,state,49,Utah,4581,Clothing and Clothing Accessories Reta
 us-ut-census-nesd-2024,state,49,Utah,4581,Clothing and Clothing Accessories Retailers,All businesses,,Sales (thousand dollars),115897,,,
 us-ut-census-nesd-2024,state,49,Utah,4581,Clothing and Clothing Accessories Retailers,Hispanic or Latino,,Businesses,250,,,
 us-ut-census-nesd-2024,state,49,Utah,4581,Clothing and Clothing Accessories Retailers,Hispanic or Latino,,Sales (thousand dollars),8768,,,
-us-ut-census-nesd-2024,state,49,Utah,4581,Clothing and Clothing Accessories Retailers,Equally Hispanic and non-Hispanic,,Businesses,,,,"No figure published, usually because there are very few"
+us-ut-census-nesd-2024,state,49,Utah,4581,Clothing and Clothing Accessories Retailers,Equally Hispanic and non-Hispanic,,Businesses,,,,Not published by the owner
 us-ut-census-nesd-2024,state,49,Utah,4581,Clothing and Clothing Accessories Retailers,Equally Hispanic and non-Hispanic,,Sales (thousand dollars),1133,,,
 us-ut-census-nesd-2024,state,49,Utah,4581,Clothing and Clothing Accessories Retailers,Not Hispanic,,Businesses,2000,,,
 us-ut-census-nesd-2024,state,49,Utah,4581,Clothing and Clothing Accessories Retailers,Not Hispanic,,Sales (thousand dollars),99588,,,
@@ -1805,7 +1805,7 @@ us-ut-census-nesd-2024,state,49,Utah,45811,Clothing and Clothing Accessories Ret
 us-ut-census-nesd-2024,state,49,Utah,45811,Clothing and Clothing Accessories Retailers,All businesses,,Sales (thousand dollars),115897,,,
 us-ut-census-nesd-2024,state,49,Utah,45811,Clothing and Clothing Accessories Retailers,Hispanic or Latino,,Businesses,250,,,
 us-ut-census-nesd-2024,state,49,Utah,45811,Clothing and Clothing Accessories Retailers,Hispanic or Latino,,Sales (thousand dollars),8768,,,
-us-ut-census-nesd-2024,state,49,Utah,45811,Clothing and Clothing Accessories Retailers,Equally Hispanic and non-Hispanic,,Businesses,,,,"No figure published, usually because there are very few"
+us-ut-census-nesd-2024,state,49,Utah,45811,Clothing and Clothing Accessories Retailers,Equally Hispanic and non-Hispanic,,Businesses,,,,Not published by the owner
 us-ut-census-nesd-2024,state,49,Utah,45811,Clothing and Clothing Accessories Retailers,Equally Hispanic and non-Hispanic,,Sales (thousand dollars),1133,,,
 us-ut-census-nesd-2024,state,49,Utah,45811,Clothing and Clothing Accessories Retailers,Not Hispanic,,Businesses,2000,,,
 us-ut-census-nesd-2024,state,49,Utah,45811,Clothing and Clothing Accessories Retailers,Not Hispanic,,Sales (thousand dollars),99588,,,
@@ -1821,7 +1821,7 @@ us-ut-census-nesd-2024,state,49,Utah,45811,Clothing and Clothing Accessories Ret
 us-ut-census-nesd-2024,state,49,Utah,45811,Clothing and Clothing Accessories Retailers,Native Hawaiian and Other Pacific Islander,,Sales (thousand dollars),1639,,,
 us-ut-census-nesd-2024,state,49,Utah,4582,Shoe Retailers,All businesses,,Businesses,90,,,
 us-ut-census-nesd-2024,state,49,Utah,4582,Shoe Retailers,All businesses,,Sales (thousand dollars),3494,,,
-us-ut-census-nesd-2024,state,49,Utah,4582,Shoe Retailers,Hispanic or Latino,,Businesses,,,,"No figure published, usually because there are very few"
+us-ut-census-nesd-2024,state,49,Utah,4582,Shoe Retailers,Hispanic or Latino,,Businesses,,,,Not published by the owner
 us-ut-census-nesd-2024,state,49,Utah,4582,Shoe Retailers,Hispanic or Latino,,Sales (thousand dollars),433,,,
 us-ut-census-nesd-2024,state,49,Utah,4582,Shoe Retailers,Equally Hispanic and non-Hispanic,,Businesses,,,,Not applicable
 us-ut-census-nesd-2024,state,49,Utah,4582,Shoe Retailers,Equally Hispanic and non-Hispanic,,Sales (thousand dollars),,,,Not applicable
@@ -1831,7 +1831,7 @@ us-ut-census-nesd-2024,state,49,Utah,4582,Shoe Retailers,White,,Businesses,80,,,
 us-ut-census-nesd-2024,state,49,Utah,4582,Shoe Retailers,White,,Sales (thousand dollars),3134,,,
 us-ut-census-nesd-2024,state,49,Utah,45821,Shoe Retailers,All businesses,,Businesses,90,,,
 us-ut-census-nesd-2024,state,49,Utah,45821,Shoe Retailers,All businesses,,Sales (thousand dollars),3494,,,
-us-ut-census-nesd-2024,state,49,Utah,45821,Shoe Retailers,Hispanic or Latino,,Businesses,,,,"No figure published, usually because there are very few"
+us-ut-census-nesd-2024,state,49,Utah,45821,Shoe Retailers,Hispanic or Latino,,Businesses,,,,Not published by the owner
 us-ut-census-nesd-2024,state,49,Utah,45821,Shoe Retailers,Hispanic or Latino,,Sales (thousand dollars),433,,,
 us-ut-census-nesd-2024,state,49,Utah,45821,Shoe Retailers,Equally Hispanic and non-Hispanic,,Businesses,,,,Not applicable
 us-ut-census-nesd-2024,state,49,Utah,45821,Shoe Retailers,Equally Hispanic and non-Hispanic,,Sales (thousand dollars),,,,Not applicable
@@ -1849,11 +1849,11 @@ us-ut-census-nesd-2024,state,49,Utah,4583,"Jewelry, Luggage, and Leather Goods R
 us-ut-census-nesd-2024,state,49,Utah,4583,"Jewelry, Luggage, and Leather Goods Retailers",Not Hispanic,,Sales (thousand dollars),26044,,,
 us-ut-census-nesd-2024,state,49,Utah,4583,"Jewelry, Luggage, and Leather Goods Retailers",White,,Businesses,650,,,
 us-ut-census-nesd-2024,state,49,Utah,4583,"Jewelry, Luggage, and Leather Goods Retailers",White,,Sales (thousand dollars),23781,,,
-us-ut-census-nesd-2024,state,49,Utah,4583,"Jewelry, Luggage, and Leather Goods Retailers",American Indian and Alaska Native,,Businesses,,,,"No figure published, usually because there are very few"
+us-ut-census-nesd-2024,state,49,Utah,4583,"Jewelry, Luggage, and Leather Goods Retailers",American Indian and Alaska Native,,Businesses,,,,Not published by the owner
 us-ut-census-nesd-2024,state,49,Utah,4583,"Jewelry, Luggage, and Leather Goods Retailers",American Indian and Alaska Native,,Sales (thousand dollars),337,,,
 us-ut-census-nesd-2024,state,49,Utah,4583,"Jewelry, Luggage, and Leather Goods Retailers",Asian,,Businesses,20,,,
 us-ut-census-nesd-2024,state,49,Utah,4583,"Jewelry, Luggage, and Leather Goods Retailers",Asian,,Sales (thousand dollars),3274,,,
-us-ut-census-nesd-2024,state,49,Utah,4583,"Jewelry, Luggage, and Leather Goods Retailers",Native Hawaiian and Other Pacific Islander,,Businesses,,,,"No figure published, usually because there are very few"
+us-ut-census-nesd-2024,state,49,Utah,4583,"Jewelry, Luggage, and Leather Goods Retailers",Native Hawaiian and Other Pacific Islander,,Businesses,,,,Not published by the owner
 us-ut-census-nesd-2024,state,49,Utah,4583,"Jewelry, Luggage, and Leather Goods Retailers",Native Hawaiian and Other Pacific Islander,,Sales (thousand dollars),244,,,
 us-ut-census-nesd-2024,state,49,Utah,45831,Jewelry Retailers,All businesses,,Businesses,650,,,
 us-ut-census-nesd-2024,state,49,Utah,45831,Jewelry Retailers,All businesses,,Sales (thousand dollars),27858,,,
@@ -1865,11 +1865,11 @@ us-ut-census-nesd-2024,state,49,Utah,45831,Jewelry Retailers,Not Hispanic,,Busin
 us-ut-census-nesd-2024,state,49,Utah,45831,Jewelry Retailers,Not Hispanic,,Sales (thousand dollars),25345,,,
 us-ut-census-nesd-2024,state,49,Utah,45831,Jewelry Retailers,White,,Businesses,600,,,
 us-ut-census-nesd-2024,state,49,Utah,45831,Jewelry Retailers,White,,Sales (thousand dollars),23099,,,
-us-ut-census-nesd-2024,state,49,Utah,45831,Jewelry Retailers,American Indian and Alaska Native,,Businesses,,,,"No figure published, usually because there are very few"
+us-ut-census-nesd-2024,state,49,Utah,45831,Jewelry Retailers,American Indian and Alaska Native,,Businesses,,,,Not published by the owner
 us-ut-census-nesd-2024,state,49,Utah,45831,Jewelry Retailers,American Indian and Alaska Native,,Sales (thousand dollars),337,,,
 us-ut-census-nesd-2024,state,49,Utah,45831,Jewelry Retailers,Asian,,Businesses,20,,,
 us-ut-census-nesd-2024,state,49,Utah,45831,Jewelry Retailers,Asian,,Sales (thousand dollars),3263,,,
-us-ut-census-nesd-2024,state,49,Utah,45831,Jewelry Retailers,Native Hawaiian and Other Pacific Islander,,Businesses,,,,"No figure published, usually because there are very few"
+us-ut-census-nesd-2024,state,49,Utah,45831,Jewelry Retailers,Native Hawaiian and Other Pacific Islander,,Businesses,,,,Not published by the owner
 us-ut-census-nesd-2024,state,49,Utah,45831,Jewelry Retailers,Native Hawaiian and Other Pacific Islander,,Sales (thousand dollars),244,,,
 us-ut-census-nesd-2024,state,49,Utah,45832,Luggage and Leather Goods Retailers,All businesses,,Businesses,30,,,
 us-ut-census-nesd-2024,state,49,Utah,45832,Luggage and Leather Goods Retailers,All businesses,,Sales (thousand dollars),704,,,
@@ -1909,7 +1909,7 @@ us-ut-census-nesd-2024,state,49,Utah,4591,"Sporting Goods, Hobby, and Musical In
 us-ut-census-nesd-2024,state,49,Utah,4591,"Sporting Goods, Hobby, and Musical Instrument Retailers",American Indian and Alaska Native,,Sales (thousand dollars),165,,,
 us-ut-census-nesd-2024,state,49,Utah,4591,"Sporting Goods, Hobby, and Musical Instrument Retailers",Asian,,Businesses,40,,,
 us-ut-census-nesd-2024,state,49,Utah,4591,"Sporting Goods, Hobby, and Musical Instrument Retailers",Asian,,Sales (thousand dollars),1659,,,
-us-ut-census-nesd-2024,state,49,Utah,4591,"Sporting Goods, Hobby, and Musical Instrument Retailers",Native Hawaiian and Other Pacific Islander,,Businesses,,,,"No figure published, usually because there are very few"
+us-ut-census-nesd-2024,state,49,Utah,4591,"Sporting Goods, Hobby, and Musical Instrument Retailers",Native Hawaiian and Other Pacific Islander,,Businesses,,,,Not published by the owner
 us-ut-census-nesd-2024,state,49,Utah,4591,"Sporting Goods, Hobby, and Musical Instrument Retailers",Native Hawaiian and Other Pacific Islander,,Sales (thousand dollars),7203,,,
 us-ut-census-nesd-2024,state,49,Utah,45911,Sporting Goods Retailers,All businesses,,Businesses,400,,,
 us-ut-census-nesd-2024,state,49,Utah,45911,Sporting Goods Retailers,All businesses,,Sales (thousand dollars),58188,,,
@@ -2035,11 +2035,11 @@ us-ut-census-nesd-2024,state,49,Utah,4595,Used Merchandise Retailers,Not Hispani
 us-ut-census-nesd-2024,state,49,Utah,4595,Used Merchandise Retailers,Not Hispanic,,Sales (thousand dollars),39182,,,
 us-ut-census-nesd-2024,state,49,Utah,4595,Used Merchandise Retailers,White,,Businesses,1200,,,
 us-ut-census-nesd-2024,state,49,Utah,4595,Used Merchandise Retailers,White,,Sales (thousand dollars),40205,,,
-us-ut-census-nesd-2024,state,49,Utah,4595,Used Merchandise Retailers,Black or African American,,Businesses,,,,"No figure published, usually because there are very few"
+us-ut-census-nesd-2024,state,49,Utah,4595,Used Merchandise Retailers,Black or African American,,Businesses,,,,Not published by the owner
 us-ut-census-nesd-2024,state,49,Utah,4595,Used Merchandise Retailers,Black or African American,,Sales (thousand dollars),157,,,
 us-ut-census-nesd-2024,state,49,Utah,4595,Used Merchandise Retailers,Asian,,Businesses,40,,,
 us-ut-census-nesd-2024,state,49,Utah,4595,Used Merchandise Retailers,Asian,,Sales (thousand dollars),1126,,,
-us-ut-census-nesd-2024,state,49,Utah,4595,Used Merchandise Retailers,Native Hawaiian and Other Pacific Islander,,Businesses,,,,"No figure published, usually because there are very few"
+us-ut-census-nesd-2024,state,49,Utah,4595,Used Merchandise Retailers,Native Hawaiian and Other Pacific Islander,,Businesses,,,,Not published by the owner
 us-ut-census-nesd-2024,state,49,Utah,4595,Used Merchandise Retailers,Native Hawaiian and Other Pacific Islander,,Sales (thousand dollars),360,,,
 us-ut-census-nesd-2024,state,49,Utah,45951,Used Merchandise Retailers,All businesses,,Businesses,1300,,,
 us-ut-census-nesd-2024,state,49,Utah,45951,Used Merchandise Retailers,All businesses,,Sales (thousand dollars),42133,,,
@@ -2051,11 +2051,11 @@ us-ut-census-nesd-2024,state,49,Utah,45951,Used Merchandise Retailers,Not Hispan
 us-ut-census-nesd-2024,state,49,Utah,45951,Used Merchandise Retailers,Not Hispanic,,Sales (thousand dollars),39182,,,
 us-ut-census-nesd-2024,state,49,Utah,45951,Used Merchandise Retailers,White,,Businesses,1200,,,
 us-ut-census-nesd-2024,state,49,Utah,45951,Used Merchandise Retailers,White,,Sales (thousand dollars),40205,,,
-us-ut-census-nesd-2024,state,49,Utah,45951,Used Merchandise Retailers,Black or African American,,Businesses,,,,"No figure published, usually because there are very few"
+us-ut-census-nesd-2024,state,49,Utah,45951,Used Merchandise Retailers,Black or African American,,Businesses,,,,Not published by the owner
 us-ut-census-nesd-2024,state,49,Utah,45951,Used Merchandise Retailers,Black or African American,,Sales (thousand dollars),157,,,
 us-ut-census-nesd-2024,state,49,Utah,45951,Used Merchandise Retailers,Asian,,Businesses,40,,,
 us-ut-census-nesd-2024,state,49,Utah,45951,Used Merchandise Retailers,Asian,,Sales (thousand dollars),1126,,,
-us-ut-census-nesd-2024,state,49,Utah,45951,Used Merchandise Retailers,Native Hawaiian and Other Pacific Islander,,Businesses,,,,"No figure published, usually because there are very few"
+us-ut-census-nesd-2024,state,49,Utah,45951,Used Merchandise Retailers,Native Hawaiian and Other Pacific Islander,,Businesses,,,,Not published by the owner
 us-ut-census-nesd-2024,state,49,Utah,45951,Used Merchandise Retailers,Native Hawaiian and Other Pacific Islander,,Sales (thousand dollars),360,,,
 us-ut-census-nesd-2024,state,49,Utah,4599,Other Miscellaneous Retailers,All businesses,,Businesses,4600,,,
 us-ut-census-nesd-2024,state,49,Utah,4599,Other Miscellaneous Retailers,All businesses,,Sales (thousand dollars),339929,,,
@@ -2187,7 +2187,7 @@ us-ut-census-nesd-2024,state,49,Utah,48411,"General Freight Trucking, Local",All
 us-ut-census-nesd-2024,state,49,Utah,48411,"General Freight Trucking, Local",All businesses,,Sales (thousand dollars),162466,,,
 us-ut-census-nesd-2024,state,49,Utah,48411,"General Freight Trucking, Local",Hispanic or Latino,,Businesses,550,,,
 us-ut-census-nesd-2024,state,49,Utah,48411,"General Freight Trucking, Local",Hispanic or Latino,,Sales (thousand dollars),54188,,,
-us-ut-census-nesd-2024,state,49,Utah,48411,"General Freight Trucking, Local",Equally Hispanic and non-Hispanic,,Businesses,,,,"No figure published, usually because there are very few"
+us-ut-census-nesd-2024,state,49,Utah,48411,"General Freight Trucking, Local",Equally Hispanic and non-Hispanic,,Businesses,,,,Not published by the owner
 us-ut-census-nesd-2024,state,49,Utah,48411,"General Freight Trucking, Local",Equally Hispanic and non-Hispanic,,Sales (thousand dollars),1822,,,
 us-ut-census-nesd-2024,state,49,Utah,48411,"General Freight Trucking, Local",Not Hispanic,,Businesses,900,,,
 us-ut-census-nesd-2024,state,49,Utah,48411,"General Freight Trucking, Local",Not Hispanic,,Sales (thousand dollars),102499,,,
@@ -2205,7 +2205,7 @@ us-ut-census-nesd-2024,state,49,Utah,48412,"General Freight Trucking, Long-Dista
 us-ut-census-nesd-2024,state,49,Utah,48412,"General Freight Trucking, Long-Distance",All businesses,,Sales (thousand dollars),406142,,,
 us-ut-census-nesd-2024,state,49,Utah,48412,"General Freight Trucking, Long-Distance",Hispanic or Latino,,Businesses,650,,,
 us-ut-census-nesd-2024,state,49,Utah,48412,"General Freight Trucking, Long-Distance",Hispanic or Latino,,Sales (thousand dollars),89800,,,
-us-ut-census-nesd-2024,state,49,Utah,48412,"General Freight Trucking, Long-Distance",Equally Hispanic and non-Hispanic,,Businesses,,,,"No figure published, usually because there are very few"
+us-ut-census-nesd-2024,state,49,Utah,48412,"General Freight Trucking, Long-Distance",Equally Hispanic and non-Hispanic,,Businesses,,,,Not published by the owner
 us-ut-census-nesd-2024,state,49,Utah,48412,"General Freight Trucking, Long-Distance",Equally Hispanic and non-Hispanic,,Sales (thousand dollars),1356,,,
 us-ut-census-nesd-2024,state,49,Utah,48412,"General Freight Trucking, Long-Distance",Not Hispanic,,Businesses,2000,,,
 us-ut-census-nesd-2024,state,49,Utah,48412,"General Freight Trucking, Long-Distance",Not Hispanic,,Sales (thousand dollars),304947,,,
@@ -2233,7 +2233,7 @@ us-ut-census-nesd-2024,state,49,Utah,4842,Specialized freight trucking,Black or 
 us-ut-census-nesd-2024,state,49,Utah,4842,Specialized freight trucking,Black or African American,,Sales (thousand dollars),2000,,,
 us-ut-census-nesd-2024,state,49,Utah,4842,Specialized freight trucking,Asian,,Businesses,20,,,
 us-ut-census-nesd-2024,state,49,Utah,4842,Specialized freight trucking,Asian,,Sales (thousand dollars),1275,,,
-us-ut-census-nesd-2024,state,49,Utah,4842,Specialized freight trucking,Native Hawaiian and Other Pacific Islander,,Businesses,,,,"No figure published, usually because there are very few"
+us-ut-census-nesd-2024,state,49,Utah,4842,Specialized freight trucking,Native Hawaiian and Other Pacific Islander,,Businesses,,,,Not published by the owner
 us-ut-census-nesd-2024,state,49,Utah,4842,Specialized freight trucking,Native Hawaiian and Other Pacific Islander,,Sales (thousand dollars),673,,,
 us-ut-census-nesd-2024,state,49,Utah,485,Transit and Ground Passenger Transportation,All businesses,,Businesses,12000,,,
 us-ut-census-nesd-2024,state,49,Utah,485,Transit and Ground Passenger Transportation,All businesses,,Sales (thousand dollars),272107,,,
@@ -2251,13 +2251,13 @@ us-ut-census-nesd-2024,state,49,Utah,485,Transit and Ground Passenger Transporta
 us-ut-census-nesd-2024,state,49,Utah,485,Transit and Ground Passenger Transportation,Asian,,Sales (thousand dollars),35228,,,
 us-ut-census-nesd-2024,state,49,Utah,485,Transit and Ground Passenger Transportation,Native Hawaiian and Other Pacific Islander,,Businesses,200,,,
 us-ut-census-nesd-2024,state,49,Utah,485,Transit and Ground Passenger Transportation,Native Hawaiian and Other Pacific Islander,,Sales (thousand dollars),4099,,,
-us-ut-census-nesd-2024,state,49,Utah,4851,Urban Transit Systems,All businesses,,Businesses,,,,"No figure published, usually because there are very few"
+us-ut-census-nesd-2024,state,49,Utah,4851,Urban Transit Systems,All businesses,,Businesses,,,,Not published by the owner
 us-ut-census-nesd-2024,state,49,Utah,4851,Urban Transit Systems,All businesses,,Sales (thousand dollars),430,,,
-us-ut-census-nesd-2024,state,49,Utah,4851,Urban Transit Systems,White,,Businesses,,,,"No figure published, usually because there are very few"
+us-ut-census-nesd-2024,state,49,Utah,4851,Urban Transit Systems,White,,Businesses,,,,Not published by the owner
 us-ut-census-nesd-2024,state,49,Utah,4851,Urban Transit Systems,White,,Sales (thousand dollars),372,,,
-us-ut-census-nesd-2024,state,49,Utah,48511,Urban Transit Systems,All businesses,,Businesses,,,,"No figure published, usually because there are very few"
+us-ut-census-nesd-2024,state,49,Utah,48511,Urban Transit Systems,All businesses,,Businesses,,,,Not published by the owner
 us-ut-census-nesd-2024,state,49,Utah,48511,Urban Transit Systems,All businesses,,Sales (thousand dollars),430,,,
-us-ut-census-nesd-2024,state,49,Utah,48511,Urban Transit Systems,White,,Businesses,,,,"No figure published, usually because there are very few"
+us-ut-census-nesd-2024,state,49,Utah,48511,Urban Transit Systems,White,,Businesses,,,,Not published by the owner
 us-ut-census-nesd-2024,state,49,Utah,48511,Urban Transit Systems,White,,Sales (thousand dollars),372,,,
 us-ut-census-nesd-2024,state,49,Utah,4852,Interurban and Rural Bus Transportation,All businesses,,Businesses,20,,,
 us-ut-census-nesd-2024,state,49,Utah,4852,Interurban and Rural Bus Transportation,All businesses,,Sales (thousand dollars),530,,,
@@ -2329,7 +2329,7 @@ us-ut-census-nesd-2024,state,49,Utah,4859,Other Transit and Ground Passenger Tra
 us-ut-census-nesd-2024,state,49,Utah,4859,Other Transit and Ground Passenger Transportation,American Indian and Alaska Native,,Sales (thousand dollars),322,,,
 us-ut-census-nesd-2024,state,49,Utah,4859,Other Transit and Ground Passenger Transportation,Asian,,Businesses,80,,,
 us-ut-census-nesd-2024,state,49,Utah,4859,Other Transit and Ground Passenger Transportation,Asian,,Sales (thousand dollars),2641,,,
-us-ut-census-nesd-2024,state,49,Utah,4859,Other Transit and Ground Passenger Transportation,Native Hawaiian and Other Pacific Islander,,Businesses,,,,"No figure published, usually because there are very few"
+us-ut-census-nesd-2024,state,49,Utah,4859,Other Transit and Ground Passenger Transportation,Native Hawaiian and Other Pacific Islander,,Businesses,,,,Not published by the owner
 us-ut-census-nesd-2024,state,49,Utah,4859,Other Transit and Ground Passenger Transportation,Native Hawaiian and Other Pacific Islander,,Sales (thousand dollars),474,,,
 us-ut-census-nesd-2024,state,49,Utah,48599,Other Transit and Ground Passenger Transportation,All businesses,,Businesses,1200,,,
 us-ut-census-nesd-2024,state,49,Utah,48599,Other Transit and Ground Passenger Transportation,All businesses,,Sales (thousand dollars),29048,,,
@@ -2345,11 +2345,11 @@ us-ut-census-nesd-2024,state,49,Utah,48599,Other Transit and Ground Passenger Tr
 us-ut-census-nesd-2024,state,49,Utah,48599,Other Transit and Ground Passenger Transportation,American Indian and Alaska Native,,Sales (thousand dollars),322,,,
 us-ut-census-nesd-2024,state,49,Utah,48599,Other Transit and Ground Passenger Transportation,Asian,,Businesses,80,,,
 us-ut-census-nesd-2024,state,49,Utah,48599,Other Transit and Ground Passenger Transportation,Asian,,Sales (thousand dollars),2641,,,
-us-ut-census-nesd-2024,state,49,Utah,48599,Other Transit and Ground Passenger Transportation,Native Hawaiian and Other Pacific Islander,,Businesses,,,,"No figure published, usually because there are very few"
+us-ut-census-nesd-2024,state,49,Utah,48599,Other Transit and Ground Passenger Transportation,Native Hawaiian and Other Pacific Islander,,Businesses,,,,Not published by the owner
 us-ut-census-nesd-2024,state,49,Utah,48599,Other Transit and Ground Passenger Transportation,Native Hawaiian and Other Pacific Islander,,Sales (thousand dollars),474,,,
-us-ut-census-nesd-2024,state,49,Utah,486,Pipeline Transportation,All businesses,,Businesses,,,,"No figure published, usually because there are very few"
+us-ut-census-nesd-2024,state,49,Utah,486,Pipeline Transportation,All businesses,,Businesses,,,,Not published by the owner
 us-ut-census-nesd-2024,state,49,Utah,486,Pipeline Transportation,All businesses,,Sales (thousand dollars),937,,,
-us-ut-census-nesd-2024,state,49,Utah,486,Pipeline Transportation,White,,Businesses,,,,"No figure published, usually because there are very few"
+us-ut-census-nesd-2024,state,49,Utah,486,Pipeline Transportation,White,,Businesses,,,,Not published by the owner
 us-ut-census-nesd-2024,state,49,Utah,486,Pipeline Transportation,White,,Sales (thousand dollars),482,,,
 us-ut-census-nesd-2024,state,49,Utah,487,Scenic and Sightseeing Transportation,All businesses,,Businesses,90,,,
 us-ut-census-nesd-2024,state,49,Utah,487,Scenic and Sightseeing Transportation,All businesses,,Sales (thousand dollars),7489,,,
@@ -2419,7 +2419,7 @@ us-ut-census-nesd-2024,state,49,Utah,51,Information,All businesses,,Businesses,5
 us-ut-census-nesd-2024,state,49,Utah,51,Information,All businesses,,Sales (thousand dollars),235254,,,
 us-ut-census-nesd-2024,state,49,Utah,51,Information,Hispanic or Latino,,Businesses,350,,,
 us-ut-census-nesd-2024,state,49,Utah,51,Information,Hispanic or Latino,,Sales (thousand dollars),11415,,,
-us-ut-census-nesd-2024,state,49,Utah,51,Information,Equally Hispanic and non-Hispanic,,Businesses,,,,"No figure published, usually because there are very few"
+us-ut-census-nesd-2024,state,49,Utah,51,Information,Equally Hispanic and non-Hispanic,,Businesses,,,,Not published by the owner
 us-ut-census-nesd-2024,state,49,Utah,51,Information,Equally Hispanic and non-Hispanic,,Sales (thousand dollars),985,,,
 us-ut-census-nesd-2024,state,49,Utah,51,Information,Not Hispanic,,Businesses,5100,,,
 us-ut-census-nesd-2024,state,49,Utah,51,Information,Not Hispanic,,Sales (thousand dollars),189725,,,
@@ -2457,7 +2457,7 @@ us-ut-census-nesd-2024,state,49,Utah,5121,Motion picture and video industries,No
 us-ut-census-nesd-2024,state,49,Utah,5121,Motion picture and video industries,Not Hispanic,,Sales (thousand dollars),65780,,,
 us-ut-census-nesd-2024,state,49,Utah,5121,Motion picture and video industries,White,,Businesses,1800,,,
 us-ut-census-nesd-2024,state,49,Utah,5121,Motion picture and video industries,White,,Sales (thousand dollars),65756,,,
-us-ut-census-nesd-2024,state,49,Utah,5121,Motion picture and video industries,Black or African American,,Businesses,,,,"No figure published, usually because there are very few"
+us-ut-census-nesd-2024,state,49,Utah,5121,Motion picture and video industries,Black or African American,,Businesses,,,,Not published by the owner
 us-ut-census-nesd-2024,state,49,Utah,5121,Motion picture and video industries,Black or African American,,Sales (thousand dollars),511,,,
 us-ut-census-nesd-2024,state,49,Utah,5121,Motion picture and video industries,American Indian and Alaska Native,,Businesses,20,,,
 us-ut-census-nesd-2024,state,49,Utah,5121,Motion picture and video industries,American Indian and Alaska Native,,Sales (thousand dollars),409,,,
@@ -2473,7 +2473,7 @@ us-ut-census-nesd-2024,state,49,Utah,5122,Sound Recording Industries,Not Hispani
 us-ut-census-nesd-2024,state,49,Utah,5122,Sound Recording Industries,Not Hispanic,,Sales (thousand dollars),9940,,,
 us-ut-census-nesd-2024,state,49,Utah,5122,Sound Recording Industries,White,,Businesses,400,,,
 us-ut-census-nesd-2024,state,49,Utah,5122,Sound Recording Industries,White,,Sales (thousand dollars),10476,,,
-us-ut-census-nesd-2024,state,49,Utah,5122,Sound Recording Industries,Asian,,Businesses,,,,"No figure published, usually because there are very few"
+us-ut-census-nesd-2024,state,49,Utah,5122,Sound Recording Industries,Asian,,Businesses,,,,Not published by the owner
 us-ut-census-nesd-2024,state,49,Utah,5122,Sound Recording Industries,Asian,,Sales (thousand dollars),124,,,
 us-ut-census-nesd-2024,state,49,Utah,513,Publishing Industries,All businesses,,Businesses,750,,,
 us-ut-census-nesd-2024,state,49,Utah,513,Publishing Industries,All businesses,,Sales (thousand dollars),33304,,,
@@ -2495,7 +2495,7 @@ us-ut-census-nesd-2024,state,49,Utah,516,Broadcasting and Content Providers,Whit
 us-ut-census-nesd-2024,state,49,Utah,516,Broadcasting and Content Providers,White,,Sales (thousand dollars),22969,,,
 us-ut-census-nesd-2024,state,49,Utah,516,Broadcasting and Content Providers,Asian,,Businesses,20,,,
 us-ut-census-nesd-2024,state,49,Utah,516,Broadcasting and Content Providers,Asian,,Sales (thousand dollars),207,,,
-us-ut-census-nesd-2024,state,49,Utah,516,Broadcasting and Content Providers,Native Hawaiian and Other Pacific Islander,,Businesses,,,,"No figure published, usually because there are very few"
+us-ut-census-nesd-2024,state,49,Utah,516,Broadcasting and Content Providers,Native Hawaiian and Other Pacific Islander,,Businesses,,,,Not published by the owner
 us-ut-census-nesd-2024,state,49,Utah,516,Broadcasting and Content Providers,Native Hawaiian and Other Pacific Islander,,Sales (thousand dollars),163,,,
 us-ut-census-nesd-2024,state,49,Utah,517,Telecommunications,All businesses,,Businesses,300,,,
 us-ut-census-nesd-2024,state,49,Utah,517,Telecommunications,All businesses,,Sales (thousand dollars),17087,,,
@@ -2505,7 +2505,7 @@ us-ut-census-nesd-2024,state,49,Utah,517,Telecommunications,Not Hispanic,,Busine
 us-ut-census-nesd-2024,state,49,Utah,517,Telecommunications,Not Hispanic,,Sales (thousand dollars),13079,,,
 us-ut-census-nesd-2024,state,49,Utah,517,Telecommunications,White,,Businesses,250,,,
 us-ut-census-nesd-2024,state,49,Utah,517,Telecommunications,White,,Sales (thousand dollars),13555,,,
-us-ut-census-nesd-2024,state,49,Utah,517,Telecommunications,Asian,,Businesses,,,,"No figure published, usually because there are very few"
+us-ut-census-nesd-2024,state,49,Utah,517,Telecommunications,Asian,,Businesses,,,,Not published by the owner
 us-ut-census-nesd-2024,state,49,Utah,517,Telecommunications,Asian,,Sales (thousand dollars),603,,,
 us-ut-census-nesd-2024,state,49,Utah,518,"Computing Infrastructure Providers, Data Processing, Web Hosting, and Related Services",All businesses,,Businesses,900,,,
 us-ut-census-nesd-2024,state,49,Utah,518,"Computing Infrastructure Providers, Data Processing, Web Hosting, and Related Services",All businesses,,Sales (thousand dollars),38493,,,
@@ -2583,7 +2583,7 @@ us-ut-census-nesd-2024,state,49,Utah,522,Credit intermediation and related activ
 us-ut-census-nesd-2024,state,49,Utah,522,Credit intermediation and related activities,Not Hispanic,,Sales (thousand dollars),74726,,,
 us-ut-census-nesd-2024,state,49,Utah,522,Credit intermediation and related activities,White,,Businesses,800,,,
 us-ut-census-nesd-2024,state,49,Utah,522,Credit intermediation and related activities,White,,Sales (thousand dollars),79425,,,
-us-ut-census-nesd-2024,state,49,Utah,522,Credit intermediation and related activities,Black or African American,,Businesses,,,,"No figure published, usually because there are very few"
+us-ut-census-nesd-2024,state,49,Utah,522,Credit intermediation and related activities,Black or African American,,Businesses,,,,Not published by the owner
 us-ut-census-nesd-2024,state,49,Utah,522,Credit intermediation and related activities,Black or African American,,Sales (thousand dollars),338,,,
 us-ut-census-nesd-2024,state,49,Utah,522,Credit intermediation and related activities,Asian,,Businesses,20,,,
 us-ut-census-nesd-2024,state,49,Utah,522,Credit intermediation and related activities,Asian,,Sales (thousand dollars),1715,,,
@@ -2617,7 +2617,7 @@ us-ut-census-nesd-2024,state,49,Utah,523,"Securities, commodity contracts, and o
 us-ut-census-nesd-2024,state,49,Utah,523,"Securities, commodity contracts, and other financial investments and related activities",All businesses,,Sales (thousand dollars),629090,,,
 us-ut-census-nesd-2024,state,49,Utah,523,"Securities, commodity contracts, and other financial investments and related activities",Hispanic or Latino,,Businesses,150,,,
 us-ut-census-nesd-2024,state,49,Utah,523,"Securities, commodity contracts, and other financial investments and related activities",Hispanic or Latino,,Sales (thousand dollars),20385,,,
-us-ut-census-nesd-2024,state,49,Utah,523,"Securities, commodity contracts, and other financial investments and related activities",Equally Hispanic and non-Hispanic,,Businesses,,,,"No figure published, usually because there are very few"
+us-ut-census-nesd-2024,state,49,Utah,523,"Securities, commodity contracts, and other financial investments and related activities",Equally Hispanic and non-Hispanic,,Businesses,,,,Not published by the owner
 us-ut-census-nesd-2024,state,49,Utah,523,"Securities, commodity contracts, and other financial investments and related activities",Equally Hispanic and non-Hispanic,,Sales (thousand dollars),717,,,
 us-ut-census-nesd-2024,state,49,Utah,523,"Securities, commodity contracts, and other financial investments and related activities",Not Hispanic,,Businesses,4300,,,
 us-ut-census-nesd-2024,state,49,Utah,523,"Securities, commodity contracts, and other financial investments and related activities",Not Hispanic,,Sales (thousand dollars),523965,,,
@@ -2665,7 +2665,7 @@ us-ut-census-nesd-2024,state,49,Utah,5239,Other financial investment activities,
 us-ut-census-nesd-2024,state,49,Utah,5239,Other financial investment activities,All businesses,,Sales (thousand dollars),590011,,,
 us-ut-census-nesd-2024,state,49,Utah,5239,Other financial investment activities,Hispanic or Latino,,Businesses,150,,,
 us-ut-census-nesd-2024,state,49,Utah,5239,Other financial investment activities,Hispanic or Latino,,Sales (thousand dollars),19569,,,
-us-ut-census-nesd-2024,state,49,Utah,5239,Other financial investment activities,Equally Hispanic and non-Hispanic,,Businesses,,,,"No figure published, usually because there are very few"
+us-ut-census-nesd-2024,state,49,Utah,5239,Other financial investment activities,Equally Hispanic and non-Hispanic,,Businesses,,,,Not published by the owner
 us-ut-census-nesd-2024,state,49,Utah,5239,Other financial investment activities,Equally Hispanic and non-Hispanic,,Sales (thousand dollars),698,,,
 us-ut-census-nesd-2024,state,49,Utah,5239,Other financial investment activities,Not Hispanic,,Businesses,4100,,,
 us-ut-census-nesd-2024,state,49,Utah,5239,Other financial investment activities,Not Hispanic,,Sales (thousand dollars),488383,,,
@@ -2749,7 +2749,7 @@ us-ut-census-nesd-2024,state,49,Utah,52429,Other Insurance Related Activities,No
 us-ut-census-nesd-2024,state,49,Utah,52429,Other Insurance Related Activities,Not Hispanic,,Sales (thousand dollars),75811,,,
 us-ut-census-nesd-2024,state,49,Utah,52429,Other Insurance Related Activities,White,,Businesses,1100,,,
 us-ut-census-nesd-2024,state,49,Utah,52429,Other Insurance Related Activities,White,,Sales (thousand dollars),78677,,,
-us-ut-census-nesd-2024,state,49,Utah,52429,Other Insurance Related Activities,Black or African American,,Businesses,,,,"No figure published, usually because there are very few"
+us-ut-census-nesd-2024,state,49,Utah,52429,Other Insurance Related Activities,Black or African American,,Businesses,,,,Not published by the owner
 us-ut-census-nesd-2024,state,49,Utah,52429,Other Insurance Related Activities,Black or African American,,Sales (thousand dollars),134,,,
 us-ut-census-nesd-2024,state,49,Utah,52429,Other Insurance Related Activities,Asian,,Businesses,30,,,
 us-ut-census-nesd-2024,state,49,Utah,52429,Other Insurance Related Activities,Asian,,Sales (thousand dollars),1748,,,
@@ -2811,7 +2811,7 @@ us-ut-census-nesd-2024,state,49,Utah,5312,Offices of Real Estate Agents and Brok
 us-ut-census-nesd-2024,state,49,Utah,5312,Offices of Real Estate Agents and Brokers,All businesses,,Sales (thousand dollars),576962,,,
 us-ut-census-nesd-2024,state,49,Utah,5312,Offices of Real Estate Agents and Brokers,Hispanic or Latino,,Businesses,700,,,
 us-ut-census-nesd-2024,state,49,Utah,5312,Offices of Real Estate Agents and Brokers,Hispanic or Latino,,Sales (thousand dollars),35436,,,
-us-ut-census-nesd-2024,state,49,Utah,5312,Offices of Real Estate Agents and Brokers,Equally Hispanic and non-Hispanic,,Businesses,,,,"No figure published, usually because there are very few"
+us-ut-census-nesd-2024,state,49,Utah,5312,Offices of Real Estate Agents and Brokers,Equally Hispanic and non-Hispanic,,Businesses,,,,Not published by the owner
 us-ut-census-nesd-2024,state,49,Utah,5312,Offices of Real Estate Agents and Brokers,Equally Hispanic and non-Hispanic,,Sales (thousand dollars),800,,,
 us-ut-census-nesd-2024,state,49,Utah,5312,Offices of Real Estate Agents and Brokers,Not Hispanic,,Businesses,7700,,,
 us-ut-census-nesd-2024,state,49,Utah,5312,Offices of Real Estate Agents and Brokers,Not Hispanic,,Sales (thousand dollars),512136,,,
@@ -2829,7 +2829,7 @@ us-ut-census-nesd-2024,state,49,Utah,53121,Offices of Real Estate Agents and Bro
 us-ut-census-nesd-2024,state,49,Utah,53121,Offices of Real Estate Agents and Brokers,All businesses,,Sales (thousand dollars),576962,,,
 us-ut-census-nesd-2024,state,49,Utah,53121,Offices of Real Estate Agents and Brokers,Hispanic or Latino,,Businesses,700,,,
 us-ut-census-nesd-2024,state,49,Utah,53121,Offices of Real Estate Agents and Brokers,Hispanic or Latino,,Sales (thousand dollars),35436,,,
-us-ut-census-nesd-2024,state,49,Utah,53121,Offices of Real Estate Agents and Brokers,Equally Hispanic and non-Hispanic,,Businesses,,,,"No figure published, usually because there are very few"
+us-ut-census-nesd-2024,state,49,Utah,53121,Offices of Real Estate Agents and Brokers,Equally Hispanic and non-Hispanic,,Businesses,,,,Not published by the owner
 us-ut-census-nesd-2024,state,49,Utah,53121,Offices of Real Estate Agents and Brokers,Equally Hispanic and non-Hispanic,,Sales (thousand dollars),800,,,
 us-ut-census-nesd-2024,state,49,Utah,53121,Offices of Real Estate Agents and Brokers,Not Hispanic,,Businesses,7700,,,
 us-ut-census-nesd-2024,state,49,Utah,53121,Offices of Real Estate Agents and Brokers,Not Hispanic,,Sales (thousand dollars),512136,,,
@@ -2907,7 +2907,7 @@ us-ut-census-nesd-2024,state,49,Utah,532,Rental and Leasing Services,All busines
 us-ut-census-nesd-2024,state,49,Utah,532,Rental and Leasing Services,All businesses,,Sales (thousand dollars),197145,,,
 us-ut-census-nesd-2024,state,49,Utah,532,Rental and Leasing Services,Hispanic or Latino,,Businesses,200,,,
 us-ut-census-nesd-2024,state,49,Utah,532,Rental and Leasing Services,Hispanic or Latino,,Sales (thousand dollars),6360,,,
-us-ut-census-nesd-2024,state,49,Utah,532,Rental and Leasing Services,Equally Hispanic and non-Hispanic,,Businesses,,,,"No figure published, usually because there are very few"
+us-ut-census-nesd-2024,state,49,Utah,532,Rental and Leasing Services,Equally Hispanic and non-Hispanic,,Businesses,,,,Not published by the owner
 us-ut-census-nesd-2024,state,49,Utah,532,Rental and Leasing Services,Equally Hispanic and non-Hispanic,,Sales (thousand dollars),485,,,
 us-ut-census-nesd-2024,state,49,Utah,532,Rental and Leasing Services,Not Hispanic,,Businesses,2300,,,
 us-ut-census-nesd-2024,state,49,Utah,532,Rental and Leasing Services,Not Hispanic,,Sales (thousand dollars),162536,,,
@@ -2929,11 +2929,11 @@ us-ut-census-nesd-2024,state,49,Utah,5321,Automotive Equipment Rental and Leasin
 us-ut-census-nesd-2024,state,49,Utah,5321,Automotive Equipment Rental and Leasing,Not Hispanic,,Sales (thousand dollars),40612,,,
 us-ut-census-nesd-2024,state,49,Utah,5321,Automotive Equipment Rental and Leasing,White,,Businesses,900,,,
 us-ut-census-nesd-2024,state,49,Utah,5321,Automotive Equipment Rental and Leasing,White,,Sales (thousand dollars),40755,,,
-us-ut-census-nesd-2024,state,49,Utah,5321,Automotive Equipment Rental and Leasing,Black or African American,,Businesses,,,,"No figure published, usually because there are very few"
+us-ut-census-nesd-2024,state,49,Utah,5321,Automotive Equipment Rental and Leasing,Black or African American,,Businesses,,,,Not published by the owner
 us-ut-census-nesd-2024,state,49,Utah,5321,Automotive Equipment Rental and Leasing,Black or African American,,Sales (thousand dollars),118,,,
 us-ut-census-nesd-2024,state,49,Utah,5321,Automotive Equipment Rental and Leasing,Asian,,Businesses,40,,,
 us-ut-census-nesd-2024,state,49,Utah,5321,Automotive Equipment Rental and Leasing,Asian,,Sales (thousand dollars),1858,,,
-us-ut-census-nesd-2024,state,49,Utah,5321,Automotive Equipment Rental and Leasing,Native Hawaiian and Other Pacific Islander,,Businesses,,,,"No figure published, usually because there are very few"
+us-ut-census-nesd-2024,state,49,Utah,5321,Automotive Equipment Rental and Leasing,Native Hawaiian and Other Pacific Islander,,Businesses,,,,Not published by the owner
 us-ut-census-nesd-2024,state,49,Utah,5321,Automotive Equipment Rental and Leasing,Native Hawaiian and Other Pacific Islander,,Sales (thousand dollars),338,,,
 us-ut-census-nesd-2024,state,49,Utah,5322,Consumer Goods Rental,All businesses,,Businesses,700,,,
 us-ut-census-nesd-2024,state,49,Utah,5322,Consumer Goods Rental,All businesses,,Sales (thousand dollars),26782,,,
@@ -2943,7 +2943,7 @@ us-ut-census-nesd-2024,state,49,Utah,5322,Consumer Goods Rental,Not Hispanic,,Bu
 us-ut-census-nesd-2024,state,49,Utah,5322,Consumer Goods Rental,Not Hispanic,,Sales (thousand dollars),23239,,,
 us-ut-census-nesd-2024,state,49,Utah,5322,Consumer Goods Rental,White,,Businesses,650,,,
 us-ut-census-nesd-2024,state,49,Utah,5322,Consumer Goods Rental,White,,Sales (thousand dollars),24777,,,
-us-ut-census-nesd-2024,state,49,Utah,5322,Consumer Goods Rental,Asian,,Businesses,,,,"No figure published, usually because there are very few"
+us-ut-census-nesd-2024,state,49,Utah,5322,Consumer Goods Rental,Asian,,Businesses,,,,Not published by the owner
 us-ut-census-nesd-2024,state,49,Utah,5322,Consumer Goods Rental,Asian,,Sales (thousand dollars),65,,,
 us-ut-census-nesd-2024,state,49,Utah,53221,Consumer Electronics and Appliances Rental,All businesses,,Businesses,30,,,
 us-ut-census-nesd-2024,state,49,Utah,53221,Consumer Electronics and Appliances Rental,All businesses,,Sales (thousand dollars),1842,,,
@@ -2959,13 +2959,13 @@ us-ut-census-nesd-2024,state,49,Utah,53228,Other Consumer Goods Rental,Not Hispa
 us-ut-census-nesd-2024,state,49,Utah,53228,Other Consumer Goods Rental,Not Hispanic,,Sales (thousand dollars),21427,,,
 us-ut-census-nesd-2024,state,49,Utah,53228,Other Consumer Goods Rental,White,,Businesses,650,,,
 us-ut-census-nesd-2024,state,49,Utah,53228,Other Consumer Goods Rental,White,,Sales (thousand dollars),22965,,,
-us-ut-census-nesd-2024,state,49,Utah,53228,Other Consumer Goods Rental,Asian,,Businesses,,,,"No figure published, usually because there are very few"
+us-ut-census-nesd-2024,state,49,Utah,53228,Other Consumer Goods Rental,Asian,,Businesses,,,,Not published by the owner
 us-ut-census-nesd-2024,state,49,Utah,53228,Other Consumer Goods Rental,Asian,,Sales (thousand dollars),65,,,
-us-ut-census-nesd-2024,state,49,Utah,532281,Formal Wear and Costume Rental,All businesses,,Businesses,,,,"No figure published, usually because there are very few"
+us-ut-census-nesd-2024,state,49,Utah,532281,Formal Wear and Costume Rental,All businesses,,Businesses,,,,Not published by the owner
 us-ut-census-nesd-2024,state,49,Utah,532281,Formal Wear and Costume Rental,All businesses,,Sales (thousand dollars),2553,,,
-us-ut-census-nesd-2024,state,49,Utah,532281,Formal Wear and Costume Rental,Not Hispanic,,Businesses,,,,"No figure published, usually because there are very few"
+us-ut-census-nesd-2024,state,49,Utah,532281,Formal Wear and Costume Rental,Not Hispanic,,Businesses,,,,Not published by the owner
 us-ut-census-nesd-2024,state,49,Utah,532281,Formal Wear and Costume Rental,Not Hispanic,,Sales (thousand dollars),2553,,,
-us-ut-census-nesd-2024,state,49,Utah,532281,Formal Wear and Costume Rental,White,,Businesses,,,,"No figure published, usually because there are very few"
+us-ut-census-nesd-2024,state,49,Utah,532281,Formal Wear and Costume Rental,White,,Businesses,,,,Not published by the owner
 us-ut-census-nesd-2024,state,49,Utah,532281,Formal Wear and Costume Rental,White,,Sales (thousand dollars),2553,,,
 us-ut-census-nesd-2024,state,49,Utah,532284,Recreational Goods Rental,All businesses,,Businesses,350,,,
 us-ut-census-nesd-2024,state,49,Utah,532284,Recreational Goods Rental,All businesses,,Sales (thousand dollars),10319,,,
@@ -3079,7 +3079,7 @@ us-ut-census-nesd-2024,state,49,Utah,5411,Legal Services,American Indian and Ala
 us-ut-census-nesd-2024,state,49,Utah,5411,Legal Services,American Indian and Alaska Native,,Sales (thousand dollars),1028,,,
 us-ut-census-nesd-2024,state,49,Utah,5411,Legal Services,Asian,,Businesses,60,,,
 us-ut-census-nesd-2024,state,49,Utah,5411,Legal Services,Asian,,Sales (thousand dollars),4826,,,
-us-ut-census-nesd-2024,state,49,Utah,5411,Legal Services,Native Hawaiian and Other Pacific Islander,,Businesses,,,,"No figure published, usually because there are very few"
+us-ut-census-nesd-2024,state,49,Utah,5411,Legal Services,Native Hawaiian and Other Pacific Islander,,Businesses,,,,Not published by the owner
 us-ut-census-nesd-2024,state,49,Utah,5411,Legal Services,Native Hawaiian and Other Pacific Islander,,Sales (thousand dollars),1635,,,
 us-ut-census-nesd-2024,state,49,Utah,5412,"Accounting, Tax Preparation, Bookkeeping, and Payroll Services",All businesses,,Businesses,4400,,,
 us-ut-census-nesd-2024,state,49,Utah,5412,"Accounting, Tax Preparation, Bookkeeping, and Payroll Services",All businesses,,Sales (thousand dollars),172331,,,
@@ -3129,13 +3129,13 @@ us-ut-census-nesd-2024,state,49,Utah,541213,Tax Preparation Services,Not Hispani
 us-ut-census-nesd-2024,state,49,Utah,541213,Tax Preparation Services,Not Hispanic,,Sales (thousand dollars),21448,,,
 us-ut-census-nesd-2024,state,49,Utah,541213,Tax Preparation Services,White,,Businesses,750,,,
 us-ut-census-nesd-2024,state,49,Utah,541213,Tax Preparation Services,White,,Sales (thousand dollars),26772,,,
-us-ut-census-nesd-2024,state,49,Utah,541213,Tax Preparation Services,Black or African American,,Businesses,,,,"No figure published, usually because there are very few"
+us-ut-census-nesd-2024,state,49,Utah,541213,Tax Preparation Services,Black or African American,,Businesses,,,,Not published by the owner
 us-ut-census-nesd-2024,state,49,Utah,541213,Tax Preparation Services,Black or African American,,Sales (thousand dollars),455,,,
 us-ut-census-nesd-2024,state,49,Utah,541213,Tax Preparation Services,Asian,,Businesses,20,,,
 us-ut-census-nesd-2024,state,49,Utah,541213,Tax Preparation Services,Asian,,Sales (thousand dollars),971,,,
 us-ut-census-nesd-2024,state,49,Utah,541214,Payroll Services,All businesses,,Businesses,80,,,
 us-ut-census-nesd-2024,state,49,Utah,541214,Payroll Services,All businesses,,Sales (thousand dollars),3737,,,
-us-ut-census-nesd-2024,state,49,Utah,541214,Payroll Services,Hispanic or Latino,,Businesses,,,,"No figure published, usually because there are very few"
+us-ut-census-nesd-2024,state,49,Utah,541214,Payroll Services,Hispanic or Latino,,Businesses,,,,Not published by the owner
 us-ut-census-nesd-2024,state,49,Utah,541214,Payroll Services,Hispanic or Latino,,Sales (thousand dollars),154,,,
 us-ut-census-nesd-2024,state,49,Utah,541214,Payroll Services,Equally Hispanic and non-Hispanic,,Businesses,,,,Not applicable
 us-ut-census-nesd-2024,state,49,Utah,541214,Payroll Services,Equally Hispanic and non-Hispanic,,Sales (thousand dollars),,,,Not applicable
@@ -3173,7 +3173,7 @@ us-ut-census-nesd-2024,state,49,Utah,5413,"Architectural, Engineering, and Relat
 us-ut-census-nesd-2024,state,49,Utah,5413,"Architectural, Engineering, and Related Services",American Indian and Alaska Native,,Sales (thousand dollars),1192,,,
 us-ut-census-nesd-2024,state,49,Utah,5413,"Architectural, Engineering, and Related Services",Asian,,Businesses,70,,,
 us-ut-census-nesd-2024,state,49,Utah,5413,"Architectural, Engineering, and Related Services",Asian,,Sales (thousand dollars),3039,,,
-us-ut-census-nesd-2024,state,49,Utah,5413,"Architectural, Engineering, and Related Services",Native Hawaiian and Other Pacific Islander,,Businesses,,,,"No figure published, usually because there are very few"
+us-ut-census-nesd-2024,state,49,Utah,5413,"Architectural, Engineering, and Related Services",Native Hawaiian and Other Pacific Islander,,Businesses,,,,Not published by the owner
 us-ut-census-nesd-2024,state,49,Utah,5413,"Architectural, Engineering, and Related Services",Native Hawaiian and Other Pacific Islander,,Sales (thousand dollars),505,,,
 us-ut-census-nesd-2024,state,49,Utah,54131,Architectural Services,All businesses,,Businesses,350,,,
 us-ut-census-nesd-2024,state,49,Utah,54131,Architectural Services,All businesses,,Sales (thousand dollars),27343,,,
@@ -3203,13 +3203,13 @@ us-ut-census-nesd-2024,state,49,Utah,54133,Engineering Services,Not Hispanic,,Bu
 us-ut-census-nesd-2024,state,49,Utah,54133,Engineering Services,Not Hispanic,,Sales (thousand dollars),54467,,,
 us-ut-census-nesd-2024,state,49,Utah,54133,Engineering Services,White,,Businesses,1000,,,
 us-ut-census-nesd-2024,state,49,Utah,54133,Engineering Services,White,,Sales (thousand dollars),56349,,,
-us-ut-census-nesd-2024,state,49,Utah,54133,Engineering Services,Black or African American,,Businesses,,,,"No figure published, usually because there are very few"
+us-ut-census-nesd-2024,state,49,Utah,54133,Engineering Services,Black or African American,,Businesses,,,,Not published by the owner
 us-ut-census-nesd-2024,state,49,Utah,54133,Engineering Services,Black or African American,,Sales (thousand dollars),201,,,
 us-ut-census-nesd-2024,state,49,Utah,54133,Engineering Services,Asian,,Businesses,40,,,
 us-ut-census-nesd-2024,state,49,Utah,54133,Engineering Services,Asian,,Sales (thousand dollars),1578,,,
 us-ut-census-nesd-2024,state,49,Utah,54134,Drafting services,All businesses,,Businesses,250,,,
 us-ut-census-nesd-2024,state,49,Utah,54134,Drafting services,All businesses,,Sales (thousand dollars),8722,,,
-us-ut-census-nesd-2024,state,49,Utah,54134,Drafting services,Hispanic or Latino,,Businesses,,,,"No figure published, usually because there are very few"
+us-ut-census-nesd-2024,state,49,Utah,54134,Drafting services,Hispanic or Latino,,Businesses,,,,Not published by the owner
 us-ut-census-nesd-2024,state,49,Utah,54134,Drafting services,Hispanic or Latino,,Sales (thousand dollars),501,,,
 us-ut-census-nesd-2024,state,49,Utah,54134,Drafting services,Not Hispanic,,Businesses,250,,,
 us-ut-census-nesd-2024,state,49,Utah,54134,Drafting services,Not Hispanic,,Sales (thousand dollars),7723,,,
@@ -3267,7 +3267,7 @@ us-ut-census-nesd-2024,state,49,Utah,5415,Computer Systems Design and Related Se
 us-ut-census-nesd-2024,state,49,Utah,5415,Computer Systems Design and Related Services,All businesses,,Sales (thousand dollars),243715,,,
 us-ut-census-nesd-2024,state,49,Utah,5415,Computer Systems Design and Related Services,Hispanic or Latino,,Businesses,250,,,
 us-ut-census-nesd-2024,state,49,Utah,5415,Computer Systems Design and Related Services,Hispanic or Latino,,Sales (thousand dollars),10760,,,
-us-ut-census-nesd-2024,state,49,Utah,5415,Computer Systems Design and Related Services,Equally Hispanic and non-Hispanic,,Businesses,,,,"No figure published, usually because there are very few"
+us-ut-census-nesd-2024,state,49,Utah,5415,Computer Systems Design and Related Services,Equally Hispanic and non-Hispanic,,Businesses,,,,Not published by the owner
 us-ut-census-nesd-2024,state,49,Utah,5415,Computer Systems Design and Related Services,Equally Hispanic and non-Hispanic,,Sales (thousand dollars),708,,,
 us-ut-census-nesd-2024,state,49,Utah,5415,Computer Systems Design and Related Services,Not Hispanic,,Businesses,4400,,,
 us-ut-census-nesd-2024,state,49,Utah,5415,Computer Systems Design and Related Services,Not Hispanic,,Sales (thousand dollars),209587,,,
@@ -3285,7 +3285,7 @@ us-ut-census-nesd-2024,state,49,Utah,54151,Computer Systems Design and Related S
 us-ut-census-nesd-2024,state,49,Utah,54151,Computer Systems Design and Related Services,All businesses,,Sales (thousand dollars),243715,,,
 us-ut-census-nesd-2024,state,49,Utah,54151,Computer Systems Design and Related Services,Hispanic or Latino,,Businesses,250,,,
 us-ut-census-nesd-2024,state,49,Utah,54151,Computer Systems Design and Related Services,Hispanic or Latino,,Sales (thousand dollars),10760,,,
-us-ut-census-nesd-2024,state,49,Utah,54151,Computer Systems Design and Related Services,Equally Hispanic and non-Hispanic,,Businesses,,,,"No figure published, usually because there are very few"
+us-ut-census-nesd-2024,state,49,Utah,54151,Computer Systems Design and Related Services,Equally Hispanic and non-Hispanic,,Businesses,,,,Not published by the owner
 us-ut-census-nesd-2024,state,49,Utah,54151,Computer Systems Design and Related Services,Equally Hispanic and non-Hispanic,,Sales (thousand dollars),708,,,
 us-ut-census-nesd-2024,state,49,Utah,54151,Computer Systems Design and Related Services,Not Hispanic,,Businesses,4400,,,
 us-ut-census-nesd-2024,state,49,Utah,54151,Computer Systems Design and Related Services,Not Hispanic,,Sales (thousand dollars),209587,,,
@@ -3327,7 +3327,7 @@ us-ut-census-nesd-2024,state,49,Utah,5417,Scientific Research and Development Se
 us-ut-census-nesd-2024,state,49,Utah,5417,Scientific Research and Development Services,Not Hispanic,,Sales (thousand dollars),20534,,,
 us-ut-census-nesd-2024,state,49,Utah,5417,Scientific Research and Development Services,White,,Businesses,650,,,
 us-ut-census-nesd-2024,state,49,Utah,5417,Scientific Research and Development Services,White,,Sales (thousand dollars),19903,,,
-us-ut-census-nesd-2024,state,49,Utah,5417,Scientific Research and Development Services,Black or African American,,Businesses,,,,"No figure published, usually because there are very few"
+us-ut-census-nesd-2024,state,49,Utah,5417,Scientific Research and Development Services,Black or African American,,Businesses,,,,Not published by the owner
 us-ut-census-nesd-2024,state,49,Utah,5417,Scientific Research and Development Services,Black or African American,,Sales (thousand dollars),94,,,
 us-ut-census-nesd-2024,state,49,Utah,5417,Scientific Research and Development Services,Asian,,Businesses,60,,,
 us-ut-census-nesd-2024,state,49,Utah,5417,Scientific Research and Development Services,Asian,,Sales (thousand dollars),1098,,,
@@ -3405,11 +3405,11 @@ us-ut-census-nesd-2024,state,49,Utah,54193,Translation and Interpretation Servic
 us-ut-census-nesd-2024,state,49,Utah,54193,Translation and Interpretation Services,Black or African American,,Sales (thousand dollars),564,,,
 us-ut-census-nesd-2024,state,49,Utah,54193,Translation and Interpretation Services,Asian,,Businesses,90,,,
 us-ut-census-nesd-2024,state,49,Utah,54193,Translation and Interpretation Services,Asian,,Sales (thousand dollars),1618,,,
-us-ut-census-nesd-2024,state,49,Utah,54193,Translation and Interpretation Services,Native Hawaiian and Other Pacific Islander,,Businesses,,,,"No figure published, usually because there are very few"
+us-ut-census-nesd-2024,state,49,Utah,54193,Translation and Interpretation Services,Native Hawaiian and Other Pacific Islander,,Businesses,,,,Not published by the owner
 us-ut-census-nesd-2024,state,49,Utah,54193,Translation and Interpretation Services,Native Hawaiian and Other Pacific Islander,,Sales (thousand dollars),239,,,
 us-ut-census-nesd-2024,state,49,Utah,54194,Veterinary Services,All businesses,,Businesses,200,,,
 us-ut-census-nesd-2024,state,49,Utah,54194,Veterinary Services,All businesses,,Sales (thousand dollars),12419,,,
-us-ut-census-nesd-2024,state,49,Utah,54194,Veterinary Services,Hispanic or Latino,,Businesses,,,,"No figure published, usually because there are very few"
+us-ut-census-nesd-2024,state,49,Utah,54194,Veterinary Services,Hispanic or Latino,,Businesses,,,,Not published by the owner
 us-ut-census-nesd-2024,state,49,Utah,54194,Veterinary Services,Hispanic or Latino,,Sales (thousand dollars),305,,,
 us-ut-census-nesd-2024,state,49,Utah,54194,Veterinary Services,Not Hispanic,,Businesses,200,,,
 us-ut-census-nesd-2024,state,49,Utah,54194,Veterinary Services,Not Hispanic,,Sales (thousand dollars),11617,,,
@@ -3509,7 +3509,7 @@ us-ut-census-nesd-2024,state,49,Utah,5612,Facilities Support Services,Not Hispan
 us-ut-census-nesd-2024,state,49,Utah,5612,Facilities Support Services,Not Hispanic,,Sales (thousand dollars),10470,,,
 us-ut-census-nesd-2024,state,49,Utah,5612,Facilities Support Services,White,,Businesses,300,,,
 us-ut-census-nesd-2024,state,49,Utah,5612,Facilities Support Services,White,,Sales (thousand dollars),11286,,,
-us-ut-census-nesd-2024,state,49,Utah,5612,Facilities Support Services,Asian,,Businesses,,,,"No figure published, usually because there are very few"
+us-ut-census-nesd-2024,state,49,Utah,5612,Facilities Support Services,Asian,,Businesses,,,,Not published by the owner
 us-ut-census-nesd-2024,state,49,Utah,5612,Facilities Support Services,Asian,,Sales (thousand dollars),448,,,
 us-ut-census-nesd-2024,state,49,Utah,56121,Facilities Support Services,All businesses,,Businesses,300,,,
 us-ut-census-nesd-2024,state,49,Utah,56121,Facilities Support Services,All businesses,,Sales (thousand dollars),12538,,,
@@ -3519,7 +3519,7 @@ us-ut-census-nesd-2024,state,49,Utah,56121,Facilities Support Services,Not Hispa
 us-ut-census-nesd-2024,state,49,Utah,56121,Facilities Support Services,Not Hispanic,,Sales (thousand dollars),10470,,,
 us-ut-census-nesd-2024,state,49,Utah,56121,Facilities Support Services,White,,Businesses,300,,,
 us-ut-census-nesd-2024,state,49,Utah,56121,Facilities Support Services,White,,Sales (thousand dollars),11286,,,
-us-ut-census-nesd-2024,state,49,Utah,56121,Facilities Support Services,Asian,,Businesses,,,,"No figure published, usually because there are very few"
+us-ut-census-nesd-2024,state,49,Utah,56121,Facilities Support Services,Asian,,Businesses,,,,Not published by the owner
 us-ut-census-nesd-2024,state,49,Utah,56121,Facilities Support Services,Asian,,Sales (thousand dollars),448,,,
 us-ut-census-nesd-2024,state,49,Utah,5613,Employment Services,All businesses,,Businesses,350,,,
 us-ut-census-nesd-2024,state,49,Utah,5613,Employment Services,All businesses,,Sales (thousand dollars),12740,,,
@@ -3557,7 +3557,7 @@ us-ut-census-nesd-2024,state,49,Utah,56141,Document Preparation Services,Not His
 us-ut-census-nesd-2024,state,49,Utah,56141,Document Preparation Services,Not Hispanic,,Sales (thousand dollars),11117,,,
 us-ut-census-nesd-2024,state,49,Utah,56141,Document Preparation Services,White,,Businesses,700,,,
 us-ut-census-nesd-2024,state,49,Utah,56141,Document Preparation Services,White,,Sales (thousand dollars),13008,,,
-us-ut-census-nesd-2024,state,49,Utah,56141,Document Preparation Services,Black or African American,,Businesses,,,,"No figure published, usually because there are very few"
+us-ut-census-nesd-2024,state,49,Utah,56141,Document Preparation Services,Black or African American,,Businesses,,,,Not published by the owner
 us-ut-census-nesd-2024,state,49,Utah,56141,Document Preparation Services,Black or African American,,Sales (thousand dollars),257,,,
 us-ut-census-nesd-2024,state,49,Utah,56141,Document Preparation Services,Asian,,Businesses,20,,,
 us-ut-census-nesd-2024,state,49,Utah,56141,Document Preparation Services,Asian,,Sales (thousand dollars),329,,,
@@ -3569,9 +3569,9 @@ us-ut-census-nesd-2024,state,49,Utah,56142,Telephone Call Centers,Not Hispanic,,
 us-ut-census-nesd-2024,state,49,Utah,56142,Telephone Call Centers,Not Hispanic,,Sales (thousand dollars),7261,,,
 us-ut-census-nesd-2024,state,49,Utah,56142,Telephone Call Centers,White,,Businesses,400,,,
 us-ut-census-nesd-2024,state,49,Utah,56142,Telephone Call Centers,White,,Sales (thousand dollars),7350,,,
-us-ut-census-nesd-2024,state,49,Utah,56142,Telephone Call Centers,Black or African American,,Businesses,,,,"No figure published, usually because there are very few"
+us-ut-census-nesd-2024,state,49,Utah,56142,Telephone Call Centers,Black or African American,,Businesses,,,,Not published by the owner
 us-ut-census-nesd-2024,state,49,Utah,56142,Telephone Call Centers,Black or African American,,Sales (thousand dollars),189,,,
-us-ut-census-nesd-2024,state,49,Utah,56142,Telephone Call Centers,Asian,,Businesses,,,,"No figure published, usually because there are very few"
+us-ut-census-nesd-2024,state,49,Utah,56142,Telephone Call Centers,Asian,,Businesses,,,,Not published by the owner
 us-ut-census-nesd-2024,state,49,Utah,56142,Telephone Call Centers,Asian,,Sales (thousand dollars),344,,,
 us-ut-census-nesd-2024,state,49,Utah,56143,Business Service Centers,All businesses,,Businesses,150,,,
 us-ut-census-nesd-2024,state,49,Utah,56143,Business Service Centers,All businesses,,Sales (thousand dollars),5318,,,
@@ -3589,9 +3589,9 @@ us-ut-census-nesd-2024,state,49,Utah,56144,Collection Agencies,White,,Businesses
 us-ut-census-nesd-2024,state,49,Utah,56144,Collection Agencies,White,,Sales (thousand dollars),1766,,,
 us-ut-census-nesd-2024,state,49,Utah,56144,Collection Agencies,Native Hawaiian and Other Pacific Islander,,Businesses,,,,Not applicable
 us-ut-census-nesd-2024,state,49,Utah,56144,Collection Agencies,Native Hawaiian and Other Pacific Islander,,Sales (thousand dollars),,,,Not applicable
-us-ut-census-nesd-2024,state,49,Utah,56145,Credit Bureaus,All businesses,,Businesses,,,,"No figure published, usually because there are very few"
+us-ut-census-nesd-2024,state,49,Utah,56145,Credit Bureaus,All businesses,,Businesses,,,,Not published by the owner
 us-ut-census-nesd-2024,state,49,Utah,56145,Credit Bureaus,All businesses,,Sales (thousand dollars),414,,,
-us-ut-census-nesd-2024,state,49,Utah,56145,Credit Bureaus,White,,Businesses,,,,"No figure published, usually because there are very few"
+us-ut-census-nesd-2024,state,49,Utah,56145,Credit Bureaus,White,,Businesses,,,,Not published by the owner
 us-ut-census-nesd-2024,state,49,Utah,56145,Credit Bureaus,White,,Sales (thousand dollars),408,,,
 us-ut-census-nesd-2024,state,49,Utah,56149,Other Business Support Services,All businesses,,Businesses,1100,,,
 us-ut-census-nesd-2024,state,49,Utah,56149,Other Business Support Services,All businesses,,Sales (thousand dollars),77384,,,
@@ -3601,7 +3601,7 @@ us-ut-census-nesd-2024,state,49,Utah,56149,Other Business Support Services,Not H
 us-ut-census-nesd-2024,state,49,Utah,56149,Other Business Support Services,Not Hispanic,,Sales (thousand dollars),62852,,,
 us-ut-census-nesd-2024,state,49,Utah,56149,Other Business Support Services,White,,Businesses,1000,,,
 us-ut-census-nesd-2024,state,49,Utah,56149,Other Business Support Services,White,,Sales (thousand dollars),64247,,,
-us-ut-census-nesd-2024,state,49,Utah,56149,Other Business Support Services,Black or African American,,Businesses,,,,"No figure published, usually because there are very few"
+us-ut-census-nesd-2024,state,49,Utah,56149,Other Business Support Services,Black or African American,,Businesses,,,,Not published by the owner
 us-ut-census-nesd-2024,state,49,Utah,56149,Other Business Support Services,Black or African American,,Sales (thousand dollars),674,,,
 us-ut-census-nesd-2024,state,49,Utah,56149,Other Business Support Services,Asian,,Businesses,30,,,
 us-ut-census-nesd-2024,state,49,Utah,56149,Other Business Support Services,Asian,,Sales (thousand dollars),1444,,,
@@ -3615,13 +3615,13 @@ us-ut-census-nesd-2024,state,49,Utah,5615,Travel Arrangement and Reservation Ser
 us-ut-census-nesd-2024,state,49,Utah,5615,Travel Arrangement and Reservation Services,Not Hispanic,,Sales (thousand dollars),31419,,,
 us-ut-census-nesd-2024,state,49,Utah,5615,Travel Arrangement and Reservation Services,White,,Businesses,900,,,
 us-ut-census-nesd-2024,state,49,Utah,5615,Travel Arrangement and Reservation Services,White,,Sales (thousand dollars),30096,,,
-us-ut-census-nesd-2024,state,49,Utah,5615,Travel Arrangement and Reservation Services,Black or African American,,Businesses,,,,"No figure published, usually because there are very few"
+us-ut-census-nesd-2024,state,49,Utah,5615,Travel Arrangement and Reservation Services,Black or African American,,Businesses,,,,Not published by the owner
 us-ut-census-nesd-2024,state,49,Utah,5615,Travel Arrangement and Reservation Services,Black or African American,,Sales (thousand dollars),261,,,
-us-ut-census-nesd-2024,state,49,Utah,5615,Travel Arrangement and Reservation Services,American Indian and Alaska Native,,Businesses,,,,"No figure published, usually because there are very few"
+us-ut-census-nesd-2024,state,49,Utah,5615,Travel Arrangement and Reservation Services,American Indian and Alaska Native,,Businesses,,,,Not published by the owner
 us-ut-census-nesd-2024,state,49,Utah,5615,Travel Arrangement and Reservation Services,American Indian and Alaska Native,,Sales (thousand dollars),351,,,
 us-ut-census-nesd-2024,state,49,Utah,5615,Travel Arrangement and Reservation Services,Asian,,Businesses,50,,,
 us-ut-census-nesd-2024,state,49,Utah,5615,Travel Arrangement and Reservation Services,Asian,,Sales (thousand dollars),2166,,,
-us-ut-census-nesd-2024,state,49,Utah,5615,Travel Arrangement and Reservation Services,Native Hawaiian and Other Pacific Islander,,Businesses,,,,"No figure published, usually because there are very few"
+us-ut-census-nesd-2024,state,49,Utah,5615,Travel Arrangement and Reservation Services,Native Hawaiian and Other Pacific Islander,,Businesses,,,,Not published by the owner
 us-ut-census-nesd-2024,state,49,Utah,5615,Travel Arrangement and Reservation Services,Native Hawaiian and Other Pacific Islander,,Sales (thousand dollars),953,,,
 us-ut-census-nesd-2024,state,49,Utah,5616,Investigation and Security Services,All businesses,,Businesses,850,,,
 us-ut-census-nesd-2024,state,49,Utah,5616,Investigation and Security Services,All businesses,,Sales (thousand dollars),21536,,,
@@ -3631,9 +3631,9 @@ us-ut-census-nesd-2024,state,49,Utah,5616,Investigation and Security Services,No
 us-ut-census-nesd-2024,state,49,Utah,5616,Investigation and Security Services,Not Hispanic,,Sales (thousand dollars),17890,,,
 us-ut-census-nesd-2024,state,49,Utah,5616,Investigation and Security Services,White,,Businesses,800,,,
 us-ut-census-nesd-2024,state,49,Utah,5616,Investigation and Security Services,White,,Sales (thousand dollars),19437,,,
-us-ut-census-nesd-2024,state,49,Utah,5616,Investigation and Security Services,Black or African American,,Businesses,,,,"No figure published, usually because there are very few"
+us-ut-census-nesd-2024,state,49,Utah,5616,Investigation and Security Services,Black or African American,,Businesses,,,,Not published by the owner
 us-ut-census-nesd-2024,state,49,Utah,5616,Investigation and Security Services,Black or African American,,Sales (thousand dollars),164,,,
-us-ut-census-nesd-2024,state,49,Utah,5616,Investigation and Security Services,American Indian and Alaska Native,,Businesses,,,,"No figure published, usually because there are very few"
+us-ut-census-nesd-2024,state,49,Utah,5616,Investigation and Security Services,American Indian and Alaska Native,,Businesses,,,,Not published by the owner
 us-ut-census-nesd-2024,state,49,Utah,5616,Investigation and Security Services,American Indian and Alaska Native,,Sales (thousand dollars),278,,,
 us-ut-census-nesd-2024,state,49,Utah,5616,Investigation and Security Services,Asian,,Businesses,20,,,
 us-ut-census-nesd-2024,state,49,Utah,5616,Investigation and Security Services,Asian,,Sales (thousand dollars),321,,,
@@ -3667,7 +3667,7 @@ us-ut-census-nesd-2024,state,49,Utah,56171,Exterminating and Pest Control Servic
 us-ut-census-nesd-2024,state,49,Utah,56171,Exterminating and Pest Control Services,Not Hispanic,,Sales (thousand dollars),29666,,,
 us-ut-census-nesd-2024,state,49,Utah,56171,Exterminating and Pest Control Services,White,,Businesses,750,,,
 us-ut-census-nesd-2024,state,49,Utah,56171,Exterminating and Pest Control Services,White,,Sales (thousand dollars),30900,,,
-us-ut-census-nesd-2024,state,49,Utah,56171,Exterminating and Pest Control Services,Asian,,Businesses,,,,"No figure published, usually because there are very few"
+us-ut-census-nesd-2024,state,49,Utah,56171,Exterminating and Pest Control Services,Asian,,Businesses,,,,Not published by the owner
 us-ut-census-nesd-2024,state,49,Utah,56171,Exterminating and Pest Control Services,Asian,,Sales (thousand dollars),137,,,
 us-ut-census-nesd-2024,state,49,Utah,56172,Janitorial Services,All businesses,,Businesses,8600,,,
 us-ut-census-nesd-2024,state,49,Utah,56172,Janitorial Services,All businesses,,Sales (thousand dollars),229430,,,
@@ -3711,9 +3711,9 @@ us-ut-census-nesd-2024,state,49,Utah,56174,Carpet and Upholstery Cleaning Servic
 us-ut-census-nesd-2024,state,49,Utah,56174,Carpet and Upholstery Cleaning Services,Not Hispanic,,Sales (thousand dollars),9355,,,
 us-ut-census-nesd-2024,state,49,Utah,56174,Carpet and Upholstery Cleaning Services,White,,Businesses,300,,,
 us-ut-census-nesd-2024,state,49,Utah,56174,Carpet and Upholstery Cleaning Services,White,,Sales (thousand dollars),11856,,,
-us-ut-census-nesd-2024,state,49,Utah,56174,Carpet and Upholstery Cleaning Services,Black or African American,,Businesses,,,,"No figure published, usually because there are very few"
+us-ut-census-nesd-2024,state,49,Utah,56174,Carpet and Upholstery Cleaning Services,Black or African American,,Businesses,,,,Not published by the owner
 us-ut-census-nesd-2024,state,49,Utah,56174,Carpet and Upholstery Cleaning Services,Black or African American,,Sales (thousand dollars),347,,,
-us-ut-census-nesd-2024,state,49,Utah,56174,Carpet and Upholstery Cleaning Services,Asian,,Businesses,,,,"No figure published, usually because there are very few"
+us-ut-census-nesd-2024,state,49,Utah,56174,Carpet and Upholstery Cleaning Services,Asian,,Businesses,,,,Not published by the owner
 us-ut-census-nesd-2024,state,49,Utah,56174,Carpet and Upholstery Cleaning Services,Asian,,Sales (thousand dollars),669,,,
 us-ut-census-nesd-2024,state,49,Utah,56179,Other Services to Buildings and Dwellings,All businesses,,Businesses,1100,,,
 us-ut-census-nesd-2024,state,49,Utah,56179,Other Services to Buildings and Dwellings,All businesses,,Sales (thousand dollars),44722,,,
@@ -3727,7 +3727,7 @@ us-ut-census-nesd-2024,state,49,Utah,56179,Other Services to Buildings and Dwell
 us-ut-census-nesd-2024,state,49,Utah,56179,Other Services to Buildings and Dwellings,American Indian and Alaska Native,,Sales (thousand dollars),619,,,
 us-ut-census-nesd-2024,state,49,Utah,56179,Other Services to Buildings and Dwellings,Asian,,Businesses,20,,,
 us-ut-census-nesd-2024,state,49,Utah,56179,Other Services to Buildings and Dwellings,Asian,,Sales (thousand dollars),1033,,,
-us-ut-census-nesd-2024,state,49,Utah,56179,Other Services to Buildings and Dwellings,Native Hawaiian and Other Pacific Islander,,Businesses,,,,"No figure published, usually because there are very few"
+us-ut-census-nesd-2024,state,49,Utah,56179,Other Services to Buildings and Dwellings,Native Hawaiian and Other Pacific Islander,,Businesses,,,,Not published by the owner
 us-ut-census-nesd-2024,state,49,Utah,56179,Other Services to Buildings and Dwellings,Native Hawaiian and Other Pacific Islander,,Sales (thousand dollars),995,,,
 us-ut-census-nesd-2024,state,49,Utah,5619,Other support services,All businesses,,Businesses,1500,,,
 us-ut-census-nesd-2024,state,49,Utah,5619,Other support services,All businesses,,Sales (thousand dollars),60009,,,
@@ -3807,7 +3807,7 @@ us-ut-census-nesd-2024,state,49,Utah,621,Ambulatory health care services,All bus
 us-ut-census-nesd-2024,state,49,Utah,621,Ambulatory health care services,All businesses,,Sales (thousand dollars),687246,,,
 us-ut-census-nesd-2024,state,49,Utah,621,Ambulatory health care services,Hispanic or Latino,,Businesses,700,,,
 us-ut-census-nesd-2024,state,49,Utah,621,Ambulatory health care services,Hispanic or Latino,,Sales (thousand dollars),25323,,,
-us-ut-census-nesd-2024,state,49,Utah,621,Ambulatory health care services,Equally Hispanic and non-Hispanic,,Businesses,,,,"No figure published, usually because there are very few"
+us-ut-census-nesd-2024,state,49,Utah,621,Ambulatory health care services,Equally Hispanic and non-Hispanic,,Businesses,,,,Not published by the owner
 us-ut-census-nesd-2024,state,49,Utah,621,Ambulatory health care services,Equally Hispanic and non-Hispanic,,Sales (thousand dollars),2340,,,
 us-ut-census-nesd-2024,state,49,Utah,621,Ambulatory health care services,Not Hispanic,,Businesses,10000,,,
 us-ut-census-nesd-2024,state,49,Utah,621,Ambulatory health care services,Not Hispanic,,Sales (thousand dollars),576669,,,
@@ -3835,7 +3835,7 @@ us-ut-census-nesd-2024,state,49,Utah,6211,Offices of Physicians,American Indian 
 us-ut-census-nesd-2024,state,49,Utah,6211,Offices of Physicians,American Indian and Alaska Native,,Sales (thousand dollars),612,,,
 us-ut-census-nesd-2024,state,49,Utah,6211,Offices of Physicians,Asian,,Businesses,100,,,
 us-ut-census-nesd-2024,state,49,Utah,6211,Offices of Physicians,Asian,,Sales (thousand dollars),8470,,,
-us-ut-census-nesd-2024,state,49,Utah,6211,Offices of Physicians,Native Hawaiian and Other Pacific Islander,,Businesses,,,,"No figure published, usually because there are very few"
+us-ut-census-nesd-2024,state,49,Utah,6211,Offices of Physicians,Native Hawaiian and Other Pacific Islander,,Businesses,,,,Not published by the owner
 us-ut-census-nesd-2024,state,49,Utah,6211,Offices of Physicians,Native Hawaiian and Other Pacific Islander,,Sales (thousand dollars),819,,,
 us-ut-census-nesd-2024,state,49,Utah,62111,Offices of Physicians,All businesses,,Businesses,2200,,,
 us-ut-census-nesd-2024,state,49,Utah,62111,Offices of Physicians,All businesses,,Sales (thousand dollars),183441,,,
@@ -3851,7 +3851,7 @@ us-ut-census-nesd-2024,state,49,Utah,62111,Offices of Physicians,American Indian
 us-ut-census-nesd-2024,state,49,Utah,62111,Offices of Physicians,American Indian and Alaska Native,,Sales (thousand dollars),612,,,
 us-ut-census-nesd-2024,state,49,Utah,62111,Offices of Physicians,Asian,,Businesses,100,,,
 us-ut-census-nesd-2024,state,49,Utah,62111,Offices of Physicians,Asian,,Sales (thousand dollars),8470,,,
-us-ut-census-nesd-2024,state,49,Utah,62111,Offices of Physicians,Native Hawaiian and Other Pacific Islander,,Businesses,,,,"No figure published, usually because there are very few"
+us-ut-census-nesd-2024,state,49,Utah,62111,Offices of Physicians,Native Hawaiian and Other Pacific Islander,,Businesses,,,,Not published by the owner
 us-ut-census-nesd-2024,state,49,Utah,62111,Offices of Physicians,Native Hawaiian and Other Pacific Islander,,Sales (thousand dollars),819,,,
 us-ut-census-nesd-2024,state,49,Utah,621111,Offices of Physicians (except Mental Health Specialists),All businesses,,Businesses,1800,,,
 us-ut-census-nesd-2024,state,49,Utah,621111,Offices of Physicians (except Mental Health Specialists),All businesses,,Sales (thousand dollars),160559,,,
@@ -3863,7 +3863,7 @@ us-ut-census-nesd-2024,state,49,Utah,621111,Offices of Physicians (except Mental
 us-ut-census-nesd-2024,state,49,Utah,621111,Offices of Physicians (except Mental Health Specialists),White,,Sales (thousand dollars),138669,,,
 us-ut-census-nesd-2024,state,49,Utah,621111,Offices of Physicians (except Mental Health Specialists),Black or African American,,Businesses,20,,,
 us-ut-census-nesd-2024,state,49,Utah,621111,Offices of Physicians (except Mental Health Specialists),Black or African American,,Sales (thousand dollars),2306,,,
-us-ut-census-nesd-2024,state,49,Utah,621111,Offices of Physicians (except Mental Health Specialists),American Indian and Alaska Native,,Businesses,,,,"No figure published, usually because there are very few"
+us-ut-census-nesd-2024,state,49,Utah,621111,Offices of Physicians (except Mental Health Specialists),American Indian and Alaska Native,,Businesses,,,,Not published by the owner
 us-ut-census-nesd-2024,state,49,Utah,621111,Offices of Physicians (except Mental Health Specialists),American Indian and Alaska Native,,Sales (thousand dollars),504,,,
 us-ut-census-nesd-2024,state,49,Utah,621111,Offices of Physicians (except Mental Health Specialists),Asian,,Businesses,100,,,
 us-ut-census-nesd-2024,state,49,Utah,621111,Offices of Physicians (except Mental Health Specialists),Asian,,Sales (thousand dollars),8075,,,
@@ -3875,7 +3875,7 @@ us-ut-census-nesd-2024,state,49,Utah,621112,"Offices of Physicians, Mental Healt
 us-ut-census-nesd-2024,state,49,Utah,621112,"Offices of Physicians, Mental Health Specialists",Not Hispanic,,Sales (thousand dollars),20824,,,
 us-ut-census-nesd-2024,state,49,Utah,621112,"Offices of Physicians, Mental Health Specialists",White,,Businesses,350,,,
 us-ut-census-nesd-2024,state,49,Utah,621112,"Offices of Physicians, Mental Health Specialists",White,,Sales (thousand dollars),21373,,,
-us-ut-census-nesd-2024,state,49,Utah,621112,"Offices of Physicians, Mental Health Specialists",Asian,,Businesses,,,,"No figure published, usually because there are very few"
+us-ut-census-nesd-2024,state,49,Utah,621112,"Offices of Physicians, Mental Health Specialists",Asian,,Businesses,,,,Not published by the owner
 us-ut-census-nesd-2024,state,49,Utah,621112,"Offices of Physicians, Mental Health Specialists",Asian,,Sales (thousand dollars),395,,,
 us-ut-census-nesd-2024,state,49,Utah,6212,Offices of Dentists,All businesses,,Businesses,700,,,
 us-ut-census-nesd-2024,state,49,Utah,6212,Offices of Dentists,All businesses,,Sales (thousand dollars),146833,,,
@@ -3915,7 +3915,7 @@ us-ut-census-nesd-2024,state,49,Utah,6213,Offices of other health practitioners,
 us-ut-census-nesd-2024,state,49,Utah,6213,Offices of other health practitioners,Native Hawaiian and Other Pacific Islander,,Sales (thousand dollars),1986,,,
 us-ut-census-nesd-2024,state,49,Utah,62131,Offices of chiropractors,All businesses,,Businesses,300,,,
 us-ut-census-nesd-2024,state,49,Utah,62131,Offices of chiropractors,All businesses,,Sales (thousand dollars),21397,,,
-us-ut-census-nesd-2024,state,49,Utah,62131,Offices of chiropractors,Hispanic or Latino,,Businesses,,,,"No figure published, usually because there are very few"
+us-ut-census-nesd-2024,state,49,Utah,62131,Offices of chiropractors,Hispanic or Latino,,Businesses,,,,Not published by the owner
 us-ut-census-nesd-2024,state,49,Utah,62131,Offices of chiropractors,Hispanic or Latino,,Sales (thousand dollars),704,,,
 us-ut-census-nesd-2024,state,49,Utah,62131,Offices of chiropractors,Equally Hispanic and non-Hispanic,,Businesses,,,,Not applicable
 us-ut-census-nesd-2024,state,49,Utah,62131,Offices of chiropractors,Equally Hispanic and non-Hispanic,,Sales (thousand dollars),,,,Not applicable
@@ -3949,7 +3949,7 @@ us-ut-census-nesd-2024,state,49,Utah,62133,Offices of Mental Health Practitioner
 us-ut-census-nesd-2024,state,49,Utah,62133,Offices of Mental Health Practitioners (except Physicians),American Indian and Alaska Native,,Sales (thousand dollars),1489,,,
 us-ut-census-nesd-2024,state,49,Utah,62133,Offices of Mental Health Practitioners (except Physicians),Asian,,Businesses,40,,,
 us-ut-census-nesd-2024,state,49,Utah,62133,Offices of Mental Health Practitioners (except Physicians),Asian,,Sales (thousand dollars),2079,,,
-us-ut-census-nesd-2024,state,49,Utah,62133,Offices of Mental Health Practitioners (except Physicians),Native Hawaiian and Other Pacific Islander,,Businesses,,,,"No figure published, usually because there are very few"
+us-ut-census-nesd-2024,state,49,Utah,62133,Offices of Mental Health Practitioners (except Physicians),Native Hawaiian and Other Pacific Islander,,Businesses,,,,Not published by the owner
 us-ut-census-nesd-2024,state,49,Utah,62133,Offices of Mental Health Practitioners (except Physicians),Native Hawaiian and Other Pacific Islander,,Sales (thousand dollars),545,,,
 us-ut-census-nesd-2024,state,49,Utah,62134,"Offices of Physical, Occupational and Speech Therapists, and Audiologists",All businesses,,Businesses,900,,,
 us-ut-census-nesd-2024,state,49,Utah,62134,"Offices of Physical, Occupational and Speech Therapists, and Audiologists",All businesses,,Sales (thousand dollars),35129,,,
@@ -4087,7 +4087,7 @@ us-ut-census-nesd-2024,state,49,Utah,623,Nursing and Residential Care Facilities
 us-ut-census-nesd-2024,state,49,Utah,623,Nursing and Residential Care Facilities,White,,Sales (thousand dollars),24870,,,
 us-ut-census-nesd-2024,state,49,Utah,623,Nursing and Residential Care Facilities,Black or African American,,Businesses,20,,,
 us-ut-census-nesd-2024,state,49,Utah,623,Nursing and Residential Care Facilities,Black or African American,,Sales (thousand dollars),253,,,
-us-ut-census-nesd-2024,state,49,Utah,623,Nursing and Residential Care Facilities,American Indian and Alaska Native,,Businesses,,,,"No figure published, usually because there are very few"
+us-ut-census-nesd-2024,state,49,Utah,623,Nursing and Residential Care Facilities,American Indian and Alaska Native,,Businesses,,,,Not published by the owner
 us-ut-census-nesd-2024,state,49,Utah,623,Nursing and Residential Care Facilities,American Indian and Alaska Native,,Sales (thousand dollars),279,,,
 us-ut-census-nesd-2024,state,49,Utah,623,Nursing and Residential Care Facilities,Asian,,Businesses,30,,,
 us-ut-census-nesd-2024,state,49,Utah,623,Nursing and Residential Care Facilities,Asian,,Sales (thousand dollars),1176,,,
@@ -4119,7 +4119,7 @@ us-ut-census-nesd-2024,state,49,Utah,6241,Individual and Family Services,White,,
 us-ut-census-nesd-2024,state,49,Utah,6241,Individual and Family Services,White,,Sales (thousand dollars),45536,,,
 us-ut-census-nesd-2024,state,49,Utah,6241,Individual and Family Services,Black or African American,,Businesses,60,,,
 us-ut-census-nesd-2024,state,49,Utah,6241,Individual and Family Services,Black or African American,,Sales (thousand dollars),878,,,
-us-ut-census-nesd-2024,state,49,Utah,6241,Individual and Family Services,American Indian and Alaska Native,,Businesses,,,,"No figure published, usually because there are very few"
+us-ut-census-nesd-2024,state,49,Utah,6241,Individual and Family Services,American Indian and Alaska Native,,Businesses,,,,Not published by the owner
 us-ut-census-nesd-2024,state,49,Utah,6241,Individual and Family Services,American Indian and Alaska Native,,Sales (thousand dollars),148,,,
 us-ut-census-nesd-2024,state,49,Utah,6241,Individual and Family Services,Asian,,Businesses,30,,,
 us-ut-census-nesd-2024,state,49,Utah,6241,Individual and Family Services,Asian,,Sales (thousand dollars),784,,,
@@ -4203,7 +4203,7 @@ us-ut-census-nesd-2024,state,49,Utah,711,"Performing Arts, Spectator Sports, and
 us-ut-census-nesd-2024,state,49,Utah,711,"Performing Arts, Spectator Sports, and Related Industries",All businesses,,Sales (thousand dollars),471943,,,
 us-ut-census-nesd-2024,state,49,Utah,711,"Performing Arts, Spectator Sports, and Related Industries",Hispanic or Latino,,Businesses,1100,,,
 us-ut-census-nesd-2024,state,49,Utah,711,"Performing Arts, Spectator Sports, and Related Industries",Hispanic or Latino,,Sales (thousand dollars),26421,,,
-us-ut-census-nesd-2024,state,49,Utah,711,"Performing Arts, Spectator Sports, and Related Industries",Equally Hispanic and non-Hispanic,,Businesses,,,,"No figure published, usually because there are very few"
+us-ut-census-nesd-2024,state,49,Utah,711,"Performing Arts, Spectator Sports, and Related Industries",Equally Hispanic and non-Hispanic,,Businesses,,,,Not published by the owner
 us-ut-census-nesd-2024,state,49,Utah,711,"Performing Arts, Spectator Sports, and Related Industries",Equally Hispanic and non-Hispanic,,Sales (thousand dollars),333,,,
 us-ut-census-nesd-2024,state,49,Utah,711,"Performing Arts, Spectator Sports, and Related Industries",Not Hispanic,,Businesses,16500,,,
 us-ut-census-nesd-2024,state,49,Utah,711,"Performing Arts, Spectator Sports, and Related Industries",Not Hispanic,,Sales (thousand dollars),419163,,,
@@ -4271,9 +4271,9 @@ us-ut-census-nesd-2024,state,49,Utah,7113,"Promoters of Performing Arts, Sports,
 us-ut-census-nesd-2024,state,49,Utah,7113,"Promoters of Performing Arts, Sports, and Similar Events",Not Hispanic,,Sales (thousand dollars),48681,,,
 us-ut-census-nesd-2024,state,49,Utah,7113,"Promoters of Performing Arts, Sports, and Similar Events",White,,Businesses,1000,,,
 us-ut-census-nesd-2024,state,49,Utah,7113,"Promoters of Performing Arts, Sports, and Similar Events",White,,Sales (thousand dollars),51081,,,
-us-ut-census-nesd-2024,state,49,Utah,7113,"Promoters of Performing Arts, Sports, and Similar Events",Black or African American,,Businesses,,,,"No figure published, usually because there are very few"
+us-ut-census-nesd-2024,state,49,Utah,7113,"Promoters of Performing Arts, Sports, and Similar Events",Black or African American,,Businesses,,,,Not published by the owner
 us-ut-census-nesd-2024,state,49,Utah,7113,"Promoters of Performing Arts, Sports, and Similar Events",Black or African American,,Sales (thousand dollars),731,,,
-us-ut-census-nesd-2024,state,49,Utah,7113,"Promoters of Performing Arts, Sports, and Similar Events",American Indian and Alaska Native,,Businesses,,,,"No figure published, usually because there are very few"
+us-ut-census-nesd-2024,state,49,Utah,7113,"Promoters of Performing Arts, Sports, and Similar Events",American Indian and Alaska Native,,Businesses,,,,Not published by the owner
 us-ut-census-nesd-2024,state,49,Utah,7113,"Promoters of Performing Arts, Sports, and Similar Events",American Indian and Alaska Native,,Sales (thousand dollars),172,,,
 us-ut-census-nesd-2024,state,49,Utah,7113,"Promoters of Performing Arts, Sports, and Similar Events",Asian,,Businesses,20,,,
 us-ut-census-nesd-2024,state,49,Utah,7113,"Promoters of Performing Arts, Sports, and Similar Events",Asian,,Sales (thousand dollars),574,,,
@@ -4379,7 +4379,7 @@ us-ut-census-nesd-2024,state,49,Utah,7139,Other Amusement and Recreation Industr
 us-ut-census-nesd-2024,state,49,Utah,7139,Other Amusement and Recreation Industries,White,,Sales (thousand dollars),75877,,,
 us-ut-census-nesd-2024,state,49,Utah,7139,Other Amusement and Recreation Industries,Black or African American,,Businesses,20,,,
 us-ut-census-nesd-2024,state,49,Utah,7139,Other Amusement and Recreation Industries,Black or African American,,Sales (thousand dollars),1082,,,
-us-ut-census-nesd-2024,state,49,Utah,7139,Other Amusement and Recreation Industries,American Indian and Alaska Native,,Businesses,,,,"No figure published, usually because there are very few"
+us-ut-census-nesd-2024,state,49,Utah,7139,Other Amusement and Recreation Industries,American Indian and Alaska Native,,Businesses,,,,Not published by the owner
 us-ut-census-nesd-2024,state,49,Utah,7139,Other Amusement and Recreation Industries,American Indian and Alaska Native,,Sales (thousand dollars),246,,,
 us-ut-census-nesd-2024,state,49,Utah,7139,Other Amusement and Recreation Industries,Asian,,Businesses,50,,,
 us-ut-census-nesd-2024,state,49,Utah,7139,Other Amusement and Recreation Industries,Asian,,Sales (thousand dollars),1444,,,
@@ -4413,7 +4413,7 @@ us-ut-census-nesd-2024,state,49,Utah,721,Accommodation,White,,Businesses,1400,,,
 us-ut-census-nesd-2024,state,49,Utah,721,Accommodation,White,,Sales (thousand dollars),56004,,,
 us-ut-census-nesd-2024,state,49,Utah,721,Accommodation,Black or African American,,Businesses,30,,,
 us-ut-census-nesd-2024,state,49,Utah,721,Accommodation,Black or African American,,Sales (thousand dollars),562,,,
-us-ut-census-nesd-2024,state,49,Utah,721,Accommodation,American Indian and Alaska Native,,Businesses,,,,"No figure published, usually because there are very few"
+us-ut-census-nesd-2024,state,49,Utah,721,Accommodation,American Indian and Alaska Native,,Businesses,,,,Not published by the owner
 us-ut-census-nesd-2024,state,49,Utah,721,Accommodation,American Indian and Alaska Native,,Sales (thousand dollars),300,,,
 us-ut-census-nesd-2024,state,49,Utah,721,Accommodation,Asian,,Businesses,70,,,
 us-ut-census-nesd-2024,state,49,Utah,721,Accommodation,Asian,,Sales (thousand dollars),5841,,,
@@ -4429,11 +4429,11 @@ us-ut-census-nesd-2024,state,49,Utah,7211,Traveler Accommodation,White,,Business
 us-ut-census-nesd-2024,state,49,Utah,7211,Traveler Accommodation,White,,Sales (thousand dollars),44492,,,
 us-ut-census-nesd-2024,state,49,Utah,7211,Traveler Accommodation,Black or African American,,Businesses,20,,,
 us-ut-census-nesd-2024,state,49,Utah,7211,Traveler Accommodation,Black or African American,,Sales (thousand dollars),511,,,
-us-ut-census-nesd-2024,state,49,Utah,7211,Traveler Accommodation,American Indian and Alaska Native,,Businesses,,,,"No figure published, usually because there are very few"
+us-ut-census-nesd-2024,state,49,Utah,7211,Traveler Accommodation,American Indian and Alaska Native,,Businesses,,,,Not published by the owner
 us-ut-census-nesd-2024,state,49,Utah,7211,Traveler Accommodation,American Indian and Alaska Native,,Sales (thousand dollars),300,,,
 us-ut-census-nesd-2024,state,49,Utah,7211,Traveler Accommodation,Asian,,Businesses,60,,,
 us-ut-census-nesd-2024,state,49,Utah,7211,Traveler Accommodation,Asian,,Sales (thousand dollars),5701,,,
-us-ut-census-nesd-2024,state,49,Utah,7211,Traveler Accommodation,Native Hawaiian and Other Pacific Islander,,Businesses,,,,"No figure published, usually because there are very few"
+us-ut-census-nesd-2024,state,49,Utah,7211,Traveler Accommodation,Native Hawaiian and Other Pacific Islander,,Businesses,,,,Not published by the owner
 us-ut-census-nesd-2024,state,49,Utah,7211,Traveler Accommodation,Native Hawaiian and Other Pacific Islander,,Sales (thousand dollars),249,,,
 us-ut-census-nesd-2024,state,49,Utah,7212,RV (Recreational Vehicle) Parks and Recreational Camps,All businesses,,Businesses,90,,,
 us-ut-census-nesd-2024,state,49,Utah,7212,RV (Recreational Vehicle) Parks and Recreational Camps,All businesses,,Sales (thousand dollars),5793,,,
@@ -4505,7 +4505,7 @@ us-ut-census-nesd-2024,state,49,Utah,7223,Special food services,Native Hawaiian 
 us-ut-census-nesd-2024,state,49,Utah,7223,Special food services,Native Hawaiian and Other Pacific Islander,,Sales (thousand dollars),1268,,,
 us-ut-census-nesd-2024,state,49,Utah,7224,Drinking Places (Alcoholic Beverages),All businesses,,Businesses,70,,,
 us-ut-census-nesd-2024,state,49,Utah,7224,Drinking Places (Alcoholic Beverages),All businesses,,Sales (thousand dollars),5610,,,
-us-ut-census-nesd-2024,state,49,Utah,7224,Drinking Places (Alcoholic Beverages),Hispanic or Latino,,Businesses,,,,"No figure published, usually because there are very few"
+us-ut-census-nesd-2024,state,49,Utah,7224,Drinking Places (Alcoholic Beverages),Hispanic or Latino,,Businesses,,,,Not published by the owner
 us-ut-census-nesd-2024,state,49,Utah,7224,Drinking Places (Alcoholic Beverages),Hispanic or Latino,,Sales (thousand dollars),252,,,
 us-ut-census-nesd-2024,state,49,Utah,7224,Drinking Places (Alcoholic Beverages),Equally Hispanic and non-Hispanic,,Businesses,,,,Not applicable
 us-ut-census-nesd-2024,state,49,Utah,7224,Drinking Places (Alcoholic Beverages),Equally Hispanic and non-Hispanic,,Sales (thousand dollars),,,,Not applicable
@@ -4515,7 +4515,7 @@ us-ut-census-nesd-2024,state,49,Utah,7224,Drinking Places (Alcoholic Beverages),
 us-ut-census-nesd-2024,state,49,Utah,7224,Drinking Places (Alcoholic Beverages),White,,Sales (thousand dollars),2719,,,
 us-ut-census-nesd-2024,state,49,Utah,72241,Drinking Places (Alcoholic Beverages),All businesses,,Businesses,70,,,
 us-ut-census-nesd-2024,state,49,Utah,72241,Drinking Places (Alcoholic Beverages),All businesses,,Sales (thousand dollars),5610,,,
-us-ut-census-nesd-2024,state,49,Utah,72241,Drinking Places (Alcoholic Beverages),Hispanic or Latino,,Businesses,,,,"No figure published, usually because there are very few"
+us-ut-census-nesd-2024,state,49,Utah,72241,Drinking Places (Alcoholic Beverages),Hispanic or Latino,,Businesses,,,,Not published by the owner
 us-ut-census-nesd-2024,state,49,Utah,72241,Drinking Places (Alcoholic Beverages),Hispanic or Latino,,Sales (thousand dollars),252,,,
 us-ut-census-nesd-2024,state,49,Utah,72241,Drinking Places (Alcoholic Beverages),Equally Hispanic and non-Hispanic,,Businesses,,,,Not applicable
 us-ut-census-nesd-2024,state,49,Utah,72241,Drinking Places (Alcoholic Beverages),Equally Hispanic and non-Hispanic,,Sales (thousand dollars),,,,Not applicable
@@ -4567,7 +4567,7 @@ us-ut-census-nesd-2024,state,49,Utah,722511,Full-Service Restaurants,Black or Af
 us-ut-census-nesd-2024,state,49,Utah,722511,Full-Service Restaurants,Black or African American,,Sales (thousand dollars),872,,,
 us-ut-census-nesd-2024,state,49,Utah,722511,Full-Service Restaurants,Asian,,Businesses,100,,,
 us-ut-census-nesd-2024,state,49,Utah,722511,Full-Service Restaurants,Asian,,Sales (thousand dollars),9849,,,
-us-ut-census-nesd-2024,state,49,Utah,722511,Full-Service Restaurants,Native Hawaiian and Other Pacific Islander,,Businesses,,,,"No figure published, usually because there are very few"
+us-ut-census-nesd-2024,state,49,Utah,722511,Full-Service Restaurants,Native Hawaiian and Other Pacific Islander,,Businesses,,,,Not published by the owner
 us-ut-census-nesd-2024,state,49,Utah,722511,Full-Service Restaurants,Native Hawaiian and Other Pacific Islander,,Sales (thousand dollars),490,,,
 us-ut-census-nesd-2024,state,49,Utah,722513,Limited-Service Restaurants,All businesses,,Businesses,400,,,
 us-ut-census-nesd-2024,state,49,Utah,722513,Limited-Service Restaurants,All businesses,,Sales (thousand dollars),21703,,,
@@ -4577,7 +4577,7 @@ us-ut-census-nesd-2024,state,49,Utah,722513,Limited-Service Restaurants,Not Hisp
 us-ut-census-nesd-2024,state,49,Utah,722513,Limited-Service Restaurants,Not Hispanic,,Sales (thousand dollars),11737,,,
 us-ut-census-nesd-2024,state,49,Utah,722513,Limited-Service Restaurants,White,,Businesses,300,,,
 us-ut-census-nesd-2024,state,49,Utah,722513,Limited-Service Restaurants,White,,Sales (thousand dollars),15840,,,
-us-ut-census-nesd-2024,state,49,Utah,722513,Limited-Service Restaurants,American Indian and Alaska Native,,Businesses,,,,"No figure published, usually because there are very few"
+us-ut-census-nesd-2024,state,49,Utah,722513,Limited-Service Restaurants,American Indian and Alaska Native,,Businesses,,,,Not published by the owner
 us-ut-census-nesd-2024,state,49,Utah,722513,Limited-Service Restaurants,American Indian and Alaska Native,,Sales (thousand dollars),374,,,
 us-ut-census-nesd-2024,state,49,Utah,722513,Limited-Service Restaurants,Asian,,Businesses,40,,,
 us-ut-census-nesd-2024,state,49,Utah,722513,Limited-Service Restaurants,Asian,,Sales (thousand dollars),2553,,,
@@ -4705,7 +4705,7 @@ us-ut-census-nesd-2024,state,49,Utah,8112,Electronic and Precision Equipment Rep
 us-ut-census-nesd-2024,state,49,Utah,8112,Electronic and Precision Equipment Repair and Maintenance,Not Hispanic,,Sales (thousand dollars),14042,,,
 us-ut-census-nesd-2024,state,49,Utah,8112,Electronic and Precision Equipment Repair and Maintenance,White,,Businesses,250,,,
 us-ut-census-nesd-2024,state,49,Utah,8112,Electronic and Precision Equipment Repair and Maintenance,White,,Sales (thousand dollars),15285,,,
-us-ut-census-nesd-2024,state,49,Utah,8112,Electronic and Precision Equipment Repair and Maintenance,Asian,,Businesses,,,,"No figure published, usually because there are very few"
+us-ut-census-nesd-2024,state,49,Utah,8112,Electronic and Precision Equipment Repair and Maintenance,Asian,,Businesses,,,,Not published by the owner
 us-ut-census-nesd-2024,state,49,Utah,8112,Electronic and Precision Equipment Repair and Maintenance,Asian,,Sales (thousand dollars),355,,,
 us-ut-census-nesd-2024,state,49,Utah,81121,Electronic and Precision Equipment Repair and Maintenance,All businesses,,Businesses,250,,,
 us-ut-census-nesd-2024,state,49,Utah,81121,Electronic and Precision Equipment Repair and Maintenance,All businesses,,Sales (thousand dollars),15866,,,
@@ -4717,7 +4717,7 @@ us-ut-census-nesd-2024,state,49,Utah,81121,Electronic and Precision Equipment Re
 us-ut-census-nesd-2024,state,49,Utah,81121,Electronic and Precision Equipment Repair and Maintenance,Not Hispanic,,Sales (thousand dollars),14042,,,
 us-ut-census-nesd-2024,state,49,Utah,81121,Electronic and Precision Equipment Repair and Maintenance,White,,Businesses,250,,,
 us-ut-census-nesd-2024,state,49,Utah,81121,Electronic and Precision Equipment Repair and Maintenance,White,,Sales (thousand dollars),15285,,,
-us-ut-census-nesd-2024,state,49,Utah,81121,Electronic and Precision Equipment Repair and Maintenance,Asian,,Businesses,,,,"No figure published, usually because there are very few"
+us-ut-census-nesd-2024,state,49,Utah,81121,Electronic and Precision Equipment Repair and Maintenance,Asian,,Businesses,,,,Not published by the owner
 us-ut-census-nesd-2024,state,49,Utah,81121,Electronic and Precision Equipment Repair and Maintenance,Asian,,Sales (thousand dollars),355,,,
 us-ut-census-nesd-2024,state,49,Utah,8113,Commercial and Industrial Machinery and Equipment (except Automotive and Electronic) Repair and Maintenance,All businesses,,Businesses,300,,,
 us-ut-census-nesd-2024,state,49,Utah,8113,Commercial and Industrial Machinery and Equipment (except Automotive and Electronic) Repair and Maintenance,All businesses,,Sales (thousand dollars),22321,,,
@@ -4743,13 +4743,13 @@ us-ut-census-nesd-2024,state,49,Utah,8114,Personal and Household Goods Repair an
 us-ut-census-nesd-2024,state,49,Utah,8114,Personal and Household Goods Repair and Maintenance,Not Hispanic,,Sales (thousand dollars),78015,,,
 us-ut-census-nesd-2024,state,49,Utah,8114,Personal and Household Goods Repair and Maintenance,White,,Businesses,1600,,,
 us-ut-census-nesd-2024,state,49,Utah,8114,Personal and Household Goods Repair and Maintenance,White,,Sales (thousand dollars),83455,,,
-us-ut-census-nesd-2024,state,49,Utah,8114,Personal and Household Goods Repair and Maintenance,Black or African American,,Businesses,,,,"No figure published, usually because there are very few"
+us-ut-census-nesd-2024,state,49,Utah,8114,Personal and Household Goods Repair and Maintenance,Black or African American,,Businesses,,,,Not published by the owner
 us-ut-census-nesd-2024,state,49,Utah,8114,Personal and Household Goods Repair and Maintenance,Black or African American,,Sales (thousand dollars),724,,,
 us-ut-census-nesd-2024,state,49,Utah,8114,Personal and Household Goods Repair and Maintenance,American Indian and Alaska Native,,Businesses,20,,,
 us-ut-census-nesd-2024,state,49,Utah,8114,Personal and Household Goods Repair and Maintenance,American Indian and Alaska Native,,Sales (thousand dollars),511,,,
 us-ut-census-nesd-2024,state,49,Utah,8114,Personal and Household Goods Repair and Maintenance,Asian,,Businesses,60,,,
 us-ut-census-nesd-2024,state,49,Utah,8114,Personal and Household Goods Repair and Maintenance,Asian,,Sales (thousand dollars),3735,,,
-us-ut-census-nesd-2024,state,49,Utah,8114,Personal and Household Goods Repair and Maintenance,Native Hawaiian and Other Pacific Islander,,Businesses,,,,"No figure published, usually because there are very few"
+us-ut-census-nesd-2024,state,49,Utah,8114,Personal and Household Goods Repair and Maintenance,Native Hawaiian and Other Pacific Islander,,Businesses,,,,Not published by the owner
 us-ut-census-nesd-2024,state,49,Utah,8114,Personal and Household Goods Repair and Maintenance,Native Hawaiian and Other Pacific Islander,,Sales (thousand dollars),522,,,
 us-ut-census-nesd-2024,state,49,Utah,81141,Home and Garden Equipment and Appliance Repair and Maintenance,All businesses,,Businesses,300,,,
 us-ut-census-nesd-2024,state,49,Utah,81141,Home and Garden Equipment and Appliance Repair and Maintenance,All businesses,,Sales (thousand dollars),16737,,,
@@ -4761,7 +4761,7 @@ us-ut-census-nesd-2024,state,49,Utah,81141,Home and Garden Equipment and Applian
 us-ut-census-nesd-2024,state,49,Utah,81141,Home and Garden Equipment and Appliance Repair and Maintenance,Not Hispanic,,Sales (thousand dollars),12711,,,
 us-ut-census-nesd-2024,state,49,Utah,81141,Home and Garden Equipment and Appliance Repair and Maintenance,White,,Businesses,300,,,
 us-ut-census-nesd-2024,state,49,Utah,81141,Home and Garden Equipment and Appliance Repair and Maintenance,White,,Sales (thousand dollars),14318,,,
-us-ut-census-nesd-2024,state,49,Utah,81141,Home and Garden Equipment and Appliance Repair and Maintenance,Asian,,Businesses,,,,"No figure published, usually because there are very few"
+us-ut-census-nesd-2024,state,49,Utah,81141,Home and Garden Equipment and Appliance Repair and Maintenance,Asian,,Businesses,,,,Not published by the owner
 us-ut-census-nesd-2024,state,49,Utah,81141,Home and Garden Equipment and Appliance Repair and Maintenance,Asian,,Sales (thousand dollars),417,,,
 us-ut-census-nesd-2024,state,49,Utah,81142,Reupholstery and Furniture Repair,All businesses,,Businesses,150,,,
 us-ut-census-nesd-2024,state,49,Utah,81142,Reupholstery and Furniture Repair,All businesses,,Sales (thousand dollars),8889,,,
@@ -4787,7 +4787,7 @@ us-ut-census-nesd-2024,state,49,Utah,81149,Other Personal and Household Goods Re
 us-ut-census-nesd-2024,state,49,Utah,81149,Other Personal and Household Goods Repair and Maintenance,Not Hispanic,,Sales (thousand dollars),56310,,,
 us-ut-census-nesd-2024,state,49,Utah,81149,Other Personal and Household Goods Repair and Maintenance,White,,Businesses,1200,,,
 us-ut-census-nesd-2024,state,49,Utah,81149,Other Personal and Household Goods Repair and Maintenance,White,,Sales (thousand dollars),59426,,,
-us-ut-census-nesd-2024,state,49,Utah,81149,Other Personal and Household Goods Repair and Maintenance,Black or African American,,Businesses,,,,"No figure published, usually because there are very few"
+us-ut-census-nesd-2024,state,49,Utah,81149,Other Personal and Household Goods Repair and Maintenance,Black or African American,,Businesses,,,,Not published by the owner
 us-ut-census-nesd-2024,state,49,Utah,81149,Other Personal and Household Goods Repair and Maintenance,Black or African American,,Sales (thousand dollars),534,,,
 us-ut-census-nesd-2024,state,49,Utah,81149,Other Personal and Household Goods Repair and Maintenance,Asian,,Businesses,40,,,
 us-ut-census-nesd-2024,state,49,Utah,81149,Other Personal and Household Goods Repair and Maintenance,Asian,,Sales (thousand dollars),2914,,,
@@ -4865,7 +4865,7 @@ us-ut-census-nesd-2024,state,49,Utah,812112,Beauty Salons,All businesses,,Busine
 us-ut-census-nesd-2024,state,49,Utah,812112,Beauty Salons,All businesses,,Sales (thousand dollars),266699,,,
 us-ut-census-nesd-2024,state,49,Utah,812112,Beauty Salons,Hispanic or Latino,,Businesses,900,,,
 us-ut-census-nesd-2024,state,49,Utah,812112,Beauty Salons,Hispanic or Latino,,Sales (thousand dollars),29269,,,
-us-ut-census-nesd-2024,state,49,Utah,812112,Beauty Salons,Equally Hispanic and non-Hispanic,,Businesses,,,,"No figure published, usually because there are very few"
+us-ut-census-nesd-2024,state,49,Utah,812112,Beauty Salons,Equally Hispanic and non-Hispanic,,Businesses,,,,Not published by the owner
 us-ut-census-nesd-2024,state,49,Utah,812112,Beauty Salons,Equally Hispanic and non-Hispanic,,Sales (thousand dollars),556,,,
 us-ut-census-nesd-2024,state,49,Utah,812112,Beauty Salons,Not Hispanic,,Businesses,8100,,,
 us-ut-census-nesd-2024,state,49,Utah,812112,Beauty Salons,Not Hispanic,,Sales (thousand dollars),235249,,,
@@ -4913,7 +4913,7 @@ us-ut-census-nesd-2024,state,49,Utah,81219,Other Personal Care Services,Native H
 us-ut-census-nesd-2024,state,49,Utah,81219,Other Personal Care Services,Native Hawaiian and Other Pacific Islander,,Sales (thousand dollars),1368,,,
 us-ut-census-nesd-2024,state,49,Utah,8122,Death Care Services,All businesses,,Businesses,70,,,
 us-ut-census-nesd-2024,state,49,Utah,8122,Death Care Services,All businesses,,Sales (thousand dollars),4758,,,
-us-ut-census-nesd-2024,state,49,Utah,8122,Death Care Services,Hispanic or Latino,,Businesses,,,,"No figure published, usually because there are very few"
+us-ut-census-nesd-2024,state,49,Utah,8122,Death Care Services,Hispanic or Latino,,Businesses,,,,Not published by the owner
 us-ut-census-nesd-2024,state,49,Utah,8122,Death Care Services,Hispanic or Latino,,Sales (thousand dollars),145,,,
 us-ut-census-nesd-2024,state,49,Utah,8122,Death Care Services,Not Hispanic,,Businesses,60,,,
 us-ut-census-nesd-2024,state,49,Utah,8122,Death Care Services,Not Hispanic,,Sales (thousand dollars),4592,,,
@@ -4921,7 +4921,7 @@ us-ut-census-nesd-2024,state,49,Utah,8122,Death Care Services,White,,Businesses,
 us-ut-census-nesd-2024,state,49,Utah,8122,Death Care Services,White,,Sales (thousand dollars),4727,,,
 us-ut-census-nesd-2024,state,49,Utah,81221,Funeral Homes and Funeral Services,All businesses,,Businesses,60,,,
 us-ut-census-nesd-2024,state,49,Utah,81221,Funeral Homes and Funeral Services,All businesses,,Sales (thousand dollars),3827,,,
-us-ut-census-nesd-2024,state,49,Utah,81221,Funeral Homes and Funeral Services,Hispanic or Latino,,Businesses,,,,"No figure published, usually because there are very few"
+us-ut-census-nesd-2024,state,49,Utah,81221,Funeral Homes and Funeral Services,Hispanic or Latino,,Businesses,,,,Not published by the owner
 us-ut-census-nesd-2024,state,49,Utah,81221,Funeral Homes and Funeral Services,Hispanic or Latino,,Sales (thousand dollars),145,,,
 us-ut-census-nesd-2024,state,49,Utah,81221,Funeral Homes and Funeral Services,Not Hispanic,,Businesses,50,,,
 us-ut-census-nesd-2024,state,49,Utah,81221,Funeral Homes and Funeral Services,Not Hispanic,,Sales (thousand dollars),3661,,,
@@ -4949,7 +4949,7 @@ us-ut-census-nesd-2024,state,49,Utah,81231,Coin-Operated Laundries and Drycleane
 us-ut-census-nesd-2024,state,49,Utah,81231,Coin-Operated Laundries and Drycleaners,White,,Sales (thousand dollars),5259,,,
 us-ut-census-nesd-2024,state,49,Utah,81232,Drycleaning and Laundry Services (except Coin-Operated),All businesses,,Businesses,100,,,
 us-ut-census-nesd-2024,state,49,Utah,81232,Drycleaning and Laundry Services (except Coin-Operated),All businesses,,Sales (thousand dollars),4054,,,
-us-ut-census-nesd-2024,state,49,Utah,81232,Drycleaning and Laundry Services (except Coin-Operated),Hispanic or Latino,,Businesses,,,,"No figure published, usually because there are very few"
+us-ut-census-nesd-2024,state,49,Utah,81232,Drycleaning and Laundry Services (except Coin-Operated),Hispanic or Latino,,Businesses,,,,Not published by the owner
 us-ut-census-nesd-2024,state,49,Utah,81232,Drycleaning and Laundry Services (except Coin-Operated),Hispanic or Latino,,Sales (thousand dollars),993,,,
 us-ut-census-nesd-2024,state,49,Utah,81232,Drycleaning and Laundry Services (except Coin-Operated),Not Hispanic,,Businesses,90,,,
 us-ut-census-nesd-2024,state,49,Utah,81232,Drycleaning and Laundry Services (except Coin-Operated),Not Hispanic,,Sales (thousand dollars),3039,,,
@@ -4987,11 +4987,11 @@ us-ut-census-nesd-2024,state,49,Utah,81291,Pet Care (except Veterinary) Services
 us-ut-census-nesd-2024,state,49,Utah,81291,Pet Care (except Veterinary) Services,American Indian and Alaska Native,,Sales (thousand dollars),351,,,
 us-ut-census-nesd-2024,state,49,Utah,81291,Pet Care (except Veterinary) Services,Asian,,Businesses,50,,,
 us-ut-census-nesd-2024,state,49,Utah,81291,Pet Care (except Veterinary) Services,Asian,,Sales (thousand dollars),829,,,
-us-ut-census-nesd-2024,state,49,Utah,81291,Pet Care (except Veterinary) Services,Native Hawaiian and Other Pacific Islander,,Businesses,,,,"No figure published, usually because there are very few"
+us-ut-census-nesd-2024,state,49,Utah,81291,Pet Care (except Veterinary) Services,Native Hawaiian and Other Pacific Islander,,Businesses,,,,Not published by the owner
 us-ut-census-nesd-2024,state,49,Utah,81291,Pet Care (except Veterinary) Services,Native Hawaiian and Other Pacific Islander,,Sales (thousand dollars),259,,,
 us-ut-census-nesd-2024,state,49,Utah,81292,Photofinishing,All businesses,,Businesses,80,,,
 us-ut-census-nesd-2024,state,49,Utah,81292,Photofinishing,All businesses,,Sales (thousand dollars),2345,,,
-us-ut-census-nesd-2024,state,49,Utah,81292,Photofinishing,Hispanic or Latino,,Businesses,,,,"No figure published, usually because there are very few"
+us-ut-census-nesd-2024,state,49,Utah,81292,Photofinishing,Hispanic or Latino,,Businesses,,,,Not published by the owner
 us-ut-census-nesd-2024,state,49,Utah,81292,Photofinishing,Hispanic or Latino,,Sales (thousand dollars),147,,,
 us-ut-census-nesd-2024,state,49,Utah,81292,Photofinishing,Not Hispanic,,Businesses,70,,,
 us-ut-census-nesd-2024,state,49,Utah,81292,Photofinishing,Not Hispanic,,Sales (thousand dollars),2191,,,
@@ -5109,7 +5109,7 @@ us-ut-census-nesd-2024,state,49,Utah,00,Total for all sectors,Not Hispanic,"Year
 us-ut-census-nesd-2024,state,49,Utah,00,Total for all sectors,Not Hispanic,"Yearly sales: Firms with sales/receipts of $1,000,000 to $2,499,999",Sales (thousand dollars),1406590,,,
 us-ut-census-nesd-2024,state,49,Utah,00,Total for all sectors,All businesses,"Yearly sales: Firms with sales/receipts of $2,500,000 to $4,999,999",Businesses,150,,,
 us-ut-census-nesd-2024,state,49,Utah,00,Total for all sectors,All businesses,"Yearly sales: Firms with sales/receipts of $2,500,000 to $4,999,999",Sales (thousand dollars),532984,,,
-us-ut-census-nesd-2024,state,49,Utah,00,Total for all sectors,Hispanic or Latino,"Yearly sales: Firms with sales/receipts of $2,500,000 to $4,999,999",Businesses,,,,"No figure published, usually because there are very few"
+us-ut-census-nesd-2024,state,49,Utah,00,Total for all sectors,Hispanic or Latino,"Yearly sales: Firms with sales/receipts of $2,500,000 to $4,999,999",Businesses,,,,Not published by the owner
 us-ut-census-nesd-2024,state,49,Utah,00,Total for all sectors,Hispanic or Latino,"Yearly sales: Firms with sales/receipts of $2,500,000 to $4,999,999",Sales (thousand dollars),35730,,,
 us-ut-census-nesd-2024,state,49,Utah,00,Total for all sectors,Not Hispanic,"Yearly sales: Firms with sales/receipts of $2,500,000 to $4,999,999",Businesses,100,,,
 us-ut-census-nesd-2024,state,49,Utah,00,Total for all sectors,Not Hispanic,"Yearly sales: Firms with sales/receipts of $2,500,000 to $4,999,999",Sales (thousand dollars),370101,,,

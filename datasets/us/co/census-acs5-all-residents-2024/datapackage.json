@@ -1,0 +1,37 @@
+{
+  "name": "us-co-census-acs5-all-residents-2024",
+  "title": "Colorado and its counties: all residents together, to compare with each community (ACS 5-year, 2020-2024)",
+  "description": "The same topics as our tables by race and Hispanic origin, for everyone together: age and sex, median age, citizenship, commuting, education, poverty, disability, median household income, earnings, veterans, jobs, homes, health insurance and internet. Use it as the whole when you work out a community\u2019s share, or as the average to compare a community with.",
+  "homepage": "https://corpusinitiative.com/datasets/us/co/census-acs5-all-residents-2024/",
+  "licenses": [
+    {
+      "name": "LicenseRef-US-Government-Public-Domain",
+      "path": "https://census.gov/data/developers/terms-of-service.html",
+      "title": "U.S. federal government work, public domain (17 U.S.C. 105)"
+    }
+  ],
+  "sources": [
+    {
+      "title": "U.S. Census Bureau",
+      "path": "https://www.census.gov/programs-surveys/acs"
+    }
+  ],
+  "citation": "U.S. Census Bureau. (2026). American Community Survey 5-Year Estimates 2020-2024, Tables B01001, B01002, B05003, B08301, B15002, B17001, B18101, B19013, B20004, B21001, B23025, B25003, B27001, B28005, Colorado and its counties. Retrieved 2026-12-24 via the Census Bureau Data API. Accessed via the Corpus Initiative, ID us-co-census-acs5-all-residents-2024.",
+  "keywords": [
+    "Colorado",
+    "ACS",
+    "county",
+    "all residents",
+    "total population",
+    "median household income",
+    "average"
+  ],
+  "resources": [
+    {
+      "name": "census",
+      "path": "data/census.csv",
+      "mediatype": "text/csv",
+      "description": "One row per place and variable, for the state and each county, with label, estimate, margin of error and corpus_source_id."
+    }
+  ]
+}

@@ -27,7 +27,7 @@
     "url": "https://corpusinitiative.com"
   },
   "license": "https://census.gov/data/developers/terms-of-service.html",
-  "citation": "U.S. Census Bureau. (2026). Nonemployer Statistics by Demographics, 2024, Utah. Retrieved 2026-12-23 via the Census Bureau Data API. Accessed via the Corpus Initiative, ID us-ut-census-nesd-2024.",
+  "citation": "U.S. Census Bureau. (2026). Nonemployer Statistics by Demographics, 2024, Utah. Retrieved 2026-12-24 via the Census Bureau Data API. Accessed via the Corpus Initiative, ID us-ut-census-nesd-2024.",
   "creditText": "This product uses the Census Bureau Data API but is not endorsed or certified by the Census Bureau.",
   "keywords": [
     "Utah",
@@ -53,10 +53,10 @@
   },
   "temporalCoverage": "2024/2024",
   "datePublished": "2026",
-  "dateModified": "2026-12-23",
+  "dateModified": "2026-12-24",
   "isAccessibleForFree": true,
   "dct:conformsTo": "http://mlcommons.org/croissant/1.0",
-  "cr:citeAs": "U.S. Census Bureau. (2026). Nonemployer Statistics by Demographics, 2024, Utah. Retrieved 2026-12-23 via the Census Bureau Data API. Accessed via the Corpus Initiative, ID us-ut-census-nesd-2024.",
+  "cr:citeAs": "U.S. Census Bureau. (2026). Nonemployer Statistics by Demographics, 2024, Utah. Retrieved 2026-12-24 via the Census Bureau Data API. Accessed via the Corpus Initiative, ID us-ut-census-nesd-2024.",
   "distribution": [
     {
       "@type": "DataDownload",

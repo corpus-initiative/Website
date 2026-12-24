@@ -1,0 +1,125 @@
+id: us-ut-census-acs5-cities-by-race-2024
+title: 'Utah cities and towns: residents, income, homes and education by race and Hispanic origin (ACS 5-year, 2020-2024)'
+description: Who lives in each Utah city and town, and their median household income, homeownership and education, by race
+  and Hispanic origin and for all residents.
+layers:
+- social
+- economic
+- education
+- housing
+groups:
+- hispanic-latino
+- american-indian-alaska-native
+- native-hawaiian-pacific-islander
+- black-african-american
+- asian
+- multiracial
+- white-non-hispanic
+- all-residents
+geography:
+  country: US
+  region: US-UT
+  region_name: Utah
+  levels:
+  - city
+  notes: Cities, towns and the unincorporated communities the Census Bureau maps as places. People living outside any of them
+    are not here.
+time:
+  start: '2020'
+  end: '2024'
+  published: 2026-01
+  vintage: ACS 5-year 2020-2024 (released January 2026)
+  update_frequency: yearly (2021-2025 due January 2027)
+owner:
+  name: U.S. Census Bureau
+  group: U.S. Census Bureau
+  parent: U.S. Department of Commerce
+  url: https://www.census.gov/programs-surveys/acs
+  contact_url: https://www.census.gov/about/contact-us.html
+license:
+  spdx: LicenseRef-US-Government-Public-Domain
+  name: U.S. federal government work, public domain (17 U.S.C. 105)
+  url: https://census.gov/data/developers/terms-of-service.html
+  redistribution: allowed
+  required_notice: This product uses the Census Bureau Data API but is not endorsed or certified by the Census Bureau.
+  terms_quote: 'Services using the API should display: This product uses the Census Bureau Data API but is not endorsed or
+    certified by the Census Bureau.'
+distribution:
+  mode: mirror
+  access_url: https://data.census.gov/
+  api: https://api.census.gov/data/2024/acs/acs5
+  fetch_script: tools/fetch_census.py
+  files:
+  - path: data/census.csv
+    format: text/csv
+    description: One row per city or town and variable, with label, estimate, margin of error and corpus_source_id.
+variables:
+- name: B03002
+  description: Hispanic or Latino origin by race
+- name: B19013
+  description: Median household income. A letter after the code is the race or Hispanic origin counted; the group column spells
+    it out
+- name: B25003
+  description: Homeowners and renters. A letter after the code is the race or Hispanic origin counted; the group column spells
+    it out
+- name: B15002
+  description: Education, adults 25 and over
+- name: C15002
+  description: Education, adults 25 and over. A letter after the code is the race or Hispanic origin counted; the group column
+    spells it out
+source_url: https://www.census.gov/programs-surveys/acs
+methodology_url: https://www.census.gov/programs-surveys/acs/methodology.html
+citation:
+  text: U.S. Census Bureau. (2026). American Community Survey 5-Year Estimates 2020-2024, Tables B03002, B15002, B19013, B25003
+    and C15002 by race and Hispanic origin, Utah places. Retrieved {retrieved} via the Census Bureau Data API.
+  retrieved: '2026-12-24'
+caveats:
+- These are survey estimates. Keep the margin of error next to every figure; small groups in small places can have errors
+  larger than the estimate. In small towns most figures for a single group are too uncertain to use.
+- Where the Census Bureau does not publish a figure, the row is blank and the note column says why.
+- The cities do not add up to the state, because many people live outside any city or town.
+keywords:
+- Utah
+- ACS
+- cities
+- towns
+- places
+- race
+- ethnicity
+- income
+- homeownership
+- education
+status: mirrored
+checked:
+  date: '2026-12-24'
+  by: Claude (agent)
+  what: Table list checked against the Census API on 2026-12-24. Census API terms read 2026-12-17.
+census:
+  dataset: acs/acs5
+  year: '2024'
+  groups:
+  - B03002
+  - B19013
+  - B25003
+  - B15002
+  - B19013B
+  - B19013C
+  - B19013D
+  - B19013E
+  - B19013H
+  - B19013I
+  - B25003B
+  - B25003C
+  - B25003D
+  - B25003E
+  - B25003H
+  - B25003I
+  - C15002B
+  - C15002C
+  - C15002D
+  - C15002E
+  - C15002H
+  - C15002I
+  for: place:*
+  in: state:49
+  output: data/census.csv

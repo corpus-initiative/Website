@@ -1,0 +1,11 @@
+{
+  "retrieved": "2026-12-24",
+  "source_request": "https://ffiec.cfpb.gov/v2/data-browser-api/view/csv?states=WY&years=2025&loan_purposes=1",
+  "files": [
+    {
+      "path": "data/lending_by_income.csv",
+      "sha256": "1c5b87be68d72079569e55fd79a2e39271eaf02c275af59772538d8304182311",
+      "bytes": 31365
+    }
+  ]
+}

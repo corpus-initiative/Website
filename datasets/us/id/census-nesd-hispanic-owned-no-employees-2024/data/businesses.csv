@@ -39,7 +39,7 @@ us-id-census-nesd-2024,state,16,Idaho,113,Forestry and Logging,Not Hispanic,,Bus
 us-id-census-nesd-2024,state,16,Idaho,113,Forestry and Logging,Not Hispanic,,Sales (thousand dollars),35304,,,
 us-id-census-nesd-2024,state,16,Idaho,113,Forestry and Logging,White,,Businesses,550,,,
 us-id-census-nesd-2024,state,16,Idaho,113,Forestry and Logging,White,,Sales (thousand dollars),35747,,,
-us-id-census-nesd-2024,state,16,Idaho,113,Forestry and Logging,American Indian and Alaska Native,,Businesses,,,,"No figure published, usually because there are very few"
+us-id-census-nesd-2024,state,16,Idaho,113,Forestry and Logging,American Indian and Alaska Native,,Businesses,,,,Not published by the owner
 us-id-census-nesd-2024,state,16,Idaho,113,Forestry and Logging,American Indian and Alaska Native,,Sales (thousand dollars),129,,,
 us-id-census-nesd-2024,state,16,Idaho,114,"Fishing, Hunting and Trapping",All businesses,,Businesses,550,,,
 us-id-census-nesd-2024,state,16,Idaho,114,"Fishing, Hunting and Trapping",All businesses,,Sales (thousand dollars),21356,,,
@@ -59,7 +59,7 @@ us-id-census-nesd-2024,state,16,Idaho,1141,Fishing,Not Hispanic,,Businesses,350,
 us-id-census-nesd-2024,state,16,Idaho,1141,Fishing,Not Hispanic,,Sales (thousand dollars),13467,,,
 us-id-census-nesd-2024,state,16,Idaho,1141,Fishing,White,,Businesses,350,,,
 us-id-census-nesd-2024,state,16,Idaho,1141,Fishing,White,,Sales (thousand dollars),13420,,,
-us-id-census-nesd-2024,state,16,Idaho,1141,Fishing,American Indian and Alaska Native,,Businesses,,,,"No figure published, usually because there are very few"
+us-id-census-nesd-2024,state,16,Idaho,1141,Fishing,American Indian and Alaska Native,,Businesses,,,,Not published by the owner
 us-id-census-nesd-2024,state,16,Idaho,1141,Fishing,American Indian and Alaska Native,,Sales (thousand dollars),401,,,
 us-id-census-nesd-2024,state,16,Idaho,11411,Fishing,All businesses,,Businesses,350,,,
 us-id-census-nesd-2024,state,16,Idaho,11411,Fishing,All businesses,,Sales (thousand dollars),14153,,,
@@ -69,7 +69,7 @@ us-id-census-nesd-2024,state,16,Idaho,11411,Fishing,Not Hispanic,,Businesses,350
 us-id-census-nesd-2024,state,16,Idaho,11411,Fishing,Not Hispanic,,Sales (thousand dollars),13467,,,
 us-id-census-nesd-2024,state,16,Idaho,11411,Fishing,White,,Businesses,350,,,
 us-id-census-nesd-2024,state,16,Idaho,11411,Fishing,White,,Sales (thousand dollars),13420,,,
-us-id-census-nesd-2024,state,16,Idaho,11411,Fishing,American Indian and Alaska Native,,Businesses,,,,"No figure published, usually because there are very few"
+us-id-census-nesd-2024,state,16,Idaho,11411,Fishing,American Indian and Alaska Native,,Businesses,,,,Not published by the owner
 us-id-census-nesd-2024,state,16,Idaho,11411,Fishing,American Indian and Alaska Native,,Sales (thousand dollars),401,,,
 us-id-census-nesd-2024,state,16,Idaho,1142,Hunting and Trapping,All businesses,,Businesses,200,,,
 us-id-census-nesd-2024,state,16,Idaho,1142,Hunting and Trapping,All businesses,,Sales (thousand dollars),7203,,,
@@ -91,11 +91,11 @@ us-id-census-nesd-2024,state,16,Idaho,115,Support activities for agriculture and
 us-id-census-nesd-2024,state,16,Idaho,115,Support activities for agriculture and forestry,Not Hispanic,,Sales (thousand dollars),107778,,,
 us-id-census-nesd-2024,state,16,Idaho,115,Support activities for agriculture and forestry,White,,Businesses,2000,,,
 us-id-census-nesd-2024,state,16,Idaho,115,Support activities for agriculture and forestry,White,,Sales (thousand dollars),113322,,,
-us-id-census-nesd-2024,state,16,Idaho,115,Support activities for agriculture and forestry,Black or African American,,Businesses,,,,"No figure published, usually because there are very few"
+us-id-census-nesd-2024,state,16,Idaho,115,Support activities for agriculture and forestry,Black or African American,,Businesses,,,,Not published by the owner
 us-id-census-nesd-2024,state,16,Idaho,115,Support activities for agriculture and forestry,Black or African American,,Sales (thousand dollars),588,,,
 us-id-census-nesd-2024,state,16,Idaho,115,Support activities for agriculture and forestry,American Indian and Alaska Native,,Businesses,30,,,
 us-id-census-nesd-2024,state,16,Idaho,115,Support activities for agriculture and forestry,American Indian and Alaska Native,,Sales (thousand dollars),1497,,,
-us-id-census-nesd-2024,state,16,Idaho,115,Support activities for agriculture and forestry,Asian,,Businesses,,,,"No figure published, usually because there are very few"
+us-id-census-nesd-2024,state,16,Idaho,115,Support activities for agriculture and forestry,Asian,,Businesses,,,,Not published by the owner
 us-id-census-nesd-2024,state,16,Idaho,115,Support activities for agriculture and forestry,Asian,,Sales (thousand dollars),307,,,
 us-id-census-nesd-2024,state,16,Idaho,1151,Support Activities for Crop Production,All businesses,,Businesses,850,,,
 us-id-census-nesd-2024,state,16,Idaho,1151,Support Activities for Crop Production,All businesses,,Sales (thousand dollars),52951,,,
@@ -105,7 +105,7 @@ us-id-census-nesd-2024,state,16,Idaho,1151,Support Activities for Crop Productio
 us-id-census-nesd-2024,state,16,Idaho,1151,Support Activities for Crop Production,Not Hispanic,,Sales (thousand dollars),47903,,,
 us-id-census-nesd-2024,state,16,Idaho,1151,Support Activities for Crop Production,White,,Businesses,850,,,
 us-id-census-nesd-2024,state,16,Idaho,1151,Support Activities for Crop Production,White,,Sales (thousand dollars),50950,,,
-us-id-census-nesd-2024,state,16,Idaho,1151,Support Activities for Crop Production,Black or African American,,Businesses,,,,"No figure published, usually because there are very few"
+us-id-census-nesd-2024,state,16,Idaho,1151,Support Activities for Crop Production,Black or African American,,Businesses,,,,Not published by the owner
 us-id-census-nesd-2024,state,16,Idaho,1151,Support Activities for Crop Production,Black or African American,,Sales (thousand dollars),125,,,
 us-id-census-nesd-2024,state,16,Idaho,11511,Support Activities for Crop Production,All businesses,,Businesses,850,,,
 us-id-census-nesd-2024,state,16,Idaho,11511,Support Activities for Crop Production,All businesses,,Sales (thousand dollars),52951,,,
@@ -115,7 +115,7 @@ us-id-census-nesd-2024,state,16,Idaho,11511,Support Activities for Crop Producti
 us-id-census-nesd-2024,state,16,Idaho,11511,Support Activities for Crop Production,Not Hispanic,,Sales (thousand dollars),47903,,,
 us-id-census-nesd-2024,state,16,Idaho,11511,Support Activities for Crop Production,White,,Businesses,850,,,
 us-id-census-nesd-2024,state,16,Idaho,11511,Support Activities for Crop Production,White,,Sales (thousand dollars),50950,,,
-us-id-census-nesd-2024,state,16,Idaho,11511,Support Activities for Crop Production,Black or African American,,Businesses,,,,"No figure published, usually because there are very few"
+us-id-census-nesd-2024,state,16,Idaho,11511,Support Activities for Crop Production,Black or African American,,Businesses,,,,Not published by the owner
 us-id-census-nesd-2024,state,16,Idaho,11511,Support Activities for Crop Production,Black or African American,,Sales (thousand dollars),125,,,
 us-id-census-nesd-2024,state,16,Idaho,1152,Support Activities for Animal Production,All businesses,,Businesses,950,,,
 us-id-census-nesd-2024,state,16,Idaho,1152,Support Activities for Animal Production,All businesses,,Sales (thousand dollars),46482,,,
@@ -203,7 +203,7 @@ us-id-census-nesd-2024,state,16,Idaho,21311,Support Activities for Mining,White,
 us-id-census-nesd-2024,state,16,Idaho,21311,Support Activities for Mining,White,,Sales (thousand dollars),7709,,,
 us-id-census-nesd-2024,state,16,Idaho,22,Utilities,All businesses,,Businesses,150,,,
 us-id-census-nesd-2024,state,16,Idaho,22,Utilities,All businesses,,Sales (thousand dollars),14224,,,
-us-id-census-nesd-2024,state,16,Idaho,22,Utilities,Hispanic or Latino,,Businesses,,,,"No figure published, usually because there are very few"
+us-id-census-nesd-2024,state,16,Idaho,22,Utilities,Hispanic or Latino,,Businesses,,,,Not published by the owner
 us-id-census-nesd-2024,state,16,Idaho,22,Utilities,Hispanic or Latino,,Sales (thousand dollars),449,,,
 us-id-census-nesd-2024,state,16,Idaho,22,Utilities,Equally Hispanic and non-Hispanic,,Businesses,,,,Not applicable
 us-id-census-nesd-2024,state,16,Idaho,22,Utilities,Equally Hispanic and non-Hispanic,,Sales (thousand dollars),,,,Not applicable
@@ -213,7 +213,7 @@ us-id-census-nesd-2024,state,16,Idaho,22,Utilities,White,,Businesses,150,,,
 us-id-census-nesd-2024,state,16,Idaho,22,Utilities,White,,Sales (thousand dollars),10718,,,
 us-id-census-nesd-2024,state,16,Idaho,221,Utilities,All businesses,,Businesses,150,,,
 us-id-census-nesd-2024,state,16,Idaho,221,Utilities,All businesses,,Sales (thousand dollars),14224,,,
-us-id-census-nesd-2024,state,16,Idaho,221,Utilities,Hispanic or Latino,,Businesses,,,,"No figure published, usually because there are very few"
+us-id-census-nesd-2024,state,16,Idaho,221,Utilities,Hispanic or Latino,,Businesses,,,,Not published by the owner
 us-id-census-nesd-2024,state,16,Idaho,221,Utilities,Hispanic or Latino,,Sales (thousand dollars),449,,,
 us-id-census-nesd-2024,state,16,Idaho,221,Utilities,Equally Hispanic and non-Hispanic,,Businesses,,,,Not applicable
 us-id-census-nesd-2024,state,16,Idaho,221,Utilities,Equally Hispanic and non-Hispanic,,Sales (thousand dollars),,,,Not applicable
@@ -283,13 +283,13 @@ us-id-census-nesd-2024,state,16,Idaho,2362,Nonresidential building construction,
 us-id-census-nesd-2024,state,16,Idaho,2362,Nonresidential building construction,Not Hispanic,,Sales (thousand dollars),68057,,,
 us-id-census-nesd-2024,state,16,Idaho,2362,Nonresidential building construction,White,,Businesses,550,,,
 us-id-census-nesd-2024,state,16,Idaho,2362,Nonresidential building construction,White,,Sales (thousand dollars),66388,,,
-us-id-census-nesd-2024,state,16,Idaho,2362,Nonresidential building construction,American Indian and Alaska Native,,Businesses,,,,"No figure published, usually because there are very few"
+us-id-census-nesd-2024,state,16,Idaho,2362,Nonresidential building construction,American Indian and Alaska Native,,Businesses,,,,Not published by the owner
 us-id-census-nesd-2024,state,16,Idaho,2362,Nonresidential building construction,American Indian and Alaska Native,,Sales (thousand dollars),2549,,,
-us-id-census-nesd-2024,state,16,Idaho,2362,Nonresidential building construction,Asian,,Businesses,,,,"No figure published, usually because there are very few"
+us-id-census-nesd-2024,state,16,Idaho,2362,Nonresidential building construction,Asian,,Businesses,,,,Not published by the owner
 us-id-census-nesd-2024,state,16,Idaho,2362,Nonresidential building construction,Asian,,Sales (thousand dollars),645,,,
 us-id-census-nesd-2024,state,16,Idaho,237,Heavy and Civil Engineering Construction,All businesses,,Businesses,350,,,
 us-id-census-nesd-2024,state,16,Idaho,237,Heavy and Civil Engineering Construction,All businesses,,Sales (thousand dollars),61905,,,
-us-id-census-nesd-2024,state,16,Idaho,237,Heavy and Civil Engineering Construction,Hispanic or Latino,,Businesses,,,,"No figure published, usually because there are very few"
+us-id-census-nesd-2024,state,16,Idaho,237,Heavy and Civil Engineering Construction,Hispanic or Latino,,Businesses,,,,Not published by the owner
 us-id-census-nesd-2024,state,16,Idaho,237,Heavy and Civil Engineering Construction,Hispanic or Latino,,Sales (thousand dollars),955,,,
 us-id-census-nesd-2024,state,16,Idaho,237,Heavy and Civil Engineering Construction,Not Hispanic,,Businesses,350,,,
 us-id-census-nesd-2024,state,16,Idaho,237,Heavy and Civil Engineering Construction,Not Hispanic,,Sales (thousand dollars),54248,,,
@@ -361,13 +361,13 @@ us-id-census-nesd-2024,state,16,Idaho,2381,"Foundation, structure, and building 
 us-id-census-nesd-2024,state,16,Idaho,2381,"Foundation, structure, and building exterior contractors",All businesses,,Sales (thousand dollars),164927,,,
 us-id-census-nesd-2024,state,16,Idaho,2381,"Foundation, structure, and building exterior contractors",Hispanic or Latino,,Businesses,300,,,
 us-id-census-nesd-2024,state,16,Idaho,2381,"Foundation, structure, and building exterior contractors",Hispanic or Latino,,Sales (thousand dollars),31467,,,
-us-id-census-nesd-2024,state,16,Idaho,2381,"Foundation, structure, and building exterior contractors",Equally Hispanic and non-Hispanic,,Businesses,,,,"No figure published, usually because there are very few"
+us-id-census-nesd-2024,state,16,Idaho,2381,"Foundation, structure, and building exterior contractors",Equally Hispanic and non-Hispanic,,Businesses,,,,Not published by the owner
 us-id-census-nesd-2024,state,16,Idaho,2381,"Foundation, structure, and building exterior contractors",Equally Hispanic and non-Hispanic,,Sales (thousand dollars),3546,,,
 us-id-census-nesd-2024,state,16,Idaho,2381,"Foundation, structure, and building exterior contractors",Not Hispanic,,Businesses,1600,,,
 us-id-census-nesd-2024,state,16,Idaho,2381,"Foundation, structure, and building exterior contractors",Not Hispanic,,Sales (thousand dollars),127966,,,
 us-id-census-nesd-2024,state,16,Idaho,2381,"Foundation, structure, and building exterior contractors",White,,Businesses,1900,,,
 us-id-census-nesd-2024,state,16,Idaho,2381,"Foundation, structure, and building exterior contractors",White,,Sales (thousand dollars),157383,,,
-us-id-census-nesd-2024,state,16,Idaho,2381,"Foundation, structure, and building exterior contractors",Black or African American,,Businesses,,,,"No figure published, usually because there are very few"
+us-id-census-nesd-2024,state,16,Idaho,2381,"Foundation, structure, and building exterior contractors",Black or African American,,Businesses,,,,Not published by the owner
 us-id-census-nesd-2024,state,16,Idaho,2381,"Foundation, structure, and building exterior contractors",Black or African American,,Sales (thousand dollars),1669,,,
 us-id-census-nesd-2024,state,16,Idaho,2381,"Foundation, structure, and building exterior contractors",American Indian and Alaska Native,,Businesses,40,,,
 us-id-census-nesd-2024,state,16,Idaho,2381,"Foundation, structure, and building exterior contractors",American Indian and Alaska Native,,Sales (thousand dollars),3258,,,
@@ -381,7 +381,7 @@ us-id-census-nesd-2024,state,16,Idaho,2382,Building Equipment Contractors,Not Hi
 us-id-census-nesd-2024,state,16,Idaho,2382,Building Equipment Contractors,Not Hispanic,,Sales (thousand dollars),122975,,,
 us-id-census-nesd-2024,state,16,Idaho,2382,Building Equipment Contractors,White,,Businesses,1800,,,
 us-id-census-nesd-2024,state,16,Idaho,2382,Building Equipment Contractors,White,,Sales (thousand dollars),130169,,,
-us-id-census-nesd-2024,state,16,Idaho,2382,Building Equipment Contractors,Black or African American,,Businesses,,,,"No figure published, usually because there are very few"
+us-id-census-nesd-2024,state,16,Idaho,2382,Building Equipment Contractors,Black or African American,,Businesses,,,,Not published by the owner
 us-id-census-nesd-2024,state,16,Idaho,2382,Building Equipment Contractors,Black or African American,,Sales (thousand dollars),656,,,
 us-id-census-nesd-2024,state,16,Idaho,2382,Building Equipment Contractors,American Indian and Alaska Native,,Businesses,20,,,
 us-id-census-nesd-2024,state,16,Idaho,2382,Building Equipment Contractors,American Indian and Alaska Native,,Sales (thousand dollars),1481,,,
@@ -397,7 +397,7 @@ us-id-census-nesd-2024,state,16,Idaho,23821,Electrical Contractors and Other Wir
 us-id-census-nesd-2024,state,16,Idaho,23821,Electrical Contractors and Other Wiring Installation Contractors,Not Hispanic,,Sales (thousand dollars),51270,,,
 us-id-census-nesd-2024,state,16,Idaho,23821,Electrical Contractors and Other Wiring Installation Contractors,White,,Businesses,900,,,
 us-id-census-nesd-2024,state,16,Idaho,23821,Electrical Contractors and Other Wiring Installation Contractors,White,,Sales (thousand dollars),53272,,,
-us-id-census-nesd-2024,state,16,Idaho,23821,Electrical Contractors and Other Wiring Installation Contractors,Asian,,Businesses,,,,"No figure published, usually because there are very few"
+us-id-census-nesd-2024,state,16,Idaho,23821,Electrical Contractors and Other Wiring Installation Contractors,Asian,,Businesses,,,,Not published by the owner
 us-id-census-nesd-2024,state,16,Idaho,23821,Electrical Contractors and Other Wiring Installation Contractors,Asian,,Sales (thousand dollars),652,,,
 us-id-census-nesd-2024,state,16,Idaho,23822,"Plumbing, Heating, and Air-Conditioning Contractors",All businesses,,Businesses,800,,,
 us-id-census-nesd-2024,state,16,Idaho,23822,"Plumbing, Heating, and Air-Conditioning Contractors",All businesses,,Sales (thousand dollars),67292,,,
@@ -409,11 +409,11 @@ us-id-census-nesd-2024,state,16,Idaho,23822,"Plumbing, Heating, and Air-Conditio
 us-id-census-nesd-2024,state,16,Idaho,23822,"Plumbing, Heating, and Air-Conditioning Contractors",White,,Sales (thousand dollars),64315,,,
 us-id-census-nesd-2024,state,16,Idaho,23822,"Plumbing, Heating, and Air-Conditioning Contractors",American Indian and Alaska Native,,Businesses,20,,,
 us-id-census-nesd-2024,state,16,Idaho,23822,"Plumbing, Heating, and Air-Conditioning Contractors",American Indian and Alaska Native,,Sales (thousand dollars),870,,,
-us-id-census-nesd-2024,state,16,Idaho,23822,"Plumbing, Heating, and Air-Conditioning Contractors",Asian,,Businesses,,,,"No figure published, usually because there are very few"
+us-id-census-nesd-2024,state,16,Idaho,23822,"Plumbing, Heating, and Air-Conditioning Contractors",Asian,,Businesses,,,,Not published by the owner
 us-id-census-nesd-2024,state,16,Idaho,23822,"Plumbing, Heating, and Air-Conditioning Contractors",Asian,,Sales (thousand dollars),1343,,,
 us-id-census-nesd-2024,state,16,Idaho,23829,Other Building Equipment Contractors,All businesses,,Businesses,150,,,
 us-id-census-nesd-2024,state,16,Idaho,23829,Other Building Equipment Contractors,All businesses,,Sales (thousand dollars),13046,,,
-us-id-census-nesd-2024,state,16,Idaho,23829,Other Building Equipment Contractors,Hispanic or Latino,,Businesses,,,,"No figure published, usually because there are very few"
+us-id-census-nesd-2024,state,16,Idaho,23829,Other Building Equipment Contractors,Hispanic or Latino,,Businesses,,,,Not published by the owner
 us-id-census-nesd-2024,state,16,Idaho,23829,Other Building Equipment Contractors,Hispanic or Latino,,Sales (thousand dollars),1441,,,
 us-id-census-nesd-2024,state,16,Idaho,23829,Other Building Equipment Contractors,Not Hispanic,,Businesses,150,,,
 us-id-census-nesd-2024,state,16,Idaho,23829,Other Building Equipment Contractors,Not Hispanic,,Sales (thousand dollars),11310,,,
@@ -451,7 +451,7 @@ us-id-census-nesd-2024,state,16,Idaho,2389,Other Specialty Trade Contractors,Ame
 us-id-census-nesd-2024,state,16,Idaho,2389,Other Specialty Trade Contractors,American Indian and Alaska Native,,Sales (thousand dollars),5875,,,
 us-id-census-nesd-2024,state,16,Idaho,2389,Other Specialty Trade Contractors,Asian,,Businesses,60,,,
 us-id-census-nesd-2024,state,16,Idaho,2389,Other Specialty Trade Contractors,Asian,,Sales (thousand dollars),3165,,,
-us-id-census-nesd-2024,state,16,Idaho,2389,Other Specialty Trade Contractors,Native Hawaiian and Other Pacific Islander,,Businesses,,,,"No figure published, usually because there are very few"
+us-id-census-nesd-2024,state,16,Idaho,2389,Other Specialty Trade Contractors,Native Hawaiian and Other Pacific Islander,,Businesses,,,,Not published by the owner
 us-id-census-nesd-2024,state,16,Idaho,2389,Other Specialty Trade Contractors,Native Hawaiian and Other Pacific Islander,,Sales (thousand dollars),260,,,
 us-id-census-nesd-2024,state,16,Idaho,31-33,Manufacturing,All businesses,,Businesses,3600,,,
 us-id-census-nesd-2024,state,16,Idaho,31-33,Manufacturing,All businesses,,Sales (thousand dollars),173530,,,
@@ -507,7 +507,7 @@ us-id-census-nesd-2024,state,16,Idaho,3115,Dairy Product Manufacturing,All busin
 us-id-census-nesd-2024,state,16,Idaho,3115,Dairy Product Manufacturing,All businesses,,Sales (thousand dollars),766,,,
 us-id-census-nesd-2024,state,16,Idaho,3115,Dairy Product Manufacturing,Equally Hispanic and non-Hispanic,,Businesses,,,,Not applicable
 us-id-census-nesd-2024,state,16,Idaho,3115,Dairy Product Manufacturing,Equally Hispanic and non-Hispanic,,Sales (thousand dollars),,,,Not applicable
-us-id-census-nesd-2024,state,16,Idaho,3115,Dairy Product Manufacturing,Not Hispanic,,Businesses,,,,"No figure published, usually because there are very few"
+us-id-census-nesd-2024,state,16,Idaho,3115,Dairy Product Manufacturing,Not Hispanic,,Businesses,,,,Not published by the owner
 us-id-census-nesd-2024,state,16,Idaho,3115,Dairy Product Manufacturing,Not Hispanic,,Sales (thousand dollars),669,,,
 us-id-census-nesd-2024,state,16,Idaho,3115,Dairy Product Manufacturing,White,,Businesses,20,,,
 us-id-census-nesd-2024,state,16,Idaho,3115,Dairy Product Manufacturing,White,,Sales (thousand dollars),766,,,
@@ -537,11 +537,11 @@ us-id-census-nesd-2024,state,16,Idaho,3118,Bakeries and Tortilla Manufacturing,N
 us-id-census-nesd-2024,state,16,Idaho,3118,Bakeries and Tortilla Manufacturing,Not Hispanic,,Sales (thousand dollars),2940,,,
 us-id-census-nesd-2024,state,16,Idaho,3118,Bakeries and Tortilla Manufacturing,White,,Businesses,200,,,
 us-id-census-nesd-2024,state,16,Idaho,3118,Bakeries and Tortilla Manufacturing,White,,Sales (thousand dollars),3678,,,
-us-id-census-nesd-2024,state,16,Idaho,3118,Bakeries and Tortilla Manufacturing,Asian,,Businesses,,,,"No figure published, usually because there are very few"
+us-id-census-nesd-2024,state,16,Idaho,3118,Bakeries and Tortilla Manufacturing,Asian,,Businesses,,,,Not published by the owner
 us-id-census-nesd-2024,state,16,Idaho,3118,Bakeries and Tortilla Manufacturing,Asian,,Sales (thousand dollars),161,,,
 us-id-census-nesd-2024,state,16,Idaho,3119,Other Food Manufacturing,All businesses,,Businesses,150,,,
 us-id-census-nesd-2024,state,16,Idaho,3119,Other Food Manufacturing,All businesses,,Sales (thousand dollars),4858,,,
-us-id-census-nesd-2024,state,16,Idaho,3119,Other Food Manufacturing,Hispanic or Latino,,Businesses,,,,"No figure published, usually because there are very few"
+us-id-census-nesd-2024,state,16,Idaho,3119,Other Food Manufacturing,Hispanic or Latino,,Businesses,,,,Not published by the owner
 us-id-census-nesd-2024,state,16,Idaho,3119,Other Food Manufacturing,Hispanic or Latino,,Sales (thousand dollars),231,,,
 us-id-census-nesd-2024,state,16,Idaho,3119,Other Food Manufacturing,Not Hispanic,,Businesses,150,,,
 us-id-census-nesd-2024,state,16,Idaho,3119,Other Food Manufacturing,Not Hispanic,,Sales (thousand dollars),4545,,,
@@ -555,11 +555,11 @@ us-id-census-nesd-2024,state,16,Idaho,312,Beverage and Tobacco Product Manufactu
 us-id-census-nesd-2024,state,16,Idaho,312,Beverage and Tobacco Product Manufacturing,White,,Sales (thousand dollars),3250,,,
 us-id-census-nesd-2024,state,16,Idaho,312,Beverage and Tobacco Product Manufacturing,Asian,,Businesses,,,,Not applicable
 us-id-census-nesd-2024,state,16,Idaho,312,Beverage and Tobacco Product Manufacturing,Asian,,Sales (thousand dollars),,,,Not applicable
-us-id-census-nesd-2024,state,16,Idaho,313,Textile Mills,All businesses,,Businesses,,,,"No figure published, usually because there are very few"
+us-id-census-nesd-2024,state,16,Idaho,313,Textile Mills,All businesses,,Businesses,,,,Not published by the owner
 us-id-census-nesd-2024,state,16,Idaho,313,Textile Mills,All businesses,,Sales (thousand dollars),512,,,
-us-id-census-nesd-2024,state,16,Idaho,313,Textile Mills,Not Hispanic,,Businesses,,,,"No figure published, usually because there are very few"
+us-id-census-nesd-2024,state,16,Idaho,313,Textile Mills,Not Hispanic,,Businesses,,,,Not published by the owner
 us-id-census-nesd-2024,state,16,Idaho,313,Textile Mills,Not Hispanic,,Sales (thousand dollars),512,,,
-us-id-census-nesd-2024,state,16,Idaho,313,Textile Mills,White,,Businesses,,,,"No figure published, usually because there are very few"
+us-id-census-nesd-2024,state,16,Idaho,313,Textile Mills,White,,Businesses,,,,Not published by the owner
 us-id-census-nesd-2024,state,16,Idaho,313,Textile Mills,White,,Sales (thousand dollars),397,,,
 us-id-census-nesd-2024,state,16,Idaho,314,Textile Product Mills,All businesses,,Businesses,50,,,
 us-id-census-nesd-2024,state,16,Idaho,314,Textile Product Mills,All businesses,,Sales (thousand dollars),1009,,,
@@ -621,7 +621,7 @@ us-id-census-nesd-2024,state,16,Idaho,321,Wood Product Manufacturing,White,,Busi
 us-id-census-nesd-2024,state,16,Idaho,321,Wood Product Manufacturing,White,,Sales (thousand dollars),9317,,,
 us-id-census-nesd-2024,state,16,Idaho,323,Printing and Related Support Activities,All businesses,,Businesses,200,,,
 us-id-census-nesd-2024,state,16,Idaho,323,Printing and Related Support Activities,All businesses,,Sales (thousand dollars),10930,,,
-us-id-census-nesd-2024,state,16,Idaho,323,Printing and Related Support Activities,Hispanic or Latino,,Businesses,,,,"No figure published, usually because there are very few"
+us-id-census-nesd-2024,state,16,Idaho,323,Printing and Related Support Activities,Hispanic or Latino,,Businesses,,,,Not published by the owner
 us-id-census-nesd-2024,state,16,Idaho,323,Printing and Related Support Activities,Hispanic or Latino,,Sales (thousand dollars),647,,,
 us-id-census-nesd-2024,state,16,Idaho,323,Printing and Related Support Activities,Not Hispanic,,Businesses,200,,,
 us-id-census-nesd-2024,state,16,Idaho,323,Printing and Related Support Activities,Not Hispanic,,Sales (thousand dollars),9489,,,
@@ -629,7 +629,7 @@ us-id-census-nesd-2024,state,16,Idaho,323,Printing and Related Support Activitie
 us-id-census-nesd-2024,state,16,Idaho,323,Printing and Related Support Activities,White,,Sales (thousand dollars),9839,,,
 us-id-census-nesd-2024,state,16,Idaho,3231,Printing and Related Support Activities,All businesses,,Businesses,200,,,
 us-id-census-nesd-2024,state,16,Idaho,3231,Printing and Related Support Activities,All businesses,,Sales (thousand dollars),10930,,,
-us-id-census-nesd-2024,state,16,Idaho,3231,Printing and Related Support Activities,Hispanic or Latino,,Businesses,,,,"No figure published, usually because there are very few"
+us-id-census-nesd-2024,state,16,Idaho,3231,Printing and Related Support Activities,Hispanic or Latino,,Businesses,,,,Not published by the owner
 us-id-census-nesd-2024,state,16,Idaho,3231,Printing and Related Support Activities,Hispanic or Latino,,Sales (thousand dollars),647,,,
 us-id-census-nesd-2024,state,16,Idaho,3231,Printing and Related Support Activities,Not Hispanic,,Businesses,200,,,
 us-id-census-nesd-2024,state,16,Idaho,3231,Printing and Related Support Activities,Not Hispanic,,Sales (thousand dollars),9489,,,
@@ -703,7 +703,7 @@ us-id-census-nesd-2024,state,16,Idaho,32721,Glass and Glass Product Manufacturin
 us-id-census-nesd-2024,state,16,Idaho,32721,Glass and Glass Product Manufacturing,White,,Sales (thousand dollars),487,,,
 us-id-census-nesd-2024,state,16,Idaho,3273,Cement and Concrete Product Manufacturing,All businesses,,Businesses,20,,,
 us-id-census-nesd-2024,state,16,Idaho,3273,Cement and Concrete Product Manufacturing,All businesses,,Sales (thousand dollars),2314,,,
-us-id-census-nesd-2024,state,16,Idaho,3273,Cement and Concrete Product Manufacturing,Not Hispanic,,Businesses,,,,"No figure published, usually because there are very few"
+us-id-census-nesd-2024,state,16,Idaho,3273,Cement and Concrete Product Manufacturing,Not Hispanic,,Businesses,,,,Not published by the owner
 us-id-census-nesd-2024,state,16,Idaho,3273,Cement and Concrete Product Manufacturing,Not Hispanic,,Sales (thousand dollars),1634,,,
 us-id-census-nesd-2024,state,16,Idaho,3273,Cement and Concrete Product Manufacturing,White,,Businesses,20,,,
 us-id-census-nesd-2024,state,16,Idaho,3273,Cement and Concrete Product Manufacturing,White,,Sales (thousand dollars),1992,,,
@@ -711,7 +711,7 @@ us-id-census-nesd-2024,state,16,Idaho,3274,Lime and Gypsum Product Manufacturing
 us-id-census-nesd-2024,state,16,Idaho,3274,Lime and Gypsum Product Manufacturing,All businesses,,Sales (thousand dollars),,,,Not applicable
 us-id-census-nesd-2024,state,16,Idaho,3279,Other Nonmetallic Mineral Product Manufacturing,All businesses,,Businesses,20,,,
 us-id-census-nesd-2024,state,16,Idaho,3279,Other Nonmetallic Mineral Product Manufacturing,All businesses,,Sales (thousand dollars),1007,,,
-us-id-census-nesd-2024,state,16,Idaho,3279,Other Nonmetallic Mineral Product Manufacturing,Not Hispanic,,Businesses,,,,"No figure published, usually because there are very few"
+us-id-census-nesd-2024,state,16,Idaho,3279,Other Nonmetallic Mineral Product Manufacturing,Not Hispanic,,Businesses,,,,Not published by the owner
 us-id-census-nesd-2024,state,16,Idaho,3279,Other Nonmetallic Mineral Product Manufacturing,Not Hispanic,,Sales (thousand dollars),332,,,
 us-id-census-nesd-2024,state,16,Idaho,3279,Other Nonmetallic Mineral Product Manufacturing,White,,Businesses,20,,,
 us-id-census-nesd-2024,state,16,Idaho,3279,Other Nonmetallic Mineral Product Manufacturing,White,,Sales (thousand dollars),1007,,,
@@ -773,9 +773,9 @@ us-id-census-nesd-2024,state,16,Idaho,339,Miscellaneous Manufacturing,Not Hispan
 us-id-census-nesd-2024,state,16,Idaho,339,Miscellaneous Manufacturing,Not Hispanic,,Sales (thousand dollars),35530,,,
 us-id-census-nesd-2024,state,16,Idaho,339,Miscellaneous Manufacturing,White,,Businesses,750,,,
 us-id-census-nesd-2024,state,16,Idaho,339,Miscellaneous Manufacturing,White,,Sales (thousand dollars),36449,,,
-us-id-census-nesd-2024,state,16,Idaho,339,Miscellaneous Manufacturing,American Indian and Alaska Native,,Businesses,,,,"No figure published, usually because there are very few"
+us-id-census-nesd-2024,state,16,Idaho,339,Miscellaneous Manufacturing,American Indian and Alaska Native,,Businesses,,,,Not published by the owner
 us-id-census-nesd-2024,state,16,Idaho,339,Miscellaneous Manufacturing,American Indian and Alaska Native,,Sales (thousand dollars),309,,,
-us-id-census-nesd-2024,state,16,Idaho,339,Miscellaneous Manufacturing,Asian,,Businesses,,,,"No figure published, usually because there are very few"
+us-id-census-nesd-2024,state,16,Idaho,339,Miscellaneous Manufacturing,Asian,,Businesses,,,,Not published by the owner
 us-id-census-nesd-2024,state,16,Idaho,339,Miscellaneous Manufacturing,Asian,,Sales (thousand dollars),330,,,
 us-id-census-nesd-2024,state,16,Idaho,3391,Medical Equipment and Supplies Manufacturing,All businesses,,Businesses,50,,,
 us-id-census-nesd-2024,state,16,Idaho,3391,Medical Equipment and Supplies Manufacturing,All businesses,,Sales (thousand dollars),5806,,,
@@ -801,15 +801,15 @@ us-id-census-nesd-2024,state,16,Idaho,3399,Other Miscellaneous Manufacturing,Not
 us-id-census-nesd-2024,state,16,Idaho,3399,Other Miscellaneous Manufacturing,Not Hispanic,,Sales (thousand dollars),31238,,,
 us-id-census-nesd-2024,state,16,Idaho,3399,Other Miscellaneous Manufacturing,White,,Businesses,700,,,
 us-id-census-nesd-2024,state,16,Idaho,3399,Other Miscellaneous Manufacturing,White,,Sales (thousand dollars),32130,,,
-us-id-census-nesd-2024,state,16,Idaho,3399,Other Miscellaneous Manufacturing,American Indian and Alaska Native,,Businesses,,,,"No figure published, usually because there are very few"
+us-id-census-nesd-2024,state,16,Idaho,3399,Other Miscellaneous Manufacturing,American Indian and Alaska Native,,Businesses,,,,Not published by the owner
 us-id-census-nesd-2024,state,16,Idaho,3399,Other Miscellaneous Manufacturing,American Indian and Alaska Native,,Sales (thousand dollars),293,,,
-us-id-census-nesd-2024,state,16,Idaho,3399,Other Miscellaneous Manufacturing,Asian,,Businesses,,,,"No figure published, usually because there are very few"
+us-id-census-nesd-2024,state,16,Idaho,3399,Other Miscellaneous Manufacturing,Asian,,Businesses,,,,Not published by the owner
 us-id-census-nesd-2024,state,16,Idaho,3399,Other Miscellaneous Manufacturing,Asian,,Sales (thousand dollars),330,,,
 us-id-census-nesd-2024,state,16,Idaho,42,Wholesale trade,All businesses,,Businesses,2600,,,
 us-id-census-nesd-2024,state,16,Idaho,42,Wholesale trade,All businesses,,Sales (thousand dollars),237249,,,
 us-id-census-nesd-2024,state,16,Idaho,42,Wholesale trade,Hispanic or Latino,,Businesses,150,,,
 us-id-census-nesd-2024,state,16,Idaho,42,Wholesale trade,Hispanic or Latino,,Sales (thousand dollars),11654,,,
-us-id-census-nesd-2024,state,16,Idaho,42,Wholesale trade,Equally Hispanic and non-Hispanic,,Businesses,,,,"No figure published, usually because there are very few"
+us-id-census-nesd-2024,state,16,Idaho,42,Wholesale trade,Equally Hispanic and non-Hispanic,,Businesses,,,,Not published by the owner
 us-id-census-nesd-2024,state,16,Idaho,42,Wholesale trade,Equally Hispanic and non-Hispanic,,Sales (thousand dollars),1728,,,
 us-id-census-nesd-2024,state,16,Idaho,42,Wholesale trade,Not Hispanic,,Businesses,2400,,,
 us-id-census-nesd-2024,state,16,Idaho,42,Wholesale trade,Not Hispanic,,Sales (thousand dollars),206981,,,
@@ -829,7 +829,7 @@ us-id-census-nesd-2024,state,16,Idaho,423,"Merchant Wholesalers, Durable Goods",
 us-id-census-nesd-2024,state,16,Idaho,423,"Merchant Wholesalers, Durable Goods",Not Hispanic,,Sales (thousand dollars),111818,,,
 us-id-census-nesd-2024,state,16,Idaho,423,"Merchant Wholesalers, Durable Goods",White,,Businesses,1300,,,
 us-id-census-nesd-2024,state,16,Idaho,423,"Merchant Wholesalers, Durable Goods",White,,Sales (thousand dollars),118237,,,
-us-id-census-nesd-2024,state,16,Idaho,423,"Merchant Wholesalers, Durable Goods",Black or African American,,Businesses,,,,"No figure published, usually because there are very few"
+us-id-census-nesd-2024,state,16,Idaho,423,"Merchant Wholesalers, Durable Goods",Black or African American,,Businesses,,,,Not published by the owner
 us-id-census-nesd-2024,state,16,Idaho,423,"Merchant Wholesalers, Durable Goods",Black or African American,,Sales (thousand dollars),1244,,,
 us-id-census-nesd-2024,state,16,Idaho,423,"Merchant Wholesalers, Durable Goods",American Indian and Alaska Native,,Businesses,20,,,
 us-id-census-nesd-2024,state,16,Idaho,423,"Merchant Wholesalers, Durable Goods",American Indian and Alaska Native,,Sales (thousand dollars),1586,,,
@@ -871,11 +871,11 @@ us-id-census-nesd-2024,state,16,Idaho,4236,Household Appliances and Electrical a
 us-id-census-nesd-2024,state,16,Idaho,4236,Household Appliances and Electrical and Electronic Goods Merchant Wholesalers,Not Hispanic,,Sales (thousand dollars),1839,,,
 us-id-census-nesd-2024,state,16,Idaho,4236,Household Appliances and Electrical and Electronic Goods Merchant Wholesalers,White,,Businesses,30,,,
 us-id-census-nesd-2024,state,16,Idaho,4236,Household Appliances and Electrical and Electronic Goods Merchant Wholesalers,White,,Sales (thousand dollars),1815,,,
-us-id-census-nesd-2024,state,16,Idaho,4237,"Hardware, and Plumbing and Heating Equipment and Supplies Merchant Wholesalers",All businesses,,Businesses,,,,"No figure published, usually because there are very few"
+us-id-census-nesd-2024,state,16,Idaho,4237,"Hardware, and Plumbing and Heating Equipment and Supplies Merchant Wholesalers",All businesses,,Businesses,,,,Not published by the owner
 us-id-census-nesd-2024,state,16,Idaho,4237,"Hardware, and Plumbing and Heating Equipment and Supplies Merchant Wholesalers",All businesses,,Sales (thousand dollars),2060,,,
-us-id-census-nesd-2024,state,16,Idaho,4237,"Hardware, and Plumbing and Heating Equipment and Supplies Merchant Wholesalers",Not Hispanic,,Businesses,,,,"No figure published, usually because there are very few"
+us-id-census-nesd-2024,state,16,Idaho,4237,"Hardware, and Plumbing and Heating Equipment and Supplies Merchant Wholesalers",Not Hispanic,,Businesses,,,,Not published by the owner
 us-id-census-nesd-2024,state,16,Idaho,4237,"Hardware, and Plumbing and Heating Equipment and Supplies Merchant Wholesalers",Not Hispanic,,Sales (thousand dollars),1402,,,
-us-id-census-nesd-2024,state,16,Idaho,4237,"Hardware, and Plumbing and Heating Equipment and Supplies Merchant Wholesalers",White,,Businesses,,,,"No figure published, usually because there are very few"
+us-id-census-nesd-2024,state,16,Idaho,4237,"Hardware, and Plumbing and Heating Equipment and Supplies Merchant Wholesalers",White,,Businesses,,,,Not published by the owner
 us-id-census-nesd-2024,state,16,Idaho,4237,"Hardware, and Plumbing and Heating Equipment and Supplies Merchant Wholesalers",White,,Sales (thousand dollars),1406,,,
 us-id-census-nesd-2024,state,16,Idaho,4237,"Hardware, and Plumbing and Heating Equipment and Supplies Merchant Wholesalers",Asian,,Businesses,,,,Not applicable
 us-id-census-nesd-2024,state,16,Idaho,4237,"Hardware, and Plumbing and Heating Equipment and Supplies Merchant Wholesalers",Asian,,Sales (thousand dollars),,,,Not applicable
@@ -937,7 +937,7 @@ us-id-census-nesd-2024,state,16,Idaho,424,"Merchant Wholesalers, Nondurable Good
 us-id-census-nesd-2024,state,16,Idaho,424,"Merchant Wholesalers, Nondurable Goods",Not Hispanic,,Sales (thousand dollars),63726,,,
 us-id-census-nesd-2024,state,16,Idaho,424,"Merchant Wholesalers, Nondurable Goods",White,,Businesses,850,,,
 us-id-census-nesd-2024,state,16,Idaho,424,"Merchant Wholesalers, Nondurable Goods",White,,Sales (thousand dollars),64113,,,
-us-id-census-nesd-2024,state,16,Idaho,424,"Merchant Wholesalers, Nondurable Goods",American Indian and Alaska Native,,Businesses,,,,"No figure published, usually because there are very few"
+us-id-census-nesd-2024,state,16,Idaho,424,"Merchant Wholesalers, Nondurable Goods",American Indian and Alaska Native,,Businesses,,,,Not published by the owner
 us-id-census-nesd-2024,state,16,Idaho,424,"Merchant Wholesalers, Nondurable Goods",American Indian and Alaska Native,,Sales (thousand dollars),404,,,
 us-id-census-nesd-2024,state,16,Idaho,424,"Merchant Wholesalers, Nondurable Goods",Asian,,Businesses,20,,,
 us-id-census-nesd-2024,state,16,Idaho,424,"Merchant Wholesalers, Nondurable Goods",Asian,,Sales (thousand dollars),4417,,,
@@ -947,11 +947,11 @@ us-id-census-nesd-2024,state,16,Idaho,4241,Paper and Paper Product Merchant Whol
 us-id-census-nesd-2024,state,16,Idaho,4241,Paper and Paper Product Merchant Wholesalers,Not Hispanic,,Sales (thousand dollars),1389,,,
 us-id-census-nesd-2024,state,16,Idaho,4241,Paper and Paper Product Merchant Wholesalers,White,,Businesses,20,,,
 us-id-census-nesd-2024,state,16,Idaho,4241,Paper and Paper Product Merchant Wholesalers,White,,Sales (thousand dollars),1416,,,
-us-id-census-nesd-2024,state,16,Idaho,4242,Drugs and Druggists' Sundries Merchant Wholesalers,All businesses,,Businesses,,,,"No figure published, usually because there are very few"
+us-id-census-nesd-2024,state,16,Idaho,4242,Drugs and Druggists' Sundries Merchant Wholesalers,All businesses,,Businesses,,,,Not published by the owner
 us-id-census-nesd-2024,state,16,Idaho,4242,Drugs and Druggists' Sundries Merchant Wholesalers,All businesses,,Sales (thousand dollars),1438,,,
 us-id-census-nesd-2024,state,16,Idaho,4242,Drugs and Druggists' Sundries Merchant Wholesalers,Asian,,Businesses,,,,Not applicable
 us-id-census-nesd-2024,state,16,Idaho,4242,Drugs and Druggists' Sundries Merchant Wholesalers,Asian,,Sales (thousand dollars),,,,Not applicable
-us-id-census-nesd-2024,state,16,Idaho,42421,Drugs and Druggists' Sundries Merchant Wholesalers,All businesses,,Businesses,,,,"No figure published, usually because there are very few"
+us-id-census-nesd-2024,state,16,Idaho,42421,Drugs and Druggists' Sundries Merchant Wholesalers,All businesses,,Businesses,,,,Not published by the owner
 us-id-census-nesd-2024,state,16,Idaho,42421,Drugs and Druggists' Sundries Merchant Wholesalers,All businesses,,Sales (thousand dollars),1438,,,
 us-id-census-nesd-2024,state,16,Idaho,42421,Drugs and Druggists' Sundries Merchant Wholesalers,Asian,,Businesses,,,,Not applicable
 us-id-census-nesd-2024,state,16,Idaho,42421,Drugs and Druggists' Sundries Merchant Wholesalers,Asian,,Sales (thousand dollars),,,,Not applicable
@@ -981,7 +981,7 @@ us-id-census-nesd-2024,state,16,Idaho,4246,Chemical and Allied Products Merchant
 us-id-census-nesd-2024,state,16,Idaho,4246,Chemical and Allied Products Merchant Wholesalers,Not Hispanic,,Sales (thousand dollars),2219,,,
 us-id-census-nesd-2024,state,16,Idaho,4246,Chemical and Allied Products Merchant Wholesalers,White,,Businesses,20,,,
 us-id-census-nesd-2024,state,16,Idaho,4246,Chemical and Allied Products Merchant Wholesalers,White,,Sales (thousand dollars),2134,,,
-us-id-census-nesd-2024,state,16,Idaho,4247,Petroleum and Petroleum Products Merchant Wholesalers,All businesses,,Businesses,,,,"No figure published, usually because there are very few"
+us-id-census-nesd-2024,state,16,Idaho,4247,Petroleum and Petroleum Products Merchant Wholesalers,All businesses,,Businesses,,,,Not published by the owner
 us-id-census-nesd-2024,state,16,Idaho,4247,Petroleum and Petroleum Products Merchant Wholesalers,All businesses,,Sales (thousand dollars),1737,,,
 us-id-census-nesd-2024,state,16,Idaho,4247,Petroleum and Petroleum Products Merchant Wholesalers,Asian,,Businesses,,,,Not applicable
 us-id-census-nesd-2024,state,16,Idaho,4247,Petroleum and Petroleum Products Merchant Wholesalers,Asian,,Sales (thousand dollars),,,,Not applicable
@@ -1023,13 +1023,13 @@ us-id-census-nesd-2024,state,16,Idaho,42493,"Flower, Nursery Stock, and Florists
 us-id-census-nesd-2024,state,16,Idaho,42493,"Flower, Nursery Stock, and Florists' Supplies Merchant Wholesalers",Not Hispanic,,Sales (thousand dollars),3081,,,
 us-id-census-nesd-2024,state,16,Idaho,42493,"Flower, Nursery Stock, and Florists' Supplies Merchant Wholesalers",White,,Businesses,70,,,
 us-id-census-nesd-2024,state,16,Idaho,42493,"Flower, Nursery Stock, and Florists' Supplies Merchant Wholesalers",White,,Sales (thousand dollars),3204,,,
-us-id-census-nesd-2024,state,16,Idaho,42494,Tobacco Product and Electronic Cigarette Merchant Wholesalers,All businesses,,Businesses,,,,"No figure published, usually because there are very few"
+us-id-census-nesd-2024,state,16,Idaho,42494,Tobacco Product and Electronic Cigarette Merchant Wholesalers,All businesses,,Businesses,,,,Not published by the owner
 us-id-census-nesd-2024,state,16,Idaho,42494,Tobacco Product and Electronic Cigarette Merchant Wholesalers,All businesses,,Sales (thousand dollars),2389,,,
-us-id-census-nesd-2024,state,16,Idaho,42495,"Paint, Varnish, and Supplies Merchant Wholesalers",All businesses,,Businesses,,,,"No figure published, usually because there are very few"
+us-id-census-nesd-2024,state,16,Idaho,42495,"Paint, Varnish, and Supplies Merchant Wholesalers",All businesses,,Businesses,,,,Not published by the owner
 us-id-census-nesd-2024,state,16,Idaho,42495,"Paint, Varnish, and Supplies Merchant Wholesalers",All businesses,,Sales (thousand dollars),1298,,,
-us-id-census-nesd-2024,state,16,Idaho,42495,"Paint, Varnish, and Supplies Merchant Wholesalers",Not Hispanic,,Businesses,,,,"No figure published, usually because there are very few"
+us-id-census-nesd-2024,state,16,Idaho,42495,"Paint, Varnish, and Supplies Merchant Wholesalers",Not Hispanic,,Businesses,,,,Not published by the owner
 us-id-census-nesd-2024,state,16,Idaho,42495,"Paint, Varnish, and Supplies Merchant Wholesalers",Not Hispanic,,Sales (thousand dollars),615,,,
-us-id-census-nesd-2024,state,16,Idaho,42495,"Paint, Varnish, and Supplies Merchant Wholesalers",White,,Businesses,,,,"No figure published, usually because there are very few"
+us-id-census-nesd-2024,state,16,Idaho,42495,"Paint, Varnish, and Supplies Merchant Wholesalers",White,,Businesses,,,,Not published by the owner
 us-id-census-nesd-2024,state,16,Idaho,42495,"Paint, Varnish, and Supplies Merchant Wholesalers",White,,Sales (thousand dollars),1298,,,
 us-id-census-nesd-2024,state,16,Idaho,42499,Other Miscellaneous Nondurable Goods Merchant Wholesalers,All businesses,,Businesses,300,,,
 us-id-census-nesd-2024,state,16,Idaho,42499,Other Miscellaneous Nondurable Goods Merchant Wholesalers,All businesses,,Sales (thousand dollars),19029,,,
@@ -1095,7 +1095,7 @@ us-id-census-nesd-2024,state,16,Idaho,441,Motor Vehicle and Parts Dealers,Not Hi
 us-id-census-nesd-2024,state,16,Idaho,441,Motor Vehicle and Parts Dealers,Not Hispanic,,Sales (thousand dollars),121886,,,
 us-id-census-nesd-2024,state,16,Idaho,441,Motor Vehicle and Parts Dealers,White,,Businesses,1000,,,
 us-id-census-nesd-2024,state,16,Idaho,441,Motor Vehicle and Parts Dealers,White,,Sales (thousand dollars),139679,,,
-us-id-census-nesd-2024,state,16,Idaho,441,Motor Vehicle and Parts Dealers,American Indian and Alaska Native,,Businesses,,,,"No figure published, usually because there are very few"
+us-id-census-nesd-2024,state,16,Idaho,441,Motor Vehicle and Parts Dealers,American Indian and Alaska Native,,Businesses,,,,Not published by the owner
 us-id-census-nesd-2024,state,16,Idaho,441,Motor Vehicle and Parts Dealers,American Indian and Alaska Native,,Sales (thousand dollars),1715,,,
 us-id-census-nesd-2024,state,16,Idaho,441,Motor Vehicle and Parts Dealers,Asian,,Businesses,20,,,
 us-id-census-nesd-2024,state,16,Idaho,441,Motor Vehicle and Parts Dealers,Asian,,Sales (thousand dollars),5507,,,
@@ -1107,7 +1107,7 @@ us-id-census-nesd-2024,state,16,Idaho,4411,Automobile dealers,Not Hispanic,,Busi
 us-id-census-nesd-2024,state,16,Idaho,4411,Automobile dealers,Not Hispanic,,Sales (thousand dollars),76680,,,
 us-id-census-nesd-2024,state,16,Idaho,4411,Automobile dealers,White,,Businesses,550,,,
 us-id-census-nesd-2024,state,16,Idaho,4411,Automobile dealers,White,,Sales (thousand dollars),93007,,,
-us-id-census-nesd-2024,state,16,Idaho,4411,Automobile dealers,Asian,,Businesses,,,,"No figure published, usually because there are very few"
+us-id-census-nesd-2024,state,16,Idaho,4411,Automobile dealers,Asian,,Businesses,,,,Not published by the owner
 us-id-census-nesd-2024,state,16,Idaho,4411,Automobile dealers,Asian,,Sales (thousand dollars),4923,,,
 us-id-census-nesd-2024,state,16,Idaho,44112,Used Car Dealers,All businesses,,Businesses,550,,,
 us-id-census-nesd-2024,state,16,Idaho,44112,Used Car Dealers,All businesses,,Sales (thousand dollars),103362,,,
@@ -1117,7 +1117,7 @@ us-id-census-nesd-2024,state,16,Idaho,44112,Used Car Dealers,Not Hispanic,,Busin
 us-id-census-nesd-2024,state,16,Idaho,44112,Used Car Dealers,Not Hispanic,,Sales (thousand dollars),76680,,,
 us-id-census-nesd-2024,state,16,Idaho,44112,Used Car Dealers,White,,Businesses,550,,,
 us-id-census-nesd-2024,state,16,Idaho,44112,Used Car Dealers,White,,Sales (thousand dollars),93007,,,
-us-id-census-nesd-2024,state,16,Idaho,44112,Used Car Dealers,Asian,,Businesses,,,,"No figure published, usually because there are very few"
+us-id-census-nesd-2024,state,16,Idaho,44112,Used Car Dealers,Asian,,Businesses,,,,Not published by the owner
 us-id-census-nesd-2024,state,16,Idaho,44112,Used Car Dealers,Asian,,Sales (thousand dollars),4923,,,
 us-id-census-nesd-2024,state,16,Idaho,4412,Other motor vehicle dealers,All businesses,,Businesses,150,,,
 us-id-census-nesd-2024,state,16,Idaho,4412,Other motor vehicle dealers,All businesses,,Sales (thousand dollars),16236,,,
@@ -1145,7 +1145,7 @@ us-id-census-nesd-2024,state,16,Idaho,44122,"Motorcycle, Boat, and Other Motor V
 us-id-census-nesd-2024,state,16,Idaho,44122,"Motorcycle, Boat, and Other Motor Vehicle Dealers",Asian,,Sales (thousand dollars),,,,Not applicable
 us-id-census-nesd-2024,state,16,Idaho,441222,Boat Dealers,All businesses,,Businesses,20,,,
 us-id-census-nesd-2024,state,16,Idaho,441222,Boat Dealers,All businesses,,Sales (thousand dollars),342,,,
-us-id-census-nesd-2024,state,16,Idaho,441222,Boat Dealers,Not Hispanic,,Businesses,,,,"No figure published, usually because there are very few"
+us-id-census-nesd-2024,state,16,Idaho,441222,Boat Dealers,Not Hispanic,,Businesses,,,,Not published by the owner
 us-id-census-nesd-2024,state,16,Idaho,441222,Boat Dealers,Not Hispanic,,Sales (thousand dollars),289,,,
 us-id-census-nesd-2024,state,16,Idaho,441222,Boat Dealers,White,,Businesses,20,,,
 us-id-census-nesd-2024,state,16,Idaho,441222,Boat Dealers,White,,Sales (thousand dollars),342,,,
@@ -1179,7 +1179,7 @@ us-id-census-nesd-2024,state,16,Idaho,444,Building Material and Garden Equipment
 us-id-census-nesd-2024,state,16,Idaho,444,Building Material and Garden Equipment and Supplies Dealers,White,,Sales (thousand dollars),37752,,,
 us-id-census-nesd-2024,state,16,Idaho,4441,Building material and supplies dealers,All businesses,,Businesses,200,,,
 us-id-census-nesd-2024,state,16,Idaho,4441,Building material and supplies dealers,All businesses,,Sales (thousand dollars),25424,,,
-us-id-census-nesd-2024,state,16,Idaho,4441,Building material and supplies dealers,Hispanic or Latino,,Businesses,,,,"No figure published, usually because there are very few"
+us-id-census-nesd-2024,state,16,Idaho,4441,Building material and supplies dealers,Hispanic or Latino,,Businesses,,,,Not published by the owner
 us-id-census-nesd-2024,state,16,Idaho,4441,Building material and supplies dealers,Hispanic or Latino,,Sales (thousand dollars),773,,,
 us-id-census-nesd-2024,state,16,Idaho,4441,Building material and supplies dealers,Equally Hispanic and non-Hispanic,,Businesses,,,,Not applicable
 us-id-census-nesd-2024,state,16,Idaho,4441,Building material and supplies dealers,Equally Hispanic and non-Hispanic,,Sales (thousand dollars),,,,Not applicable
@@ -1187,15 +1187,15 @@ us-id-census-nesd-2024,state,16,Idaho,4441,Building material and supplies dealer
 us-id-census-nesd-2024,state,16,Idaho,4441,Building material and supplies dealers,Not Hispanic,,Sales (thousand dollars),22961,,,
 us-id-census-nesd-2024,state,16,Idaho,4441,Building material and supplies dealers,White,,Businesses,200,,,
 us-id-census-nesd-2024,state,16,Idaho,4441,Building material and supplies dealers,White,,Sales (thousand dollars),23459,,,
-us-id-census-nesd-2024,state,16,Idaho,44411,Home Centers,All businesses,,Businesses,,,,"No figure published, usually because there are very few"
+us-id-census-nesd-2024,state,16,Idaho,44411,Home Centers,All businesses,,Businesses,,,,Not published by the owner
 us-id-census-nesd-2024,state,16,Idaho,44411,Home Centers,All businesses,,Sales (thousand dollars),2205,,,
-us-id-census-nesd-2024,state,16,Idaho,44412,Paint and Wallpaper Retailers,All businesses,,Businesses,,,,"No figure published, usually because there are very few"
+us-id-census-nesd-2024,state,16,Idaho,44412,Paint and Wallpaper Retailers,All businesses,,Businesses,,,,Not published by the owner
 us-id-census-nesd-2024,state,16,Idaho,44412,Paint and Wallpaper Retailers,All businesses,,Sales (thousand dollars),350,,,
 us-id-census-nesd-2024,state,16,Idaho,44412,Paint and Wallpaper Retailers,Equally Hispanic and non-Hispanic,,Businesses,,,,Not applicable
 us-id-census-nesd-2024,state,16,Idaho,44412,Paint and Wallpaper Retailers,Equally Hispanic and non-Hispanic,,Sales (thousand dollars),,,,Not applicable
-us-id-census-nesd-2024,state,16,Idaho,44412,Paint and Wallpaper Retailers,Not Hispanic,,Businesses,,,,"No figure published, usually because there are very few"
+us-id-census-nesd-2024,state,16,Idaho,44412,Paint and Wallpaper Retailers,Not Hispanic,,Businesses,,,,Not published by the owner
 us-id-census-nesd-2024,state,16,Idaho,44412,Paint and Wallpaper Retailers,Not Hispanic,,Sales (thousand dollars),256,,,
-us-id-census-nesd-2024,state,16,Idaho,44412,Paint and Wallpaper Retailers,White,,Businesses,,,,"No figure published, usually because there are very few"
+us-id-census-nesd-2024,state,16,Idaho,44412,Paint and Wallpaper Retailers,White,,Businesses,,,,Not published by the owner
 us-id-census-nesd-2024,state,16,Idaho,44412,Paint and Wallpaper Retailers,White,,Sales (thousand dollars),350,,,
 us-id-census-nesd-2024,state,16,Idaho,44414,Hardware Retailers,All businesses,,Businesses,40,,,
 us-id-census-nesd-2024,state,16,Idaho,44414,Hardware Retailers,All businesses,,Sales (thousand dollars),3301,,,
@@ -1229,9 +1229,9 @@ us-id-census-nesd-2024,state,16,Idaho,445,Food and Beverage Retailers,Not Hispan
 us-id-census-nesd-2024,state,16,Idaho,445,Food and Beverage Retailers,Not Hispanic,,Sales (thousand dollars),42662,,,
 us-id-census-nesd-2024,state,16,Idaho,445,Food and Beverage Retailers,White,,Businesses,1000,,,
 us-id-census-nesd-2024,state,16,Idaho,445,Food and Beverage Retailers,White,,Sales (thousand dollars),47424,,,
-us-id-census-nesd-2024,state,16,Idaho,445,Food and Beverage Retailers,Black or African American,,Businesses,,,,"No figure published, usually because there are very few"
+us-id-census-nesd-2024,state,16,Idaho,445,Food and Beverage Retailers,Black or African American,,Businesses,,,,Not published by the owner
 us-id-census-nesd-2024,state,16,Idaho,445,Food and Beverage Retailers,Black or African American,,Sales (thousand dollars),910,,,
-us-id-census-nesd-2024,state,16,Idaho,445,Food and Beverage Retailers,American Indian and Alaska Native,,Businesses,,,,"No figure published, usually because there are very few"
+us-id-census-nesd-2024,state,16,Idaho,445,Food and Beverage Retailers,American Indian and Alaska Native,,Businesses,,,,Not published by the owner
 us-id-census-nesd-2024,state,16,Idaho,445,Food and Beverage Retailers,American Indian and Alaska Native,,Sales (thousand dollars),1237,,,
 us-id-census-nesd-2024,state,16,Idaho,445,Food and Beverage Retailers,Asian,,Businesses,30,,,
 us-id-census-nesd-2024,state,16,Idaho,445,Food and Beverage Retailers,Asian,,Sales (thousand dollars),4249,,,
@@ -1247,7 +1247,7 @@ us-id-census-nesd-2024,state,16,Idaho,4451,Grocery and Convenience Retailers,Asi
 us-id-census-nesd-2024,state,16,Idaho,4451,Grocery and Convenience Retailers,Asian,,Sales (thousand dollars),3140,,,
 us-id-census-nesd-2024,state,16,Idaho,44513,Convenience Retailers and Vending Machine Operators,All businesses,,Businesses,150,,,
 us-id-census-nesd-2024,state,16,Idaho,44513,Convenience Retailers and Vending Machine Operators,All businesses,,Sales (thousand dollars),7082,,,
-us-id-census-nesd-2024,state,16,Idaho,44513,Convenience Retailers and Vending Machine Operators,Hispanic or Latino,,Businesses,,,,"No figure published, usually because there are very few"
+us-id-census-nesd-2024,state,16,Idaho,44513,Convenience Retailers and Vending Machine Operators,Hispanic or Latino,,Businesses,,,,Not published by the owner
 us-id-census-nesd-2024,state,16,Idaho,44513,Convenience Retailers and Vending Machine Operators,Hispanic or Latino,,Sales (thousand dollars),334,,,
 us-id-census-nesd-2024,state,16,Idaho,44513,Convenience Retailers and Vending Machine Operators,Not Hispanic,,Businesses,100,,,
 us-id-census-nesd-2024,state,16,Idaho,44513,Convenience Retailers and Vending Machine Operators,Not Hispanic,,Sales (thousand dollars),4684,,,
@@ -1255,7 +1255,7 @@ us-id-census-nesd-2024,state,16,Idaho,44513,Convenience Retailers and Vending Ma
 us-id-census-nesd-2024,state,16,Idaho,44513,Convenience Retailers and Vending Machine Operators,White,,Sales (thousand dollars),4939,,,
 us-id-census-nesd-2024,state,16,Idaho,445132,Vending Machine Operators,All businesses,,Businesses,150,,,
 us-id-census-nesd-2024,state,16,Idaho,445132,Vending Machine Operators,All businesses,,Sales (thousand dollars),4998,,,
-us-id-census-nesd-2024,state,16,Idaho,445132,Vending Machine Operators,Hispanic or Latino,,Businesses,,,,"No figure published, usually because there are very few"
+us-id-census-nesd-2024,state,16,Idaho,445132,Vending Machine Operators,Hispanic or Latino,,Businesses,,,,Not published by the owner
 us-id-census-nesd-2024,state,16,Idaho,445132,Vending Machine Operators,Hispanic or Latino,,Sales (thousand dollars),334,,,
 us-id-census-nesd-2024,state,16,Idaho,445132,Vending Machine Operators,Not Hispanic,,Businesses,100,,,
 us-id-census-nesd-2024,state,16,Idaho,445132,Vending Machine Operators,Not Hispanic,,Sales (thousand dollars),3311,,,
@@ -1287,11 +1287,11 @@ us-id-census-nesd-2024,state,16,Idaho,44524,Meat Retailers,Not Hispanic,,Busines
 us-id-census-nesd-2024,state,16,Idaho,44524,Meat Retailers,Not Hispanic,,Sales (thousand dollars),1472,,,
 us-id-census-nesd-2024,state,16,Idaho,44524,Meat Retailers,White,,Businesses,30,,,
 us-id-census-nesd-2024,state,16,Idaho,44524,Meat Retailers,White,,Sales (thousand dollars),2039,,,
-us-id-census-nesd-2024,state,16,Idaho,44525,Fish and Seafood Retailers,All businesses,,Businesses,,,,"No figure published, usually because there are very few"
+us-id-census-nesd-2024,state,16,Idaho,44525,Fish and Seafood Retailers,All businesses,,Businesses,,,,Not published by the owner
 us-id-census-nesd-2024,state,16,Idaho,44525,Fish and Seafood Retailers,All businesses,,Sales (thousand dollars),1301,,,
-us-id-census-nesd-2024,state,16,Idaho,44525,Fish and Seafood Retailers,Not Hispanic,,Businesses,,,,"No figure published, usually because there are very few"
+us-id-census-nesd-2024,state,16,Idaho,44525,Fish and Seafood Retailers,Not Hispanic,,Businesses,,,,Not published by the owner
 us-id-census-nesd-2024,state,16,Idaho,44525,Fish and Seafood Retailers,Not Hispanic,,Sales (thousand dollars),1199,,,
-us-id-census-nesd-2024,state,16,Idaho,44525,Fish and Seafood Retailers,White,,Businesses,,,,"No figure published, usually because there are very few"
+us-id-census-nesd-2024,state,16,Idaho,44525,Fish and Seafood Retailers,White,,Businesses,,,,Not published by the owner
 us-id-census-nesd-2024,state,16,Idaho,44525,Fish and Seafood Retailers,White,,Sales (thousand dollars),1199,,,
 us-id-census-nesd-2024,state,16,Idaho,44529,Other Specialty Food Retailers,All businesses,,Businesses,600,,,
 us-id-census-nesd-2024,state,16,Idaho,44529,Other Specialty Food Retailers,All businesses,,Sales (thousand dollars),21044,,,
@@ -1301,7 +1301,7 @@ us-id-census-nesd-2024,state,16,Idaho,44529,Other Specialty Food Retailers,Not H
 us-id-census-nesd-2024,state,16,Idaho,44529,Other Specialty Food Retailers,Not Hispanic,,Sales (thousand dollars),18283,,,
 us-id-census-nesd-2024,state,16,Idaho,44529,Other Specialty Food Retailers,White,,Businesses,600,,,
 us-id-census-nesd-2024,state,16,Idaho,44529,Other Specialty Food Retailers,White,,Sales (thousand dollars),19078,,,
-us-id-census-nesd-2024,state,16,Idaho,44529,Other Specialty Food Retailers,Asian,,Businesses,,,,"No figure published, usually because there are very few"
+us-id-census-nesd-2024,state,16,Idaho,44529,Other Specialty Food Retailers,Asian,,Businesses,,,,Not published by the owner
 us-id-census-nesd-2024,state,16,Idaho,44529,Other Specialty Food Retailers,Asian,,Sales (thousand dollars),1083,,,
 us-id-census-nesd-2024,state,16,Idaho,4453,"Beer, Wine, and Liquor Retailers",All businesses,,Businesses,40,,,
 us-id-census-nesd-2024,state,16,Idaho,4453,"Beer, Wine, and Liquor Retailers",All businesses,,Sales (thousand dollars),3301,,,
@@ -1325,7 +1325,7 @@ us-id-census-nesd-2024,state,16,Idaho,449,"Furniture, Home Furnishings, Electron
 us-id-census-nesd-2024,state,16,Idaho,449,"Furniture, Home Furnishings, Electronics, and Appliance Retailers",Not Hispanic,,Sales (thousand dollars),30201,,,
 us-id-census-nesd-2024,state,16,Idaho,449,"Furniture, Home Furnishings, Electronics, and Appliance Retailers",White,,Businesses,500,,,
 us-id-census-nesd-2024,state,16,Idaho,449,"Furniture, Home Furnishings, Electronics, and Appliance Retailers",White,,Sales (thousand dollars),31291,,,
-us-id-census-nesd-2024,state,16,Idaho,449,"Furniture, Home Furnishings, Electronics, and Appliance Retailers",Asian,,Businesses,,,,"No figure published, usually because there are very few"
+us-id-census-nesd-2024,state,16,Idaho,449,"Furniture, Home Furnishings, Electronics, and Appliance Retailers",Asian,,Businesses,,,,Not published by the owner
 us-id-census-nesd-2024,state,16,Idaho,449,"Furniture, Home Furnishings, Electronics, and Appliance Retailers",Asian,,Sales (thousand dollars),625,,,
 us-id-census-nesd-2024,state,16,Idaho,4491,Furniture and Home Furnishings Retailers,All businesses,,Businesses,400,,,
 us-id-census-nesd-2024,state,16,Idaho,4491,Furniture and Home Furnishings Retailers,All businesses,,Sales (thousand dollars),22485,,,
@@ -1357,7 +1357,7 @@ us-id-census-nesd-2024,state,16,Idaho,44912,Home Furnishings Retailers,White,,Bu
 us-id-census-nesd-2024,state,16,Idaho,44912,Home Furnishings Retailers,White,,Sales (thousand dollars),14658,,,
 us-id-census-nesd-2024,state,16,Idaho,4492,Electronics and Appliance Retailers,All businesses,,Businesses,150,,,
 us-id-census-nesd-2024,state,16,Idaho,4492,Electronics and Appliance Retailers,All businesses,,Sales (thousand dollars),9965,,,
-us-id-census-nesd-2024,state,16,Idaho,4492,Electronics and Appliance Retailers,Hispanic or Latino,,Businesses,,,,"No figure published, usually because there are very few"
+us-id-census-nesd-2024,state,16,Idaho,4492,Electronics and Appliance Retailers,Hispanic or Latino,,Businesses,,,,Not published by the owner
 us-id-census-nesd-2024,state,16,Idaho,4492,Electronics and Appliance Retailers,Hispanic or Latino,,Sales (thousand dollars),1348,,,
 us-id-census-nesd-2024,state,16,Idaho,4492,Electronics and Appliance Retailers,Equally Hispanic and non-Hispanic,,Businesses,,,,Not applicable
 us-id-census-nesd-2024,state,16,Idaho,4492,Electronics and Appliance Retailers,Equally Hispanic and non-Hispanic,,Sales (thousand dollars),,,,Not applicable
@@ -1367,7 +1367,7 @@ us-id-census-nesd-2024,state,16,Idaho,4492,Electronics and Appliance Retailers,W
 us-id-census-nesd-2024,state,16,Idaho,4492,Electronics and Appliance Retailers,White,,Sales (thousand dollars),9583,,,
 us-id-census-nesd-2024,state,16,Idaho,44921,Electronics and Appliance Retailers,All businesses,,Businesses,150,,,
 us-id-census-nesd-2024,state,16,Idaho,44921,Electronics and Appliance Retailers,All businesses,,Sales (thousand dollars),9965,,,
-us-id-census-nesd-2024,state,16,Idaho,44921,Electronics and Appliance Retailers,Hispanic or Latino,,Businesses,,,,"No figure published, usually because there are very few"
+us-id-census-nesd-2024,state,16,Idaho,44921,Electronics and Appliance Retailers,Hispanic or Latino,,Businesses,,,,Not published by the owner
 us-id-census-nesd-2024,state,16,Idaho,44921,Electronics and Appliance Retailers,Hispanic or Latino,,Sales (thousand dollars),1348,,,
 us-id-census-nesd-2024,state,16,Idaho,44921,Electronics and Appliance Retailers,Equally Hispanic and non-Hispanic,,Businesses,,,,Not applicable
 us-id-census-nesd-2024,state,16,Idaho,44921,Electronics and Appliance Retailers,Equally Hispanic and non-Hispanic,,Sales (thousand dollars),,,,Not applicable
@@ -1383,7 +1383,7 @@ us-id-census-nesd-2024,state,16,Idaho,455,General Merchandise Retailers,Not Hisp
 us-id-census-nesd-2024,state,16,Idaho,455,General Merchandise Retailers,Not Hispanic,,Sales (thousand dollars),51039,,,
 us-id-census-nesd-2024,state,16,Idaho,455,General Merchandise Retailers,White,,Businesses,1300,,,
 us-id-census-nesd-2024,state,16,Idaho,455,General Merchandise Retailers,White,,Sales (thousand dollars),53358,,,
-us-id-census-nesd-2024,state,16,Idaho,455,General Merchandise Retailers,Black or African American,,Businesses,,,,"No figure published, usually because there are very few"
+us-id-census-nesd-2024,state,16,Idaho,455,General Merchandise Retailers,Black or African American,,Businesses,,,,Not published by the owner
 us-id-census-nesd-2024,state,16,Idaho,455,General Merchandise Retailers,Black or African American,,Sales (thousand dollars),270,,,
 us-id-census-nesd-2024,state,16,Idaho,455,General Merchandise Retailers,American Indian and Alaska Native,,Businesses,20,,,
 us-id-census-nesd-2024,state,16,Idaho,455,General Merchandise Retailers,American Indian and Alaska Native,,Sales (thousand dollars),501,,,
@@ -1431,9 +1431,9 @@ us-id-census-nesd-2024,state,16,Idaho,45612,"Cosmetics, Beauty Supplies, and Per
 us-id-census-nesd-2024,state,16,Idaho,45612,"Cosmetics, Beauty Supplies, and Perfume Retailers",Not Hispanic,,Sales (thousand dollars),19276,,,
 us-id-census-nesd-2024,state,16,Idaho,45612,"Cosmetics, Beauty Supplies, and Perfume Retailers",White,,Businesses,950,,,
 us-id-census-nesd-2024,state,16,Idaho,45612,"Cosmetics, Beauty Supplies, and Perfume Retailers",White,,Sales (thousand dollars),20101,,,
-us-id-census-nesd-2024,state,16,Idaho,45612,"Cosmetics, Beauty Supplies, and Perfume Retailers",Black or African American,,Businesses,,,,"No figure published, usually because there are very few"
+us-id-census-nesd-2024,state,16,Idaho,45612,"Cosmetics, Beauty Supplies, and Perfume Retailers",Black or African American,,Businesses,,,,Not published by the owner
 us-id-census-nesd-2024,state,16,Idaho,45612,"Cosmetics, Beauty Supplies, and Perfume Retailers",Black or African American,,Sales (thousand dollars),114,,,
-us-id-census-nesd-2024,state,16,Idaho,45612,"Cosmetics, Beauty Supplies, and Perfume Retailers",American Indian and Alaska Native,,Businesses,,,,"No figure published, usually because there are very few"
+us-id-census-nesd-2024,state,16,Idaho,45612,"Cosmetics, Beauty Supplies, and Perfume Retailers",American Indian and Alaska Native,,Businesses,,,,Not published by the owner
 us-id-census-nesd-2024,state,16,Idaho,45612,"Cosmetics, Beauty Supplies, and Perfume Retailers",American Indian and Alaska Native,,Sales (thousand dollars),135,,,
 us-id-census-nesd-2024,state,16,Idaho,45612,"Cosmetics, Beauty Supplies, and Perfume Retailers",Asian,,Businesses,30,,,
 us-id-census-nesd-2024,state,16,Idaho,45612,"Cosmetics, Beauty Supplies, and Perfume Retailers",Asian,,Sales (thousand dollars),573,,,
@@ -1455,7 +1455,7 @@ us-id-census-nesd-2024,state,16,Idaho,45619,Other Health and Personal Care Retai
 us-id-census-nesd-2024,state,16,Idaho,45619,Other Health and Personal Care Retailers,Not Hispanic,,Sales (thousand dollars),30054,,,
 us-id-census-nesd-2024,state,16,Idaho,45619,Other Health and Personal Care Retailers,White,,Businesses,1100,,,
 us-id-census-nesd-2024,state,16,Idaho,45619,Other Health and Personal Care Retailers,White,,Sales (thousand dollars),29741,,,
-us-id-census-nesd-2024,state,16,Idaho,45619,Other Health and Personal Care Retailers,Black or African American,,Businesses,,,,"No figure published, usually because there are very few"
+us-id-census-nesd-2024,state,16,Idaho,45619,Other Health and Personal Care Retailers,Black or African American,,Businesses,,,,Not published by the owner
 us-id-census-nesd-2024,state,16,Idaho,45619,Other Health and Personal Care Retailers,Black or African American,,Sales (thousand dollars),259,,,
 us-id-census-nesd-2024,state,16,Idaho,45619,Other Health and Personal Care Retailers,American Indian and Alaska Native,,Businesses,20,,,
 us-id-census-nesd-2024,state,16,Idaho,45619,Other Health and Personal Care Retailers,American Indian and Alaska Native,,Sales (thousand dollars),407,,,
@@ -1519,7 +1519,7 @@ us-id-census-nesd-2024,state,16,Idaho,4581,Clothing and Clothing Accessories Ret
 us-id-census-nesd-2024,state,16,Idaho,4581,Clothing and Clothing Accessories Retailers,Not Hispanic,,Sales (thousand dollars),38756,,,
 us-id-census-nesd-2024,state,16,Idaho,4581,Clothing and Clothing Accessories Retailers,White,,Businesses,1100,,,
 us-id-census-nesd-2024,state,16,Idaho,4581,Clothing and Clothing Accessories Retailers,White,,Sales (thousand dollars),41213,,,
-us-id-census-nesd-2024,state,16,Idaho,4581,Clothing and Clothing Accessories Retailers,Black or African American,,Businesses,,,,"No figure published, usually because there are very few"
+us-id-census-nesd-2024,state,16,Idaho,4581,Clothing and Clothing Accessories Retailers,Black or African American,,Businesses,,,,Not published by the owner
 us-id-census-nesd-2024,state,16,Idaho,4581,Clothing and Clothing Accessories Retailers,Black or African American,,Sales (thousand dollars),86,,,
 us-id-census-nesd-2024,state,16,Idaho,4581,Clothing and Clothing Accessories Retailers,American Indian and Alaska Native,,Businesses,20,,,
 us-id-census-nesd-2024,state,16,Idaho,4581,Clothing and Clothing Accessories Retailers,American Indian and Alaska Native,,Sales (thousand dollars),392,,,
@@ -1533,7 +1533,7 @@ us-id-census-nesd-2024,state,16,Idaho,45811,Clothing and Clothing Accessories Re
 us-id-census-nesd-2024,state,16,Idaho,45811,Clothing and Clothing Accessories Retailers,Not Hispanic,,Sales (thousand dollars),38756,,,
 us-id-census-nesd-2024,state,16,Idaho,45811,Clothing and Clothing Accessories Retailers,White,,Businesses,1100,,,
 us-id-census-nesd-2024,state,16,Idaho,45811,Clothing and Clothing Accessories Retailers,White,,Sales (thousand dollars),41213,,,
-us-id-census-nesd-2024,state,16,Idaho,45811,Clothing and Clothing Accessories Retailers,Black or African American,,Businesses,,,,"No figure published, usually because there are very few"
+us-id-census-nesd-2024,state,16,Idaho,45811,Clothing and Clothing Accessories Retailers,Black or African American,,Businesses,,,,Not published by the owner
 us-id-census-nesd-2024,state,16,Idaho,45811,Clothing and Clothing Accessories Retailers,Black or African American,,Sales (thousand dollars),86,,,
 us-id-census-nesd-2024,state,16,Idaho,45811,Clothing and Clothing Accessories Retailers,American Indian and Alaska Native,,Businesses,20,,,
 us-id-census-nesd-2024,state,16,Idaho,45811,Clothing and Clothing Accessories Retailers,American Indian and Alaska Native,,Sales (thousand dollars),392,,,
@@ -1561,7 +1561,7 @@ us-id-census-nesd-2024,state,16,Idaho,45821,Shoe Retailers,American Indian and A
 us-id-census-nesd-2024,state,16,Idaho,45821,Shoe Retailers,American Indian and Alaska Native,,Sales (thousand dollars),,,,Not applicable
 us-id-census-nesd-2024,state,16,Idaho,4583,"Jewelry, Luggage, and Leather Goods Retailers",All businesses,,Businesses,350,,,
 us-id-census-nesd-2024,state,16,Idaho,4583,"Jewelry, Luggage, and Leather Goods Retailers",All businesses,,Sales (thousand dollars),15646,,,
-us-id-census-nesd-2024,state,16,Idaho,4583,"Jewelry, Luggage, and Leather Goods Retailers",Hispanic or Latino,,Businesses,,,,"No figure published, usually because there are very few"
+us-id-census-nesd-2024,state,16,Idaho,4583,"Jewelry, Luggage, and Leather Goods Retailers",Hispanic or Latino,,Businesses,,,,Not published by the owner
 us-id-census-nesd-2024,state,16,Idaho,4583,"Jewelry, Luggage, and Leather Goods Retailers",Hispanic or Latino,,Sales (thousand dollars),372,,,
 us-id-census-nesd-2024,state,16,Idaho,4583,"Jewelry, Luggage, and Leather Goods Retailers",Not Hispanic,,Businesses,350,,,
 us-id-census-nesd-2024,state,16,Idaho,4583,"Jewelry, Luggage, and Leather Goods Retailers",Not Hispanic,,Sales (thousand dollars),14830,,,
@@ -1569,17 +1569,17 @@ us-id-census-nesd-2024,state,16,Idaho,4583,"Jewelry, Luggage, and Leather Goods 
 us-id-census-nesd-2024,state,16,Idaho,4583,"Jewelry, Luggage, and Leather Goods Retailers",White,,Sales (thousand dollars),14933,,,
 us-id-census-nesd-2024,state,16,Idaho,45831,Jewelry Retailers,All businesses,,Businesses,350,,,
 us-id-census-nesd-2024,state,16,Idaho,45831,Jewelry Retailers,All businesses,,Sales (thousand dollars),15463,,,
-us-id-census-nesd-2024,state,16,Idaho,45831,Jewelry Retailers,Hispanic or Latino,,Businesses,,,,"No figure published, usually because there are very few"
+us-id-census-nesd-2024,state,16,Idaho,45831,Jewelry Retailers,Hispanic or Latino,,Businesses,,,,Not published by the owner
 us-id-census-nesd-2024,state,16,Idaho,45831,Jewelry Retailers,Hispanic or Latino,,Sales (thousand dollars),372,,,
 us-id-census-nesd-2024,state,16,Idaho,45831,Jewelry Retailers,Not Hispanic,,Businesses,350,,,
 us-id-census-nesd-2024,state,16,Idaho,45831,Jewelry Retailers,Not Hispanic,,Sales (thousand dollars),14647,,,
 us-id-census-nesd-2024,state,16,Idaho,45831,Jewelry Retailers,White,,Businesses,350,,,
 us-id-census-nesd-2024,state,16,Idaho,45831,Jewelry Retailers,White,,Sales (thousand dollars),14750,,,
-us-id-census-nesd-2024,state,16,Idaho,45832,Luggage and Leather Goods Retailers,All businesses,,Businesses,,,,"No figure published, usually because there are very few"
+us-id-census-nesd-2024,state,16,Idaho,45832,Luggage and Leather Goods Retailers,All businesses,,Businesses,,,,Not published by the owner
 us-id-census-nesd-2024,state,16,Idaho,45832,Luggage and Leather Goods Retailers,All businesses,,Sales (thousand dollars),183,,,
-us-id-census-nesd-2024,state,16,Idaho,45832,Luggage and Leather Goods Retailers,Not Hispanic,,Businesses,,,,"No figure published, usually because there are very few"
+us-id-census-nesd-2024,state,16,Idaho,45832,Luggage and Leather Goods Retailers,Not Hispanic,,Businesses,,,,Not published by the owner
 us-id-census-nesd-2024,state,16,Idaho,45832,Luggage and Leather Goods Retailers,Not Hispanic,,Sales (thousand dollars),183,,,
-us-id-census-nesd-2024,state,16,Idaho,45832,Luggage and Leather Goods Retailers,White,,Businesses,,,,"No figure published, usually because there are very few"
+us-id-census-nesd-2024,state,16,Idaho,45832,Luggage and Leather Goods Retailers,White,,Businesses,,,,Not published by the owner
 us-id-census-nesd-2024,state,16,Idaho,45832,Luggage and Leather Goods Retailers,White,,Sales (thousand dollars),183,,,
 us-id-census-nesd-2024,state,16,Idaho,45832,Luggage and Leather Goods Retailers,Asian,,Businesses,,,,Not applicable
 us-id-census-nesd-2024,state,16,Idaho,45832,Luggage and Leather Goods Retailers,Asian,,Sales (thousand dollars),,,,Not applicable
@@ -1631,7 +1631,7 @@ us-id-census-nesd-2024,state,16,Idaho,45912,"Hobby, Toy, and Game Retailers",Whi
 us-id-census-nesd-2024,state,16,Idaho,45912,"Hobby, Toy, and Game Retailers",White,,Sales (thousand dollars),13900,,,
 us-id-census-nesd-2024,state,16,Idaho,45913,"Sewing, Needlework, and Piece Goods Retailers",All businesses,,Businesses,350,,,
 us-id-census-nesd-2024,state,16,Idaho,45913,"Sewing, Needlework, and Piece Goods Retailers",All businesses,,Sales (thousand dollars),8756,,,
-us-id-census-nesd-2024,state,16,Idaho,45913,"Sewing, Needlework, and Piece Goods Retailers",Hispanic or Latino,,Businesses,,,,"No figure published, usually because there are very few"
+us-id-census-nesd-2024,state,16,Idaho,45913,"Sewing, Needlework, and Piece Goods Retailers",Hispanic or Latino,,Businesses,,,,Not published by the owner
 us-id-census-nesd-2024,state,16,Idaho,45913,"Sewing, Needlework, and Piece Goods Retailers",Hispanic or Latino,,Sales (thousand dollars),242,,,
 us-id-census-nesd-2024,state,16,Idaho,45913,"Sewing, Needlework, and Piece Goods Retailers",Not Hispanic,,Businesses,350,,,
 us-id-census-nesd-2024,state,16,Idaho,45913,"Sewing, Needlework, and Piece Goods Retailers",Not Hispanic,,Sales (thousand dollars),7988,,,
@@ -1675,7 +1675,7 @@ us-id-census-nesd-2024,state,16,Idaho,4594,"Office Supplies, Stationery, and Gif
 us-id-census-nesd-2024,state,16,Idaho,4594,"Office Supplies, Stationery, and Gift Retailers",Not Hispanic,,Sales (thousand dollars),22397,,,
 us-id-census-nesd-2024,state,16,Idaho,4594,"Office Supplies, Stationery, and Gift Retailers",White,,Businesses,1000,,,
 us-id-census-nesd-2024,state,16,Idaho,4594,"Office Supplies, Stationery, and Gift Retailers",White,,Sales (thousand dollars),22677,,,
-us-id-census-nesd-2024,state,16,Idaho,4594,"Office Supplies, Stationery, and Gift Retailers",Black or African American,,Businesses,,,,"No figure published, usually because there are very few"
+us-id-census-nesd-2024,state,16,Idaho,4594,"Office Supplies, Stationery, and Gift Retailers",Black or African American,,Businesses,,,,Not published by the owner
 us-id-census-nesd-2024,state,16,Idaho,4594,"Office Supplies, Stationery, and Gift Retailers",Black or African American,,Sales (thousand dollars),37,,,
 us-id-census-nesd-2024,state,16,Idaho,4594,"Office Supplies, Stationery, and Gift Retailers",American Indian and Alaska Native,,Businesses,20,,,
 us-id-census-nesd-2024,state,16,Idaho,4594,"Office Supplies, Stationery, and Gift Retailers",American Indian and Alaska Native,,Sales (thousand dollars),285,,,
@@ -1699,7 +1699,7 @@ us-id-census-nesd-2024,state,16,Idaho,45942,"Gift, Novelty, and Souvenir Retaile
 us-id-census-nesd-2024,state,16,Idaho,45942,"Gift, Novelty, and Souvenir Retailers",Not Hispanic,,Sales (thousand dollars),20923,,,
 us-id-census-nesd-2024,state,16,Idaho,45942,"Gift, Novelty, and Souvenir Retailers",White,,Businesses,950,,,
 us-id-census-nesd-2024,state,16,Idaho,45942,"Gift, Novelty, and Souvenir Retailers",White,,Sales (thousand dollars),21184,,,
-us-id-census-nesd-2024,state,16,Idaho,45942,"Gift, Novelty, and Souvenir Retailers",Black or African American,,Businesses,,,,"No figure published, usually because there are very few"
+us-id-census-nesd-2024,state,16,Idaho,45942,"Gift, Novelty, and Souvenir Retailers",Black or African American,,Businesses,,,,Not published by the owner
 us-id-census-nesd-2024,state,16,Idaho,45942,"Gift, Novelty, and Souvenir Retailers",Black or African American,,Sales (thousand dollars),37,,,
 us-id-census-nesd-2024,state,16,Idaho,45942,"Gift, Novelty, and Souvenir Retailers",American Indian and Alaska Native,,Businesses,20,,,
 us-id-census-nesd-2024,state,16,Idaho,45942,"Gift, Novelty, and Souvenir Retailers",American Indian and Alaska Native,,Sales (thousand dollars),285,,,
@@ -1743,7 +1743,7 @@ us-id-census-nesd-2024,state,16,Idaho,4599,Other Miscellaneous Retailers,America
 us-id-census-nesd-2024,state,16,Idaho,4599,Other Miscellaneous Retailers,American Indian and Alaska Native,,Sales (thousand dollars),2397,,,
 us-id-census-nesd-2024,state,16,Idaho,4599,Other Miscellaneous Retailers,Asian,,Businesses,40,,,
 us-id-census-nesd-2024,state,16,Idaho,4599,Other Miscellaneous Retailers,Asian,,Sales (thousand dollars),7939,,,
-us-id-census-nesd-2024,state,16,Idaho,4599,Other Miscellaneous Retailers,Native Hawaiian and Other Pacific Islander,,Businesses,,,,"No figure published, usually because there are very few"
+us-id-census-nesd-2024,state,16,Idaho,4599,Other Miscellaneous Retailers,Native Hawaiian and Other Pacific Islander,,Businesses,,,,Not published by the owner
 us-id-census-nesd-2024,state,16,Idaho,4599,Other Miscellaneous Retailers,Native Hawaiian and Other Pacific Islander,,Sales (thousand dollars),265,,,
 us-id-census-nesd-2024,state,16,Idaho,45991,Pet and Pet Supplies Retailers,All businesses,,Businesses,80,,,
 us-id-census-nesd-2024,state,16,Idaho,45991,Pet and Pet Supplies Retailers,All businesses,,Sales (thousand dollars),7288,,,
@@ -1757,11 +1757,11 @@ us-id-census-nesd-2024,state,16,Idaho,45992,Art Dealers,Not Hispanic,,Businesses
 us-id-census-nesd-2024,state,16,Idaho,45992,Art Dealers,Not Hispanic,,Sales (thousand dollars),5643,,,
 us-id-census-nesd-2024,state,16,Idaho,45992,Art Dealers,White,,Businesses,150,,,
 us-id-census-nesd-2024,state,16,Idaho,45992,Art Dealers,White,,Sales (thousand dollars),5435,,,
-us-id-census-nesd-2024,state,16,Idaho,45993,Manufactured (Mobile) Home Dealers,All businesses,,Businesses,,,,"No figure published, usually because there are very few"
+us-id-census-nesd-2024,state,16,Idaho,45993,Manufactured (Mobile) Home Dealers,All businesses,,Businesses,,,,Not published by the owner
 us-id-census-nesd-2024,state,16,Idaho,45993,Manufactured (Mobile) Home Dealers,All businesses,,Sales (thousand dollars),1020,,,
-us-id-census-nesd-2024,state,16,Idaho,45993,Manufactured (Mobile) Home Dealers,Not Hispanic,,Businesses,,,,"No figure published, usually because there are very few"
+us-id-census-nesd-2024,state,16,Idaho,45993,Manufactured (Mobile) Home Dealers,Not Hispanic,,Businesses,,,,Not published by the owner
 us-id-census-nesd-2024,state,16,Idaho,45993,Manufactured (Mobile) Home Dealers,Not Hispanic,,Sales (thousand dollars),866,,,
-us-id-census-nesd-2024,state,16,Idaho,45993,Manufactured (Mobile) Home Dealers,White,,Businesses,,,,"No figure published, usually because there are very few"
+us-id-census-nesd-2024,state,16,Idaho,45993,Manufactured (Mobile) Home Dealers,White,,Businesses,,,,Not published by the owner
 us-id-census-nesd-2024,state,16,Idaho,45993,Manufactured (Mobile) Home Dealers,White,,Sales (thousand dollars),1018,,,
 us-id-census-nesd-2024,state,16,Idaho,45999,All Other Miscellaneous Retailers,All businesses,,Businesses,2300,,,
 us-id-census-nesd-2024,state,16,Idaho,45999,All Other Miscellaneous Retailers,All businesses,,Sales (thousand dollars),129480,,,
@@ -1843,7 +1843,7 @@ us-id-census-nesd-2024,state,16,Idaho,4841,General Freight Trucking,American Ind
 us-id-census-nesd-2024,state,16,Idaho,4841,General Freight Trucking,American Indian and Alaska Native,,Sales (thousand dollars),9671,,,
 us-id-census-nesd-2024,state,16,Idaho,4841,General Freight Trucking,Asian,,Businesses,150,,,
 us-id-census-nesd-2024,state,16,Idaho,4841,General Freight Trucking,Asian,,Sales (thousand dollars),22451,,,
-us-id-census-nesd-2024,state,16,Idaho,4841,General Freight Trucking,Native Hawaiian and Other Pacific Islander,,Businesses,,,,"No figure published, usually because there are very few"
+us-id-census-nesd-2024,state,16,Idaho,4841,General Freight Trucking,Native Hawaiian and Other Pacific Islander,,Businesses,,,,Not published by the owner
 us-id-census-nesd-2024,state,16,Idaho,4841,General Freight Trucking,Native Hawaiian and Other Pacific Islander,,Sales (thousand dollars),1055,,,
 us-id-census-nesd-2024,state,16,Idaho,48411,"General Freight Trucking, Local",All businesses,,Businesses,1200,,,
 us-id-census-nesd-2024,state,16,Idaho,48411,"General Freight Trucking, Local",All businesses,,Sales (thousand dollars),146522,,,
@@ -1873,7 +1873,7 @@ us-id-census-nesd-2024,state,16,Idaho,48412,"General Freight Trucking, Long-Dist
 us-id-census-nesd-2024,state,16,Idaho,48412,"General Freight Trucking, Long-Distance",American Indian and Alaska Native,,Sales (thousand dollars),7679,,,
 us-id-census-nesd-2024,state,16,Idaho,48412,"General Freight Trucking, Long-Distance",Asian,,Businesses,100,,,
 us-id-census-nesd-2024,state,16,Idaho,48412,"General Freight Trucking, Long-Distance",Asian,,Sales (thousand dollars),19852,,,
-us-id-census-nesd-2024,state,16,Idaho,48412,"General Freight Trucking, Long-Distance",Native Hawaiian and Other Pacific Islander,,Businesses,,,,"No figure published, usually because there are very few"
+us-id-census-nesd-2024,state,16,Idaho,48412,"General Freight Trucking, Long-Distance",Native Hawaiian and Other Pacific Islander,,Businesses,,,,Not published by the owner
 us-id-census-nesd-2024,state,16,Idaho,48412,"General Freight Trucking, Long-Distance",Native Hawaiian and Other Pacific Islander,,Sales (thousand dollars),630,,,
 us-id-census-nesd-2024,state,16,Idaho,4842,Specialized freight trucking,All businesses,,Businesses,450,,,
 us-id-census-nesd-2024,state,16,Idaho,4842,Specialized freight trucking,All businesses,,Sales (thousand dollars),48433,,,
@@ -1883,9 +1883,9 @@ us-id-census-nesd-2024,state,16,Idaho,4842,Specialized freight trucking,Not Hisp
 us-id-census-nesd-2024,state,16,Idaho,4842,Specialized freight trucking,Not Hispanic,,Sales (thousand dollars),43041,,,
 us-id-census-nesd-2024,state,16,Idaho,4842,Specialized freight trucking,White,,Businesses,400,,,
 us-id-census-nesd-2024,state,16,Idaho,4842,Specialized freight trucking,White,,Sales (thousand dollars),45626,,,
-us-id-census-nesd-2024,state,16,Idaho,4842,Specialized freight trucking,Black or African American,,Businesses,,,,"No figure published, usually because there are very few"
+us-id-census-nesd-2024,state,16,Idaho,4842,Specialized freight trucking,Black or African American,,Businesses,,,,Not published by the owner
 us-id-census-nesd-2024,state,16,Idaho,4842,Specialized freight trucking,Black or African American,,Sales (thousand dollars),781,,,
-us-id-census-nesd-2024,state,16,Idaho,4842,Specialized freight trucking,Asian,,Businesses,,,,"No figure published, usually because there are very few"
+us-id-census-nesd-2024,state,16,Idaho,4842,Specialized freight trucking,Asian,,Businesses,,,,Not published by the owner
 us-id-census-nesd-2024,state,16,Idaho,4842,Specialized freight trucking,Asian,,Sales (thousand dollars),930,,,
 us-id-census-nesd-2024,state,16,Idaho,485,Transit and Ground Passenger Transportation,All businesses,,Businesses,3600,,,
 us-id-census-nesd-2024,state,16,Idaho,485,Transit and Ground Passenger Transportation,All businesses,,Sales (thousand dollars),70937,,,
@@ -1903,7 +1903,7 @@ us-id-census-nesd-2024,state,16,Idaho,485,Transit and Ground Passenger Transport
 us-id-census-nesd-2024,state,16,Idaho,485,Transit and Ground Passenger Transportation,American Indian and Alaska Native,,Sales (thousand dollars),1296,,,
 us-id-census-nesd-2024,state,16,Idaho,485,Transit and Ground Passenger Transportation,Asian,,Businesses,300,,,
 us-id-census-nesd-2024,state,16,Idaho,485,Transit and Ground Passenger Transportation,Asian,,Sales (thousand dollars),8267,,,
-us-id-census-nesd-2024,state,16,Idaho,485,Transit and Ground Passenger Transportation,Native Hawaiian and Other Pacific Islander,,Businesses,,,,"No figure published, usually because there are very few"
+us-id-census-nesd-2024,state,16,Idaho,485,Transit and Ground Passenger Transportation,Native Hawaiian and Other Pacific Islander,,Businesses,,,,Not published by the owner
 us-id-census-nesd-2024,state,16,Idaho,485,Transit and Ground Passenger Transportation,Native Hawaiian and Other Pacific Islander,,Sales (thousand dollars),188,,,
 us-id-census-nesd-2024,state,16,Idaho,4853,Taxi and Limousine Service,All businesses,,Businesses,3200,,,
 us-id-census-nesd-2024,state,16,Idaho,4853,Taxi and Limousine Service,All businesses,,Sales (thousand dollars),61207,,,
@@ -1919,7 +1919,7 @@ us-id-census-nesd-2024,state,16,Idaho,4853,Taxi and Limousine Service,American I
 us-id-census-nesd-2024,state,16,Idaho,4853,Taxi and Limousine Service,American Indian and Alaska Native,,Sales (thousand dollars),1175,,,
 us-id-census-nesd-2024,state,16,Idaho,4853,Taxi and Limousine Service,Asian,,Businesses,300,,,
 us-id-census-nesd-2024,state,16,Idaho,4853,Taxi and Limousine Service,Asian,,Sales (thousand dollars),7929,,,
-us-id-census-nesd-2024,state,16,Idaho,4853,Taxi and Limousine Service,Native Hawaiian and Other Pacific Islander,,Businesses,,,,"No figure published, usually because there are very few"
+us-id-census-nesd-2024,state,16,Idaho,4853,Taxi and Limousine Service,Native Hawaiian and Other Pacific Islander,,Businesses,,,,Not published by the owner
 us-id-census-nesd-2024,state,16,Idaho,4853,Taxi and Limousine Service,Native Hawaiian and Other Pacific Islander,,Sales (thousand dollars),188,,,
 us-id-census-nesd-2024,state,16,Idaho,4854,School and Employee Bus Transportation,Equally Hispanic and non-Hispanic,,Businesses,,,,Not applicable
 us-id-census-nesd-2024,state,16,Idaho,4854,School and Employee Bus Transportation,Equally Hispanic and non-Hispanic,,Sales (thousand dollars),,,,Not applicable
@@ -1935,7 +1935,7 @@ us-id-census-nesd-2024,state,16,Idaho,4859,Other Transit and Ground Passenger Tr
 us-id-census-nesd-2024,state,16,Idaho,4859,Other Transit and Ground Passenger Transportation,White,,Sales (thousand dollars),7973,,,
 us-id-census-nesd-2024,state,16,Idaho,4859,Other Transit and Ground Passenger Transportation,Black or African American,,Businesses,30,,,
 us-id-census-nesd-2024,state,16,Idaho,4859,Other Transit and Ground Passenger Transportation,Black or African American,,Sales (thousand dollars),510,,,
-us-id-census-nesd-2024,state,16,Idaho,4859,Other Transit and Ground Passenger Transportation,Asian,,Businesses,,,,"No figure published, usually because there are very few"
+us-id-census-nesd-2024,state,16,Idaho,4859,Other Transit and Ground Passenger Transportation,Asian,,Businesses,,,,Not published by the owner
 us-id-census-nesd-2024,state,16,Idaho,4859,Other Transit and Ground Passenger Transportation,Asian,,Sales (thousand dollars),338,,,
 us-id-census-nesd-2024,state,16,Idaho,48599,Other Transit and Ground Passenger Transportation,All businesses,,Businesses,350,,,
 us-id-census-nesd-2024,state,16,Idaho,48599,Other Transit and Ground Passenger Transportation,All businesses,,Sales (thousand dollars),8859,,,
@@ -1947,7 +1947,7 @@ us-id-census-nesd-2024,state,16,Idaho,48599,Other Transit and Ground Passenger T
 us-id-census-nesd-2024,state,16,Idaho,48599,Other Transit and Ground Passenger Transportation,White,,Sales (thousand dollars),7973,,,
 us-id-census-nesd-2024,state,16,Idaho,48599,Other Transit and Ground Passenger Transportation,Black or African American,,Businesses,30,,,
 us-id-census-nesd-2024,state,16,Idaho,48599,Other Transit and Ground Passenger Transportation,Black or African American,,Sales (thousand dollars),510,,,
-us-id-census-nesd-2024,state,16,Idaho,48599,Other Transit and Ground Passenger Transportation,Asian,,Businesses,,,,"No figure published, usually because there are very few"
+us-id-census-nesd-2024,state,16,Idaho,48599,Other Transit and Ground Passenger Transportation,Asian,,Businesses,,,,Not published by the owner
 us-id-census-nesd-2024,state,16,Idaho,48599,Other Transit and Ground Passenger Transportation,Asian,,Sales (thousand dollars),338,,,
 us-id-census-nesd-2024,state,16,Idaho,487,Scenic and Sightseeing Transportation,All businesses,,Businesses,50,,,
 us-id-census-nesd-2024,state,16,Idaho,487,Scenic and Sightseeing Transportation,All businesses,,Sales (thousand dollars),1557,,,
@@ -1963,7 +1963,7 @@ us-id-census-nesd-2024,state,16,Idaho,488,Support Activities for Transportation,
 us-id-census-nesd-2024,state,16,Idaho,488,Support Activities for Transportation,Not Hispanic,,Sales (thousand dollars),48235,,,
 us-id-census-nesd-2024,state,16,Idaho,488,Support Activities for Transportation,White,,Businesses,550,,,
 us-id-census-nesd-2024,state,16,Idaho,488,Support Activities for Transportation,White,,Sales (thousand dollars),51753,,,
-us-id-census-nesd-2024,state,16,Idaho,488,Support Activities for Transportation,Black or African American,,Businesses,,,,"No figure published, usually because there are very few"
+us-id-census-nesd-2024,state,16,Idaho,488,Support Activities for Transportation,Black or African American,,Businesses,,,,Not published by the owner
 us-id-census-nesd-2024,state,16,Idaho,488,Support Activities for Transportation,Black or African American,,Sales (thousand dollars),2312,,,
 us-id-census-nesd-2024,state,16,Idaho,488,Support Activities for Transportation,Asian,,Businesses,20,,,
 us-id-census-nesd-2024,state,16,Idaho,488,Support Activities for Transportation,Asian,,Sales (thousand dollars),927,,,
@@ -2049,7 +2049,7 @@ us-id-census-nesd-2024,state,16,Idaho,513,Publishing Industries,Not Hispanic,,Bu
 us-id-census-nesd-2024,state,16,Idaho,513,Publishing Industries,Not Hispanic,,Sales (thousand dollars),11343,,,
 us-id-census-nesd-2024,state,16,Idaho,513,Publishing Industries,White,,Businesses,300,,,
 us-id-census-nesd-2024,state,16,Idaho,513,Publishing Industries,White,,Sales (thousand dollars),11468,,,
-us-id-census-nesd-2024,state,16,Idaho,513,Publishing Industries,American Indian and Alaska Native,,Businesses,,,,"No figure published, usually because there are very few"
+us-id-census-nesd-2024,state,16,Idaho,513,Publishing Industries,American Indian and Alaska Native,,Businesses,,,,Not published by the owner
 us-id-census-nesd-2024,state,16,Idaho,513,Publishing Industries,American Indian and Alaska Native,,Sales (thousand dollars),264,,,
 us-id-census-nesd-2024,state,16,Idaho,516,Broadcasting and Content Providers,All businesses,,Businesses,250,,,
 us-id-census-nesd-2024,state,16,Idaho,516,Broadcasting and Content Providers,All businesses,,Sales (thousand dollars),8499,,,
@@ -2061,7 +2061,7 @@ us-id-census-nesd-2024,state,16,Idaho,516,Broadcasting and Content Providers,Whi
 us-id-census-nesd-2024,state,16,Idaho,516,Broadcasting and Content Providers,White,,Sales (thousand dollars),7403,,,
 us-id-census-nesd-2024,state,16,Idaho,517,Telecommunications,All businesses,,Businesses,100,,,
 us-id-census-nesd-2024,state,16,Idaho,517,Telecommunications,All businesses,,Sales (thousand dollars),7458,,,
-us-id-census-nesd-2024,state,16,Idaho,517,Telecommunications,Hispanic or Latino,,Businesses,,,,"No figure published, usually because there are very few"
+us-id-census-nesd-2024,state,16,Idaho,517,Telecommunications,Hispanic or Latino,,Businesses,,,,Not published by the owner
 us-id-census-nesd-2024,state,16,Idaho,517,Telecommunications,Hispanic or Latino,,Sales (thousand dollars),831,,,
 us-id-census-nesd-2024,state,16,Idaho,517,Telecommunications,Not Hispanic,,Businesses,100,,,
 us-id-census-nesd-2024,state,16,Idaho,517,Telecommunications,Not Hispanic,,Sales (thousand dollars),6427,,,
@@ -2075,7 +2075,7 @@ us-id-census-nesd-2024,state,16,Idaho,518,"Computing Infrastructure Providers, D
 us-id-census-nesd-2024,state,16,Idaho,518,"Computing Infrastructure Providers, Data Processing, Web Hosting, and Related Services",Not Hispanic,,Sales (thousand dollars),12164,,,
 us-id-census-nesd-2024,state,16,Idaho,518,"Computing Infrastructure Providers, Data Processing, Web Hosting, and Related Services",White,,Businesses,400,,,
 us-id-census-nesd-2024,state,16,Idaho,518,"Computing Infrastructure Providers, Data Processing, Web Hosting, and Related Services",White,,Sales (thousand dollars),11756,,,
-us-id-census-nesd-2024,state,16,Idaho,518,"Computing Infrastructure Providers, Data Processing, Web Hosting, and Related Services",Asian,,Businesses,,,,"No figure published, usually because there are very few"
+us-id-census-nesd-2024,state,16,Idaho,518,"Computing Infrastructure Providers, Data Processing, Web Hosting, and Related Services",Asian,,Businesses,,,,Not published by the owner
 us-id-census-nesd-2024,state,16,Idaho,518,"Computing Infrastructure Providers, Data Processing, Web Hosting, and Related Services",Asian,,Sales (thousand dollars),1412,,,
 us-id-census-nesd-2024,state,16,Idaho,5182,"Computing Infrastructure Providers, Data Processing, Web Hosting, and Related Services",All businesses,,Businesses,400,,,
 us-id-census-nesd-2024,state,16,Idaho,5182,"Computing Infrastructure Providers, Data Processing, Web Hosting, and Related Services",All businesses,,Sales (thousand dollars),16626,,,
@@ -2085,7 +2085,7 @@ us-id-census-nesd-2024,state,16,Idaho,5182,"Computing Infrastructure Providers, 
 us-id-census-nesd-2024,state,16,Idaho,5182,"Computing Infrastructure Providers, Data Processing, Web Hosting, and Related Services",Not Hispanic,,Sales (thousand dollars),12164,,,
 us-id-census-nesd-2024,state,16,Idaho,5182,"Computing Infrastructure Providers, Data Processing, Web Hosting, and Related Services",White,,Businesses,400,,,
 us-id-census-nesd-2024,state,16,Idaho,5182,"Computing Infrastructure Providers, Data Processing, Web Hosting, and Related Services",White,,Sales (thousand dollars),11756,,,
-us-id-census-nesd-2024,state,16,Idaho,5182,"Computing Infrastructure Providers, Data Processing, Web Hosting, and Related Services",Asian,,Businesses,,,,"No figure published, usually because there are very few"
+us-id-census-nesd-2024,state,16,Idaho,5182,"Computing Infrastructure Providers, Data Processing, Web Hosting, and Related Services",Asian,,Businesses,,,,Not published by the owner
 us-id-census-nesd-2024,state,16,Idaho,5182,"Computing Infrastructure Providers, Data Processing, Web Hosting, and Related Services",Asian,,Sales (thousand dollars),1412,,,
 us-id-census-nesd-2024,state,16,Idaho,51821,"Computing Infrastructure Providers, Data Processing, Web Hosting, and Related Services",All businesses,,Businesses,400,,,
 us-id-census-nesd-2024,state,16,Idaho,51821,"Computing Infrastructure Providers, Data Processing, Web Hosting, and Related Services",All businesses,,Sales (thousand dollars),16626,,,
@@ -2095,7 +2095,7 @@ us-id-census-nesd-2024,state,16,Idaho,51821,"Computing Infrastructure Providers,
 us-id-census-nesd-2024,state,16,Idaho,51821,"Computing Infrastructure Providers, Data Processing, Web Hosting, and Related Services",Not Hispanic,,Sales (thousand dollars),12164,,,
 us-id-census-nesd-2024,state,16,Idaho,51821,"Computing Infrastructure Providers, Data Processing, Web Hosting, and Related Services",White,,Businesses,400,,,
 us-id-census-nesd-2024,state,16,Idaho,51821,"Computing Infrastructure Providers, Data Processing, Web Hosting, and Related Services",White,,Sales (thousand dollars),11756,,,
-us-id-census-nesd-2024,state,16,Idaho,51821,"Computing Infrastructure Providers, Data Processing, Web Hosting, and Related Services",Asian,,Businesses,,,,"No figure published, usually because there are very few"
+us-id-census-nesd-2024,state,16,Idaho,51821,"Computing Infrastructure Providers, Data Processing, Web Hosting, and Related Services",Asian,,Businesses,,,,Not published by the owner
 us-id-census-nesd-2024,state,16,Idaho,51821,"Computing Infrastructure Providers, Data Processing, Web Hosting, and Related Services",Asian,,Sales (thousand dollars),1412,,,
 us-id-census-nesd-2024,state,16,Idaho,519,"Web Search Portals, Libraries, Archives, and Other Information Services",All businesses,,Businesses,300,,,
 us-id-census-nesd-2024,state,16,Idaho,519,"Web Search Portals, Libraries, Archives, and Other Information Services",All businesses,,Sales (thousand dollars),10358,,,
@@ -2105,7 +2105,7 @@ us-id-census-nesd-2024,state,16,Idaho,519,"Web Search Portals, Libraries, Archiv
 us-id-census-nesd-2024,state,16,Idaho,519,"Web Search Portals, Libraries, Archives, and Other Information Services",Not Hispanic,,Sales (thousand dollars),8681,,,
 us-id-census-nesd-2024,state,16,Idaho,519,"Web Search Portals, Libraries, Archives, and Other Information Services",White,,Businesses,250,,,
 us-id-census-nesd-2024,state,16,Idaho,519,"Web Search Portals, Libraries, Archives, and Other Information Services",White,,Sales (thousand dollars),9083,,,
-us-id-census-nesd-2024,state,16,Idaho,519,"Web Search Portals, Libraries, Archives, and Other Information Services",Asian,,Businesses,,,,"No figure published, usually because there are very few"
+us-id-census-nesd-2024,state,16,Idaho,519,"Web Search Portals, Libraries, Archives, and Other Information Services",Asian,,Businesses,,,,Not published by the owner
 us-id-census-nesd-2024,state,16,Idaho,519,"Web Search Portals, Libraries, Archives, and Other Information Services",Asian,,Sales (thousand dollars),668,,,
 us-id-census-nesd-2024,state,16,Idaho,5192,"Web Search Portals, Libraries, Archives, and Other Information Services",All businesses,,Businesses,300,,,
 us-id-census-nesd-2024,state,16,Idaho,5192,"Web Search Portals, Libraries, Archives, and Other Information Services",All businesses,,Sales (thousand dollars),10358,,,
@@ -2115,7 +2115,7 @@ us-id-census-nesd-2024,state,16,Idaho,5192,"Web Search Portals, Libraries, Archi
 us-id-census-nesd-2024,state,16,Idaho,5192,"Web Search Portals, Libraries, Archives, and Other Information Services",Not Hispanic,,Sales (thousand dollars),8681,,,
 us-id-census-nesd-2024,state,16,Idaho,5192,"Web Search Portals, Libraries, Archives, and Other Information Services",White,,Businesses,250,,,
 us-id-census-nesd-2024,state,16,Idaho,5192,"Web Search Portals, Libraries, Archives, and Other Information Services",White,,Sales (thousand dollars),9083,,,
-us-id-census-nesd-2024,state,16,Idaho,5192,"Web Search Portals, Libraries, Archives, and Other Information Services",Asian,,Businesses,,,,"No figure published, usually because there are very few"
+us-id-census-nesd-2024,state,16,Idaho,5192,"Web Search Portals, Libraries, Archives, and Other Information Services",Asian,,Businesses,,,,Not published by the owner
 us-id-census-nesd-2024,state,16,Idaho,5192,"Web Search Portals, Libraries, Archives, and Other Information Services",Asian,,Sales (thousand dollars),668,,,
 us-id-census-nesd-2024,state,16,Idaho,52,Finance and insurance,All businesses,,Businesses,4500,,,
 us-id-census-nesd-2024,state,16,Idaho,52,Finance and insurance,All businesses,,Sales (thousand dollars),425046,,,
@@ -2157,7 +2157,7 @@ us-id-census-nesd-2024,state,16,Idaho,5222,Nondepository credit intermediation,N
 us-id-census-nesd-2024,state,16,Idaho,5222,Nondepository credit intermediation,Native Hawaiian and Other Pacific Islander,,Sales (thousand dollars),,,,Not applicable
 us-id-census-nesd-2024,state,16,Idaho,5223,Activities related to credit intermediation,All businesses,,Businesses,150,,,
 us-id-census-nesd-2024,state,16,Idaho,5223,Activities related to credit intermediation,All businesses,,Sales (thousand dollars),12338,,,
-us-id-census-nesd-2024,state,16,Idaho,5223,Activities related to credit intermediation,Hispanic or Latino,,Businesses,,,,"No figure published, usually because there are very few"
+us-id-census-nesd-2024,state,16,Idaho,5223,Activities related to credit intermediation,Hispanic or Latino,,Businesses,,,,Not published by the owner
 us-id-census-nesd-2024,state,16,Idaho,5223,Activities related to credit intermediation,Hispanic or Latino,,Sales (thousand dollars),1148,,,
 us-id-census-nesd-2024,state,16,Idaho,5223,Activities related to credit intermediation,Not Hispanic,,Businesses,150,,,
 us-id-census-nesd-2024,state,16,Idaho,5223,Activities related to credit intermediation,Not Hispanic,,Sales (thousand dollars),11035,,,
@@ -2171,7 +2171,7 @@ us-id-census-nesd-2024,state,16,Idaho,523,"Securities, commodity contracts, and 
 us-id-census-nesd-2024,state,16,Idaho,523,"Securities, commodity contracts, and other financial investments and related activities",Not Hispanic,,Sales (thousand dollars),179924,,,
 us-id-census-nesd-2024,state,16,Idaho,523,"Securities, commodity contracts, and other financial investments and related activities",White,,Businesses,1600,,,
 us-id-census-nesd-2024,state,16,Idaho,523,"Securities, commodity contracts, and other financial investments and related activities",White,,Sales (thousand dollars),183077,,,
-us-id-census-nesd-2024,state,16,Idaho,523,"Securities, commodity contracts, and other financial investments and related activities",Black or African American,,Businesses,,,,"No figure published, usually because there are very few"
+us-id-census-nesd-2024,state,16,Idaho,523,"Securities, commodity contracts, and other financial investments and related activities",Black or African American,,Businesses,,,,Not published by the owner
 us-id-census-nesd-2024,state,16,Idaho,523,"Securities, commodity contracts, and other financial investments and related activities",Black or African American,,Sales (thousand dollars),391,,,
 us-id-census-nesd-2024,state,16,Idaho,523,"Securities, commodity contracts, and other financial investments and related activities",American Indian and Alaska Native,,Businesses,20,,,
 us-id-census-nesd-2024,state,16,Idaho,523,"Securities, commodity contracts, and other financial investments and related activities",American Indian and Alaska Native,,Sales (thousand dollars),929,,,
@@ -2223,7 +2223,7 @@ us-id-census-nesd-2024,state,16,Idaho,5239,Other financial investment activities
 us-id-census-nesd-2024,state,16,Idaho,5239,Other financial investment activities,Not Hispanic,,Sales (thousand dollars),157201,,,
 us-id-census-nesd-2024,state,16,Idaho,5239,Other financial investment activities,White,,Businesses,1400,,,
 us-id-census-nesd-2024,state,16,Idaho,5239,Other financial investment activities,White,,Sales (thousand dollars),160358,,,
-us-id-census-nesd-2024,state,16,Idaho,5239,Other financial investment activities,Black or African American,,Businesses,,,,"No figure published, usually because there are very few"
+us-id-census-nesd-2024,state,16,Idaho,5239,Other financial investment activities,Black or African American,,Businesses,,,,Not published by the owner
 us-id-census-nesd-2024,state,16,Idaho,5239,Other financial investment activities,Black or African American,,Sales (thousand dollars),391,,,
 us-id-census-nesd-2024,state,16,Idaho,5239,Other financial investment activities,American Indian and Alaska Native,,Businesses,20,,,
 us-id-census-nesd-2024,state,16,Idaho,5239,Other financial investment activities,American Indian and Alaska Native,,Sales (thousand dollars),828,,,
@@ -2337,13 +2337,13 @@ us-id-census-nesd-2024,state,16,Idaho,5311,Lessors of Real Estate,American India
 us-id-census-nesd-2024,state,16,Idaho,5311,Lessors of Real Estate,American Indian and Alaska Native,,Sales (thousand dollars),4709,,,
 us-id-census-nesd-2024,state,16,Idaho,5311,Lessors of Real Estate,Asian,,Businesses,150,,,
 us-id-census-nesd-2024,state,16,Idaho,5311,Lessors of Real Estate,Asian,,Sales (thousand dollars),14705,,,
-us-id-census-nesd-2024,state,16,Idaho,5311,Lessors of Real Estate,Native Hawaiian and Other Pacific Islander,,Businesses,,,,"No figure published, usually because there are very few"
+us-id-census-nesd-2024,state,16,Idaho,5311,Lessors of Real Estate,Native Hawaiian and Other Pacific Islander,,Businesses,,,,Not published by the owner
 us-id-census-nesd-2024,state,16,Idaho,5311,Lessors of Real Estate,Native Hawaiian and Other Pacific Islander,,Sales (thousand dollars),741,,,
 us-id-census-nesd-2024,state,16,Idaho,5312,Offices of Real Estate Agents and Brokers,All businesses,,Businesses,5900,,,
 us-id-census-nesd-2024,state,16,Idaho,5312,Offices of Real Estate Agents and Brokers,All businesses,,Sales (thousand dollars),376559,,,
 us-id-census-nesd-2024,state,16,Idaho,5312,Offices of Real Estate Agents and Brokers,Hispanic or Latino,,Businesses,350,,,
 us-id-census-nesd-2024,state,16,Idaho,5312,Offices of Real Estate Agents and Brokers,Hispanic or Latino,,Sales (thousand dollars),18085,,,
-us-id-census-nesd-2024,state,16,Idaho,5312,Offices of Real Estate Agents and Brokers,Equally Hispanic and non-Hispanic,,Businesses,,,,"No figure published, usually because there are very few"
+us-id-census-nesd-2024,state,16,Idaho,5312,Offices of Real Estate Agents and Brokers,Equally Hispanic and non-Hispanic,,Businesses,,,,Not published by the owner
 us-id-census-nesd-2024,state,16,Idaho,5312,Offices of Real Estate Agents and Brokers,Equally Hispanic and non-Hispanic,,Sales (thousand dollars),1529,,,
 us-id-census-nesd-2024,state,16,Idaho,5312,Offices of Real Estate Agents and Brokers,Not Hispanic,,Businesses,5500,,,
 us-id-census-nesd-2024,state,16,Idaho,5312,Offices of Real Estate Agents and Brokers,Not Hispanic,,Sales (thousand dollars),348182,,,
@@ -2361,7 +2361,7 @@ us-id-census-nesd-2024,state,16,Idaho,53121,Offices of Real Estate Agents and Br
 us-id-census-nesd-2024,state,16,Idaho,53121,Offices of Real Estate Agents and Brokers,All businesses,,Sales (thousand dollars),376559,,,
 us-id-census-nesd-2024,state,16,Idaho,53121,Offices of Real Estate Agents and Brokers,Hispanic or Latino,,Businesses,350,,,
 us-id-census-nesd-2024,state,16,Idaho,53121,Offices of Real Estate Agents and Brokers,Hispanic or Latino,,Sales (thousand dollars),18085,,,
-us-id-census-nesd-2024,state,16,Idaho,53121,Offices of Real Estate Agents and Brokers,Equally Hispanic and non-Hispanic,,Businesses,,,,"No figure published, usually because there are very few"
+us-id-census-nesd-2024,state,16,Idaho,53121,Offices of Real Estate Agents and Brokers,Equally Hispanic and non-Hispanic,,Businesses,,,,Not published by the owner
 us-id-census-nesd-2024,state,16,Idaho,53121,Offices of Real Estate Agents and Brokers,Equally Hispanic and non-Hispanic,,Sales (thousand dollars),1529,,,
 us-id-census-nesd-2024,state,16,Idaho,53121,Offices of Real Estate Agents and Brokers,Not Hispanic,,Businesses,5500,,,
 us-id-census-nesd-2024,state,16,Idaho,53121,Offices of Real Estate Agents and Brokers,Not Hispanic,,Sales (thousand dollars),348182,,,
@@ -2397,7 +2397,7 @@ us-id-census-nesd-2024,state,16,Idaho,53131,Real Estate Property Managers,All bu
 us-id-census-nesd-2024,state,16,Idaho,53131,Real Estate Property Managers,All businesses,,Sales (thousand dollars),142478,,,
 us-id-census-nesd-2024,state,16,Idaho,53131,Real Estate Property Managers,Hispanic or Latino,,Businesses,100,,,
 us-id-census-nesd-2024,state,16,Idaho,53131,Real Estate Property Managers,Hispanic or Latino,,Sales (thousand dollars),5601,,,
-us-id-census-nesd-2024,state,16,Idaho,53131,Real Estate Property Managers,Equally Hispanic and non-Hispanic,,Businesses,,,,"No figure published, usually because there are very few"
+us-id-census-nesd-2024,state,16,Idaho,53131,Real Estate Property Managers,Equally Hispanic and non-Hispanic,,Businesses,,,,Not published by the owner
 us-id-census-nesd-2024,state,16,Idaho,53131,Real Estate Property Managers,Equally Hispanic and non-Hispanic,,Sales (thousand dollars),434,,,
 us-id-census-nesd-2024,state,16,Idaho,53131,Real Estate Property Managers,Not Hispanic,,Businesses,1900,,,
 us-id-census-nesd-2024,state,16,Idaho,53131,Real Estate Property Managers,Not Hispanic,,Sales (thousand dollars),124957,,,
@@ -2451,7 +2451,7 @@ us-id-census-nesd-2024,state,16,Idaho,5321,Automotive Equipment Rental and Leasi
 us-id-census-nesd-2024,state,16,Idaho,5321,Automotive Equipment Rental and Leasing,Not Hispanic,,Sales (thousand dollars),13245,,,
 us-id-census-nesd-2024,state,16,Idaho,5321,Automotive Equipment Rental and Leasing,White,,Businesses,300,,,
 us-id-census-nesd-2024,state,16,Idaho,5321,Automotive Equipment Rental and Leasing,White,,Sales (thousand dollars),13614,,,
-us-id-census-nesd-2024,state,16,Idaho,5321,Automotive Equipment Rental and Leasing,Asian,,Businesses,,,,"No figure published, usually because there are very few"
+us-id-census-nesd-2024,state,16,Idaho,5321,Automotive Equipment Rental and Leasing,Asian,,Businesses,,,,Not published by the owner
 us-id-census-nesd-2024,state,16,Idaho,5321,Automotive Equipment Rental and Leasing,Asian,,Sales (thousand dollars),145,,,
 us-id-census-nesd-2024,state,16,Idaho,5322,Consumer Goods Rental,All businesses,,Businesses,400,,,
 us-id-census-nesd-2024,state,16,Idaho,5322,Consumer Goods Rental,All businesses,,Sales (thousand dollars),13323,,,
@@ -2567,9 +2567,9 @@ us-id-census-nesd-2024,state,16,Idaho,5411,Legal Services,Not Hispanic,,Business
 us-id-census-nesd-2024,state,16,Idaho,5411,Legal Services,Not Hispanic,,Sales (thousand dollars),68389,,,
 us-id-census-nesd-2024,state,16,Idaho,5411,Legal Services,White,,Businesses,1100,,,
 us-id-census-nesd-2024,state,16,Idaho,5411,Legal Services,White,,Sales (thousand dollars),68604,,,
-us-id-census-nesd-2024,state,16,Idaho,5411,Legal Services,Black or African American,,Businesses,,,,"No figure published, usually because there are very few"
+us-id-census-nesd-2024,state,16,Idaho,5411,Legal Services,Black or African American,,Businesses,,,,Not published by the owner
 us-id-census-nesd-2024,state,16,Idaho,5411,Legal Services,Black or African American,,Sales (thousand dollars),744,,,
-us-id-census-nesd-2024,state,16,Idaho,5411,Legal Services,American Indian and Alaska Native,,Businesses,,,,"No figure published, usually because there are very few"
+us-id-census-nesd-2024,state,16,Idaho,5411,Legal Services,American Indian and Alaska Native,,Businesses,,,,Not published by the owner
 us-id-census-nesd-2024,state,16,Idaho,5411,Legal Services,American Indian and Alaska Native,,Sales (thousand dollars),793,,,
 us-id-census-nesd-2024,state,16,Idaho,5411,Legal Services,Asian,,Businesses,30,,,
 us-id-census-nesd-2024,state,16,Idaho,5411,Legal Services,Asian,,Sales (thousand dollars),1013,,,
@@ -2617,9 +2617,9 @@ us-id-census-nesd-2024,state,16,Idaho,541213,Tax Preparation Services,Not Hispan
 us-id-census-nesd-2024,state,16,Idaho,541213,Tax Preparation Services,Not Hispanic,,Sales (thousand dollars),9320,,,
 us-id-census-nesd-2024,state,16,Idaho,541213,Tax Preparation Services,White,,Businesses,300,,,
 us-id-census-nesd-2024,state,16,Idaho,541213,Tax Preparation Services,White,,Sales (thousand dollars),10010,,,
-us-id-census-nesd-2024,state,16,Idaho,541213,Tax Preparation Services,Black or African American,,Businesses,,,,"No figure published, usually because there are very few"
+us-id-census-nesd-2024,state,16,Idaho,541213,Tax Preparation Services,Black or African American,,Businesses,,,,Not published by the owner
 us-id-census-nesd-2024,state,16,Idaho,541213,Tax Preparation Services,Black or African American,,Sales (thousand dollars),169,,,
-us-id-census-nesd-2024,state,16,Idaho,541213,Tax Preparation Services,Asian,,Businesses,,,,"No figure published, usually because there are very few"
+us-id-census-nesd-2024,state,16,Idaho,541213,Tax Preparation Services,Asian,,Businesses,,,,Not published by the owner
 us-id-census-nesd-2024,state,16,Idaho,541213,Tax Preparation Services,Asian,,Sales (thousand dollars),332,,,
 us-id-census-nesd-2024,state,16,Idaho,541214,Payroll Services,All businesses,,Businesses,40,,,
 us-id-census-nesd-2024,state,16,Idaho,541214,Payroll Services,All businesses,,Sales (thousand dollars),2480,,,
@@ -2635,7 +2635,7 @@ us-id-census-nesd-2024,state,16,Idaho,541219,Other Accounting Services,Not Hispa
 us-id-census-nesd-2024,state,16,Idaho,541219,Other Accounting Services,Not Hispanic,,Sales (thousand dollars),53794,,,
 us-id-census-nesd-2024,state,16,Idaho,541219,Other Accounting Services,White,,Businesses,2200,,,
 us-id-census-nesd-2024,state,16,Idaho,541219,Other Accounting Services,White,,Sales (thousand dollars),54403,,,
-us-id-census-nesd-2024,state,16,Idaho,541219,Other Accounting Services,Black or African American,,Businesses,,,,"No figure published, usually because there are very few"
+us-id-census-nesd-2024,state,16,Idaho,541219,Other Accounting Services,Black or African American,,Businesses,,,,Not published by the owner
 us-id-census-nesd-2024,state,16,Idaho,541219,Other Accounting Services,Black or African American,,Sales (thousand dollars),175,,,
 us-id-census-nesd-2024,state,16,Idaho,541219,Other Accounting Services,American Indian and Alaska Native,,Businesses,20,,,
 us-id-census-nesd-2024,state,16,Idaho,541219,Other Accounting Services,American Indian and Alaska Native,,Sales (thousand dollars),352,,,
@@ -2649,7 +2649,7 @@ us-id-census-nesd-2024,state,16,Idaho,5413,"Architectural, Engineering, and Rela
 us-id-census-nesd-2024,state,16,Idaho,5413,"Architectural, Engineering, and Related Services",Not Hispanic,,Sales (thousand dollars),79100,,,
 us-id-census-nesd-2024,state,16,Idaho,5413,"Architectural, Engineering, and Related Services",White,,Businesses,1500,,,
 us-id-census-nesd-2024,state,16,Idaho,5413,"Architectural, Engineering, and Related Services",White,,Sales (thousand dollars),82603,,,
-us-id-census-nesd-2024,state,16,Idaho,5413,"Architectural, Engineering, and Related Services",Black or African American,,Businesses,,,,"No figure published, usually because there are very few"
+us-id-census-nesd-2024,state,16,Idaho,5413,"Architectural, Engineering, and Related Services",Black or African American,,Businesses,,,,Not published by the owner
 us-id-census-nesd-2024,state,16,Idaho,5413,"Architectural, Engineering, and Related Services",Black or African American,,Sales (thousand dollars),979,,,
 us-id-census-nesd-2024,state,16,Idaho,5413,"Architectural, Engineering, and Related Services",American Indian and Alaska Native,,Businesses,20,,,
 us-id-census-nesd-2024,state,16,Idaho,5413,"Architectural, Engineering, and Related Services",American Indian and Alaska Native,,Sales (thousand dollars),1135,,,
@@ -2683,7 +2683,7 @@ us-id-census-nesd-2024,state,16,Idaho,54133,Engineering Services,Asian,,Business
 us-id-census-nesd-2024,state,16,Idaho,54133,Engineering Services,Asian,,Sales (thousand dollars),547,,,
 us-id-census-nesd-2024,state,16,Idaho,54134,Drafting services,All businesses,,Businesses,200,,,
 us-id-census-nesd-2024,state,16,Idaho,54134,Drafting services,All businesses,,Sales (thousand dollars),8015,,,
-us-id-census-nesd-2024,state,16,Idaho,54134,Drafting services,Hispanic or Latino,,Businesses,,,,"No figure published, usually because there are very few"
+us-id-census-nesd-2024,state,16,Idaho,54134,Drafting services,Hispanic or Latino,,Businesses,,,,Not published by the owner
 us-id-census-nesd-2024,state,16,Idaho,54134,Drafting services,Hispanic or Latino,,Sales (thousand dollars),179,,,
 us-id-census-nesd-2024,state,16,Idaho,54134,Drafting services,Equally Hispanic and non-Hispanic,,Businesses,,,,Not applicable
 us-id-census-nesd-2024,state,16,Idaho,54134,Drafting services,Equally Hispanic and non-Hispanic,,Sales (thousand dollars),,,,Not applicable
@@ -2693,7 +2693,7 @@ us-id-census-nesd-2024,state,16,Idaho,54134,Drafting services,White,,Businesses,
 us-id-census-nesd-2024,state,16,Idaho,54134,Drafting services,White,,Sales (thousand dollars),7909,,,
 us-id-census-nesd-2024,state,16,Idaho,54135,Building Inspection Services,All businesses,,Businesses,150,,,
 us-id-census-nesd-2024,state,16,Idaho,54135,Building Inspection Services,All businesses,,Sales (thousand dollars),7074,,,
-us-id-census-nesd-2024,state,16,Idaho,54135,Building Inspection Services,Hispanic or Latino,,Businesses,,,,"No figure published, usually because there are very few"
+us-id-census-nesd-2024,state,16,Idaho,54135,Building Inspection Services,Hispanic or Latino,,Businesses,,,,Not published by the owner
 us-id-census-nesd-2024,state,16,Idaho,54135,Building Inspection Services,Hispanic or Latino,,Sales (thousand dollars),382,,,
 us-id-census-nesd-2024,state,16,Idaho,54135,Building Inspection Services,Not Hispanic,,Businesses,150,,,
 us-id-census-nesd-2024,state,16,Idaho,54135,Building Inspection Services,Not Hispanic,,Sales (thousand dollars),6692,,,
@@ -2729,7 +2729,7 @@ us-id-census-nesd-2024,state,16,Idaho,5414,Specialized design services,Not Hispa
 us-id-census-nesd-2024,state,16,Idaho,5414,Specialized design services,Not Hispanic,,Sales (thousand dollars),56058,,,
 us-id-census-nesd-2024,state,16,Idaho,5414,Specialized design services,White,,Businesses,1500,,,
 us-id-census-nesd-2024,state,16,Idaho,5414,Specialized design services,White,,Sales (thousand dollars),57846,,,
-us-id-census-nesd-2024,state,16,Idaho,5414,Specialized design services,Black or African American,,Businesses,,,,"No figure published, usually because there are very few"
+us-id-census-nesd-2024,state,16,Idaho,5414,Specialized design services,Black or African American,,Businesses,,,,Not published by the owner
 us-id-census-nesd-2024,state,16,Idaho,5414,Specialized design services,Black or African American,,Sales (thousand dollars),271,,,
 us-id-census-nesd-2024,state,16,Idaho,5414,Specialized design services,American Indian and Alaska Native,,Businesses,20,,,
 us-id-census-nesd-2024,state,16,Idaho,5414,Specialized design services,American Indian and Alaska Native,,Sales (thousand dollars),412,,,
@@ -2833,13 +2833,13 @@ us-id-census-nesd-2024,state,16,Idaho,54192,Photographic Services,Not Hispanic,,
 us-id-census-nesd-2024,state,16,Idaho,54192,Photographic Services,Not Hispanic,,Sales (thousand dollars),40616,,,
 us-id-census-nesd-2024,state,16,Idaho,54192,Photographic Services,White,,Businesses,1800,,,
 us-id-census-nesd-2024,state,16,Idaho,54192,Photographic Services,White,,Sales (thousand dollars),42047,,,
-us-id-census-nesd-2024,state,16,Idaho,54192,Photographic Services,Black or African American,,Businesses,,,,"No figure published, usually because there are very few"
+us-id-census-nesd-2024,state,16,Idaho,54192,Photographic Services,Black or African American,,Businesses,,,,Not published by the owner
 us-id-census-nesd-2024,state,16,Idaho,54192,Photographic Services,Black or African American,,Sales (thousand dollars),65,,,
 us-id-census-nesd-2024,state,16,Idaho,54192,Photographic Services,American Indian and Alaska Native,,Businesses,20,,,
 us-id-census-nesd-2024,state,16,Idaho,54192,Photographic Services,American Indian and Alaska Native,,Sales (thousand dollars),275,,,
 us-id-census-nesd-2024,state,16,Idaho,54192,Photographic Services,Asian,,Businesses,40,,,
 us-id-census-nesd-2024,state,16,Idaho,54192,Photographic Services,Asian,,Sales (thousand dollars),858,,,
-us-id-census-nesd-2024,state,16,Idaho,54192,Photographic Services,Native Hawaiian and Other Pacific Islander,,Businesses,,,,"No figure published, usually because there are very few"
+us-id-census-nesd-2024,state,16,Idaho,54192,Photographic Services,Native Hawaiian and Other Pacific Islander,,Businesses,,,,Not published by the owner
 us-id-census-nesd-2024,state,16,Idaho,54192,Photographic Services,Native Hawaiian and Other Pacific Islander,,Sales (thousand dollars),215,,,
 us-id-census-nesd-2024,state,16,Idaho,54193,Translation and Interpretation Services,All businesses,,Businesses,450,,,
 us-id-census-nesd-2024,state,16,Idaho,54193,Translation and Interpretation Services,All businesses,,Sales (thousand dollars),12932,,,
@@ -2855,7 +2855,7 @@ us-id-census-nesd-2024,state,16,Idaho,54193,Translation and Interpretation Servi
 us-id-census-nesd-2024,state,16,Idaho,54193,Translation and Interpretation Services,Asian,,Sales (thousand dollars),1233,,,
 us-id-census-nesd-2024,state,16,Idaho,54194,Veterinary Services,All businesses,,Businesses,200,,,
 us-id-census-nesd-2024,state,16,Idaho,54194,Veterinary Services,All businesses,,Sales (thousand dollars),14730,,,
-us-id-census-nesd-2024,state,16,Idaho,54194,Veterinary Services,Hispanic or Latino,,Businesses,,,,"No figure published, usually because there are very few"
+us-id-census-nesd-2024,state,16,Idaho,54194,Veterinary Services,Hispanic or Latino,,Businesses,,,,Not published by the owner
 us-id-census-nesd-2024,state,16,Idaho,54194,Veterinary Services,Hispanic or Latino,,Sales (thousand dollars),904,,,
 us-id-census-nesd-2024,state,16,Idaho,54194,Veterinary Services,Equally Hispanic and non-Hispanic,,Businesses,,,,Not applicable
 us-id-census-nesd-2024,state,16,Idaho,54194,Veterinary Services,Equally Hispanic and non-Hispanic,,Sales (thousand dollars),,,,Not applicable
@@ -2877,7 +2877,7 @@ us-id-census-nesd-2024,state,16,Idaho,54199,"All Other Professional, Scientific,
 us-id-census-nesd-2024,state,16,Idaho,54199,"All Other Professional, Scientific, and Technical Services",American Indian and Alaska Native,,Sales (thousand dollars),1571,,,
 us-id-census-nesd-2024,state,16,Idaho,54199,"All Other Professional, Scientific, and Technical Services",Asian,,Businesses,90,,,
 us-id-census-nesd-2024,state,16,Idaho,54199,"All Other Professional, Scientific, and Technical Services",Asian,,Sales (thousand dollars),3380,,,
-us-id-census-nesd-2024,state,16,Idaho,54199,"All Other Professional, Scientific, and Technical Services",Native Hawaiian and Other Pacific Islander,,Businesses,,,,"No figure published, usually because there are very few"
+us-id-census-nesd-2024,state,16,Idaho,54199,"All Other Professional, Scientific, and Technical Services",Native Hawaiian and Other Pacific Islander,,Businesses,,,,Not published by the owner
 us-id-census-nesd-2024,state,16,Idaho,54199,"All Other Professional, Scientific, and Technical Services",Native Hawaiian and Other Pacific Islander,,Sales (thousand dollars),1483,,,
 us-id-census-nesd-2024,state,16,Idaho,56,Administrative and support and waste management and remediation services,All businesses,,Businesses,13500,,,
 us-id-census-nesd-2024,state,16,Idaho,56,Administrative and support and waste management and remediation services,All businesses,,Sales (thousand dollars),399217,,,
@@ -2973,7 +2973,7 @@ us-id-census-nesd-2024,state,16,Idaho,5614,Business Support Services,Not Hispani
 us-id-census-nesd-2024,state,16,Idaho,5614,Business Support Services,Not Hispanic,,Sales (thousand dollars),38565,,,
 us-id-census-nesd-2024,state,16,Idaho,5614,Business Support Services,White,,Businesses,1200,,,
 us-id-census-nesd-2024,state,16,Idaho,5614,Business Support Services,White,,Sales (thousand dollars),39975,,,
-us-id-census-nesd-2024,state,16,Idaho,5614,Business Support Services,Black or African American,,Businesses,,,,"No figure published, usually because there are very few"
+us-id-census-nesd-2024,state,16,Idaho,5614,Business Support Services,Black or African American,,Businesses,,,,Not published by the owner
 us-id-census-nesd-2024,state,16,Idaho,5614,Business Support Services,Black or African American,,Sales (thousand dollars),1915,,,
 us-id-census-nesd-2024,state,16,Idaho,5614,Business Support Services,American Indian and Alaska Native,,Businesses,20,,,
 us-id-census-nesd-2024,state,16,Idaho,5614,Business Support Services,American Indian and Alaska Native,,Sales (thousand dollars),2065,,,
@@ -2987,7 +2987,7 @@ us-id-census-nesd-2024,state,16,Idaho,56141,Document Preparation Services,Not Hi
 us-id-census-nesd-2024,state,16,Idaho,56141,Document Preparation Services,Not Hispanic,,Sales (thousand dollars),5911,,,
 us-id-census-nesd-2024,state,16,Idaho,56141,Document Preparation Services,White,,Businesses,350,,,
 us-id-census-nesd-2024,state,16,Idaho,56141,Document Preparation Services,White,,Sales (thousand dollars),6051,,,
-us-id-census-nesd-2024,state,16,Idaho,56141,Document Preparation Services,Asian,,Businesses,,,,"No figure published, usually because there are very few"
+us-id-census-nesd-2024,state,16,Idaho,56141,Document Preparation Services,Asian,,Businesses,,,,Not published by the owner
 us-id-census-nesd-2024,state,16,Idaho,56141,Document Preparation Services,Asian,,Sales (thousand dollars),256,,,
 us-id-census-nesd-2024,state,16,Idaho,56142,Telephone Call Centers,All businesses,,Businesses,150,,,
 us-id-census-nesd-2024,state,16,Idaho,56142,Telephone Call Centers,All businesses,,Sales (thousand dollars),3637,,,
@@ -3019,7 +3019,7 @@ us-id-census-nesd-2024,state,16,Idaho,56149,Other Business Support Services,Not 
 us-id-census-nesd-2024,state,16,Idaho,56149,Other Business Support Services,Not Hispanic,,Sales (thousand dollars),27191,,,
 us-id-census-nesd-2024,state,16,Idaho,56149,Other Business Support Services,White,,Businesses,600,,,
 us-id-census-nesd-2024,state,16,Idaho,56149,Other Business Support Services,White,,Sales (thousand dollars),28180,,,
-us-id-census-nesd-2024,state,16,Idaho,56149,Other Business Support Services,American Indian and Alaska Native,,Businesses,,,,"No figure published, usually because there are very few"
+us-id-census-nesd-2024,state,16,Idaho,56149,Other Business Support Services,American Indian and Alaska Native,,Businesses,,,,Not published by the owner
 us-id-census-nesd-2024,state,16,Idaho,56149,Other Business Support Services,American Indian and Alaska Native,,Sales (thousand dollars),1831,,,
 us-id-census-nesd-2024,state,16,Idaho,5615,Travel Arrangement and Reservation Services,All businesses,,Businesses,400,,,
 us-id-census-nesd-2024,state,16,Idaho,5615,Travel Arrangement and Reservation Services,All businesses,,Sales (thousand dollars),13568,,,
@@ -3119,7 +3119,7 @@ us-id-census-nesd-2024,state,16,Idaho,56179,Other Services to Buildings and Dwel
 us-id-census-nesd-2024,state,16,Idaho,56179,Other Services to Buildings and Dwellings,Not Hispanic,,Sales (thousand dollars),18180,,,
 us-id-census-nesd-2024,state,16,Idaho,56179,Other Services to Buildings and Dwellings,White,,Businesses,600,,,
 us-id-census-nesd-2024,state,16,Idaho,56179,Other Services to Buildings and Dwellings,White,,Sales (thousand dollars),19707,,,
-us-id-census-nesd-2024,state,16,Idaho,56179,Other Services to Buildings and Dwellings,Asian,,Businesses,,,,"No figure published, usually because there are very few"
+us-id-census-nesd-2024,state,16,Idaho,56179,Other Services to Buildings and Dwellings,Asian,,Businesses,,,,Not published by the owner
 us-id-census-nesd-2024,state,16,Idaho,56179,Other Services to Buildings and Dwellings,Asian,,Sales (thousand dollars),300,,,
 us-id-census-nesd-2024,state,16,Idaho,5619,Other support services,All businesses,,Businesses,750,,,
 us-id-census-nesd-2024,state,16,Idaho,5619,Other support services,All businesses,,Sales (thousand dollars),25011,,,
@@ -3129,13 +3129,13 @@ us-id-census-nesd-2024,state,16,Idaho,5619,Other support services,Not Hispanic,,
 us-id-census-nesd-2024,state,16,Idaho,5619,Other support services,Not Hispanic,,Sales (thousand dollars),23420,,,
 us-id-census-nesd-2024,state,16,Idaho,5619,Other support services,White,,Businesses,700,,,
 us-id-census-nesd-2024,state,16,Idaho,5619,Other support services,White,,Sales (thousand dollars),24052,,,
-us-id-census-nesd-2024,state,16,Idaho,5619,Other support services,American Indian and Alaska Native,,Businesses,,,,"No figure published, usually because there are very few"
+us-id-census-nesd-2024,state,16,Idaho,5619,Other support services,American Indian and Alaska Native,,Businesses,,,,Not published by the owner
 us-id-census-nesd-2024,state,16,Idaho,5619,Other support services,American Indian and Alaska Native,,Sales (thousand dollars),103,,,
 us-id-census-nesd-2024,state,16,Idaho,5619,Other support services,Asian,,Businesses,20,,,
 us-id-census-nesd-2024,state,16,Idaho,5619,Other support services,Asian,,Sales (thousand dollars),487,,,
 us-id-census-nesd-2024,state,16,Idaho,562,Waste Management and Remediation Services,All businesses,,Businesses,200,,,
 us-id-census-nesd-2024,state,16,Idaho,562,Waste Management and Remediation Services,All businesses,,Sales (thousand dollars),13547,,,
-us-id-census-nesd-2024,state,16,Idaho,562,Waste Management and Remediation Services,Hispanic or Latino,,Businesses,,,,"No figure published, usually because there are very few"
+us-id-census-nesd-2024,state,16,Idaho,562,Waste Management and Remediation Services,Hispanic or Latino,,Businesses,,,,Not published by the owner
 us-id-census-nesd-2024,state,16,Idaho,562,Waste Management and Remediation Services,Hispanic or Latino,,Sales (thousand dollars),876,,,
 us-id-census-nesd-2024,state,16,Idaho,562,Waste Management and Remediation Services,Not Hispanic,,Businesses,150,,,
 us-id-census-nesd-2024,state,16,Idaho,562,Waste Management and Remediation Services,Not Hispanic,,Sales (thousand dollars),11788,,,
@@ -3213,7 +3213,7 @@ us-id-census-nesd-2024,state,16,Idaho,6211,Offices of Physicians,Not Hispanic,,B
 us-id-census-nesd-2024,state,16,Idaho,6211,Offices of Physicians,Not Hispanic,,Sales (thousand dollars),107342,,,
 us-id-census-nesd-2024,state,16,Idaho,6211,Offices of Physicians,White,,Businesses,1200,,,
 us-id-census-nesd-2024,state,16,Idaho,6211,Offices of Physicians,White,,Sales (thousand dollars),105857,,,
-us-id-census-nesd-2024,state,16,Idaho,6211,Offices of Physicians,Black or African American,,Businesses,,,,"No figure published, usually because there are very few"
+us-id-census-nesd-2024,state,16,Idaho,6211,Offices of Physicians,Black or African American,,Businesses,,,,Not published by the owner
 us-id-census-nesd-2024,state,16,Idaho,6211,Offices of Physicians,Black or African American,,Sales (thousand dollars),1359,,,
 us-id-census-nesd-2024,state,16,Idaho,6211,Offices of Physicians,American Indian and Alaska Native,,Businesses,20,,,
 us-id-census-nesd-2024,state,16,Idaho,6211,Offices of Physicians,American Indian and Alaska Native,,Sales (thousand dollars),1444,,,
@@ -3227,7 +3227,7 @@ us-id-census-nesd-2024,state,16,Idaho,62111,Offices of Physicians,Not Hispanic,,
 us-id-census-nesd-2024,state,16,Idaho,62111,Offices of Physicians,Not Hispanic,,Sales (thousand dollars),107342,,,
 us-id-census-nesd-2024,state,16,Idaho,62111,Offices of Physicians,White,,Businesses,1200,,,
 us-id-census-nesd-2024,state,16,Idaho,62111,Offices of Physicians,White,,Sales (thousand dollars),105857,,,
-us-id-census-nesd-2024,state,16,Idaho,62111,Offices of Physicians,Black or African American,,Businesses,,,,"No figure published, usually because there are very few"
+us-id-census-nesd-2024,state,16,Idaho,62111,Offices of Physicians,Black or African American,,Businesses,,,,Not published by the owner
 us-id-census-nesd-2024,state,16,Idaho,62111,Offices of Physicians,Black or African American,,Sales (thousand dollars),1359,,,
 us-id-census-nesd-2024,state,16,Idaho,62111,Offices of Physicians,American Indian and Alaska Native,,Businesses,20,,,
 us-id-census-nesd-2024,state,16,Idaho,62111,Offices of Physicians,American Indian and Alaska Native,,Sales (thousand dollars),1444,,,
@@ -3241,13 +3241,13 @@ us-id-census-nesd-2024,state,16,Idaho,621111,Offices of Physicians (except Menta
 us-id-census-nesd-2024,state,16,Idaho,621111,Offices of Physicians (except Mental Health Specialists),Not Hispanic,,Sales (thousand dollars),91469,,,
 us-id-census-nesd-2024,state,16,Idaho,621111,Offices of Physicians (except Mental Health Specialists),White,,Businesses,1000,,,
 us-id-census-nesd-2024,state,16,Idaho,621111,Offices of Physicians (except Mental Health Specialists),White,,Sales (thousand dollars),89732,,,
-us-id-census-nesd-2024,state,16,Idaho,621111,Offices of Physicians (except Mental Health Specialists),American Indian and Alaska Native,,Businesses,,,,"No figure published, usually because there are very few"
+us-id-census-nesd-2024,state,16,Idaho,621111,Offices of Physicians (except Mental Health Specialists),American Indian and Alaska Native,,Businesses,,,,Not published by the owner
 us-id-census-nesd-2024,state,16,Idaho,621111,Offices of Physicians (except Mental Health Specialists),American Indian and Alaska Native,,Sales (thousand dollars),1205,,,
 us-id-census-nesd-2024,state,16,Idaho,621111,Offices of Physicians (except Mental Health Specialists),Asian,,Businesses,40,,,
 us-id-census-nesd-2024,state,16,Idaho,621111,Offices of Physicians (except Mental Health Specialists),Asian,,Sales (thousand dollars),2953,,,
 us-id-census-nesd-2024,state,16,Idaho,621112,"Offices of Physicians, Mental Health Specialists",All businesses,,Businesses,250,,,
 us-id-census-nesd-2024,state,16,Idaho,621112,"Offices of Physicians, Mental Health Specialists",All businesses,,Sales (thousand dollars),16806,,,
-us-id-census-nesd-2024,state,16,Idaho,621112,"Offices of Physicians, Mental Health Specialists",Hispanic or Latino,,Businesses,,,,"No figure published, usually because there are very few"
+us-id-census-nesd-2024,state,16,Idaho,621112,"Offices of Physicians, Mental Health Specialists",Hispanic or Latino,,Businesses,,,,Not published by the owner
 us-id-census-nesd-2024,state,16,Idaho,621112,"Offices of Physicians, Mental Health Specialists",Hispanic or Latino,,Sales (thousand dollars),853,,,
 us-id-census-nesd-2024,state,16,Idaho,621112,"Offices of Physicians, Mental Health Specialists",Equally Hispanic and non-Hispanic,,Businesses,,,,Not applicable
 us-id-census-nesd-2024,state,16,Idaho,621112,"Offices of Physicians, Mental Health Specialists",Equally Hispanic and non-Hispanic,,Sales (thousand dollars),,,,Not applicable
@@ -3285,11 +3285,11 @@ us-id-census-nesd-2024,state,16,Idaho,6213,Offices of other health practitioners
 us-id-census-nesd-2024,state,16,Idaho,6213,Offices of other health practitioners,American Indian and Alaska Native,,Sales (thousand dollars),2123,,,
 us-id-census-nesd-2024,state,16,Idaho,6213,Offices of other health practitioners,Asian,,Businesses,100,,,
 us-id-census-nesd-2024,state,16,Idaho,6213,Offices of other health practitioners,Asian,,Sales (thousand dollars),5364,,,
-us-id-census-nesd-2024,state,16,Idaho,6213,Offices of other health practitioners,Native Hawaiian and Other Pacific Islander,,Businesses,,,,"No figure published, usually because there are very few"
+us-id-census-nesd-2024,state,16,Idaho,6213,Offices of other health practitioners,Native Hawaiian and Other Pacific Islander,,Businesses,,,,Not published by the owner
 us-id-census-nesd-2024,state,16,Idaho,6213,Offices of other health practitioners,Native Hawaiian and Other Pacific Islander,,Sales (thousand dollars),533,,,
 us-id-census-nesd-2024,state,16,Idaho,62131,Offices of chiropractors,All businesses,,Businesses,200,,,
 us-id-census-nesd-2024,state,16,Idaho,62131,Offices of chiropractors,All businesses,,Sales (thousand dollars),12757,,,
-us-id-census-nesd-2024,state,16,Idaho,62131,Offices of chiropractors,Hispanic or Latino,,Businesses,,,,"No figure published, usually because there are very few"
+us-id-census-nesd-2024,state,16,Idaho,62131,Offices of chiropractors,Hispanic or Latino,,Businesses,,,,Not published by the owner
 us-id-census-nesd-2024,state,16,Idaho,62131,Offices of chiropractors,Hispanic or Latino,,Sales (thousand dollars),339,,,
 us-id-census-nesd-2024,state,16,Idaho,62131,Offices of chiropractors,Equally Hispanic and non-Hispanic,,Businesses,,,,Not applicable
 us-id-census-nesd-2024,state,16,Idaho,62131,Offices of chiropractors,Equally Hispanic and non-Hispanic,,Sales (thousand dollars),,,,Not applicable
@@ -3315,7 +3315,7 @@ us-id-census-nesd-2024,state,16,Idaho,62133,Offices of Mental Health Practitione
 us-id-census-nesd-2024,state,16,Idaho,62133,Offices of Mental Health Practitioners (except Physicians),Not Hispanic,,Sales (thousand dollars),66727,,,
 us-id-census-nesd-2024,state,16,Idaho,62133,Offices of Mental Health Practitioners (except Physicians),White,,Businesses,1300,,,
 us-id-census-nesd-2024,state,16,Idaho,62133,Offices of Mental Health Practitioners (except Physicians),White,,Sales (thousand dollars),69013,,,
-us-id-census-nesd-2024,state,16,Idaho,62133,Offices of Mental Health Practitioners (except Physicians),Black or African American,,Businesses,,,,"No figure published, usually because there are very few"
+us-id-census-nesd-2024,state,16,Idaho,62133,Offices of Mental Health Practitioners (except Physicians),Black or African American,,Businesses,,,,Not published by the owner
 us-id-census-nesd-2024,state,16,Idaho,62133,Offices of Mental Health Practitioners (except Physicians),Black or African American,,Sales (thousand dollars),488,,,
 us-id-census-nesd-2024,state,16,Idaho,62133,Offices of Mental Health Practitioners (except Physicians),American Indian and Alaska Native,,Businesses,20,,,
 us-id-census-nesd-2024,state,16,Idaho,62133,Offices of Mental Health Practitioners (except Physicians),American Indian and Alaska Native,,Sales (thousand dollars),741,,,
@@ -3331,7 +3331,7 @@ us-id-census-nesd-2024,state,16,Idaho,62134,"Offices of Physical, Occupational a
 us-id-census-nesd-2024,state,16,Idaho,62134,"Offices of Physical, Occupational and Speech Therapists, and Audiologists",Not Hispanic,,Sales (thousand dollars),23627,,,
 us-id-census-nesd-2024,state,16,Idaho,62134,"Offices of Physical, Occupational and Speech Therapists, and Audiologists",White,,Businesses,550,,,
 us-id-census-nesd-2024,state,16,Idaho,62134,"Offices of Physical, Occupational and Speech Therapists, and Audiologists",White,,Sales (thousand dollars),23809,,,
-us-id-census-nesd-2024,state,16,Idaho,62134,"Offices of Physical, Occupational and Speech Therapists, and Audiologists",Asian,,Businesses,,,,"No figure published, usually because there are very few"
+us-id-census-nesd-2024,state,16,Idaho,62134,"Offices of Physical, Occupational and Speech Therapists, and Audiologists",Asian,,Businesses,,,,Not published by the owner
 us-id-census-nesd-2024,state,16,Idaho,62134,"Offices of Physical, Occupational and Speech Therapists, and Audiologists",Asian,,Sales (thousand dollars),428,,,
 us-id-census-nesd-2024,state,16,Idaho,62139,Offices of All Other Health Practitioners,All businesses,,Businesses,2000,,,
 us-id-census-nesd-2024,state,16,Idaho,62139,Offices of All Other Health Practitioners,All businesses,,Sales (thousand dollars),88214,,,
@@ -3347,13 +3347,13 @@ us-id-census-nesd-2024,state,16,Idaho,62139,Offices of All Other Health Practiti
 us-id-census-nesd-2024,state,16,Idaho,62139,Offices of All Other Health Practitioners,American Indian and Alaska Native,,Sales (thousand dollars),1004,,,
 us-id-census-nesd-2024,state,16,Idaho,62139,Offices of All Other Health Practitioners,Asian,,Businesses,60,,,
 us-id-census-nesd-2024,state,16,Idaho,62139,Offices of All Other Health Practitioners,Asian,,Sales (thousand dollars),3081,,,
-us-id-census-nesd-2024,state,16,Idaho,621391,Offices of Podiatrists,All businesses,,Businesses,,,,"No figure published, usually because there are very few"
+us-id-census-nesd-2024,state,16,Idaho,621391,Offices of Podiatrists,All businesses,,Businesses,,,,Not published by the owner
 us-id-census-nesd-2024,state,16,Idaho,621391,Offices of Podiatrists,All businesses,,Sales (thousand dollars),1116,,,
 us-id-census-nesd-2024,state,16,Idaho,621391,Offices of Podiatrists,Hispanic or Latino,,Businesses,,,,Not applicable
 us-id-census-nesd-2024,state,16,Idaho,621391,Offices of Podiatrists,Hispanic or Latino,,Sales (thousand dollars),,,,Not applicable
 us-id-census-nesd-2024,state,16,Idaho,621391,Offices of Podiatrists,Equally Hispanic and non-Hispanic,,Businesses,,,,Not applicable
 us-id-census-nesd-2024,state,16,Idaho,621391,Offices of Podiatrists,Equally Hispanic and non-Hispanic,,Sales (thousand dollars),,,,Not applicable
-us-id-census-nesd-2024,state,16,Idaho,621391,Offices of Podiatrists,Not Hispanic,,Businesses,,,,"No figure published, usually because there are very few"
+us-id-census-nesd-2024,state,16,Idaho,621391,Offices of Podiatrists,Not Hispanic,,Businesses,,,,Not published by the owner
 us-id-census-nesd-2024,state,16,Idaho,621391,Offices of Podiatrists,Not Hispanic,,Sales (thousand dollars),1116,,,
 us-id-census-nesd-2024,state,16,Idaho,621399,Offices of All Other Miscellaneous Health Practitioners,All businesses,,Businesses,2000,,,
 us-id-census-nesd-2024,state,16,Idaho,621399,Offices of All Other Miscellaneous Health Practitioners,All businesses,,Sales (thousand dollars),87098,,,
@@ -3461,7 +3461,7 @@ us-id-census-nesd-2024,state,16,Idaho,624,Social Assistance,American Indian and 
 us-id-census-nesd-2024,state,16,Idaho,624,Social Assistance,American Indian and Alaska Native,,Sales (thousand dollars),1253,,,
 us-id-census-nesd-2024,state,16,Idaho,624,Social Assistance,Asian,,Businesses,80,,,
 us-id-census-nesd-2024,state,16,Idaho,624,Social Assistance,Asian,,Sales (thousand dollars),2148,,,
-us-id-census-nesd-2024,state,16,Idaho,624,Social Assistance,Native Hawaiian and Other Pacific Islander,,Businesses,,,,"No figure published, usually because there are very few"
+us-id-census-nesd-2024,state,16,Idaho,624,Social Assistance,Native Hawaiian and Other Pacific Islander,,Businesses,,,,Not published by the owner
 us-id-census-nesd-2024,state,16,Idaho,624,Social Assistance,Native Hawaiian and Other Pacific Islander,,Sales (thousand dollars),376,,,
 us-id-census-nesd-2024,state,16,Idaho,6241,Individual and Family Services,All businesses,,Businesses,1300,,,
 us-id-census-nesd-2024,state,16,Idaho,6241,Individual and Family Services,All businesses,,Sales (thousand dollars),46406,,,
@@ -3533,7 +3533,7 @@ us-id-census-nesd-2024,state,16,Idaho,71,"Arts, entertainment, and recreation",A
 us-id-census-nesd-2024,state,16,Idaho,71,"Arts, entertainment, and recreation",All businesses,,Sales (thousand dollars),231736,,,
 us-id-census-nesd-2024,state,16,Idaho,71,"Arts, entertainment, and recreation",Hispanic or Latino,,Businesses,450,,,
 us-id-census-nesd-2024,state,16,Idaho,71,"Arts, entertainment, and recreation",Hispanic or Latino,,Sales (thousand dollars),9717,,,
-us-id-census-nesd-2024,state,16,Idaho,71,"Arts, entertainment, and recreation",Equally Hispanic and non-Hispanic,,Businesses,,,,"No figure published, usually because there are very few"
+us-id-census-nesd-2024,state,16,Idaho,71,"Arts, entertainment, and recreation",Equally Hispanic and non-Hispanic,,Businesses,,,,Not published by the owner
 us-id-census-nesd-2024,state,16,Idaho,71,"Arts, entertainment, and recreation",Equally Hispanic and non-Hispanic,,Sales (thousand dollars),946,,,
 us-id-census-nesd-2024,state,16,Idaho,71,"Arts, entertainment, and recreation",Not Hispanic,,Businesses,8600,,,
 us-id-census-nesd-2024,state,16,Idaho,71,"Arts, entertainment, and recreation",Not Hispanic,,Sales (thousand dollars),214575,,,
@@ -3565,7 +3565,7 @@ us-id-census-nesd-2024,state,16,Idaho,711,"Performing Arts, Spectator Sports, an
 us-id-census-nesd-2024,state,16,Idaho,711,"Performing Arts, Spectator Sports, and Related Industries",Native Hawaiian and Other Pacific Islander,,Sales (thousand dollars),420,,,
 us-id-census-nesd-2024,state,16,Idaho,7111,Performing arts companies,All businesses,,Businesses,450,,,
 us-id-census-nesd-2024,state,16,Idaho,7111,Performing arts companies,All businesses,,Sales (thousand dollars),13677,,,
-us-id-census-nesd-2024,state,16,Idaho,7111,Performing arts companies,Hispanic or Latino,,Businesses,,,,"No figure published, usually because there are very few"
+us-id-census-nesd-2024,state,16,Idaho,7111,Performing arts companies,Hispanic or Latino,,Businesses,,,,Not published by the owner
 us-id-census-nesd-2024,state,16,Idaho,7111,Performing arts companies,Hispanic or Latino,,Sales (thousand dollars),195,,,
 us-id-census-nesd-2024,state,16,Idaho,7111,Performing arts companies,Not Hispanic,,Businesses,450,,,
 us-id-census-nesd-2024,state,16,Idaho,7111,Performing arts companies,Not Hispanic,,Sales (thousand dollars),13343,,,
@@ -3677,19 +3677,19 @@ us-id-census-nesd-2024,state,16,Idaho,713,"Amusement, Gambling, and Recreation I
 us-id-census-nesd-2024,state,16,Idaho,713,"Amusement, Gambling, and Recreation Industries",Not Hispanic,,Sales (thousand dollars),43908,,,
 us-id-census-nesd-2024,state,16,Idaho,713,"Amusement, Gambling, and Recreation Industries",White,,Businesses,1100,,,
 us-id-census-nesd-2024,state,16,Idaho,713,"Amusement, Gambling, and Recreation Industries",White,,Sales (thousand dollars),45390,,,
-us-id-census-nesd-2024,state,16,Idaho,713,"Amusement, Gambling, and Recreation Industries",Black or African American,,Businesses,,,,"No figure published, usually because there are very few"
+us-id-census-nesd-2024,state,16,Idaho,713,"Amusement, Gambling, and Recreation Industries",Black or African American,,Businesses,,,,Not published by the owner
 us-id-census-nesd-2024,state,16,Idaho,713,"Amusement, Gambling, and Recreation Industries",Black or African American,,Sales (thousand dollars),127,,,
 us-id-census-nesd-2024,state,16,Idaho,713,"Amusement, Gambling, and Recreation Industries",American Indian and Alaska Native,,Businesses,20,,,
 us-id-census-nesd-2024,state,16,Idaho,713,"Amusement, Gambling, and Recreation Industries",American Indian and Alaska Native,,Sales (thousand dollars),2034,,,
 us-id-census-nesd-2024,state,16,Idaho,713,"Amusement, Gambling, and Recreation Industries",Asian,,Businesses,20,,,
 us-id-census-nesd-2024,state,16,Idaho,713,"Amusement, Gambling, and Recreation Industries",Asian,,Sales (thousand dollars),386,,,
-us-id-census-nesd-2024,state,16,Idaho,7131,Amusement parks and arcades,All businesses,,Businesses,,,,"No figure published, usually because there are very few"
+us-id-census-nesd-2024,state,16,Idaho,7131,Amusement parks and arcades,All businesses,,Businesses,,,,Not published by the owner
 us-id-census-nesd-2024,state,16,Idaho,7131,Amusement parks and arcades,All businesses,,Sales (thousand dollars),502,,,
 us-id-census-nesd-2024,state,16,Idaho,7131,Amusement parks and arcades,Hispanic or Latino,,Businesses,,,,Not applicable
 us-id-census-nesd-2024,state,16,Idaho,7131,Amusement parks and arcades,Hispanic or Latino,,Sales (thousand dollars),,,,Not applicable
-us-id-census-nesd-2024,state,16,Idaho,7131,Amusement parks and arcades,Not Hispanic,,Businesses,,,,"No figure published, usually because there are very few"
+us-id-census-nesd-2024,state,16,Idaho,7131,Amusement parks and arcades,Not Hispanic,,Businesses,,,,Not published by the owner
 us-id-census-nesd-2024,state,16,Idaho,7131,Amusement parks and arcades,Not Hispanic,,Sales (thousand dollars),502,,,
-us-id-census-nesd-2024,state,16,Idaho,7131,Amusement parks and arcades,White,,Businesses,,,,"No figure published, usually because there are very few"
+us-id-census-nesd-2024,state,16,Idaho,7131,Amusement parks and arcades,White,,Businesses,,,,Not published by the owner
 us-id-census-nesd-2024,state,16,Idaho,7131,Amusement parks and arcades,White,,Sales (thousand dollars),468,,,
 us-id-census-nesd-2024,state,16,Idaho,7132,Gambling Industries,All businesses,,Businesses,50,,,
 us-id-census-nesd-2024,state,16,Idaho,7132,Gambling Industries,All businesses,,Sales (thousand dollars),3971,,,
@@ -3705,7 +3705,7 @@ us-id-census-nesd-2024,state,16,Idaho,7139,Other Amusement and Recreation Indust
 us-id-census-nesd-2024,state,16,Idaho,7139,Other Amusement and Recreation Industries,Not Hispanic,,Sales (thousand dollars),39510,,,
 us-id-census-nesd-2024,state,16,Idaho,7139,Other Amusement and Recreation Industries,White,,Businesses,1000,,,
 us-id-census-nesd-2024,state,16,Idaho,7139,Other Amusement and Recreation Industries,White,,Sales (thousand dollars),41025,,,
-us-id-census-nesd-2024,state,16,Idaho,7139,Other Amusement and Recreation Industries,Black or African American,,Businesses,,,,"No figure published, usually because there are very few"
+us-id-census-nesd-2024,state,16,Idaho,7139,Other Amusement and Recreation Industries,Black or African American,,Businesses,,,,Not published by the owner
 us-id-census-nesd-2024,state,16,Idaho,7139,Other Amusement and Recreation Industries,Black or African American,,Sales (thousand dollars),127,,,
 us-id-census-nesd-2024,state,16,Idaho,7139,Other Amusement and Recreation Industries,American Indian and Alaska Native,,Businesses,20,,,
 us-id-census-nesd-2024,state,16,Idaho,7139,Other Amusement and Recreation Industries,American Indian and Alaska Native,,Sales (thousand dollars),229,,,
@@ -3727,7 +3727,7 @@ us-id-census-nesd-2024,state,16,Idaho,72,Accommodation and food services,America
 us-id-census-nesd-2024,state,16,Idaho,72,Accommodation and food services,American Indian and Alaska Native,,Sales (thousand dollars),1697,,,
 us-id-census-nesd-2024,state,16,Idaho,72,Accommodation and food services,Asian,,Businesses,150,,,
 us-id-census-nesd-2024,state,16,Idaho,72,Accommodation and food services,Asian,,Sales (thousand dollars),10229,,,
-us-id-census-nesd-2024,state,16,Idaho,72,Accommodation and food services,Native Hawaiian and Other Pacific Islander,,Businesses,,,,"No figure published, usually because there are very few"
+us-id-census-nesd-2024,state,16,Idaho,72,Accommodation and food services,Native Hawaiian and Other Pacific Islander,,Businesses,,,,Not published by the owner
 us-id-census-nesd-2024,state,16,Idaho,72,Accommodation and food services,Native Hawaiian and Other Pacific Islander,,Sales (thousand dollars),458,,,
 us-id-census-nesd-2024,state,16,Idaho,721,Accommodation,All businesses,,Businesses,900,,,
 us-id-census-nesd-2024,state,16,Idaho,721,Accommodation,All businesses,,Sales (thousand dollars),36605,,,
@@ -3737,7 +3737,7 @@ us-id-census-nesd-2024,state,16,Idaho,721,Accommodation,Not Hispanic,,Businesses
 us-id-census-nesd-2024,state,16,Idaho,721,Accommodation,Not Hispanic,,Sales (thousand dollars),31449,,,
 us-id-census-nesd-2024,state,16,Idaho,721,Accommodation,White,,Businesses,850,,,
 us-id-census-nesd-2024,state,16,Idaho,721,Accommodation,White,,Sales (thousand dollars),32591,,,
-us-id-census-nesd-2024,state,16,Idaho,721,Accommodation,American Indian and Alaska Native,,Businesses,,,,"No figure published, usually because there are very few"
+us-id-census-nesd-2024,state,16,Idaho,721,Accommodation,American Indian and Alaska Native,,Businesses,,,,Not published by the owner
 us-id-census-nesd-2024,state,16,Idaho,721,Accommodation,American Indian and Alaska Native,,Sales (thousand dollars),175,,,
 us-id-census-nesd-2024,state,16,Idaho,721,Accommodation,Asian,,Businesses,30,,,
 us-id-census-nesd-2024,state,16,Idaho,721,Accommodation,Asian,,Sales (thousand dollars),1047,,,
@@ -3799,7 +3799,7 @@ us-id-census-nesd-2024,state,16,Idaho,722,Food Services and Drinking Places,Amer
 us-id-census-nesd-2024,state,16,Idaho,722,Food Services and Drinking Places,American Indian and Alaska Native,,Sales (thousand dollars),1522,,,
 us-id-census-nesd-2024,state,16,Idaho,722,Food Services and Drinking Places,Asian,,Businesses,100,,,
 us-id-census-nesd-2024,state,16,Idaho,722,Food Services and Drinking Places,Asian,,Sales (thousand dollars),9182,,,
-us-id-census-nesd-2024,state,16,Idaho,722,Food Services and Drinking Places,Native Hawaiian and Other Pacific Islander,,Businesses,,,,"No figure published, usually because there are very few"
+us-id-census-nesd-2024,state,16,Idaho,722,Food Services and Drinking Places,Native Hawaiian and Other Pacific Islander,,Businesses,,,,Not published by the owner
 us-id-census-nesd-2024,state,16,Idaho,722,Food Services and Drinking Places,Native Hawaiian and Other Pacific Islander,,Sales (thousand dollars),412,,,
 us-id-census-nesd-2024,state,16,Idaho,7223,Special food services,All businesses,,Businesses,1600,,,
 us-id-census-nesd-2024,state,16,Idaho,7223,Special food services,All businesses,,Sales (thousand dollars),56611,,,
@@ -3869,7 +3869,7 @@ us-id-census-nesd-2024,state,16,Idaho,722513,Limited-Service Restaurants,Not His
 us-id-census-nesd-2024,state,16,Idaho,722513,Limited-Service Restaurants,Not Hispanic,,Sales (thousand dollars),7945,,,
 us-id-census-nesd-2024,state,16,Idaho,722513,Limited-Service Restaurants,White,,Businesses,200,,,
 us-id-census-nesd-2024,state,16,Idaho,722513,Limited-Service Restaurants,White,,Sales (thousand dollars),9292,,,
-us-id-census-nesd-2024,state,16,Idaho,722513,Limited-Service Restaurants,Asian,,Businesses,,,,"No figure published, usually because there are very few"
+us-id-census-nesd-2024,state,16,Idaho,722513,Limited-Service Restaurants,Asian,,Businesses,,,,Not published by the owner
 us-id-census-nesd-2024,state,16,Idaho,722513,Limited-Service Restaurants,Asian,,Sales (thousand dollars),746,,,
 us-id-census-nesd-2024,state,16,Idaho,722514,"Cafeterias, Grill Buffets, and Buffets",All businesses,,Businesses,30,,,
 us-id-census-nesd-2024,state,16,Idaho,722514,"Cafeterias, Grill Buffets, and Buffets",All businesses,,Sales (thousand dollars),789,,,
@@ -3921,13 +3921,13 @@ us-id-census-nesd-2024,state,16,Idaho,811,Repair and Maintenance,American Indian
 us-id-census-nesd-2024,state,16,Idaho,811,Repair and Maintenance,American Indian and Alaska Native,,Sales (thousand dollars),2238,,,
 us-id-census-nesd-2024,state,16,Idaho,811,Repair and Maintenance,Asian,,Businesses,70,,,
 us-id-census-nesd-2024,state,16,Idaho,811,Repair and Maintenance,Asian,,Sales (thousand dollars),5020,,,
-us-id-census-nesd-2024,state,16,Idaho,811,Repair and Maintenance,Native Hawaiian and Other Pacific Islander,,Businesses,,,,"No figure published, usually because there are very few"
+us-id-census-nesd-2024,state,16,Idaho,811,Repair and Maintenance,Native Hawaiian and Other Pacific Islander,,Businesses,,,,Not published by the owner
 us-id-census-nesd-2024,state,16,Idaho,811,Repair and Maintenance,Native Hawaiian and Other Pacific Islander,,Sales (thousand dollars),619,,,
 us-id-census-nesd-2024,state,16,Idaho,8111,Automotive repair and maintenance,All businesses,,Businesses,2400,,,
 us-id-census-nesd-2024,state,16,Idaho,8111,Automotive repair and maintenance,All businesses,,Sales (thousand dollars),152803,,,
 us-id-census-nesd-2024,state,16,Idaho,8111,Automotive repair and maintenance,Hispanic or Latino,,Businesses,250,,,
 us-id-census-nesd-2024,state,16,Idaho,8111,Automotive repair and maintenance,Hispanic or Latino,,Sales (thousand dollars),13498,,,
-us-id-census-nesd-2024,state,16,Idaho,8111,Automotive repair and maintenance,Equally Hispanic and non-Hispanic,,Businesses,,,,"No figure published, usually because there are very few"
+us-id-census-nesd-2024,state,16,Idaho,8111,Automotive repair and maintenance,Equally Hispanic and non-Hispanic,,Businesses,,,,Not published by the owner
 us-id-census-nesd-2024,state,16,Idaho,8111,Automotive repair and maintenance,Equally Hispanic and non-Hispanic,,Sales (thousand dollars),2559,,,
 us-id-census-nesd-2024,state,16,Idaho,8111,Automotive repair and maintenance,Not Hispanic,,Businesses,2100,,,
 us-id-census-nesd-2024,state,16,Idaho,8111,Automotive repair and maintenance,Not Hispanic,,Sales (thousand dollars),136031,,,
@@ -3939,7 +3939,7 @@ us-id-census-nesd-2024,state,16,Idaho,8111,Automotive repair and maintenance,Ame
 us-id-census-nesd-2024,state,16,Idaho,8111,Automotive repair and maintenance,American Indian and Alaska Native,,Sales (thousand dollars),1640,,,
 us-id-census-nesd-2024,state,16,Idaho,8111,Automotive repair and maintenance,Asian,,Businesses,40,,,
 us-id-census-nesd-2024,state,16,Idaho,8111,Automotive repair and maintenance,Asian,,Sales (thousand dollars),3734,,,
-us-id-census-nesd-2024,state,16,Idaho,8111,Automotive repair and maintenance,Native Hawaiian and Other Pacific Islander,,Businesses,,,,"No figure published, usually because there are very few"
+us-id-census-nesd-2024,state,16,Idaho,8111,Automotive repair and maintenance,Native Hawaiian and Other Pacific Islander,,Businesses,,,,Not published by the owner
 us-id-census-nesd-2024,state,16,Idaho,8111,Automotive repair and maintenance,Native Hawaiian and Other Pacific Islander,,Sales (thousand dollars),616,,,
 us-id-census-nesd-2024,state,16,Idaho,81111,Automotive Mechanical and Electrical Repair and Maintenance,All businesses,,Businesses,1500,,,
 us-id-census-nesd-2024,state,16,Idaho,81111,Automotive Mechanical and Electrical Repair and Maintenance,All businesses,,Sales (thousand dollars),100119,,,
@@ -3973,9 +3973,9 @@ us-id-census-nesd-2024,state,16,Idaho,81119,Other Automotive Repair and Maintena
 us-id-census-nesd-2024,state,16,Idaho,81119,Other Automotive Repair and Maintenance,Not Hispanic,,Sales (thousand dollars),22823,,,
 us-id-census-nesd-2024,state,16,Idaho,81119,Other Automotive Repair and Maintenance,White,,Businesses,450,,,
 us-id-census-nesd-2024,state,16,Idaho,81119,Other Automotive Repair and Maintenance,White,,Sales (thousand dollars),24072,,,
-us-id-census-nesd-2024,state,16,Idaho,81119,Other Automotive Repair and Maintenance,Black or African American,,Businesses,,,,"No figure published, usually because there are very few"
+us-id-census-nesd-2024,state,16,Idaho,81119,Other Automotive Repair and Maintenance,Black or African American,,Businesses,,,,Not published by the owner
 us-id-census-nesd-2024,state,16,Idaho,81119,Other Automotive Repair and Maintenance,Black or African American,,Sales (thousand dollars),64,,,
-us-id-census-nesd-2024,state,16,Idaho,81119,Other Automotive Repair and Maintenance,Asian,,Businesses,,,,"No figure published, usually because there are very few"
+us-id-census-nesd-2024,state,16,Idaho,81119,Other Automotive Repair and Maintenance,Asian,,Businesses,,,,Not published by the owner
 us-id-census-nesd-2024,state,16,Idaho,81119,Other Automotive Repair and Maintenance,Asian,,Sales (thousand dollars),585,,,
 us-id-census-nesd-2024,state,16,Idaho,8112,Electronic and Precision Equipment Repair and Maintenance,All businesses,,Businesses,150,,,
 us-id-census-nesd-2024,state,16,Idaho,8112,Electronic and Precision Equipment Repair and Maintenance,All businesses,,Sales (thousand dollars),4740,,,
@@ -4017,7 +4017,7 @@ us-id-census-nesd-2024,state,16,Idaho,8114,Personal and Household Goods Repair a
 us-id-census-nesd-2024,state,16,Idaho,8114,Personal and Household Goods Repair and Maintenance,Not Hispanic,,Sales (thousand dollars),36411,,,
 us-id-census-nesd-2024,state,16,Idaho,8114,Personal and Household Goods Repair and Maintenance,White,,Businesses,950,,,
 us-id-census-nesd-2024,state,16,Idaho,8114,Personal and Household Goods Repair and Maintenance,White,,Sales (thousand dollars),38402,,,
-us-id-census-nesd-2024,state,16,Idaho,8114,Personal and Household Goods Repair and Maintenance,Black or African American,,Businesses,,,,"No figure published, usually because there are very few"
+us-id-census-nesd-2024,state,16,Idaho,8114,Personal and Household Goods Repair and Maintenance,Black or African American,,Businesses,,,,Not published by the owner
 us-id-census-nesd-2024,state,16,Idaho,8114,Personal and Household Goods Repair and Maintenance,Black or African American,,Sales (thousand dollars),364,,,
 us-id-census-nesd-2024,state,16,Idaho,8114,Personal and Household Goods Repair and Maintenance,American Indian and Alaska Native,,Businesses,20,,,
 us-id-census-nesd-2024,state,16,Idaho,8114,Personal and Household Goods Repair and Maintenance,American Indian and Alaska Native,,Sales (thousand dollars),423,,,
@@ -4033,7 +4033,7 @@ us-id-census-nesd-2024,state,16,Idaho,81141,Home and Garden Equipment and Applia
 us-id-census-nesd-2024,state,16,Idaho,81141,Home and Garden Equipment and Appliance Repair and Maintenance,White,,Sales (thousand dollars),8577,,,
 us-id-census-nesd-2024,state,16,Idaho,81142,Reupholstery and Furniture Repair,All businesses,,Businesses,150,,,
 us-id-census-nesd-2024,state,16,Idaho,81142,Reupholstery and Furniture Repair,All businesses,,Sales (thousand dollars),3818,,,
-us-id-census-nesd-2024,state,16,Idaho,81142,Reupholstery and Furniture Repair,Hispanic or Latino,,Businesses,,,,"No figure published, usually because there are very few"
+us-id-census-nesd-2024,state,16,Idaho,81142,Reupholstery and Furniture Repair,Hispanic or Latino,,Businesses,,,,Not published by the owner
 us-id-census-nesd-2024,state,16,Idaho,81142,Reupholstery and Furniture Repair,Hispanic or Latino,,Sales (thousand dollars),493,,,
 us-id-census-nesd-2024,state,16,Idaho,81142,Reupholstery and Furniture Repair,Not Hispanic,,Businesses,100,,,
 us-id-census-nesd-2024,state,16,Idaho,81142,Reupholstery and Furniture Repair,Not Hispanic,,Sales (thousand dollars),3325,,,
@@ -4053,7 +4053,7 @@ us-id-census-nesd-2024,state,16,Idaho,81149,Other Personal and Household Goods R
 us-id-census-nesd-2024,state,16,Idaho,81149,Other Personal and Household Goods Repair and Maintenance,Not Hispanic,,Sales (thousand dollars),24803,,,
 us-id-census-nesd-2024,state,16,Idaho,81149,Other Personal and Household Goods Repair and Maintenance,White,,Businesses,650,,,
 us-id-census-nesd-2024,state,16,Idaho,81149,Other Personal and Household Goods Repair and Maintenance,White,,Sales (thousand dollars),25680,,,
-us-id-census-nesd-2024,state,16,Idaho,81149,Other Personal and Household Goods Repair and Maintenance,American Indian and Alaska Native,,Businesses,,,,"No figure published, usually because there are very few"
+us-id-census-nesd-2024,state,16,Idaho,81149,Other Personal and Household Goods Repair and Maintenance,American Indian and Alaska Native,,Businesses,,,,Not published by the owner
 us-id-census-nesd-2024,state,16,Idaho,81149,Other Personal and Household Goods Repair and Maintenance,American Indian and Alaska Native,,Sales (thousand dollars),361,,,
 us-id-census-nesd-2024,state,16,Idaho,81149,Other Personal and Household Goods Repair and Maintenance,Asian,,Businesses,20,,,
 us-id-census-nesd-2024,state,16,Idaho,81149,Other Personal and Household Goods Repair and Maintenance,Asian,,Sales (thousand dollars),677,,,
@@ -4147,9 +4147,9 @@ us-id-census-nesd-2024,state,16,Idaho,812113,Nail salons,Not Hispanic,,Businesse
 us-id-census-nesd-2024,state,16,Idaho,812113,Nail salons,Not Hispanic,,Sales (thousand dollars),37838,,,
 us-id-census-nesd-2024,state,16,Idaho,812113,Nail salons,White,,Businesses,900,,,
 us-id-census-nesd-2024,state,16,Idaho,812113,Nail salons,White,,Sales (thousand dollars),22079,,,
-us-id-census-nesd-2024,state,16,Idaho,812113,Nail salons,Black or African American,,Businesses,,,,"No figure published, usually because there are very few"
+us-id-census-nesd-2024,state,16,Idaho,812113,Nail salons,Black or African American,,Businesses,,,,Not published by the owner
 us-id-census-nesd-2024,state,16,Idaho,812113,Nail salons,Black or African American,,Sales (thousand dollars),329,,,
-us-id-census-nesd-2024,state,16,Idaho,812113,Nail salons,American Indian and Alaska Native,,Businesses,,,,"No figure published, usually because there are very few"
+us-id-census-nesd-2024,state,16,Idaho,812113,Nail salons,American Indian and Alaska Native,,Businesses,,,,Not published by the owner
 us-id-census-nesd-2024,state,16,Idaho,812113,Nail salons,American Indian and Alaska Native,,Sales (thousand dollars),310,,,
 us-id-census-nesd-2024,state,16,Idaho,812113,Nail salons,Asian,,Businesses,350,,,
 us-id-census-nesd-2024,state,16,Idaho,812113,Nail salons,Asian,,Sales (thousand dollars),18503,,,
@@ -4183,13 +4183,13 @@ us-id-census-nesd-2024,state,16,Idaho,81221,Funeral Homes and Funeral Services,N
 us-id-census-nesd-2024,state,16,Idaho,81221,Funeral Homes and Funeral Services,Not Hispanic,,Sales (thousand dollars),427,,,
 us-id-census-nesd-2024,state,16,Idaho,81221,Funeral Homes and Funeral Services,White,,Businesses,30,,,
 us-id-census-nesd-2024,state,16,Idaho,81221,Funeral Homes and Funeral Services,White,,Sales (thousand dollars),777,,,
-us-id-census-nesd-2024,state,16,Idaho,81222,Cemeteries and Crematories,All businesses,,Businesses,,,,"No figure published, usually because there are very few"
+us-id-census-nesd-2024,state,16,Idaho,81222,Cemeteries and Crematories,All businesses,,Businesses,,,,Not published by the owner
 us-id-census-nesd-2024,state,16,Idaho,81222,Cemeteries and Crematories,All businesses,,Sales (thousand dollars),215,,,
 us-id-census-nesd-2024,state,16,Idaho,81222,Cemeteries and Crematories,Equally Hispanic and non-Hispanic,,Businesses,,,,Not applicable
 us-id-census-nesd-2024,state,16,Idaho,81222,Cemeteries and Crematories,Equally Hispanic and non-Hispanic,,Sales (thousand dollars),,,,Not applicable
-us-id-census-nesd-2024,state,16,Idaho,81222,Cemeteries and Crematories,Not Hispanic,,Businesses,,,,"No figure published, usually because there are very few"
+us-id-census-nesd-2024,state,16,Idaho,81222,Cemeteries and Crematories,Not Hispanic,,Businesses,,,,Not published by the owner
 us-id-census-nesd-2024,state,16,Idaho,81222,Cemeteries and Crematories,Not Hispanic,,Sales (thousand dollars),215,,,
-us-id-census-nesd-2024,state,16,Idaho,81222,Cemeteries and Crematories,White,,Businesses,,,,"No figure published, usually because there are very few"
+us-id-census-nesd-2024,state,16,Idaho,81222,Cemeteries and Crematories,White,,Businesses,,,,Not published by the owner
 us-id-census-nesd-2024,state,16,Idaho,81222,Cemeteries and Crematories,White,,Sales (thousand dollars),215,,,
 us-id-census-nesd-2024,state,16,Idaho,8123,Drycleaning and Laundry Services,All businesses,,Businesses,100,,,
 us-id-census-nesd-2024,state,16,Idaho,8123,Drycleaning and Laundry Services,All businesses,,Sales (thousand dollars),5346,,,
@@ -4213,7 +4213,7 @@ us-id-census-nesd-2024,state,16,Idaho,8129,Other personal services,All businesse
 us-id-census-nesd-2024,state,16,Idaho,8129,Other personal services,All businesses,,Sales (thousand dollars),171546,,,
 us-id-census-nesd-2024,state,16,Idaho,8129,Other personal services,Hispanic or Latino,,Businesses,350,,,
 us-id-census-nesd-2024,state,16,Idaho,8129,Other personal services,Hispanic or Latino,,Sales (thousand dollars),10212,,,
-us-id-census-nesd-2024,state,16,Idaho,8129,Other personal services,Equally Hispanic and non-Hispanic,,Businesses,,,,"No figure published, usually because there are very few"
+us-id-census-nesd-2024,state,16,Idaho,8129,Other personal services,Equally Hispanic and non-Hispanic,,Businesses,,,,Not published by the owner
 us-id-census-nesd-2024,state,16,Idaho,8129,Other personal services,Equally Hispanic and non-Hispanic,,Sales (thousand dollars),651,,,
 us-id-census-nesd-2024,state,16,Idaho,8129,Other personal services,Not Hispanic,,Businesses,4400,,,
 us-id-census-nesd-2024,state,16,Idaho,8129,Other personal services,Not Hispanic,,Sales (thousand dollars),149317,,,
@@ -4235,9 +4235,9 @@ us-id-census-nesd-2024,state,16,Idaho,81291,Pet Care (except Veterinary) Service
 us-id-census-nesd-2024,state,16,Idaho,81291,Pet Care (except Veterinary) Services,Not Hispanic,,Sales (thousand dollars),25521,,,
 us-id-census-nesd-2024,state,16,Idaho,81291,Pet Care (except Veterinary) Services,White,,Businesses,950,,,
 us-id-census-nesd-2024,state,16,Idaho,81291,Pet Care (except Veterinary) Services,White,,Sales (thousand dollars),26890,,,
-us-id-census-nesd-2024,state,16,Idaho,81291,Pet Care (except Veterinary) Services,Black or African American,,Businesses,,,,"No figure published, usually because there are very few"
+us-id-census-nesd-2024,state,16,Idaho,81291,Pet Care (except Veterinary) Services,Black or African American,,Businesses,,,,Not published by the owner
 us-id-census-nesd-2024,state,16,Idaho,81291,Pet Care (except Veterinary) Services,Black or African American,,Sales (thousand dollars),230,,,
-us-id-census-nesd-2024,state,16,Idaho,81291,Pet Care (except Veterinary) Services,American Indian and Alaska Native,,Businesses,,,,"No figure published, usually because there are very few"
+us-id-census-nesd-2024,state,16,Idaho,81291,Pet Care (except Veterinary) Services,American Indian and Alaska Native,,Businesses,,,,Not published by the owner
 us-id-census-nesd-2024,state,16,Idaho,81291,Pet Care (except Veterinary) Services,American Indian and Alaska Native,,Sales (thousand dollars),374,,,
 us-id-census-nesd-2024,state,16,Idaho,81291,Pet Care (except Veterinary) Services,Asian,,Businesses,20,,,
 us-id-census-nesd-2024,state,16,Idaho,81291,Pet Care (except Veterinary) Services,Asian,,Sales (thousand dollars),595,,,
@@ -4257,7 +4257,7 @@ us-id-census-nesd-2024,state,16,Idaho,81299,All Other Personal Services,All busi
 us-id-census-nesd-2024,state,16,Idaho,81299,All Other Personal Services,All businesses,,Sales (thousand dollars),142400,,,
 us-id-census-nesd-2024,state,16,Idaho,81299,All Other Personal Services,Hispanic or Latino,,Businesses,300,,,
 us-id-census-nesd-2024,state,16,Idaho,81299,All Other Personal Services,Hispanic or Latino,,Sales (thousand dollars),8228,,,
-us-id-census-nesd-2024,state,16,Idaho,81299,All Other Personal Services,Equally Hispanic and non-Hispanic,,Businesses,,,,"No figure published, usually because there are very few"
+us-id-census-nesd-2024,state,16,Idaho,81299,All Other Personal Services,Equally Hispanic and non-Hispanic,,Businesses,,,,Not published by the owner
 us-id-census-nesd-2024,state,16,Idaho,81299,All Other Personal Services,Equally Hispanic and non-Hispanic,,Sales (thousand dollars),634,,,
 us-id-census-nesd-2024,state,16,Idaho,81299,All Other Personal Services,Not Hispanic,,Businesses,3400,,,
 us-id-census-nesd-2024,state,16,Idaho,81299,All Other Personal Services,Not Hispanic,,Sales (thousand dollars),122262,,,
@@ -4279,9 +4279,9 @@ us-id-census-nesd-2024,state,16,Idaho,813,"Religious, Grantmaking, Civic, Profes
 us-id-census-nesd-2024,state,16,Idaho,813,"Religious, Grantmaking, Civic, Professional, and Similar Organizations",Not Hispanic,,Sales (thousand dollars),13010,,,
 us-id-census-nesd-2024,state,16,Idaho,813,"Religious, Grantmaking, Civic, Professional, and Similar Organizations",White,,Businesses,750,,,
 us-id-census-nesd-2024,state,16,Idaho,813,"Religious, Grantmaking, Civic, Professional, and Similar Organizations",White,,Sales (thousand dollars),13317,,,
-us-id-census-nesd-2024,state,16,Idaho,813,"Religious, Grantmaking, Civic, Professional, and Similar Organizations",Black or African American,,Businesses,,,,"No figure published, usually because there are very few"
+us-id-census-nesd-2024,state,16,Idaho,813,"Religious, Grantmaking, Civic, Professional, and Similar Organizations",Black or African American,,Businesses,,,,Not published by the owner
 us-id-census-nesd-2024,state,16,Idaho,813,"Religious, Grantmaking, Civic, Professional, and Similar Organizations",Black or African American,,Sales (thousand dollars),331,,,
-us-id-census-nesd-2024,state,16,Idaho,813,"Religious, Grantmaking, Civic, Professional, and Similar Organizations",American Indian and Alaska Native,,Businesses,,,,"No figure published, usually because there are very few"
+us-id-census-nesd-2024,state,16,Idaho,813,"Religious, Grantmaking, Civic, Professional, and Similar Organizations",American Indian and Alaska Native,,Businesses,,,,Not published by the owner
 us-id-census-nesd-2024,state,16,Idaho,813,"Religious, Grantmaking, Civic, Professional, and Similar Organizations",American Indian and Alaska Native,,Sales (thousand dollars),255,,,
 us-id-census-nesd-2024,state,16,Idaho,813,"Religious, Grantmaking, Civic, Professional, and Similar Organizations",Asian,,Businesses,20,,,
 us-id-census-nesd-2024,state,16,Idaho,813,"Religious, Grantmaking, Civic, Professional, and Similar Organizations",Asian,,Sales (thousand dollars),293,,,

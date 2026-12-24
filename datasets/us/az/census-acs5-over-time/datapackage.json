@@ -1,0 +1,40 @@
+{
+  "name": "us-az-census-acs5-over-time",
+  "title": "Arizona and its counties over ten years: income, homes, education, poverty, insurance and age by race and Hispanic origin (ACS 5-year, 2010-2014 to 2020-2024)",
+  "description": "The same Census survey figures for three periods that do not overlap: 2010 to 2014, 2015 to 2019 and 2020 to 2024. For each race and Hispanic origin and for all residents, so that change over time can be measured for a community and not only for the average.",
+  "homepage": "https://corpusinitiative.com/datasets/us/az/census-acs5-over-time/",
+  "licenses": [
+    {
+      "name": "LicenseRef-US-Government-Public-Domain",
+      "path": "https://census.gov/data/developers/terms-of-service.html",
+      "title": "U.S. federal government work, public domain (17 U.S.C. 105)"
+    }
+  ],
+  "sources": [
+    {
+      "title": "U.S. Census Bureau",
+      "path": "https://www.census.gov/programs-surveys/acs"
+    }
+  ],
+  "citation": "U.S. Census Bureau. (2015, 2020, 2026). American Community Survey 5-Year Estimates 2010-2014, 2015-2019 and 2020-2024, tables by race and Hispanic origin, Arizona and its counties. Retrieved 2026-12-24 via the Census Bureau Data API. Accessed via the Corpus Initiative, ID us-az-census-acs5-over-time.",
+  "keywords": [
+    "Arizona",
+    "ACS",
+    "county",
+    "race",
+    "ethnicity",
+    "change over time",
+    "trend",
+    "income",
+    "homeownership",
+    "education"
+  ],
+  "resources": [
+    {
+      "name": "census",
+      "path": "data/census.csv",
+      "mediatype": "text/csv",
+      "description": "One row per period, place and variable, for the state and each county, with label, estimate, margin of error and corpus_source_id."
+    }
+  ]
+}

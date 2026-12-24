@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Utah income fan · Corpus Initiative</title>
+
+<meta name="description" content="Utah’s typical household earns $95,166. Four communities fall short of it almost everywhere. Typical household income in Utah for each community in each county, next to the state’s single figure.">
+<link rel="canonical" href="https://corpusinitiative.com/income">
+<meta property="og:title" content="Utah income fan · Corpus Initiative">
+<meta property="og:description" content="Utah’s typical household earns $95,166. Four communities fall short of it almost everywhere. Typical household income in Utah for each community in each county, next to the state’s single figure.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://corpusinitiative.com/charts/income/share.jpg"><meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Roboto:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="assets/site.css?v=57c30be3">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="alternate" type="text/plain" href="llms.txt" title="llms.txt">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Utah’s typical household earns $95,166. Four communities fall short of it almost everywhere", "description": "Typical household income in Utah for each community in each county, next to the state’s single figure.", "url": "https://corpusinitiative.com/income", "image": "https://corpusinitiative.com/charts/income/share.jpg", "publisher": {"@type": "Organization", "name": "Corpus Initiative", "url": "https://corpusinitiative.com/"}}</script>
+</head>
+<body>
+<header class="top"><div class="wrap">
+<a class="brand" href="index.html"><svg class="wm" viewBox="595 50 835 490" style="height:84px;width:auto" role="img" aria-label="Corpus Initiative"><text transform="translate(608.3 273.7)" fill="var(--logo-ink)" style="font:262.2px 'Instrument Serif',Georgia,serif"><tspan x="0" y="0">Corpus</tspan><tspan x="0" y="207.8">Initiative</tspan></text></svg></a>
+<nav class="main" aria-label="Main"><a href="about.html">About</a><a href="data.html">Data</a><a href="charts.html">Charts</a><a href="sources.html">Sources</a><a href="people.html">People</a><a class="btn primary" href="share.html">Share your data</a></nav>
+</div></header>
+<main>
+<style>
+.chart{
+  &{color-scheme:dark;--bg:#0A1524;--ink:#E6F0FA;--soft:#A9BED0;--line:#2F4E66;--coral:#F26B5B;--blue:#4F97D1;--sand:#F2C9A0}
+  h1,h2{font-family:"Instrument Serif",Georgia,serif;font-weight:400;line-height:1.05;margin:0;text-wrap:balance}
+  h1{font-size:clamp(36px,5vw,68px);max-width:20ch}h2{font-size:32px;margin-bottom:14px}
+  header{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:20px 56px;align-items:end}
+  header p{margin:0;color:var(--soft);font-size:17px;max-width:52ch}
+  .scroll{overflow-x:auto}.hint{display:none;color:var(--soft);margin:20px 0 0;font-size:14px}
+  #fig{position:relative;min-width:1080px;margin-top:28px}canvas{display:block;width:100%}
+  #fig span{position:absolute;font-size:14px;line-height:1.35;color:var(--soft);pointer-events:none}
+  #fig .ax{transform:translate(-100%,-50%);font-size:13px;font-variant-numeric:tabular-nums}
+  #fig .nm{transform:translateY(-50%);white-space:nowrap;font-size:13px}#fig b,.mini b{color:var(--ink);font-weight:500}
+  #fig .big b{display:block;font-size:clamp(34px,3.4vw,48px);line-height:1.1}
+  #fig .tip{background:#13273b;border:1px solid var(--line);border-radius:8px;padding:8px 12px;z-index:2;width:250px;display:none}
+  .minis{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:20px;margin:36px 0 0}
+  .mini{display:flex;flex-direction:column;background:none;border:1px solid transparent;border-radius:10px;padding:8px;margin:-8px;color:var(--soft);font:14px/1.4 Roboto,system-ui,sans-serif;text-align:left;cursor:pointer}
+  .mini:hover{border-color:var(--line)}.mini[aria-pressed=true]{border-color:var(--sand)}.mini:focus-visible{outline:2px solid var(--sand)}
+  .mini b{display:block}.mini .p{font-size:32px;line-height:1.15;margin-top:4px}.mini .t{min-height:2.8em;font-size:15px;line-height:1.35}
+  .read{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px 48px;border-top:1px solid var(--line);padding-top:24px;margin-top:32px}
+  .read p{margin:0;color:var(--soft)}.read b{color:var(--ink);font-weight:500}
+  .credit,.key{color:var(--soft);font-size:13px;margin:24px 0 0}.key{font-size:15px;margin:0 0 16px;max-width:80ch}section{margin-top:56px}
+  table{border-collapse:collapse;width:100%;min-width:1060px;font-size:14px}th,td{text-align:right;padding:8px 0 8px 14px;border-bottom:1px solid #1d3346;vertical-align:bottom;font-variant-numeric:tabular-nums}
+  th{font-weight:500;color:var(--soft);line-height:1.3}th:first-child{text-align:left;padding-left:0;position:sticky;left:0;background:var(--bg)}tbody th{color:var(--ink)}
+  td.lo{color:#FF9C8F}td.hi{color:#8CC3EE}td.x{color:#8398ab;font-style:italic}td small{display:block;white-space:nowrap;font-size:13px;color:#8398ab;font-style:normal}
+  .notes{color:var(--soft);font-size:15px}.notes ul{columns:2 380px;column-gap:56px;margin:0;padding-left:20px}.notes li{break-inside:avoid;margin-bottom:8px}
+  @media(max-width:1000px){.minis{grid-template-columns:repeat(3,minmax(0,1fr))}}
+  @media(max-width:1190px){.hint{display:block}}
+  @media(max-width:800px){header,.read{grid-template-columns:minmax(0,1fr)}}
+  @media(max-width:560px){.minis{grid-template-columns:repeat(2,minmax(0,1fr))}}
+}
+</style>
+<div class="chart">
+<div class="in" id="poster">
+<header><h1>Utah’s typical household earns $95,166. Four communities fall short of it almost everywhere</h1>
+<p>One number stands for 1.1 million households. Opened up by community and county, it splits. Hispanic, Black, Native American and Pacific Islander households mostly live where their community’s typical income is below the state’s.</p><div class="poster-only mark"><svg class="wm" viewBox="595 50 835 490" style="height:104px;width:auto" role="img" aria-label="Corpus Initiative"><text transform="translate(608.3 273.7)" fill="var(--logo-ink)" style="font:262.2px 'Instrument Serif',Georgia,serif"><tspan x="0" y="0">Corpus</tspan><tspan x="0" y="207.8">Initiative</tspan></text></svg></div></header>
+<p class="hint">Swipe the chart sideways to see all of it.</p>
+<div class="scroll" tabindex="0" aria-label="Chart, scrolls sideways on small screens"><div id="fig"><canvas id="c" role="img" aria-label="Strands fan out from the typical Utah household, $95,166, to 74 communities. Blue strands end higher, coral strands end lower. All values are in the table below."></canvas></div></div>
+<div class="minis" id="minis" role="group" aria-label="Pick a community to follow it in the large chart"></div>
+<div class="read">
+<p><b>The strands.</b> Each bundle is one community in one county, such as Asian households in Salt Lake County. In the large fan, one strand is 100 households.</p>
+<p><b>Where they land.</b> At the income of the typical household in that community: half earn more, half earn less. A wide, loose end means the survey is less sure.</p>
+<p><b>The side curve.</b> How many households belong to communities at each income level. It does not show what each single household earns.</p>
+</div>
+<p class="credit">Percentages count households in the 74 communities drawn, 97% of Utah’s households. Each small fan has the same number of strands, so compare shapes, not sizes. Typical means median, in 2024 dollars. Source: U.S. Census Bureau, American Community Survey 2020–2024, tables B19013B–I and B25003B–I; state median from QuickFacts. This product uses the Census Bureau Data API but is not endorsed or certified by the Census Bureau. Chart: Corpus Initiative.</p>
+</div>
+<div class="ask"><div class="in">
+<div><h2>Help us show what this chart can’t</h2>
+<p>This chart leaves out 27 community figures that are too uncertain, or cover too few households, to draw. If your organization holds data that would help, share it. You keep ownership, and we credit you by name everywhere it goes.</p>
+<p class="poster-only address">corpusinitiative.com/income</p>
+<div class="actions web-only"><a class="btn primary" href="share.html">Share your data</a><a class="btn ghost" href="charts/income/poster.pdf">Get the poster (PDF)</a></div></div>
+<div class="poster-only scan"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 33 33" class="segno"><path class="qrline" stroke="#16283a" d="M0 0.5h7m1 0h1m2 0h1m1 0h1m3 0h3m1 0h1m1 0h1m2 0h7m-33 1h1m5 0h1m1 0h3m1 0h2m4 0h2m2 0h3m1 0h1m5 0h1m-33 1h1m1 0h3m1 0h1m1 0h1m1 0h2m3 0h1m1 0h2m2 0h2m3 0h1m1 0h3m1 0h1m-33 1h1m1 0h3m1 0h1m1 0h1m1 0h4m3 0h7m2 0h1m1 0h3m1 0h1m-33 1h1m1 0h3m1 0h1m1 0h1m1 0h1m2 0h1m1 0h1m1 0h2m1 0h1m1 0h1m1 0h1m1 0h1m1 0h3m1 0h1m-33 1h1m5 0h1m2 0h2m1 0h1m1 0h4m1 0h2m2 0h1m2 0h1m5 0h1m-33 1h7m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h7m-25 1h1m1 0h2m1 0h1m2 0h4m1 0h3m-23 1h2m1 0h1m1 0h2m2 0h1m5 0h2m3 0h1m4 0h1m1 0h5m-33 1h1m3 0h1m3 0h1m1 0h1m1 0h2m1 0h1m1 0h2m1 0h2m2 0h4m3 0h2m-27 1h2m1 0h1m6 0h1m1 0h1m3 0h1m1 0h2m1 0h1m2 0h3m-31 1h2m3 0h2m1 0h1m1 0h1m1 0h1m1 0h4m1 0h3m1 0h2m1 0h1m2 0h2m-33 1h1m4 0h4m1 0h1m2 0h1m1 0h2m1 0h1m1 0h1m1 0h1m1 0h3m2 0h1m1 0h1m-29 1h2m3 0h1m2 0h1m2 0h2m2 0h3m1 0h2m1 0h2m2 0h1m2 0h1m-33 1h2m4 0h2m2 0h2m1 0h2m2 0h1m1 0h2m1 0h1m2 0h1m1 0h3m1 0h2m-33 1h1m1 0h2m1 0h1m1 0h2m5 0h1m1 0h1m3 0h5m1 0h3m2 0h1m-30 1h1m1 0h1m1 0h4m1 0h1m1 0h2m1 0h6m3 0h2m-26 1h1m1 0h3m1 0h1m1 0h1m3 0h2m5 0h1m3 0h4m3 0h2m-32 1h2m3 0h1m1 0h2m5 0h1m2 0h1m2 0h1m2 0h1m1 0h1m3 0h1m1 0h1m-33 1h2m3 0h1m2 0h1m1 0h2m1 0h5m1 0h1m6 0h3m-29 1h2m3 0h3m1 0h2m1 0h1m2 0h1m3 0h1m4 0h3m2 0h1m1 0h2m-31 1h3m2 0h1m1 0h1m4 0h4m1 0h1m4 0h3m3 0h3m-33 1h1m4 0h2m1 0h1m4 0h3m1 0h2m2 0h1m4 0h2m1 0h1m1 0h2m-32 1h1m1 0h1m3 0h1m1 0h4m3 0h1m1 0h2m1 0h1m1 0h2m1 0h1m1 0h1m3 0h1m-33 1h1m2 0h1m1 0h2m1 0h1m1 0h6m4 0h2m1 0h6m3 0h1m-25 1h1m4 0h2m1 0h1m3 0h2m2 0h1m3 0h2m1 0h2m-33 1h7m1 0h2m1 0h3m1 0h1m1 0h2m1 0h1m1 0h3m1 0h1m1 0h1m1 0h3m-33 1h1m5 0h1m2 0h2m5 0h2m1 0h4m1 0h1m3 0h1m2 0h2m-33 1h1m1 0h3m1 0h1m1 0h2m1 0h2m1 0h2m4 0h1m1 0h1m1 0h6m1 0h2m-33 1h1m1 0h3m1 0h1m2 0h2m1 0h3m1 0h5m1 0h1m1 0h1m3 0h1m1 0h3m-33 1h1m1 0h3m1 0h1m1 0h2m1 0h3m1 0h3m1 0h2m1 0h2m4 0h3m1 0h1m-33 1h1m5 0h1m1 0h1m1 0h1m4 0h1m1 0h1m2 0h5m1 0h1m1 0h2m1 0h1m-32 1h7m4 0h1m3 0h5m1 0h1m1 0h3m2 0h1m2 0h2"/></svg><p>Scan to see the figures and share your data</p></div>
+</div></div>
+<div class="in below">
+<section><h2>Every county, every community</h2>
+<p class="key">Typical household income, with the survey’s margin of error. Blue is above $95,166 and coral is below. Gray italic figures are published but too uncertain, or cover too few households, to draw. A dash means the Census Bureau published no figure.</p>
+<div class="scroll" tabindex="0" aria-label="Table, scrolls sideways"><table><thead id="th"></thead><tbody id="tb"></tbody></table></div></section>
+<section class="notes"><h2>What to know before quoting it</h2><ul>
+<li>The percentages describe where households live, not what each one earns. “98% of Hispanic households” means 98% live in a county where the typical Hispanic household earns less than $95,166.</li>
+<li>Drawn: communities with at least 100 households in a county and a margin of error no larger than half the figure. That leaves out 27 published figures for these six communities, all shown in gray in the table. A few strands of the least certain figures run off the top edge.</li>
+<li>For 18 of the 74 communities, the gap to $95,166 is within the survey’s margin of error, so they could fall on either side. Salt Lake County’s figures are all clear of it.</li>
+<li>The American Indian or Alaska Native strands cover 79% of that community’s households in Utah. The other five cover at least 92%.</li>
+<li>Multiracial households and those of “some other race” are in the table but not drawn, because most of them are already counted as Hispanic or Latino.</li>
+<li>Black, Asian, American Indian and Pacific Islander households can also be Hispanic, so a few are counted twice. White means White and not Hispanic.</li>
+<li>Where people live matters too. White households also fall below the state figure in 21 of 29 counties, mostly rural ones.</li>
+<li>Community is that of the householder, the person whose name is on the home. Income is not adjusted for household size or local prices.</li>
+</ul></section>
+</div>
+</div>
+<script>{
+const D={"typical":95166,"names":{"I":"Hispanic or Latino","B":"Black or African American","C":"American Indian or Alaska Native","E":"Native Hawaiian or Pacific Islander","D":"Asian","H":"White, not Hispanic","G":"Two or more races","F":"Some other race"},"fan":"IBCEDH","rows":[["Beaver","B",null,null,0,0],["Box Elder","B",null,null,21,0],["Cache","B",52393,52103,392,0],["Carbon","B",62171,32483,127,0],["Daggett","B",null,null,0,0],["Davis","B",79882,15425,1209,1],["Duchesne","B",null,null,0,0],["Emery","B",null,null,0,0],["Garfield","B",null,null,0,0],["Grand","B",null,null,0,0],["Iron","B",81442,78388,121,0],["Juab","B",null,null,16,0],["Kane","B",null,null,0,0],["Millard","B",null,null,0,0],["Morgan","B",null,null,0,0],["Piute","B",null,null,0,0],["Rich","B",null,null,0,0],["Salt Lake","B",64040,8587,7026,1],["San Juan","B",null,null,0,0],["Sanpete","B",null,null,0,0],["Sevier","B",null,null,7,0],["Summit","B",41289,681,94,0],["Tooele","B",151250,102335,114,0],["Uintah","B",123438,9174,14,0],["Utah","B",98735,30758,823,1],["Wasatch","B",null,null,0,0],["Washington","B",51225,19901,253,1],["Wayne","B",null,null,9,0],["Weber","B",64219,11083,1170,1],["Beaver","C",null,null,4,0],["Box Elder","C",66065,44674,191,0],["Cache","C",79216,24437,128,1],["Carbon","C",null,null,45,0],["Daggett","C",null,null,9,0],["Davis","C",86083,13753,319,1],["Duchesne","C",null,null,177,0],["Emery","C",null,null,19,0],["Garfield","C",null,null,0,0],["Grand","C",null,null,130,0],["Iron","C",63571,25407,166,1],["Juab","C",51071,524,48,0],["Kane","C",null,null,0,0],["Millard","C",67560,35448,104,0],["Morgan","C",null,null,0,0],["Piute","C",null,null,0,0],["Rich","C",null,null,11,0],["Salt Lake","C",75676,7249,3840,1],["San Juan","C",49403,5720,2005,1],["Sanpete","C",null,null,42,0],["Sevier","C",null,null,76,0],["Summit","C",null,null,32,0],["Tooele","C",null,null,114,0],["Uintah","C",36786,20413,620,0],["Utah","C",83611,16146,938,1],["Wasatch","C",63400,57780,74,0],["Washington","C",50638,34850,395,0],["Wayne","C",null,null,0,0],["Weber","C",77245,10655,650,1],["Beaver","D",null,null,0,0],["Box Elder","D",null,null,150,0],["Cache","D",78289,23406,774,1],["Carbon","D",null,null,17,0],["Daggett","D",null,null,0,0],["Davis","D",102177,18160,2216,1],["Duchesne","D",126250,114047,24,0],["Emery","D",null,null,0,0],["Garfield","D",null,null,0,0],["Grand","D",109497,41879,151,1],["Iron","D",109318,107359,186,0],["Juab","D",null,null,0,0],["Kane","D",null,null,0,0],["Millard","D",null,null,25,0],["Morgan","D",null,null,10,0],["Piute","D",null,null,0,0],["Rich","D",null,null,2,0],["Salt Lake","D",105160,6002,17214,1],["San Juan","D",null,null,4,0],["Sanpete","D",21689,4638,50,0],["Sevier","D",null,null,20,0],["Summit","D",139318,23876,294,1],["Tooele","D",108750,67175,152,0],["Uintah","D",69792,19091,90,0],["Utah","D",96295,8238,3488,1],["Wasatch","D",179135,174154,155,0],["Washington","D",55950,19673,598,1],["Wayne","D",null,null,0,0],["Weber","D",104615,19920,1120,1],["Beaver","E",null,null,0,0],["Box Elder","E",null,null,23,0],["Cache","E",78030,30623,180,1],["Carbon","E",114519,41705,41,0],["Daggett","E",null,null,0,0],["Davis","E",82439,26807,695,1],["Duchesne","E",190179,82350,13,0],["Emery","E",null,null,0,0],["Garfield","E",null,null,16,0],["Grand","E",null,null,53,0],["Iron","E",null,null,0,0],["Juab","E",null,null,2,0],["Kane","E",null,null,0,0],["Millard","E",null,null,0,0],["Morgan","E",null,null,0,0],["Piute","E",null,null,0,0],["Rich","E",null,null,0,0],["Salt Lake","E",78486,6489,4627,1],["San Juan","E",null,null,55,0],["Sanpete","E",23750,17806,16,0],["Sevier","E",null,null,10,0],["Summit","E",null,null,0,0],["Tooele","E",135144,64254,175,1],["Uintah","E",null,null,15,0],["Utah","E",82321,11062,1129,1],["Wasatch","E",null,null,0,0],["Washington","E",88295,18837,252,1],["Wayne","E",null,null,0,0],["Weber","E",83237,69766,87,0],["Beaver","F",null,null,182,0],["Box Elder","F",61544,30187,481,1],["Cache","F",81630,21840,1742,1],["Carbon","F",28908,1113,168,1],["Daggett","F",null,null,2,0],["Davis","F",89123,12712,2239,1],["Duchesne","F",43611,2259,154,1],["Emery","F",null,null,50,0],["Garfield","F",null,null,3,0],["Grand","F",null,null,109,0],["Iron","F",67303,19905,497,1],["Juab","F",null,null,2,0],["Kane","F",51122,9685,98,0],["Millard","F",78443,8650,223,1],["Morgan","F",null,null,29,0],["Piute","F",null,null,6,0],["Rich","F",null,null,0,0],["Salt Lake","F",73633,4730,29437,1],["San Juan","F",null,null,147,0],["Sanpete","F",58945,10427,315,1],["Sevier","F",67188,38613,157,0],["Summit","F",88974,8164,460,1],["Tooele","F",103981,9901,724,1],["Uintah","F",null,null,228,0],["Utah","F",84003,5225,8772,1],["Wasatch","F",102989,48372,589,1],["Washington","F",67108,15340,2695,1],["Wayne","F",null,null,3,0],["Weber","F",83750,10626,3557,1],["Beaver","G",68988,45129,73,0],["Box Elder","G",74107,28016,1142,1],["Cache","G",69030,4152,2843,1],["Carbon","G",56366,15110,461,1],["Daggett","G",null,null,2,0],["Davis","G",94142,8068,7399,1],["Duchesne","G",95714,34986,270,1],["Emery","G",99709,17953,130,1],["Garfield","G",185887,663,40,0],["Grand","G",107761,35163,281,1],["Iron","G",60720,9586,1234,1],["Juab","G",83542,35270,67,0],["Kane","G",147778,81065,266,0],["Millard","G",70833,29915,222,1],["Morgan","G",151210,1002,161,1],["Piute","G",null,null,12,0],["Rich","G",36583,7297,41,0],["Salt Lake","G",91611,4176,37532,1],["San Juan","G",null,null,141,0],["Sanpete","G",62854,16526,311,1],["Sevier","G",66944,33266,168,1],["Summit","G",123432,18999,809,1],["Tooele","G",105909,28217,1744,1],["Uintah","G",68520,11687,804,1],["Utah","G",88264,4723,15763,1],["Wasatch","G",83859,8192,795,1],["Washington","G",63828,13570,3646,1],["Wayne","G",null,null,94,0],["Weber","G",83308,7715,5971,1],["Beaver","H",80150,6144,2210,1],["Box Elder","H",85546,4575,17104,1],["Cache","H",84628,2864,37686,1],["Carbon","H",58843,3694,6808,1],["Daggett","H",57159,17458,275,1],["Davis","H",115376,2325,97460,1],["Duchesne","H",79958,4894,6094,1],["Emery","H",74375,6733,3152,1],["Garfield","H",59715,5546,1914,1],["Grand","H",65043,8283,3727,1],["Iron","H",66780,4634,17398,1],["Juab","H",105119,7670,3622,1],["Kane","H",75523,8889,2994,1],["Millard","H",74923,4564,3641,1],["Morgan","H",130206,9133,3526,1],["Piute","H",48095,5959,536,1],["Rich","H",81058,11060,868,1],["Salt Lake","H",103332,1420,313139,1],["San Juan","H",74604,12336,2201,1],["Sanpete","H",72855,2875,7951,1],["Sevier","H",76449,3768,7003,1],["Summit","H",145325,5720,13820,1],["Tooele","H",107972,3788,19579,1],["Uintah","H",78290,8026,9941,1],["Utah","H",104679,1658,165805,1],["Wasatch","H",120808,6374,11099,1],["Washington","H",84482,2768,60230,1],["Wayne","H",77708,12179,1021,1],["Weber","H",92442,2327,74920,1],["Beaver","I",69940,55534,275,0],["Box Elder","I",71641,16505,1829,1],["Cache","I",72515,6894,4037,1],["Carbon","I",52063,8409,990,1],["Daggett","I",null,null,2,0],["Davis","I",83979,5522,11041,1],["Duchesne","I",66736,13834,413,1],["Emery","I",65234,23037,187,1],["Garfield","I",91379,592,74,0],["Grand","I",107590,44795,366,1],["Iron","I",62286,16364,1708,1],["Juab","I",78715,911,133,1],["Kane","I",135038,94364,193,0],["Millard","I",64886,19734,547,1],["Morgan","I",116949,48949,85,0],["Piute","I",null,null,7,0],["Rich","I",null,null,18,0],["Salt Lake","I",80639,3090,66919,1],["San Juan","I",null,null,130,0],["Sanpete","I",60962,18897,658,1],["Sevier","I",33125,22925,298,0],["Summit","I",90364,9435,1188,1],["Tooele","I",99031,7008,3078,1],["Uintah","I",66262,13846,1009,1],["Utah","I",83831,3144,24002,1],["Wasatch","I",84017,13257,1346,1],["Washington","I",57381,9592,6198,1],["Wayne","I",null,null,67,0],["Weber","I",80459,4269,13863,1]],"stats":{"I":{"households":140661,"shown_households":139512,"counties":19,"below":17,"below_hh":136068,"pct_below":97.5313951488044},"B":{"households":11396,"shown_households":10481,"counties":5,"below":4,"below_hh":9658,"pct_below":92.14769583055052},"C":{"households":10137,"shown_households":8046,"counties":7,"below":7,"below_hh":8046,"pct_below":100.0},"E":{"households":7389,"shown_households":7058,"counties":6,"below":5,"below_hh":6883,"pct_below":97.52054406347408},"D":{"households":26740,"shown_households":25855,"counties":8,"below":2,"below_hh":1372,"pct_below":5.306517114678012},"H":{"households":895724,"shown_households":895724,"counties":29,"below":21,"below_hh":267674,"pct_below":29.88353555336242}},"total":{"shown":1086676,"below":429701,"strands":74,"left_out":27,"unpublished":73,"pct_below":39.542697179288034}};
+const $=i=>document.getElementById(i),fig=$("fig"),cv=$("c"),M=D.typical,usd=n=>"$"+Math.round(n).toLocaleString("en-US");
+const SHORT={I:"Hispanic",B:"Black",C:"Native American",E:"Pacific Islander",D:"Asian",H:"White"};
+const COM=D.rows.filter(r=>r[5]&&D.fan.includes(r[1])).map(([county,g,v,moe,hh])=>({county,g,v,moe,hh,up:v>=M}));
+// table
+const cols=[...D.fan,"G","F"],counties=[...new Set(D.rows.map(r=>r[0]))],cell=Object.fromEntries(D.rows.map(r=>[r[0]+r[1],r]));
+$("th").innerHTML="<tr><th scope=col>County</th>"+cols.map(g=>`<th scope=col>${D.names[g]}</th>`).join("")+"</tr>";
+$("tb").innerHTML=counties.map(c=>`<tr><th scope=row>${c}</th>`+cols.map(g=>{const r=cell[c+g];return r[2]==null?"<td>–</td>":`<td class="${r[5]?r[2]<M?"lo":"hi":"x"}">${usd(r[2])}<small>± ${usd(r[3])}</small></td>`}).join("")+"</tr>").join("");
+// drawing
+const rnd=s=>()=>{s|=0;s=s+0x6D2B79F5|0;let t=Math.imul(s^s>>>15,1|s);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296};
+const LOW=["122,42,48","242,107,91","250,150,118","255,214,184"],HIGH=["34,78,124","79,151,209","130,186,232","205,230,250"];
+const LO=40000,HI=155000;
+// strand ends follow the survey's margin of error: bell curve, never past the published margin
+const end=(o,r)=>{let z;do z=Math.sqrt(-2*Math.log(1-r()))*Math.cos(6.2832*r());while(Math.abs(z)>1.645);return o.v+z*o.moe/1.645};
+function fan(g,list,x0,x1,y,n,seed,alpha,lw){ // n(o) = strands for a community
+  const y0=y(M),all=[];
+  list.forEach((o,k)=>{const r=rnd(seed+k*97);for(let j=n(o);j>0;j--)all.push([o,end(o,r),r(),r(),r(),r()])});
+  const q=rnd(seed);for(let i=all.length-1;i>0;i--){const j=q()*(i+1)|0;[all[i],all[j]]=[all[j],all[i]]}
+  g.lineWidth=lw;
+  for(const[o,v,a,b,c]of all){const y1=y(v),w=x1-x0,C=o.up?HIGH:LOW;
+    g.strokeStyle=`rgba(${C[a<.3?0:a<.76?1:a<.94?2:3]},${alpha})`;
+    g.beginPath();g.moveTo(x0,y0);g.bezierCurveTo(x0+w*(.22+.3*b),y0+(y1-y0)*.04*c,x0+w*(.42+.24*c),y1,x1,y1);g.stroke()}
+  const f=g.createLinearGradient(x1-(x1-x0)*.07,0,x1,0);f.addColorStop(0,"rgba(0,0,0,0)");f.addColorStop(1,"rgba(0,0,0,.75)");
+  g.save();g.globalCompositeOperation="destination-out";g.fillStyle=f;g.fillRect(x1-(x1-x0)*.07,0,(x1-x0)*.07+1,9999);g.restore()}
+function curve(list,y,H){ // households by income level, each community spread by its margin
+  const out=new Float64Array(H);
+  for(const o of list){const s=Math.max(900,o.moe/1.645);for(let i=0;i<H;i++){const v=y.inv(i),z=(v-o.v)/s;if(z*z<16)out[i]+=o.hh/s*Math.exp(-z*z/2)}}
+  return out}
+let W,H,dpr,X0,X1,CX,CW,y,sel=null,base,peak;
+const scale=(top,bot)=>{const f=v=>top+(HI-v)/(HI-LO)*(bot-top);f.inv=p=>HI-(p-top)/(bot-top)*(HI-LO);return f};
+const layer=()=>{const c=document.createElement("canvas");c.width=cv.width;c.height=cv.height;const g=c.getContext("2d");g.scale(dpr,dpr);return[c,g]};
+const LABEL=[["H","Summit"],["H","Morgan"],["H","Davis"],["D","Salt Lake"],["H","Salt Lake"],["I","Utah"],["I","Salt Lake"],["E","Salt Lake"],["B","Salt Lake"],["I","Washington"],["C","San Juan"]];
+const count=o=>Math.max(1,Math.round(o.hh/100));
+function paint(){
+  const g=cv.getContext("2d");g.setTransform(1,0,0,1,0,0);g.clearRect(0,0,cv.width,cv.height);
+  g.globalAlpha=sel?.1:1;g.drawImage(base,0,0);g.globalAlpha=1;g.scale(dpr,dpr);
+  const list=sel?COM.filter(o=>o.g==sel):COM;
+  if(sel){const t=list.reduce((s,o)=>s+o.hh,0);fan(g,list,X0,X1,y,o=>Math.max(3,Math.round(o.hh/t*1400)),500,.4,.8)}
+  // side curve
+  const c=curve(list,y,Math.ceil(H)),m=sel?Math.max(...c):peak,y0=y(M);
+  for(const[a,b,f,s]of[[0,y0,"rgba(79,151,209,.42)","#4F97D1"],[y0,H,"rgba(242,107,91,.42)","#F26B5B"]]){
+    g.save();g.beginPath();g.rect(CX-2,a,CW+9,b-a);g.clip();g.beginPath();g.moveTo(CX,0);for(let i=0;i<c.length;i++)g.lineTo(CX+c[i]/m*CW,i);g.lineTo(CX,H);g.closePath();g.fillStyle=f;g.fill();g.strokeStyle=s;g.lineWidth=1.5;g.stroke();g.restore()}
+  g.strokeStyle="rgba(242,201,160,.8)";g.lineWidth=1.5;g.setLineDash([6,4]);g.beginPath();g.moveTo(X1+8,y0);g.lineTo(CX+CW+8,y0);g.stroke();g.setLineDash([]);
+  g.fillStyle="#fff";g.beginPath();g.arc(X0,y0,5,0,7);g.fill();
+  labels(list)}
+const add=(cls,x,yy,html)=>{const e=document.createElement("span");e.className=cls;e.style.left=x+"px";e.style.top=yy+"px";e.innerHTML=html;fig.append(e);return e};
+function labels(list){
+  fig.querySelectorAll("span").forEach(e=>e.remove());
+  add("",0,y(M)+16,`<b>${usd(M)}</b><br>the typical<br>Utah household`);
+  for(let v=40000;v<=150000;v+=10000)if(v%20000==0)add("ax",CX-10,y(v),usd(v));
+  add("",CX+10,H-24,"Number of households →").style.fontSize="13px";
+  let use=sel?[...list].sort((a,b)=>b.hh-a.hh).slice(0,7):LABEL.map(([g,c])=>COM.find(o=>o.g==g&&o.county==c));
+  use.sort((a,b)=>b.v-a.v);let p=use.map(o=>y(o.v));
+  for(let k=0;k<60;k++)for(let i=1;i<p.length;i++){const d=21-(p[i]-p[i-1]);if(d>0){p[i]+=d/2;p[i-1]-=d/2}}
+  const g=cv.getContext("2d");
+  use.forEach((o,i)=>{g.strokeStyle="rgba(169,190,208,.6)";g.lineWidth=1;g.beginPath();g.moveTo(X1+5,y(o.v));g.lineTo(X1+20,p[i]);g.stroke();
+    add("nm",X1+25,p[i],`${sel?"":SHORT[o.g]+", "}${o.county} County <b>${usd(o.v)}</b>`)});
+  const pc=sel?D.stats[sel].pct_below:D.total.pct_below,who=sel?SHORT[sel]+" households":"households",x=CX+CW+34;
+  const up=add("big",x,0,`<b>${Math.round(100-pc)}%</b>of ${who} live where their community’s typical income is <b style="display:inline;font-size:inherit">above</b> the state’s`);
+  const dn=add("big",x,0,`<b>${Math.round(pc)}%</b>live where it is <b style="display:inline;font-size:inherit">below</b>`);
+  for(const e of[up,dn])e.style.width=W-x+"px";up.style.top=y(M)-up.offsetHeight-22+"px";dn.style.top=y(M)+22+"px";
+  tip=add("tip",0,0,"")}
+let tip;
+function draw(){
+  W=fig.clientWidth;dpr=Math.min(2,devicePixelRatio||1);H=Math.max(620,W*.56);cv.width=W*dpr;cv.height=H*dpr;cv.style.height=H+"px";
+  X0=8;X1=W*.48;CX=X1+W*.29;CW=W*.075;y=scale(6,H-30);
+  let g;[base,g]=layer();fan(g,COM,X0,X1,y,count,9,.2,.7);
+  peak=Math.max(...curve(COM,y,Math.ceil(H)));paint();minis()}
+$("minis").innerHTML=[...D.fan].map(g=>{const s=D.stats[g],p=Math.round(s.pct_below);return`<button class="mini" id="m-${g}" type="button" aria-pressed="false"><b class="t">${D.names[g]}</b><canvas aria-hidden="true"></canvas><b class="p">${p}%</b><span>live where it is below<br>${s.below} of ${s.counties} counties drawn</span></button>`}).join("");
+for(const g of D.fan)$("m-"+g).onclick=()=>{sel=sel==g?null:g;for(const k of D.fan)$("m-"+k).setAttribute("aria-pressed",k==sel);paint()};
+function minis(){for(const k of D.fan){const c=$("m-"+k).querySelector("canvas"),w=c.clientWidth,h=Math.round(Math.max(150,w*.95));c.width=w*dpr;c.height=h*dpr;c.style.height=h+"px";const g=c.getContext("2d");g.scale(dpr,dpr);
+  const l=COM.filter(o=>o.g==k),t=l.reduce((s,o)=>s+o.hh,0),yy=scale(2,h-2);
+  g.strokeStyle="rgba(242,201,160,.55)";g.setLineDash([4,3]);g.beginPath();g.moveTo(4,yy(M));g.lineTo(w,yy(M));g.stroke();g.setLineDash([]);
+  fan(g,l,4,w-2,yy,o=>Math.max(2,Math.round(o.hh/t*420)),40,.42,.7);g.fillStyle="#fff";g.beginPath();g.arc(4,yy(M),3,0,7);g.fill()}}
+cv.onpointermove=e=>{const b=cv.getBoundingClientRect(),px=e.clientX-b.left,py=e.clientY-b.top;
+  const l=COM.filter(o=>!sel||o.g==sel).sort((a,c)=>Math.abs(y(a.v)-py)-Math.abs(y(c.v)-py)),o=l[0];
+  if(px<X0+W*.25||px>X1+20||Math.abs(y(o.v)-py)>14){tip.style.display="none";return}
+  tip.innerHTML=`<b>${usd(o.v)}</b> ± ${usd(o.moe)}<br>${D.names[o.g]}<br>${o.county} County, ${o.hh.toLocaleString("en-US")} households`;
+  tip.style.display="block";tip.style.left=Math.max(0,px-270)+"px";tip.style.top=Math.min(H-90,Math.max(0,py-40))+"px"};
+cv.onpointerleave=()=>tip.style.display="none";
+let last=0;const ro=new ResizeObserver(()=>{if(fig.clientWidth!=last){last=fig.clientWidth;draw()}});ro.observe(fig);
+}</script>
+<section class="band"><div class="wrap"><h2>The data behind this chart</h2>
+<p class="lede">Every figure comes from public data in the commons, with its owner credited. Open a dataset to check it or to use it yourself.</p>
+<div class="grid"><a class="card" href="datasets/us/ut/census-acs5-income-by-race-2024/index.html" data-layers="economic" data-groups="hispanic-latino american-indian-alaska-native native-hawaiian-pacific-islander black-african-american asian multiracial white-non-hispanic" data-place="US-UT" data-mode="mirror" data-text="utah counties: median household income by race and hispanic origin (acs 5-year, 2020-2024) u.s. census bureau median household income of each utah county, by race or hispanic origin of the householder. each table is repeated for 8 groups: b black, c american indian/alaska native, d asian, e native hawaiian/pacific islander, f some other race, g two or more races, h white not hispanic, i hispanic or latino. utah acs county race ethnicity economic hispanic or latino american indian and alaska native native hawaiian and pacific islander black or african american asian multiracial white, not hispanic"><span class="owner">U.S. Census Bureau</span><h3>Utah counties: median household income by race and Hispanic origin (ACS 5-year, 2020-2024)</h3><p>Median household income of each Utah county, by race or Hispanic origin of the householder.</p><div class="meta"><span class="pill in">In the corpus</span><span class="pill">Economic</span><span class="pill">2020–2024</span></div></a><a class="card" href="datasets/us/ut/census-acs5-housing-tenure-by-race-2024/index.html" data-layers="housing" data-groups="hispanic-latino american-indian-alaska-native native-hawaiian-pacific-islander black-african-american asian multiracial white-non-hispanic" data-place="US-UT" data-mode="mirror" data-text="utah counties: homeowners and renters by race and hispanic origin (acs 5-year, 2020-2024) u.s. census bureau owner-occupied and renter-occupied homes in each utah county, by race or hispanic origin of the householder. each table is repeated for 8 groups: b black, c american indian/alaska native, d asian, e native hawaiian/pacific islander, f some other race, g two or more races, h white not hispanic, i hispanic or latino. utah acs county race ethnicity housing hispanic or latino american indian and alaska native native hawaiian and pacific islander black or african american asian multiracial white, not hispanic"><span class="owner">U.S. Census Bureau</span><h3>Utah counties: homeowners and renters by race and Hispanic origin (ACS 5-year, 2020-2024)</h3><p>Owner-occupied and renter-occupied homes in each Utah county, by race or Hispanic origin of the householder.</p><div class="meta"><span class="pill in">In the corpus</span><span class="pill">Housing</span><span class="pill">2020–2024</span></div></a></div></div></section>
+<img class="print-poster" alt="" data-src="charts/income/poster.jpg">
+<script>addEventListener("load",()=>setTimeout(()=>{const i=document.querySelector(".print-poster");i.src=i.dataset.src},1500))</script>
+</main>
+<footer><div class="wrap">
+<div>
+<a class="brand" href="index.html"><svg class="wm" viewBox="595 50 835 490" style="height:96px;width:auto" role="img" aria-label="Corpus Initiative"><text transform="translate(608.3 273.7)" fill="var(--logo-ink)" style="font:262.2px 'Instrument Serif',Georgia,serif"><tspan x="0" y="0">Corpus</tspan><tspan x="0" y="207.8">Initiative</tspan></text></svg></a>
+<p style="margin-top:14px">No community lost in the average. An open data commons for underrepresented communities.</p>
+<div class="support">Supported by <a href="https://fisga.co" aria-label="Fisga"><span class="logo-slot has-img logo-fisga" style="width:92px;height:28px"><img src="assets/img/logo-fisga.svg" alt="Fisga logo for the &#x27;Supported by&#x27; line"></span></a></div>
+</div>
+<div><h4>Explore</h4><ul><li><a href="utah-averages.html">What Utah’s averages hide</a></li><li><a href="charts.html">Charts</a></li><li><a href="data.html">Data catalog</a></li><li><a href="sources.html">Sources and partners</a></li><li><a href="about.html#how-to-cite">How to cite</a></li></ul></div>
+<div><h4>Organization</h4><ul><li><a href="about.html">About</a></li><li><a href="people.html">People</a></li><li><a href="share.html">Share your data</a></li><li><a href="mailto:ed@fisga.co">ed@fisga.co</a></li></ul></div>
+<div><h4>For machines</h4><ul><li><a href="catalog/catalog.json">catalog.json</a></li><li><a href="catalog/catalog.csv">catalog.csv</a></li><li><a href="catalog/dcat.jsonld">DCAT catalog</a></li><li><a href="llms.txt">llms.txt</a></li><li><a href="sitemap.xml">sitemap.xml</a></li></ul></div>
+<div class="legal"><span>Our text and metadata: CC BY 4.0. Each dataset keeps its owner’s license.</span><span>This product uses the Census Bureau Data API but is not endorsed or certified by the Census Bureau.</span></div>
+</div></footer>
+<script src="assets/site.js?v=010f4a8d"></script>
+</body>
+</html>

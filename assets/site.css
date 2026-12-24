@@ -361,6 +361,15 @@ footer .legal{grid-column:1/-1;border-top:1px solid #2B4256;padding-top:20px;dis
 .poster .chart .scan{width:232px}
 .poster .chart .scan svg{display:block;width:100%;height:auto}
 .poster .chart .ask .scan p{font-size:18px;line-height:1.35;margin-top:14px}
+/* sharing (tools/charts.py) */
+.chart header>.quick{margin:0;align-self:end}
+.sharing .wrap{display:grid;grid-template-columns:minmax(0,340px) minmax(0,1fr);gap:32px 64px;align-items:center}
+.sharing video{display:block;width:100%;height:auto;aspect-ratio:4/5;border-radius:12px;background:#0A1524}
+.sharing.plain .wrap{grid-template-columns:minmax(0,1fr)}
+.sharing .credit-line{margin:22px 0 0;padding-left:16px;border-left:3px solid var(--coral);font-size:16px;line-height:1.5;max-width:62ch;overflow-wrap:anywhere}
+.sharing details{margin-top:22px;max-width:62ch}.sharing summary{cursor:pointer;font-weight:500;padding:10px 0}.sharing details p{margin:14px 0}
+.sharing blockquote{margin:8px 0 0;padding:20px 24px;border-radius:12px;background:var(--cielo);color:#16283A;max-width:62ch;overflow-wrap:anywhere;white-space:pre-line}
+@media(max-width:800px){.sharing .wrap{grid-template-columns:minmax(0,1fr)}.sharing video{max-width:340px}}
 .chart-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:40px 28px;margin-top:36px}
 .chart-card{text-decoration:none;color:var(--ink)}
 .chart-card img{width:100%;height:auto;border-radius:12px}

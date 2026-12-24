@@ -7,6 +7,20 @@
   const rm = matchMedia('(prefers-reduced-motion: reduce)');
   $$('video.bgvid').forEach(v => { const set = () => { if (rm.matches) { v.removeAttribute('autoplay'); v.pause(); v.currentTime = 0; } else { v.play().catch(() => {}); } }; set(); rm.addEventListener?.('change', set); });
 
+  // Share on LinkedIn (tools/charts.py). Its app drops suggested text, so phones get it on the clipboard instead.
+  $$('[data-linkedin]').forEach(a => {
+    const text = a.dataset.linkedin, phone = matchMedia('(pointer:coarse)').matches, how = $('#share-how');
+    if (phone && how) how.textContent = 'The LinkedIn button copies a suggested text and opens LinkedIn with the link. Paste the text into your post. You can also copy the link or the citation, so the source is credited.';
+    if (!phone) a.href = 'https://www.linkedin.com/feed/?shareActive=true&text=' + encodeURIComponent(text);
+    else a.addEventListener('click', () => {
+      if (navigator.clipboard) navigator.clipboard.writeText(text).then(() => { a.textContent = 'Text copied, paste it in'; }, () => {});
+    });
+  });
+  // The share animation plays only while it can be seen
+  $$('.sharing video').forEach(v => {
+    if (matchMedia('(prefers-reduced-motion:reduce)').matches) return;
+    new IntersectionObserver(([e]) => { if (e.isIntersecting) v.play().catch(() => {}); else v.pause(); }, { threshold: .4 }).observe(v);
+  });
   // Copy buttons: <button data-copy="#id">
   $$('[data-copy]').forEach(b => b.addEventListener('click', async () => {
     const src = $(b.dataset.copy); if (!src) return;

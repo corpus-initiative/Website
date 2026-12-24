@@ -229,7 +229,8 @@ async function read(){const[y,q]=await Promise.all(["years","places"].map(async 
   Y=y}
 function options(){const e=$("place"),st=F&&(F.kind=="state"||F.kind=="city")?F.state:null,o=p=>`<option value="${PL.indexOf(p)}"${p==F?" selected":""}>${p.name}</option>`,A=n=>PL.filter(n);
   e.innerHTML=`<option value="">Pick one</option>`+Object.keys(STN).filter(a=>!st||a==st).map(a=>`<optgroup label="${STN[a]}">${A(p=>p.kind=="city"&&p.state==a).map(o).join("")}</optgroup>`).join("")+`<optgroup label="Reservations">${A(p=>p.kind=="land").map(o).join("")}</optgroup>`}
-async function pick(p){await load();stop();F=typeof p=="string"?PL.find(q=>q.kind=="state"&&q.name==p)||null:p;T=F?T??2020:null;if(F&&sel=="multi")sel="all";$("year").value=T??2020;$("tip").style.display="none";options();paint()}
+async function pick(p){stop();await load(); // stop first, so a play pressed while loading still runs
+  F=typeof p=="string"?PL.find(q=>q.kind=="state"&&q.name==p)||null:p;T=F?T??2020:null;if(F&&sel=="multi")sel="all";$("year").value=T??2020;$("tip").style.display="none";options();paint()}
 for(const b of document.querySelectorAll(".pick button"))b.onclick=()=>pick(b.dataset.p);
 $("place").onfocus=$("place").onpointerenter=async()=>{if($("place").options.length<2){await load();options()}};
 $("place").onchange=e=>pick(e.target.value?PL[e.target.value]:F&&F.kind=="city"?STN[F.state]:"");

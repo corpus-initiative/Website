@@ -145,7 +145,7 @@ us-wy-nces-ccd,district,5601420,Big Horn County School District #1,All grades,Al
 us-wy-nces-ccd,district,5601420,Big Horn County School District #1,All grades,All,Hispanic/Latino,174,
 us-wy-nces-ccd,district,5601420,Big Horn County School District #1,All grades,All,Native Hawaiian or Other Pacific Islander,0,
 us-wy-nces-ccd,district,5601420,Big Horn County School District #1,All grades,All,Not Specified,0,
-us-wy-nces-ccd,district,5601420,Big Horn County School District #1,All grades,All,Two or more races,40,
+us-wy-nces-ccd,district,5601420,Big Horn County School District #1,All grades,All,Two or more races,,Left out so that a count of 1 to 4 cannot be worked out
 us-wy-nces-ccd,district,5601420,Big Horn County School District #1,All grades,All,White,1009,
 us-wy-nces-ccd,district,5601460,Big Horn County School District #2,All grades,All,All students,708,
 us-wy-nces-ccd,district,5601460,Big Horn County School District #2,All grades,All,American Indian or Alaska Native,5,
@@ -154,7 +154,7 @@ us-wy-nces-ccd,district,5601460,Big Horn County School District #2,All grades,Al
 us-wy-nces-ccd,district,5601460,Big Horn County School District #2,All grades,All,Hispanic/Latino,87,
 us-wy-nces-ccd,district,5601460,Big Horn County School District #2,All grades,All,Native Hawaiian or Other Pacific Islander,0,
 us-wy-nces-ccd,district,5601460,Big Horn County School District #2,All grades,All,Not Specified,0,
-us-wy-nces-ccd,district,5601460,Big Horn County School District #2,All grades,All,Two or more races,11,
+us-wy-nces-ccd,district,5601460,Big Horn County School District #2,All grades,All,Two or more races,,Left out so that a count of 1 to 4 cannot be worked out
 us-wy-nces-ccd,district,5601460,Big Horn County School District #2,All grades,All,White,597,
 us-wy-nces-ccd,district,5603170,Big Horn County School District #3,All grades,All,All students,447,
 us-wy-nces-ccd,district,5603170,Big Horn County School District #3,All grades,All,American Indian or Alaska Native,,1 to 4 students: exact count left out to protect them
@@ -172,7 +172,7 @@ us-wy-nces-ccd,district,5601090,Big Horn County School District #4,All grades,Al
 us-wy-nces-ccd,district,5601090,Big Horn County School District #4,All grades,All,Hispanic/Latino,26,
 us-wy-nces-ccd,district,5601090,Big Horn County School District #4,All grades,All,Native Hawaiian or Other Pacific Islander,0,
 us-wy-nces-ccd,district,5601090,Big Horn County School District #4,All grades,All,Not Specified,0,
-us-wy-nces-ccd,district,5601090,Big Horn County School District #4,All grades,All,Two or more races,8,
+us-wy-nces-ccd,district,5601090,Big Horn County School District #4,All grades,All,Two or more races,,Left out so that a count of 1 to 4 cannot be worked out
 us-wy-nces-ccd,district,5601090,Big Horn County School District #4,All grades,All,White,216,
 us-wy-nces-ccd,district,5601470,Campbell County School District #1,All grades,All,All students,8459,
 us-wy-nces-ccd,district,5601470,Campbell County School District #1,All grades,All,American Indian or Alaska Native,130,
@@ -190,7 +190,7 @@ us-wy-nces-ccd,district,5601030,Carbon County School District #1,All grades,All,
 us-wy-nces-ccd,district,5601030,Carbon County School District #1,All grades,All,Hispanic/Latino,567,
 us-wy-nces-ccd,district,5601030,Carbon County School District #1,All grades,All,Native Hawaiian or Other Pacific Islander,,1 to 4 students: exact count left out to protect them
 us-wy-nces-ccd,district,5601030,Carbon County School District #1,All grades,All,Not Specified,0,
-us-wy-nces-ccd,district,5601030,Carbon County School District #1,All grades,All,Two or more races,44,
+us-wy-nces-ccd,district,5601030,Carbon County School District #1,All grades,All,Two or more races,,Left out so that a count of 1 to 4 cannot be worked out
 us-wy-nces-ccd,district,5601030,Carbon County School District #1,All grades,All,White,979,
 us-wy-nces-ccd,district,5601700,Carbon County School District #2,All grades,All,All students,573,
 us-wy-nces-ccd,district,5601700,Carbon County School District #2,All grades,All,American Indian or Alaska Native,,1 to 4 students: exact count left out to protect them
@@ -226,7 +226,7 @@ us-wy-nces-ccd,district,5602140,Converse County School District #1,All grades,Al
 us-wy-nces-ccd,district,5602140,Converse County School District #1,All grades,All,Hispanic/Latino,224,
 us-wy-nces-ccd,district,5602140,Converse County School District #1,All grades,All,Native Hawaiian or Other Pacific Islander,0,
 us-wy-nces-ccd,district,5602140,Converse County School District #1,All grades,All,Not Specified,0,
-us-wy-nces-ccd,district,5602140,Converse County School District #1,All grades,All,Two or more races,50,
+us-wy-nces-ccd,district,5602140,Converse County School District #1,All grades,All,Two or more races,,Left out so that a count of 1 to 4 cannot be worked out
 us-wy-nces-ccd,district,5602140,Converse County School District #1,All grades,All,White,1342,
 us-wy-nces-ccd,district,5602150,Converse County School District #2,All grades,All,All students,634,
 us-wy-nces-ccd,district,5602150,Converse County School District #2,All grades,All,American Indian or Alaska Native,9,
@@ -235,7 +235,7 @@ us-wy-nces-ccd,district,5602150,Converse County School District #2,All grades,Al
 us-wy-nces-ccd,district,5602150,Converse County School District #2,All grades,All,Hispanic/Latino,32,
 us-wy-nces-ccd,district,5602150,Converse County School District #2,All grades,All,Native Hawaiian or Other Pacific Islander,0,
 us-wy-nces-ccd,district,5602150,Converse County School District #2,All grades,All,Not Specified,0,
-us-wy-nces-ccd,district,5602150,Converse County School District #2,All grades,All,Two or more races,8,
+us-wy-nces-ccd,district,5602150,Converse County School District #2,All grades,All,Two or more races,,Left out so that a count of 1 to 4 cannot be worked out
 us-wy-nces-ccd,district,5602150,Converse County School District #2,All grades,All,White,582,
 us-wy-nces-ccd,district,5602370,Crook County School District #1,All grades,All,All students,1203,
 us-wy-nces-ccd,district,5602370,Crook County School District #1,All grades,All,American Indian or Alaska Native,6,
@@ -244,7 +244,7 @@ us-wy-nces-ccd,district,5602370,Crook County School District #1,All grades,All,B
 us-wy-nces-ccd,district,5602370,Crook County School District #1,All grades,All,Hispanic/Latino,35,
 us-wy-nces-ccd,district,5602370,Crook County School District #1,All grades,All,Native Hawaiian or Other Pacific Islander,0,
 us-wy-nces-ccd,district,5602370,Crook County School District #1,All grades,All,Not Specified,0,
-us-wy-nces-ccd,district,5602370,Crook County School District #1,All grades,All,Two or more races,21,
+us-wy-nces-ccd,district,5602370,Crook County School District #1,All grades,All,Two or more races,,Left out so that a count of 1 to 4 cannot be worked out
 us-wy-nces-ccd,district,5602370,Crook County School District #1,All grades,All,White,1139,
 us-wy-nces-ccd,district,5602870,Fremont County School District # 1,All grades,All,All students,1566,
 us-wy-nces-ccd,district,5602870,Fremont County School District # 1,All grades,All,American Indian or Alaska Native,142,
@@ -271,7 +271,7 @@ us-wy-nces-ccd,district,5602830,Fremont County School District # 6,All grades,Al
 us-wy-nces-ccd,district,5602830,Fremont County School District # 6,All grades,All,Hispanic/Latino,20,
 us-wy-nces-ccd,district,5602830,Fremont County School District # 6,All grades,All,Native Hawaiian or Other Pacific Islander,,1 to 4 students: exact count left out to protect them
 us-wy-nces-ccd,district,5602830,Fremont County School District # 6,All grades,All,Not Specified,0,
-us-wy-nces-ccd,district,5602830,Fremont County School District # 6,All grades,All,Two or more races,33,
+us-wy-nces-ccd,district,5602830,Fremont County School District # 6,All grades,All,Two or more races,,Left out so that a count of 1 to 4 cannot be worked out
 us-wy-nces-ccd,district,5602830,Fremont County School District # 6,All grades,All,White,215,
 us-wy-nces-ccd,district,5604450,Fremont County School District #14,All grades,All,All students,573,
 us-wy-nces-ccd,district,5604450,Fremont County School District #14,All grades,All,American Indian or Alaska Native,556,
@@ -280,7 +280,7 @@ us-wy-nces-ccd,district,5604450,Fremont County School District #14,All grades,Al
 us-wy-nces-ccd,district,5604450,Fremont County School District #14,All grades,All,Hispanic/Latino,9,
 us-wy-nces-ccd,district,5604450,Fremont County School District #14,All grades,All,Native Hawaiian or Other Pacific Islander,,1 to 4 students: exact count left out to protect them
 us-wy-nces-ccd,district,5604450,Fremont County School District #14,All grades,All,Not Specified,0,
-us-wy-nces-ccd,district,5604450,Fremont County School District #14,All grades,All,Two or more races,6,
+us-wy-nces-ccd,district,5604450,Fremont County School District #14,All grades,All,Two or more races,,Left out so that a count of 1 to 4 cannot be worked out
 us-wy-nces-ccd,district,5604450,Fremont County School District #14,All grades,All,White,,1 to 4 students: exact count left out to protect them
 us-wy-nces-ccd,district,5602820,Fremont County School District #21,All grades,All,All students,413,
 us-wy-nces-ccd,district,5602820,Fremont County School District #21,All grades,All,American Indian or Alaska Native,395,
@@ -290,7 +290,7 @@ us-wy-nces-ccd,district,5602820,Fremont County School District #21,All grades,Al
 us-wy-nces-ccd,district,5602820,Fremont County School District #21,All grades,All,Native Hawaiian or Other Pacific Islander,0,
 us-wy-nces-ccd,district,5602820,Fremont County School District #21,All grades,All,Not Specified,0,
 us-wy-nces-ccd,district,5602820,Fremont County School District #21,All grades,All,Two or more races,,1 to 4 students: exact count left out to protect them
-us-wy-nces-ccd,district,5602820,Fremont County School District #21,All grades,All,White,8,
+us-wy-nces-ccd,district,5602820,Fremont County School District #21,All grades,All,White,,Left out so that a count of 1 to 4 cannot be worked out
 us-wy-nces-ccd,district,5605700,Fremont County School District #24,All grades,All,All students,387,
 us-wy-nces-ccd,district,5605700,Fremont County School District #24,All grades,All,American Indian or Alaska Native,10,
 us-wy-nces-ccd,district,5605700,Fremont County School District #24,All grades,All,Asian,0,
@@ -298,7 +298,7 @@ us-wy-nces-ccd,district,5605700,Fremont County School District #24,All grades,Al
 us-wy-nces-ccd,district,5605700,Fremont County School District #24,All grades,All,Hispanic/Latino,33,
 us-wy-nces-ccd,district,5605700,Fremont County School District #24,All grades,All,Native Hawaiian or Other Pacific Islander,0,
 us-wy-nces-ccd,district,5605700,Fremont County School District #24,All grades,All,Not Specified,0,
-us-wy-nces-ccd,district,5605700,Fremont County School District #24,All grades,All,Two or more races,20,
+us-wy-nces-ccd,district,5605700,Fremont County School District #24,All grades,All,Two or more races,,Left out so that a count of 1 to 4 cannot be worked out
 us-wy-nces-ccd,district,5605700,Fremont County School District #24,All grades,All,White,321,
 us-wy-nces-ccd,district,5605220,Fremont County School District #25,All grades,All,All students,2354,
 us-wy-nces-ccd,district,5605220,Fremont County School District #25,All grades,All,American Indian or Alaska Native,494,
@@ -307,7 +307,7 @@ us-wy-nces-ccd,district,5605220,Fremont County School District #25,All grades,Al
 us-wy-nces-ccd,district,5605220,Fremont County School District #25,All grades,All,Hispanic/Latino,269,
 us-wy-nces-ccd,district,5605220,Fremont County School District #25,All grades,All,Native Hawaiian or Other Pacific Islander,,1 to 4 students: exact count left out to protect them
 us-wy-nces-ccd,district,5605220,Fremont County School District #25,All grades,All,Not Specified,0,
-us-wy-nces-ccd,district,5605220,Fremont County School District #25,All grades,All,Two or more races,173,
+us-wy-nces-ccd,district,5605220,Fremont County School District #25,All grades,All,Two or more races,,Left out so that a count of 1 to 4 cannot be worked out
 us-wy-nces-ccd,district,5605220,Fremont County School District #25,All grades,All,White,1392,
 us-wy-nces-ccd,district,5600960,Fremont County School District #38,All grades,All,All students,446,
 us-wy-nces-ccd,district,5600960,Fremont County School District #38,All grades,All,American Indian or Alaska Native,401,
@@ -370,7 +370,7 @@ us-wy-nces-ccd,district,5604030,Lincoln County School District #1,All grades,All
 us-wy-nces-ccd,district,5604030,Lincoln County School District #1,All grades,All,Hispanic/Latino,49,
 us-wy-nces-ccd,district,5604030,Lincoln County School District #1,All grades,All,Native Hawaiian or Other Pacific Islander,0,
 us-wy-nces-ccd,district,5604030,Lincoln County School District #1,All grades,All,Not Specified,0,
-us-wy-nces-ccd,district,5604030,Lincoln County School District #1,All grades,All,Two or more races,20,
+us-wy-nces-ccd,district,5604030,Lincoln County School District #1,All grades,All,Two or more races,,Left out so that a count of 1 to 4 cannot be worked out
 us-wy-nces-ccd,district,5604030,Lincoln County School District #1,All grades,All,White,558,
 us-wy-nces-ccd,district,5604060,Lincoln County School District #2,All grades,All,All students,2924,
 us-wy-nces-ccd,district,5604060,Lincoln County School District #2,All grades,All,American Indian or Alaska Native,17,
@@ -424,7 +424,7 @@ us-wy-nces-ccd,district,5605160,Park County School District # 1,All grades,All,B
 us-wy-nces-ccd,district,5605160,Park County School District # 1,All grades,All,Hispanic/Latino,233,
 us-wy-nces-ccd,district,5605160,Park County School District # 1,All grades,All,Native Hawaiian or Other Pacific Islander,,1 to 4 students: exact count left out to protect them
 us-wy-nces-ccd,district,5605160,Park County School District # 1,All grades,All,Not Specified,0,
-us-wy-nces-ccd,district,5605160,Park County School District # 1,All grades,All,Two or more races,70,
+us-wy-nces-ccd,district,5605160,Park County School District # 1,All grades,All,Two or more races,,Left out so that a count of 1 to 4 cannot be worked out
 us-wy-nces-ccd,district,5605160,Park County School District # 1,All grades,All,White,1454,
 us-wy-nces-ccd,district,5602070,Park County School District # 6,All grades,All,All students,2008,
 us-wy-nces-ccd,district,5602070,Park County School District # 6,All grades,All,American Indian or Alaska Native,6,
@@ -433,7 +433,7 @@ us-wy-nces-ccd,district,5602070,Park County School District # 6,All grades,All,B
 us-wy-nces-ccd,district,5602070,Park County School District # 6,All grades,All,Hispanic/Latino,144,
 us-wy-nces-ccd,district,5602070,Park County School District # 6,All grades,All,Native Hawaiian or Other Pacific Islander,,1 to 4 students: exact count left out to protect them
 us-wy-nces-ccd,district,5602070,Park County School District # 6,All grades,All,Not Specified,0,
-us-wy-nces-ccd,district,5602070,Park County School District # 6,All grades,All,Two or more races,65,
+us-wy-nces-ccd,district,5602070,Park County School District # 6,All grades,All,Two or more races,,Left out so that a count of 1 to 4 cannot be worked out
 us-wy-nces-ccd,district,5602070,Park County School District # 6,All grades,All,White,1765,
 us-wy-nces-ccd,district,5604380,Park County School District #16,All grades,All,All students,98,
 us-wy-nces-ccd,district,5604380,Park County School District #16,All grades,All,American Indian or Alaska Native,0,
@@ -505,7 +505,7 @@ us-wy-nces-ccd,district,5605690,Sheridan County School District #1,All grades,Al
 us-wy-nces-ccd,district,5605690,Sheridan County School District #1,All grades,All,Hispanic/Latino,51,
 us-wy-nces-ccd,district,5605690,Sheridan County School District #1,All grades,All,Native Hawaiian or Other Pacific Islander,,1 to 4 students: exact count left out to protect them
 us-wy-nces-ccd,district,5605690,Sheridan County School District #1,All grades,All,Not Specified,0,
-us-wy-nces-ccd,district,5605690,Sheridan County School District #1,All grades,All,Two or more races,57,
+us-wy-nces-ccd,district,5605690,Sheridan County School District #1,All grades,All,Two or more races,,Left out so that a count of 1 to 4 cannot be worked out
 us-wy-nces-ccd,district,5605690,Sheridan County School District #1,All grades,All,White,1091,
 us-wy-nces-ccd,district,5605695,Sheridan County School District #2,All grades,All,All students,3454,
 us-wy-nces-ccd,district,5605695,Sheridan County School District #2,All grades,All,American Indian or Alaska Native,36,
@@ -514,7 +514,7 @@ us-wy-nces-ccd,district,5605695,Sheridan County School District #2,All grades,Al
 us-wy-nces-ccd,district,5605695,Sheridan County School District #2,All grades,All,Hispanic/Latino,326,
 us-wy-nces-ccd,district,5605695,Sheridan County School District #2,All grades,All,Native Hawaiian or Other Pacific Islander,,1 to 4 students: exact count left out to protect them
 us-wy-nces-ccd,district,5605695,Sheridan County School District #2,All grades,All,Not Specified,0,
-us-wy-nces-ccd,district,5605695,Sheridan County School District #2,All grades,All,Two or more races,127,
+us-wy-nces-ccd,district,5605695,Sheridan County School District #2,All grades,All,Two or more races,,Left out so that a count of 1 to 4 cannot be worked out
 us-wy-nces-ccd,district,5605695,Sheridan County School District #2,All grades,All,White,2930,
 us-wy-nces-ccd,district,5605680,Sheridan County School District #3,All grades,All,All students,86,
 us-wy-nces-ccd,district,5605680,Sheridan County School District #3,All grades,All,American Indian or Alaska Native,0,
@@ -524,7 +524,7 @@ us-wy-nces-ccd,district,5605680,Sheridan County School District #3,All grades,Al
 us-wy-nces-ccd,district,5605680,Sheridan County School District #3,All grades,All,Native Hawaiian or Other Pacific Islander,0,
 us-wy-nces-ccd,district,5605680,Sheridan County School District #3,All grades,All,Not Specified,0,
 us-wy-nces-ccd,district,5605680,Sheridan County School District #3,All grades,All,Two or more races,0,
-us-wy-nces-ccd,district,5605680,Sheridan County School District #3,All grades,All,White,78,
+us-wy-nces-ccd,district,5605680,Sheridan County School District #3,All grades,All,White,,Left out so that a count of 1 to 4 cannot be worked out
 us-wy-nces-ccd,district,5604860,Sublette County School District #1,All grades,All,All students,1032,
 us-wy-nces-ccd,district,5604860,Sublette County School District #1,All grades,All,American Indian or Alaska Native,7,
 us-wy-nces-ccd,district,5604860,Sublette County School District #1,All grades,All,Asian,6,
@@ -532,7 +532,7 @@ us-wy-nces-ccd,district,5604860,Sublette County School District #1,All grades,Al
 us-wy-nces-ccd,district,5604860,Sublette County School District #1,All grades,All,Hispanic/Latino,133,
 us-wy-nces-ccd,district,5604860,Sublette County School District #1,All grades,All,Native Hawaiian or Other Pacific Islander,0,
 us-wy-nces-ccd,district,5604860,Sublette County School District #1,All grades,All,Not Specified,0,
-us-wy-nces-ccd,district,5604860,Sublette County School District #1,All grades,All,Two or more races,23,
+us-wy-nces-ccd,district,5604860,Sublette County School District #1,All grades,All,Two or more races,,Left out so that a count of 1 to 4 cannot be worked out
 us-wy-nces-ccd,district,5604860,Sublette County School District #1,All grades,All,White,862,
 us-wy-nces-ccd,district,5601260,Sublette County School District #9,All grades,All,All students,431,
 us-wy-nces-ccd,district,5601260,Sublette County School District #9,All grades,All,American Indian or Alaska Native,,1 to 4 students: exact count left out to protect them
@@ -568,7 +568,7 @@ us-wy-nces-ccd,district,5605830,Teton County School District #1,All grades,All,B
 us-wy-nces-ccd,district,5605830,Teton County School District #1,All grades,All,Hispanic/Latino,932,
 us-wy-nces-ccd,district,5605830,Teton County School District #1,All grades,All,Native Hawaiian or Other Pacific Islander,0,
 us-wy-nces-ccd,district,5605830,Teton County School District #1,All grades,All,Not Specified,0,
-us-wy-nces-ccd,district,5605830,Teton County School District #1,All grades,All,Two or more races,108,
+us-wy-nces-ccd,district,5605830,Teton County School District #1,All grades,All,Two or more races,,Left out so that a count of 1 to 4 cannot be worked out
 us-wy-nces-ccd,district,5605830,Teton County School District #1,All grades,All,White,1754,
 us-wy-nces-ccd,district,5602760,Uinta County School District #1,All grades,All,All students,2612,
 us-wy-nces-ccd,district,5602760,Uinta County School District #1,All grades,All,American Indian or Alaska Native,6,
@@ -586,7 +586,7 @@ us-wy-nces-ccd,district,5604500,Uinta County School District #4,All grades,All,B
 us-wy-nces-ccd,district,5604500,Uinta County School District #4,All grades,All,Hispanic/Latino,33,
 us-wy-nces-ccd,district,5604500,Uinta County School District #4,All grades,All,Native Hawaiian or Other Pacific Islander,,1 to 4 students: exact count left out to protect them
 us-wy-nces-ccd,district,5604500,Uinta County School District #4,All grades,All,Not Specified,0,
-us-wy-nces-ccd,district,5604500,Uinta County School District #4,All grades,All,Two or more races,17,
+us-wy-nces-ccd,district,5604500,Uinta County School District #4,All grades,All,Two or more races,,Left out so that a count of 1 to 4 cannot be worked out
 us-wy-nces-ccd,district,5604500,Uinta County School District #4,All grades,All,White,626,
 us-wy-nces-ccd,district,5604260,Uinta County School District #6,All grades,All,All students,724,
 us-wy-nces-ccd,district,5604260,Uinta County School District #6,All grades,All,American Indian or Alaska Native,0,
@@ -595,7 +595,7 @@ us-wy-nces-ccd,district,5604260,Uinta County School District #6,All grades,All,B
 us-wy-nces-ccd,district,5604260,Uinta County School District #6,All grades,All,Hispanic/Latino,43,
 us-wy-nces-ccd,district,5604260,Uinta County School District #6,All grades,All,Native Hawaiian or Other Pacific Islander,,1 to 4 students: exact count left out to protect them
 us-wy-nces-ccd,district,5604260,Uinta County School District #6,All grades,All,Not Specified,0,
-us-wy-nces-ccd,district,5604260,Uinta County School District #6,All grades,All,Two or more races,12,
+us-wy-nces-ccd,district,5604260,Uinta County School District #6,All grades,All,Two or more races,,Left out so that a count of 1 to 4 cannot be worked out
 us-wy-nces-ccd,district,5604260,Uinta County School District #6,All grades,All,White,661,
 us-wy-nces-ccd,district,5606240,Washakie County School District #1,All grades,All,All students,1092,
 us-wy-nces-ccd,district,5606240,Washakie County School District #1,All grades,All,American Indian or Alaska Native,15,
@@ -649,7 +649,7 @@ us-wy-nces-ccd,district,5680258,Wyoming Classical Academy,All grades,All,Black o
 us-wy-nces-ccd,district,5680258,Wyoming Classical Academy,All grades,All,Hispanic/Latino,26,
 us-wy-nces-ccd,district,5680258,Wyoming Classical Academy,All grades,All,Native Hawaiian or Other Pacific Islander,,1 to 4 students: exact count left out to protect them
 us-wy-nces-ccd,district,5680258,Wyoming Classical Academy,All grades,All,Not Specified,0,
-us-wy-nces-ccd,district,5680258,Wyoming Classical Academy,All grades,All,Two or more races,14,
+us-wy-nces-ccd,district,5680258,Wyoming Classical Academy,All grades,All,Two or more races,,Left out so that a count of 1 to 4 cannot be worked out
 us-wy-nces-ccd,district,5680258,Wyoming Classical Academy,All grades,All,White,246,
 us-wy-nces-ccd,district,5680251,Wyoming Department of Family Services,All grades,All,All students,0,
 us-wy-nces-ccd,district,5680251,Wyoming Department of Family Services,All grades,All,American Indian or Alaska Native,0,

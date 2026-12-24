@@ -53,7 +53,7 @@ source_url: https://ffiec.cfpb.gov/data-publication/
 citation:
   text: Federal Financial Institutions Examination Council. Home Mortgage Disclosure Act (HMDA) Public Data, Idaho, 2025.
     Retrieved {retrieved} from https://ffiec.cfpb.gov/data-browser/
-  retrieved: "2026-12-22"
+  retrieved: "2026-12-24"
 caveats:
 - A higher denial rate does not prove discrimination by itself. These figures do not account for income, debt, credit history or
   the size of the loan.
@@ -62,7 +62,8 @@ caveats:
 - Manufactured homes are included on purpose, because they are common in rural and tribal communities. Their denial rates are
   higher, so these rates are higher than reports that leave them out.
 - Denial rate is applications denied, divided by all applications the lender decided. It is left blank under 30 applications.
-- To protect applicants, counts of 1 to 4 are left blank with a note.
+- To protect applicants, counts of 1 to 4 are left blank with a note. Some larger figures next to them are blank too, so that a small count cannot be worked out by subtraction.
+- More than one race or ethnicity joins couples of different backgrounds with multiracial applicants.
 - Hispanic or Latino applicants are counted once, under that group, whatever their race. Many applications do not report race
   or ethnicity; they are counted as their own group.
 keywords:

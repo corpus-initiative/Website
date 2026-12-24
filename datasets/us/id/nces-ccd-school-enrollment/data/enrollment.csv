@@ -235,7 +235,7 @@ us-id-nces-ccd,district,1600300,BLAINE COUNTY DISTRICT,All grades,All,Black or A
 us-id-nces-ccd,district,1600300,BLAINE COUNTY DISTRICT,All grades,All,Hispanic/Latino,1517,
 us-id-nces-ccd,district,1600300,BLAINE COUNTY DISTRICT,All grades,All,Native Hawaiian or Other Pacific Islander,5,
 us-id-nces-ccd,district,1600300,BLAINE COUNTY DISTRICT,All grades,All,Not Specified,0,
-us-id-nces-ccd,district,1600300,BLAINE COUNTY DISTRICT,All grades,All,Two or more races,69,
+us-id-nces-ccd,district,1600300,BLAINE COUNTY DISTRICT,All grades,All,Two or more races,,Left out so that a count of 1 to 4 cannot be worked out
 us-id-nces-ccd,district,1600300,BLAINE COUNTY DISTRICT,All grades,All,White,1490,
 us-id-nces-ccd,district,1600330,BLISS JOINT DISTRICT,All grades,All,All students,110,
 us-id-nces-ccd,district,1600330,BLISS JOINT DISTRICT,All grades,All,American Indian or Alaska Native,0,
@@ -280,7 +280,7 @@ us-id-nces-ccd,district,1600450,BRUNEAU-GRAND VIEW JOINT SCHOOL DISTRICT,All gra
 us-id-nces-ccd,district,1600450,BRUNEAU-GRAND VIEW JOINT SCHOOL DISTRICT,All grades,All,Hispanic/Latino,80,
 us-id-nces-ccd,district,1600450,BRUNEAU-GRAND VIEW JOINT SCHOOL DISTRICT,All grades,All,Native Hawaiian or Other Pacific Islander,0,
 us-id-nces-ccd,district,1600450,BRUNEAU-GRAND VIEW JOINT SCHOOL DISTRICT,All grades,All,Not Specified,0,
-us-id-nces-ccd,district,1600450,BRUNEAU-GRAND VIEW JOINT SCHOOL DISTRICT,All grades,All,Two or more races,13,
+us-id-nces-ccd,district,1600450,BRUNEAU-GRAND VIEW JOINT SCHOOL DISTRICT,All grades,All,Two or more races,,Left out so that a count of 1 to 4 cannot be worked out
 us-id-nces-ccd,district,1600450,BRUNEAU-GRAND VIEW JOINT SCHOOL DISTRICT,All grades,All,White,166,
 us-id-nces-ccd,district,1600480,BUHL JOINT DISTRICT,All grades,All,All students,1198,
 us-id-nces-ccd,district,1600480,BUHL JOINT DISTRICT,All grades,All,American Indian or Alaska Native,,1 to 4 students: exact count left out to protect them
@@ -326,7 +326,7 @@ us-id-nces-ccd,district,1600570,CAMBRIDGE JOINT DISTRICT,All grades,All,Hispanic
 us-id-nces-ccd,district,1600570,CAMBRIDGE JOINT DISTRICT,All grades,All,Native Hawaiian or Other Pacific Islander,0,
 us-id-nces-ccd,district,1600570,CAMBRIDGE JOINT DISTRICT,All grades,All,Not Specified,0,
 us-id-nces-ccd,district,1600570,CAMBRIDGE JOINT DISTRICT,All grades,All,Two or more races,,1 to 4 students: exact count left out to protect them
-us-id-nces-ccd,district,1600570,CAMBRIDGE JOINT DISTRICT,All grades,All,White,147,
+us-id-nces-ccd,district,1600570,CAMBRIDGE JOINT DISTRICT,All grades,All,White,,Left out so that a count of 1 to 4 cannot be worked out
 us-id-nces-ccd,district,1600152,CANYON-OWYHEE SCHOOL SERVICE AGENCY (COSSA),All grades,All,All students,79,
 us-id-nces-ccd,district,1600152,CANYON-OWYHEE SCHOOL SERVICE AGENCY (COSSA),All grades,All,American Indian or Alaska Native,0,
 us-id-nces-ccd,district,1600152,CANYON-OWYHEE SCHOOL SERVICE AGENCY (COSSA),All grades,All,Asian,0,
@@ -335,7 +335,7 @@ us-id-nces-ccd,district,1600152,CANYON-OWYHEE SCHOOL SERVICE AGENCY (COSSA),All 
 us-id-nces-ccd,district,1600152,CANYON-OWYHEE SCHOOL SERVICE AGENCY (COSSA),All grades,All,Native Hawaiian or Other Pacific Islander,0,
 us-id-nces-ccd,district,1600152,CANYON-OWYHEE SCHOOL SERVICE AGENCY (COSSA),All grades,All,Not Specified,0,
 us-id-nces-ccd,district,1600152,CANYON-OWYHEE SCHOOL SERVICE AGENCY (COSSA),All grades,All,Two or more races,,1 to 4 students: exact count left out to protect them
-us-id-nces-ccd,district,1600152,CANYON-OWYHEE SCHOOL SERVICE AGENCY (COSSA),All grades,All,White,43,
+us-id-nces-ccd,district,1600152,CANYON-OWYHEE SCHOOL SERVICE AGENCY (COSSA),All grades,All,White,,Left out so that a count of 1 to 4 cannot be worked out
 us-id-nces-ccd,district,1600200,CARDINAL ACADEMY INCORPORATED,All grades,All,All students,53,
 us-id-nces-ccd,district,1600200,CARDINAL ACADEMY INCORPORATED,All grades,All,American Indian or Alaska Native,0,
 us-id-nces-ccd,district,1600200,CARDINAL ACADEMY INCORPORATED,All grades,All,Asian,0,
@@ -382,7 +382,7 @@ us-id-nces-ccd,district,1600720,CHALLIS JOINT DISTRICT,All grades,All,Not Specif
 us-id-nces-ccd,district,1600720,CHALLIS JOINT DISTRICT,All grades,All,Two or more races,9,
 us-id-nces-ccd,district,1600720,CHALLIS JOINT DISTRICT,All grades,All,White,299,
 us-id-nces-ccd,district,1600163,CHIEF TAHGEE ELEMENTARY ACADEMY INC.,All grades,All,All students,109,
-us-id-nces-ccd,district,1600163,CHIEF TAHGEE ELEMENTARY ACADEMY INC.,All grades,All,American Indian or Alaska Native,107,
+us-id-nces-ccd,district,1600163,CHIEF TAHGEE ELEMENTARY ACADEMY INC.,All grades,All,American Indian or Alaska Native,,Left out so that a count of 1 to 4 cannot be worked out
 us-id-nces-ccd,district,1600163,CHIEF TAHGEE ELEMENTARY ACADEMY INC.,All grades,All,Asian,0,
 us-id-nces-ccd,district,1600163,CHIEF TAHGEE ELEMENTARY ACADEMY INC.,All grades,All,Black or African American,0,
 us-id-nces-ccd,district,1600163,CHIEF TAHGEE ELEMENTARY ACADEMY INC.,All grades,All,Hispanic/Latino,,1 to 4 students: exact count left out to protect them
@@ -398,7 +398,7 @@ us-id-nces-ccd,district,1600750,CLARK COUNTY DISTRICT,All grades,All,Hispanic/La
 us-id-nces-ccd,district,1600750,CLARK COUNTY DISTRICT,All grades,All,Native Hawaiian or Other Pacific Islander,0,
 us-id-nces-ccd,district,1600750,CLARK COUNTY DISTRICT,All grades,All,Not Specified,0,
 us-id-nces-ccd,district,1600750,CLARK COUNTY DISTRICT,All grades,All,Two or more races,0,
-us-id-nces-ccd,district,1600750,CLARK COUNTY DISTRICT,All grades,All,White,38,
+us-id-nces-ccd,district,1600750,CLARK COUNTY DISTRICT,All grades,All,White,,Left out so that a count of 1 to 4 cannot be worked out
 us-id-nces-ccd,district,1600173,COEUR D'ALENE CHARTER ACADEMY INC.,All grades,All,All students,593,
 us-id-nces-ccd,district,1600173,COEUR D'ALENE CHARTER ACADEMY INC.,All grades,All,American Indian or Alaska Native,,1 to 4 students: exact count left out to protect them
 us-id-nces-ccd,district,1600173,COEUR D'ALENE CHARTER ACADEMY INC.,All grades,All,Asian,16,
@@ -478,7 +478,7 @@ us-id-nces-ccd,district,1603516,ELEVATE ACADEMY EAST IDAHO LLC,All grades,All,Bl
 us-id-nces-ccd,district,1603516,ELEVATE ACADEMY EAST IDAHO LLC,All grades,All,Hispanic/Latino,70,
 us-id-nces-ccd,district,1603516,ELEVATE ACADEMY EAST IDAHO LLC,All grades,All,Native Hawaiian or Other Pacific Islander,0,
 us-id-nces-ccd,district,1603516,ELEVATE ACADEMY EAST IDAHO LLC,All grades,All,Not Specified,0,
-us-id-nces-ccd,district,1603516,ELEVATE ACADEMY EAST IDAHO LLC,All grades,All,Two or more races,14,
+us-id-nces-ccd,district,1603516,ELEVATE ACADEMY EAST IDAHO LLC,All grades,All,Two or more races,,Left out so that a count of 1 to 4 cannot be worked out
 us-id-nces-ccd,district,1603516,ELEVATE ACADEMY EAST IDAHO LLC,All grades,All,White,248,
 us-id-nces-ccd,district,1600189,ELEVATE ACADEMY INC.,All grades,All,All students,493,
 us-id-nces-ccd,district,1600189,ELEVATE ACADEMY INC.,All grades,All,American Indian or Alaska Native,,1 to 4 students: exact count left out to protect them
@@ -550,7 +550,7 @@ us-id-nces-ccd,district,1601080,FIRTH DISTRICT,All grades,All,Black or African A
 us-id-nces-ccd,district,1601080,FIRTH DISTRICT,All grades,All,Hispanic/Latino,112,
 us-id-nces-ccd,district,1601080,FIRTH DISTRICT,All grades,All,Native Hawaiian or Other Pacific Islander,,1 to 4 students: exact count left out to protect them
 us-id-nces-ccd,district,1601080,FIRTH DISTRICT,All grades,All,Not Specified,0,
-us-id-nces-ccd,district,1601080,FIRTH DISTRICT,All grades,All,Two or more races,5,
+us-id-nces-ccd,district,1601080,FIRTH DISTRICT,All grades,All,Two or more races,,Left out so that a count of 1 to 4 cannot be worked out
 us-id-nces-ccd,district,1601080,FIRTH DISTRICT,All grades,All,White,674,
 us-id-nces-ccd,district,1601110,FREMONT COUNTY JOINT DISTRICT,All grades,All,All students,2179,
 us-id-nces-ccd,district,1601110,FREMONT COUNTY JOINT DISTRICT,All grades,All,American Indian or Alaska Native,21,
@@ -559,7 +559,7 @@ us-id-nces-ccd,district,1601110,FREMONT COUNTY JOINT DISTRICT,All grades,All,Bla
 us-id-nces-ccd,district,1601110,FREMONT COUNTY JOINT DISTRICT,All grades,All,Hispanic/Latino,429,
 us-id-nces-ccd,district,1601110,FREMONT COUNTY JOINT DISTRICT,All grades,All,Native Hawaiian or Other Pacific Islander,,1 to 4 students: exact count left out to protect them
 us-id-nces-ccd,district,1601110,FREMONT COUNTY JOINT DISTRICT,All grades,All,Not Specified,0,
-us-id-nces-ccd,district,1601110,FREMONT COUNTY JOINT DISTRICT,All grades,All,Two or more races,37,
+us-id-nces-ccd,district,1601110,FREMONT COUNTY JOINT DISTRICT,All grades,All,Two or more races,,Left out so that a count of 1 to 4 cannot be worked out
 us-id-nces-ccd,district,1601110,FREMONT COUNTY JOINT DISTRICT,All grades,All,White,1674,
 us-id-nces-ccd,district,1601140,FRUITLAND DISTRICT,All grades,All,All students,1551,
 us-id-nces-ccd,district,1601140,FRUITLAND DISTRICT,All grades,All,American Indian or Alaska Native,9,
@@ -604,7 +604,7 @@ us-id-nces-ccd,district,1600196,GEM PREP: MERIDIAN NORTH LLC,All grades,All,Blac
 us-id-nces-ccd,district,1600196,GEM PREP: MERIDIAN NORTH LLC,All grades,All,Hispanic/Latino,81,
 us-id-nces-ccd,district,1600196,GEM PREP: MERIDIAN NORTH LLC,All grades,All,Native Hawaiian or Other Pacific Islander,0,
 us-id-nces-ccd,district,1600196,GEM PREP: MERIDIAN NORTH LLC,All grades,All,Not Specified,0,
-us-id-nces-ccd,district,1600196,GEM PREP: MERIDIAN NORTH LLC,All grades,All,Two or more races,21,
+us-id-nces-ccd,district,1600196,GEM PREP: MERIDIAN NORTH LLC,All grades,All,Two or more races,,Left out so that a count of 1 to 4 cannot be worked out
 us-id-nces-ccd,district,1600196,GEM PREP: MERIDIAN NORTH LLC,All grades,All,White,359,
 us-id-nces-ccd,district,1600201,GEM PREP: MERIDIAN SOUTH LLC,All grades,All,All students,458,
 us-id-nces-ccd,district,1600201,GEM PREP: MERIDIAN SOUTH LLC,All grades,All,American Indian or Alaska Native,0,
@@ -613,7 +613,7 @@ us-id-nces-ccd,district,1600201,GEM PREP: MERIDIAN SOUTH LLC,All grades,All,Blac
 us-id-nces-ccd,district,1600201,GEM PREP: MERIDIAN SOUTH LLC,All grades,All,Hispanic/Latino,70,
 us-id-nces-ccd,district,1600201,GEM PREP: MERIDIAN SOUTH LLC,All grades,All,Native Hawaiian or Other Pacific Islander,,1 to 4 students: exact count left out to protect them
 us-id-nces-ccd,district,1600201,GEM PREP: MERIDIAN SOUTH LLC,All grades,All,Not Specified,0,
-us-id-nces-ccd,district,1600201,GEM PREP: MERIDIAN SOUTH LLC,All grades,All,Two or more races,22,
+us-id-nces-ccd,district,1600201,GEM PREP: MERIDIAN SOUTH LLC,All grades,All,Two or more races,,Left out so that a count of 1 to 4 cannot be worked out
 us-id-nces-ccd,district,1600201,GEM PREP: MERIDIAN SOUTH LLC,All grades,All,White,357,
 us-id-nces-ccd,district,1600205,GEM PREP: NAMPA LLC,All grades,All,All students,529,
 us-id-nces-ccd,district,1600205,GEM PREP: NAMPA LLC,All grades,All,American Indian or Alaska Native,,1 to 4 students: exact count left out to protect them
@@ -739,7 +739,7 @@ us-id-nces-ccd,district,1601440,HIGHLAND JOINT DISTRICT,All grades,All,Black or 
 us-id-nces-ccd,district,1601440,HIGHLAND JOINT DISTRICT,All grades,All,Hispanic/Latino,16,
 us-id-nces-ccd,district,1601440,HIGHLAND JOINT DISTRICT,All grades,All,Native Hawaiian or Other Pacific Islander,0,
 us-id-nces-ccd,district,1601440,HIGHLAND JOINT DISTRICT,All grades,All,Not Specified,0,
-us-id-nces-ccd,district,1601440,HIGHLAND JOINT DISTRICT,All grades,All,Two or more races,5,
+us-id-nces-ccd,district,1601440,HIGHLAND JOINT DISTRICT,All grades,All,Two or more races,,Left out so that a count of 1 to 4 cannot be worked out
 us-id-nces-ccd,district,1601440,HIGHLAND JOINT DISTRICT,All grades,All,White,134,
 us-id-nces-ccd,district,1601470,HOMEDALE JOINT DISTRICT,All grades,All,All students,1318,
 us-id-nces-ccd,district,1601470,HOMEDALE JOINT DISTRICT,All grades,All,American Indian or Alaska Native,12,
@@ -748,7 +748,7 @@ us-id-nces-ccd,district,1601470,HOMEDALE JOINT DISTRICT,All grades,All,Black or 
 us-id-nces-ccd,district,1601470,HOMEDALE JOINT DISTRICT,All grades,All,Hispanic/Latino,375,
 us-id-nces-ccd,district,1601470,HOMEDALE JOINT DISTRICT,All grades,All,Native Hawaiian or Other Pacific Islander,,1 to 4 students: exact count left out to protect them
 us-id-nces-ccd,district,1601470,HOMEDALE JOINT DISTRICT,All grades,All,Not Specified,0,
-us-id-nces-ccd,district,1601470,HOMEDALE JOINT DISTRICT,All grades,All,Two or more races,11,
+us-id-nces-ccd,district,1601470,HOMEDALE JOINT DISTRICT,All grades,All,Two or more races,,Left out so that a count of 1 to 4 cannot be worked out
 us-id-nces-ccd,district,1601470,HOMEDALE JOINT DISTRICT,All grades,All,White,906,
 us-id-nces-ccd,district,1601500,HORSESHOE BEND SCHOOL DISTRICT,All grades,All,All students,170,
 us-id-nces-ccd,district,1601500,HORSESHOE BEND SCHOOL DISTRICT,All grades,All,American Indian or Alaska Native,0,
@@ -757,7 +757,7 @@ us-id-nces-ccd,district,1601500,HORSESHOE BEND SCHOOL DISTRICT,All grades,All,Bl
 us-id-nces-ccd,district,1601500,HORSESHOE BEND SCHOOL DISTRICT,All grades,All,Hispanic/Latino,13,
 us-id-nces-ccd,district,1601500,HORSESHOE BEND SCHOOL DISTRICT,All grades,All,Native Hawaiian or Other Pacific Islander,,1 to 4 students: exact count left out to protect them
 us-id-nces-ccd,district,1601500,HORSESHOE BEND SCHOOL DISTRICT,All grades,All,Not Specified,0,
-us-id-nces-ccd,district,1601500,HORSESHOE BEND SCHOOL DISTRICT,All grades,All,Two or more races,5,
+us-id-nces-ccd,district,1601500,HORSESHOE BEND SCHOOL DISTRICT,All grades,All,Two or more races,,Left out so that a count of 1 to 4 cannot be worked out
 us-id-nces-ccd,district,1601500,HORSESHOE BEND SCHOOL DISTRICT,All grades,All,White,150,
 us-id-nces-ccd,district,1600204,IDAHO ARTS CHARTER SCHOOL INC.,All grades,All,All students,1395,
 us-id-nces-ccd,district,1600204,IDAHO ARTS CHARTER SCHOOL INC.,All grades,All,American Indian or Alaska Native,,1 to 4 students: exact count left out to protect them
@@ -766,7 +766,7 @@ us-id-nces-ccd,district,1600204,IDAHO ARTS CHARTER SCHOOL INC.,All grades,All,Bl
 us-id-nces-ccd,district,1600204,IDAHO ARTS CHARTER SCHOOL INC.,All grades,All,Hispanic/Latino,414,
 us-id-nces-ccd,district,1600204,IDAHO ARTS CHARTER SCHOOL INC.,All grades,All,Native Hawaiian or Other Pacific Islander,9,
 us-id-nces-ccd,district,1600204,IDAHO ARTS CHARTER SCHOOL INC.,All grades,All,Not Specified,0,
-us-id-nces-ccd,district,1600204,IDAHO ARTS CHARTER SCHOOL INC.,All grades,All,Two or more races,66,
+us-id-nces-ccd,district,1600204,IDAHO ARTS CHARTER SCHOOL INC.,All grades,All,Two or more races,,Left out so that a count of 1 to 4 cannot be worked out
 us-id-nces-ccd,district,1600204,IDAHO ARTS CHARTER SCHOOL INC.,All grades,All,White,882,
 us-id-nces-ccd,district,1603511,IDAHO BUREAU OF EDUCATIONAL SERVICES FOR THE DEAF AND THE BL,All grades,All,All students,111,
 us-id-nces-ccd,district,1603511,IDAHO BUREAU OF EDUCATIONAL SERVICES FOR THE DEAF AND THE BL,All grades,All,American Indian or Alaska Native,,1 to 4 students: exact count left out to protect them
@@ -847,7 +847,7 @@ us-id-nces-ccd,district,1600004,IDAHO VIRTUAL ACADEMY INC.,All grades,All,Black 
 us-id-nces-ccd,district,1600004,IDAHO VIRTUAL ACADEMY INC.,All grades,All,Hispanic/Latino,384,
 us-id-nces-ccd,district,1600004,IDAHO VIRTUAL ACADEMY INC.,All grades,All,Native Hawaiian or Other Pacific Islander,,1 to 4 students: exact count left out to protect them
 us-id-nces-ccd,district,1600004,IDAHO VIRTUAL ACADEMY INC.,All grades,All,Not Specified,0,
-us-id-nces-ccd,district,1600004,IDAHO VIRTUAL ACADEMY INC.,All grades,All,Two or more races,114,
+us-id-nces-ccd,district,1600004,IDAHO VIRTUAL ACADEMY INC.,All grades,All,Two or more races,,Left out so that a count of 1 to 4 cannot be worked out
 us-id-nces-ccd,district,1600004,IDAHO VIRTUAL ACADEMY INC.,All grades,All,White,1521,
 us-id-nces-ccd,district,1600148,IDAHO VIRTUAL EDUCATION PARTNERS INC.,All grades,All,All students,320,
 us-id-nces-ccd,district,1600148,IDAHO VIRTUAL EDUCATION PARTNERS INC.,All grades,All,American Indian or Alaska Native,,1 to 4 students: exact count left out to protect them
@@ -874,7 +874,7 @@ us-id-nces-ccd,district,1600011,INSPIRE ACADEMICS INC.,All grades,All,Black or A
 us-id-nces-ccd,district,1600011,INSPIRE ACADEMICS INC.,All grades,All,Hispanic/Latino,259,
 us-id-nces-ccd,district,1600011,INSPIRE ACADEMICS INC.,All grades,All,Native Hawaiian or Other Pacific Islander,,1 to 4 students: exact count left out to protect them
 us-id-nces-ccd,district,1600011,INSPIRE ACADEMICS INC.,All grades,All,Not Specified,0,
-us-id-nces-ccd,district,1600011,INSPIRE ACADEMICS INC.,All grades,All,Two or more races,64,
+us-id-nces-ccd,district,1600011,INSPIRE ACADEMICS INC.,All grades,All,Two or more races,,Left out so that a count of 1 to 4 cannot be worked out
 us-id-nces-ccd,district,1600011,INSPIRE ACADEMICS INC.,All grades,All,White,995,
 us-id-nces-ccd,district,1600192,ISLAND PARK CHARTER SCHOOL INC.,All grades,All,All students,28,
 us-id-nces-ccd,district,1600192,ISLAND PARK CHARTER SCHOOL INC.,All grades,All,American Indian or Alaska Native,0,
@@ -892,7 +892,7 @@ us-id-nces-ccd,district,1600144,ISUCCEED VIRTUAL HIGH SCHOOL INC.,All grades,All
 us-id-nces-ccd,district,1600144,ISUCCEED VIRTUAL HIGH SCHOOL INC.,All grades,All,Hispanic/Latino,272,
 us-id-nces-ccd,district,1600144,ISUCCEED VIRTUAL HIGH SCHOOL INC.,All grades,All,Native Hawaiian or Other Pacific Islander,,1 to 4 students: exact count left out to protect them
 us-id-nces-ccd,district,1600144,ISUCCEED VIRTUAL HIGH SCHOOL INC.,All grades,All,Not Specified,0,
-us-id-nces-ccd,district,1600144,ISUCCEED VIRTUAL HIGH SCHOOL INC.,All grades,All,Two or more races,97,
+us-id-nces-ccd,district,1600144,ISUCCEED VIRTUAL HIGH SCHOOL INC.,All grades,All,Two or more races,,Left out so that a count of 1 to 4 cannot be worked out
 us-id-nces-ccd,district,1600144,ISUCCEED VIRTUAL HIGH SCHOOL INC.,All grades,All,White,1241,
 us-id-nces-ccd,district,1600187,Idaho Digital Learning Academy,All grades,All,All students,0,
 us-id-nces-ccd,district,1600187,Idaho Digital Learning Academy,All grades,All,American Indian or Alaska Native,0,
@@ -937,7 +937,7 @@ us-id-nces-ccd,district,1601620,KAMIAH JOINT DISTRICT,All grades,All,Black or Af
 us-id-nces-ccd,district,1601620,KAMIAH JOINT DISTRICT,All grades,All,Hispanic/Latino,41,
 us-id-nces-ccd,district,1601620,KAMIAH JOINT DISTRICT,All grades,All,Native Hawaiian or Other Pacific Islander,0,
 us-id-nces-ccd,district,1601620,KAMIAH JOINT DISTRICT,All grades,All,Not Specified,0,
-us-id-nces-ccd,district,1601620,KAMIAH JOINT DISTRICT,All grades,All,Two or more races,44,
+us-id-nces-ccd,district,1601620,KAMIAH JOINT DISTRICT,All grades,All,Two or more races,,Left out so that a count of 1 to 4 cannot be worked out
 us-id-nces-ccd,district,1601620,KAMIAH JOINT DISTRICT,All grades,All,White,246,
 us-id-nces-ccd,district,1601650,KELLOGG JOINT DISTRICT,All grades,All,All students,1098,
 us-id-nces-ccd,district,1601650,KELLOGG JOINT DISTRICT,All grades,All,American Indian or Alaska Native,15,
@@ -946,7 +946,7 @@ us-id-nces-ccd,district,1601650,KELLOGG JOINT DISTRICT,All grades,All,Black or A
 us-id-nces-ccd,district,1601650,KELLOGG JOINT DISTRICT,All grades,All,Hispanic/Latino,35,
 us-id-nces-ccd,district,1601650,KELLOGG JOINT DISTRICT,All grades,All,Native Hawaiian or Other Pacific Islander,,1 to 4 students: exact count left out to protect them
 us-id-nces-ccd,district,1601650,KELLOGG JOINT DISTRICT,All grades,All,Not Specified,0,
-us-id-nces-ccd,district,1601650,KELLOGG JOINT DISTRICT,All grades,All,Two or more races,23,
+us-id-nces-ccd,district,1601650,KELLOGG JOINT DISTRICT,All grades,All,Two or more races,,Left out so that a count of 1 to 4 cannot be worked out
 us-id-nces-ccd,district,1601650,KELLOGG JOINT DISTRICT,All grades,All,White,1012,
 us-id-nces-ccd,district,1601680,KENDRICK JOINT DISTRICT,All grades,All,All students,267,
 us-id-nces-ccd,district,1601680,KENDRICK JOINT DISTRICT,All grades,All,American Indian or Alaska Native,0,
@@ -955,7 +955,7 @@ us-id-nces-ccd,district,1601680,KENDRICK JOINT DISTRICT,All grades,All,Black or 
 us-id-nces-ccd,district,1601680,KENDRICK JOINT DISTRICT,All grades,All,Hispanic/Latino,5,
 us-id-nces-ccd,district,1601680,KENDRICK JOINT DISTRICT,All grades,All,Native Hawaiian or Other Pacific Islander,0,
 us-id-nces-ccd,district,1601680,KENDRICK JOINT DISTRICT,All grades,All,Not Specified,0,
-us-id-nces-ccd,district,1601680,KENDRICK JOINT DISTRICT,All grades,All,Two or more races,10,
+us-id-nces-ccd,district,1601680,KENDRICK JOINT DISTRICT,All grades,All,Two or more races,,Left out so that a count of 1 to 4 cannot be worked out
 us-id-nces-ccd,district,1601680,KENDRICK JOINT DISTRICT,All grades,All,White,251,
 us-id-nces-ccd,district,1601710,KIMBERLY DISTRICT,All grades,All,All students,2195,
 us-id-nces-ccd,district,1601710,KIMBERLY DISTRICT,All grades,All,American Indian or Alaska Native,6,
@@ -973,7 +973,7 @@ us-id-nces-ccd,district,1603513,KOOTENAI CLASSICAL ACADEMY INC,All grades,All,Bl
 us-id-nces-ccd,district,1603513,KOOTENAI CLASSICAL ACADEMY INC,All grades,All,Hispanic/Latino,47,
 us-id-nces-ccd,district,1603513,KOOTENAI CLASSICAL ACADEMY INC,All grades,All,Native Hawaiian or Other Pacific Islander,,1 to 4 students: exact count left out to protect them
 us-id-nces-ccd,district,1603513,KOOTENAI CLASSICAL ACADEMY INC,All grades,All,Not Specified,0,
-us-id-nces-ccd,district,1603513,KOOTENAI CLASSICAL ACADEMY INC,All grades,All,Two or more races,17,
+us-id-nces-ccd,district,1603513,KOOTENAI CLASSICAL ACADEMY INC,All grades,All,Two or more races,,Left out so that a count of 1 to 4 cannot be worked out
 us-id-nces-ccd,district,1603513,KOOTENAI CLASSICAL ACADEMY INC,All grades,All,White,461,
 us-id-nces-ccd,district,1601740,KOOTENAI DISTRICT,All grades,All,All students,213,
 us-id-nces-ccd,district,1601740,KOOTENAI DISTRICT,All grades,All,American Indian or Alaska Native,,1 to 4 students: exact count left out to protect them
@@ -1036,7 +1036,7 @@ us-id-nces-ccd,district,1600158,LEGACY PUBLIC CHARTER SCHOOL INC.,All grades,All
 us-id-nces-ccd,district,1600158,LEGACY PUBLIC CHARTER SCHOOL INC.,All grades,All,Hispanic/Latino,51,
 us-id-nces-ccd,district,1600158,LEGACY PUBLIC CHARTER SCHOOL INC.,All grades,All,Native Hawaiian or Other Pacific Islander,,1 to 4 students: exact count left out to protect them
 us-id-nces-ccd,district,1600158,LEGACY PUBLIC CHARTER SCHOOL INC.,All grades,All,Not Specified,0,
-us-id-nces-ccd,district,1600158,LEGACY PUBLIC CHARTER SCHOOL INC.,All grades,All,Two or more races,8,
+us-id-nces-ccd,district,1600158,LEGACY PUBLIC CHARTER SCHOOL INC.,All grades,All,Two or more races,,Left out so that a count of 1 to 4 cannot be worked out
 us-id-nces-ccd,district,1600158,LEGACY PUBLIC CHARTER SCHOOL INC.,All grades,All,White,238,
 us-id-nces-ccd,district,1601860,LEWISTON INDEPENDENT DISTRICT,All grades,All,All students,4491,
 us-id-nces-ccd,district,1601860,LEWISTON INDEPENDENT DISTRICT,All grades,All,American Indian or Alaska Native,73,
@@ -1090,7 +1090,7 @@ us-id-nces-ccd,district,1601980,MARSING JOINT DISTRICT,All grades,All,Black or A
 us-id-nces-ccd,district,1601980,MARSING JOINT DISTRICT,All grades,All,Hispanic/Latino,351,
 us-id-nces-ccd,district,1601980,MARSING JOINT DISTRICT,All grades,All,Native Hawaiian or Other Pacific Islander,0,
 us-id-nces-ccd,district,1601980,MARSING JOINT DISTRICT,All grades,All,Not Specified,0,
-us-id-nces-ccd,district,1601980,MARSING JOINT DISTRICT,All grades,All,Two or more races,9,
+us-id-nces-ccd,district,1601980,MARSING JOINT DISTRICT,All grades,All,Two or more races,,Left out so that a count of 1 to 4 cannot be worked out
 us-id-nces-ccd,district,1601980,MARSING JOINT DISTRICT,All grades,All,White,453,
 us-id-nces-ccd,district,1600193,MCCALL COMMUNITY SCHOOL INC,All grades,All,All students,68,
 us-id-nces-ccd,district,1600193,MCCALL COMMUNITY SCHOOL INC,All grades,All,American Indian or Alaska Native,,1 to 4 students: exact count left out to protect them
@@ -1145,7 +1145,7 @@ us-id-nces-ccd,district,1602160,MIDVALE DISTRICT,All grades,All,Hispanic/Latino,
 us-id-nces-ccd,district,1602160,MIDVALE DISTRICT,All grades,All,Native Hawaiian or Other Pacific Islander,0,
 us-id-nces-ccd,district,1602160,MIDVALE DISTRICT,All grades,All,Not Specified,0,
 us-id-nces-ccd,district,1602160,MIDVALE DISTRICT,All grades,All,Two or more races,,1 to 4 students: exact count left out to protect them
-us-id-nces-ccd,district,1602160,MIDVALE DISTRICT,All grades,All,White,139,
+us-id-nces-ccd,district,1602160,MIDVALE DISTRICT,All grades,All,White,,Left out so that a count of 1 to 4 cannot be worked out
 us-id-nces-ccd,district,1602190,MINIDOKA COUNTY JOINT DISTRICT,All grades,All,All students,4267,
 us-id-nces-ccd,district,1602190,MINIDOKA COUNTY JOINT DISTRICT,All grades,All,American Indian or Alaska Native,16,
 us-id-nces-ccd,district,1602190,MINIDOKA COUNTY JOINT DISTRICT,All grades,All,Asian,14,
@@ -1198,7 +1198,7 @@ us-id-nces-ccd,district,1600139,MOUNTAIN VIEW SCHOOL DISTRICT,All grades,All,Bla
 us-id-nces-ccd,district,1600139,MOUNTAIN VIEW SCHOOL DISTRICT,All grades,All,Hispanic/Latino,61,
 us-id-nces-ccd,district,1600139,MOUNTAIN VIEW SCHOOL DISTRICT,All grades,All,Native Hawaiian or Other Pacific Islander,0,
 us-id-nces-ccd,district,1600139,MOUNTAIN VIEW SCHOOL DISTRICT,All grades,All,Not Specified,0,
-us-id-nces-ccd,district,1600139,MOUNTAIN VIEW SCHOOL DISTRICT,All grades,All,Two or more races,50,
+us-id-nces-ccd,district,1600139,MOUNTAIN VIEW SCHOOL DISTRICT,All grades,All,Two or more races,,Left out so that a count of 1 to 4 cannot be worked out
 us-id-nces-ccd,district,1600139,MOUNTAIN VIEW SCHOOL DISTRICT,All grades,All,White,917,
 us-id-nces-ccd,district,1602280,MULLAN DISTRICT,All grades,All,All students,95,
 us-id-nces-ccd,district,1602280,MULLAN DISTRICT,All grades,All,American Indian or Alaska Native,5,
@@ -1243,7 +1243,7 @@ us-id-nces-ccd,district,1602400,NEZPERCE JOINT DISTRICT,All grades,All,Black or 
 us-id-nces-ccd,district,1602400,NEZPERCE JOINT DISTRICT,All grades,All,Hispanic/Latino,9,
 us-id-nces-ccd,district,1602400,NEZPERCE JOINT DISTRICT,All grades,All,Native Hawaiian or Other Pacific Islander,0,
 us-id-nces-ccd,district,1602400,NEZPERCE JOINT DISTRICT,All grades,All,Not Specified,0,
-us-id-nces-ccd,district,1602400,NEZPERCE JOINT DISTRICT,All grades,All,Two or more races,11,
+us-id-nces-ccd,district,1602400,NEZPERCE JOINT DISTRICT,All grades,All,Two or more races,,Left out so that a count of 1 to 4 cannot be worked out
 us-id-nces-ccd,district,1602400,NEZPERCE JOINT DISTRICT,All grades,All,White,152,
 us-id-nces-ccd,district,1602430,NORTH GEM DISTRICT,All grades,All,All students,150,
 us-id-nces-ccd,district,1602430,NORTH GEM DISTRICT,All grades,All,American Indian or Alaska Native,0,
@@ -1261,7 +1261,7 @@ us-id-nces-ccd,district,1600160,NORTH IDAHO STEM CHARTER ACADEMY INC.,All grades
 us-id-nces-ccd,district,1600160,NORTH IDAHO STEM CHARTER ACADEMY INC.,All grades,All,Hispanic/Latino,46,
 us-id-nces-ccd,district,1600160,NORTH IDAHO STEM CHARTER ACADEMY INC.,All grades,All,Native Hawaiian or Other Pacific Islander,0,
 us-id-nces-ccd,district,1600160,NORTH IDAHO STEM CHARTER ACADEMY INC.,All grades,All,Not Specified,0,
-us-id-nces-ccd,district,1600160,NORTH IDAHO STEM CHARTER ACADEMY INC.,All grades,All,Two or more races,30,
+us-id-nces-ccd,district,1600160,NORTH IDAHO STEM CHARTER ACADEMY INC.,All grades,All,Two or more races,,Left out so that a count of 1 to 4 cannot be worked out
 us-id-nces-ccd,district,1600160,NORTH IDAHO STEM CHARTER ACADEMY INC.,All grades,All,White,465,
 us-id-nces-ccd,district,1600174,NORTH STAR CHARTER SCHOOL INC.,All grades,All,All students,1022,
 us-id-nces-ccd,district,1600174,NORTH STAR CHARTER SCHOOL INC.,All grades,All,American Indian or Alaska Native,,1 to 4 students: exact count left out to protect them
@@ -1315,7 +1315,7 @@ us-id-nces-ccd,district,1600151,PALOUSE PRAIRIE EDUCATIONAL ORGANIZATION INC.,Al
 us-id-nces-ccd,district,1600151,PALOUSE PRAIRIE EDUCATIONAL ORGANIZATION INC.,All grades,All,Hispanic/Latino,17,
 us-id-nces-ccd,district,1600151,PALOUSE PRAIRIE EDUCATIONAL ORGANIZATION INC.,All grades,All,Native Hawaiian or Other Pacific Islander,0,
 us-id-nces-ccd,district,1600151,PALOUSE PRAIRIE EDUCATIONAL ORGANIZATION INC.,All grades,All,Not Specified,0,
-us-id-nces-ccd,district,1600151,PALOUSE PRAIRIE EDUCATIONAL ORGANIZATION INC.,All grades,All,Two or more races,11,
+us-id-nces-ccd,district,1600151,PALOUSE PRAIRIE EDUCATIONAL ORGANIZATION INC.,All grades,All,Two or more races,,Left out so that a count of 1 to 4 cannot be worked out
 us-id-nces-ccd,district,1600151,PALOUSE PRAIRIE EDUCATIONAL ORGANIZATION INC.,All grades,All,White,147,
 us-id-nces-ccd,district,1602550,PARMA DISTRICT,All grades,All,All students,1003,
 us-id-nces-ccd,district,1602550,PARMA DISTRICT,All grades,All,American Indian or Alaska Native,,1 to 4 students: exact count left out to protect them
@@ -1378,7 +1378,7 @@ us-id-nces-ccd,district,1603514,PINECREST ACADEMY OF LEWISTON INC,All grades,All
 us-id-nces-ccd,district,1603514,PINECREST ACADEMY OF LEWISTON INC,All grades,All,Hispanic/Latino,8,
 us-id-nces-ccd,district,1603514,PINECREST ACADEMY OF LEWISTON INC,All grades,All,Native Hawaiian or Other Pacific Islander,0,
 us-id-nces-ccd,district,1603514,PINECREST ACADEMY OF LEWISTON INC,All grades,All,Not Specified,0,
-us-id-nces-ccd,district,1603514,PINECREST ACADEMY OF LEWISTON INC,All grades,All,Two or more races,8,
+us-id-nces-ccd,district,1603514,PINECREST ACADEMY OF LEWISTON INC,All grades,All,Two or more races,,Left out so that a count of 1 to 4 cannot be worked out
 us-id-nces-ccd,district,1603514,PINECREST ACADEMY OF LEWISTON INC,All grades,All,White,123,
 us-id-nces-ccd,district,1602610,PLEASANT VALLEY ELEMENTARY DISTRICT,All grades,All,All students,11,
 us-id-nces-ccd,district,1602610,PLEASANT VALLEY ELEMENTARY DISTRICT,All grades,All,American Indian or Alaska Native,0,
@@ -1396,7 +1396,7 @@ us-id-nces-ccd,district,1600815,PLUMMER-WORLEY JOINT DISTRICT,All grades,All,Bla
 us-id-nces-ccd,district,1600815,PLUMMER-WORLEY JOINT DISTRICT,All grades,All,Hispanic/Latino,39,
 us-id-nces-ccd,district,1600815,PLUMMER-WORLEY JOINT DISTRICT,All grades,All,Native Hawaiian or Other Pacific Islander,0,
 us-id-nces-ccd,district,1600815,PLUMMER-WORLEY JOINT DISTRICT,All grades,All,Not Specified,0,
-us-id-nces-ccd,district,1600815,PLUMMER-WORLEY JOINT DISTRICT,All grades,All,Two or more races,57,
+us-id-nces-ccd,district,1600815,PLUMMER-WORLEY JOINT DISTRICT,All grades,All,Two or more races,,Left out so that a count of 1 to 4 cannot be worked out
 us-id-nces-ccd,district,1600815,PLUMMER-WORLEY JOINT DISTRICT,All grades,All,White,66,
 us-id-nces-ccd,district,1602640,POCATELLO DISTRICT,All grades,All,All students,11448,
 us-id-nces-ccd,district,1602640,POCATELLO DISTRICT,All grades,All,American Indian or Alaska Native,425,
@@ -1423,7 +1423,7 @@ us-id-nces-ccd,district,1602700,POTLATCH DISTRICT,All grades,All,Black or Africa
 us-id-nces-ccd,district,1602700,POTLATCH DISTRICT,All grades,All,Hispanic/Latino,29,
 us-id-nces-ccd,district,1602700,POTLATCH DISTRICT,All grades,All,Native Hawaiian or Other Pacific Islander,,1 to 4 students: exact count left out to protect them
 us-id-nces-ccd,district,1602700,POTLATCH DISTRICT,All grades,All,Not Specified,0,
-us-id-nces-ccd,district,1602700,POTLATCH DISTRICT,All grades,All,Two or more races,11,
+us-id-nces-ccd,district,1602700,POTLATCH DISTRICT,All grades,All,Two or more races,,Left out so that a count of 1 to 4 cannot be worked out
 us-id-nces-ccd,district,1602700,POTLATCH DISTRICT,All grades,All,White,405,
 us-id-nces-ccd,district,1602730,PRAIRIE ELEMENTARY DISTRICT,All grades,All,All students,6,
 us-id-nces-ccd,district,1602730,PRAIRIE ELEMENTARY DISTRICT,All grades,All,American Indian or Alaska Native,0,
@@ -1441,7 +1441,7 @@ us-id-nces-ccd,district,1600960,PRESTON JOINT DISTRICT,All grades,All,Black or A
 us-id-nces-ccd,district,1600960,PRESTON JOINT DISTRICT,All grades,All,Hispanic/Latino,264,
 us-id-nces-ccd,district,1600960,PRESTON JOINT DISTRICT,All grades,All,Native Hawaiian or Other Pacific Islander,5,
 us-id-nces-ccd,district,1600960,PRESTON JOINT DISTRICT,All grades,All,Not Specified,0,
-us-id-nces-ccd,district,1600960,PRESTON JOINT DISTRICT,All grades,All,Two or more races,35,
+us-id-nces-ccd,district,1600960,PRESTON JOINT DISTRICT,All grades,All,Two or more races,,Left out so that a count of 1 to 4 cannot be worked out
 us-id-nces-ccd,district,1600960,PRESTON JOINT DISTRICT,All grades,All,White,1976,
 us-id-nces-ccd,district,1600182,PROJECT IMPACT STEM ACADEMY INC.,All grades,All,All students,227,
 us-id-nces-ccd,district,1600182,PROJECT IMPACT STEM ACADEMY INC.,All grades,All,American Indian or Alaska Native,0,
@@ -1469,7 +1469,7 @@ us-id-nces-ccd,district,1602760,RICHFIELD DISTRICT,All grades,All,Hispanic/Latin
 us-id-nces-ccd,district,1602760,RICHFIELD DISTRICT,All grades,All,Native Hawaiian or Other Pacific Islander,0,
 us-id-nces-ccd,district,1602760,RICHFIELD DISTRICT,All grades,All,Not Specified,0,
 us-id-nces-ccd,district,1602760,RICHFIELD DISTRICT,All grades,All,Two or more races,,1 to 4 students: exact count left out to protect them
-us-id-nces-ccd,district,1602760,RICHFIELD DISTRICT,All grades,All,White,148,
+us-id-nces-ccd,district,1602760,RICHFIELD DISTRICT,All grades,All,White,,Left out so that a count of 1 to 4 cannot be worked out
 us-id-nces-ccd,district,1602790,RIRIE JOINT DISTRICT,All grades,All,All students,719,
 us-id-nces-ccd,district,1602790,RIRIE JOINT DISTRICT,All grades,All,American Indian or Alaska Native,0,
 us-id-nces-ccd,district,1602790,RIRIE JOINT DISTRICT,All grades,All,Asian,0,
@@ -1577,7 +1577,7 @@ us-id-nces-ccd,district,1603030,SOUTH LEMHI DISTRICT,All grades,All,Hispanic/Lat
 us-id-nces-ccd,district,1603030,SOUTH LEMHI DISTRICT,All grades,All,Native Hawaiian or Other Pacific Islander,0,
 us-id-nces-ccd,district,1603030,SOUTH LEMHI DISTRICT,All grades,All,Not Specified,0,
 us-id-nces-ccd,district,1603030,SOUTH LEMHI DISTRICT,All grades,All,Two or more races,,1 to 4 students: exact count left out to protect them
-us-id-nces-ccd,district,1603030,SOUTH LEMHI DISTRICT,All grades,All,White,96,
+us-id-nces-ccd,district,1603030,SOUTH LEMHI DISTRICT,All grades,All,White,,Left out so that a count of 1 to 4 cannot be worked out
 us-id-nces-ccd,district,1603060,ST MARIES JOINT DISTRICT,All grades,All,All students,882,
 us-id-nces-ccd,district,1603060,ST MARIES JOINT DISTRICT,All grades,All,American Indian or Alaska Native,13,
 us-id-nces-ccd,district,1603060,ST MARIES JOINT DISTRICT,All grades,All,Asian,6,
@@ -1585,7 +1585,7 @@ us-id-nces-ccd,district,1603060,ST MARIES JOINT DISTRICT,All grades,All,Black or
 us-id-nces-ccd,district,1603060,ST MARIES JOINT DISTRICT,All grades,All,Hispanic/Latino,39,
 us-id-nces-ccd,district,1603060,ST MARIES JOINT DISTRICT,All grades,All,Native Hawaiian or Other Pacific Islander,0,
 us-id-nces-ccd,district,1603060,ST MARIES JOINT DISTRICT,All grades,All,Not Specified,0,
-us-id-nces-ccd,district,1603060,ST MARIES JOINT DISTRICT,All grades,All,Two or more races,56,
+us-id-nces-ccd,district,1603060,ST MARIES JOINT DISTRICT,All grades,All,Two or more races,,Left out so that a count of 1 to 4 cannot be worked out
 us-id-nces-ccd,district,1603060,ST MARIES JOINT DISTRICT,All grades,All,White,764,
 us-id-nces-ccd,district,1603090,SUGAR-SALEM JOINT DISTRICT,All grades,All,All students,2302,
 us-id-nces-ccd,district,1603090,SUGAR-SALEM JOINT DISTRICT,All grades,All,American Indian or Alaska Native,6,
@@ -1604,7 +1604,7 @@ us-id-nces-ccd,district,1603120,SWAN VALLEY ELEMENTARY DISTRICT,All grades,All,H
 us-id-nces-ccd,district,1603120,SWAN VALLEY ELEMENTARY DISTRICT,All grades,All,Native Hawaiian or Other Pacific Islander,0,
 us-id-nces-ccd,district,1603120,SWAN VALLEY ELEMENTARY DISTRICT,All grades,All,Not Specified,0,
 us-id-nces-ccd,district,1603120,SWAN VALLEY ELEMENTARY DISTRICT,All grades,All,Two or more races,0,
-us-id-nces-ccd,district,1603120,SWAN VALLEY ELEMENTARY DISTRICT,All grades,All,White,49,
+us-id-nces-ccd,district,1603120,SWAN VALLEY ELEMENTARY DISTRICT,All grades,All,White,,Left out so that a count of 1 to 4 cannot be worked out
 us-id-nces-ccd,district,1600166,SYRINGA MOUNTAIN SCHOOL INC.,All grades,All,All students,128,
 us-id-nces-ccd,district,1600166,SYRINGA MOUNTAIN SCHOOL INC.,All grades,All,American Indian or Alaska Native,0,
 us-id-nces-ccd,district,1600166,SYRINGA MOUNTAIN SCHOOL INC.,All grades,All,Asian,0,
@@ -1612,7 +1612,7 @@ us-id-nces-ccd,district,1600166,SYRINGA MOUNTAIN SCHOOL INC.,All grades,All,Blac
 us-id-nces-ccd,district,1600166,SYRINGA MOUNTAIN SCHOOL INC.,All grades,All,Hispanic/Latino,16,
 us-id-nces-ccd,district,1600166,SYRINGA MOUNTAIN SCHOOL INC.,All grades,All,Native Hawaiian or Other Pacific Islander,,1 to 4 students: exact count left out to protect them
 us-id-nces-ccd,district,1600166,SYRINGA MOUNTAIN SCHOOL INC.,All grades,All,Not Specified,0,
-us-id-nces-ccd,district,1600166,SYRINGA MOUNTAIN SCHOOL INC.,All grades,All,Two or more races,7,
+us-id-nces-ccd,district,1600166,SYRINGA MOUNTAIN SCHOOL INC.,All grades,All,Two or more races,,Left out so that a count of 1 to 4 cannot be worked out
 us-id-nces-ccd,district,1600166,SYRINGA MOUNTAIN SCHOOL INC.,All grades,All,White,103,
 us-id-nces-ccd,district,1600015,TAYLOR'S CROSSING PUBLIC CHARTER SCHOOL INC.,All grades,All,All students,375,
 us-id-nces-ccd,district,1600015,TAYLOR'S CROSSING PUBLIC CHARTER SCHOOL INC.,All grades,All,American Indian or Alaska Native,,1 to 4 students: exact count left out to protect them
@@ -1666,7 +1666,7 @@ us-id-nces-ccd,district,1600156,THE SAGE INTERNATIONAL SCHOOL OF BOISE A PUBLIC 
 us-id-nces-ccd,district,1600156,THE SAGE INTERNATIONAL SCHOOL OF BOISE A PUBLIC CHARTER SCH,All grades,All,Hispanic/Latino,95,
 us-id-nces-ccd,district,1600156,THE SAGE INTERNATIONAL SCHOOL OF BOISE A PUBLIC CHARTER SCH,All grades,All,Native Hawaiian or Other Pacific Islander,6,
 us-id-nces-ccd,district,1600156,THE SAGE INTERNATIONAL SCHOOL OF BOISE A PUBLIC CHARTER SCH,All grades,All,Not Specified,0,
-us-id-nces-ccd,district,1600156,THE SAGE INTERNATIONAL SCHOOL OF BOISE A PUBLIC CHARTER SCH,All grades,All,Two or more races,81,
+us-id-nces-ccd,district,1600156,THE SAGE INTERNATIONAL SCHOOL OF BOISE A PUBLIC CHARTER SCH,All grades,All,Two or more races,,Left out so that a count of 1 to 4 cannot be worked out
 us-id-nces-ccd,district,1600156,THE SAGE INTERNATIONAL SCHOOL OF BOISE A PUBLIC CHARTER SCH,All grades,All,White,781,
 us-id-nces-ccd,district,1600194,THOMAS JEFFERSON CHARTER SCHOOL INC.,All grades,All,All students,364,
 us-id-nces-ccd,district,1600194,THOMAS JEFFERSON CHARTER SCHOOL INC.,All grades,All,American Indian or Alaska Native,,1 to 4 students: exact count left out to protect them
@@ -1675,7 +1675,7 @@ us-id-nces-ccd,district,1600194,THOMAS JEFFERSON CHARTER SCHOOL INC.,All grades,
 us-id-nces-ccd,district,1600194,THOMAS JEFFERSON CHARTER SCHOOL INC.,All grades,All,Hispanic/Latino,116,
 us-id-nces-ccd,district,1600194,THOMAS JEFFERSON CHARTER SCHOOL INC.,All grades,All,Native Hawaiian or Other Pacific Islander,,1 to 4 students: exact count left out to protect them
 us-id-nces-ccd,district,1600194,THOMAS JEFFERSON CHARTER SCHOOL INC.,All grades,All,Not Specified,0,
-us-id-nces-ccd,district,1600194,THOMAS JEFFERSON CHARTER SCHOOL INC.,All grades,All,Two or more races,7,
+us-id-nces-ccd,district,1600194,THOMAS JEFFERSON CHARTER SCHOOL INC.,All grades,All,Two or more races,,Left out so that a count of 1 to 4 cannot be worked out
 us-id-nces-ccd,district,1600194,THOMAS JEFFERSON CHARTER SCHOOL INC.,All grades,All,White,231,
 us-id-nces-ccd,district,1603210,THREE CREEK JOINT ELEMENTARY DISTRICT,All grades,All,All students,5,
 us-id-nces-ccd,district,1603210,THREE CREEK JOINT ELEMENTARY DISTRICT,All grades,All,American Indian or Alaska Native,0,
@@ -1693,7 +1693,7 @@ us-id-nces-ccd,district,1600188,TREASURE VALLEY CLASSICAL ACADEMY INC.,All grade
 us-id-nces-ccd,district,1600188,TREASURE VALLEY CLASSICAL ACADEMY INC.,All grades,All,Hispanic/Latino,113,
 us-id-nces-ccd,district,1600188,TREASURE VALLEY CLASSICAL ACADEMY INC.,All grades,All,Native Hawaiian or Other Pacific Islander,5,
 us-id-nces-ccd,district,1600188,TREASURE VALLEY CLASSICAL ACADEMY INC.,All grades,All,Not Specified,0,
-us-id-nces-ccd,district,1600188,TREASURE VALLEY CLASSICAL ACADEMY INC.,All grades,All,Two or more races,15,
+us-id-nces-ccd,district,1600188,TREASURE VALLEY CLASSICAL ACADEMY INC.,All grades,All,Two or more races,,Left out so that a count of 1 to 4 cannot be worked out
 us-id-nces-ccd,district,1600188,TREASURE VALLEY CLASSICAL ACADEMY INC.,All grades,All,White,433,
 us-id-nces-ccd,district,1600009,TROY SCHOOL DISTRICT,All grades,All,All students,336,
 us-id-nces-ccd,district,1600009,TROY SCHOOL DISTRICT,All grades,All,American Indian or Alaska Native,0,
@@ -1721,7 +1721,7 @@ us-id-nces-ccd,district,1603270,VALLEY DISTRICT,All grades,All,Hispanic/Latino,2
 us-id-nces-ccd,district,1603270,VALLEY DISTRICT,All grades,All,Native Hawaiian or Other Pacific Islander,0,
 us-id-nces-ccd,district,1603270,VALLEY DISTRICT,All grades,All,Not Specified,0,
 us-id-nces-ccd,district,1603270,VALLEY DISTRICT,All grades,All,Two or more races,0,
-us-id-nces-ccd,district,1603270,VALLEY DISTRICT,All grades,All,White,249,
+us-id-nces-ccd,district,1603270,VALLEY DISTRICT,All grades,All,White,,Left out so that a count of 1 to 4 cannot be worked out
 us-id-nces-ccd,district,1600600,VALLIVUE SCHOOL DISTRICT,All grades,All,All students,10339,
 us-id-nces-ccd,district,1600600,VALLIVUE SCHOOL DISTRICT,All grades,All,American Indian or Alaska Native,40,
 us-id-nces-ccd,district,1600600,VALLIVUE SCHOOL DISTRICT,All grades,All,Asian,61,
@@ -1820,7 +1820,7 @@ us-id-nces-ccd,district,1600010,WHITEPINE JOINT SCHOOL DISTRICT,All grades,All,H
 us-id-nces-ccd,district,1600010,WHITEPINE JOINT SCHOOL DISTRICT,All grades,All,Native Hawaiian or Other Pacific Islander,0,
 us-id-nces-ccd,district,1600010,WHITEPINE JOINT SCHOOL DISTRICT,All grades,All,Not Specified,0,
 us-id-nces-ccd,district,1600010,WHITEPINE JOINT SCHOOL DISTRICT,All grades,All,Two or more races,0,
-us-id-nces-ccd,district,1600010,WHITEPINE JOINT SCHOOL DISTRICT,All grades,All,White,203,
+us-id-nces-ccd,district,1600010,WHITEPINE JOINT SCHOOL DISTRICT,All grades,All,White,,Left out so that a count of 1 to 4 cannot be worked out
 us-id-nces-ccd,district,1603480,WILDER DISTRICT,All grades,All,All students,610,
 us-id-nces-ccd,district,1603480,WILDER DISTRICT,All grades,All,American Indian or Alaska Native,0,
 us-id-nces-ccd,district,1603480,WILDER DISTRICT,All grades,All,Asian,,1 to 4 students: exact count left out to protect them

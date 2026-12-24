@@ -3,18 +3,10 @@ us-wy-ffiec-hmda,state,56,Wyoming,All applicants,Applications decided,7104,
 us-wy-ffiec-hmda,state,56,Wyoming,All applicants,Loans made,5940,
 us-wy-ffiec-hmda,state,56,Wyoming,All applicants,Applications denied,932,
 us-wy-ffiec-hmda,state,56,Wyoming,All applicants,Denial rate (%),13.1,
-us-wy-ffiec-hmda,state,56,Wyoming,"2 or more minority races, not Hispanic or Latino",Applications decided,5,
-us-wy-ffiec-hmda,state,56,Wyoming,"2 or more minority races, not Hispanic or Latino",Loans made,,1 to 4 applications: exact count left out to protect applicants
-us-wy-ffiec-hmda,state,56,Wyoming,"2 or more minority races, not Hispanic or Latino",Applications denied,,1 to 4 applications: exact count left out to protect applicants
-us-wy-ffiec-hmda,state,56,Wyoming,"2 or more minority races, not Hispanic or Latino",Denial rate (%),,Fewer than 30 applications: too few for a fair rate
 us-wy-ffiec-hmda,state,56,Wyoming,"American Indian or Alaska Native, not Hispanic or Latino",Applications decided,48,
 us-wy-ffiec-hmda,state,56,Wyoming,"American Indian or Alaska Native, not Hispanic or Latino",Loans made,34,
 us-wy-ffiec-hmda,state,56,Wyoming,"American Indian or Alaska Native, not Hispanic or Latino",Applications denied,13,
 us-wy-ffiec-hmda,state,56,Wyoming,"American Indian or Alaska Native, not Hispanic or Latino",Denial rate (%),27.1,
-us-wy-ffiec-hmda,state,56,Wyoming,Applicants of different races or ethnicities,Applications decided,390,
-us-wy-ffiec-hmda,state,56,Wyoming,Applicants of different races or ethnicities,Loans made,339,
-us-wy-ffiec-hmda,state,56,Wyoming,Applicants of different races or ethnicities,Applications denied,42,
-us-wy-ffiec-hmda,state,56,Wyoming,Applicants of different races or ethnicities,Denial rate (%),10.8,
 us-wy-ffiec-hmda,state,56,Wyoming,"Asian, not Hispanic or Latino",Applications decided,62,
 us-wy-ffiec-hmda,state,56,Wyoming,"Asian, not Hispanic or Latino",Loans made,47,
 us-wy-ffiec-hmda,state,56,Wyoming,"Asian, not Hispanic or Latino",Applications denied,13,
@@ -27,6 +19,10 @@ us-wy-ffiec-hmda,state,56,Wyoming,Hispanic or Latino,Applications decided,507,
 us-wy-ffiec-hmda,state,56,Wyoming,Hispanic or Latino,Loans made,336,
 us-wy-ffiec-hmda,state,56,Wyoming,Hispanic or Latino,Applications denied,143,
 us-wy-ffiec-hmda,state,56,Wyoming,Hispanic or Latino,Denial rate (%),28.2,
+us-wy-ffiec-hmda,state,56,Wyoming,More than one race or ethnicity,Applications decided,395,
+us-wy-ffiec-hmda,state,56,Wyoming,More than one race or ethnicity,Loans made,341,
+us-wy-ffiec-hmda,state,56,Wyoming,More than one race or ethnicity,Applications denied,45,
+us-wy-ffiec-hmda,state,56,Wyoming,More than one race or ethnicity,Denial rate (%),11.4,
 us-wy-ffiec-hmda,state,56,Wyoming,"Native Hawaiian or Other Pacific Islander, not Hispanic or Latino",Applications decided,7,
 us-wy-ffiec-hmda,state,56,Wyoming,"Native Hawaiian or Other Pacific Islander, not Hispanic or Latino",Loans made,7,
 us-wy-ffiec-hmda,state,56,Wyoming,"Native Hawaiian or Other Pacific Islander, not Hispanic or Latino",Applications denied,0,
@@ -44,101 +40,97 @@ us-wy-ffiec-hmda,county,56001,Albany County,All applicants,Loans made,353,
 us-wy-ffiec-hmda,county,56001,Albany County,All applicants,Applications denied,35,
 us-wy-ffiec-hmda,county,56001,Albany County,All applicants,Denial rate (%),8.8,
 us-wy-ffiec-hmda,county,56001,Albany County,"American Indian or Alaska Native, not Hispanic or Latino",Applications decided,,1 to 4 applications: exact count left out to protect applicants
-us-wy-ffiec-hmda,county,56001,Albany County,"American Indian or Alaska Native, not Hispanic or Latino",Loans made,,1 to 4 applications: exact count left out to protect applicants
+us-wy-ffiec-hmda,county,56001,Albany County,"American Indian or Alaska Native, not Hispanic or Latino",Loans made,,Left out so that a count of 1 to 4 cannot be worked out
 us-wy-ffiec-hmda,county,56001,Albany County,"American Indian or Alaska Native, not Hispanic or Latino",Applications denied,0,
 us-wy-ffiec-hmda,county,56001,Albany County,"American Indian or Alaska Native, not Hispanic or Latino",Denial rate (%),,Fewer than 30 applications: too few for a fair rate
-us-wy-ffiec-hmda,county,56001,Albany County,Applicants of different races or ethnicities,Applications decided,30,
-us-wy-ffiec-hmda,county,56001,Albany County,Applicants of different races or ethnicities,Loans made,26,
-us-wy-ffiec-hmda,county,56001,Albany County,Applicants of different races or ethnicities,Applications denied,,1 to 4 applications: exact count left out to protect applicants
-us-wy-ffiec-hmda,county,56001,Albany County,Applicants of different races or ethnicities,Denial rate (%),,1 to 4 applications: exact count left out to protect applicants
 us-wy-ffiec-hmda,county,56001,Albany County,"Asian, not Hispanic or Latino",Applications decided,,1 to 4 applications: exact count left out to protect applicants
 us-wy-ffiec-hmda,county,56001,Albany County,"Asian, not Hispanic or Latino",Loans made,,1 to 4 applications: exact count left out to protect applicants
 us-wy-ffiec-hmda,county,56001,Albany County,"Asian, not Hispanic or Latino",Applications denied,0,
 us-wy-ffiec-hmda,county,56001,Albany County,"Asian, not Hispanic or Latino",Denial rate (%),,Fewer than 30 applications: too few for a fair rate
 us-wy-ffiec-hmda,county,56001,Albany County,"Black or African American, not Hispanic or Latino",Applications decided,7,
-us-wy-ffiec-hmda,county,56001,Albany County,"Black or African American, not Hispanic or Latino",Loans made,5,
-us-wy-ffiec-hmda,county,56001,Albany County,"Black or African American, not Hispanic or Latino",Applications denied,,1 to 4 applications: exact count left out to protect applicants
+us-wy-ffiec-hmda,county,56001,Albany County,"Black or African American, not Hispanic or Latino",Loans made,,Left out so that a count of 1 to 4 cannot be worked out
+us-wy-ffiec-hmda,county,56001,Albany County,"Black or African American, not Hispanic or Latino",Applications denied,,Left out so that a count of 1 to 4 cannot be worked out
 us-wy-ffiec-hmda,county,56001,Albany County,"Black or African American, not Hispanic or Latino",Denial rate (%),,Fewer than 30 applications: too few for a fair rate
 us-wy-ffiec-hmda,county,56001,Albany County,Hispanic or Latino,Applications decided,19,
 us-wy-ffiec-hmda,county,56001,Albany County,Hispanic or Latino,Loans made,13,
-us-wy-ffiec-hmda,county,56001,Albany County,Hispanic or Latino,Applications denied,,1 to 4 applications: exact count left out to protect applicants
+us-wy-ffiec-hmda,county,56001,Albany County,Hispanic or Latino,Applications denied,,Left out so that a count of 1 to 4 cannot be worked out
 us-wy-ffiec-hmda,county,56001,Albany County,Hispanic or Latino,Denial rate (%),,Fewer than 30 applications: too few for a fair rate
+us-wy-ffiec-hmda,county,56001,Albany County,More than one race or ethnicity,Applications decided,30,
+us-wy-ffiec-hmda,county,56001,Albany County,More than one race or ethnicity,Loans made,26,
+us-wy-ffiec-hmda,county,56001,Albany County,More than one race or ethnicity,Applications denied,,1 to 4 applications: exact count left out to protect applicants
+us-wy-ffiec-hmda,county,56001,Albany County,More than one race or ethnicity,Denial rate (%),,1 to 4 applications: exact count left out to protect applicants
 us-wy-ffiec-hmda,county,56001,Albany County,Race or ethnicity not reported,Applications decided,56,
 us-wy-ffiec-hmda,county,56001,Albany County,Race or ethnicity not reported,Loans made,51,
-us-wy-ffiec-hmda,county,56001,Albany County,Race or ethnicity not reported,Applications denied,,1 to 4 applications: exact count left out to protect applicants
-us-wy-ffiec-hmda,county,56001,Albany County,Race or ethnicity not reported,Denial rate (%),,1 to 4 applications: exact count left out to protect applicants
+us-wy-ffiec-hmda,county,56001,Albany County,Race or ethnicity not reported,Applications denied,,Left out so that a count of 1 to 4 cannot be worked out
+us-wy-ffiec-hmda,county,56001,Albany County,Race or ethnicity not reported,Denial rate (%),,Left out so that a count of 1 to 4 cannot be worked out
 us-wy-ffiec-hmda,county,56001,Albany County,"White, not Hispanic or Latino",Applications decided,283,
 us-wy-ffiec-hmda,county,56001,Albany County,"White, not Hispanic or Latino",Loans made,254,
-us-wy-ffiec-hmda,county,56001,Albany County,"White, not Hispanic or Latino",Applications denied,23,
-us-wy-ffiec-hmda,county,56001,Albany County,"White, not Hispanic or Latino",Denial rate (%),8.1,
+us-wy-ffiec-hmda,county,56001,Albany County,"White, not Hispanic or Latino",Applications denied,,Left out so that a count of 1 to 4 cannot be worked out
+us-wy-ffiec-hmda,county,56001,Albany County,"White, not Hispanic or Latino",Denial rate (%),,Left out so that a count of 1 to 4 cannot be worked out
 us-wy-ffiec-hmda,county,56003,Big Horn County,All applicants,Applications decided,82,
 us-wy-ffiec-hmda,county,56003,Big Horn County,All applicants,Loans made,69,
 us-wy-ffiec-hmda,county,56003,Big Horn County,All applicants,Applications denied,11,
 us-wy-ffiec-hmda,county,56003,Big Horn County,All applicants,Denial rate (%),13.4,
 us-wy-ffiec-hmda,county,56003,Big Horn County,"American Indian or Alaska Native, not Hispanic or Latino",Applications decided,,1 to 4 applications: exact count left out to protect applicants
-us-wy-ffiec-hmda,county,56003,Big Horn County,"American Indian or Alaska Native, not Hispanic or Latino",Loans made,,1 to 4 applications: exact count left out to protect applicants
+us-wy-ffiec-hmda,county,56003,Big Horn County,"American Indian or Alaska Native, not Hispanic or Latino",Loans made,,Left out so that a count of 1 to 4 cannot be worked out
 us-wy-ffiec-hmda,county,56003,Big Horn County,"American Indian or Alaska Native, not Hispanic or Latino",Applications denied,0,
 us-wy-ffiec-hmda,county,56003,Big Horn County,"American Indian or Alaska Native, not Hispanic or Latino",Denial rate (%),,Fewer than 30 applications: too few for a fair rate
-us-wy-ffiec-hmda,county,56003,Big Horn County,Applicants of different races or ethnicities,Applications decided,,1 to 4 applications: exact count left out to protect applicants
-us-wy-ffiec-hmda,county,56003,Big Horn County,Applicants of different races or ethnicities,Loans made,,1 to 4 applications: exact count left out to protect applicants
-us-wy-ffiec-hmda,county,56003,Big Horn County,Applicants of different races or ethnicities,Applications denied,0,
-us-wy-ffiec-hmda,county,56003,Big Horn County,Applicants of different races or ethnicities,Denial rate (%),,Fewer than 30 applications: too few for a fair rate
 us-wy-ffiec-hmda,county,56003,Big Horn County,Hispanic or Latino,Applications decided,8,
 us-wy-ffiec-hmda,county,56003,Big Horn County,Hispanic or Latino,Loans made,6,
-us-wy-ffiec-hmda,county,56003,Big Horn County,Hispanic or Latino,Applications denied,,1 to 4 applications: exact count left out to protect applicants
+us-wy-ffiec-hmda,county,56003,Big Horn County,Hispanic or Latino,Applications denied,,Left out so that a count of 1 to 4 cannot be worked out
 us-wy-ffiec-hmda,county,56003,Big Horn County,Hispanic or Latino,Denial rate (%),,Fewer than 30 applications: too few for a fair rate
-us-wy-ffiec-hmda,county,56003,Big Horn County,Race or ethnicity not reported,Applications decided,10,
-us-wy-ffiec-hmda,county,56003,Big Horn County,Race or ethnicity not reported,Loans made,6,
-us-wy-ffiec-hmda,county,56003,Big Horn County,Race or ethnicity not reported,Applications denied,,1 to 4 applications: exact count left out to protect applicants
+us-wy-ffiec-hmda,county,56003,Big Horn County,More than one race or ethnicity,Applications decided,,Left out so that a count of 1 to 4 cannot be worked out
+us-wy-ffiec-hmda,county,56003,Big Horn County,More than one race or ethnicity,Loans made,,Left out so that a count of 1 to 4 cannot be worked out
+us-wy-ffiec-hmda,county,56003,Big Horn County,More than one race or ethnicity,Applications denied,0,
+us-wy-ffiec-hmda,county,56003,Big Horn County,More than one race or ethnicity,Denial rate (%),,Fewer than 30 applications: too few for a fair rate
+us-wy-ffiec-hmda,county,56003,Big Horn County,Race or ethnicity not reported,Applications decided,,Left out so that a count of 1 to 4 cannot be worked out
+us-wy-ffiec-hmda,county,56003,Big Horn County,Race or ethnicity not reported,Loans made,,Left out so that a count of 1 to 4 cannot be worked out
+us-wy-ffiec-hmda,county,56003,Big Horn County,Race or ethnicity not reported,Applications denied,,Left out so that a count of 1 to 4 cannot be worked out
 us-wy-ffiec-hmda,county,56003,Big Horn County,Race or ethnicity not reported,Denial rate (%),,Fewer than 30 applications: too few for a fair rate
 us-wy-ffiec-hmda,county,56003,Big Horn County,"White, not Hispanic or Latino",Applications decided,62,
 us-wy-ffiec-hmda,county,56003,Big Horn County,"White, not Hispanic or Latino",Loans made,55,
-us-wy-ffiec-hmda,county,56003,Big Horn County,"White, not Hispanic or Latino",Applications denied,6,
-us-wy-ffiec-hmda,county,56003,Big Horn County,"White, not Hispanic or Latino",Denial rate (%),9.7,
+us-wy-ffiec-hmda,county,56003,Big Horn County,"White, not Hispanic or Latino",Applications denied,,Left out so that a count of 1 to 4 cannot be worked out
+us-wy-ffiec-hmda,county,56003,Big Horn County,"White, not Hispanic or Latino",Denial rate (%),,Left out so that a count of 1 to 4 cannot be worked out
 us-wy-ffiec-hmda,county,56005,Campbell County,All applicants,Applications decided,523,
 us-wy-ffiec-hmda,county,56005,Campbell County,All applicants,Loans made,432,
 us-wy-ffiec-hmda,county,56005,Campbell County,All applicants,Applications denied,55,
 us-wy-ffiec-hmda,county,56005,Campbell County,All applicants,Denial rate (%),10.5,
 us-wy-ffiec-hmda,county,56005,Campbell County,"American Indian or Alaska Native, not Hispanic or Latino",Applications decided,5,
-us-wy-ffiec-hmda,county,56005,Campbell County,"American Indian or Alaska Native, not Hispanic or Latino",Loans made,,1 to 4 applications: exact count left out to protect applicants
+us-wy-ffiec-hmda,county,56005,Campbell County,"American Indian or Alaska Native, not Hispanic or Latino",Loans made,,Left out so that a count of 1 to 4 cannot be worked out
 us-wy-ffiec-hmda,county,56005,Campbell County,"American Indian or Alaska Native, not Hispanic or Latino",Applications denied,0,
 us-wy-ffiec-hmda,county,56005,Campbell County,"American Indian or Alaska Native, not Hispanic or Latino",Denial rate (%),,Fewer than 30 applications: too few for a fair rate
-us-wy-ffiec-hmda,county,56005,Campbell County,Applicants of different races or ethnicities,Applications decided,24,
-us-wy-ffiec-hmda,county,56005,Campbell County,Applicants of different races or ethnicities,Loans made,23,
-us-wy-ffiec-hmda,county,56005,Campbell County,Applicants of different races or ethnicities,Applications denied,0,
-us-wy-ffiec-hmda,county,56005,Campbell County,Applicants of different races or ethnicities,Denial rate (%),,Fewer than 30 applications: too few for a fair rate
 us-wy-ffiec-hmda,county,56005,Campbell County,"Asian, not Hispanic or Latino",Applications decided,,1 to 4 applications: exact count left out to protect applicants
-us-wy-ffiec-hmda,county,56005,Campbell County,"Asian, not Hispanic or Latino",Loans made,,1 to 4 applications: exact count left out to protect applicants
+us-wy-ffiec-hmda,county,56005,Campbell County,"Asian, not Hispanic or Latino",Loans made,,Left out so that a count of 1 to 4 cannot be worked out
 us-wy-ffiec-hmda,county,56005,Campbell County,"Asian, not Hispanic or Latino",Applications denied,0,
 us-wy-ffiec-hmda,county,56005,Campbell County,"Asian, not Hispanic or Latino",Denial rate (%),,Fewer than 30 applications: too few for a fair rate
 us-wy-ffiec-hmda,county,56005,Campbell County,"Black or African American, not Hispanic or Latino",Applications decided,7,
-us-wy-ffiec-hmda,county,56005,Campbell County,"Black or African American, not Hispanic or Latino",Loans made,6,
-us-wy-ffiec-hmda,county,56005,Campbell County,"Black or African American, not Hispanic or Latino",Applications denied,,1 to 4 applications: exact count left out to protect applicants
+us-wy-ffiec-hmda,county,56005,Campbell County,"Black or African American, not Hispanic or Latino",Loans made,,Left out so that a count of 1 to 4 cannot be worked out
+us-wy-ffiec-hmda,county,56005,Campbell County,"Black or African American, not Hispanic or Latino",Applications denied,,Left out so that a count of 1 to 4 cannot be worked out
 us-wy-ffiec-hmda,county,56005,Campbell County,"Black or African American, not Hispanic or Latino",Denial rate (%),,Fewer than 30 applications: too few for a fair rate
 us-wy-ffiec-hmda,county,56005,Campbell County,Hispanic or Latino,Applications decided,42,
 us-wy-ffiec-hmda,county,56005,Campbell County,Hispanic or Latino,Loans made,22,
-us-wy-ffiec-hmda,county,56005,Campbell County,Hispanic or Latino,Applications denied,10,
-us-wy-ffiec-hmda,county,56005,Campbell County,Hispanic or Latino,Denial rate (%),23.8,
+us-wy-ffiec-hmda,county,56005,Campbell County,Hispanic or Latino,Applications denied,,Left out so that a count of 1 to 4 cannot be worked out
+us-wy-ffiec-hmda,county,56005,Campbell County,Hispanic or Latino,Denial rate (%),,Left out so that a count of 1 to 4 cannot be worked out
+us-wy-ffiec-hmda,county,56005,Campbell County,More than one race or ethnicity,Applications decided,,Left out so that a count of 1 to 4 cannot be worked out
+us-wy-ffiec-hmda,county,56005,Campbell County,More than one race or ethnicity,Loans made,,Left out so that a count of 1 to 4 cannot be worked out
+us-wy-ffiec-hmda,county,56005,Campbell County,More than one race or ethnicity,Applications denied,0,
+us-wy-ffiec-hmda,county,56005,Campbell County,More than one race or ethnicity,Denial rate (%),,Fewer than 30 applications: too few for a fair rate
 us-wy-ffiec-hmda,county,56005,Campbell County,"Native Hawaiian or Other Pacific Islander, not Hispanic or Latino",Applications decided,,1 to 4 applications: exact count left out to protect applicants
-us-wy-ffiec-hmda,county,56005,Campbell County,"Native Hawaiian or Other Pacific Islander, not Hispanic or Latino",Loans made,,1 to 4 applications: exact count left out to protect applicants
+us-wy-ffiec-hmda,county,56005,Campbell County,"Native Hawaiian or Other Pacific Islander, not Hispanic or Latino",Loans made,,Left out so that a count of 1 to 4 cannot be worked out
 us-wy-ffiec-hmda,county,56005,Campbell County,"Native Hawaiian or Other Pacific Islander, not Hispanic or Latino",Applications denied,0,
 us-wy-ffiec-hmda,county,56005,Campbell County,"Native Hawaiian or Other Pacific Islander, not Hispanic or Latino",Denial rate (%),,Fewer than 30 applications: too few for a fair rate
 us-wy-ffiec-hmda,county,56005,Campbell County,Race or ethnicity not reported,Applications decided,52,
-us-wy-ffiec-hmda,county,56005,Campbell County,Race or ethnicity not reported,Loans made,36,
-us-wy-ffiec-hmda,county,56005,Campbell County,Race or ethnicity not reported,Applications denied,11,
-us-wy-ffiec-hmda,county,56005,Campbell County,Race or ethnicity not reported,Denial rate (%),21.2,
+us-wy-ffiec-hmda,county,56005,Campbell County,Race or ethnicity not reported,Loans made,,Left out so that a count of 1 to 4 cannot be worked out
+us-wy-ffiec-hmda,county,56005,Campbell County,Race or ethnicity not reported,Applications denied,,Left out so that a count of 1 to 4 cannot be worked out
+us-wy-ffiec-hmda,county,56005,Campbell County,Race or ethnicity not reported,Denial rate (%),,Left out so that a count of 1 to 4 cannot be worked out
 us-wy-ffiec-hmda,county,56005,Campbell County,"White, not Hispanic or Latino",Applications decided,391,
-us-wy-ffiec-hmda,county,56005,Campbell County,"White, not Hispanic or Latino",Loans made,339,
-us-wy-ffiec-hmda,county,56005,Campbell County,"White, not Hispanic or Latino",Applications denied,33,
-us-wy-ffiec-hmda,county,56005,Campbell County,"White, not Hispanic or Latino",Denial rate (%),8.4,
+us-wy-ffiec-hmda,county,56005,Campbell County,"White, not Hispanic or Latino",Loans made,,Left out so that a count of 1 to 4 cannot be worked out
+us-wy-ffiec-hmda,county,56005,Campbell County,"White, not Hispanic or Latino",Applications denied,,Left out so that a count of 1 to 4 cannot be worked out
+us-wy-ffiec-hmda,county,56005,Campbell County,"White, not Hispanic or Latino",Denial rate (%),,Left out so that a count of 1 to 4 cannot be worked out
 us-wy-ffiec-hmda,county,56007,Carbon County,All applicants,Applications decided,172,
 us-wy-ffiec-hmda,county,56007,Carbon County,All applicants,Loans made,145,
 us-wy-ffiec-hmda,county,56007,Carbon County,All applicants,Applications denied,27,
 us-wy-ffiec-hmda,county,56007,Carbon County,All applicants,Denial rate (%),15.7,
-us-wy-ffiec-hmda,county,56007,Carbon County,Applicants of different races or ethnicities,Applications decided,5,
-us-wy-ffiec-hmda,county,56007,Carbon County,Applicants of different races or ethnicities,Loans made,5,
-us-wy-ffiec-hmda,county,56007,Carbon County,Applicants of different races or ethnicities,Applications denied,0,
-us-wy-ffiec-hmda,county,56007,Carbon County,Applicants of different races or ethnicities,Denial rate (%),,Fewer than 30 applications: too few for a fair rate
 us-wy-ffiec-hmda,county,56007,Carbon County,"Asian, not Hispanic or Latino",Applications decided,,1 to 4 applications: exact count left out to protect applicants
 us-wy-ffiec-hmda,county,56007,Carbon County,"Asian, not Hispanic or Latino",Loans made,,1 to 4 applications: exact count left out to protect applicants
 us-wy-ffiec-hmda,county,56007,Carbon County,"Asian, not Hispanic or Latino",Applications denied,0,
@@ -148,249 +140,237 @@ us-wy-ffiec-hmda,county,56007,Carbon County,"Black or African American, not Hisp
 us-wy-ffiec-hmda,county,56007,Carbon County,"Black or African American, not Hispanic or Latino",Applications denied,0,
 us-wy-ffiec-hmda,county,56007,Carbon County,"Black or African American, not Hispanic or Latino",Denial rate (%),,Fewer than 30 applications: too few for a fair rate
 us-wy-ffiec-hmda,county,56007,Carbon County,Hispanic or Latino,Applications decided,20,
-us-wy-ffiec-hmda,county,56007,Carbon County,Hispanic or Latino,Loans made,18,
-us-wy-ffiec-hmda,county,56007,Carbon County,Hispanic or Latino,Applications denied,,1 to 4 applications: exact count left out to protect applicants
+us-wy-ffiec-hmda,county,56007,Carbon County,Hispanic or Latino,Loans made,,Left out so that a count of 1 to 4 cannot be worked out
+us-wy-ffiec-hmda,county,56007,Carbon County,Hispanic or Latino,Applications denied,,Left out so that a count of 1 to 4 cannot be worked out
 us-wy-ffiec-hmda,county,56007,Carbon County,Hispanic or Latino,Denial rate (%),,Fewer than 30 applications: too few for a fair rate
-us-wy-ffiec-hmda,county,56007,Carbon County,Race or ethnicity not reported,Applications decided,26,
-us-wy-ffiec-hmda,county,56007,Carbon County,Race or ethnicity not reported,Loans made,21,
-us-wy-ffiec-hmda,county,56007,Carbon County,Race or ethnicity not reported,Applications denied,5,
+us-wy-ffiec-hmda,county,56007,Carbon County,More than one race or ethnicity,Applications decided,,Left out so that a count of 1 to 4 cannot be worked out
+us-wy-ffiec-hmda,county,56007,Carbon County,More than one race or ethnicity,Loans made,,Left out so that a count of 1 to 4 cannot be worked out
+us-wy-ffiec-hmda,county,56007,Carbon County,More than one race or ethnicity,Applications denied,0,
+us-wy-ffiec-hmda,county,56007,Carbon County,More than one race or ethnicity,Denial rate (%),,Fewer than 30 applications: too few for a fair rate
+us-wy-ffiec-hmda,county,56007,Carbon County,Race or ethnicity not reported,Applications decided,,Left out so that a count of 1 to 4 cannot be worked out
+us-wy-ffiec-hmda,county,56007,Carbon County,Race or ethnicity not reported,Loans made,,Left out so that a count of 1 to 4 cannot be worked out
+us-wy-ffiec-hmda,county,56007,Carbon County,Race or ethnicity not reported,Applications denied,,Left out so that a count of 1 to 4 cannot be worked out
 us-wy-ffiec-hmda,county,56007,Carbon County,Race or ethnicity not reported,Denial rate (%),,Fewer than 30 applications: too few for a fair rate
 us-wy-ffiec-hmda,county,56007,Carbon County,"White, not Hispanic or Latino",Applications decided,119,
-us-wy-ffiec-hmda,county,56007,Carbon County,"White, not Hispanic or Latino",Loans made,99,
-us-wy-ffiec-hmda,county,56007,Carbon County,"White, not Hispanic or Latino",Applications denied,20,
-us-wy-ffiec-hmda,county,56007,Carbon County,"White, not Hispanic or Latino",Denial rate (%),16.8,
+us-wy-ffiec-hmda,county,56007,Carbon County,"White, not Hispanic or Latino",Loans made,,Left out so that a count of 1 to 4 cannot be worked out
+us-wy-ffiec-hmda,county,56007,Carbon County,"White, not Hispanic or Latino",Applications denied,,Left out so that a count of 1 to 4 cannot be worked out
+us-wy-ffiec-hmda,county,56007,Carbon County,"White, not Hispanic or Latino",Denial rate (%),,Left out so that a count of 1 to 4 cannot be worked out
 us-wy-ffiec-hmda,county,56009,Converse County,All applicants,Applications decided,133,
 us-wy-ffiec-hmda,county,56009,Converse County,All applicants,Loans made,114,
 us-wy-ffiec-hmda,county,56009,Converse County,All applicants,Applications denied,12,
 us-wy-ffiec-hmda,county,56009,Converse County,All applicants,Denial rate (%),9.0,
 us-wy-ffiec-hmda,county,56009,Converse County,"American Indian or Alaska Native, not Hispanic or Latino",Applications decided,,1 to 4 applications: exact count left out to protect applicants
-us-wy-ffiec-hmda,county,56009,Converse County,"American Indian or Alaska Native, not Hispanic or Latino",Loans made,,1 to 4 applications: exact count left out to protect applicants
+us-wy-ffiec-hmda,county,56009,Converse County,"American Indian or Alaska Native, not Hispanic or Latino",Loans made,,Left out so that a count of 1 to 4 cannot be worked out
 us-wy-ffiec-hmda,county,56009,Converse County,"American Indian or Alaska Native, not Hispanic or Latino",Applications denied,0,
 us-wy-ffiec-hmda,county,56009,Converse County,"American Indian or Alaska Native, not Hispanic or Latino",Denial rate (%),,Fewer than 30 applications: too few for a fair rate
 us-wy-ffiec-hmda,county,56009,Converse County,Hispanic or Latino,Applications decided,8,
-us-wy-ffiec-hmda,county,56009,Converse County,Hispanic or Latino,Loans made,7,
-us-wy-ffiec-hmda,county,56009,Converse County,Hispanic or Latino,Applications denied,,1 to 4 applications: exact count left out to protect applicants
+us-wy-ffiec-hmda,county,56009,Converse County,Hispanic or Latino,Loans made,,Left out so that a count of 1 to 4 cannot be worked out
+us-wy-ffiec-hmda,county,56009,Converse County,Hispanic or Latino,Applications denied,,Left out so that a count of 1 to 4 cannot be worked out
 us-wy-ffiec-hmda,county,56009,Converse County,Hispanic or Latino,Denial rate (%),,Fewer than 30 applications: too few for a fair rate
-us-wy-ffiec-hmda,county,56009,Converse County,Race or ethnicity not reported,Applications decided,17,
+us-wy-ffiec-hmda,county,56009,Converse County,Race or ethnicity not reported,Applications decided,,Left out so that a count of 1 to 4 cannot be worked out
 us-wy-ffiec-hmda,county,56009,Converse County,Race or ethnicity not reported,Loans made,12,
-us-wy-ffiec-hmda,county,56009,Converse County,Race or ethnicity not reported,Applications denied,,1 to 4 applications: exact count left out to protect applicants
+us-wy-ffiec-hmda,county,56009,Converse County,Race or ethnicity not reported,Applications denied,,Left out so that a count of 1 to 4 cannot be worked out
 us-wy-ffiec-hmda,county,56009,Converse County,Race or ethnicity not reported,Denial rate (%),,Fewer than 30 applications: too few for a fair rate
 us-wy-ffiec-hmda,county,56009,Converse County,"White, not Hispanic or Latino",Applications decided,107,
 us-wy-ffiec-hmda,county,56009,Converse County,"White, not Hispanic or Latino",Loans made,94,
-us-wy-ffiec-hmda,county,56009,Converse County,"White, not Hispanic or Latino",Applications denied,9,
-us-wy-ffiec-hmda,county,56009,Converse County,"White, not Hispanic or Latino",Denial rate (%),8.4,
+us-wy-ffiec-hmda,county,56009,Converse County,"White, not Hispanic or Latino",Applications denied,,Left out so that a count of 1 to 4 cannot be worked out
+us-wy-ffiec-hmda,county,56009,Converse County,"White, not Hispanic or Latino",Denial rate (%),,Left out so that a count of 1 to 4 cannot be worked out
 us-wy-ffiec-hmda,county,56011,Crook County,All applicants,Applications decided,62,
 us-wy-ffiec-hmda,county,56011,Crook County,All applicants,Loans made,50,
 us-wy-ffiec-hmda,county,56011,Crook County,All applicants,Applications denied,12,
 us-wy-ffiec-hmda,county,56011,Crook County,All applicants,Denial rate (%),19.4,
 us-wy-ffiec-hmda,county,56011,Crook County,"American Indian or Alaska Native, not Hispanic or Latino",Applications decided,,1 to 4 applications: exact count left out to protect applicants
-us-wy-ffiec-hmda,county,56011,Crook County,"American Indian or Alaska Native, not Hispanic or Latino",Loans made,,1 to 4 applications: exact count left out to protect applicants
+us-wy-ffiec-hmda,county,56011,Crook County,"American Indian or Alaska Native, not Hispanic or Latino",Loans made,,Left out so that a count of 1 to 4 cannot be worked out
 us-wy-ffiec-hmda,county,56011,Crook County,"American Indian or Alaska Native, not Hispanic or Latino",Applications denied,0,
 us-wy-ffiec-hmda,county,56011,Crook County,"American Indian or Alaska Native, not Hispanic or Latino",Denial rate (%),,Fewer than 30 applications: too few for a fair rate
-us-wy-ffiec-hmda,county,56011,Crook County,Applicants of different races or ethnicities,Applications decided,,1 to 4 applications: exact count left out to protect applicants
-us-wy-ffiec-hmda,county,56011,Crook County,Applicants of different races or ethnicities,Loans made,,1 to 4 applications: exact count left out to protect applicants
-us-wy-ffiec-hmda,county,56011,Crook County,Applicants of different races or ethnicities,Applications denied,0,
-us-wy-ffiec-hmda,county,56011,Crook County,Applicants of different races or ethnicities,Denial rate (%),,Fewer than 30 applications: too few for a fair rate
 us-wy-ffiec-hmda,county,56011,Crook County,Hispanic or Latino,Applications decided,,1 to 4 applications: exact count left out to protect applicants
 us-wy-ffiec-hmda,county,56011,Crook County,Hispanic or Latino,Loans made,0,
-us-wy-ffiec-hmda,county,56011,Crook County,Hispanic or Latino,Applications denied,,1 to 4 applications: exact count left out to protect applicants
+us-wy-ffiec-hmda,county,56011,Crook County,Hispanic or Latino,Applications denied,,Left out so that a count of 1 to 4 cannot be worked out
 us-wy-ffiec-hmda,county,56011,Crook County,Hispanic or Latino,Denial rate (%),,Fewer than 30 applications: too few for a fair rate
+us-wy-ffiec-hmda,county,56011,Crook County,More than one race or ethnicity,Applications decided,,Left out so that a count of 1 to 4 cannot be worked out
+us-wy-ffiec-hmda,county,56011,Crook County,More than one race or ethnicity,Loans made,,1 to 4 applications: exact count left out to protect applicants
+us-wy-ffiec-hmda,county,56011,Crook County,More than one race or ethnicity,Applications denied,0,
+us-wy-ffiec-hmda,county,56011,Crook County,More than one race or ethnicity,Denial rate (%),,Fewer than 30 applications: too few for a fair rate
 us-wy-ffiec-hmda,county,56011,Crook County,"Native Hawaiian or Other Pacific Islander, not Hispanic or Latino",Applications decided,,1 to 4 applications: exact count left out to protect applicants
 us-wy-ffiec-hmda,county,56011,Crook County,"Native Hawaiian or Other Pacific Islander, not Hispanic or Latino",Loans made,,1 to 4 applications: exact count left out to protect applicants
 us-wy-ffiec-hmda,county,56011,Crook County,"Native Hawaiian or Other Pacific Islander, not Hispanic or Latino",Applications denied,0,
 us-wy-ffiec-hmda,county,56011,Crook County,"Native Hawaiian or Other Pacific Islander, not Hispanic or Latino",Denial rate (%),,Fewer than 30 applications: too few for a fair rate
-us-wy-ffiec-hmda,county,56011,Crook County,Race or ethnicity not reported,Applications decided,6,
-us-wy-ffiec-hmda,county,56011,Crook County,Race or ethnicity not reported,Loans made,6,
+us-wy-ffiec-hmda,county,56011,Crook County,Race or ethnicity not reported,Applications decided,,Left out so that a count of 1 to 4 cannot be worked out
+us-wy-ffiec-hmda,county,56011,Crook County,Race or ethnicity not reported,Loans made,,Left out so that a count of 1 to 4 cannot be worked out
 us-wy-ffiec-hmda,county,56011,Crook County,Race or ethnicity not reported,Applications denied,0,
 us-wy-ffiec-hmda,county,56011,Crook County,Race or ethnicity not reported,Denial rate (%),,Fewer than 30 applications: too few for a fair rate
-us-wy-ffiec-hmda,county,56011,Crook County,"White, not Hispanic or Latino",Applications decided,49,
+us-wy-ffiec-hmda,county,56011,Crook County,"White, not Hispanic or Latino",Applications decided,,Left out so that a count of 1 to 4 cannot be worked out
 us-wy-ffiec-hmda,county,56011,Crook County,"White, not Hispanic or Latino",Loans made,38,
-us-wy-ffiec-hmda,county,56011,Crook County,"White, not Hispanic or Latino",Applications denied,11,
-us-wy-ffiec-hmda,county,56011,Crook County,"White, not Hispanic or Latino",Denial rate (%),22.4,
+us-wy-ffiec-hmda,county,56011,Crook County,"White, not Hispanic or Latino",Applications denied,,Left out so that a count of 1 to 4 cannot be worked out
+us-wy-ffiec-hmda,county,56011,Crook County,"White, not Hispanic or Latino",Denial rate (%),,Left out so that a count of 1 to 4 cannot be worked out
 us-wy-ffiec-hmda,county,56013,Fremont County,All applicants,Applications decided,271,
 us-wy-ffiec-hmda,county,56013,Fremont County,All applicants,Loans made,215,
 us-wy-ffiec-hmda,county,56013,Fremont County,All applicants,Applications denied,48,
 us-wy-ffiec-hmda,county,56013,Fremont County,All applicants,Denial rate (%),17.7,
-us-wy-ffiec-hmda,county,56013,Fremont County,"2 or more minority races, not Hispanic or Latino",Applications decided,,1 to 4 applications: exact count left out to protect applicants
-us-wy-ffiec-hmda,county,56013,Fremont County,"2 or more minority races, not Hispanic or Latino",Loans made,0,
-us-wy-ffiec-hmda,county,56013,Fremont County,"2 or more minority races, not Hispanic or Latino",Applications denied,,1 to 4 applications: exact count left out to protect applicants
-us-wy-ffiec-hmda,county,56013,Fremont County,"2 or more minority races, not Hispanic or Latino",Denial rate (%),,Fewer than 30 applications: too few for a fair rate
 us-wy-ffiec-hmda,county,56013,Fremont County,"American Indian or Alaska Native, not Hispanic or Latino",Applications decided,6,
-us-wy-ffiec-hmda,county,56013,Fremont County,"American Indian or Alaska Native, not Hispanic or Latino",Loans made,,1 to 4 applications: exact count left out to protect applicants
+us-wy-ffiec-hmda,county,56013,Fremont County,"American Indian or Alaska Native, not Hispanic or Latino",Loans made,,Left out so that a count of 1 to 4 cannot be worked out
 us-wy-ffiec-hmda,county,56013,Fremont County,"American Indian or Alaska Native, not Hispanic or Latino",Applications denied,,1 to 4 applications: exact count left out to protect applicants
 us-wy-ffiec-hmda,county,56013,Fremont County,"American Indian or Alaska Native, not Hispanic or Latino",Denial rate (%),,Fewer than 30 applications: too few for a fair rate
-us-wy-ffiec-hmda,county,56013,Fremont County,Applicants of different races or ethnicities,Applications decided,12,
-us-wy-ffiec-hmda,county,56013,Fremont County,Applicants of different races or ethnicities,Loans made,9,
-us-wy-ffiec-hmda,county,56013,Fremont County,Applicants of different races or ethnicities,Applications denied,,1 to 4 applications: exact count left out to protect applicants
-us-wy-ffiec-hmda,county,56013,Fremont County,Applicants of different races or ethnicities,Denial rate (%),,Fewer than 30 applications: too few for a fair rate
 us-wy-ffiec-hmda,county,56013,Fremont County,"Asian, not Hispanic or Latino",Applications decided,,1 to 4 applications: exact count left out to protect applicants
 us-wy-ffiec-hmda,county,56013,Fremont County,"Asian, not Hispanic or Latino",Loans made,,1 to 4 applications: exact count left out to protect applicants
 us-wy-ffiec-hmda,county,56013,Fremont County,"Asian, not Hispanic or Latino",Applications denied,0,
 us-wy-ffiec-hmda,county,56013,Fremont County,"Asian, not Hispanic or Latino",Denial rate (%),,Fewer than 30 applications: too few for a fair rate
 us-wy-ffiec-hmda,county,56013,Fremont County,"Black or African American, not Hispanic or Latino",Applications decided,,1 to 4 applications: exact count left out to protect applicants
 us-wy-ffiec-hmda,county,56013,Fremont County,"Black or African American, not Hispanic or Latino",Loans made,,1 to 4 applications: exact count left out to protect applicants
-us-wy-ffiec-hmda,county,56013,Fremont County,"Black or African American, not Hispanic or Latino",Applications denied,,1 to 4 applications: exact count left out to protect applicants
+us-wy-ffiec-hmda,county,56013,Fremont County,"Black or African American, not Hispanic or Latino",Applications denied,,Left out so that a count of 1 to 4 cannot be worked out
 us-wy-ffiec-hmda,county,56013,Fremont County,"Black or African American, not Hispanic or Latino",Denial rate (%),,Fewer than 30 applications: too few for a fair rate
 us-wy-ffiec-hmda,county,56013,Fremont County,Hispanic or Latino,Applications decided,11,
 us-wy-ffiec-hmda,county,56013,Fremont County,Hispanic or Latino,Loans made,8,
-us-wy-ffiec-hmda,county,56013,Fremont County,Hispanic or Latino,Applications denied,,1 to 4 applications: exact count left out to protect applicants
+us-wy-ffiec-hmda,county,56013,Fremont County,Hispanic or Latino,Applications denied,,Left out so that a count of 1 to 4 cannot be worked out
 us-wy-ffiec-hmda,county,56013,Fremont County,Hispanic or Latino,Denial rate (%),,Fewer than 30 applications: too few for a fair rate
+us-wy-ffiec-hmda,county,56013,Fremont County,More than one race or ethnicity,Applications decided,13,
+us-wy-ffiec-hmda,county,56013,Fremont County,More than one race or ethnicity,Loans made,9,
+us-wy-ffiec-hmda,county,56013,Fremont County,More than one race or ethnicity,Applications denied,,1 to 4 applications: exact count left out to protect applicants
+us-wy-ffiec-hmda,county,56013,Fremont County,More than one race or ethnicity,Denial rate (%),,Fewer than 30 applications: too few for a fair rate
 us-wy-ffiec-hmda,county,56013,Fremont County,Race or ethnicity not reported,Applications decided,29,
 us-wy-ffiec-hmda,county,56013,Fremont County,Race or ethnicity not reported,Loans made,25,
-us-wy-ffiec-hmda,county,56013,Fremont County,Race or ethnicity not reported,Applications denied,,1 to 4 applications: exact count left out to protect applicants
+us-wy-ffiec-hmda,county,56013,Fremont County,Race or ethnicity not reported,Applications denied,,Left out so that a count of 1 to 4 cannot be worked out
 us-wy-ffiec-hmda,county,56013,Fremont County,Race or ethnicity not reported,Denial rate (%),,Fewer than 30 applications: too few for a fair rate
 us-wy-ffiec-hmda,county,56013,Fremont County,"White, not Hispanic or Latino",Applications decided,208,
 us-wy-ffiec-hmda,county,56013,Fremont County,"White, not Hispanic or Latino",Loans made,167,
-us-wy-ffiec-hmda,county,56013,Fremont County,"White, not Hispanic or Latino",Applications denied,36,
-us-wy-ffiec-hmda,county,56013,Fremont County,"White, not Hispanic or Latino",Denial rate (%),17.3,
+us-wy-ffiec-hmda,county,56013,Fremont County,"White, not Hispanic or Latino",Applications denied,,Left out so that a count of 1 to 4 cannot be worked out
+us-wy-ffiec-hmda,county,56013,Fremont County,"White, not Hispanic or Latino",Denial rate (%),,Left out so that a count of 1 to 4 cannot be worked out
 us-wy-ffiec-hmda,county,56015,Goshen County,All applicants,Applications decided,110,
 us-wy-ffiec-hmda,county,56015,Goshen County,All applicants,Loans made,87,
 us-wy-ffiec-hmda,county,56015,Goshen County,All applicants,Applications denied,19,
 us-wy-ffiec-hmda,county,56015,Goshen County,All applicants,Denial rate (%),17.3,
 us-wy-ffiec-hmda,county,56015,Goshen County,"American Indian or Alaska Native, not Hispanic or Latino",Applications decided,,1 to 4 applications: exact count left out to protect applicants
-us-wy-ffiec-hmda,county,56015,Goshen County,"American Indian or Alaska Native, not Hispanic or Latino",Loans made,,1 to 4 applications: exact count left out to protect applicants
+us-wy-ffiec-hmda,county,56015,Goshen County,"American Indian or Alaska Native, not Hispanic or Latino",Loans made,,Left out so that a count of 1 to 4 cannot be worked out
 us-wy-ffiec-hmda,county,56015,Goshen County,"American Indian or Alaska Native, not Hispanic or Latino",Applications denied,0,
 us-wy-ffiec-hmda,county,56015,Goshen County,"American Indian or Alaska Native, not Hispanic or Latino",Denial rate (%),,Fewer than 30 applications: too few for a fair rate
-us-wy-ffiec-hmda,county,56015,Goshen County,Applicants of different races or ethnicities,Applications decided,11,
-us-wy-ffiec-hmda,county,56015,Goshen County,Applicants of different races or ethnicities,Loans made,11,
-us-wy-ffiec-hmda,county,56015,Goshen County,Applicants of different races or ethnicities,Applications denied,0,
-us-wy-ffiec-hmda,county,56015,Goshen County,Applicants of different races or ethnicities,Denial rate (%),,Fewer than 30 applications: too few for a fair rate
 us-wy-ffiec-hmda,county,56015,Goshen County,Hispanic or Latino,Applications decided,,1 to 4 applications: exact count left out to protect applicants
 us-wy-ffiec-hmda,county,56015,Goshen County,Hispanic or Latino,Loans made,,1 to 4 applications: exact count left out to protect applicants
-us-wy-ffiec-hmda,county,56015,Goshen County,Hispanic or Latino,Applications denied,,1 to 4 applications: exact count left out to protect applicants
+us-wy-ffiec-hmda,county,56015,Goshen County,Hispanic or Latino,Applications denied,,Left out so that a count of 1 to 4 cannot be worked out
 us-wy-ffiec-hmda,county,56015,Goshen County,Hispanic or Latino,Denial rate (%),,Fewer than 30 applications: too few for a fair rate
+us-wy-ffiec-hmda,county,56015,Goshen County,More than one race or ethnicity,Applications decided,,Left out so that a count of 1 to 4 cannot be worked out
+us-wy-ffiec-hmda,county,56015,Goshen County,More than one race or ethnicity,Loans made,,Left out so that a count of 1 to 4 cannot be worked out
+us-wy-ffiec-hmda,county,56015,Goshen County,More than one race or ethnicity,Applications denied,0,
+us-wy-ffiec-hmda,county,56015,Goshen County,More than one race or ethnicity,Denial rate (%),,Fewer than 30 applications: too few for a fair rate
 us-wy-ffiec-hmda,county,56015,Goshen County,Race or ethnicity not reported,Applications decided,12,
-us-wy-ffiec-hmda,county,56015,Goshen County,Race or ethnicity not reported,Loans made,10,
+us-wy-ffiec-hmda,county,56015,Goshen County,Race or ethnicity not reported,Loans made,,Left out so that a count of 1 to 4 cannot be worked out
 us-wy-ffiec-hmda,county,56015,Goshen County,Race or ethnicity not reported,Applications denied,0,
 us-wy-ffiec-hmda,county,56015,Goshen County,Race or ethnicity not reported,Denial rate (%),,Fewer than 30 applications: too few for a fair rate
 us-wy-ffiec-hmda,county,56015,Goshen County,"White, not Hispanic or Latino",Applications decided,84,
 us-wy-ffiec-hmda,county,56015,Goshen County,"White, not Hispanic or Latino",Loans made,64,
-us-wy-ffiec-hmda,county,56015,Goshen County,"White, not Hispanic or Latino",Applications denied,18,
-us-wy-ffiec-hmda,county,56015,Goshen County,"White, not Hispanic or Latino",Denial rate (%),21.4,
+us-wy-ffiec-hmda,county,56015,Goshen County,"White, not Hispanic or Latino",Applications denied,,Left out so that a count of 1 to 4 cannot be worked out
+us-wy-ffiec-hmda,county,56015,Goshen County,"White, not Hispanic or Latino",Denial rate (%),,Left out so that a count of 1 to 4 cannot be worked out
 us-wy-ffiec-hmda,county,56017,Hot Springs County,All applicants,Applications decided,28,
 us-wy-ffiec-hmda,county,56017,Hot Springs County,All applicants,Loans made,25,
 us-wy-ffiec-hmda,county,56017,Hot Springs County,All applicants,Applications denied,,1 to 4 applications: exact count left out to protect applicants
 us-wy-ffiec-hmda,county,56017,Hot Springs County,All applicants,Denial rate (%),,Fewer than 30 applications: too few for a fair rate
-us-wy-ffiec-hmda,county,56017,Hot Springs County,"2 or more minority races, not Hispanic or Latino",Applications decided,,1 to 4 applications: exact count left out to protect applicants
-us-wy-ffiec-hmda,county,56017,Hot Springs County,"2 or more minority races, not Hispanic or Latino",Loans made,,1 to 4 applications: exact count left out to protect applicants
-us-wy-ffiec-hmda,county,56017,Hot Springs County,"2 or more minority races, not Hispanic or Latino",Applications denied,0,
-us-wy-ffiec-hmda,county,56017,Hot Springs County,"2 or more minority races, not Hispanic or Latino",Denial rate (%),,Fewer than 30 applications: too few for a fair rate
 us-wy-ffiec-hmda,county,56017,Hot Springs County,"American Indian or Alaska Native, not Hispanic or Latino",Applications decided,,1 to 4 applications: exact count left out to protect applicants
-us-wy-ffiec-hmda,county,56017,Hot Springs County,"American Indian or Alaska Native, not Hispanic or Latino",Loans made,,1 to 4 applications: exact count left out to protect applicants
-us-wy-ffiec-hmda,county,56017,Hot Springs County,"American Indian or Alaska Native, not Hispanic or Latino",Applications denied,,1 to 4 applications: exact count left out to protect applicants
+us-wy-ffiec-hmda,county,56017,Hot Springs County,"American Indian or Alaska Native, not Hispanic or Latino",Loans made,,Left out so that a count of 1 to 4 cannot be worked out
+us-wy-ffiec-hmda,county,56017,Hot Springs County,"American Indian or Alaska Native, not Hispanic or Latino",Applications denied,,Left out so that a count of 1 to 4 cannot be worked out
 us-wy-ffiec-hmda,county,56017,Hot Springs County,"American Indian or Alaska Native, not Hispanic or Latino",Denial rate (%),,Fewer than 30 applications: too few for a fair rate
-us-wy-ffiec-hmda,county,56017,Hot Springs County,Applicants of different races or ethnicities,Applications decided,5,
-us-wy-ffiec-hmda,county,56017,Hot Springs County,Applicants of different races or ethnicities,Loans made,,1 to 4 applications: exact count left out to protect applicants
-us-wy-ffiec-hmda,county,56017,Hot Springs County,Applicants of different races or ethnicities,Applications denied,0,
-us-wy-ffiec-hmda,county,56017,Hot Springs County,Applicants of different races or ethnicities,Denial rate (%),,Fewer than 30 applications: too few for a fair rate
-us-wy-ffiec-hmda,county,56017,Hot Springs County,Race or ethnicity not reported,Applications decided,,1 to 4 applications: exact count left out to protect applicants
+us-wy-ffiec-hmda,county,56017,Hot Springs County,More than one race or ethnicity,Applications decided,6,
+us-wy-ffiec-hmda,county,56017,Hot Springs County,More than one race or ethnicity,Loans made,5,
+us-wy-ffiec-hmda,county,56017,Hot Springs County,More than one race or ethnicity,Applications denied,0,
+us-wy-ffiec-hmda,county,56017,Hot Springs County,More than one race or ethnicity,Denial rate (%),,Fewer than 30 applications: too few for a fair rate
+us-wy-ffiec-hmda,county,56017,Hot Springs County,Race or ethnicity not reported,Applications decided,,Left out so that a count of 1 to 4 cannot be worked out
 us-wy-ffiec-hmda,county,56017,Hot Springs County,Race or ethnicity not reported,Loans made,,1 to 4 applications: exact count left out to protect applicants
 us-wy-ffiec-hmda,county,56017,Hot Springs County,Race or ethnicity not reported,Applications denied,0,
 us-wy-ffiec-hmda,county,56017,Hot Springs County,Race or ethnicity not reported,Denial rate (%),,Fewer than 30 applications: too few for a fair rate
-us-wy-ffiec-hmda,county,56017,Hot Springs County,"White, not Hispanic or Latino",Applications decided,16,
-us-wy-ffiec-hmda,county,56017,Hot Springs County,"White, not Hispanic or Latino",Loans made,15,
-us-wy-ffiec-hmda,county,56017,Hot Springs County,"White, not Hispanic or Latino",Applications denied,,1 to 4 applications: exact count left out to protect applicants
+us-wy-ffiec-hmda,county,56017,Hot Springs County,"White, not Hispanic or Latino",Applications decided,,Left out so that a count of 1 to 4 cannot be worked out
+us-wy-ffiec-hmda,county,56017,Hot Springs County,"White, not Hispanic or Latino",Loans made,,Left out so that a count of 1 to 4 cannot be worked out
+us-wy-ffiec-hmda,county,56017,Hot Springs County,"White, not Hispanic or Latino",Applications denied,,Left out so that a count of 1 to 4 cannot be worked out
 us-wy-ffiec-hmda,county,56017,Hot Springs County,"White, not Hispanic or Latino",Denial rate (%),,Fewer than 30 applications: too few for a fair rate
 us-wy-ffiec-hmda,county,56019,Johnson County,All applicants,Applications decided,67,
 us-wy-ffiec-hmda,county,56019,Johnson County,All applicants,Loans made,54,
 us-wy-ffiec-hmda,county,56019,Johnson County,All applicants,Applications denied,12,
 us-wy-ffiec-hmda,county,56019,Johnson County,All applicants,Denial rate (%),17.9,
-us-wy-ffiec-hmda,county,56019,Johnson County,Applicants of different races or ethnicities,Applications decided,,1 to 4 applications: exact count left out to protect applicants
-us-wy-ffiec-hmda,county,56019,Johnson County,Applicants of different races or ethnicities,Loans made,,1 to 4 applications: exact count left out to protect applicants
-us-wy-ffiec-hmda,county,56019,Johnson County,Applicants of different races or ethnicities,Applications denied,0,
-us-wy-ffiec-hmda,county,56019,Johnson County,Applicants of different races or ethnicities,Denial rate (%),,Fewer than 30 applications: too few for a fair rate
-us-wy-ffiec-hmda,county,56019,Johnson County,Hispanic or Latino,Applications decided,,1 to 4 applications: exact count left out to protect applicants
-us-wy-ffiec-hmda,county,56019,Johnson County,Hispanic or Latino,Loans made,,1 to 4 applications: exact count left out to protect applicants
-us-wy-ffiec-hmda,county,56019,Johnson County,Hispanic or Latino,Applications denied,,1 to 4 applications: exact count left out to protect applicants
+us-wy-ffiec-hmda,county,56019,Johnson County,Hispanic or Latino,Applications decided,,Left out so that a count of 1 to 4 cannot be worked out
+us-wy-ffiec-hmda,county,56019,Johnson County,Hispanic or Latino,Loans made,,Left out so that a count of 1 to 4 cannot be worked out
+us-wy-ffiec-hmda,county,56019,Johnson County,Hispanic or Latino,Applications denied,,Left out so that a count of 1 to 4 cannot be worked out
 us-wy-ffiec-hmda,county,56019,Johnson County,Hispanic or Latino,Denial rate (%),,Fewer than 30 applications: too few for a fair rate
+us-wy-ffiec-hmda,county,56019,Johnson County,More than one race or ethnicity,Applications decided,,1 to 4 applications: exact count left out to protect applicants
+us-wy-ffiec-hmda,county,56019,Johnson County,More than one race or ethnicity,Loans made,,1 to 4 applications: exact count left out to protect applicants
+us-wy-ffiec-hmda,county,56019,Johnson County,More than one race or ethnicity,Applications denied,0,
+us-wy-ffiec-hmda,county,56019,Johnson County,More than one race or ethnicity,Denial rate (%),,Fewer than 30 applications: too few for a fair rate
 us-wy-ffiec-hmda,county,56019,Johnson County,Race or ethnicity not reported,Applications decided,7,
 us-wy-ffiec-hmda,county,56019,Johnson County,Race or ethnicity not reported,Loans made,6,
 us-wy-ffiec-hmda,county,56019,Johnson County,Race or ethnicity not reported,Applications denied,0,
 us-wy-ffiec-hmda,county,56019,Johnson County,Race or ethnicity not reported,Denial rate (%),,Fewer than 30 applications: too few for a fair rate
 us-wy-ffiec-hmda,county,56019,Johnson County,"White, not Hispanic or Latino",Applications decided,54,
-us-wy-ffiec-hmda,county,56019,Johnson County,"White, not Hispanic or Latino",Loans made,43,
-us-wy-ffiec-hmda,county,56019,Johnson County,"White, not Hispanic or Latino",Applications denied,11,
-us-wy-ffiec-hmda,county,56019,Johnson County,"White, not Hispanic or Latino",Denial rate (%),20.4,
+us-wy-ffiec-hmda,county,56019,Johnson County,"White, not Hispanic or Latino",Loans made,,Left out so that a count of 1 to 4 cannot be worked out
+us-wy-ffiec-hmda,county,56019,Johnson County,"White, not Hispanic or Latino",Applications denied,,Left out so that a count of 1 to 4 cannot be worked out
+us-wy-ffiec-hmda,county,56019,Johnson County,"White, not Hispanic or Latino",Denial rate (%),,Left out so that a count of 1 to 4 cannot be worked out
 us-wy-ffiec-hmda,county,56021,Laramie County,All applicants,Applications decided,1830,
 us-wy-ffiec-hmda,county,56021,Laramie County,All applicants,Loans made,1538,
 us-wy-ffiec-hmda,county,56021,Laramie County,All applicants,Applications denied,252,
 us-wy-ffiec-hmda,county,56021,Laramie County,All applicants,Denial rate (%),13.8,
-us-wy-ffiec-hmda,county,56021,Laramie County,"2 or more minority races, not Hispanic or Latino",Applications decided,,1 to 4 applications: exact count left out to protect applicants
-us-wy-ffiec-hmda,county,56021,Laramie County,"2 or more minority races, not Hispanic or Latino",Loans made,,1 to 4 applications: exact count left out to protect applicants
-us-wy-ffiec-hmda,county,56021,Laramie County,"2 or more minority races, not Hispanic or Latino",Applications denied,,1 to 4 applications: exact count left out to protect applicants
-us-wy-ffiec-hmda,county,56021,Laramie County,"2 or more minority races, not Hispanic or Latino",Denial rate (%),,Fewer than 30 applications: too few for a fair rate
 us-wy-ffiec-hmda,county,56021,Laramie County,"American Indian or Alaska Native, not Hispanic or Latino",Applications decided,9,
 us-wy-ffiec-hmda,county,56021,Laramie County,"American Indian or Alaska Native, not Hispanic or Latino",Loans made,,1 to 4 applications: exact count left out to protect applicants
 us-wy-ffiec-hmda,county,56021,Laramie County,"American Indian or Alaska Native, not Hispanic or Latino",Applications denied,5,
 us-wy-ffiec-hmda,county,56021,Laramie County,"American Indian or Alaska Native, not Hispanic or Latino",Denial rate (%),,Fewer than 30 applications: too few for a fair rate
-us-wy-ffiec-hmda,county,56021,Laramie County,Applicants of different races or ethnicities,Applications decided,131,
-us-wy-ffiec-hmda,county,56021,Laramie County,Applicants of different races or ethnicities,Loans made,114,
-us-wy-ffiec-hmda,county,56021,Laramie County,Applicants of different races or ethnicities,Applications denied,16,
-us-wy-ffiec-hmda,county,56021,Laramie County,Applicants of different races or ethnicities,Denial rate (%),12.2,
 us-wy-ffiec-hmda,county,56021,Laramie County,"Asian, not Hispanic or Latino",Applications decided,27,
-us-wy-ffiec-hmda,county,56021,Laramie County,"Asian, not Hispanic or Latino",Loans made,26,
-us-wy-ffiec-hmda,county,56021,Laramie County,"Asian, not Hispanic or Latino",Applications denied,,1 to 4 applications: exact count left out to protect applicants
+us-wy-ffiec-hmda,county,56021,Laramie County,"Asian, not Hispanic or Latino",Loans made,,Left out so that a count of 1 to 4 cannot be worked out
+us-wy-ffiec-hmda,county,56021,Laramie County,"Asian, not Hispanic or Latino",Applications denied,,Left out so that a count of 1 to 4 cannot be worked out
 us-wy-ffiec-hmda,county,56021,Laramie County,"Asian, not Hispanic or Latino",Denial rate (%),,Fewer than 30 applications: too few for a fair rate
 us-wy-ffiec-hmda,county,56021,Laramie County,"Black or African American, not Hispanic or Latino",Applications decided,23,
 us-wy-ffiec-hmda,county,56021,Laramie County,"Black or African American, not Hispanic or Latino",Loans made,18,
-us-wy-ffiec-hmda,county,56021,Laramie County,"Black or African American, not Hispanic or Latino",Applications denied,,1 to 4 applications: exact count left out to protect applicants
+us-wy-ffiec-hmda,county,56021,Laramie County,"Black or African American, not Hispanic or Latino",Applications denied,,Left out so that a count of 1 to 4 cannot be worked out
 us-wy-ffiec-hmda,county,56021,Laramie County,"Black or African American, not Hispanic or Latino",Denial rate (%),,Fewer than 30 applications: too few for a fair rate
 us-wy-ffiec-hmda,county,56021,Laramie County,Hispanic or Latino,Applications decided,198,
 us-wy-ffiec-hmda,county,56021,Laramie County,Hispanic or Latino,Loans made,130,
-us-wy-ffiec-hmda,county,56021,Laramie County,Hispanic or Latino,Applications denied,64,
-us-wy-ffiec-hmda,county,56021,Laramie County,Hispanic or Latino,Denial rate (%),32.3,
+us-wy-ffiec-hmda,county,56021,Laramie County,Hispanic or Latino,Applications denied,,Left out so that a count of 1 to 4 cannot be worked out
+us-wy-ffiec-hmda,county,56021,Laramie County,Hispanic or Latino,Denial rate (%),,Left out so that a count of 1 to 4 cannot be worked out
+us-wy-ffiec-hmda,county,56021,Laramie County,More than one race or ethnicity,Applications decided,,Left out so that a count of 1 to 4 cannot be worked out
+us-wy-ffiec-hmda,county,56021,Laramie County,More than one race or ethnicity,Loans made,,Left out so that a count of 1 to 4 cannot be worked out
+us-wy-ffiec-hmda,county,56021,Laramie County,More than one race or ethnicity,Applications denied,,Left out so that a count of 1 to 4 cannot be worked out
+us-wy-ffiec-hmda,county,56021,Laramie County,More than one race or ethnicity,Denial rate (%),,Left out so that a count of 1 to 4 cannot be worked out
 us-wy-ffiec-hmda,county,56021,Laramie County,"Native Hawaiian or Other Pacific Islander, not Hispanic or Latino",Applications decided,,1 to 4 applications: exact count left out to protect applicants
 us-wy-ffiec-hmda,county,56021,Laramie County,"Native Hawaiian or Other Pacific Islander, not Hispanic or Latino",Loans made,,1 to 4 applications: exact count left out to protect applicants
 us-wy-ffiec-hmda,county,56021,Laramie County,"Native Hawaiian or Other Pacific Islander, not Hispanic or Latino",Applications denied,0,
 us-wy-ffiec-hmda,county,56021,Laramie County,"Native Hawaiian or Other Pacific Islander, not Hispanic or Latino",Denial rate (%),,Fewer than 30 applications: too few for a fair rate
 us-wy-ffiec-hmda,county,56021,Laramie County,Race or ethnicity not reported,Applications decided,217,
-us-wy-ffiec-hmda,county,56021,Laramie County,Race or ethnicity not reported,Loans made,180,
-us-wy-ffiec-hmda,county,56021,Laramie County,Race or ethnicity not reported,Applications denied,26,
-us-wy-ffiec-hmda,county,56021,Laramie County,Race or ethnicity not reported,Denial rate (%),12.0,
+us-wy-ffiec-hmda,county,56021,Laramie County,Race or ethnicity not reported,Loans made,,Left out so that a count of 1 to 4 cannot be worked out
+us-wy-ffiec-hmda,county,56021,Laramie County,Race or ethnicity not reported,Applications denied,,Left out so that a count of 1 to 4 cannot be worked out
+us-wy-ffiec-hmda,county,56021,Laramie County,Race or ethnicity not reported,Denial rate (%),,Left out so that a count of 1 to 4 cannot be worked out
 us-wy-ffiec-hmda,county,56021,Laramie County,"White, not Hispanic or Latino",Applications decided,1220,
-us-wy-ffiec-hmda,county,56021,Laramie County,"White, not Hispanic or Latino",Loans made,1063,
-us-wy-ffiec-hmda,county,56021,Laramie County,"White, not Hispanic or Latino",Applications denied,134,
-us-wy-ffiec-hmda,county,56021,Laramie County,"White, not Hispanic or Latino",Denial rate (%),11.0,
+us-wy-ffiec-hmda,county,56021,Laramie County,"White, not Hispanic or Latino",Loans made,,Left out so that a count of 1 to 4 cannot be worked out
+us-wy-ffiec-hmda,county,56021,Laramie County,"White, not Hispanic or Latino",Applications denied,,Left out so that a count of 1 to 4 cannot be worked out
+us-wy-ffiec-hmda,county,56021,Laramie County,"White, not Hispanic or Latino",Denial rate (%),,Left out so that a count of 1 to 4 cannot be worked out
 us-wy-ffiec-hmda,county,56023,Lincoln County,All applicants,Applications decided,258,
 us-wy-ffiec-hmda,county,56023,Lincoln County,All applicants,Loans made,221,
 us-wy-ffiec-hmda,county,56023,Lincoln County,All applicants,Applications denied,28,
 us-wy-ffiec-hmda,county,56023,Lincoln County,All applicants,Denial rate (%),10.9,
 us-wy-ffiec-hmda,county,56023,Lincoln County,"American Indian or Alaska Native, not Hispanic or Latino",Applications decided,,1 to 4 applications: exact count left out to protect applicants
-us-wy-ffiec-hmda,county,56023,Lincoln County,"American Indian or Alaska Native, not Hispanic or Latino",Loans made,,1 to 4 applications: exact count left out to protect applicants
+us-wy-ffiec-hmda,county,56023,Lincoln County,"American Indian or Alaska Native, not Hispanic or Latino",Loans made,,Left out so that a count of 1 to 4 cannot be worked out
 us-wy-ffiec-hmda,county,56023,Lincoln County,"American Indian or Alaska Native, not Hispanic or Latino",Applications denied,0,
 us-wy-ffiec-hmda,county,56023,Lincoln County,"American Indian or Alaska Native, not Hispanic or Latino",Denial rate (%),,Fewer than 30 applications: too few for a fair rate
-us-wy-ffiec-hmda,county,56023,Lincoln County,Applicants of different races or ethnicities,Applications decided,13,
-us-wy-ffiec-hmda,county,56023,Lincoln County,Applicants of different races or ethnicities,Loans made,13,
-us-wy-ffiec-hmda,county,56023,Lincoln County,Applicants of different races or ethnicities,Applications denied,0,
-us-wy-ffiec-hmda,county,56023,Lincoln County,Applicants of different races or ethnicities,Denial rate (%),,Fewer than 30 applications: too few for a fair rate
 us-wy-ffiec-hmda,county,56023,Lincoln County,"Asian, not Hispanic or Latino",Applications decided,,1 to 4 applications: exact count left out to protect applicants
 us-wy-ffiec-hmda,county,56023,Lincoln County,"Asian, not Hispanic or Latino",Loans made,,1 to 4 applications: exact count left out to protect applicants
 us-wy-ffiec-hmda,county,56023,Lincoln County,"Asian, not Hispanic or Latino",Applications denied,0,
 us-wy-ffiec-hmda,county,56023,Lincoln County,"Asian, not Hispanic or Latino",Denial rate (%),,Fewer than 30 applications: too few for a fair rate
 us-wy-ffiec-hmda,county,56023,Lincoln County,Hispanic or Latino,Applications decided,11,
 us-wy-ffiec-hmda,county,56023,Lincoln County,Hispanic or Latino,Loans made,8,
-us-wy-ffiec-hmda,county,56023,Lincoln County,Hispanic or Latino,Applications denied,,1 to 4 applications: exact count left out to protect applicants
+us-wy-ffiec-hmda,county,56023,Lincoln County,Hispanic or Latino,Applications denied,,Left out so that a count of 1 to 4 cannot be worked out
 us-wy-ffiec-hmda,county,56023,Lincoln County,Hispanic or Latino,Denial rate (%),,Fewer than 30 applications: too few for a fair rate
+us-wy-ffiec-hmda,county,56023,Lincoln County,More than one race or ethnicity,Applications decided,13,
+us-wy-ffiec-hmda,county,56023,Lincoln County,More than one race or ethnicity,Loans made,13,
+us-wy-ffiec-hmda,county,56023,Lincoln County,More than one race or ethnicity,Applications denied,0,
+us-wy-ffiec-hmda,county,56023,Lincoln County,More than one race or ethnicity,Denial rate (%),,Fewer than 30 applications: too few for a fair rate
 us-wy-ffiec-hmda,county,56023,Lincoln County,Race or ethnicity not reported,Applications decided,36,
 us-wy-ffiec-hmda,county,56023,Lincoln County,Race or ethnicity not reported,Loans made,30,
-us-wy-ffiec-hmda,county,56023,Lincoln County,Race or ethnicity not reported,Applications denied,,1 to 4 applications: exact count left out to protect applicants
-us-wy-ffiec-hmda,county,56023,Lincoln County,Race or ethnicity not reported,Denial rate (%),,1 to 4 applications: exact count left out to protect applicants
+us-wy-ffiec-hmda,county,56023,Lincoln County,Race or ethnicity not reported,Applications denied,,Left out so that a count of 1 to 4 cannot be worked out
+us-wy-ffiec-hmda,county,56023,Lincoln County,Race or ethnicity not reported,Denial rate (%),,Left out so that a count of 1 to 4 cannot be worked out
 us-wy-ffiec-hmda,county,56023,Lincoln County,"White, not Hispanic or Latino",Applications decided,195,
 us-wy-ffiec-hmda,county,56023,Lincoln County,"White, not Hispanic or Latino",Loans made,167,
-us-wy-ffiec-hmda,county,56023,Lincoln County,"White, not Hispanic or Latino",Applications denied,21,
-us-wy-ffiec-hmda,county,56023,Lincoln County,"White, not Hispanic or Latino",Denial rate (%),10.8,
+us-wy-ffiec-hmda,county,56023,Lincoln County,"White, not Hispanic or Latino",Applications denied,,Left out so that a count of 1 to 4 cannot be worked out
+us-wy-ffiec-hmda,county,56023,Lincoln County,"White, not Hispanic or Latino",Denial rate (%),,Left out so that a count of 1 to 4 cannot be worked out
 us-wy-ffiec-hmda,county,56025,Natrona County,All applicants,Applications decided,1295,
 us-wy-ffiec-hmda,county,56025,Natrona County,All applicants,Loans made,1083,
 us-wy-ffiec-hmda,county,56025,Natrona County,All applicants,Applications denied,153,
 us-wy-ffiec-hmda,county,56025,Natrona County,All applicants,Denial rate (%),11.8,
 us-wy-ffiec-hmda,county,56025,Natrona County,"American Indian or Alaska Native, not Hispanic or Latino",Applications decided,7,
-us-wy-ffiec-hmda,county,56025,Natrona County,"American Indian or Alaska Native, not Hispanic or Latino",Loans made,6,
+us-wy-ffiec-hmda,county,56025,Natrona County,"American Indian or Alaska Native, not Hispanic or Latino",Loans made,,Left out so that a count of 1 to 4 cannot be worked out
 us-wy-ffiec-hmda,county,56025,Natrona County,"American Indian or Alaska Native, not Hispanic or Latino",Applications denied,,1 to 4 applications: exact count left out to protect applicants
 us-wy-ffiec-hmda,county,56025,Natrona County,"American Indian or Alaska Native, not Hispanic or Latino",Denial rate (%),,Fewer than 30 applications: too few for a fair rate
-us-wy-ffiec-hmda,county,56025,Natrona County,Applicants of different races or ethnicities,Applications decided,66,
-us-wy-ffiec-hmda,county,56025,Natrona County,Applicants of different races or ethnicities,Loans made,57,
-us-wy-ffiec-hmda,county,56025,Natrona County,Applicants of different races or ethnicities,Applications denied,7,
-us-wy-ffiec-hmda,county,56025,Natrona County,Applicants of different races or ethnicities,Denial rate (%),10.6,
 us-wy-ffiec-hmda,county,56025,Natrona County,"Asian, not Hispanic or Latino",Applications decided,8,
 us-wy-ffiec-hmda,county,56025,Natrona County,"Asian, not Hispanic or Latino",Loans made,,1 to 4 applications: exact count left out to protect applicants
 us-wy-ffiec-hmda,county,56025,Natrona County,"Asian, not Hispanic or Latino",Applications denied,,1 to 4 applications: exact count left out to protect applicants
@@ -401,8 +381,12 @@ us-wy-ffiec-hmda,county,56025,Natrona County,"Black or African American, not His
 us-wy-ffiec-hmda,county,56025,Natrona County,"Black or African American, not Hispanic or Latino",Denial rate (%),,Fewer than 30 applications: too few for a fair rate
 us-wy-ffiec-hmda,county,56025,Natrona County,Hispanic or Latino,Applications decided,75,
 us-wy-ffiec-hmda,county,56025,Natrona County,Hispanic or Latino,Loans made,49,
-us-wy-ffiec-hmda,county,56025,Natrona County,Hispanic or Latino,Applications denied,17,
-us-wy-ffiec-hmda,county,56025,Natrona County,Hispanic or Latino,Denial rate (%),22.7,
+us-wy-ffiec-hmda,county,56025,Natrona County,Hispanic or Latino,Applications denied,,Left out so that a count of 1 to 4 cannot be worked out
+us-wy-ffiec-hmda,county,56025,Natrona County,Hispanic or Latino,Denial rate (%),,Left out so that a count of 1 to 4 cannot be worked out
+us-wy-ffiec-hmda,county,56025,Natrona County,More than one race or ethnicity,Applications decided,,Left out so that a count of 1 to 4 cannot be worked out
+us-wy-ffiec-hmda,county,56025,Natrona County,More than one race or ethnicity,Loans made,,Left out so that a count of 1 to 4 cannot be worked out
+us-wy-ffiec-hmda,county,56025,Natrona County,More than one race or ethnicity,Applications denied,,Left out so that a count of 1 to 4 cannot be worked out
+us-wy-ffiec-hmda,county,56025,Natrona County,More than one race or ethnicity,Denial rate (%),,Left out so that a count of 1 to 4 cannot be worked out
 us-wy-ffiec-hmda,county,56025,Natrona County,"Native Hawaiian or Other Pacific Islander, not Hispanic or Latino",Applications decided,,1 to 4 applications: exact count left out to protect applicants
 us-wy-ffiec-hmda,county,56025,Natrona County,"Native Hawaiian or Other Pacific Islander, not Hispanic or Latino",Loans made,,1 to 4 applications: exact count left out to protect applicants
 us-wy-ffiec-hmda,county,56025,Natrona County,"Native Hawaiian or Other Pacific Islander, not Hispanic or Latino",Applications denied,0,
@@ -423,26 +407,22 @@ us-wy-ffiec-hmda,county,56027,Niobrara County,"Asian, not Hispanic or Latino",Ap
 us-wy-ffiec-hmda,county,56027,Niobrara County,"Asian, not Hispanic or Latino",Loans made,,1 to 4 applications: exact count left out to protect applicants
 us-wy-ffiec-hmda,county,56027,Niobrara County,"Asian, not Hispanic or Latino",Applications denied,0,
 us-wy-ffiec-hmda,county,56027,Niobrara County,"Asian, not Hispanic or Latino",Denial rate (%),,Fewer than 30 applications: too few for a fair rate
-us-wy-ffiec-hmda,county,56027,Niobrara County,Race or ethnicity not reported,Applications decided,,1 to 4 applications: exact count left out to protect applicants
+us-wy-ffiec-hmda,county,56027,Niobrara County,Race or ethnicity not reported,Applications decided,,Left out so that a count of 1 to 4 cannot be worked out
 us-wy-ffiec-hmda,county,56027,Niobrara County,Race or ethnicity not reported,Loans made,,1 to 4 applications: exact count left out to protect applicants
 us-wy-ffiec-hmda,county,56027,Niobrara County,Race or ethnicity not reported,Applications denied,0,
 us-wy-ffiec-hmda,county,56027,Niobrara County,Race or ethnicity not reported,Denial rate (%),,Fewer than 30 applications: too few for a fair rate
-us-wy-ffiec-hmda,county,56027,Niobrara County,"White, not Hispanic or Latino",Applications decided,14,
-us-wy-ffiec-hmda,county,56027,Niobrara County,"White, not Hispanic or Latino",Loans made,9,
-us-wy-ffiec-hmda,county,56027,Niobrara County,"White, not Hispanic or Latino",Applications denied,,1 to 4 applications: exact count left out to protect applicants
+us-wy-ffiec-hmda,county,56027,Niobrara County,"White, not Hispanic or Latino",Applications decided,,Left out so that a count of 1 to 4 cannot be worked out
+us-wy-ffiec-hmda,county,56027,Niobrara County,"White, not Hispanic or Latino",Loans made,,Left out so that a count of 1 to 4 cannot be worked out
+us-wy-ffiec-hmda,county,56027,Niobrara County,"White, not Hispanic or Latino",Applications denied,,Left out so that a count of 1 to 4 cannot be worked out
 us-wy-ffiec-hmda,county,56027,Niobrara County,"White, not Hispanic or Latino",Denial rate (%),,Fewer than 30 applications: too few for a fair rate
 us-wy-ffiec-hmda,county,56029,Park County,All applicants,Applications decided,324,
 us-wy-ffiec-hmda,county,56029,Park County,All applicants,Loans made,279,
 us-wy-ffiec-hmda,county,56029,Park County,All applicants,Applications denied,33,
 us-wy-ffiec-hmda,county,56029,Park County,All applicants,Denial rate (%),10.2,
 us-wy-ffiec-hmda,county,56029,Park County,"American Indian or Alaska Native, not Hispanic or Latino",Applications decided,,1 to 4 applications: exact count left out to protect applicants
-us-wy-ffiec-hmda,county,56029,Park County,"American Indian or Alaska Native, not Hispanic or Latino",Loans made,,1 to 4 applications: exact count left out to protect applicants
+us-wy-ffiec-hmda,county,56029,Park County,"American Indian or Alaska Native, not Hispanic or Latino",Loans made,,Left out so that a count of 1 to 4 cannot be worked out
 us-wy-ffiec-hmda,county,56029,Park County,"American Indian or Alaska Native, not Hispanic or Latino",Applications denied,0,
 us-wy-ffiec-hmda,county,56029,Park County,"American Indian or Alaska Native, not Hispanic or Latino",Denial rate (%),,Fewer than 30 applications: too few for a fair rate
-us-wy-ffiec-hmda,county,56029,Park County,Applicants of different races or ethnicities,Applications decided,21,
-us-wy-ffiec-hmda,county,56029,Park County,Applicants of different races or ethnicities,Loans made,17,
-us-wy-ffiec-hmda,county,56029,Park County,Applicants of different races or ethnicities,Applications denied,,1 to 4 applications: exact count left out to protect applicants
-us-wy-ffiec-hmda,county,56029,Park County,Applicants of different races or ethnicities,Denial rate (%),,Fewer than 30 applications: too few for a fair rate
 us-wy-ffiec-hmda,county,56029,Park County,"Asian, not Hispanic or Latino",Applications decided,,1 to 4 applications: exact count left out to protect applicants
 us-wy-ffiec-hmda,county,56029,Park County,"Asian, not Hispanic or Latino",Loans made,,1 to 4 applications: exact count left out to protect applicants
 us-wy-ffiec-hmda,county,56029,Park County,"Asian, not Hispanic or Latino",Applications denied,0,
@@ -453,88 +433,92 @@ us-wy-ffiec-hmda,county,56029,Park County,"Black or African American, not Hispan
 us-wy-ffiec-hmda,county,56029,Park County,"Black or African American, not Hispanic or Latino",Denial rate (%),,Fewer than 30 applications: too few for a fair rate
 us-wy-ffiec-hmda,county,56029,Park County,Hispanic or Latino,Applications decided,6,
 us-wy-ffiec-hmda,county,56029,Park County,Hispanic or Latino,Loans made,,1 to 4 applications: exact count left out to protect applicants
-us-wy-ffiec-hmda,county,56029,Park County,Hispanic or Latino,Applications denied,,1 to 4 applications: exact count left out to protect applicants
+us-wy-ffiec-hmda,county,56029,Park County,Hispanic or Latino,Applications denied,,Left out so that a count of 1 to 4 cannot be worked out
 us-wy-ffiec-hmda,county,56029,Park County,Hispanic or Latino,Denial rate (%),,Fewer than 30 applications: too few for a fair rate
-us-wy-ffiec-hmda,county,56029,Park County,Race or ethnicity not reported,Applications decided,40,
+us-wy-ffiec-hmda,county,56029,Park County,More than one race or ethnicity,Applications decided,,Left out so that a count of 1 to 4 cannot be worked out
+us-wy-ffiec-hmda,county,56029,Park County,More than one race or ethnicity,Loans made,,Left out so that a count of 1 to 4 cannot be worked out
+us-wy-ffiec-hmda,county,56029,Park County,More than one race or ethnicity,Applications denied,,1 to 4 applications: exact count left out to protect applicants
+us-wy-ffiec-hmda,county,56029,Park County,More than one race or ethnicity,Denial rate (%),,Fewer than 30 applications: too few for a fair rate
+us-wy-ffiec-hmda,county,56029,Park County,Race or ethnicity not reported,Applications decided,,Left out so that a count of 1 to 4 cannot be worked out
 us-wy-ffiec-hmda,county,56029,Park County,Race or ethnicity not reported,Loans made,32,
-us-wy-ffiec-hmda,county,56029,Park County,Race or ethnicity not reported,Applications denied,,1 to 4 applications: exact count left out to protect applicants
-us-wy-ffiec-hmda,county,56029,Park County,Race or ethnicity not reported,Denial rate (%),,1 to 4 applications: exact count left out to protect applicants
+us-wy-ffiec-hmda,county,56029,Park County,Race or ethnicity not reported,Applications denied,,Left out so that a count of 1 to 4 cannot be worked out
+us-wy-ffiec-hmda,county,56029,Park County,Race or ethnicity not reported,Denial rate (%),,Left out so that a count of 1 to 4 cannot be worked out
 us-wy-ffiec-hmda,county,56029,Park County,"White, not Hispanic or Latino",Applications decided,254,
 us-wy-ffiec-hmda,county,56029,Park County,"White, not Hispanic or Latino",Loans made,223,
-us-wy-ffiec-hmda,county,56029,Park County,"White, not Hispanic or Latino",Applications denied,24,
-us-wy-ffiec-hmda,county,56029,Park County,"White, not Hispanic or Latino",Denial rate (%),9.4,
+us-wy-ffiec-hmda,county,56029,Park County,"White, not Hispanic or Latino",Applications denied,,Left out so that a count of 1 to 4 cannot be worked out
+us-wy-ffiec-hmda,county,56029,Park County,"White, not Hispanic or Latino",Denial rate (%),,Left out so that a count of 1 to 4 cannot be worked out
 us-wy-ffiec-hmda,county,56031,Platte County,All applicants,Applications decided,104,
 us-wy-ffiec-hmda,county,56031,Platte County,All applicants,Loans made,84,
 us-wy-ffiec-hmda,county,56031,Platte County,All applicants,Applications denied,17,
 us-wy-ffiec-hmda,county,56031,Platte County,All applicants,Denial rate (%),16.3,
 us-wy-ffiec-hmda,county,56031,Platte County,"American Indian or Alaska Native, not Hispanic or Latino",Applications decided,,1 to 4 applications: exact count left out to protect applicants
-us-wy-ffiec-hmda,county,56031,Platte County,"American Indian or Alaska Native, not Hispanic or Latino",Loans made,,1 to 4 applications: exact count left out to protect applicants
+us-wy-ffiec-hmda,county,56031,Platte County,"American Indian or Alaska Native, not Hispanic or Latino",Loans made,,Left out so that a count of 1 to 4 cannot be worked out
 us-wy-ffiec-hmda,county,56031,Platte County,"American Indian or Alaska Native, not Hispanic or Latino",Applications denied,0,
 us-wy-ffiec-hmda,county,56031,Platte County,"American Indian or Alaska Native, not Hispanic or Latino",Denial rate (%),,Fewer than 30 applications: too few for a fair rate
 us-wy-ffiec-hmda,county,56031,Platte County,Hispanic or Latino,Applications decided,,1 to 4 applications: exact count left out to protect applicants
 us-wy-ffiec-hmda,county,56031,Platte County,Hispanic or Latino,Loans made,,1 to 4 applications: exact count left out to protect applicants
 us-wy-ffiec-hmda,county,56031,Platte County,Hispanic or Latino,Applications denied,0,
 us-wy-ffiec-hmda,county,56031,Platte County,Hispanic or Latino,Denial rate (%),,Fewer than 30 applications: too few for a fair rate
-us-wy-ffiec-hmda,county,56031,Platte County,Race or ethnicity not reported,Applications decided,8,
-us-wy-ffiec-hmda,county,56031,Platte County,Race or ethnicity not reported,Loans made,6,
-us-wy-ffiec-hmda,county,56031,Platte County,Race or ethnicity not reported,Applications denied,,1 to 4 applications: exact count left out to protect applicants
+us-wy-ffiec-hmda,county,56031,Platte County,Race or ethnicity not reported,Applications decided,,Left out so that a count of 1 to 4 cannot be worked out
+us-wy-ffiec-hmda,county,56031,Platte County,Race or ethnicity not reported,Loans made,,Left out so that a count of 1 to 4 cannot be worked out
+us-wy-ffiec-hmda,county,56031,Platte County,Race or ethnicity not reported,Applications denied,,Left out so that a count of 1 to 4 cannot be worked out
 us-wy-ffiec-hmda,county,56031,Platte County,Race or ethnicity not reported,Denial rate (%),,Fewer than 30 applications: too few for a fair rate
 us-wy-ffiec-hmda,county,56031,Platte County,"White, not Hispanic or Latino",Applications decided,94,
 us-wy-ffiec-hmda,county,56031,Platte County,"White, not Hispanic or Latino",Loans made,76,
-us-wy-ffiec-hmda,county,56031,Platte County,"White, not Hispanic or Latino",Applications denied,16,
-us-wy-ffiec-hmda,county,56031,Platte County,"White, not Hispanic or Latino",Denial rate (%),17.0,
+us-wy-ffiec-hmda,county,56031,Platte County,"White, not Hispanic or Latino",Applications denied,,Left out so that a count of 1 to 4 cannot be worked out
+us-wy-ffiec-hmda,county,56031,Platte County,"White, not Hispanic or Latino",Denial rate (%),,Left out so that a count of 1 to 4 cannot be worked out
 us-wy-ffiec-hmda,county,56033,Sheridan County,All applicants,Applications decided,337,
 us-wy-ffiec-hmda,county,56033,Sheridan County,All applicants,Loans made,308,
 us-wy-ffiec-hmda,county,56033,Sheridan County,All applicants,Applications denied,24,
 us-wy-ffiec-hmda,county,56033,Sheridan County,All applicants,Denial rate (%),7.1,
 us-wy-ffiec-hmda,county,56033,Sheridan County,"American Indian or Alaska Native, not Hispanic or Latino",Applications decided,,1 to 4 applications: exact count left out to protect applicants
-us-wy-ffiec-hmda,county,56033,Sheridan County,"American Indian or Alaska Native, not Hispanic or Latino",Loans made,,1 to 4 applications: exact count left out to protect applicants
+us-wy-ffiec-hmda,county,56033,Sheridan County,"American Indian or Alaska Native, not Hispanic or Latino",Loans made,,Left out so that a count of 1 to 4 cannot be worked out
 us-wy-ffiec-hmda,county,56033,Sheridan County,"American Indian or Alaska Native, not Hispanic or Latino",Applications denied,0,
 us-wy-ffiec-hmda,county,56033,Sheridan County,"American Indian or Alaska Native, not Hispanic or Latino",Denial rate (%),,Fewer than 30 applications: too few for a fair rate
-us-wy-ffiec-hmda,county,56033,Sheridan County,Applicants of different races or ethnicities,Applications decided,17,
-us-wy-ffiec-hmda,county,56033,Sheridan County,Applicants of different races or ethnicities,Loans made,15,
-us-wy-ffiec-hmda,county,56033,Sheridan County,Applicants of different races or ethnicities,Applications denied,,1 to 4 applications: exact count left out to protect applicants
-us-wy-ffiec-hmda,county,56033,Sheridan County,Applicants of different races or ethnicities,Denial rate (%),,Fewer than 30 applications: too few for a fair rate
 us-wy-ffiec-hmda,county,56033,Sheridan County,"Asian, not Hispanic or Latino",Applications decided,,1 to 4 applications: exact count left out to protect applicants
 us-wy-ffiec-hmda,county,56033,Sheridan County,"Asian, not Hispanic or Latino",Loans made,,1 to 4 applications: exact count left out to protect applicants
-us-wy-ffiec-hmda,county,56033,Sheridan County,"Asian, not Hispanic or Latino",Applications denied,,1 to 4 applications: exact count left out to protect applicants
+us-wy-ffiec-hmda,county,56033,Sheridan County,"Asian, not Hispanic or Latino",Applications denied,,Left out so that a count of 1 to 4 cannot be worked out
 us-wy-ffiec-hmda,county,56033,Sheridan County,"Asian, not Hispanic or Latino",Denial rate (%),,Fewer than 30 applications: too few for a fair rate
 us-wy-ffiec-hmda,county,56033,Sheridan County,Hispanic or Latino,Applications decided,12,
 us-wy-ffiec-hmda,county,56033,Sheridan County,Hispanic or Latino,Loans made,12,
 us-wy-ffiec-hmda,county,56033,Sheridan County,Hispanic or Latino,Applications denied,0,
 us-wy-ffiec-hmda,county,56033,Sheridan County,Hispanic or Latino,Denial rate (%),,Fewer than 30 applications: too few for a fair rate
+us-wy-ffiec-hmda,county,56033,Sheridan County,More than one race or ethnicity,Applications decided,17,
+us-wy-ffiec-hmda,county,56033,Sheridan County,More than one race or ethnicity,Loans made,15,
+us-wy-ffiec-hmda,county,56033,Sheridan County,More than one race or ethnicity,Applications denied,,Left out so that a count of 1 to 4 cannot be worked out
+us-wy-ffiec-hmda,county,56033,Sheridan County,More than one race or ethnicity,Denial rate (%),,Fewer than 30 applications: too few for a fair rate
 us-wy-ffiec-hmda,county,56033,Sheridan County,Race or ethnicity not reported,Applications decided,43,
 us-wy-ffiec-hmda,county,56033,Sheridan County,Race or ethnicity not reported,Loans made,41,
-us-wy-ffiec-hmda,county,56033,Sheridan County,Race or ethnicity not reported,Applications denied,,1 to 4 applications: exact count left out to protect applicants
-us-wy-ffiec-hmda,county,56033,Sheridan County,Race or ethnicity not reported,Denial rate (%),,1 to 4 applications: exact count left out to protect applicants
+us-wy-ffiec-hmda,county,56033,Sheridan County,Race or ethnicity not reported,Applications denied,,Left out so that a count of 1 to 4 cannot be worked out
+us-wy-ffiec-hmda,county,56033,Sheridan County,Race or ethnicity not reported,Denial rate (%),,Left out so that a count of 1 to 4 cannot be worked out
 us-wy-ffiec-hmda,county,56033,Sheridan County,"White, not Hispanic or Latino",Applications decided,261,
 us-wy-ffiec-hmda,county,56033,Sheridan County,"White, not Hispanic or Latino",Loans made,237,
-us-wy-ffiec-hmda,county,56033,Sheridan County,"White, not Hispanic or Latino",Applications denied,19,
-us-wy-ffiec-hmda,county,56033,Sheridan County,"White, not Hispanic or Latino",Denial rate (%),7.3,
+us-wy-ffiec-hmda,county,56033,Sheridan County,"White, not Hispanic or Latino",Applications denied,,Left out so that a count of 1 to 4 cannot be worked out
+us-wy-ffiec-hmda,county,56033,Sheridan County,"White, not Hispanic or Latino",Denial rate (%),,Left out so that a count of 1 to 4 cannot be worked out
 us-wy-ffiec-hmda,county,56035,Sublette County,All applicants,Applications decided,109,
 us-wy-ffiec-hmda,county,56035,Sublette County,All applicants,Loans made,97,
 us-wy-ffiec-hmda,county,56035,Sublette County,All applicants,Applications denied,9,
 us-wy-ffiec-hmda,county,56035,Sublette County,All applicants,Denial rate (%),8.3,
-us-wy-ffiec-hmda,county,56035,Sublette County,Applicants of different races or ethnicities,Applications decided,,1 to 4 applications: exact count left out to protect applicants
-us-wy-ffiec-hmda,county,56035,Sublette County,Applicants of different races or ethnicities,Loans made,,1 to 4 applications: exact count left out to protect applicants
-us-wy-ffiec-hmda,county,56035,Sublette County,Applicants of different races or ethnicities,Applications denied,0,
-us-wy-ffiec-hmda,county,56035,Sublette County,Applicants of different races or ethnicities,Denial rate (%),,Fewer than 30 applications: too few for a fair rate
 us-wy-ffiec-hmda,county,56035,Sublette County,"Asian, not Hispanic or Latino",Applications decided,,1 to 4 applications: exact count left out to protect applicants
 us-wy-ffiec-hmda,county,56035,Sublette County,"Asian, not Hispanic or Latino",Loans made,0,
 us-wy-ffiec-hmda,county,56035,Sublette County,"Asian, not Hispanic or Latino",Applications denied,,1 to 4 applications: exact count left out to protect applicants
 us-wy-ffiec-hmda,county,56035,Sublette County,"Asian, not Hispanic or Latino",Denial rate (%),,Fewer than 30 applications: too few for a fair rate
 us-wy-ffiec-hmda,county,56035,Sublette County,Hispanic or Latino,Applications decided,7,
 us-wy-ffiec-hmda,county,56035,Sublette County,Hispanic or Latino,Loans made,5,
-us-wy-ffiec-hmda,county,56035,Sublette County,Hispanic or Latino,Applications denied,,1 to 4 applications: exact count left out to protect applicants
+us-wy-ffiec-hmda,county,56035,Sublette County,Hispanic or Latino,Applications denied,,Left out so that a count of 1 to 4 cannot be worked out
 us-wy-ffiec-hmda,county,56035,Sublette County,Hispanic or Latino,Denial rate (%),,Fewer than 30 applications: too few for a fair rate
-us-wy-ffiec-hmda,county,56035,Sublette County,Race or ethnicity not reported,Applications decided,10,
-us-wy-ffiec-hmda,county,56035,Sublette County,Race or ethnicity not reported,Loans made,9,
-us-wy-ffiec-hmda,county,56035,Sublette County,Race or ethnicity not reported,Applications denied,,1 to 4 applications: exact count left out to protect applicants
+us-wy-ffiec-hmda,county,56035,Sublette County,More than one race or ethnicity,Applications decided,,Left out so that a count of 1 to 4 cannot be worked out
+us-wy-ffiec-hmda,county,56035,Sublette County,More than one race or ethnicity,Loans made,,1 to 4 applications: exact count left out to protect applicants
+us-wy-ffiec-hmda,county,56035,Sublette County,More than one race or ethnicity,Applications denied,0,
+us-wy-ffiec-hmda,county,56035,Sublette County,More than one race or ethnicity,Denial rate (%),,Fewer than 30 applications: too few for a fair rate
+us-wy-ffiec-hmda,county,56035,Sublette County,Race or ethnicity not reported,Applications decided,,Left out so that a count of 1 to 4 cannot be worked out
+us-wy-ffiec-hmda,county,56035,Sublette County,Race or ethnicity not reported,Loans made,,Left out so that a count of 1 to 4 cannot be worked out
+us-wy-ffiec-hmda,county,56035,Sublette County,Race or ethnicity not reported,Applications denied,,Left out so that a count of 1 to 4 cannot be worked out
 us-wy-ffiec-hmda,county,56035,Sublette County,Race or ethnicity not reported,Denial rate (%),,Fewer than 30 applications: too few for a fair rate
 us-wy-ffiec-hmda,county,56035,Sublette County,"White, not Hispanic or Latino",Applications decided,88,
 us-wy-ffiec-hmda,county,56035,Sublette County,"White, not Hispanic or Latino",Loans made,80,
-us-wy-ffiec-hmda,county,56035,Sublette County,"White, not Hispanic or Latino",Applications denied,5,
-us-wy-ffiec-hmda,county,56035,Sublette County,"White, not Hispanic or Latino",Denial rate (%),5.7,
+us-wy-ffiec-hmda,county,56035,Sublette County,"White, not Hispanic or Latino",Applications denied,,Left out so that a count of 1 to 4 cannot be worked out
+us-wy-ffiec-hmda,county,56035,Sublette County,"White, not Hispanic or Latino",Denial rate (%),,Left out so that a count of 1 to 4 cannot be worked out
 us-wy-ffiec-hmda,county,56037,Sweetwater County,All applicants,Applications decided,456,
 us-wy-ffiec-hmda,county,56037,Sweetwater County,All applicants,Loans made,374,
 us-wy-ffiec-hmda,county,56037,Sweetwater County,All applicants,Applications denied,70,
@@ -543,10 +527,6 @@ us-wy-ffiec-hmda,county,56037,Sweetwater County,"American Indian or Alaska Nativ
 us-wy-ffiec-hmda,county,56037,Sweetwater County,"American Indian or Alaska Native, not Hispanic or Latino",Loans made,0,
 us-wy-ffiec-hmda,county,56037,Sweetwater County,"American Indian or Alaska Native, not Hispanic or Latino",Applications denied,,1 to 4 applications: exact count left out to protect applicants
 us-wy-ffiec-hmda,county,56037,Sweetwater County,"American Indian or Alaska Native, not Hispanic or Latino",Denial rate (%),,Fewer than 30 applications: too few for a fair rate
-us-wy-ffiec-hmda,county,56037,Sweetwater County,Applicants of different races or ethnicities,Applications decided,19,
-us-wy-ffiec-hmda,county,56037,Sweetwater County,Applicants of different races or ethnicities,Loans made,13,
-us-wy-ffiec-hmda,county,56037,Sweetwater County,Applicants of different races or ethnicities,Applications denied,5,
-us-wy-ffiec-hmda,county,56037,Sweetwater County,Applicants of different races or ethnicities,Denial rate (%),,Fewer than 30 applications: too few for a fair rate
 us-wy-ffiec-hmda,county,56037,Sweetwater County,"Asian, not Hispanic or Latino",Applications decided,6,
 us-wy-ffiec-hmda,county,56037,Sweetwater County,"Asian, not Hispanic or Latino",Loans made,,1 to 4 applications: exact count left out to protect applicants
 us-wy-ffiec-hmda,county,56037,Sweetwater County,"Asian, not Hispanic or Latino",Applications denied,,1 to 4 applications: exact count left out to protect applicants
@@ -557,44 +537,48 @@ us-wy-ffiec-hmda,county,56037,Sweetwater County,"Black or African American, not 
 us-wy-ffiec-hmda,county,56037,Sweetwater County,"Black or African American, not Hispanic or Latino",Denial rate (%),,Fewer than 30 applications: too few for a fair rate
 us-wy-ffiec-hmda,county,56037,Sweetwater County,Hispanic or Latino,Applications decided,44,
 us-wy-ffiec-hmda,county,56037,Sweetwater County,Hispanic or Latino,Loans made,30,
-us-wy-ffiec-hmda,county,56037,Sweetwater County,Hispanic or Latino,Applications denied,13,
-us-wy-ffiec-hmda,county,56037,Sweetwater County,Hispanic or Latino,Denial rate (%),29.5,
+us-wy-ffiec-hmda,county,56037,Sweetwater County,Hispanic or Latino,Applications denied,,Left out so that a count of 1 to 4 cannot be worked out
+us-wy-ffiec-hmda,county,56037,Sweetwater County,Hispanic or Latino,Denial rate (%),,Left out so that a count of 1 to 4 cannot be worked out
+us-wy-ffiec-hmda,county,56037,Sweetwater County,More than one race or ethnicity,Applications decided,19,
+us-wy-ffiec-hmda,county,56037,Sweetwater County,More than one race or ethnicity,Loans made,13,
+us-wy-ffiec-hmda,county,56037,Sweetwater County,More than one race or ethnicity,Applications denied,,Left out so that a count of 1 to 4 cannot be worked out
+us-wy-ffiec-hmda,county,56037,Sweetwater County,More than one race or ethnicity,Denial rate (%),,Fewer than 30 applications: too few for a fair rate
 us-wy-ffiec-hmda,county,56037,Sweetwater County,"Native Hawaiian or Other Pacific Islander, not Hispanic or Latino",Applications decided,,1 to 4 applications: exact count left out to protect applicants
 us-wy-ffiec-hmda,county,56037,Sweetwater County,"Native Hawaiian or Other Pacific Islander, not Hispanic or Latino",Loans made,,1 to 4 applications: exact count left out to protect applicants
 us-wy-ffiec-hmda,county,56037,Sweetwater County,"Native Hawaiian or Other Pacific Islander, not Hispanic or Latino",Applications denied,0,
 us-wy-ffiec-hmda,county,56037,Sweetwater County,"Native Hawaiian or Other Pacific Islander, not Hispanic or Latino",Denial rate (%),,Fewer than 30 applications: too few for a fair rate
 us-wy-ffiec-hmda,county,56037,Sweetwater County,Race or ethnicity not reported,Applications decided,56,
 us-wy-ffiec-hmda,county,56037,Sweetwater County,Race or ethnicity not reported,Loans made,41,
-us-wy-ffiec-hmda,county,56037,Sweetwater County,Race or ethnicity not reported,Applications denied,12,
-us-wy-ffiec-hmda,county,56037,Sweetwater County,Race or ethnicity not reported,Denial rate (%),21.4,
+us-wy-ffiec-hmda,county,56037,Sweetwater County,Race or ethnicity not reported,Applications denied,,Left out so that a count of 1 to 4 cannot be worked out
+us-wy-ffiec-hmda,county,56037,Sweetwater County,Race or ethnicity not reported,Denial rate (%),,Left out so that a count of 1 to 4 cannot be worked out
 us-wy-ffiec-hmda,county,56037,Sweetwater County,"White, not Hispanic or Latino",Applications decided,327,
 us-wy-ffiec-hmda,county,56037,Sweetwater County,"White, not Hispanic or Latino",Loans made,284,
-us-wy-ffiec-hmda,county,56037,Sweetwater County,"White, not Hispanic or Latino",Applications denied,38,
-us-wy-ffiec-hmda,county,56037,Sweetwater County,"White, not Hispanic or Latino",Denial rate (%),11.6,
+us-wy-ffiec-hmda,county,56037,Sweetwater County,"White, not Hispanic or Latino",Applications denied,,Left out so that a count of 1 to 4 cannot be worked out
+us-wy-ffiec-hmda,county,56037,Sweetwater County,"White, not Hispanic or Latino",Denial rate (%),,Left out so that a count of 1 to 4 cannot be worked out
 us-wy-ffiec-hmda,county,56039,Teton County,All applicants,Applications decided,131,
 us-wy-ffiec-hmda,county,56039,Teton County,All applicants,Loans made,107,
 us-wy-ffiec-hmda,county,56039,Teton County,All applicants,Applications denied,18,
 us-wy-ffiec-hmda,county,56039,Teton County,All applicants,Denial rate (%),13.7,
-us-wy-ffiec-hmda,county,56039,Teton County,Applicants of different races or ethnicities,Applications decided,8,
-us-wy-ffiec-hmda,county,56039,Teton County,Applicants of different races or ethnicities,Loans made,7,
-us-wy-ffiec-hmda,county,56039,Teton County,Applicants of different races or ethnicities,Applications denied,,1 to 4 applications: exact count left out to protect applicants
-us-wy-ffiec-hmda,county,56039,Teton County,Applicants of different races or ethnicities,Denial rate (%),,Fewer than 30 applications: too few for a fair rate
 us-wy-ffiec-hmda,county,56039,Teton County,"Asian, not Hispanic or Latino",Applications decided,5,
 us-wy-ffiec-hmda,county,56039,Teton County,"Asian, not Hispanic or Latino",Loans made,,1 to 4 applications: exact count left out to protect applicants
 us-wy-ffiec-hmda,county,56039,Teton County,"Asian, not Hispanic or Latino",Applications denied,,1 to 4 applications: exact count left out to protect applicants
 us-wy-ffiec-hmda,county,56039,Teton County,"Asian, not Hispanic or Latino",Denial rate (%),,Fewer than 30 applications: too few for a fair rate
 us-wy-ffiec-hmda,county,56039,Teton County,Hispanic or Latino,Applications decided,9,
 us-wy-ffiec-hmda,county,56039,Teton County,Hispanic or Latino,Loans made,6,
-us-wy-ffiec-hmda,county,56039,Teton County,Hispanic or Latino,Applications denied,,1 to 4 applications: exact count left out to protect applicants
+us-wy-ffiec-hmda,county,56039,Teton County,Hispanic or Latino,Applications denied,,Left out so that a count of 1 to 4 cannot be worked out
 us-wy-ffiec-hmda,county,56039,Teton County,Hispanic or Latino,Denial rate (%),,Fewer than 30 applications: too few for a fair rate
+us-wy-ffiec-hmda,county,56039,Teton County,More than one race or ethnicity,Applications decided,8,
+us-wy-ffiec-hmda,county,56039,Teton County,More than one race or ethnicity,Loans made,,Left out so that a count of 1 to 4 cannot be worked out
+us-wy-ffiec-hmda,county,56039,Teton County,More than one race or ethnicity,Applications denied,,1 to 4 applications: exact count left out to protect applicants
+us-wy-ffiec-hmda,county,56039,Teton County,More than one race or ethnicity,Denial rate (%),,Fewer than 30 applications: too few for a fair rate
 us-wy-ffiec-hmda,county,56039,Teton County,Race or ethnicity not reported,Applications decided,22,
 us-wy-ffiec-hmda,county,56039,Teton County,Race or ethnicity not reported,Loans made,20,
-us-wy-ffiec-hmda,county,56039,Teton County,Race or ethnicity not reported,Applications denied,,1 to 4 applications: exact count left out to protect applicants
+us-wy-ffiec-hmda,county,56039,Teton County,Race or ethnicity not reported,Applications denied,,Left out so that a count of 1 to 4 cannot be worked out
 us-wy-ffiec-hmda,county,56039,Teton County,Race or ethnicity not reported,Denial rate (%),,Fewer than 30 applications: too few for a fair rate
 us-wy-ffiec-hmda,county,56039,Teton County,"White, not Hispanic or Latino",Applications decided,87,
 us-wy-ffiec-hmda,county,56039,Teton County,"White, not Hispanic or Latino",Loans made,72,
-us-wy-ffiec-hmda,county,56039,Teton County,"White, not Hispanic or Latino",Applications denied,10,
-us-wy-ffiec-hmda,county,56039,Teton County,"White, not Hispanic or Latino",Denial rate (%),11.5,
+us-wy-ffiec-hmda,county,56039,Teton County,"White, not Hispanic or Latino",Applications denied,,Left out so that a count of 1 to 4 cannot be worked out
+us-wy-ffiec-hmda,county,56039,Teton County,"White, not Hispanic or Latino",Denial rate (%),,Left out so that a count of 1 to 4 cannot be worked out
 us-wy-ffiec-hmda,county,56041,Uinta County,All applicants,Applications decided,246,
 us-wy-ffiec-hmda,county,56041,Uinta County,All applicants,Loans made,185,
 us-wy-ffiec-hmda,county,56041,Uinta County,All applicants,Applications denied,58,
@@ -603,63 +587,63 @@ us-wy-ffiec-hmda,county,56041,Uinta County,"American Indian or Alaska Native, no
 us-wy-ffiec-hmda,county,56041,Uinta County,"American Indian or Alaska Native, not Hispanic or Latino",Loans made,,1 to 4 applications: exact count left out to protect applicants
 us-wy-ffiec-hmda,county,56041,Uinta County,"American Indian or Alaska Native, not Hispanic or Latino",Applications denied,,1 to 4 applications: exact count left out to protect applicants
 us-wy-ffiec-hmda,county,56041,Uinta County,"American Indian or Alaska Native, not Hispanic or Latino",Denial rate (%),,Fewer than 30 applications: too few for a fair rate
-us-wy-ffiec-hmda,county,56041,Uinta County,Applicants of different races or ethnicities,Applications decided,11,
-us-wy-ffiec-hmda,county,56041,Uinta County,Applicants of different races or ethnicities,Loans made,9,
-us-wy-ffiec-hmda,county,56041,Uinta County,Applicants of different races or ethnicities,Applications denied,,1 to 4 applications: exact count left out to protect applicants
-us-wy-ffiec-hmda,county,56041,Uinta County,Applicants of different races or ethnicities,Denial rate (%),,Fewer than 30 applications: too few for a fair rate
 us-wy-ffiec-hmda,county,56041,Uinta County,"Asian, not Hispanic or Latino",Applications decided,,1 to 4 applications: exact count left out to protect applicants
 us-wy-ffiec-hmda,county,56041,Uinta County,"Asian, not Hispanic or Latino",Loans made,,1 to 4 applications: exact count left out to protect applicants
 us-wy-ffiec-hmda,county,56041,Uinta County,"Asian, not Hispanic or Latino",Applications denied,,1 to 4 applications: exact count left out to protect applicants
 us-wy-ffiec-hmda,county,56041,Uinta County,"Asian, not Hispanic or Latino",Denial rate (%),,Fewer than 30 applications: too few for a fair rate
 us-wy-ffiec-hmda,county,56041,Uinta County,"Black or African American, not Hispanic or Latino",Applications decided,,1 to 4 applications: exact count left out to protect applicants
 us-wy-ffiec-hmda,county,56041,Uinta County,"Black or African American, not Hispanic or Latino",Loans made,0,
-us-wy-ffiec-hmda,county,56041,Uinta County,"Black or African American, not Hispanic or Latino",Applications denied,,1 to 4 applications: exact count left out to protect applicants
+us-wy-ffiec-hmda,county,56041,Uinta County,"Black or African American, not Hispanic or Latino",Applications denied,,Left out so that a count of 1 to 4 cannot be worked out
 us-wy-ffiec-hmda,county,56041,Uinta County,"Black or African American, not Hispanic or Latino",Denial rate (%),,Fewer than 30 applications: too few for a fair rate
 us-wy-ffiec-hmda,county,56041,Uinta County,Hispanic or Latino,Applications decided,12,
 us-wy-ffiec-hmda,county,56041,Uinta County,Hispanic or Latino,Loans made,6,
-us-wy-ffiec-hmda,county,56041,Uinta County,Hispanic or Latino,Applications denied,6,
+us-wy-ffiec-hmda,county,56041,Uinta County,Hispanic or Latino,Applications denied,,Left out so that a count of 1 to 4 cannot be worked out
 us-wy-ffiec-hmda,county,56041,Uinta County,Hispanic or Latino,Denial rate (%),,Fewer than 30 applications: too few for a fair rate
+us-wy-ffiec-hmda,county,56041,Uinta County,More than one race or ethnicity,Applications decided,11,
+us-wy-ffiec-hmda,county,56041,Uinta County,More than one race or ethnicity,Loans made,9,
+us-wy-ffiec-hmda,county,56041,Uinta County,More than one race or ethnicity,Applications denied,,1 to 4 applications: exact count left out to protect applicants
+us-wy-ffiec-hmda,county,56041,Uinta County,More than one race or ethnicity,Denial rate (%),,Fewer than 30 applications: too few for a fair rate
 us-wy-ffiec-hmda,county,56041,Uinta County,Race or ethnicity not reported,Applications decided,19,
 us-wy-ffiec-hmda,county,56041,Uinta County,Race or ethnicity not reported,Loans made,12,
-us-wy-ffiec-hmda,county,56041,Uinta County,Race or ethnicity not reported,Applications denied,6,
+us-wy-ffiec-hmda,county,56041,Uinta County,Race or ethnicity not reported,Applications denied,,Left out so that a count of 1 to 4 cannot be worked out
 us-wy-ffiec-hmda,county,56041,Uinta County,Race or ethnicity not reported,Denial rate (%),,Fewer than 30 applications: too few for a fair rate
 us-wy-ffiec-hmda,county,56041,Uinta County,"White, not Hispanic or Latino",Applications decided,193,
 us-wy-ffiec-hmda,county,56041,Uinta County,"White, not Hispanic or Latino",Loans made,153,
-us-wy-ffiec-hmda,county,56041,Uinta County,"White, not Hispanic or Latino",Applications denied,38,
-us-wy-ffiec-hmda,county,56041,Uinta County,"White, not Hispanic or Latino",Denial rate (%),19.7,
+us-wy-ffiec-hmda,county,56041,Uinta County,"White, not Hispanic or Latino",Applications denied,,Left out so that a count of 1 to 4 cannot be worked out
+us-wy-ffiec-hmda,county,56041,Uinta County,"White, not Hispanic or Latino",Denial rate (%),,Left out so that a count of 1 to 4 cannot be worked out
 us-wy-ffiec-hmda,county,56043,Washakie County,All applicants,Applications decided,60,
 us-wy-ffiec-hmda,county,56043,Washakie County,All applicants,Loans made,57,
 us-wy-ffiec-hmda,county,56043,Washakie County,All applicants,Applications denied,,1 to 4 applications: exact count left out to protect applicants
 us-wy-ffiec-hmda,county,56043,Washakie County,All applicants,Denial rate (%),,1 to 4 applications: exact count left out to protect applicants
-us-wy-ffiec-hmda,county,56043,Washakie County,Applicants of different races or ethnicities,Applications decided,5,
-us-wy-ffiec-hmda,county,56043,Washakie County,Applicants of different races or ethnicities,Loans made,5,
-us-wy-ffiec-hmda,county,56043,Washakie County,Applicants of different races or ethnicities,Applications denied,0,
-us-wy-ffiec-hmda,county,56043,Washakie County,Applicants of different races or ethnicities,Denial rate (%),,Fewer than 30 applications: too few for a fair rate
 us-wy-ffiec-hmda,county,56043,Washakie County,Hispanic or Latino,Applications decided,7,
 us-wy-ffiec-hmda,county,56043,Washakie County,Hispanic or Latino,Loans made,6,
 us-wy-ffiec-hmda,county,56043,Washakie County,Hispanic or Latino,Applications denied,0,
 us-wy-ffiec-hmda,county,56043,Washakie County,Hispanic or Latino,Denial rate (%),,Fewer than 30 applications: too few for a fair rate
-us-wy-ffiec-hmda,county,56043,Washakie County,Race or ethnicity not reported,Applications decided,5,
-us-wy-ffiec-hmda,county,56043,Washakie County,Race or ethnicity not reported,Loans made,5,
+us-wy-ffiec-hmda,county,56043,Washakie County,More than one race or ethnicity,Applications decided,,Left out so that a count of 1 to 4 cannot be worked out
+us-wy-ffiec-hmda,county,56043,Washakie County,More than one race or ethnicity,Loans made,,Left out so that a count of 1 to 4 cannot be worked out
+us-wy-ffiec-hmda,county,56043,Washakie County,More than one race or ethnicity,Applications denied,0,
+us-wy-ffiec-hmda,county,56043,Washakie County,More than one race or ethnicity,Denial rate (%),,Fewer than 30 applications: too few for a fair rate
+us-wy-ffiec-hmda,county,56043,Washakie County,Race or ethnicity not reported,Applications decided,,Left out so that a count of 1 to 4 cannot be worked out
+us-wy-ffiec-hmda,county,56043,Washakie County,Race or ethnicity not reported,Loans made,,Left out so that a count of 1 to 4 cannot be worked out
 us-wy-ffiec-hmda,county,56043,Washakie County,Race or ethnicity not reported,Applications denied,0,
 us-wy-ffiec-hmda,county,56043,Washakie County,Race or ethnicity not reported,Denial rate (%),,Fewer than 30 applications: too few for a fair rate
 us-wy-ffiec-hmda,county,56043,Washakie County,"White, not Hispanic or Latino",Applications decided,43,
 us-wy-ffiec-hmda,county,56043,Washakie County,"White, not Hispanic or Latino",Loans made,41,
-us-wy-ffiec-hmda,county,56043,Washakie County,"White, not Hispanic or Latino",Applications denied,,1 to 4 applications: exact count left out to protect applicants
-us-wy-ffiec-hmda,county,56043,Washakie County,"White, not Hispanic or Latino",Denial rate (%),,1 to 4 applications: exact count left out to protect applicants
+us-wy-ffiec-hmda,county,56043,Washakie County,"White, not Hispanic or Latino",Applications denied,,Left out so that a count of 1 to 4 cannot be worked out
+us-wy-ffiec-hmda,county,56043,Washakie County,"White, not Hispanic or Latino",Denial rate (%),,Left out so that a count of 1 to 4 cannot be worked out
 us-wy-ffiec-hmda,county,56045,Weston County,All applicants,Applications decided,54,
 us-wy-ffiec-hmda,county,56045,Weston County,All applicants,Loans made,50,
 us-wy-ffiec-hmda,county,56045,Weston County,All applicants,Applications denied,,1 to 4 applications: exact count left out to protect applicants
 us-wy-ffiec-hmda,county,56045,Weston County,All applicants,Denial rate (%),,1 to 4 applications: exact count left out to protect applicants
-us-wy-ffiec-hmda,county,56045,Weston County,Applicants of different races or ethnicities,Applications decided,,1 to 4 applications: exact count left out to protect applicants
-us-wy-ffiec-hmda,county,56045,Weston County,Applicants of different races or ethnicities,Loans made,,1 to 4 applications: exact count left out to protect applicants
-us-wy-ffiec-hmda,county,56045,Weston County,Applicants of different races or ethnicities,Applications denied,0,
-us-wy-ffiec-hmda,county,56045,Weston County,Applicants of different races or ethnicities,Denial rate (%),,Fewer than 30 applications: too few for a fair rate
-us-wy-ffiec-hmda,county,56045,Weston County,Race or ethnicity not reported,Applications decided,9,
-us-wy-ffiec-hmda,county,56045,Weston County,Race or ethnicity not reported,Loans made,8,
-us-wy-ffiec-hmda,county,56045,Weston County,Race or ethnicity not reported,Applications denied,,1 to 4 applications: exact count left out to protect applicants
+us-wy-ffiec-hmda,county,56045,Weston County,More than one race or ethnicity,Applications decided,,Left out so that a count of 1 to 4 cannot be worked out
+us-wy-ffiec-hmda,county,56045,Weston County,More than one race or ethnicity,Loans made,,1 to 4 applications: exact count left out to protect applicants
+us-wy-ffiec-hmda,county,56045,Weston County,More than one race or ethnicity,Applications denied,0,
+us-wy-ffiec-hmda,county,56045,Weston County,More than one race or ethnicity,Denial rate (%),,Fewer than 30 applications: too few for a fair rate
+us-wy-ffiec-hmda,county,56045,Weston County,Race or ethnicity not reported,Applications decided,,Left out so that a count of 1 to 4 cannot be worked out
+us-wy-ffiec-hmda,county,56045,Weston County,Race or ethnicity not reported,Loans made,,Left out so that a count of 1 to 4 cannot be worked out
+us-wy-ffiec-hmda,county,56045,Weston County,Race or ethnicity not reported,Applications denied,,Left out so that a count of 1 to 4 cannot be worked out
 us-wy-ffiec-hmda,county,56045,Weston County,Race or ethnicity not reported,Denial rate (%),,Fewer than 30 applications: too few for a fair rate
 us-wy-ffiec-hmda,county,56045,Weston County,"White, not Hispanic or Latino",Applications decided,44,
 us-wy-ffiec-hmda,county,56045,Weston County,"White, not Hispanic or Latino",Loans made,41,
-us-wy-ffiec-hmda,county,56045,Weston County,"White, not Hispanic or Latino",Applications denied,,1 to 4 applications: exact count left out to protect applicants
-us-wy-ffiec-hmda,county,56045,Weston County,"White, not Hispanic or Latino",Denial rate (%),,1 to 4 applications: exact count left out to protect applicants
+us-wy-ffiec-hmda,county,56045,Weston County,"White, not Hispanic or Latino",Applications denied,,Left out so that a count of 1 to 4 cannot be worked out
+us-wy-ffiec-hmda,county,56045,Weston County,"White, not Hispanic or Latino",Denial rate (%),,Left out so that a count of 1 to 4 cannot be worked out

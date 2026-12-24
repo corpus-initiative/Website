@@ -51,8 +51,8 @@ us-ut-ed-crdc,district,4900198,Advantage Arts Academy,All students,Students,322,
 us-ut-ed-crdc,district,4900198,Advantage Arts Academy,All students,Students suspended out of school,6,
 us-ut-ed-crdc,district,4900198,Advantage Arts Academy,All students,Suspension rate (%),1.9,
 us-ut-ed-crdc,district,4900198,Advantage Arts Academy,Hispanic or Latino,Students,98,
-us-ut-ed-crdc,district,4900198,Advantage Arts Academy,Hispanic or Latino,Students suspended out of school,5,
-us-ut-ed-crdc,district,4900198,Advantage Arts Academy,Hispanic or Latino,Suspension rate (%),5.1,
+us-ut-ed-crdc,district,4900198,Advantage Arts Academy,Hispanic or Latino,Students suspended out of school,,Left out so that a count of 1 to 4 cannot be worked out
+us-ut-ed-crdc,district,4900198,Advantage Arts Academy,Hispanic or Latino,Suspension rate (%),,Left out so that a count of 1 to 4 cannot be worked out
 us-ut-ed-crdc,district,4900198,Advantage Arts Academy,American Indian or Alaska Native,Students,,1 to 4 students: exact count left out to protect them
 us-ut-ed-crdc,district,4900198,Advantage Arts Academy,American Indian or Alaska Native,Students suspended out of school,0,
 us-ut-ed-crdc,district,4900198,Advantage Arts Academy,American Indian or Alaska Native,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
@@ -93,8 +93,8 @@ us-ut-ed-crdc,district,4900030,Alpine District,White,Students,60568,
 us-ut-ed-crdc,district,4900030,Alpine District,White,Students suspended out of school,546,
 us-ut-ed-crdc,district,4900030,Alpine District,White,Suspension rate (%),0.9,
 us-ut-ed-crdc,district,4900030,Alpine District,Two or more races,Students,3493,
-us-ut-ed-crdc,district,4900030,Alpine District,Two or more races,Students suspended out of school,49,
-us-ut-ed-crdc,district,4900030,Alpine District,Two or more races,Suspension rate (%),1.4,
+us-ut-ed-crdc,district,4900030,Alpine District,Two or more races,Students suspended out of school,,Left out so that a count of 1 to 4 cannot be worked out
+us-ut-ed-crdc,district,4900030,Alpine District,Two or more races,Suspension rate (%),,Left out so that a count of 1 to 4 cannot be worked out
 us-ut-ed-crdc,district,4900186,American Academy of Innovation,All students,Students,364,
 us-ut-ed-crdc,district,4900186,American Academy of Innovation,All students,Students suspended out of school,55,
 us-ut-ed-crdc,district,4900186,American Academy of Innovation,All students,Suspension rate (%),15.1,
@@ -138,8 +138,8 @@ us-ut-ed-crdc,district,4900033,American Leadership Academy,Black or African Amer
 us-ut-ed-crdc,district,4900033,American Leadership Academy,Black or African American,Students suspended out of school,,1 to 4 students: exact count left out to protect them
 us-ut-ed-crdc,district,4900033,American Leadership Academy,Black or African American,Suspension rate (%),,1 to 4 students: exact count left out to protect them
 us-ut-ed-crdc,district,4900033,American Leadership Academy,White,Students,924,
-us-ut-ed-crdc,district,4900033,American Leadership Academy,White,Students suspended out of school,6,
-us-ut-ed-crdc,district,4900033,American Leadership Academy,White,Suspension rate (%),0.6,
+us-ut-ed-crdc,district,4900033,American Leadership Academy,White,Students suspended out of school,,Left out so that a count of 1 to 4 cannot be worked out
+us-ut-ed-crdc,district,4900033,American Leadership Academy,White,Suspension rate (%),,Left out so that a count of 1 to 4 cannot be worked out
 us-ut-ed-crdc,district,4900033,American Leadership Academy,Two or more races,Students,75,
 us-ut-ed-crdc,district,4900033,American Leadership Academy,Two or more races,Students suspended out of school,0,
 us-ut-ed-crdc,district,4900033,American Leadership Academy,Two or more races,Suspension rate (%),0.0,
@@ -212,7 +212,7 @@ us-ut-ed-crdc,district,4900181,Athenian eAcademy,Black or African American,Suspe
 us-ut-ed-crdc,district,4900181,Athenian eAcademy,White,Students,450,
 us-ut-ed-crdc,district,4900181,Athenian eAcademy,White,Students suspended out of school,5,
 us-ut-ed-crdc,district,4900181,Athenian eAcademy,White,Suspension rate (%),1.1,
-us-ut-ed-crdc,district,4900181,Athenian eAcademy,Two or more races,Students,10,
+us-ut-ed-crdc,district,4900181,Athenian eAcademy,Two or more races,Students,,Left out so that a count of 1 to 4 cannot be worked out
 us-ut-ed-crdc,district,4900181,Athenian eAcademy,Two or more races,Students suspended out of school,0,
 us-ut-ed-crdc,district,4900181,Athenian eAcademy,Two or more races,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
 us-ut-ed-crdc,district,4900189,Athlos Academy of Utah,All students,Students,493,
@@ -231,9 +231,9 @@ us-ut-ed-crdc,district,4900189,Athlos Academy of Utah,Black or African American,
 us-ut-ed-crdc,district,4900189,Athlos Academy of Utah,Black or African American,Students suspended out of school,0,
 us-ut-ed-crdc,district,4900189,Athlos Academy of Utah,Black or African American,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
 us-ut-ed-crdc,district,4900189,Athlos Academy of Utah,White,Students,237,
-us-ut-ed-crdc,district,4900189,Athlos Academy of Utah,White,Students suspended out of school,12,
-us-ut-ed-crdc,district,4900189,Athlos Academy of Utah,White,Suspension rate (%),5.1,
-us-ut-ed-crdc,district,4900189,Athlos Academy of Utah,Two or more races,Students,16,
+us-ut-ed-crdc,district,4900189,Athlos Academy of Utah,White,Students suspended out of school,,Left out so that a count of 1 to 4 cannot be worked out
+us-ut-ed-crdc,district,4900189,Athlos Academy of Utah,White,Suspension rate (%),,Left out so that a count of 1 to 4 cannot be worked out
+us-ut-ed-crdc,district,4900189,Athlos Academy of Utah,Two or more races,Students,,Left out so that a count of 1 to 4 cannot be worked out
 us-ut-ed-crdc,district,4900189,Athlos Academy of Utah,Two or more races,Students suspended out of school,,1 to 4 students: exact count left out to protect them
 us-ut-ed-crdc,district,4900189,Athlos Academy of Utah,Two or more races,Suspension rate (%),,1 to 4 students: exact count left out to protect them
 us-ut-ed-crdc,district,4900146,Bear River Charter School,All students,Students,164,
@@ -254,7 +254,7 @@ us-ut-ed-crdc,district,4900146,Bear River Charter School,Black or African Americ
 us-ut-ed-crdc,district,4900146,Bear River Charter School,White,Students,120,
 us-ut-ed-crdc,district,4900146,Bear River Charter School,White,Students suspended out of school,,1 to 4 students: exact count left out to protect them
 us-ut-ed-crdc,district,4900146,Bear River Charter School,White,Suspension rate (%),,1 to 4 students: exact count left out to protect them
-us-ut-ed-crdc,district,4900146,Bear River Charter School,Two or more races,Students,5,
+us-ut-ed-crdc,district,4900146,Bear River Charter School,Two or more races,Students,,Left out so that a count of 1 to 4 cannot be worked out
 us-ut-ed-crdc,district,4900146,Bear River Charter School,Two or more races,Students suspended out of school,0,
 us-ut-ed-crdc,district,4900146,Bear River Charter School,Two or more races,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
 us-ut-ed-crdc,district,4900060,Beaver District,All students,Students,1464,
@@ -276,9 +276,9 @@ us-ut-ed-crdc,district,4900060,Beaver District,Black or African American,Student
 us-ut-ed-crdc,district,4900060,Beaver District,Black or African American,Students suspended out of school,0,
 us-ut-ed-crdc,district,4900060,Beaver District,Black or African American,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
 us-ut-ed-crdc,district,4900060,Beaver District,White,Students,1152,
-us-ut-ed-crdc,district,4900060,Beaver District,White,Students suspended out of school,15,
-us-ut-ed-crdc,district,4900060,Beaver District,White,Suspension rate (%),1.3,
-us-ut-ed-crdc,district,4900060,Beaver District,Two or more races,Students,26,
+us-ut-ed-crdc,district,4900060,Beaver District,White,Students suspended out of school,,Left out so that a count of 1 to 4 cannot be worked out
+us-ut-ed-crdc,district,4900060,Beaver District,White,Suspension rate (%),,Left out so that a count of 1 to 4 cannot be worked out
+us-ut-ed-crdc,district,4900060,Beaver District,Two or more races,Students,,Left out so that a count of 1 to 4 cannot be worked out
 us-ut-ed-crdc,district,4900060,Beaver District,Two or more races,Students suspended out of school,0,
 us-ut-ed-crdc,district,4900060,Beaver District,Two or more races,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
 us-ut-ed-crdc,district,4900023,Beehive Science & Technology Academy,All students,Students,758,
@@ -302,9 +302,9 @@ us-ut-ed-crdc,district,4900023,Beehive Science & Technology Academy,Black or Afr
 us-ut-ed-crdc,district,4900023,Beehive Science & Technology Academy,White,Students,413,
 us-ut-ed-crdc,district,4900023,Beehive Science & Technology Academy,White,Students suspended out of school,43,
 us-ut-ed-crdc,district,4900023,Beehive Science & Technology Academy,White,Suspension rate (%),10.4,
-us-ut-ed-crdc,district,4900023,Beehive Science & Technology Academy,Two or more races,Students,39,
+us-ut-ed-crdc,district,4900023,Beehive Science & Technology Academy,Two or more races,Students,,Left out so that a count of 1 to 4 cannot be worked out
 us-ut-ed-crdc,district,4900023,Beehive Science & Technology Academy,Two or more races,Students suspended out of school,0,
-us-ut-ed-crdc,district,4900023,Beehive Science & Technology Academy,Two or more races,Suspension rate (%),0.0,
+us-ut-ed-crdc,district,4900023,Beehive Science & Technology Academy,Two or more races,Suspension rate (%),,Left out so that a count of 1 to 4 cannot be worked out
 us-ut-ed-crdc,district,4900195,Bonneville Academy,All students,Students,364,
 us-ut-ed-crdc,district,4900195,Bonneville Academy,All students,Students suspended out of school,18,
 us-ut-ed-crdc,district,4900195,Bonneville Academy,All students,Suspension rate (%),4.9,
@@ -326,7 +326,7 @@ us-ut-ed-crdc,district,4900195,Bonneville Academy,Black or African American,Susp
 us-ut-ed-crdc,district,4900195,Bonneville Academy,White,Students,227,
 us-ut-ed-crdc,district,4900195,Bonneville Academy,White,Students suspended out of school,12,
 us-ut-ed-crdc,district,4900195,Bonneville Academy,White,Suspension rate (%),5.3,
-us-ut-ed-crdc,district,4900195,Bonneville Academy,Two or more races,Students,11,
+us-ut-ed-crdc,district,4900195,Bonneville Academy,Two or more races,Students,,Left out so that a count of 1 to 4 cannot be worked out
 us-ut-ed-crdc,district,4900195,Bonneville Academy,Two or more races,Students suspended out of school,0,
 us-ut-ed-crdc,district,4900195,Bonneville Academy,Two or more races,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
 us-ut-ed-crdc,district,4900090,Box Elder District,All students,Students,12797,
@@ -371,7 +371,7 @@ us-ut-ed-crdc,district,4900202,Bridge Elementary School,Black or African America
 us-ut-ed-crdc,district,4900202,Bridge Elementary School,White,Students,352,
 us-ut-ed-crdc,district,4900202,Bridge Elementary School,White,Students suspended out of school,22,
 us-ut-ed-crdc,district,4900202,Bridge Elementary School,White,Suspension rate (%),6.2,
-us-ut-ed-crdc,district,4900202,Bridge Elementary School,Two or more races,Students,37,
+us-ut-ed-crdc,district,4900202,Bridge Elementary School,Two or more races,Students,,Left out so that a count of 1 to 4 cannot be worked out
 us-ut-ed-crdc,district,4900202,Bridge Elementary School,Two or more races,Students suspended out of school,,1 to 4 students: exact count left out to protect them
 us-ut-ed-crdc,district,4900202,Bridge Elementary School,Two or more races,Suspension rate (%),,1 to 4 students: exact count left out to protect them
 us-ut-ed-crdc,district,4900074,C.S. Lewis Academy,All students,Students,244,
@@ -411,8 +411,8 @@ us-ut-ed-crdc,district,4900120,Cache District,Black or African American,Students
 us-ut-ed-crdc,district,4900120,Cache District,Black or African American,Students suspended out of school,,1 to 4 students: exact count left out to protect them
 us-ut-ed-crdc,district,4900120,Cache District,Black or African American,Suspension rate (%),,1 to 4 students: exact count left out to protect them
 us-ut-ed-crdc,district,4900120,Cache District,White,Students,16707,
-us-ut-ed-crdc,district,4900120,Cache District,White,Students suspended out of school,72,
-us-ut-ed-crdc,district,4900120,Cache District,White,Suspension rate (%),0.4,
+us-ut-ed-crdc,district,4900120,Cache District,White,Students suspended out of school,,Left out so that a count of 1 to 4 cannot be worked out
+us-ut-ed-crdc,district,4900120,Cache District,White,Suspension rate (%),,Left out so that a count of 1 to 4 cannot be worked out
 us-ut-ed-crdc,district,4900120,Cache District,Two or more races,Students,484,
 us-ut-ed-crdc,district,4900120,Cache District,Two or more races,Students suspended out of school,,1 to 4 students: exact count left out to protect them
 us-ut-ed-crdc,district,4900120,Cache District,Two or more races,Suspension rate (%),,1 to 4 students: exact count left out to protect them
@@ -456,8 +456,8 @@ us-ut-ed-crdc,district,4900071,Canyon Rim Academy,Black or African American,Stud
 us-ut-ed-crdc,district,4900071,Canyon Rim Academy,Black or African American,Students suspended out of school,,1 to 4 students: exact count left out to protect them
 us-ut-ed-crdc,district,4900071,Canyon Rim Academy,Black or African American,Suspension rate (%),,1 to 4 students: exact count left out to protect them
 us-ut-ed-crdc,district,4900071,Canyon Rim Academy,White,Students,447,
-us-ut-ed-crdc,district,4900071,Canyon Rim Academy,White,Students suspended out of school,11,
-us-ut-ed-crdc,district,4900071,Canyon Rim Academy,White,Suspension rate (%),2.5,
+us-ut-ed-crdc,district,4900071,Canyon Rim Academy,White,Students suspended out of school,,Left out so that a count of 1 to 4 cannot be worked out
+us-ut-ed-crdc,district,4900071,Canyon Rim Academy,White,Suspension rate (%),,Left out so that a count of 1 to 4 cannot be worked out
 us-ut-ed-crdc,district,4900071,Canyon Rim Academy,Two or more races,Students,20,
 us-ut-ed-crdc,district,4900071,Canyon Rim Academy,Two or more races,Students suspended out of school,,1 to 4 students: exact count left out to protect them
 us-ut-ed-crdc,district,4900071,Canyon Rim Academy,Two or more races,Suspension rate (%),,1 to 4 students: exact count left out to protect them
@@ -506,7 +506,7 @@ us-ut-ed-crdc,district,4900150,Carbon District,Black or African American,Suspens
 us-ut-ed-crdc,district,4900150,Carbon District,White,Students,2907,
 us-ut-ed-crdc,district,4900150,Carbon District,White,Students suspended out of school,70,
 us-ut-ed-crdc,district,4900150,Carbon District,White,Suspension rate (%),2.4,
-us-ut-ed-crdc,district,4900150,Carbon District,Two or more races,Students,60,
+us-ut-ed-crdc,district,4900150,Carbon District,Two or more races,Students,,Left out so that a count of 1 to 4 cannot be worked out
 us-ut-ed-crdc,district,4900150,Carbon District,Two or more races,Students suspended out of school,,1 to 4 students: exact count left out to protect them
 us-ut-ed-crdc,district,4900150,Carbon District,Two or more races,Suspension rate (%),,1 to 4 students: exact count left out to protect them
 us-ut-ed-crdc,district,4900040,Channing Hall,All students,Students,542,
@@ -576,8 +576,8 @@ us-ut-ed-crdc,district,4900065,Davinci Academy,All students,Students,1231,
 us-ut-ed-crdc,district,4900065,Davinci Academy,All students,Students suspended out of school,10,
 us-ut-ed-crdc,district,4900065,Davinci Academy,All students,Suspension rate (%),0.8,
 us-ut-ed-crdc,district,4900065,Davinci Academy,Hispanic or Latino,Students,275,
-us-ut-ed-crdc,district,4900065,Davinci Academy,Hispanic or Latino,Students suspended out of school,7,
-us-ut-ed-crdc,district,4900065,Davinci Academy,Hispanic or Latino,Suspension rate (%),2.5,
+us-ut-ed-crdc,district,4900065,Davinci Academy,Hispanic or Latino,Students suspended out of school,,Left out so that a count of 1 to 4 cannot be worked out
+us-ut-ed-crdc,district,4900065,Davinci Academy,Hispanic or Latino,Suspension rate (%),,Left out so that a count of 1 to 4 cannot be worked out
 us-ut-ed-crdc,district,4900065,Davinci Academy,American Indian or Alaska Native,Students,8,
 us-ut-ed-crdc,district,4900065,Davinci Academy,American Indian or Alaska Native,Students suspended out of school,0,
 us-ut-ed-crdc,district,4900065,Davinci Academy,American Indian or Alaska Native,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
@@ -593,9 +593,9 @@ us-ut-ed-crdc,district,4900065,Davinci Academy,Black or African American,Suspens
 us-ut-ed-crdc,district,4900065,Davinci Academy,White,Students,859,
 us-ut-ed-crdc,district,4900065,Davinci Academy,White,Students suspended out of school,,1 to 4 students: exact count left out to protect them
 us-ut-ed-crdc,district,4900065,Davinci Academy,White,Suspension rate (%),,1 to 4 students: exact count left out to protect them
-us-ut-ed-crdc,district,4900065,Davinci Academy,Two or more races,Students,67,
+us-ut-ed-crdc,district,4900065,Davinci Academy,Two or more races,Students,,Left out so that a count of 1 to 4 cannot be worked out
 us-ut-ed-crdc,district,4900065,Davinci Academy,Two or more races,Students suspended out of school,0,
-us-ut-ed-crdc,district,4900065,Davinci Academy,Two or more races,Suspension rate (%),0.0,
+us-ut-ed-crdc,district,4900065,Davinci Academy,Two or more races,Suspension rate (%),,Left out so that a count of 1 to 4 cannot be worked out
 us-ut-ed-crdc,district,4900210,Davis District,All students,Students,71353,
 us-ut-ed-crdc,district,4900210,Davis District,All students,Students suspended out of school,1268,
 us-ut-ed-crdc,district,4900210,Davis District,All students,Suspension rate (%),1.8,
@@ -684,8 +684,8 @@ us-ut-ed-crdc,district,4900240,Duchesne District,White,Students,4154,
 us-ut-ed-crdc,district,4900240,Duchesne District,White,Students suspended out of school,89,
 us-ut-ed-crdc,district,4900240,Duchesne District,White,Suspension rate (%),2.1,
 us-ut-ed-crdc,district,4900240,Duchesne District,Two or more races,Students,206,
-us-ut-ed-crdc,district,4900240,Duchesne District,Two or more races,Students suspended out of school,11,
-us-ut-ed-crdc,district,4900240,Duchesne District,Two or more races,Suspension rate (%),5.3,
+us-ut-ed-crdc,district,4900240,Duchesne District,Two or more races,Students suspended out of school,,Left out so that a count of 1 to 4 cannot be worked out
+us-ut-ed-crdc,district,4900240,Duchesne District,Two or more races,Suspension rate (%),,Left out so that a count of 1 to 4 cannot be worked out
 us-ut-ed-crdc,district,4900140,Early Light Academy at Daybreak,All students,Students,1001,
 us-ut-ed-crdc,district,4900140,Early Light Academy at Daybreak,All students,Students suspended out of school,24,
 us-ut-ed-crdc,district,4900140,Early Light Academy at Daybreak,All students,Suspension rate (%),2.4,
@@ -707,7 +707,7 @@ us-ut-ed-crdc,district,4900140,Early Light Academy at Daybreak,Black or African 
 us-ut-ed-crdc,district,4900140,Early Light Academy at Daybreak,White,Students,669,
 us-ut-ed-crdc,district,4900140,Early Light Academy at Daybreak,White,Students suspended out of school,12,
 us-ut-ed-crdc,district,4900140,Early Light Academy at Daybreak,White,Suspension rate (%),1.8,
-us-ut-ed-crdc,district,4900140,Early Light Academy at Daybreak,Two or more races,Students,54,
+us-ut-ed-crdc,district,4900140,Early Light Academy at Daybreak,Two or more races,Students,,Left out so that a count of 1 to 4 cannot be worked out
 us-ut-ed-crdc,district,4900140,Early Light Academy at Daybreak,Two or more races,Students suspended out of school,,1 to 4 students: exact count left out to protect them
 us-ut-ed-crdc,district,4900140,Early Light Academy at Daybreak,Two or more races,Suspension rate (%),,1 to 4 students: exact count left out to protect them
 us-ut-ed-crdc,district,4900036,East Hollywood High,All students,Students,273,
@@ -731,7 +731,7 @@ us-ut-ed-crdc,district,4900036,East Hollywood High,Black or African American,Sus
 us-ut-ed-crdc,district,4900036,East Hollywood High,White,Students,150,
 us-ut-ed-crdc,district,4900036,East Hollywood High,White,Students suspended out of school,23,
 us-ut-ed-crdc,district,4900036,East Hollywood High,White,Suspension rate (%),15.3,
-us-ut-ed-crdc,district,4900036,East Hollywood High,Two or more races,Students,17,
+us-ut-ed-crdc,district,4900036,East Hollywood High,Two or more races,Students,,Left out so that a count of 1 to 4 cannot be worked out
 us-ut-ed-crdc,district,4900036,East Hollywood High,Two or more races,Students suspended out of school,6,
 us-ut-ed-crdc,district,4900036,East Hollywood High,Two or more races,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
 us-ut-ed-crdc,district,4900070,Edith Bowen Laboratory School,All students,Students,358,
@@ -819,9 +819,9 @@ us-ut-ed-crdc,district,4900041,Entheos Academy,Black or African American,Student
 us-ut-ed-crdc,district,4900041,Entheos Academy,Black or African American,Students suspended out of school,0,
 us-ut-ed-crdc,district,4900041,Entheos Academy,Black or African American,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
 us-ut-ed-crdc,district,4900041,Entheos Academy,White,Students,414,
-us-ut-ed-crdc,district,4900041,Entheos Academy,White,Students suspended out of school,32,
-us-ut-ed-crdc,district,4900041,Entheos Academy,White,Suspension rate (%),7.7,
-us-ut-ed-crdc,district,4900041,Entheos Academy,Two or more races,Students,45,
+us-ut-ed-crdc,district,4900041,Entheos Academy,White,Students suspended out of school,,Left out so that a count of 1 to 4 cannot be worked out
+us-ut-ed-crdc,district,4900041,Entheos Academy,White,Suspension rate (%),,Left out so that a count of 1 to 4 cannot be worked out
+us-ut-ed-crdc,district,4900041,Entheos Academy,Two or more races,Students,,Left out so that a count of 1 to 4 cannot be worked out
 us-ut-ed-crdc,district,4900041,Entheos Academy,Two or more races,Students suspended out of school,,1 to 4 students: exact count left out to protect them
 us-ut-ed-crdc,district,4900041,Entheos Academy,Two or more races,Suspension rate (%),,1 to 4 students: exact count left out to protect them
 us-ut-ed-crdc,district,4900161,Esperanza School,All students,Students,539,
@@ -860,7 +860,7 @@ us-ut-ed-crdc,district,4900136,Excelsior Academy,Black or African American,Suspe
 us-ut-ed-crdc,district,4900136,Excelsior Academy,White,Students,1068,
 us-ut-ed-crdc,district,4900136,Excelsior Academy,White,Students suspended out of school,33,
 us-ut-ed-crdc,district,4900136,Excelsior Academy,White,Suspension rate (%),3.1,
-us-ut-ed-crdc,district,4900136,Excelsior Academy,Two or more races,Students,59,
+us-ut-ed-crdc,district,4900136,Excelsior Academy,Two or more races,Students,,Left out so that a count of 1 to 4 cannot be worked out
 us-ut-ed-crdc,district,4900136,Excelsior Academy,Two or more races,Students suspended out of school,,1 to 4 students: exact count left out to protect them
 us-ut-ed-crdc,district,4900136,Excelsior Academy,Two or more races,Suspension rate (%),,1 to 4 students: exact count left out to protect them
 us-ut-ed-crdc,district,4900019,Fast Forward High,All students,Students,443,
@@ -884,7 +884,7 @@ us-ut-ed-crdc,district,4900019,Fast Forward High,Black or African American,Suspe
 us-ut-ed-crdc,district,4900019,Fast Forward High,White,Students,276,
 us-ut-ed-crdc,district,4900019,Fast Forward High,White,Students suspended out of school,,1 to 4 students: exact count left out to protect them
 us-ut-ed-crdc,district,4900019,Fast Forward High,White,Suspension rate (%),,1 to 4 students: exact count left out to protect them
-us-ut-ed-crdc,district,4900019,Fast Forward High,Two or more races,Students,13,
+us-ut-ed-crdc,district,4900019,Fast Forward High,Two or more races,Students,,Left out so that a count of 1 to 4 cannot be worked out
 us-ut-ed-crdc,district,4900019,Fast Forward High,Two or more races,Students suspended out of school,0,
 us-ut-ed-crdc,district,4900019,Fast Forward High,Two or more races,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
 us-ut-ed-crdc,district,4900187,Franklin Discovery Academy,All students,Students,724,
@@ -908,7 +908,7 @@ us-ut-ed-crdc,district,4900187,Franklin Discovery Academy,Black or African Ameri
 us-ut-ed-crdc,district,4900187,Franklin Discovery Academy,White,Students,587,
 us-ut-ed-crdc,district,4900187,Franklin Discovery Academy,White,Students suspended out of school,29,
 us-ut-ed-crdc,district,4900187,Franklin Discovery Academy,White,Suspension rate (%),4.9,
-us-ut-ed-crdc,district,4900187,Franklin Discovery Academy,Two or more races,Students,21,
+us-ut-ed-crdc,district,4900187,Franklin Discovery Academy,Two or more races,Students,,Left out so that a count of 1 to 4 cannot be worked out
 us-ut-ed-crdc,district,4900187,Franklin Discovery Academy,Two or more races,Students suspended out of school,0,
 us-ut-ed-crdc,district,4900187,Franklin Discovery Academy,Two or more races,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
 us-ut-ed-crdc,district,4900062,Freedom Preparatory Academy,All students,Students,2155,
@@ -956,9 +956,9 @@ us-ut-ed-crdc,district,4900300,Garfield District,Black or African American,Suspe
 us-ut-ed-crdc,district,4900300,Garfield District,White,Students,1299,
 us-ut-ed-crdc,district,4900300,Garfield District,White,Students suspended out of school,9,
 us-ut-ed-crdc,district,4900300,Garfield District,White,Suspension rate (%),0.7,
-us-ut-ed-crdc,district,4900300,Garfield District,Two or more races,Students,47,
+us-ut-ed-crdc,district,4900300,Garfield District,Two or more races,Students,,Left out so that a count of 1 to 4 cannot be worked out
 us-ut-ed-crdc,district,4900300,Garfield District,Two or more races,Students suspended out of school,0,
-us-ut-ed-crdc,district,4900300,Garfield District,Two or more races,Suspension rate (%),0.0,
+us-ut-ed-crdc,district,4900300,Garfield District,Two or more races,Suspension rate (%),,Left out so that a count of 1 to 4 cannot be worked out
 us-ut-ed-crdc,district,4900122,Gateway Preparatory Academy,All students,Students,706,
 us-ut-ed-crdc,district,4900122,Gateway Preparatory Academy,All students,Students suspended out of school,0,
 us-ut-ed-crdc,district,4900122,Gateway Preparatory Academy,All students,Suspension rate (%),0.0,
@@ -999,11 +999,11 @@ us-ut-ed-crdc,district,4900046,George Washington Academy,Black or African Americ
 us-ut-ed-crdc,district,4900046,George Washington Academy,Black or African American,Students suspended out of school,0,
 us-ut-ed-crdc,district,4900046,George Washington Academy,Black or African American,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
 us-ut-ed-crdc,district,4900046,George Washington Academy,White,Students,747,
-us-ut-ed-crdc,district,4900046,George Washington Academy,White,Students suspended out of school,9,
-us-ut-ed-crdc,district,4900046,George Washington Academy,White,Suspension rate (%),1.2,
-us-ut-ed-crdc,district,4900046,George Washington Academy,Two or more races,Students,60,
+us-ut-ed-crdc,district,4900046,George Washington Academy,White,Students suspended out of school,,Left out so that a count of 1 to 4 cannot be worked out
+us-ut-ed-crdc,district,4900046,George Washington Academy,White,Suspension rate (%),,Left out so that a count of 1 to 4 cannot be worked out
+us-ut-ed-crdc,district,4900046,George Washington Academy,Two or more races,Students,,Left out so that a count of 1 to 4 cannot be worked out
 us-ut-ed-crdc,district,4900046,George Washington Academy,Two or more races,Students suspended out of school,0,
-us-ut-ed-crdc,district,4900046,George Washington Academy,Two or more races,Suspension rate (%),0.0,
+us-ut-ed-crdc,district,4900046,George Washington Academy,Two or more races,Suspension rate (%),,Left out so that a count of 1 to 4 cannot be worked out
 us-ut-ed-crdc,district,4900147,Good Foundations Academy,All students,Students,434,
 us-ut-ed-crdc,district,4900147,Good Foundations Academy,All students,Students suspended out of school,8,
 us-ut-ed-crdc,district,4900147,Good Foundations Academy,All students,Suspension rate (%),1.8,
@@ -1023,8 +1023,8 @@ us-ut-ed-crdc,district,4900147,Good Foundations Academy,Black or African America
 us-ut-ed-crdc,district,4900147,Good Foundations Academy,Black or African American,Students suspended out of school,0,
 us-ut-ed-crdc,district,4900147,Good Foundations Academy,Black or African American,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
 us-ut-ed-crdc,district,4900147,Good Foundations Academy,White,Students,285,
-us-ut-ed-crdc,district,4900147,Good Foundations Academy,White,Students suspended out of school,7,
-us-ut-ed-crdc,district,4900147,Good Foundations Academy,White,Suspension rate (%),2.5,
+us-ut-ed-crdc,district,4900147,Good Foundations Academy,White,Students suspended out of school,,Left out so that a count of 1 to 4 cannot be worked out
+us-ut-ed-crdc,district,4900147,Good Foundations Academy,White,Suspension rate (%),,Left out so that a count of 1 to 4 cannot be worked out
 us-ut-ed-crdc,district,4900147,Good Foundations Academy,Two or more races,Students,19,
 us-ut-ed-crdc,district,4900147,Good Foundations Academy,Two or more races,Students suspended out of school,0,
 us-ut-ed-crdc,district,4900147,Good Foundations Academy,Two or more races,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
@@ -1047,8 +1047,8 @@ us-ut-ed-crdc,district,4900330,Grand District,Black or African American,Students
 us-ut-ed-crdc,district,4900330,Grand District,Black or African American,Students suspended out of school,0,
 us-ut-ed-crdc,district,4900330,Grand District,Black or African American,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
 us-ut-ed-crdc,district,4900330,Grand District,White,Students,944,
-us-ut-ed-crdc,district,4900330,Grand District,White,Students suspended out of school,100,
-us-ut-ed-crdc,district,4900330,Grand District,White,Suspension rate (%),10.6,
+us-ut-ed-crdc,district,4900330,Grand District,White,Students suspended out of school,,Left out so that a count of 1 to 4 cannot be worked out
+us-ut-ed-crdc,district,4900330,Grand District,White,Suspension rate (%),,Left out so that a count of 1 to 4 cannot be worked out
 us-ut-ed-crdc,district,4900330,Grand District,Two or more races,Students,31,
 us-ut-ed-crdc,district,4900330,Grand District,Two or more races,Students suspended out of school,0,
 us-ut-ed-crdc,district,4900330,Grand District,Two or more races,Suspension rate (%),0.0,
@@ -1089,8 +1089,8 @@ us-ut-ed-crdc,district,4900177,Greenwood Charter School,Black or African America
 us-ut-ed-crdc,district,4900177,Greenwood Charter School,Black or African American,Students suspended out of school,,1 to 4 students: exact count left out to protect them
 us-ut-ed-crdc,district,4900177,Greenwood Charter School,Black or African American,Suspension rate (%),,1 to 4 students: exact count left out to protect them
 us-ut-ed-crdc,district,4900177,Greenwood Charter School,White,Students,242,
-us-ut-ed-crdc,district,4900177,Greenwood Charter School,White,Students suspended out of school,16,
-us-ut-ed-crdc,district,4900177,Greenwood Charter School,White,Suspension rate (%),6.6,
+us-ut-ed-crdc,district,4900177,Greenwood Charter School,White,Students suspended out of school,,Left out so that a count of 1 to 4 cannot be worked out
+us-ut-ed-crdc,district,4900177,Greenwood Charter School,White,Suspension rate (%),,Left out so that a count of 1 to 4 cannot be worked out
 us-ut-ed-crdc,district,4900177,Greenwood Charter School,Two or more races,Students,26,
 us-ut-ed-crdc,district,4900177,Greenwood Charter School,Two or more races,Students suspended out of school,0,
 us-ut-ed-crdc,district,4900177,Greenwood Charter School,Two or more races,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
@@ -1098,8 +1098,8 @@ us-ut-ed-crdc,district,4900072,Guadalupe School,All students,Students,290,
 us-ut-ed-crdc,district,4900072,Guadalupe School,All students,Students suspended out of school,8,
 us-ut-ed-crdc,district,4900072,Guadalupe School,All students,Suspension rate (%),2.8,
 us-ut-ed-crdc,district,4900072,Guadalupe School,Hispanic or Latino,Students,269,
-us-ut-ed-crdc,district,4900072,Guadalupe School,Hispanic or Latino,Students suspended out of school,7,
-us-ut-ed-crdc,district,4900072,Guadalupe School,Hispanic or Latino,Suspension rate (%),2.6,
+us-ut-ed-crdc,district,4900072,Guadalupe School,Hispanic or Latino,Students suspended out of school,,Left out so that a count of 1 to 4 cannot be worked out
+us-ut-ed-crdc,district,4900072,Guadalupe School,Hispanic or Latino,Suspension rate (%),,Left out so that a count of 1 to 4 cannot be worked out
 us-ut-ed-crdc,district,4900072,Guadalupe School,Asian,Students,,1 to 4 students: exact count left out to protect them
 us-ut-ed-crdc,district,4900072,Guadalupe School,Asian,Students suspended out of school,0,
 us-ut-ed-crdc,district,4900072,Guadalupe School,Asian,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
@@ -1131,8 +1131,8 @@ us-ut-ed-crdc,district,4900137,Hawthorn Academy,Black or African American,Studen
 us-ut-ed-crdc,district,4900137,Hawthorn Academy,Black or African American,Students suspended out of school,0,
 us-ut-ed-crdc,district,4900137,Hawthorn Academy,Black or African American,Suspension rate (%),0.0,
 us-ut-ed-crdc,district,4900137,Hawthorn Academy,White,Students,845,
-us-ut-ed-crdc,district,4900137,Hawthorn Academy,White,Students suspended out of school,22,
-us-ut-ed-crdc,district,4900137,Hawthorn Academy,White,Suspension rate (%),2.6,
+us-ut-ed-crdc,district,4900137,Hawthorn Academy,White,Students suspended out of school,,Left out so that a count of 1 to 4 cannot be worked out
+us-ut-ed-crdc,district,4900137,Hawthorn Academy,White,Suspension rate (%),,Left out so that a count of 1 to 4 cannot be worked out
 us-ut-ed-crdc,district,4900137,Hawthorn Academy,Two or more races,Students,80,
 us-ut-ed-crdc,district,4900137,Hawthorn Academy,Two or more races,Students suspended out of school,,1 to 4 students: exact count left out to protect them
 us-ut-ed-crdc,district,4900137,Hawthorn Academy,Two or more races,Suspension rate (%),,1 to 4 students: exact count left out to protect them
@@ -1154,7 +1154,7 @@ us-ut-ed-crdc,district,4900156,Highmark Charter School,Black or African American
 us-ut-ed-crdc,district,4900156,Highmark Charter School,White,Students,557,
 us-ut-ed-crdc,district,4900156,Highmark Charter School,White,Students suspended out of school,24,
 us-ut-ed-crdc,district,4900156,Highmark Charter School,White,Suspension rate (%),4.3,
-us-ut-ed-crdc,district,4900156,Highmark Charter School,Two or more races,Students,21,
+us-ut-ed-crdc,district,4900156,Highmark Charter School,Two or more races,Students,,Left out so that a count of 1 to 4 cannot be worked out
 us-ut-ed-crdc,district,4900156,Highmark Charter School,Two or more races,Students suspended out of school,,1 to 4 students: exact count left out to protect them
 us-ut-ed-crdc,district,4900156,Highmark Charter School,Two or more races,Suspension rate (%),,1 to 4 students: exact count left out to protect them
 us-ut-ed-crdc,district,4900194,Ignite Entrepreneurship Academy,All students,Students,461,
@@ -1199,7 +1199,7 @@ us-ut-ed-crdc,district,4900039,Intech Collegiate Academy,Black or African Americ
 us-ut-ed-crdc,district,4900039,Intech Collegiate Academy,White,Students,153,
 us-ut-ed-crdc,district,4900039,Intech Collegiate Academy,White,Students suspended out of school,5,
 us-ut-ed-crdc,district,4900039,Intech Collegiate Academy,White,Suspension rate (%),3.3,
-us-ut-ed-crdc,district,4900039,Intech Collegiate Academy,Two or more races,Students,11,
+us-ut-ed-crdc,district,4900039,Intech Collegiate Academy,Two or more races,Students,,Left out so that a count of 1 to 4 cannot be worked out
 us-ut-ed-crdc,district,4900039,Intech Collegiate Academy,Two or more races,Students suspended out of school,0,
 us-ut-ed-crdc,district,4900039,Intech Collegiate Academy,Two or more races,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
 us-ut-ed-crdc,district,4900390,Iron District,All students,Students,14478,
@@ -1244,7 +1244,7 @@ us-ut-ed-crdc,district,4900067,Itineris Early College High,Black or African Amer
 us-ut-ed-crdc,district,4900067,Itineris Early College High,White,Students,159,
 us-ut-ed-crdc,district,4900067,Itineris Early College High,White,Students suspended out of school,0,
 us-ut-ed-crdc,district,4900067,Itineris Early College High,White,Suspension rate (%),0.0,
-us-ut-ed-crdc,district,4900067,Itineris Early College High,Two or more races,Students,13,
+us-ut-ed-crdc,district,4900067,Itineris Early College High,Two or more races,Students,,Left out so that a count of 1 to 4 cannot be worked out
 us-ut-ed-crdc,district,4900067,Itineris Early College High,Two or more races,Students suspended out of school,0,
 us-ut-ed-crdc,district,4900067,Itineris Early College High,Two or more races,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
 us-ut-ed-crdc,district,4900139,Jefferson Academy,All students,Students,571,
@@ -1292,9 +1292,9 @@ us-ut-ed-crdc,district,4900014,John Hancock Charter School,Black or African Amer
 us-ut-ed-crdc,district,4900014,John Hancock Charter School,White,Students,677,
 us-ut-ed-crdc,district,4900014,John Hancock Charter School,White,Students suspended out of school,,1 to 4 students: exact count left out to protect them
 us-ut-ed-crdc,district,4900014,John Hancock Charter School,White,Suspension rate (%),,1 to 4 students: exact count left out to protect them
-us-ut-ed-crdc,district,4900014,John Hancock Charter School,Two or more races,Students,51,
+us-ut-ed-crdc,district,4900014,John Hancock Charter School,Two or more races,Students,,Left out so that a count of 1 to 4 cannot be worked out
 us-ut-ed-crdc,district,4900014,John Hancock Charter School,Two or more races,Students suspended out of school,0,
-us-ut-ed-crdc,district,4900014,John Hancock Charter School,Two or more races,Suspension rate (%),0.0,
+us-ut-ed-crdc,district,4900014,John Hancock Charter School,Two or more races,Suspension rate (%),,Left out so that a count of 1 to 4 cannot be worked out
 us-ut-ed-crdc,district,4900420,Jordan District,All students,Students,57243,
 us-ut-ed-crdc,district,4900420,Jordan District,All students,Students suspended out of school,1793,
 us-ut-ed-crdc,district,4900420,Jordan District,All students,Suspension rate (%),3.1,
@@ -1382,7 +1382,7 @@ us-ut-ed-crdc,district,4900056,Karl G. Maeser Preparatory Academy,Native Hawaiia
 us-ut-ed-crdc,district,4900056,Karl G. Maeser Preparatory Academy,Black or African American,Students,9,
 us-ut-ed-crdc,district,4900056,Karl G. Maeser Preparatory Academy,Black or African American,Students suspended out of school,0,
 us-ut-ed-crdc,district,4900056,Karl G. Maeser Preparatory Academy,Black or African American,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
-us-ut-ed-crdc,district,4900056,Karl G. Maeser Preparatory Academy,White,Students,447,
+us-ut-ed-crdc,district,4900056,Karl G. Maeser Preparatory Academy,White,Students,,Left out so that a count of 1 to 4 cannot be worked out
 us-ut-ed-crdc,district,4900056,Karl G. Maeser Preparatory Academy,White,Students suspended out of school,,1 to 4 students: exact count left out to protect them
 us-ut-ed-crdc,district,4900056,Karl G. Maeser Preparatory Academy,White,Suspension rate (%),,1 to 4 students: exact count left out to protect them
 us-ut-ed-crdc,district,4900043,Lakeview Academy,All students,Students,1010,
@@ -1475,7 +1475,7 @@ us-ut-ed-crdc,district,4900045,Legacy Preparatory Academy,Black or African Ameri
 us-ut-ed-crdc,district,4900045,Legacy Preparatory Academy,White,Students,701,
 us-ut-ed-crdc,district,4900045,Legacy Preparatory Academy,White,Students suspended out of school,5,
 us-ut-ed-crdc,district,4900045,Legacy Preparatory Academy,White,Suspension rate (%),0.7,
-us-ut-ed-crdc,district,4900045,Legacy Preparatory Academy,Two or more races,Students,52,
+us-ut-ed-crdc,district,4900045,Legacy Preparatory Academy,Two or more races,Students,,Left out so that a count of 1 to 4 cannot be worked out
 us-ut-ed-crdc,district,4900045,Legacy Preparatory Academy,Two or more races,Students suspended out of school,,1 to 4 students: exact count left out to protect them
 us-ut-ed-crdc,district,4900045,Legacy Preparatory Academy,Two or more races,Suspension rate (%),,1 to 4 students: exact count left out to protect them
 us-ut-ed-crdc,district,4900022,Lincoln Academy,All students,Students,906,
@@ -1530,8 +1530,8 @@ us-ut-ed-crdc,district,4900165,Mana Academy Charter School,All students,Students
 us-ut-ed-crdc,district,4900165,Mana Academy Charter School,All students,Students suspended out of school,9,
 us-ut-ed-crdc,district,4900165,Mana Academy Charter School,All students,Suspension rate (%),3.1,
 us-ut-ed-crdc,district,4900165,Mana Academy Charter School,Hispanic or Latino,Students,109,
-us-ut-ed-crdc,district,4900165,Mana Academy Charter School,Hispanic or Latino,Students suspended out of school,5,
-us-ut-ed-crdc,district,4900165,Mana Academy Charter School,Hispanic or Latino,Suspension rate (%),4.6,
+us-ut-ed-crdc,district,4900165,Mana Academy Charter School,Hispanic or Latino,Students suspended out of school,,Left out so that a count of 1 to 4 cannot be worked out
+us-ut-ed-crdc,district,4900165,Mana Academy Charter School,Hispanic or Latino,Suspension rate (%),,Left out so that a count of 1 to 4 cannot be worked out
 us-ut-ed-crdc,district,4900165,Mana Academy Charter School,Native Hawaiian or Other Pacific Islander,Students,170,
 us-ut-ed-crdc,district,4900165,Mana Academy Charter School,Native Hawaiian or Other Pacific Islander,Students suspended out of school,,1 to 4 students: exact count left out to protect them
 us-ut-ed-crdc,district,4900165,Mana Academy Charter School,Native Hawaiian or Other Pacific Islander,Suspension rate (%),,1 to 4 students: exact count left out to protect them
@@ -1554,9 +1554,9 @@ us-ut-ed-crdc,district,4900144,Maria Montessori Academy,Black or African America
 us-ut-ed-crdc,district,4900144,Maria Montessori Academy,Black or African American,Students suspended out of school,0,
 us-ut-ed-crdc,district,4900144,Maria Montessori Academy,Black or African American,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
 us-ut-ed-crdc,district,4900144,Maria Montessori Academy,White,Students,290,
-us-ut-ed-crdc,district,4900144,Maria Montessori Academy,White,Students suspended out of school,7,
-us-ut-ed-crdc,district,4900144,Maria Montessori Academy,White,Suspension rate (%),2.4,
-us-ut-ed-crdc,district,4900144,Maria Montessori Academy,Two or more races,Students,30,
+us-ut-ed-crdc,district,4900144,Maria Montessori Academy,White,Students suspended out of school,,Left out so that a count of 1 to 4 cannot be worked out
+us-ut-ed-crdc,district,4900144,Maria Montessori Academy,White,Suspension rate (%),,Left out so that a count of 1 to 4 cannot be worked out
+us-ut-ed-crdc,district,4900144,Maria Montessori Academy,Two or more races,Students,,Left out so that a count of 1 to 4 cannot be worked out
 us-ut-ed-crdc,district,4900144,Maria Montessori Academy,Two or more races,Students suspended out of school,,1 to 4 students: exact count left out to protect them
 us-ut-ed-crdc,district,4900144,Maria Montessori Academy,Two or more races,Suspension rate (%),,1 to 4 students: exact count left out to protect them
 us-ut-ed-crdc,district,4900131,Merit College Preparatory Academy,All students,Students,492,
@@ -1578,8 +1578,8 @@ us-ut-ed-crdc,district,4900131,Merit College Preparatory Academy,Black or Africa
 us-ut-ed-crdc,district,4900131,Merit College Preparatory Academy,Black or African American,Students suspended out of school,,1 to 4 students: exact count left out to protect them
 us-ut-ed-crdc,district,4900131,Merit College Preparatory Academy,Black or African American,Suspension rate (%),,1 to 4 students: exact count left out to protect them
 us-ut-ed-crdc,district,4900131,Merit College Preparatory Academy,White,Students,334,
-us-ut-ed-crdc,district,4900131,Merit College Preparatory Academy,White,Students suspended out of school,25,
-us-ut-ed-crdc,district,4900131,Merit College Preparatory Academy,White,Suspension rate (%),7.5,
+us-ut-ed-crdc,district,4900131,Merit College Preparatory Academy,White,Students suspended out of school,,Left out so that a count of 1 to 4 cannot be worked out
+us-ut-ed-crdc,district,4900131,Merit College Preparatory Academy,White,Suspension rate (%),,Left out so that a count of 1 to 4 cannot be worked out
 us-ut-ed-crdc,district,4900131,Merit College Preparatory Academy,Two or more races,Students,9,
 us-ut-ed-crdc,district,4900131,Merit College Preparatory Academy,Two or more races,Students suspended out of school,0,
 us-ut-ed-crdc,district,4900131,Merit College Preparatory Academy,Two or more races,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
@@ -1643,9 +1643,9 @@ us-ut-ed-crdc,district,4900049,Monticello Academy,Black or African American,Susp
 us-ut-ed-crdc,district,4900049,Monticello Academy,White,Students,435,
 us-ut-ed-crdc,district,4900049,Monticello Academy,White,Students suspended out of school,20,
 us-ut-ed-crdc,district,4900049,Monticello Academy,White,Suspension rate (%),4.6,
-us-ut-ed-crdc,district,4900049,Monticello Academy,Two or more races,Students,91,
+us-ut-ed-crdc,district,4900049,Monticello Academy,Two or more races,Students,,Left out so that a count of 1 to 4 cannot be worked out
 us-ut-ed-crdc,district,4900049,Monticello Academy,Two or more races,Students suspended out of school,32,
-us-ut-ed-crdc,district,4900049,Monticello Academy,Two or more races,Suspension rate (%),35.2,
+us-ut-ed-crdc,district,4900049,Monticello Academy,Two or more races,Suspension rate (%),,Left out so that a count of 1 to 4 cannot be worked out
 us-ut-ed-crdc,district,4900570,Morgan District,All students,Students,3167,
 us-ut-ed-crdc,district,4900570,Morgan District,All students,Students suspended out of school,12,
 us-ut-ed-crdc,district,4900570,Morgan District,All students,Suspension rate (%),0.4,
@@ -1667,9 +1667,9 @@ us-ut-ed-crdc,district,4900570,Morgan District,Black or African American,Suspens
 us-ut-ed-crdc,district,4900570,Morgan District,White,Students,2997,
 us-ut-ed-crdc,district,4900570,Morgan District,White,Students suspended out of school,12,
 us-ut-ed-crdc,district,4900570,Morgan District,White,Suspension rate (%),0.4,
-us-ut-ed-crdc,district,4900570,Morgan District,Two or more races,Students,54,
+us-ut-ed-crdc,district,4900570,Morgan District,Two or more races,Students,,Left out so that a count of 1 to 4 cannot be worked out
 us-ut-ed-crdc,district,4900570,Morgan District,Two or more races,Students suspended out of school,0,
-us-ut-ed-crdc,district,4900570,Morgan District,Two or more races,Suspension rate (%),0.0,
+us-ut-ed-crdc,district,4900570,Morgan District,Two or more races,Suspension rate (%),,Left out so that a count of 1 to 4 cannot be worked out
 us-ut-ed-crdc,district,4900138,Mountain Heights Academy,All students,Students,923,
 us-ut-ed-crdc,district,4900138,Mountain Heights Academy,All students,Students suspended out of school,0,
 us-ut-ed-crdc,district,4900138,Mountain Heights Academy,All students,Suspension rate (%),0.0,
@@ -1713,8 +1713,8 @@ us-ut-ed-crdc,district,4900203,Mountain Sunrise Academy,Black or African America
 us-ut-ed-crdc,district,4900203,Mountain Sunrise Academy,Black or African American,Students suspended out of school,0,
 us-ut-ed-crdc,district,4900203,Mountain Sunrise Academy,Black or African American,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
 us-ut-ed-crdc,district,4900203,Mountain Sunrise Academy,White,Students,372,
-us-ut-ed-crdc,district,4900203,Mountain Sunrise Academy,White,Students suspended out of school,10,
-us-ut-ed-crdc,district,4900203,Mountain Sunrise Academy,White,Suspension rate (%),2.7,
+us-ut-ed-crdc,district,4900203,Mountain Sunrise Academy,White,Students suspended out of school,,Left out so that a count of 1 to 4 cannot be worked out
+us-ut-ed-crdc,district,4900203,Mountain Sunrise Academy,White,Suspension rate (%),,Left out so that a count of 1 to 4 cannot be worked out
 us-ut-ed-crdc,district,4900203,Mountain Sunrise Academy,Two or more races,Students,37,
 us-ut-ed-crdc,district,4900203,Mountain Sunrise Academy,Two or more races,Students suspended out of school,0,
 us-ut-ed-crdc,district,4900203,Mountain Sunrise Academy,Two or more races,Suspension rate (%),0.0,
@@ -1737,8 +1737,8 @@ us-ut-ed-crdc,district,4900175,Mountain West Montessori Academy,Black or African
 us-ut-ed-crdc,district,4900175,Mountain West Montessori Academy,Black or African American,Students suspended out of school,0,
 us-ut-ed-crdc,district,4900175,Mountain West Montessori Academy,Black or African American,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
 us-ut-ed-crdc,district,4900175,Mountain West Montessori Academy,White,Students,323,
-us-ut-ed-crdc,district,4900175,Mountain West Montessori Academy,White,Students suspended out of school,14,
-us-ut-ed-crdc,district,4900175,Mountain West Montessori Academy,White,Suspension rate (%),4.3,
+us-ut-ed-crdc,district,4900175,Mountain West Montessori Academy,White,Students suspended out of school,,Left out so that a count of 1 to 4 cannot be worked out
+us-ut-ed-crdc,district,4900175,Mountain West Montessori Academy,White,Suspension rate (%),,Left out so that a count of 1 to 4 cannot be worked out
 us-ut-ed-crdc,district,4900175,Mountain West Montessori Academy,Two or more races,Students,35,
 us-ut-ed-crdc,district,4900175,Mountain West Montessori Academy,Two or more races,Students suspended out of school,,1 to 4 students: exact count left out to protect them
 us-ut-ed-crdc,district,4900175,Mountain West Montessori Academy,Two or more races,Suspension rate (%),,1 to 4 students: exact count left out to protect them
@@ -1788,8 +1788,8 @@ us-ut-ed-crdc,district,4900630,Nebo District,White,Students,35512,
 us-ut-ed-crdc,district,4900630,Nebo District,White,Students suspended out of school,495,
 us-ut-ed-crdc,district,4900630,Nebo District,White,Suspension rate (%),1.4,
 us-ut-ed-crdc,district,4900630,Nebo District,Two or more races,Students,1379,
-us-ut-ed-crdc,district,4900630,Nebo District,Two or more races,Students suspended out of school,38,
-us-ut-ed-crdc,district,4900630,Nebo District,Two or more races,Suspension rate (%),2.8,
+us-ut-ed-crdc,district,4900630,Nebo District,Two or more races,Students suspended out of school,,Left out so that a count of 1 to 4 cannot be worked out
+us-ut-ed-crdc,district,4900630,Nebo District,Two or more races,Suspension rate (%),,Left out so that a count of 1 to 4 cannot be worked out
 us-ut-ed-crdc,district,4900063,No. UT. Acad. for Math Engineering & Science,All students,Students,1163,
 us-ut-ed-crdc,district,4900063,No. UT. Acad. for Math Engineering & Science,All students,Students suspended out of school,6,
 us-ut-ed-crdc,district,4900063,No. UT. Acad. for Math Engineering & Science,All students,Suspension rate (%),0.5,
@@ -1811,9 +1811,9 @@ us-ut-ed-crdc,district,4900063,No. UT. Acad. for Math Engineering & Science,Blac
 us-ut-ed-crdc,district,4900063,No. UT. Acad. for Math Engineering & Science,White,Students,853,
 us-ut-ed-crdc,district,4900063,No. UT. Acad. for Math Engineering & Science,White,Students suspended out of school,6,
 us-ut-ed-crdc,district,4900063,No. UT. Acad. for Math Engineering & Science,White,Suspension rate (%),0.7,
-us-ut-ed-crdc,district,4900063,No. UT. Acad. for Math Engineering & Science,Two or more races,Students,47,
+us-ut-ed-crdc,district,4900063,No. UT. Acad. for Math Engineering & Science,Two or more races,Students,,Left out so that a count of 1 to 4 cannot be worked out
 us-ut-ed-crdc,district,4900063,No. UT. Acad. for Math Engineering & Science,Two or more races,Students suspended out of school,0,
-us-ut-ed-crdc,district,4900063,No. UT. Acad. for Math Engineering & Science,Two or more races,Suspension rate (%),0.0,
+us-ut-ed-crdc,district,4900063,No. UT. Acad. for Math Engineering & Science,Two or more races,Suspension rate (%),,Left out so that a count of 1 to 4 cannot be worked out
 us-ut-ed-crdc,district,4900048,Noah Webster Academy,All students,Students,533,
 us-ut-ed-crdc,district,4900048,Noah Webster Academy,All students,Students suspended out of school,,1 to 4 students: exact count left out to protect them
 us-ut-ed-crdc,district,4900048,Noah Webster Academy,All students,Suspension rate (%),,1 to 4 students: exact count left out to protect them
@@ -1859,7 +1859,7 @@ us-ut-ed-crdc,district,4900068,North Davis Preparatory Academy,Black or African 
 us-ut-ed-crdc,district,4900068,North Davis Preparatory Academy,White,Students,458,
 us-ut-ed-crdc,district,4900068,North Davis Preparatory Academy,White,Students suspended out of school,14,
 us-ut-ed-crdc,district,4900068,North Davis Preparatory Academy,White,Suspension rate (%),3.1,
-us-ut-ed-crdc,district,4900068,North Davis Preparatory Academy,Two or more races,Students,37,
+us-ut-ed-crdc,district,4900068,North Davis Preparatory Academy,Two or more races,Students,,Left out so that a count of 1 to 4 cannot be worked out
 us-ut-ed-crdc,district,4900068,North Davis Preparatory Academy,Two or more races,Students suspended out of school,,1 to 4 students: exact count left out to protect them
 us-ut-ed-crdc,district,4900068,North Davis Preparatory Academy,Two or more races,Suspension rate (%),,1 to 4 students: exact count left out to protect them
 us-ut-ed-crdc,district,4900660,North Sanpete District,All students,Students,2515,
@@ -1898,7 +1898,7 @@ us-ut-ed-crdc,district,4900025,North Star Academy,Native Hawaiian or Other Pacif
 us-ut-ed-crdc,district,4900025,North Star Academy,White,Students,402,
 us-ut-ed-crdc,district,4900025,North Star Academy,White,Students suspended out of school,,1 to 4 students: exact count left out to protect them
 us-ut-ed-crdc,district,4900025,North Star Academy,White,Suspension rate (%),,1 to 4 students: exact count left out to protect them
-us-ut-ed-crdc,district,4900025,North Star Academy,Two or more races,Students,25,
+us-ut-ed-crdc,district,4900025,North Star Academy,Two or more races,Students,,Left out so that a count of 1 to 4 cannot be worked out
 us-ut-ed-crdc,district,4900025,North Star Academy,Two or more races,Students suspended out of school,0,
 us-ut-ed-crdc,district,4900025,North Star Academy,Two or more races,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
 us-ut-ed-crdc,district,4900690,North Summit District,All students,Students,1045,
@@ -1935,9 +1935,9 @@ us-ut-ed-crdc,district,4900021,Odyssey Charter School,Black or African American,
 us-ut-ed-crdc,district,4900021,Odyssey Charter School,Black or African American,Students suspended out of school,,1 to 4 students: exact count left out to protect them
 us-ut-ed-crdc,district,4900021,Odyssey Charter School,Black or African American,Suspension rate (%),,1 to 4 students: exact count left out to protect them
 us-ut-ed-crdc,district,4900021,Odyssey Charter School,White,Students,288,
-us-ut-ed-crdc,district,4900021,Odyssey Charter School,White,Students suspended out of school,14,
-us-ut-ed-crdc,district,4900021,Odyssey Charter School,White,Suspension rate (%),4.9,
-us-ut-ed-crdc,district,4900021,Odyssey Charter School,Two or more races,Students,15,
+us-ut-ed-crdc,district,4900021,Odyssey Charter School,White,Students suspended out of school,,Left out so that a count of 1 to 4 cannot be worked out
+us-ut-ed-crdc,district,4900021,Odyssey Charter School,White,Suspension rate (%),,Left out so that a count of 1 to 4 cannot be worked out
+us-ut-ed-crdc,district,4900021,Odyssey Charter School,Two or more races,Students,,Left out so that a count of 1 to 4 cannot be worked out
 us-ut-ed-crdc,district,4900021,Odyssey Charter School,Two or more races,Students suspended out of school,0,
 us-ut-ed-crdc,district,4900021,Odyssey Charter School,Two or more races,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
 us-ut-ed-crdc,district,4900720,Ogden City District,All students,Students,10230,
@@ -1985,9 +1985,9 @@ us-ut-ed-crdc,district,4900058,Ogden Preparatory Academy,Black or African Americ
 us-ut-ed-crdc,district,4900058,Ogden Preparatory Academy,White,Students,200,
 us-ut-ed-crdc,district,4900058,Ogden Preparatory Academy,White,Students suspended out of school,33,
 us-ut-ed-crdc,district,4900058,Ogden Preparatory Academy,White,Suspension rate (%),16.5,
-us-ut-ed-crdc,district,4900058,Ogden Preparatory Academy,Two or more races,Students,90,
+us-ut-ed-crdc,district,4900058,Ogden Preparatory Academy,Two or more races,Students,,Left out so that a count of 1 to 4 cannot be worked out
 us-ut-ed-crdc,district,4900058,Ogden Preparatory Academy,Two or more races,Students suspended out of school,13,
-us-ut-ed-crdc,district,4900058,Ogden Preparatory Academy,Two or more races,Suspension rate (%),14.4,
+us-ut-ed-crdc,district,4900058,Ogden Preparatory Academy,Two or more races,Suspension rate (%),,Left out so that a count of 1 to 4 cannot be worked out
 us-ut-ed-crdc,district,4900118,Open Classroom,All students,Students,265,
 us-ut-ed-crdc,district,4900118,Open Classroom,All students,Students suspended out of school,,1 to 4 students: exact count left out to protect them
 us-ut-ed-crdc,district,4900118,Open Classroom,All students,Suspension rate (%),,1 to 4 students: exact count left out to protect them
@@ -2033,7 +2033,7 @@ us-ut-ed-crdc,district,4900159,Pacific Heritage Academy,Black or African America
 us-ut-ed-crdc,district,4900159,Pacific Heritage Academy,White,Students,43,
 us-ut-ed-crdc,district,4900159,Pacific Heritage Academy,White,Students suspended out of school,0,
 us-ut-ed-crdc,district,4900159,Pacific Heritage Academy,White,Suspension rate (%),0.0,
-us-ut-ed-crdc,district,4900159,Pacific Heritage Academy,Two or more races,Students,19,
+us-ut-ed-crdc,district,4900159,Pacific Heritage Academy,Two or more races,Students,,Left out so that a count of 1 to 4 cannot be worked out
 us-ut-ed-crdc,district,4900159,Pacific Heritage Academy,Two or more races,Students suspended out of school,0,
 us-ut-ed-crdc,district,4900159,Pacific Heritage Academy,Two or more races,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
 us-ut-ed-crdc,district,4900052,Paradigm High School,All students,Students,385,
@@ -2052,8 +2052,8 @@ us-ut-ed-crdc,district,4900052,Paradigm High School,Black or African American,St
 us-ut-ed-crdc,district,4900052,Paradigm High School,Black or African American,Students suspended out of school,0,
 us-ut-ed-crdc,district,4900052,Paradigm High School,Black or African American,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
 us-ut-ed-crdc,district,4900052,Paradigm High School,White,Students,310,
-us-ut-ed-crdc,district,4900052,Paradigm High School,White,Students suspended out of school,15,
-us-ut-ed-crdc,district,4900052,Paradigm High School,White,Suspension rate (%),4.8,
+us-ut-ed-crdc,district,4900052,Paradigm High School,White,Students suspended out of school,,Left out so that a count of 1 to 4 cannot be worked out
+us-ut-ed-crdc,district,4900052,Paradigm High School,White,Suspension rate (%),,Left out so that a count of 1 to 4 cannot be worked out
 us-ut-ed-crdc,district,4900052,Paradigm High School,Two or more races,Students,13,
 us-ut-ed-crdc,district,4900052,Paradigm High School,Two or more races,Students suspended out of school,,1 to 4 students: exact count left out to protect them
 us-ut-ed-crdc,district,4900052,Paradigm High School,Two or more races,Suspension rate (%),,1 to 4 students: exact count left out to protect them
@@ -2094,9 +2094,9 @@ us-ut-ed-crdc,district,4900008,Pinnacle Canyon Academy,Black or African American
 us-ut-ed-crdc,district,4900008,Pinnacle Canyon Academy,Black or African American,Students suspended out of school,0,
 us-ut-ed-crdc,district,4900008,Pinnacle Canyon Academy,Black or African American,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
 us-ut-ed-crdc,district,4900008,Pinnacle Canyon Academy,White,Students,282,
-us-ut-ed-crdc,district,4900008,Pinnacle Canyon Academy,White,Students suspended out of school,19,
-us-ut-ed-crdc,district,4900008,Pinnacle Canyon Academy,White,Suspension rate (%),6.7,
-us-ut-ed-crdc,district,4900008,Pinnacle Canyon Academy,Two or more races,Students,6,
+us-ut-ed-crdc,district,4900008,Pinnacle Canyon Academy,White,Students suspended out of school,,Left out so that a count of 1 to 4 cannot be worked out
+us-ut-ed-crdc,district,4900008,Pinnacle Canyon Academy,White,Suspension rate (%),,Left out so that a count of 1 to 4 cannot be worked out
+us-ut-ed-crdc,district,4900008,Pinnacle Canyon Academy,Two or more races,Students,,Left out so that a count of 1 to 4 cannot be worked out
 us-ut-ed-crdc,district,4900008,Pinnacle Canyon Academy,Two or more races,Students suspended out of school,0,
 us-ut-ed-crdc,district,4900008,Pinnacle Canyon Academy,Two or more races,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
 us-ut-ed-crdc,district,4900780,Piute District,All students,Students,259,
@@ -2154,8 +2154,8 @@ us-ut-ed-crdc,district,4900124,Providence Hall,White,Students,1377,
 us-ut-ed-crdc,district,4900124,Providence Hall,White,Students suspended out of school,38,
 us-ut-ed-crdc,district,4900124,Providence Hall,White,Suspension rate (%),2.8,
 us-ut-ed-crdc,district,4900124,Providence Hall,Two or more races,Students,133,
-us-ut-ed-crdc,district,4900124,Providence Hall,Two or more races,Students suspended out of school,7,
-us-ut-ed-crdc,district,4900124,Providence Hall,Two or more races,Suspension rate (%),5.3,
+us-ut-ed-crdc,district,4900124,Providence Hall,Two or more races,Students suspended out of school,,Left out so that a count of 1 to 4 cannot be worked out
+us-ut-ed-crdc,district,4900124,Providence Hall,Two or more races,Suspension rate (%),,Left out so that a count of 1 to 4 cannot be worked out
 us-ut-ed-crdc,district,4900810,Provo District,All students,Students,13483,
 us-ut-ed-crdc,district,4900810,Provo District,All students,Students suspended out of school,334,
 us-ut-ed-crdc,district,4900810,Provo District,All students,Suspension rate (%),2.5,
@@ -2177,9 +2177,9 @@ us-ut-ed-crdc,district,4900810,Provo District,Black or African American,Suspensi
 us-ut-ed-crdc,district,4900810,Provo District,White,Students,7557,
 us-ut-ed-crdc,district,4900810,Provo District,White,Students suspended out of school,87,
 us-ut-ed-crdc,district,4900810,Provo District,White,Suspension rate (%),1.2,
-us-ut-ed-crdc,district,4900810,Provo District,Two or more races,Students,794,
-us-ut-ed-crdc,district,4900810,Provo District,Two or more races,Students suspended out of school,22,
-us-ut-ed-crdc,district,4900810,Provo District,Two or more races,Suspension rate (%),2.8,
+us-ut-ed-crdc,district,4900810,Provo District,Two or more races,Students,,Left out so that a count of 1 to 4 cannot be worked out
+us-ut-ed-crdc,district,4900810,Provo District,Two or more races,Students suspended out of school,,Left out so that a count of 1 to 4 cannot be worked out
+us-ut-ed-crdc,district,4900810,Provo District,Two or more races,Suspension rate (%),,Left out so that a count of 1 to 4 cannot be worked out
 us-ut-ed-crdc,district,4900132,Quest Academy,All students,Students,1011,
 us-ut-ed-crdc,district,4900132,Quest Academy,All students,Students suspended out of school,76,
 us-ut-ed-crdc,district,4900132,Quest Academy,All students,Suspension rate (%),7.5,
@@ -2198,7 +2198,7 @@ us-ut-ed-crdc,district,4900132,Quest Academy,Black or African American,Suspensio
 us-ut-ed-crdc,district,4900132,Quest Academy,White,Students,805,
 us-ut-ed-crdc,district,4900132,Quest Academy,White,Students suspended out of school,62,
 us-ut-ed-crdc,district,4900132,Quest Academy,White,Suspension rate (%),7.7,
-us-ut-ed-crdc,district,4900132,Quest Academy,Two or more races,Students,47,
+us-ut-ed-crdc,district,4900132,Quest Academy,Two or more races,Students,,Left out so that a count of 1 to 4 cannot be worked out
 us-ut-ed-crdc,district,4900132,Quest Academy,Two or more races,Students suspended out of school,,1 to 4 students: exact count left out to protect them
 us-ut-ed-crdc,district,4900132,Quest Academy,Two or more races,Suspension rate (%),,1 to 4 students: exact count left out to protect them
 us-ut-ed-crdc,district,4900064,Ranches Academy,All students,Students,355,
@@ -2219,7 +2219,7 @@ us-ut-ed-crdc,district,4900064,Ranches Academy,Native Hawaiian or Other Pacific 
 us-ut-ed-crdc,district,4900064,Ranches Academy,White,Students,277,
 us-ut-ed-crdc,district,4900064,Ranches Academy,White,Students suspended out of school,0,
 us-ut-ed-crdc,district,4900064,Ranches Academy,White,Suspension rate (%),0.0,
-us-ut-ed-crdc,district,4900064,Ranches Academy,Two or more races,Students,24,
+us-ut-ed-crdc,district,4900064,Ranches Academy,Two or more races,Students,,Left out so that a count of 1 to 4 cannot be worked out
 us-ut-ed-crdc,district,4900064,Ranches Academy,Two or more races,Students suspended out of school,0,
 us-ut-ed-crdc,district,4900064,Ranches Academy,Two or more races,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
 us-ut-ed-crdc,district,4900032,Reagan Academy,All students,Students,675,
@@ -2243,9 +2243,9 @@ us-ut-ed-crdc,district,4900032,Reagan Academy,Black or African American,Suspensi
 us-ut-ed-crdc,district,4900032,Reagan Academy,White,Students,509,
 us-ut-ed-crdc,district,4900032,Reagan Academy,White,Students suspended out of school,,1 to 4 students: exact count left out to protect them
 us-ut-ed-crdc,district,4900032,Reagan Academy,White,Suspension rate (%),,1 to 4 students: exact count left out to protect them
-us-ut-ed-crdc,district,4900032,Reagan Academy,Two or more races,Students,36,
+us-ut-ed-crdc,district,4900032,Reagan Academy,Two or more races,Students,,Left out so that a count of 1 to 4 cannot be worked out
 us-ut-ed-crdc,district,4900032,Reagan Academy,Two or more races,Students suspended out of school,0,
-us-ut-ed-crdc,district,4900032,Reagan Academy,Two or more races,Suspension rate (%),0.0,
+us-ut-ed-crdc,district,4900032,Reagan Academy,Two or more races,Suspension rate (%),,Left out so that a count of 1 to 4 cannot be worked out
 us-ut-ed-crdc,district,4900038,Renaissance Academy,All students,Students,788,
 us-ut-ed-crdc,district,4900038,Renaissance Academy,All students,Students suspended out of school,6,
 us-ut-ed-crdc,district,4900038,Renaissance Academy,All students,Suspension rate (%),0.8,
@@ -2321,7 +2321,7 @@ us-ut-ed-crdc,district,4900178,Roots Charter High School,Black or African Americ
 us-ut-ed-crdc,district,4900178,Roots Charter High School,White,Students,99,
 us-ut-ed-crdc,district,4900178,Roots Charter High School,White,Students suspended out of school,9,
 us-ut-ed-crdc,district,4900178,Roots Charter High School,White,Suspension rate (%),9.1,
-us-ut-ed-crdc,district,4900178,Roots Charter High School,Two or more races,Students,5,
+us-ut-ed-crdc,district,4900178,Roots Charter High School,Two or more races,Students,,Left out so that a count of 1 to 4 cannot be worked out
 us-ut-ed-crdc,district,4900178,Roots Charter High School,Two or more races,Students suspended out of school,0,
 us-ut-ed-crdc,district,4900178,Roots Charter High School,Two or more races,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
 us-ut-ed-crdc,district,4900018,Salt Lake Arts Academy,All students,Students,398,
@@ -2432,9 +2432,9 @@ us-ut-ed-crdc,district,4900900,San Juan District,Black or African American,Suspe
 us-ut-ed-crdc,district,4900900,San Juan District,White,Students,1162,
 us-ut-ed-crdc,district,4900900,San Juan District,White,Students suspended out of school,18,
 us-ut-ed-crdc,district,4900900,San Juan District,White,Suspension rate (%),1.5,
-us-ut-ed-crdc,district,4900900,San Juan District,Two or more races,Students,90,
+us-ut-ed-crdc,district,4900900,San Juan District,Two or more races,Students,,Left out so that a count of 1 to 4 cannot be worked out
 us-ut-ed-crdc,district,4900900,San Juan District,Two or more races,Students suspended out of school,0,
-us-ut-ed-crdc,district,4900900,San Juan District,Two or more races,Suspension rate (%),0.0,
+us-ut-ed-crdc,district,4900900,San Juan District,Two or more races,Suspension rate (%),,Left out so that a count of 1 to 4 cannot be worked out
 us-ut-ed-crdc,district,4900170,Scholar Academy,All students,Students,647,
 us-ut-ed-crdc,district,4900170,Scholar Academy,All students,Students suspended out of school,27,
 us-ut-ed-crdc,district,4900170,Scholar Academy,All students,Suspension rate (%),4.2,
@@ -2454,8 +2454,8 @@ us-ut-ed-crdc,district,4900170,Scholar Academy,Black or African American,Student
 us-ut-ed-crdc,district,4900170,Scholar Academy,Black or African American,Students suspended out of school,0,
 us-ut-ed-crdc,district,4900170,Scholar Academy,Black or African American,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
 us-ut-ed-crdc,district,4900170,Scholar Academy,White,Students,502,
-us-ut-ed-crdc,district,4900170,Scholar Academy,White,Students suspended out of school,16,
-us-ut-ed-crdc,district,4900170,Scholar Academy,White,Suspension rate (%),3.2,
+us-ut-ed-crdc,district,4900170,Scholar Academy,White,Students suspended out of school,,Left out so that a count of 1 to 4 cannot be worked out
+us-ut-ed-crdc,district,4900170,Scholar Academy,White,Suspension rate (%),,Left out so that a count of 1 to 4 cannot be worked out
 us-ut-ed-crdc,district,4900170,Scholar Academy,Two or more races,Students,16,
 us-ut-ed-crdc,district,4900170,Scholar Academy,Two or more races,Students suspended out of school,0,
 us-ut-ed-crdc,district,4900170,Scholar Academy,Two or more races,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
@@ -2478,8 +2478,8 @@ us-ut-ed-crdc,district,4900930,Sevier District,Black or African American,Student
 us-ut-ed-crdc,district,4900930,Sevier District,Black or African American,Students suspended out of school,0,
 us-ut-ed-crdc,district,4900930,Sevier District,Black or African American,Suspension rate (%),0.0,
 us-ut-ed-crdc,district,4900930,Sevier District,White,Students,4056,
-us-ut-ed-crdc,district,4900930,Sevier District,White,Students suspended out of school,36,
-us-ut-ed-crdc,district,4900930,Sevier District,White,Suspension rate (%),0.9,
+us-ut-ed-crdc,district,4900930,Sevier District,White,Students suspended out of school,,Left out so that a count of 1 to 4 cannot be worked out
+us-ut-ed-crdc,district,4900930,Sevier District,White,Suspension rate (%),,Left out so that a count of 1 to 4 cannot be worked out
 us-ut-ed-crdc,district,4900011,Soldier Hollow Charter School,All students,Students,334,
 us-ut-ed-crdc,district,4900011,Soldier Hollow Charter School,All students,Students suspended out of school,6,
 us-ut-ed-crdc,district,4900011,Soldier Hollow Charter School,All students,Suspension rate (%),1.8,
@@ -2519,7 +2519,7 @@ us-ut-ed-crdc,district,4900960,South Sanpete District,Black or African American,
 us-ut-ed-crdc,district,4900960,South Sanpete District,White,Students,2705,
 us-ut-ed-crdc,district,4900960,South Sanpete District,White,Students suspended out of school,19,
 us-ut-ed-crdc,district,4900960,South Sanpete District,White,Suspension rate (%),0.7,
-us-ut-ed-crdc,district,4900960,South Sanpete District,Two or more races,Students,71,
+us-ut-ed-crdc,district,4900960,South Sanpete District,Two or more races,Students,,Left out so that a count of 1 to 4 cannot be worked out
 us-ut-ed-crdc,district,4900960,South Sanpete District,Two or more races,Students suspended out of school,,1 to 4 students: exact count left out to protect them
 us-ut-ed-crdc,district,4900960,South Sanpete District,Two or more races,Suspension rate (%),,1 to 4 students: exact count left out to protect them
 us-ut-ed-crdc,district,4900990,South Summit District,All students,Students,1691,
@@ -2541,9 +2541,9 @@ us-ut-ed-crdc,district,4900990,South Summit District,Black or African American,S
 us-ut-ed-crdc,district,4900990,South Summit District,Black or African American,Students suspended out of school,0,
 us-ut-ed-crdc,district,4900990,South Summit District,Black or African American,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
 us-ut-ed-crdc,district,4900990,South Summit District,White,Students,1420,
-us-ut-ed-crdc,district,4900990,South Summit District,White,Students suspended out of school,20,
-us-ut-ed-crdc,district,4900990,South Summit District,White,Suspension rate (%),1.4,
-us-ut-ed-crdc,district,4900990,South Summit District,Two or more races,Students,11,
+us-ut-ed-crdc,district,4900990,South Summit District,White,Students suspended out of school,,Left out so that a count of 1 to 4 cannot be worked out
+us-ut-ed-crdc,district,4900990,South Summit District,White,Suspension rate (%),,Left out so that a count of 1 to 4 cannot be worked out
+us-ut-ed-crdc,district,4900990,South Summit District,Two or more races,Students,,Left out so that a count of 1 to 4 cannot be worked out
 us-ut-ed-crdc,district,4900990,South Summit District,Two or more races,Students suspended out of school,0,
 us-ut-ed-crdc,district,4900990,South Summit District,Two or more races,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
 us-ut-ed-crdc,district,4900042,Spectrum Academy,All students,Students,1561,
@@ -2610,9 +2610,9 @@ us-ut-ed-crdc,district,4900037,Success Academy,Black or African American,Student
 us-ut-ed-crdc,district,4900037,Success Academy,Black or African American,Students suspended out of school,0,
 us-ut-ed-crdc,district,4900037,Success Academy,Black or African American,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
 us-ut-ed-crdc,district,4900037,Success Academy,White,Students,422,
-us-ut-ed-crdc,district,4900037,Success Academy,White,Students suspended out of school,5,
-us-ut-ed-crdc,district,4900037,Success Academy,White,Suspension rate (%),1.2,
-us-ut-ed-crdc,district,4900037,Success Academy,Two or more races,Students,12,
+us-ut-ed-crdc,district,4900037,Success Academy,White,Students suspended out of school,,Left out so that a count of 1 to 4 cannot be worked out
+us-ut-ed-crdc,district,4900037,Success Academy,White,Suspension rate (%),,Left out so that a count of 1 to 4 cannot be worked out
+us-ut-ed-crdc,district,4900037,Success Academy,Two or more races,Students,,Left out so that a count of 1 to 4 cannot be worked out
 us-ut-ed-crdc,district,4900037,Success Academy,Two or more races,Students suspended out of school,0,
 us-ut-ed-crdc,district,4900037,Success Academy,Two or more races,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
 us-ut-ed-crdc,district,4900066,Summit Academy,All students,Students,2986,
@@ -2703,8 +2703,8 @@ us-ut-ed-crdc,district,4900193,The Center for Creativity Innovation and Discover
 us-ut-ed-crdc,district,4900193,The Center for Creativity Innovation and Discovery,White,Students suspended out of school,21,
 us-ut-ed-crdc,district,4900193,The Center for Creativity Innovation and Discovery,White,Suspension rate (%),7.4,
 us-ut-ed-crdc,district,4900193,The Center for Creativity Innovation and Discovery,Two or more races,Students,18,
-us-ut-ed-crdc,district,4900193,The Center for Creativity Innovation and Discovery,Two or more races,Students suspended out of school,5,
-us-ut-ed-crdc,district,4900193,The Center for Creativity Innovation and Discovery,Two or more races,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
+us-ut-ed-crdc,district,4900193,The Center for Creativity Innovation and Discovery,Two or more races,Students suspended out of school,,Left out so that a count of 1 to 4 cannot be worked out
+us-ut-ed-crdc,district,4900193,The Center for Creativity Innovation and Discovery,Two or more races,Suspension rate (%),,Left out so that a count of 1 to 4 cannot be worked out
 us-ut-ed-crdc,district,4900015,Thomas Edison,All students,Students,1201,
 us-ut-ed-crdc,district,4900015,Thomas Edison,All students,Students suspended out of school,34,
 us-ut-ed-crdc,district,4900015,Thomas Edison,All students,Suspension rate (%),2.8,
@@ -2744,7 +2744,7 @@ us-ut-ed-crdc,district,4900016,Timpanogos Academy,Black or African American,Susp
 us-ut-ed-crdc,district,4900016,Timpanogos Academy,White,Students,358,
 us-ut-ed-crdc,district,4900016,Timpanogos Academy,White,Students suspended out of school,,1 to 4 students: exact count left out to protect them
 us-ut-ed-crdc,district,4900016,Timpanogos Academy,White,Suspension rate (%),,1 to 4 students: exact count left out to protect them
-us-ut-ed-crdc,district,4900016,Timpanogos Academy,Two or more races,Students,29,
+us-ut-ed-crdc,district,4900016,Timpanogos Academy,Two or more races,Students,,Left out so that a count of 1 to 4 cannot be worked out
 us-ut-ed-crdc,district,4900016,Timpanogos Academy,Two or more races,Students suspended out of school,0,
 us-ut-ed-crdc,district,4900016,Timpanogos Academy,Two or more races,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
 us-ut-ed-crdc,district,4901020,Tintic District,All students,Students,275,
@@ -2883,8 +2883,8 @@ us-ut-ed-crdc,district,4900171,Utah Career Path High School,Hispanic or Latino,S
 us-ut-ed-crdc,district,4900171,Utah Career Path High School,Hispanic or Latino,Students suspended out of school,,1 to 4 students: exact count left out to protect them
 us-ut-ed-crdc,district,4900171,Utah Career Path High School,Hispanic or Latino,Suspension rate (%),,1 to 4 students: exact count left out to protect them
 us-ut-ed-crdc,district,4900171,Utah Career Path High School,White,Students,133,
-us-ut-ed-crdc,district,4900171,Utah Career Path High School,White,Students suspended out of school,11,
-us-ut-ed-crdc,district,4900171,Utah Career Path High School,White,Suspension rate (%),8.3,
+us-ut-ed-crdc,district,4900171,Utah Career Path High School,White,Students suspended out of school,,Left out so that a count of 1 to 4 cannot be worked out
+us-ut-ed-crdc,district,4900171,Utah Career Path High School,White,Suspension rate (%),,Left out so that a count of 1 to 4 cannot be worked out
 us-ut-ed-crdc,district,4900171,Utah Career Path High School,Two or more races,Students,9,
 us-ut-ed-crdc,district,4900171,Utah Career Path High School,Two or more races,Students suspended out of school,0,
 us-ut-ed-crdc,district,4900171,Utah Career Path High School,Two or more races,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
@@ -2952,8 +2952,8 @@ us-ut-ed-crdc,district,4900166,Utah International Charter School,Black or Africa
 us-ut-ed-crdc,district,4900166,Utah International Charter School,Black or African American,Students suspended out of school,,1 to 4 students: exact count left out to protect them
 us-ut-ed-crdc,district,4900166,Utah International Charter School,Black or African American,Suspension rate (%),,1 to 4 students: exact count left out to protect them
 us-ut-ed-crdc,district,4900166,Utah International Charter School,White,Students,92,
-us-ut-ed-crdc,district,4900166,Utah International Charter School,White,Students suspended out of school,5,
-us-ut-ed-crdc,district,4900166,Utah International Charter School,White,Suspension rate (%),5.4,
+us-ut-ed-crdc,district,4900166,Utah International Charter School,White,Students suspended out of school,,Left out so that a count of 1 to 4 cannot be worked out
+us-ut-ed-crdc,district,4900166,Utah International Charter School,White,Suspension rate (%),,Left out so that a count of 1 to 4 cannot be worked out
 us-ut-ed-crdc,district,4900166,Utah International Charter School,Two or more races,Students,,1 to 4 students: exact count left out to protect them
 us-ut-ed-crdc,district,4900166,Utah International Charter School,Two or more races,Students suspended out of school,0,
 us-ut-ed-crdc,district,4900166,Utah International Charter School,Two or more races,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
@@ -2979,8 +2979,8 @@ us-ut-ed-crdc,district,4900176,Utah Military Academy,White,Students,535,
 us-ut-ed-crdc,district,4900176,Utah Military Academy,White,Students suspended out of school,59,
 us-ut-ed-crdc,district,4900176,Utah Military Academy,White,Suspension rate (%),11.0,
 us-ut-ed-crdc,district,4900176,Utah Military Academy,Two or more races,Students,13,
-us-ut-ed-crdc,district,4900176,Utah Military Academy,Two or more races,Students suspended out of school,5,
-us-ut-ed-crdc,district,4900176,Utah Military Academy,Two or more races,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
+us-ut-ed-crdc,district,4900176,Utah Military Academy,Two or more races,Students suspended out of school,,Left out so that a count of 1 to 4 cannot be worked out
+us-ut-ed-crdc,district,4900176,Utah Military Academy,Two or more races,Suspension rate (%),,Left out so that a count of 1 to 4 cannot be worked out
 us-ut-ed-crdc,district,4900069,Utah Schools for Deaf & Blind,All students,Students,285,
 us-ut-ed-crdc,district,4900069,Utah Schools for Deaf & Blind,All students,Students suspended out of school,,1 to 4 students: exact count left out to protect them
 us-ut-ed-crdc,district,4900069,Utah Schools for Deaf & Blind,All students,Suspension rate (%),,1 to 4 students: exact count left out to protect them
@@ -3056,9 +3056,9 @@ us-ut-ed-crdc,district,4900183,Vanguard Academy,All students,Suspension rate (%)
 us-ut-ed-crdc,district,4900183,Vanguard Academy,Hispanic or Latino,Students,,1 to 4 students: exact count left out to protect them
 us-ut-ed-crdc,district,4900183,Vanguard Academy,Hispanic or Latino,Students suspended out of school,0,
 us-ut-ed-crdc,district,4900183,Vanguard Academy,Hispanic or Latino,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
-us-ut-ed-crdc,district,4900183,Vanguard Academy,White,Students,564,
+us-ut-ed-crdc,district,4900183,Vanguard Academy,White,Students,,Left out so that a count of 1 to 4 cannot be worked out
 us-ut-ed-crdc,district,4900183,Vanguard Academy,White,Students suspended out of school,14,
-us-ut-ed-crdc,district,4900183,Vanguard Academy,White,Suspension rate (%),2.5,
+us-ut-ed-crdc,district,4900183,Vanguard Academy,White,Suspension rate (%),,Left out so that a count of 1 to 4 cannot be worked out
 us-ut-ed-crdc,district,4900133,Venture Academy,All students,Students,805,
 us-ut-ed-crdc,district,4900133,Venture Academy,All students,Students suspended out of school,20,
 us-ut-ed-crdc,district,4900133,Venture Academy,All students,Suspension rate (%),2.5,
@@ -3144,8 +3144,8 @@ us-ut-ed-crdc,district,4900061,Walden School of Liberal Arts,Black or African Am
 us-ut-ed-crdc,district,4900061,Walden School of Liberal Arts,Black or African American,Students suspended out of school,0,
 us-ut-ed-crdc,district,4900061,Walden School of Liberal Arts,Black or African American,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
 us-ut-ed-crdc,district,4900061,Walden School of Liberal Arts,White,Students,321,
-us-ut-ed-crdc,district,4900061,Walden School of Liberal Arts,White,Students suspended out of school,7,
-us-ut-ed-crdc,district,4900061,Walden School of Liberal Arts,White,Suspension rate (%),2.2,
+us-ut-ed-crdc,district,4900061,Walden School of Liberal Arts,White,Students suspended out of school,,Left out so that a count of 1 to 4 cannot be worked out
+us-ut-ed-crdc,district,4900061,Walden School of Liberal Arts,White,Suspension rate (%),,Left out so that a count of 1 to 4 cannot be worked out
 us-ut-ed-crdc,district,4900061,Walden School of Liberal Arts,Two or more races,Students,16,
 us-ut-ed-crdc,district,4900061,Walden School of Liberal Arts,Two or more races,Students suspended out of school,0,
 us-ut-ed-crdc,district,4900061,Walden School of Liberal Arts,Two or more races,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
@@ -3168,8 +3168,8 @@ us-ut-ed-crdc,district,4900184,Wallace Stegner Academy,Black or African American
 us-ut-ed-crdc,district,4900184,Wallace Stegner Academy,Black or African American,Students suspended out of school,,1 to 4 students: exact count left out to protect them
 us-ut-ed-crdc,district,4900184,Wallace Stegner Academy,Black or African American,Suspension rate (%),,1 to 4 students: exact count left out to protect them
 us-ut-ed-crdc,district,4900184,Wallace Stegner Academy,White,Students,282,
-us-ut-ed-crdc,district,4900184,Wallace Stegner Academy,White,Students suspended out of school,22,
-us-ut-ed-crdc,district,4900184,Wallace Stegner Academy,White,Suspension rate (%),7.8,
+us-ut-ed-crdc,district,4900184,Wallace Stegner Academy,White,Students suspended out of school,,Left out so that a count of 1 to 4 cannot be worked out
+us-ut-ed-crdc,district,4900184,Wallace Stegner Academy,White,Suspension rate (%),,Left out so that a count of 1 to 4 cannot be worked out
 us-ut-ed-crdc,district,4900184,Wallace Stegner Academy,Two or more races,Students,47,
 us-ut-ed-crdc,district,4900184,Wallace Stegner Academy,Two or more races,Students suspended out of school,,1 to 4 students: exact count left out to protect them
 us-ut-ed-crdc,district,4900184,Wallace Stegner Academy,Two or more races,Suspension rate (%),,1 to 4 students: exact count left out to protect them
@@ -3192,8 +3192,8 @@ us-ut-ed-crdc,district,4901110,Wasatch District,Black or African American,Studen
 us-ut-ed-crdc,district,4901110,Wasatch District,Black or African American,Students suspended out of school,0,
 us-ut-ed-crdc,district,4901110,Wasatch District,Black or African American,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
 us-ut-ed-crdc,district,4901110,Wasatch District,White,Students,6934,
-us-ut-ed-crdc,district,4901110,Wasatch District,White,Students suspended out of school,55,
-us-ut-ed-crdc,district,4901110,Wasatch District,White,Suspension rate (%),0.8,
+us-ut-ed-crdc,district,4901110,Wasatch District,White,Students suspended out of school,,Left out so that a count of 1 to 4 cannot be worked out
+us-ut-ed-crdc,district,4901110,Wasatch District,White,Suspension rate (%),,Left out so that a count of 1 to 4 cannot be worked out
 us-ut-ed-crdc,district,4901110,Wasatch District,Two or more races,Students,215,
 us-ut-ed-crdc,district,4901110,Wasatch District,Two or more races,Students suspended out of school,,1 to 4 students: exact count left out to protect them
 us-ut-ed-crdc,district,4901110,Wasatch District,Two or more races,Suspension rate (%),,1 to 4 students: exact count left out to protect them
@@ -3218,7 +3218,7 @@ us-ut-ed-crdc,district,4900024,Wasatch Peak Academy,Black or African American,Su
 us-ut-ed-crdc,district,4900024,Wasatch Peak Academy,White,Students,335,
 us-ut-ed-crdc,district,4900024,Wasatch Peak Academy,White,Students suspended out of school,7,
 us-ut-ed-crdc,district,4900024,Wasatch Peak Academy,White,Suspension rate (%),2.1,
-us-ut-ed-crdc,district,4900024,Wasatch Peak Academy,Two or more races,Students,23,
+us-ut-ed-crdc,district,4900024,Wasatch Peak Academy,Two or more races,Students,,Left out so that a count of 1 to 4 cannot be worked out
 us-ut-ed-crdc,district,4900024,Wasatch Peak Academy,Two or more races,Students suspended out of school,0,
 us-ut-ed-crdc,district,4900024,Wasatch Peak Academy,Two or more races,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
 us-ut-ed-crdc,district,4900185,Wasatch Waldorf Charter School,All students,Students,626,
@@ -3237,9 +3237,9 @@ us-ut-ed-crdc,district,4900185,Wasatch Waldorf Charter School,Black or African A
 us-ut-ed-crdc,district,4900185,Wasatch Waldorf Charter School,Black or African American,Students suspended out of school,0,
 us-ut-ed-crdc,district,4900185,Wasatch Waldorf Charter School,Black or African American,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
 us-ut-ed-crdc,district,4900185,Wasatch Waldorf Charter School,White,Students,483,
-us-ut-ed-crdc,district,4900185,Wasatch Waldorf Charter School,White,Students suspended out of school,11,
-us-ut-ed-crdc,district,4900185,Wasatch Waldorf Charter School,White,Suspension rate (%),2.3,
-us-ut-ed-crdc,district,4900185,Wasatch Waldorf Charter School,Two or more races,Students,29,
+us-ut-ed-crdc,district,4900185,Wasatch Waldorf Charter School,White,Students suspended out of school,,Left out so that a count of 1 to 4 cannot be worked out
+us-ut-ed-crdc,district,4900185,Wasatch Waldorf Charter School,White,Suspension rate (%),,Left out so that a count of 1 to 4 cannot be worked out
+us-ut-ed-crdc,district,4900185,Wasatch Waldorf Charter School,Two or more races,Students,,Left out so that a count of 1 to 4 cannot be worked out
 us-ut-ed-crdc,district,4900185,Wasatch Waldorf Charter School,Two or more races,Students suspended out of school,,1 to 4 students: exact count left out to protect them
 us-ut-ed-crdc,district,4900185,Wasatch Waldorf Charter School,Two or more races,Suspension rate (%),,1 to 4 students: exact count left out to protect them
 us-ut-ed-crdc,district,4901140,Washington District,All students,Students,39479,
@@ -3263,9 +3263,9 @@ us-ut-ed-crdc,district,4901140,Washington District,Black or African American,Sus
 us-ut-ed-crdc,district,4901140,Washington District,White,Students,30029,
 us-ut-ed-crdc,district,4901140,Washington District,White,Students suspended out of school,393,
 us-ut-ed-crdc,district,4901140,Washington District,White,Suspension rate (%),1.3,
-us-ut-ed-crdc,district,4901140,Washington District,Two or more races,Students,1571,
-us-ut-ed-crdc,district,4901140,Washington District,Two or more races,Students suspended out of school,44,
-us-ut-ed-crdc,district,4901140,Washington District,Two or more races,Suspension rate (%),2.8,
+us-ut-ed-crdc,district,4901140,Washington District,Two or more races,Students,,Left out so that a count of 1 to 4 cannot be worked out
+us-ut-ed-crdc,district,4901140,Washington District,Two or more races,Students suspended out of school,,Left out so that a count of 1 to 4 cannot be worked out
+us-ut-ed-crdc,district,4901140,Washington District,Two or more races,Suspension rate (%),,Left out so that a count of 1 to 4 cannot be worked out
 us-ut-ed-crdc,district,4901170,Wayne District,All students,Students,409,
 us-ut-ed-crdc,district,4901170,Wayne District,All students,Students suspended out of school,,1 to 4 students: exact count left out to protect them
 us-ut-ed-crdc,district,4901170,Wayne District,All students,Suspension rate (%),,1 to 4 students: exact count left out to protect them

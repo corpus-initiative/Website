@@ -1,11 +1,11 @@
 {
-  "retrieved": "2026-12-22",
+  "retrieved": "2026-12-24",
   "source_request": "https://ffiec.cfpb.gov/v2/data-browser-api/view/csv?states=AZ&years=2025&loan_purposes=1",
   "files": [
     {
       "path": "data/lending.csv",
-      "sha256": "fb1060a83e77577fd1aabe8bfa686a50387fafdb5d7b45e9be59dfb7fb1cfde1",
-      "bytes": 67161
+      "sha256": "074cefd567f12a8a9c7fd5ef6c7972a7adb8a85a4617bba4b37f71248457dadc",
+      "bytes": 62736
     }
   ]
 }

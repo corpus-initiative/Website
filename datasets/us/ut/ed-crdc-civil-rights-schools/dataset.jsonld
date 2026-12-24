@@ -27,8 +27,8 @@
     "url": "https://corpusinitiative.com"
   },
   "license": "https://www.ed.gov/laws-and-policy/civil-rights-laws/civil-rights-data-collection-crdc/civil-rights-data/civil-rights-data-collection-crdc-2021-22-school-year",
-  "citation": "U.S. Department of Education, Office for Civil Rights. Civil Rights Data Collection, 2023-24, Utah. Retrieved 2026-12-22 from https://civilrightsdata.ed.gov/data. Accessed via the Corpus Initiative, ID us-ut-ed-crdc.",
-  "creditText": "U.S. Department of Education, Office for Civil Rights. Civil Rights Data Collection, 2023-24, Utah. Retrieved 2026-12-22 from https://civilrightsdata.ed.gov/data. Accessed via the Corpus Initiative, ID us-ut-ed-crdc.",
+  "citation": "U.S. Department of Education, Office for Civil Rights. Civil Rights Data Collection, 2023-24, Utah. Retrieved 2026-12-24 from https://civilrightsdata.ed.gov/data. Accessed via the Corpus Initiative, ID us-ut-ed-crdc.",
+  "creditText": "U.S. Department of Education, Office for Civil Rights. Civil Rights Data Collection, 2023-24, Utah. Retrieved 2026-12-24 from https://civilrightsdata.ed.gov/data. Accessed via the Corpus Initiative, ID us-ut-ed-crdc.",
   "keywords": [
     "Utah",
     "schools",
@@ -55,10 +55,10 @@
   },
   "temporalCoverage": "2023/2024",
   "datePublished": "2026-08",
-  "dateModified": "2026-12-22",
+  "dateModified": "2026-12-24",
   "isAccessibleForFree": true,
   "dct:conformsTo": "http://mlcommons.org/croissant/1.0",
-  "cr:citeAs": "U.S. Department of Education, Office for Civil Rights. Civil Rights Data Collection, 2023-24, Utah. Retrieved 2026-12-22 from https://civilrightsdata.ed.gov/data. Accessed via the Corpus Initiative, ID us-ut-ed-crdc.",
+  "cr:citeAs": "U.S. Department of Education, Office for Civil Rights. Civil Rights Data Collection, 2023-24, Utah. Retrieved 2026-12-24 from https://civilrightsdata.ed.gov/data. Accessed via the Corpus Initiative, ID us-ut-ed-crdc.",
   "distribution": [
     {
       "@type": "DataDownload",

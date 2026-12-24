@@ -77,9 +77,9 @@ us-co-ed-crdc,district,0801980,Agate School District No. 300,All students,Suspen
 us-co-ed-crdc,district,0801980,Agate School District No. 300,Hispanic or Latino,Students,20,
 us-co-ed-crdc,district,0801980,Agate School District No. 300,Hispanic or Latino,Students suspended out of school,0,
 us-co-ed-crdc,district,0801980,Agate School District No. 300,Hispanic or Latino,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
-us-co-ed-crdc,district,0801980,Agate School District No. 300,White,Students,45,
+us-co-ed-crdc,district,0801980,Agate School District No. 300,White,Students,,Left out so that a count of 1 to 4 cannot be worked out
 us-co-ed-crdc,district,0801980,Agate School District No. 300,White,Students suspended out of school,0,
-us-co-ed-crdc,district,0801980,Agate School District No. 300,White,Suspension rate (%),0.0,
+us-co-ed-crdc,district,0801980,Agate School District No. 300,White,Suspension rate (%),,Left out so that a count of 1 to 4 cannot be worked out
 us-co-ed-crdc,district,0801980,Agate School District No. 300,Two or more races,Students,,1 to 4 students: exact count left out to protect them
 us-co-ed-crdc,district,0801980,Agate School District No. 300,Two or more races,Students suspended out of school,0,
 us-co-ed-crdc,district,0801980,Agate School District No. 300,Two or more races,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
@@ -87,8 +87,8 @@ us-co-ed-crdc,district,0802010,Aguilar Reorganized School District No. 6,All stu
 us-co-ed-crdc,district,0802010,Aguilar Reorganized School District No. 6,All students,Students suspended out of school,13,
 us-co-ed-crdc,district,0802010,Aguilar Reorganized School District No. 6,All students,Suspension rate (%),8.0,
 us-co-ed-crdc,district,0802010,Aguilar Reorganized School District No. 6,Hispanic or Latino,Students,82,
-us-co-ed-crdc,district,0802010,Aguilar Reorganized School District No. 6,Hispanic or Latino,Students suspended out of school,12,
-us-co-ed-crdc,district,0802010,Aguilar Reorganized School District No. 6,Hispanic or Latino,Suspension rate (%),14.6,
+us-co-ed-crdc,district,0802010,Aguilar Reorganized School District No. 6,Hispanic or Latino,Students suspended out of school,,Left out so that a count of 1 to 4 cannot be worked out
+us-co-ed-crdc,district,0802010,Aguilar Reorganized School District No. 6,Hispanic or Latino,Suspension rate (%),,Left out so that a count of 1 to 4 cannot be worked out
 us-co-ed-crdc,district,0802010,Aguilar Reorganized School District No. 6,American Indian or Alaska Native,Students,,1 to 4 students: exact count left out to protect them
 us-co-ed-crdc,district,0802010,Aguilar Reorganized School District No. 6,American Indian or Alaska Native,Students suspended out of school,0,
 us-co-ed-crdc,district,0802010,Aguilar Reorganized School District No. 6,American Indian or Alaska Native,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
@@ -144,8 +144,8 @@ us-co-ed-crdc,district,0802070,Alamosa School District No. Re-11J,White,Students
 us-co-ed-crdc,district,0802070,Alamosa School District No. Re-11J,White,Students suspended out of school,43,
 us-co-ed-crdc,district,0802070,Alamosa School District No. Re-11J,White,Suspension rate (%),6.7,
 us-co-ed-crdc,district,0802070,Alamosa School District No. Re-11J,Two or more races,Students,44,
-us-co-ed-crdc,district,0802070,Alamosa School District No. Re-11J,Two or more races,Students suspended out of school,7,
-us-co-ed-crdc,district,0802070,Alamosa School District No. Re-11J,Two or more races,Suspension rate (%),15.9,
+us-co-ed-crdc,district,0802070,Alamosa School District No. Re-11J,Two or more races,Students suspended out of school,,Left out so that a count of 1 to 4 cannot be worked out
+us-co-ed-crdc,district,0802070,Alamosa School District No. Re-11J,Two or more races,Suspension rate (%),,Left out so that a count of 1 to 4 cannot be worked out
 us-co-ed-crdc,district,0802190,Archuleta County School District No. 50 Jt,All students,Students,1605,
 us-co-ed-crdc,district,0802190,Archuleta County School District No. 50 Jt,All students,Students suspended out of school,121,
 us-co-ed-crdc,district,0802190,Archuleta County School District No. 50 Jt,All students,Suspension rate (%),7.5,
@@ -216,9 +216,9 @@ us-co-ed-crdc,district,0802280,Aspen School District No. 1 in the county of Pitk
 us-co-ed-crdc,district,0802280,Aspen School District No. 1 in the county of Pitkin and Sta,Black or African American,Students suspended out of school,,1 to 4 students: exact count left out to protect them
 us-co-ed-crdc,district,0802280,Aspen School District No. 1 in the county of Pitkin and Sta,Black or African American,Suspension rate (%),,1 to 4 students: exact count left out to protect them
 us-co-ed-crdc,district,0802280,Aspen School District No. 1 in the county of Pitkin and Sta,White,Students,1258,
-us-co-ed-crdc,district,0802280,Aspen School District No. 1 in the county of Pitkin and Sta,White,Students suspended out of school,39,
-us-co-ed-crdc,district,0802280,Aspen School District No. 1 in the county of Pitkin and Sta,White,Suspension rate (%),3.1,
-us-co-ed-crdc,district,0802280,Aspen School District No. 1 in the county of Pitkin and Sta,Two or more races,Students,18,
+us-co-ed-crdc,district,0802280,Aspen School District No. 1 in the county of Pitkin and Sta,White,Students suspended out of school,,Left out so that a count of 1 to 4 cannot be worked out
+us-co-ed-crdc,district,0802280,Aspen School District No. 1 in the county of Pitkin and Sta,White,Suspension rate (%),,Left out so that a count of 1 to 4 cannot be worked out
+us-co-ed-crdc,district,0802280,Aspen School District No. 1 in the county of Pitkin and Sta,Two or more races,Students,,Left out so that a count of 1 to 4 cannot be worked out
 us-co-ed-crdc,district,0802280,Aspen School District No. 1 in the county of Pitkin and Sta,Two or more races,Students suspended out of school,,1 to 4 students: exact count left out to protect them
 us-co-ed-crdc,district,0802280,Aspen School District No. 1 in the county of Pitkin and Sta,Two or more races,Suspension rate (%),,1 to 4 students: exact count left out to protect them
 us-co-ed-crdc,district,0802340,Aurora Joint District No. 28 of the counties of Adams and A,All students,Students,36540,
@@ -320,7 +320,7 @@ us-co-ed-crdc,district,0806600,Big Sandy School District No. 100J,Asian,Suspensi
 us-co-ed-crdc,district,0806600,Big Sandy School District No. 100J,White,Students,248,
 us-co-ed-crdc,district,0806600,Big Sandy School District No. 100J,White,Students suspended out of school,0,
 us-co-ed-crdc,district,0806600,Big Sandy School District No. 100J,White,Suspension rate (%),0.0,
-us-co-ed-crdc,district,0806600,Big Sandy School District No. 100J,Two or more races,Students,9,
+us-co-ed-crdc,district,0806600,Big Sandy School District No. 100J,Two or more races,Students,,Left out so that a count of 1 to 4 cannot be worked out
 us-co-ed-crdc,district,0806600,Big Sandy School District No. 100J,Two or more races,Students suspended out of school,0,
 us-co-ed-crdc,district,0806600,Big Sandy School District No. 100J,Two or more races,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
 us-co-ed-crdc,district,0802490,Boulder Valley School District No. Re2,All students,Students,27388,
@@ -345,8 +345,8 @@ us-co-ed-crdc,district,0802490,Boulder Valley School District No. Re2,White,Stud
 us-co-ed-crdc,district,0802490,Boulder Valley School District No. Re2,White,Students suspended out of school,165,
 us-co-ed-crdc,district,0802490,Boulder Valley School District No. Re2,White,Suspension rate (%),0.9,
 us-co-ed-crdc,district,0802490,Boulder Valley School District No. Re2,Two or more races,Students,1802,
-us-co-ed-crdc,district,0802490,Boulder Valley School District No. Re2,Two or more races,Students suspended out of school,29,
-us-co-ed-crdc,district,0802490,Boulder Valley School District No. Re2,Two or more races,Suspension rate (%),1.6,
+us-co-ed-crdc,district,0802490,Boulder Valley School District No. Re2,Two or more races,Students suspended out of school,,Left out so that a count of 1 to 4 cannot be worked out
+us-co-ed-crdc,district,0802490,Boulder Valley School District No. Re2,Two or more races,Suspension rate (%),,Left out so that a count of 1 to 4 cannot be worked out
 us-co-ed-crdc,district,0802520,Branson Reorganized School District No. 82,All students,Students,404,
 us-co-ed-crdc,district,0802520,Branson Reorganized School District No. 82,All students,Students suspended out of school,0,
 us-co-ed-crdc,district,0802520,Branson Reorganized School District No. 82,All students,Suspension rate (%),0.0,
@@ -362,7 +362,7 @@ us-co-ed-crdc,district,0802520,Branson Reorganized School District No. 82,Black 
 us-co-ed-crdc,district,0802520,Branson Reorganized School District No. 82,White,Students,304,
 us-co-ed-crdc,district,0802520,Branson Reorganized School District No. 82,White,Students suspended out of school,0,
 us-co-ed-crdc,district,0802520,Branson Reorganized School District No. 82,White,Suspension rate (%),0.0,
-us-co-ed-crdc,district,0802520,Branson Reorganized School District No. 82,Two or more races,Students,5,
+us-co-ed-crdc,district,0802520,Branson Reorganized School District No. 82,Two or more races,Students,,Left out so that a count of 1 to 4 cannot be worked out
 us-co-ed-crdc,district,0802520,Branson Reorganized School District No. 82,Two or more races,Students suspended out of school,0,
 us-co-ed-crdc,district,0802520,Branson Reorganized School District No. 82,Two or more races,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
 us-co-ed-crdc,district,0802640,Buena Vista School District No. R-31,All students,Students,911,
@@ -381,8 +381,8 @@ us-co-ed-crdc,district,0802640,Buena Vista School District No. R-31,Black or Afr
 us-co-ed-crdc,district,0802640,Buena Vista School District No. R-31,Black or African American,Students suspended out of school,0,
 us-co-ed-crdc,district,0802640,Buena Vista School District No. R-31,Black or African American,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
 us-co-ed-crdc,district,0802640,Buena Vista School District No. R-31,White,Students,723,
-us-co-ed-crdc,district,0802640,Buena Vista School District No. R-31,White,Students suspended out of school,27,
-us-co-ed-crdc,district,0802640,Buena Vista School District No. R-31,White,Suspension rate (%),3.7,
+us-co-ed-crdc,district,0802640,Buena Vista School District No. R-31,White,Students suspended out of school,,Left out so that a count of 1 to 4 cannot be worked out
+us-co-ed-crdc,district,0802640,Buena Vista School District No. R-31,White,Suspension rate (%),,Left out so that a count of 1 to 4 cannot be worked out
 us-co-ed-crdc,district,0802640,Buena Vista School District No. R-31,Two or more races,Students,25,
 us-co-ed-crdc,district,0802640,Buena Vista School District No. R-31,Two or more races,Students suspended out of school,0,
 us-co-ed-crdc,district,0802640,Buena Vista School District No. R-31,Two or more races,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
@@ -404,7 +404,7 @@ us-co-ed-crdc,district,0802670,Burlington Public School District No. RE-6J,Black
 us-co-ed-crdc,district,0802670,Burlington Public School District No. RE-6J,White,Students,348,
 us-co-ed-crdc,district,0802670,Burlington Public School District No. RE-6J,White,Students suspended out of school,17,
 us-co-ed-crdc,district,0802670,Burlington Public School District No. RE-6J,White,Suspension rate (%),4.9,
-us-co-ed-crdc,district,0802670,Burlington Public School District No. RE-6J,Two or more races,Students,7,
+us-co-ed-crdc,district,0802670,Burlington Public School District No. RE-6J,Two or more races,Students,,Left out so that a count of 1 to 4 cannot be worked out
 us-co-ed-crdc,district,0802670,Burlington Public School District No. RE-6J,Two or more races,Students suspended out of school,,1 to 4 students: exact count left out to protect them
 us-co-ed-crdc,district,0802670,Burlington Public School District No. RE-6J,Two or more races,Suspension rate (%),,1 to 4 students: exact count left out to protect them
 us-co-ed-crdc,district,0802700,Byers School District No. 32J,All students,Students,6351,
@@ -470,7 +470,7 @@ us-co-ed-crdc,district,0899200,Centennial BOCES,Hispanic or Latino,Suspension ra
 us-co-ed-crdc,district,0899200,Centennial BOCES,Black or African American,Students,,1 to 4 students: exact count left out to protect them
 us-co-ed-crdc,district,0899200,Centennial BOCES,Black or African American,Students suspended out of school,0,
 us-co-ed-crdc,district,0899200,Centennial BOCES,Black or African American,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
-us-co-ed-crdc,district,0899200,Centennial BOCES,White,Students,59,
+us-co-ed-crdc,district,0899200,Centennial BOCES,White,Students,,Left out so that a count of 1 to 4 cannot be worked out
 us-co-ed-crdc,district,0899200,Centennial BOCES,White,Students suspended out of school,,1 to 4 students: exact count left out to protect them
 us-co-ed-crdc,district,0899200,Centennial BOCES,White,Suspension rate (%),,1 to 4 students: exact count left out to protect them
 us-co-ed-crdc,district,0899200,Centennial BOCES,Two or more races,Students,,1 to 4 students: exact count left out to protect them
@@ -485,7 +485,7 @@ us-co-ed-crdc,district,0806360,Centennial School District No. R-1,Hispanic or La
 us-co-ed-crdc,district,0806360,Centennial School District No. R-1,Native Hawaiian or Other Pacific Islander,Students,,1 to 4 students: exact count left out to protect them
 us-co-ed-crdc,district,0806360,Centennial School District No. R-1,Native Hawaiian or Other Pacific Islander,Students suspended out of school,0,
 us-co-ed-crdc,district,0806360,Centennial School District No. R-1,Native Hawaiian or Other Pacific Islander,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
-us-co-ed-crdc,district,0806360,Centennial School District No. R-1,White,Students,28,
+us-co-ed-crdc,district,0806360,Centennial School District No. R-1,White,Students,,Left out so that a count of 1 to 4 cannot be worked out
 us-co-ed-crdc,district,0806360,Centennial School District No. R-1,White,Students suspended out of school,7,
 us-co-ed-crdc,district,0806360,Centennial School District No. R-1,White,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
 us-co-ed-crdc,district,0802850,Center Consolidated School District No. 26 Jt. of the count,All students,Students,569,
@@ -554,9 +554,9 @@ us-co-ed-crdc,district,0800001,Cheyenne County School District No. Re-5,Hispanic
 us-co-ed-crdc,district,0800001,Cheyenne County School District No. Re-5,American Indian or Alaska Native,Students,,1 to 4 students: exact count left out to protect them
 us-co-ed-crdc,district,0800001,Cheyenne County School District No. Re-5,American Indian or Alaska Native,Students suspended out of school,0,
 us-co-ed-crdc,district,0800001,Cheyenne County School District No. Re-5,American Indian or Alaska Native,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
-us-co-ed-crdc,district,0800001,Cheyenne County School District No. Re-5,White,Students,131,
+us-co-ed-crdc,district,0800001,Cheyenne County School District No. Re-5,White,Students,,Left out so that a count of 1 to 4 cannot be worked out
 us-co-ed-crdc,district,0800001,Cheyenne County School District No. Re-5,White,Students suspended out of school,0,
-us-co-ed-crdc,district,0800001,Cheyenne County School District No. Re-5,White,Suspension rate (%),0.0,
+us-co-ed-crdc,district,0800001,Cheyenne County School District No. Re-5,White,Suspension rate (%),,Left out so that a count of 1 to 4 cannot be worked out
 us-co-ed-crdc,district,0800001,Cheyenne County School District No. Re-5,Two or more races,Students,,1 to 4 students: exact count left out to protect them
 us-co-ed-crdc,district,0800001,Cheyenne County School District No. Re-5,Two or more races,Students suspended out of school,0,
 us-co-ed-crdc,district,0800001,Cheyenne County School District No. Re-5,Two or more races,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
@@ -582,8 +582,8 @@ us-co-ed-crdc,district,0802940,Cheyenne Mountain School District No. 12 in the c
 us-co-ed-crdc,district,0802940,Cheyenne Mountain School District No. 12 in the county of E,White,Students suspended out of school,79,
 us-co-ed-crdc,district,0802940,Cheyenne Mountain School District No. 12 in the county of E,White,Suspension rate (%),3.1,
 us-co-ed-crdc,district,0802940,Cheyenne Mountain School District No. 12 in the county of E,Two or more races,Students,283,
-us-co-ed-crdc,district,0802940,Cheyenne Mountain School District No. 12 in the county of E,Two or more races,Students suspended out of school,10,
-us-co-ed-crdc,district,0802940,Cheyenne Mountain School District No. 12 in the county of E,Two or more races,Suspension rate (%),3.5,
+us-co-ed-crdc,district,0802940,Cheyenne Mountain School District No. 12 in the county of E,Two or more races,Students suspended out of school,,Left out so that a count of 1 to 4 cannot be worked out
+us-co-ed-crdc,district,0802940,Cheyenne Mountain School District No. 12 in the county of E,Two or more races,Suspension rate (%),,Left out so that a count of 1 to 4 cannot be worked out
 us-co-ed-crdc,district,0803000,Clear Creek School District No. Re-1,All students,Students,594,
 us-co-ed-crdc,district,0803000,Clear Creek School District No. Re-1,All students,Students suspended out of school,21,
 us-co-ed-crdc,district,0803000,Clear Creek School District No. Re-1,All students,Suspension rate (%),3.5,
@@ -614,7 +614,7 @@ us-co-ed-crdc,district,0800292,Colorado River BOCES,Hispanic or Latino,Suspensio
 us-co-ed-crdc,district,0800292,Colorado River BOCES,Black or African American,Students,,1 to 4 students: exact count left out to protect them
 us-co-ed-crdc,district,0800292,Colorado River BOCES,Black or African American,Students suspended out of school,0,
 us-co-ed-crdc,district,0800292,Colorado River BOCES,Black or African American,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
-us-co-ed-crdc,district,0800292,Colorado River BOCES,White,Students,88,
+us-co-ed-crdc,district,0800292,Colorado River BOCES,White,Students,,Left out so that a count of 1 to 4 cannot be worked out
 us-co-ed-crdc,district,0800292,Colorado River BOCES,White,Students suspended out of school,,1 to 4 students: exact count left out to protect them
 us-co-ed-crdc,district,0800292,Colorado River BOCES,White,Suspension rate (%),,1 to 4 students: exact count left out to protect them
 us-co-ed-crdc,district,0800023,Colorado School for the Deaf and Blind,All students,Students,152,
@@ -665,9 +665,9 @@ us-co-ed-crdc,district,0803150,Creede School District,All students,Suspension ra
 us-co-ed-crdc,district,0803150,Creede School District,Hispanic or Latino,Students,9,
 us-co-ed-crdc,district,0803150,Creede School District,Hispanic or Latino,Students suspended out of school,0,
 us-co-ed-crdc,district,0803150,Creede School District,Hispanic or Latino,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
-us-co-ed-crdc,district,0803150,Creede School District,White,Students,85,
+us-co-ed-crdc,district,0803150,Creede School District,White,Students,,Left out so that a count of 1 to 4 cannot be worked out
 us-co-ed-crdc,district,0803150,Creede School District,White,Students suspended out of school,0,
-us-co-ed-crdc,district,0803150,Creede School District,White,Suspension rate (%),0.0,
+us-co-ed-crdc,district,0803150,Creede School District,White,Suspension rate (%),,Left out so that a count of 1 to 4 cannot be worked out
 us-co-ed-crdc,district,0803150,Creede School District,Two or more races,Students,,1 to 4 students: exact count left out to protect them
 us-co-ed-crdc,district,0803150,Creede School District,Two or more races,Students suspended out of school,0,
 us-co-ed-crdc,district,0803150,Creede School District,Two or more races,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
@@ -683,9 +683,9 @@ us-co-ed-crdc,district,0803180,Cripple Creek-Victor School District No. Re-1,Ame
 us-co-ed-crdc,district,0803180,Cripple Creek-Victor School District No. Re-1,Black or African American,Students,5,
 us-co-ed-crdc,district,0803180,Cripple Creek-Victor School District No. Re-1,Black or African American,Students suspended out of school,,1 to 4 students: exact count left out to protect them
 us-co-ed-crdc,district,0803180,Cripple Creek-Victor School District No. Re-1,Black or African American,Suspension rate (%),,1 to 4 students: exact count left out to protect them
-us-co-ed-crdc,district,0803180,Cripple Creek-Victor School District No. Re-1,White,Students,221,
+us-co-ed-crdc,district,0803180,Cripple Creek-Victor School District No. Re-1,White,Students,,Left out so that a count of 1 to 4 cannot be worked out
 us-co-ed-crdc,district,0803180,Cripple Creek-Victor School District No. Re-1,White,Students suspended out of school,25,
-us-co-ed-crdc,district,0803180,Cripple Creek-Victor School District No. Re-1,White,Suspension rate (%),11.3,
+us-co-ed-crdc,district,0803180,Cripple Creek-Victor School District No. Re-1,White,Suspension rate (%),,Left out so that a count of 1 to 4 cannot be worked out
 us-co-ed-crdc,district,0803180,Cripple Creek-Victor School District No. Re-1,Two or more races,Students,,1 to 4 students: exact count left out to protect them
 us-co-ed-crdc,district,0803180,Cripple Creek-Victor School District No. Re-1,Two or more races,Students suspended out of school,0,
 us-co-ed-crdc,district,0803180,Cripple Creek-Victor School District No. Re-1,Two or more races,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
@@ -726,9 +726,9 @@ us-co-ed-crdc,district,0807200,Custer County School District Consolidate 1,Black
 us-co-ed-crdc,district,0807200,Custer County School District Consolidate 1,Black or African American,Students suspended out of school,,1 to 4 students: exact count left out to protect them
 us-co-ed-crdc,district,0807200,Custer County School District Consolidate 1,Black or African American,Suspension rate (%),,1 to 4 students: exact count left out to protect them
 us-co-ed-crdc,district,0807200,Custer County School District Consolidate 1,White,Students,269,
-us-co-ed-crdc,district,0807200,Custer County School District Consolidate 1,White,Students suspended out of school,5,
-us-co-ed-crdc,district,0807200,Custer County School District Consolidate 1,White,Suspension rate (%),1.9,
-us-co-ed-crdc,district,0807200,Custer County School District Consolidate 1,Two or more races,Students,20,
+us-co-ed-crdc,district,0807200,Custer County School District Consolidate 1,White,Students suspended out of school,,Left out so that a count of 1 to 4 cannot be worked out
+us-co-ed-crdc,district,0807200,Custer County School District Consolidate 1,White,Suspension rate (%),,Left out so that a count of 1 to 4 cannot be worked out
+us-co-ed-crdc,district,0807200,Custer County School District Consolidate 1,Two or more races,Students,,Left out so that a count of 1 to 4 cannot be worked out
 us-co-ed-crdc,district,0807200,Custer County School District Consolidate 1,Two or more races,Students suspended out of school,0,
 us-co-ed-crdc,district,0807200,Custer County School District Consolidate 1,Two or more races,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
 us-co-ed-crdc,district,0800004,DENVER 1,All students,Students,377,
@@ -746,7 +746,7 @@ us-co-ed-crdc,district,0800004,DENVER 1,Black or African American,Suspension rat
 us-co-ed-crdc,district,0800004,DENVER 1,White,Students,291,
 us-co-ed-crdc,district,0800004,DENVER 1,White,Students suspended out of school,15,
 us-co-ed-crdc,district,0800004,DENVER 1,White,Suspension rate (%),5.2,
-us-co-ed-crdc,district,0800004,DENVER 1,Two or more races,Students,31,
+us-co-ed-crdc,district,0800004,DENVER 1,Two or more races,Students,,Left out so that a count of 1 to 4 cannot be worked out
 us-co-ed-crdc,district,0800004,DENVER 1,Two or more races,Students suspended out of school,,1 to 4 students: exact count left out to protect them
 us-co-ed-crdc,district,0800004,DENVER 1,Two or more races,Suspension rate (%),,1 to 4 students: exact count left out to protect them
 us-co-ed-crdc,district,0803240,De Beque Joint District No. 49 of the counties of Mesa and,All students,Students,155,
@@ -806,9 +806,9 @@ us-co-ed-crdc,district,0803330,Delta County Joint District No. 50,Black or Afric
 us-co-ed-crdc,district,0803330,Delta County Joint District No. 50,White,Students,2920,
 us-co-ed-crdc,district,0803330,Delta County Joint District No. 50,White,Students suspended out of school,189,
 us-co-ed-crdc,district,0803330,Delta County Joint District No. 50,White,Suspension rate (%),6.5,
-us-co-ed-crdc,district,0803330,Delta County Joint District No. 50,Two or more races,Students,189,
+us-co-ed-crdc,district,0803330,Delta County Joint District No. 50,Two or more races,Students,,Left out so that a count of 1 to 4 cannot be worked out
 us-co-ed-crdc,district,0803330,Delta County Joint District No. 50,Two or more races,Students suspended out of school,26,
-us-co-ed-crdc,district,0803330,Delta County Joint District No. 50,Two or more races,Suspension rate (%),13.8,
+us-co-ed-crdc,district,0803330,Delta County Joint District No. 50,Two or more races,Suspension rate (%),,Left out so that a count of 1 to 4 cannot be worked out
 us-co-ed-crdc,district,0800286,Division of Youth Services,All students,Students,176,
 us-co-ed-crdc,district,0800286,Division of Youth Services,All students,Students suspended out of school,22,
 us-co-ed-crdc,district,0800286,Division of Youth Services,All students,Suspension rate (%),12.5,
@@ -819,12 +819,12 @@ us-co-ed-crdc,district,0800286,Division of Youth Services,American Indian or Ala
 us-co-ed-crdc,district,0800286,Division of Youth Services,American Indian or Alaska Native,Students suspended out of school,0,
 us-co-ed-crdc,district,0800286,Division of Youth Services,American Indian or Alaska Native,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
 us-co-ed-crdc,district,0800286,Division of Youth Services,Black or African American,Students,49,
-us-co-ed-crdc,district,0800286,Division of Youth Services,Black or African American,Students suspended out of school,9,
-us-co-ed-crdc,district,0800286,Division of Youth Services,Black or African American,Suspension rate (%),18.4,
+us-co-ed-crdc,district,0800286,Division of Youth Services,Black or African American,Students suspended out of school,,Left out so that a count of 1 to 4 cannot be worked out
+us-co-ed-crdc,district,0800286,Division of Youth Services,Black or African American,Suspension rate (%),,Left out so that a count of 1 to 4 cannot be worked out
 us-co-ed-crdc,district,0800286,Division of Youth Services,White,Students,58,
 us-co-ed-crdc,district,0800286,Division of Youth Services,White,Students suspended out of school,,1 to 4 students: exact count left out to protect them
 us-co-ed-crdc,district,0800286,Division of Youth Services,White,Suspension rate (%),,1 to 4 students: exact count left out to protect them
-us-co-ed-crdc,district,0800286,Division of Youth Services,Two or more races,Students,5,
+us-co-ed-crdc,district,0800286,Division of Youth Services,Two or more races,Students,,Left out so that a count of 1 to 4 cannot be worked out
 us-co-ed-crdc,district,0800286,Division of Youth Services,Two or more races,Students suspended out of school,0,
 us-co-ed-crdc,district,0800286,Division of Youth Services,Two or more races,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
 us-co-ed-crdc,district,0803420,Dolores County School District RE-2J,All students,Students,235,
@@ -837,9 +837,9 @@ us-co-ed-crdc,district,0803420,Dolores County School District RE-2J,American Ind
 us-co-ed-crdc,district,0803420,Dolores County School District RE-2J,American Indian or Alaska Native,Students suspended out of school,0,
 us-co-ed-crdc,district,0803420,Dolores County School District RE-2J,American Indian or Alaska Native,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
 us-co-ed-crdc,district,0803420,Dolores County School District RE-2J,White,Students,213,
-us-co-ed-crdc,district,0803420,Dolores County School District RE-2J,White,Students suspended out of school,6,
-us-co-ed-crdc,district,0803420,Dolores County School District RE-2J,White,Suspension rate (%),2.8,
-us-co-ed-crdc,district,0803420,Dolores County School District RE-2J,Two or more races,Students,5,
+us-co-ed-crdc,district,0803420,Dolores County School District RE-2J,White,Students suspended out of school,,Left out so that a count of 1 to 4 cannot be worked out
+us-co-ed-crdc,district,0803420,Dolores County School District RE-2J,White,Suspension rate (%),,Left out so that a count of 1 to 4 cannot be worked out
+us-co-ed-crdc,district,0803420,Dolores County School District RE-2J,Two or more races,Students,,Left out so that a count of 1 to 4 cannot be worked out
 us-co-ed-crdc,district,0803420,Dolores County School District RE-2J,Two or more races,Students suspended out of school,,1 to 4 students: exact count left out to protect them
 us-co-ed-crdc,district,0803420,Dolores County School District RE-2J,Two or more races,Suspension rate (%),,1 to 4 students: exact count left out to protect them
 us-co-ed-crdc,district,0803390,Dolores School District No. Re-4A,All students,Students,621,
@@ -885,8 +885,8 @@ us-co-ed-crdc,district,0803450,Douglas County School District No. Re 1,White,Stu
 us-co-ed-crdc,district,0803450,Douglas County School District No. Re 1,White,Students suspended out of school,966,
 us-co-ed-crdc,district,0803450,Douglas County School District No. Re 1,White,Suspension rate (%),2.4,
 us-co-ed-crdc,district,0803450,Douglas County School District No. Re 1,Two or more races,Students,3908,
-us-co-ed-crdc,district,0803450,Douglas County School District No. Re 1,Two or more races,Students suspended out of school,108,
-us-co-ed-crdc,district,0803450,Douglas County School District No. Re 1,Two or more races,Suspension rate (%),2.8,
+us-co-ed-crdc,district,0803450,Douglas County School District No. Re 1,Two or more races,Students suspended out of school,,Left out so that a count of 1 to 4 cannot be worked out
+us-co-ed-crdc,district,0803450,Douglas County School District No. Re 1,Two or more races,Suspension rate (%),,Left out so that a count of 1 to 4 cannot be worked out
 us-co-ed-crdc,district,0803480,Durango School District No. 9-R,All students,Students,4971,
 us-co-ed-crdc,district,0803480,Durango School District No. 9-R,All students,Students suspended out of school,265,
 us-co-ed-crdc,district,0803480,Durango School District No. 9-R,All students,Suspension rate (%),5.3,
@@ -956,7 +956,7 @@ us-co-ed-crdc,district,0803720,ELIZABETH SCHOOL DISTRICT,Black or African Americ
 us-co-ed-crdc,district,0803720,ELIZABETH SCHOOL DISTRICT,White,Students,1778,
 us-co-ed-crdc,district,0803720,ELIZABETH SCHOOL DISTRICT,White,Students suspended out of school,60,
 us-co-ed-crdc,district,0803720,ELIZABETH SCHOOL DISTRICT,White,Suspension rate (%),3.4,
-us-co-ed-crdc,district,0803720,ELIZABETH SCHOOL DISTRICT,Two or more races,Students,77,
+us-co-ed-crdc,district,0803720,ELIZABETH SCHOOL DISTRICT,Two or more races,Students,,Left out so that a count of 1 to 4 cannot be worked out
 us-co-ed-crdc,district,0803720,ELIZABETH SCHOOL DISTRICT,Two or more races,Students suspended out of school,,1 to 4 students: exact count left out to protect them
 us-co-ed-crdc,district,0803720,ELIZABETH SCHOOL DISTRICT,Two or more races,Suspension rate (%),,1 to 4 students: exact count left out to protect them
 us-co-ed-crdc,district,0803540,Eagle County School District No. Re 50,All students,Students,6205,
@@ -980,9 +980,9 @@ us-co-ed-crdc,district,0803540,Eagle County School District No. Re 50,Black or A
 us-co-ed-crdc,district,0803540,Eagle County School District No. Re 50,White,Students,2731,
 us-co-ed-crdc,district,0803540,Eagle County School District No. Re 50,White,Students suspended out of school,51,
 us-co-ed-crdc,district,0803540,Eagle County School District No. Re 50,White,Suspension rate (%),1.9,
-us-co-ed-crdc,district,0803540,Eagle County School District No. Re 50,Two or more races,Students,136,
-us-co-ed-crdc,district,0803540,Eagle County School District No. Re 50,Two or more races,Students suspended out of school,12,
-us-co-ed-crdc,district,0803540,Eagle County School District No. Re 50,Two or more races,Suspension rate (%),8.8,
+us-co-ed-crdc,district,0803540,Eagle County School District No. Re 50,Two or more races,Students,,Left out so that a count of 1 to 4 cannot be worked out
+us-co-ed-crdc,district,0803540,Eagle County School District No. Re 50,Two or more races,Students suspended out of school,,Left out so that a count of 1 to 4 cannot be worked out
+us-co-ed-crdc,district,0803540,Eagle County School District No. Re 50,Two or more races,Suspension rate (%),,Left out so that a count of 1 to 4 cannot be worked out
 us-co-ed-crdc,district,0804320,East Grand School District No. 2,All students,Students,1221,
 us-co-ed-crdc,district,0804320,East Grand School District No. 2,All students,Students suspended out of school,24,
 us-co-ed-crdc,district,0804320,East Grand School District No. 2,All students,Suspension rate (%),2.0,
@@ -1002,8 +1002,8 @@ us-co-ed-crdc,district,0804320,East Grand School District No. 2,Black or African
 us-co-ed-crdc,district,0804320,East Grand School District No. 2,Black or African American,Students suspended out of school,0,
 us-co-ed-crdc,district,0804320,East Grand School District No. 2,Black or African American,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
 us-co-ed-crdc,district,0804320,East Grand School District No. 2,White,Students,940,
-us-co-ed-crdc,district,0804320,East Grand School District No. 2,White,Students suspended out of school,16,
-us-co-ed-crdc,district,0804320,East Grand School District No. 2,White,Suspension rate (%),1.7,
+us-co-ed-crdc,district,0804320,East Grand School District No. 2,White,Students suspended out of school,,Left out so that a count of 1 to 4 cannot be worked out
+us-co-ed-crdc,district,0804320,East Grand School District No. 2,White,Suspension rate (%),,Left out so that a count of 1 to 4 cannot be worked out
 us-co-ed-crdc,district,0804320,East Grand School District No. 2,Two or more races,Students,,1 to 4 students: exact count left out to protect them
 us-co-ed-crdc,district,0804320,East Grand School District No. 2,Two or more races,Students suspended out of school,0,
 us-co-ed-crdc,district,0804320,East Grand School District No. 2,Two or more races,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
@@ -1028,7 +1028,7 @@ us-co-ed-crdc,district,0805130,East Otero School District No. R1,Black or Africa
 us-co-ed-crdc,district,0805130,East Otero School District No. R1,White,Students,332,
 us-co-ed-crdc,district,0805130,East Otero School District No. R1,White,Students suspended out of school,21,
 us-co-ed-crdc,district,0805130,East Otero School District No. R1,White,Suspension rate (%),6.3,
-us-co-ed-crdc,district,0805130,East Otero School District No. R1,Two or more races,Students,30,
+us-co-ed-crdc,district,0805130,East Otero School District No. R1,Two or more races,Students,,Left out so that a count of 1 to 4 cannot be worked out
 us-co-ed-crdc,district,0805130,East Otero School District No. R1,Two or more races,Students suspended out of school,,1 to 4 students: exact count left out to protect them
 us-co-ed-crdc,district,0805130,East Otero School District No. R1,Two or more races,Suspension rate (%),,1 to 4 students: exact count left out to protect them
 us-co-ed-crdc,district,0803630,Edison Joint District No. 54 of the counties of El Paso and,All students,Students,46,
@@ -1040,9 +1040,9 @@ us-co-ed-crdc,district,0803630,Edison Joint District No. 54 of the counties of E
 us-co-ed-crdc,district,0803630,Edison Joint District No. 54 of the counties of El Paso and,Black or African American,Students,,1 to 4 students: exact count left out to protect them
 us-co-ed-crdc,district,0803630,Edison Joint District No. 54 of the counties of El Paso and,Black or African American,Students suspended out of school,0,
 us-co-ed-crdc,district,0803630,Edison Joint District No. 54 of the counties of El Paso and,Black or African American,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
-us-co-ed-crdc,district,0803630,Edison Joint District No. 54 of the counties of El Paso and,White,Students,39,
+us-co-ed-crdc,district,0803630,Edison Joint District No. 54 of the counties of El Paso and,White,Students,,Left out so that a count of 1 to 4 cannot be worked out
 us-co-ed-crdc,district,0803630,Edison Joint District No. 54 of the counties of El Paso and,White,Students suspended out of school,0,
-us-co-ed-crdc,district,0803630,Edison Joint District No. 54 of the counties of El Paso and,White,Suspension rate (%),0.0,
+us-co-ed-crdc,district,0803630,Edison Joint District No. 54 of the counties of El Paso and,White,Suspension rate (%),,Left out so that a count of 1 to 4 cannot be worked out
 us-co-ed-crdc,district,0803870,El Paso County Colorado School District 49,All students,Students,24416,
 us-co-ed-crdc,district,0803870,El Paso County Colorado School District 49,All students,Students suspended out of school,1074,
 us-co-ed-crdc,district,0803870,El Paso County Colorado School District 49,All students,Suspension rate (%),4.4,
@@ -1065,8 +1065,8 @@ us-co-ed-crdc,district,0803870,El Paso County Colorado School District 49,White,
 us-co-ed-crdc,district,0803870,El Paso County Colorado School District 49,White,Students suspended out of school,479,
 us-co-ed-crdc,district,0803870,El Paso County Colorado School District 49,White,Suspension rate (%),3.9,
 us-co-ed-crdc,district,0803870,El Paso County Colorado School District 49,Two or more races,Students,2374,
-us-co-ed-crdc,district,0803870,El Paso County Colorado School District 49,Two or more races,Students suspended out of school,141,
-us-co-ed-crdc,district,0803870,El Paso County Colorado School District 49,Two or more races,Suspension rate (%),5.9,
+us-co-ed-crdc,district,0803870,El Paso County Colorado School District 49,Two or more races,Students suspended out of school,,Left out so that a count of 1 to 4 cannot be worked out
+us-co-ed-crdc,district,0803870,El Paso County Colorado School District 49,Two or more races,Suspension rate (%),,Left out so that a count of 1 to 4 cannot be worked out
 us-co-ed-crdc,district,0803690,Elbert School District No. 200,All students,Students,259,
 us-co-ed-crdc,district,0803690,Elbert School District No. 200,All students,Students suspended out of school,,1 to 4 students: exact count left out to protect them
 us-co-ed-crdc,district,0803690,Elbert School District No. 200,All students,Suspension rate (%),,1 to 4 students: exact count left out to protect them
@@ -1133,9 +1133,9 @@ us-co-ed-crdc,district,0803780,Englewood School District No. 1 in the county of 
 us-co-ed-crdc,district,0803780,Englewood School District No. 1 in the county of Arapahoe,White,Students,981,
 us-co-ed-crdc,district,0803780,Englewood School District No. 1 in the county of Arapahoe,White,Students suspended out of school,61,
 us-co-ed-crdc,district,0803780,Englewood School District No. 1 in the county of Arapahoe,White,Suspension rate (%),6.2,
-us-co-ed-crdc,district,0803780,Englewood School District No. 1 in the county of Arapahoe,Two or more races,Students,116,
+us-co-ed-crdc,district,0803780,Englewood School District No. 1 in the county of Arapahoe,Two or more races,Students,,Left out so that a count of 1 to 4 cannot be worked out
 us-co-ed-crdc,district,0803780,Englewood School District No. 1 in the county of Arapahoe,Two or more races,Students suspended out of school,6,
-us-co-ed-crdc,district,0803780,Englewood School District No. 1 in the county of Arapahoe,Two or more races,Suspension rate (%),5.2,
+us-co-ed-crdc,district,0803780,Englewood School District No. 1 in the county of Arapahoe,Two or more races,Suspension rate (%),,Left out so that a count of 1 to 4 cannot be worked out
 us-co-ed-crdc,district,0803810,Estes Park School District R-3,All students,Students,929,
 us-co-ed-crdc,district,0803810,Estes Park School District R-3,All students,Students suspended out of school,33,
 us-co-ed-crdc,district,0803810,Estes Park School District R-3,All students,Suspension rate (%),3.6,
@@ -1154,7 +1154,7 @@ us-co-ed-crdc,district,0803810,Estes Park School District R-3,Black or African A
 us-co-ed-crdc,district,0803810,Estes Park School District R-3,White,Students,581,
 us-co-ed-crdc,district,0803810,Estes Park School District R-3,White,Students suspended out of school,24,
 us-co-ed-crdc,district,0803810,Estes Park School District R-3,White,Suspension rate (%),4.1,
-us-co-ed-crdc,district,0803810,Estes Park School District R-3,Two or more races,Students,10,
+us-co-ed-crdc,district,0803810,Estes Park School District R-3,Two or more races,Students,,Left out so that a count of 1 to 4 cannot be worked out
 us-co-ed-crdc,district,0803810,Estes Park School District R-3,Two or more races,Students suspended out of school,0,
 us-co-ed-crdc,district,0803810,Estes Park School District R-3,Two or more races,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
 us-co-ed-crdc,district,0804080,Fountain School District No. 8 in the county of El Paso an,All students,Students,7395,
@@ -1179,8 +1179,8 @@ us-co-ed-crdc,district,0804080,Fountain School District No. 8 in the county of E
 us-co-ed-crdc,district,0804080,Fountain School District No. 8 in the county of El Paso an,White,Students suspended out of school,172,
 us-co-ed-crdc,district,0804080,Fountain School District No. 8 in the county of El Paso an,White,Suspension rate (%),5.3,
 us-co-ed-crdc,district,0804080,Fountain School District No. 8 in the county of El Paso an,Two or more races,Students,835,
-us-co-ed-crdc,district,0804080,Fountain School District No. 8 in the county of El Paso an,Two or more races,Students suspended out of school,62,
-us-co-ed-crdc,district,0804080,Fountain School District No. 8 in the county of El Paso an,Two or more races,Suspension rate (%),7.4,
+us-co-ed-crdc,district,0804080,Fountain School District No. 8 in the county of El Paso an,Two or more races,Students suspended out of school,,Left out so that a count of 1 to 4 cannot be worked out
+us-co-ed-crdc,district,0804080,Fountain School District No. 8 in the county of El Paso an,Two or more races,Suspension rate (%),,Left out so that a count of 1 to 4 cannot be worked out
 us-co-ed-crdc,district,0804110,Fowler School District No. R4J,All students,Students,358,
 us-co-ed-crdc,district,0804110,Fowler School District No. R4J,All students,Students suspended out of school,7,
 us-co-ed-crdc,district,0804110,Fowler School District No. R4J,All students,Suspension rate (%),2.0,
@@ -1220,9 +1220,9 @@ us-co-ed-crdc,district,0802790,Fremont Re-1,Black or African American,Suspension
 us-co-ed-crdc,district,0802790,Fremont Re-1,White,Students,2403,
 us-co-ed-crdc,district,0802790,Fremont Re-1,White,Students suspended out of school,135,
 us-co-ed-crdc,district,0802790,Fremont Re-1,White,Suspension rate (%),5.6,
-us-co-ed-crdc,district,0802790,Fremont Re-1,Two or more races,Students,153,
+us-co-ed-crdc,district,0802790,Fremont Re-1,Two or more races,Students,,Left out so that a count of 1 to 4 cannot be worked out
 us-co-ed-crdc,district,0802790,Fremont Re-1,Two or more races,Students suspended out of school,13,
-us-co-ed-crdc,district,0802790,Fremont Re-1,Two or more races,Suspension rate (%),8.5,
+us-co-ed-crdc,district,0802790,Fremont Re-1,Two or more races,Suspension rate (%),,Left out so that a count of 1 to 4 cannot be worked out
 us-co-ed-crdc,district,0803960,Fremont Re-2,All students,Students,1269,
 us-co-ed-crdc,district,0803960,Fremont Re-2,All students,Students suspended out of school,99,
 us-co-ed-crdc,district,0803960,Fremont Re-2,All students,Suspension rate (%),7.8,
@@ -1244,9 +1244,9 @@ us-co-ed-crdc,district,0803960,Fremont Re-2,Black or African American,Suspension
 us-co-ed-crdc,district,0803960,Fremont Re-2,White,Students,944,
 us-co-ed-crdc,district,0803960,Fremont Re-2,White,Students suspended out of school,57,
 us-co-ed-crdc,district,0803960,Fremont Re-2,White,Suspension rate (%),6.0,
-us-co-ed-crdc,district,0803960,Fremont Re-2,Two or more races,Students,52,
-us-co-ed-crdc,district,0803960,Fremont Re-2,Two or more races,Students suspended out of school,5,
-us-co-ed-crdc,district,0803960,Fremont Re-2,Two or more races,Suspension rate (%),9.6,
+us-co-ed-crdc,district,0803960,Fremont Re-2,Two or more races,Students,,Left out so that a count of 1 to 4 cannot be worked out
+us-co-ed-crdc,district,0803960,Fremont Re-2,Two or more races,Students suspended out of school,,Left out so that a count of 1 to 4 cannot be worked out
+us-co-ed-crdc,district,0803960,Fremont Re-2,Two or more races,Suspension rate (%),,Left out so that a count of 1 to 4 cannot be worked out
 us-co-ed-crdc,district,0803120,Fremont Re-3,All students,Students,152,
 us-co-ed-crdc,district,0803120,Fremont Re-3,All students,Students suspended out of school,5,
 us-co-ed-crdc,district,0803120,Fremont Re-3,All students,Suspension rate (%),3.3,
@@ -1281,11 +1281,11 @@ us-co-ed-crdc,district,0806240,Garfield School District No. Re-2,Black or Africa
 us-co-ed-crdc,district,0806240,Garfield School District No. Re-2,Black or African American,Students suspended out of school,,1 to 4 students: exact count left out to protect them
 us-co-ed-crdc,district,0806240,Garfield School District No. Re-2,Black or African American,Suspension rate (%),,1 to 4 students: exact count left out to protect them
 us-co-ed-crdc,district,0806240,Garfield School District No. Re-2,White,Students,1922,
-us-co-ed-crdc,district,0806240,Garfield School District No. Re-2,White,Students suspended out of school,45,
-us-co-ed-crdc,district,0806240,Garfield School District No. Re-2,White,Suspension rate (%),2.3,
-us-co-ed-crdc,district,0806240,Garfield School District No. Re-2,Two or more races,Students,73,
+us-co-ed-crdc,district,0806240,Garfield School District No. Re-2,White,Students suspended out of school,,Left out so that a count of 1 to 4 cannot be worked out
+us-co-ed-crdc,district,0806240,Garfield School District No. Re-2,White,Suspension rate (%),,Left out so that a count of 1 to 4 cannot be worked out
+us-co-ed-crdc,district,0806240,Garfield School District No. Re-2,Two or more races,Students,,Left out so that a count of 1 to 4 cannot be worked out
 us-co-ed-crdc,district,0806240,Garfield School District No. Re-2,Two or more races,Students suspended out of school,0,
-us-co-ed-crdc,district,0806240,Garfield School District No. Re-2,Two or more races,Suspension rate (%),0.0,
+us-co-ed-crdc,district,0806240,Garfield School District No. Re-2,Two or more races,Suspension rate (%),,Left out so that a count of 1 to 4 cannot be worked out
 us-co-ed-crdc,district,0804740,Genoa-Hugo School District No. C-113,All students,Students,205,
 us-co-ed-crdc,district,0804740,Genoa-Hugo School District No. C-113,All students,Students suspended out of school,,1 to 4 students: exact count left out to protect them
 us-co-ed-crdc,district,0804740,Genoa-Hugo School District No. C-113,All students,Suspension rate (%),,1 to 4 students: exact count left out to protect them
@@ -1313,7 +1313,7 @@ us-co-ed-crdc,district,0804230,Gilpin County School District No. Re-1,Black or A
 us-co-ed-crdc,district,0804230,Gilpin County School District No. Re-1,White,Students,286,
 us-co-ed-crdc,district,0804230,Gilpin County School District No. Re-1,White,Students suspended out of school,,1 to 4 students: exact count left out to protect them
 us-co-ed-crdc,district,0804230,Gilpin County School District No. Re-1,White,Suspension rate (%),,1 to 4 students: exact count left out to protect them
-us-co-ed-crdc,district,0804230,Gilpin County School District No. Re-1,Two or more races,Students,25,
+us-co-ed-crdc,district,0804230,Gilpin County School District No. Re-1,Two or more races,Students,,Left out so that a count of 1 to 4 cannot be worked out
 us-co-ed-crdc,district,0804230,Gilpin County School District No. Re-1,Two or more races,Students suspended out of school,0,
 us-co-ed-crdc,district,0804230,Gilpin County School District No. Re-1,Two or more races,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
 us-co-ed-crdc,district,0804290,Granada School District No. Re-1,All students,Students,189,
@@ -1353,8 +1353,8 @@ us-co-ed-crdc,district,0804380,Grand Valley School District No. 16 in the county
 us-co-ed-crdc,district,0804380,Grand Valley School District No. 16 in the county of Garfi,Black or African American,Students suspended out of school,0,
 us-co-ed-crdc,district,0804380,Grand Valley School District No. 16 in the county of Garfi,Black or African American,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
 us-co-ed-crdc,district,0804380,Grand Valley School District No. 16 in the county of Garfi,White,Students,574,
-us-co-ed-crdc,district,0804380,Grand Valley School District No. 16 in the county of Garfi,White,Students suspended out of school,47,
-us-co-ed-crdc,district,0804380,Grand Valley School District No. 16 in the county of Garfi,White,Suspension rate (%),8.2,
+us-co-ed-crdc,district,0804380,Grand Valley School District No. 16 in the county of Garfi,White,Students suspended out of school,,Left out so that a count of 1 to 4 cannot be worked out
+us-co-ed-crdc,district,0804380,Grand Valley School District No. 16 in the county of Garfi,White,Suspension rate (%),,Left out so that a count of 1 to 4 cannot be worked out
 us-co-ed-crdc,district,0804380,Grand Valley School District No. 16 in the county of Garfi,Two or more races,Students,30,
 us-co-ed-crdc,district,0804380,Grand Valley School District No. 16 in the county of Garfi,Two or more races,Students suspended out of school,,1 to 4 students: exact count left out to protect them
 us-co-ed-crdc,district,0804380,Grand Valley School District No. 16 in the county of Garfi,Two or more races,Suspension rate (%),,1 to 4 students: exact count left out to protect them
@@ -1403,9 +1403,9 @@ us-co-ed-crdc,district,0804470,Gunnison Watershed School District Re1J,Black or 
 us-co-ed-crdc,district,0804470,Gunnison Watershed School District Re1J,White,Students,1506,
 us-co-ed-crdc,district,0804470,Gunnison Watershed School District Re1J,White,Students suspended out of school,38,
 us-co-ed-crdc,district,0804470,Gunnison Watershed School District Re1J,White,Suspension rate (%),2.5,
-us-co-ed-crdc,district,0804470,Gunnison Watershed School District Re1J,Two or more races,Students,47,
+us-co-ed-crdc,district,0804470,Gunnison Watershed School District Re1J,Two or more races,Students,,Left out so that a count of 1 to 4 cannot be worked out
 us-co-ed-crdc,district,0804470,Gunnison Watershed School District Re1J,Two or more races,Students suspended out of school,0,
-us-co-ed-crdc,district,0804470,Gunnison Watershed School District Re1J,Two or more races,Suspension rate (%),0.0,
+us-co-ed-crdc,district,0804470,Gunnison Watershed School District Re1J,Two or more races,Suspension rate (%),,Left out so that a count of 1 to 4 cannot be worked out
 us-co-ed-crdc,district,0804500,Hanover School District No. 28 in the county of El Paso an,All students,Students,254,
 us-co-ed-crdc,district,0804500,Hanover School District No. 28 in the county of El Paso an,All students,Students suspended out of school,7,
 us-co-ed-crdc,district,0804500,Hanover School District No. 28 in the county of El Paso an,All students,Suspension rate (%),2.8,
@@ -1449,8 +1449,8 @@ us-co-ed-crdc,district,0804530,Harrison School District No. 2 in the county of E
 us-co-ed-crdc,district,0804530,Harrison School District No. 2 in the county of El Paso an,White,Students suspended out of school,136,
 us-co-ed-crdc,district,0804530,Harrison School District No. 2 in the county of El Paso an,White,Suspension rate (%),4.4,
 us-co-ed-crdc,district,0804530,Harrison School District No. 2 in the county of El Paso an,Two or more races,Students,1008,
-us-co-ed-crdc,district,0804530,Harrison School District No. 2 in the county of El Paso an,Two or more races,Students suspended out of school,71,
-us-co-ed-crdc,district,0804530,Harrison School District No. 2 in the county of El Paso an,Two or more races,Suspension rate (%),7.0,
+us-co-ed-crdc,district,0804530,Harrison School District No. 2 in the county of El Paso an,Two or more races,Students suspended out of school,,Left out so that a count of 1 to 4 cannot be worked out
+us-co-ed-crdc,district,0804530,Harrison School District No. 2 in the county of El Paso an,Two or more races,Suspension rate (%),,Left out so that a count of 1 to 4 cannot be worked out
 us-co-ed-crdc,district,0804560,Haxtun School District No. Re-2J,All students,Students,280,
 us-co-ed-crdc,district,0804560,Haxtun School District No. Re-2J,All students,Students suspended out of school,,1 to 4 students: exact count left out to protect them
 us-co-ed-crdc,district,0804560,Haxtun School District No. Re-2J,All students,Suspension rate (%),,1 to 4 students: exact count left out to protect them
@@ -1487,7 +1487,7 @@ us-co-ed-crdc,district,0804590,Hayden School District No. Re 1,Black or African 
 us-co-ed-crdc,district,0804590,Hayden School District No. Re 1,White,Students,337,
 us-co-ed-crdc,district,0804590,Hayden School District No. Re 1,White,Students suspended out of school,,1 to 4 students: exact count left out to protect them
 us-co-ed-crdc,district,0804590,Hayden School District No. Re 1,White,Suspension rate (%),,1 to 4 students: exact count left out to protect them
-us-co-ed-crdc,district,0804590,Hayden School District No. Re 1,Two or more races,Students,6,
+us-co-ed-crdc,district,0804590,Hayden School District No. Re 1,Two or more races,Students,,Left out so that a count of 1 to 4 cannot be worked out
 us-co-ed-crdc,district,0804590,Hayden School District No. Re 1,Two or more races,Students suspended out of school,0,
 us-co-ed-crdc,district,0804590,Hayden School District No. Re 1,Two or more races,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
 us-co-ed-crdc,district,0806510,Hi-Plains R-23,All students,Students,110,
@@ -1536,9 +1536,9 @@ us-co-ed-crdc,district,0804650,Hoehne Reorganized School District No. 3,Asian,St
 us-co-ed-crdc,district,0804650,Hoehne Reorganized School District No. 3,Asian,Students suspended out of school,0,
 us-co-ed-crdc,district,0804650,Hoehne Reorganized School District No. 3,Asian,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
 us-co-ed-crdc,district,0804650,Hoehne Reorganized School District No. 3,White,Students,111,
-us-co-ed-crdc,district,0804650,Hoehne Reorganized School District No. 3,White,Students suspended out of school,5,
-us-co-ed-crdc,district,0804650,Hoehne Reorganized School District No. 3,White,Suspension rate (%),4.5,
-us-co-ed-crdc,district,0804650,Hoehne Reorganized School District No. 3,Two or more races,Students,7,
+us-co-ed-crdc,district,0804650,Hoehne Reorganized School District No. 3,White,Students suspended out of school,,Left out so that a count of 1 to 4 cannot be worked out
+us-co-ed-crdc,district,0804650,Hoehne Reorganized School District No. 3,White,Suspension rate (%),,Left out so that a count of 1 to 4 cannot be worked out
+us-co-ed-crdc,district,0804650,Hoehne Reorganized School District No. 3,Two or more races,Students,,Left out so that a count of 1 to 4 cannot be worked out
 us-co-ed-crdc,district,0804650,Hoehne Reorganized School District No. 3,Two or more races,Students suspended out of school,,1 to 4 students: exact count left out to protect them
 us-co-ed-crdc,district,0804650,Hoehne Reorganized School District No. 3,Two or more races,Suspension rate (%),,1 to 4 students: exact count left out to protect them
 us-co-ed-crdc,district,0804680,Holly School District No. Re-3,All students,Students,246,
@@ -1550,7 +1550,7 @@ us-co-ed-crdc,district,0804680,Holly School District No. Re-3,Hispanic or Latino
 us-co-ed-crdc,district,0804680,Holly School District No. Re-3,Asian,Students,,1 to 4 students: exact count left out to protect them
 us-co-ed-crdc,district,0804680,Holly School District No. Re-3,Asian,Students suspended out of school,0,
 us-co-ed-crdc,district,0804680,Holly School District No. Re-3,Asian,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
-us-co-ed-crdc,district,0804680,Holly School District No. Re-3,White,Students,100,
+us-co-ed-crdc,district,0804680,Holly School District No. Re-3,White,Students,,Left out so that a count of 1 to 4 cannot be worked out
 us-co-ed-crdc,district,0804680,Holly School District No. Re-3,White,Students suspended out of school,,1 to 4 students: exact count left out to protect them
 us-co-ed-crdc,district,0804680,Holly School District No. Re-3,White,Suspension rate (%),,1 to 4 students: exact count left out to protect them
 us-co-ed-crdc,district,0804710,Holyoke School District No. Re-1J,All students,Students,531,
@@ -1604,9 +1604,9 @@ us-co-ed-crdc,district,0800018,Idalia RJ-3 School District,All students,Suspensi
 us-co-ed-crdc,district,0800018,Idalia RJ-3 School District,Hispanic or Latino,Students,31,
 us-co-ed-crdc,district,0800018,Idalia RJ-3 School District,Hispanic or Latino,Students suspended out of school,,1 to 4 students: exact count left out to protect them
 us-co-ed-crdc,district,0800018,Idalia RJ-3 School District,Hispanic or Latino,Suspension rate (%),,1 to 4 students: exact count left out to protect them
-us-co-ed-crdc,district,0800018,Idalia RJ-3 School District,White,Students,115,
+us-co-ed-crdc,district,0800018,Idalia RJ-3 School District,White,Students,,Left out so that a count of 1 to 4 cannot be worked out
 us-co-ed-crdc,district,0800018,Idalia RJ-3 School District,White,Students suspended out of school,0,
-us-co-ed-crdc,district,0800018,Idalia RJ-3 School District,White,Suspension rate (%),0.0,
+us-co-ed-crdc,district,0800018,Idalia RJ-3 School District,White,Suspension rate (%),,Left out so that a count of 1 to 4 cannot be worked out
 us-co-ed-crdc,district,0800018,Idalia RJ-3 School District,Two or more races,Students,,1 to 4 students: exact count left out to protect them
 us-co-ed-crdc,district,0800018,Idalia RJ-3 School District,Two or more races,Students suspended out of school,0,
 us-co-ed-crdc,district,0800018,Idalia RJ-3 School District,Two or more races,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
@@ -1626,9 +1626,9 @@ us-co-ed-crdc,district,0804770,Ignacio School District No. 11Jt,Native Hawaiian 
 us-co-ed-crdc,district,0804770,Ignacio School District No. 11Jt,Native Hawaiian or Other Pacific Islander,Students suspended out of school,0,
 us-co-ed-crdc,district,0804770,Ignacio School District No. 11Jt,Native Hawaiian or Other Pacific Islander,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
 us-co-ed-crdc,district,0804770,Ignacio School District No. 11Jt,White,Students,179,
-us-co-ed-crdc,district,0804770,Ignacio School District No. 11Jt,White,Students suspended out of school,12,
-us-co-ed-crdc,district,0804770,Ignacio School District No. 11Jt,White,Suspension rate (%),6.7,
-us-co-ed-crdc,district,0804770,Ignacio School District No. 11Jt,Two or more races,Students,31,
+us-co-ed-crdc,district,0804770,Ignacio School District No. 11Jt,White,Students suspended out of school,,Left out so that a count of 1 to 4 cannot be worked out
+us-co-ed-crdc,district,0804770,Ignacio School District No. 11Jt,White,Suspension rate (%),,Left out so that a count of 1 to 4 cannot be worked out
+us-co-ed-crdc,district,0804770,Ignacio School District No. 11Jt,Two or more races,Students,,Left out so that a count of 1 to 4 cannot be worked out
 us-co-ed-crdc,district,0804770,Ignacio School District No. 11Jt,Two or more races,Students suspended out of school,,1 to 4 students: exact count left out to protect them
 us-co-ed-crdc,district,0804770,Ignacio School District No. 11Jt,Two or more races,Suspension rate (%),,1 to 4 students: exact count left out to protect them
 us-co-ed-crdc,district,0804800,Jefferson County School District No. R-1,All students,Students,73613,
@@ -1691,7 +1691,7 @@ us-co-ed-crdc,district,0804980,Kim Reorganized School District No. 88,All studen
 us-co-ed-crdc,district,0804980,Kim Reorganized School District No. 88,Hispanic or Latino,Students,9,
 us-co-ed-crdc,district,0804980,Kim Reorganized School District No. 88,Hispanic or Latino,Students suspended out of school,0,
 us-co-ed-crdc,district,0804980,Kim Reorganized School District No. 88,Hispanic or Latino,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
-us-co-ed-crdc,district,0804980,Kim Reorganized School District No. 88,White,Students,15,
+us-co-ed-crdc,district,0804980,Kim Reorganized School District No. 88,White,Students,,Left out so that a count of 1 to 4 cannot be worked out
 us-co-ed-crdc,district,0804980,Kim Reorganized School District No. 88,White,Students suspended out of school,0,
 us-co-ed-crdc,district,0804980,Kim Reorganized School District No. 88,White,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
 us-co-ed-crdc,district,0804980,Kim Reorganized School District No. 88,Two or more races,Students,,1 to 4 students: exact count left out to protect them
@@ -1709,7 +1709,7 @@ us-co-ed-crdc,district,0803510,Kiowa County School District No. Re-1,Black or Af
 us-co-ed-crdc,district,0803510,Kiowa County School District No. Re-1,White,Students,162,
 us-co-ed-crdc,district,0803510,Kiowa County School District No. Re-1,White,Students suspended out of school,,1 to 4 students: exact count left out to protect them
 us-co-ed-crdc,district,0803510,Kiowa County School District No. Re-1,White,Suspension rate (%),,1 to 4 students: exact count left out to protect them
-us-co-ed-crdc,district,0803510,Kiowa County School District No. Re-1,Two or more races,Students,7,
+us-co-ed-crdc,district,0803510,Kiowa County School District No. Re-1,Two or more races,Students,,Left out so that a count of 1 to 4 cannot be worked out
 us-co-ed-crdc,district,0803510,Kiowa County School District No. Re-1,Two or more races,Students suspended out of school,0,
 us-co-ed-crdc,district,0803510,Kiowa County School District No. Re-1,Two or more races,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
 us-co-ed-crdc,district,0806930,Kiowa County School District No. Re-2,All students,Students,25,
@@ -1718,7 +1718,7 @@ us-co-ed-crdc,district,0806930,Kiowa County School District No. Re-2,All student
 us-co-ed-crdc,district,0806930,Kiowa County School District No. Re-2,Hispanic or Latino,Students,8,
 us-co-ed-crdc,district,0806930,Kiowa County School District No. Re-2,Hispanic or Latino,Students suspended out of school,0,
 us-co-ed-crdc,district,0806930,Kiowa County School District No. Re-2,Hispanic or Latino,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
-us-co-ed-crdc,district,0806930,Kiowa County School District No. Re-2,White,Students,16,
+us-co-ed-crdc,district,0806930,Kiowa County School District No. Re-2,White,Students,,Left out so that a count of 1 to 4 cannot be worked out
 us-co-ed-crdc,district,0806930,Kiowa County School District No. Re-2,White,Students suspended out of school,0,
 us-co-ed-crdc,district,0806930,Kiowa County School District No. Re-2,White,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
 us-co-ed-crdc,district,0806930,Kiowa County School District No. Re-2,Two or more races,Students,,1 to 4 students: exact count left out to protect them
@@ -1770,8 +1770,8 @@ us-co-ed-crdc,district,0805190,Lake County School District No. R-1,Asian,Student
 us-co-ed-crdc,district,0805190,Lake County School District No. R-1,Asian,Students suspended out of school,0,
 us-co-ed-crdc,district,0805190,Lake County School District No. R-1,Asian,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
 us-co-ed-crdc,district,0805190,Lake County School District No. R-1,White,Students,309,
-us-co-ed-crdc,district,0805190,Lake County School District No. R-1,White,Students suspended out of school,9,
-us-co-ed-crdc,district,0805190,Lake County School District No. R-1,White,Suspension rate (%),2.9,
+us-co-ed-crdc,district,0805190,Lake County School District No. R-1,White,Students suspended out of school,,Left out so that a count of 1 to 4 cannot be worked out
+us-co-ed-crdc,district,0805190,Lake County School District No. R-1,White,Suspension rate (%),,Left out so that a count of 1 to 4 cannot be worked out
 us-co-ed-crdc,district,0805190,Lake County School District No. R-1,Two or more races,Students,24,
 us-co-ed-crdc,district,0805190,Lake County School District No. R-1,Two or more races,Students suspended out of school,,1 to 4 students: exact count left out to protect them
 us-co-ed-crdc,district,0805190,Lake County School District No. R-1,Two or more races,Suspension rate (%),,1 to 4 students: exact count left out to protect them
@@ -1791,9 +1791,9 @@ us-co-ed-crdc,district,0805220,Lamar School District No. Re-2,Black or African A
 us-co-ed-crdc,district,0805220,Lamar School District No. Re-2,Black or African American,Students suspended out of school,0,
 us-co-ed-crdc,district,0805220,Lamar School District No. Re-2,Black or African American,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
 us-co-ed-crdc,district,0805220,Lamar School District No. Re-2,White,Students,477,
-us-co-ed-crdc,district,0805220,Lamar School District No. Re-2,White,Students suspended out of school,15,
-us-co-ed-crdc,district,0805220,Lamar School District No. Re-2,White,Suspension rate (%),3.1,
-us-co-ed-crdc,district,0805220,Lamar School District No. Re-2,Two or more races,Students,24,
+us-co-ed-crdc,district,0805220,Lamar School District No. Re-2,White,Students suspended out of school,,Left out so that a count of 1 to 4 cannot be worked out
+us-co-ed-crdc,district,0805220,Lamar School District No. Re-2,White,Suspension rate (%),,Left out so that a count of 1 to 4 cannot be worked out
+us-co-ed-crdc,district,0805220,Lamar School District No. Re-2,Two or more races,Students,,Left out so that a count of 1 to 4 cannot be worked out
 us-co-ed-crdc,district,0805220,Lamar School District No. Re-2,Two or more races,Students suspended out of school,,1 to 4 students: exact count left out to protect them
 us-co-ed-crdc,district,0805220,Lamar School District No. Re-2,Two or more races,Suspension rate (%),,1 to 4 students: exact count left out to protect them
 us-co-ed-crdc,district,0805250,Las Animas School District No. Re-1,All students,Students,944,
@@ -1869,9 +1869,9 @@ us-co-ed-crdc,district,0805280,Limon School District No. Re 4J,Black or African 
 us-co-ed-crdc,district,0805280,Limon School District No. Re 4J,Black or African American,Students suspended out of school,0,
 us-co-ed-crdc,district,0805280,Limon School District No. Re 4J,Black or African American,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
 us-co-ed-crdc,district,0805280,Limon School District No. Re 4J,White,Students,358,
-us-co-ed-crdc,district,0805280,Limon School District No. Re 4J,White,Students suspended out of school,9,
-us-co-ed-crdc,district,0805280,Limon School District No. Re 4J,White,Suspension rate (%),2.5,
-us-co-ed-crdc,district,0805280,Limon School District No. Re 4J,Two or more races,Students,14,
+us-co-ed-crdc,district,0805280,Limon School District No. Re 4J,White,Students suspended out of school,,Left out so that a count of 1 to 4 cannot be worked out
+us-co-ed-crdc,district,0805280,Limon School District No. Re 4J,White,Suspension rate (%),,Left out so that a count of 1 to 4 cannot be worked out
+us-co-ed-crdc,district,0805280,Limon School District No. Re 4J,Two or more races,Students,,Left out so that a count of 1 to 4 cannot be worked out
 us-co-ed-crdc,district,0805280,Limon School District No. Re 4J,Two or more races,Students suspended out of school,,1 to 4 students: exact count left out to protect them
 us-co-ed-crdc,district,0805280,Limon School District No. Re 4J,Two or more races,Suspension rate (%),,1 to 4 students: exact count left out to protect them
 us-co-ed-crdc,district,0805310,Littleton School District No. 6 in the county of Arapahoe,All students,Students,12810,
@@ -1946,9 +1946,9 @@ us-co-ed-crdc,district,0805490,Manitou Springs School District No. 14 in the cou
 us-co-ed-crdc,district,0805490,Manitou Springs School District No. 14 in the county of El,White,Students,947,
 us-co-ed-crdc,district,0805490,Manitou Springs School District No. 14 in the county of El,White,Students suspended out of school,62,
 us-co-ed-crdc,district,0805490,Manitou Springs School District No. 14 in the county of El,White,Suspension rate (%),6.5,
-us-co-ed-crdc,district,0805490,Manitou Springs School District No. 14 in the county of El,Two or more races,Students,86,
-us-co-ed-crdc,district,0805490,Manitou Springs School District No. 14 in the county of El,Two or more races,Students suspended out of school,5,
-us-co-ed-crdc,district,0805490,Manitou Springs School District No. 14 in the county of El,Two or more races,Suspension rate (%),5.8,
+us-co-ed-crdc,district,0805490,Manitou Springs School District No. 14 in the county of El,Two or more races,Students,,Left out so that a count of 1 to 4 cannot be worked out
+us-co-ed-crdc,district,0805490,Manitou Springs School District No. 14 in the county of El,Two or more races,Students suspended out of school,,Left out so that a count of 1 to 4 cannot be worked out
+us-co-ed-crdc,district,0805490,Manitou Springs School District No. 14 in the county of El,Two or more races,Suspension rate (%),,Left out so that a count of 1 to 4 cannot be worked out
 us-co-ed-crdc,district,0805520,Manzanola Joint District No. 3J of the counties of Otero a,All students,Students,180,
 us-co-ed-crdc,district,0805520,Manzanola Joint District No. 3J of the counties of Otero a,All students,Students suspended out of school,0,
 us-co-ed-crdc,district,0805520,Manzanola Joint District No. 3J of the counties of Otero a,All students,Suspension rate (%),0.0,
@@ -1964,7 +1964,7 @@ us-co-ed-crdc,district,0805520,Manzanola Joint District No. 3J of the counties o
 us-co-ed-crdc,district,0805520,Manzanola Joint District No. 3J of the counties of Otero a,White,Students,112,
 us-co-ed-crdc,district,0805520,Manzanola Joint District No. 3J of the counties of Otero a,White,Students suspended out of school,0,
 us-co-ed-crdc,district,0805520,Manzanola Joint District No. 3J of the counties of Otero a,White,Suspension rate (%),0.0,
-us-co-ed-crdc,district,0805520,Manzanola Joint District No. 3J of the counties of Otero a,Two or more races,Students,11,
+us-co-ed-crdc,district,0805520,Manzanola Joint District No. 3J of the counties of Otero a,Two or more races,Students,,Left out so that a count of 1 to 4 cannot be worked out
 us-co-ed-crdc,district,0805520,Manzanola Joint District No. 3J of the counties of Otero a,Two or more races,Students suspended out of school,0,
 us-co-ed-crdc,district,0805520,Manzanola Joint District No. 3J of the counties of Otero a,Two or more races,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
 us-co-ed-crdc,district,0805550,Mapleton School District No. 1 in the county of Adams & St,All students,Students,6521,
@@ -1989,8 +1989,8 @@ us-co-ed-crdc,district,0805550,Mapleton School District No. 1 in the county of A
 us-co-ed-crdc,district,0805550,Mapleton School District No. 1 in the county of Adams & St,White,Students suspended out of school,87,
 us-co-ed-crdc,district,0805550,Mapleton School District No. 1 in the county of Adams & St,White,Suspension rate (%),10.2,
 us-co-ed-crdc,district,0805550,Mapleton School District No. 1 in the county of Adams & St,Two or more races,Students,133,
-us-co-ed-crdc,district,0805550,Mapleton School District No. 1 in the county of Adams & St,Two or more races,Students suspended out of school,14,
-us-co-ed-crdc,district,0805550,Mapleton School District No. 1 in the county of Adams & St,Two or more races,Suspension rate (%),10.5,
+us-co-ed-crdc,district,0805550,Mapleton School District No. 1 in the county of Adams & St,Two or more races,Students suspended out of school,,Left out so that a count of 1 to 4 cannot be worked out
+us-co-ed-crdc,district,0805550,Mapleton School District No. 1 in the county of Adams & St,Two or more races,Suspension rate (%),,Left out so that a count of 1 to 4 cannot be worked out
 us-co-ed-crdc,district,0805580,McClave School District No. Re-2,All students,Students,224,
 us-co-ed-crdc,district,0805580,McClave School District No. Re-2,All students,Students suspended out of school,,1 to 4 students: exact count left out to protect them
 us-co-ed-crdc,district,0805580,McClave School District No. Re-2,All students,Suspension rate (%),,1 to 4 students: exact count left out to protect them
@@ -2000,7 +2000,7 @@ us-co-ed-crdc,district,0805580,McClave School District No. Re-2,Hispanic or Lati
 us-co-ed-crdc,district,0805580,McClave School District No. Re-2,Black or African American,Students,,1 to 4 students: exact count left out to protect them
 us-co-ed-crdc,district,0805580,McClave School District No. Re-2,Black or African American,Students suspended out of school,0,
 us-co-ed-crdc,district,0805580,McClave School District No. Re-2,Black or African American,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
-us-co-ed-crdc,district,0805580,McClave School District No. Re-2,White,Students,173,
+us-co-ed-crdc,district,0805580,McClave School District No. Re-2,White,Students,,Left out so that a count of 1 to 4 cannot be worked out
 us-co-ed-crdc,district,0805580,McClave School District No. Re-2,White,Students suspended out of school,,1 to 4 students: exact count left out to protect them
 us-co-ed-crdc,district,0805580,McClave School District No. Re-2,White,Suspension rate (%),,1 to 4 students: exact count left out to protect them
 us-co-ed-crdc,district,0805610,Meeker School District Re1,All students,Students,682,
@@ -2016,8 +2016,8 @@ us-co-ed-crdc,district,0805610,Meeker School District Re1,Black or African Ameri
 us-co-ed-crdc,district,0805610,Meeker School District Re1,Black or African American,Students suspended out of school,0,
 us-co-ed-crdc,district,0805610,Meeker School District Re1,Black or African American,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
 us-co-ed-crdc,district,0805610,Meeker School District Re1,White,Students,558,
-us-co-ed-crdc,district,0805610,Meeker School District Re1,White,Students suspended out of school,28,
-us-co-ed-crdc,district,0805610,Meeker School District Re1,White,Suspension rate (%),5.0,
+us-co-ed-crdc,district,0805610,Meeker School District Re1,White,Students suspended out of school,,Left out so that a count of 1 to 4 cannot be worked out
+us-co-ed-crdc,district,0805610,Meeker School District Re1,White,Suspension rate (%),,Left out so that a count of 1 to 4 cannot be worked out
 us-co-ed-crdc,district,0805610,Meeker School District Re1,Two or more races,Students,14,
 us-co-ed-crdc,district,0805610,Meeker School District Re1,Two or more races,Students suspended out of school,0,
 us-co-ed-crdc,district,0805610,Meeker School District Re1,Two or more races,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
@@ -2043,8 +2043,8 @@ us-co-ed-crdc,district,0804350,Mesa County Valley School District No. 51,White,S
 us-co-ed-crdc,district,0804350,Mesa County Valley School District No. 51,White,Students suspended out of school,913,
 us-co-ed-crdc,district,0804350,Mesa County Valley School District No. 51,White,Suspension rate (%),6.7,
 us-co-ed-crdc,district,0804350,Mesa County Valley School District No. 51,Two or more races,Students,706,
-us-co-ed-crdc,district,0804350,Mesa County Valley School District No. 51,Two or more races,Students suspended out of school,61,
-us-co-ed-crdc,district,0804350,Mesa County Valley School District No. 51,Two or more races,Suspension rate (%),8.6,
+us-co-ed-crdc,district,0804350,Mesa County Valley School District No. 51,Two or more races,Students suspended out of school,,Left out so that a count of 1 to 4 cannot be worked out
+us-co-ed-crdc,district,0804350,Mesa County Valley School District No. 51,Two or more races,Suspension rate (%),,Left out so that a count of 1 to 4 cannot be worked out
 us-co-ed-crdc,district,0805670,Miami-Yoder Joint District No. 60 of the counties of El Pas,All students,Students,374,
 us-co-ed-crdc,district,0805670,Miami-Yoder Joint District No. 60 of the counties of El Pas,All students,Students suspended out of school,9,
 us-co-ed-crdc,district,0805670,Miami-Yoder Joint District No. 60 of the counties of El Pas,All students,Suspension rate (%),2.4,
@@ -2075,9 +2075,9 @@ us-co-ed-crdc,district,0805730,Moffat County School District RE: No. 1,Black or 
 us-co-ed-crdc,district,0805730,Moffat County School District RE: No. 1,White,Students,1212,
 us-co-ed-crdc,district,0805730,Moffat County School District RE: No. 1,White,Students suspended out of school,69,
 us-co-ed-crdc,district,0805730,Moffat County School District RE: No. 1,White,Suspension rate (%),5.7,
-us-co-ed-crdc,district,0805730,Moffat County School District RE: No. 1,Two or more races,Students,38,
+us-co-ed-crdc,district,0805730,Moffat County School District RE: No. 1,Two or more races,Students,,Left out so that a count of 1 to 4 cannot be worked out
 us-co-ed-crdc,district,0805730,Moffat County School District RE: No. 1,Two or more races,Students suspended out of school,7,
-us-co-ed-crdc,district,0805730,Moffat County School District RE: No. 1,Two or more races,Suspension rate (%),18.4,
+us-co-ed-crdc,district,0805730,Moffat County School District RE: No. 1,Two or more races,Suspension rate (%),,Left out so that a count of 1 to 4 cannot be worked out
 us-co-ed-crdc,district,0805700,Moffat School District No. 2 in the county of Saguache and,All students,Students,182,
 us-co-ed-crdc,district,0805700,Moffat School District No. 2 in the county of Saguache and,All students,Students suspended out of school,5,
 us-co-ed-crdc,district,0805700,Moffat School District No. 2 in the county of Saguache and,All students,Suspension rate (%),2.7,
@@ -2093,7 +2093,7 @@ us-co-ed-crdc,district,0805700,Moffat School District No. 2 in the county of Sag
 us-co-ed-crdc,district,0805700,Moffat School District No. 2 in the county of Saguache and,White,Students,136,
 us-co-ed-crdc,district,0805700,Moffat School District No. 2 in the county of Saguache and,White,Students suspended out of school,5,
 us-co-ed-crdc,district,0805700,Moffat School District No. 2 in the county of Saguache and,White,Suspension rate (%),3.7,
-us-co-ed-crdc,district,0805700,Moffat School District No. 2 in the county of Saguache and,Two or more races,Students,12,
+us-co-ed-crdc,district,0805700,Moffat School District No. 2 in the county of Saguache and,Two or more races,Students,,Left out so that a count of 1 to 4 cannot be worked out
 us-co-ed-crdc,district,0805700,Moffat School District No. 2 in the county of Saguache and,Two or more races,Students suspended out of school,0,
 us-co-ed-crdc,district,0805700,Moffat School District No. 2 in the county of Saguache and,Two or more races,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
 us-co-ed-crdc,district,0805760,Monte Vista School District No. C-8,All students,Students,958,
@@ -2175,8 +2175,8 @@ us-co-ed-crdc,district,0806300,Mountain Valley School District No. Re 1,Black or
 us-co-ed-crdc,district,0806300,Mountain Valley School District No. Re 1,Black or African American,Students suspended out of school,0,
 us-co-ed-crdc,district,0806300,Mountain Valley School District No. Re 1,Black or African American,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
 us-co-ed-crdc,district,0806300,Mountain Valley School District No. Re 1,White,Students,84,
-us-co-ed-crdc,district,0806300,Mountain Valley School District No. Re 1,White,Students suspended out of school,16,
-us-co-ed-crdc,district,0806300,Mountain Valley School District No. Re 1,White,Suspension rate (%),19.0,
+us-co-ed-crdc,district,0806300,Mountain Valley School District No. Re 1,White,Students suspended out of school,,Left out so that a count of 1 to 4 cannot be worked out
+us-co-ed-crdc,district,0806300,Mountain Valley School District No. Re 1,White,Suspension rate (%),,Left out so that a count of 1 to 4 cannot be worked out
 us-co-ed-crdc,district,0806300,Mountain Valley School District No. Re 1,Two or more races,Students,8,
 us-co-ed-crdc,district,0806300,Mountain Valley School District No. Re 1,Two or more races,Students suspended out of school,0,
 us-co-ed-crdc,district,0806300,Mountain Valley School District No. Re 1,Two or more races,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
@@ -2186,7 +2186,7 @@ us-co-ed-crdc,district,0807050,North Park School District R-1,All students,Suspe
 us-co-ed-crdc,district,0807050,North Park School District R-1,Hispanic or Latino,Students,24,
 us-co-ed-crdc,district,0807050,North Park School District R-1,Hispanic or Latino,Students suspended out of school,0,
 us-co-ed-crdc,district,0807050,North Park School District R-1,Hispanic or Latino,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
-us-co-ed-crdc,district,0807050,North Park School District R-1,White,Students,115,
+us-co-ed-crdc,district,0807050,North Park School District R-1,White,Students,,Left out so that a count of 1 to 4 cannot be worked out
 us-co-ed-crdc,district,0807050,North Park School District R-1,White,Students suspended out of school,,1 to 4 students: exact count left out to protect them
 us-co-ed-crdc,district,0807050,North Park School District R-1,White,Suspension rate (%),,1 to 4 students: exact count left out to protect them
 us-co-ed-crdc,district,0807050,North Park School District R-1,Two or more races,Students,,1 to 4 students: exact count left out to protect them
@@ -2207,7 +2207,7 @@ us-co-ed-crdc,district,0805880,Norwood School District No. R-2J,Asian,Suspension
 us-co-ed-crdc,district,0805880,Norwood School District No. R-2J,White,Students,138,
 us-co-ed-crdc,district,0805880,Norwood School District No. R-2J,White,Students suspended out of school,,1 to 4 students: exact count left out to protect them
 us-co-ed-crdc,district,0805880,Norwood School District No. R-2J,White,Suspension rate (%),,1 to 4 students: exact count left out to protect them
-us-co-ed-crdc,district,0805880,Norwood School District No. R-2J,Two or more races,Students,9,
+us-co-ed-crdc,district,0805880,Norwood School District No. R-2J,Two or more races,Students,,Left out so that a count of 1 to 4 cannot be worked out
 us-co-ed-crdc,district,0805880,Norwood School District No. R-2J,Two or more races,Students suspended out of school,0,
 us-co-ed-crdc,district,0805880,Norwood School District No. R-2J,Two or more races,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
 us-co-ed-crdc,district,0805940,Otis School District No. R-3,All students,Students,183,
@@ -2280,8 +2280,8 @@ us-co-ed-crdc,district,0806060,Peyton School District No. 23 in the county of El
 us-co-ed-crdc,district,0806060,Peyton School District No. 23 in the county of El Paso and,Black or African American,Students suspended out of school,0,
 us-co-ed-crdc,district,0806060,Peyton School District No. 23 in the county of El Paso and,Black or African American,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
 us-co-ed-crdc,district,0806060,Peyton School District No. 23 in the county of El Paso and,White,Students,450,
-us-co-ed-crdc,district,0806060,Peyton School District No. 23 in the county of El Paso and,White,Students suspended out of school,12,
-us-co-ed-crdc,district,0806060,Peyton School District No. 23 in the county of El Paso and,White,Suspension rate (%),2.7,
+us-co-ed-crdc,district,0806060,Peyton School District No. 23 in the county of El Paso and,White,Students suspended out of school,,Left out so that a count of 1 to 4 cannot be worked out
+us-co-ed-crdc,district,0806060,Peyton School District No. 23 in the county of El Paso and,White,Suspension rate (%),,Left out so that a count of 1 to 4 cannot be worked out
 us-co-ed-crdc,district,0806060,Peyton School District No. 23 in the county of El Paso and,Two or more races,Students,35,
 us-co-ed-crdc,district,0806060,Peyton School District No. 23 in the county of El Paso and,Two or more races,Students suspended out of school,,1 to 4 students: exact count left out to protect them
 us-co-ed-crdc,district,0806060,Peyton School District No. 23 in the county of El Paso and,Two or more races,Suspension rate (%),,1 to 4 students: exact count left out to protect them
@@ -2298,9 +2298,9 @@ us-co-ed-crdc,district,0803030,Plateau Valley School District No. 50 in the coun
 us-co-ed-crdc,district,0803030,Plateau Valley School District No. 50 in the county of Mesa,Black or African American,Students suspended out of school,0,
 us-co-ed-crdc,district,0803030,Plateau Valley School District No. 50 in the county of Mesa,Black or African American,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
 us-co-ed-crdc,district,0803030,Plateau Valley School District No. 50 in the county of Mesa,White,Students,240,
-us-co-ed-crdc,district,0803030,Plateau Valley School District No. 50 in the county of Mesa,White,Students suspended out of school,5,
-us-co-ed-crdc,district,0803030,Plateau Valley School District No. 50 in the county of Mesa,White,Suspension rate (%),2.1,
-us-co-ed-crdc,district,0803030,Plateau Valley School District No. 50 in the county of Mesa,Two or more races,Students,7,
+us-co-ed-crdc,district,0803030,Plateau Valley School District No. 50 in the county of Mesa,White,Students suspended out of school,,Left out so that a count of 1 to 4 cannot be worked out
+us-co-ed-crdc,district,0803030,Plateau Valley School District No. 50 in the county of Mesa,White,Suspension rate (%),,Left out so that a count of 1 to 4 cannot be worked out
+us-co-ed-crdc,district,0803030,Plateau Valley School District No. 50 in the county of Mesa,Two or more races,Students,,Left out so that a count of 1 to 4 cannot be worked out
 us-co-ed-crdc,district,0803030,Plateau Valley School District No. 50 in the county of Mesa,Two or more races,Students suspended out of school,,1 to 4 students: exact count left out to protect them
 us-co-ed-crdc,district,0803030,Plateau Valley School District No. 50 in the county of Mesa,Two or more races,Suspension rate (%),,1 to 4 students: exact count left out to protect them
 us-co-ed-crdc,district,0802370,Platte Canyon School District No. 1 of the county of Park,All students,Students,679,
@@ -2322,8 +2322,8 @@ us-co-ed-crdc,district,0802370,Platte Canyon School District No. 1 of the county
 us-co-ed-crdc,district,0802370,Platte Canyon School District No. 1 of the county of Park,Black or African American,Students suspended out of school,0,
 us-co-ed-crdc,district,0802370,Platte Canyon School District No. 1 of the county of Park,Black or African American,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
 us-co-ed-crdc,district,0802370,Platte Canyon School District No. 1 of the county of Park,White,Students,554,
-us-co-ed-crdc,district,0802370,Platte Canyon School District No. 1 of the county of Park,White,Students suspended out of school,18,
-us-co-ed-crdc,district,0802370,Platte Canyon School District No. 1 of the county of Park,White,Suspension rate (%),3.2,
+us-co-ed-crdc,district,0802370,Platte Canyon School District No. 1 of the county of Park,White,Students suspended out of school,,Left out so that a count of 1 to 4 cannot be worked out
+us-co-ed-crdc,district,0802370,Platte Canyon School District No. 1 of the county of Park,White,Suspension rate (%),,Left out so that a count of 1 to 4 cannot be worked out
 us-co-ed-crdc,district,0802370,Platte Canyon School District No. 1 of the county of Park,Two or more races,Students,30,
 us-co-ed-crdc,district,0802370,Platte Canyon School District No. 1 of the county of Park,Two or more races,Students suspended out of school,,1 to 4 students: exact count left out to protect them
 us-co-ed-crdc,district,0802370,Platte Canyon School District No. 1 of the county of Park,Two or more races,Suspension rate (%),,1 to 4 students: exact count left out to protect them
@@ -2349,8 +2349,8 @@ us-co-ed-crdc,district,0803990,Poudre School District R-1,White,Students,20521,
 us-co-ed-crdc,district,0803990,Poudre School District R-1,White,Students suspended out of school,549,
 us-co-ed-crdc,district,0803990,Poudre School District R-1,White,Suspension rate (%),2.7,
 us-co-ed-crdc,district,0803990,Poudre School District R-1,Two or more races,Students,1387,
-us-co-ed-crdc,district,0803990,Poudre School District R-1,Two or more races,Students suspended out of school,58,
-us-co-ed-crdc,district,0803990,Poudre School District R-1,Two or more races,Suspension rate (%),4.2,
+us-co-ed-crdc,district,0803990,Poudre School District R-1,Two or more races,Students suspended out of school,,Left out so that a count of 1 to 4 cannot be worked out
+us-co-ed-crdc,district,0803990,Poudre School District R-1,Two or more races,Suspension rate (%),,Left out so that a count of 1 to 4 cannot be worked out
 us-co-ed-crdc,district,0807260,Primero Reorganized School District No. 2,All students,Students,230,
 us-co-ed-crdc,district,0807260,Primero Reorganized School District No. 2,All students,Students suspended out of school,9,
 us-co-ed-crdc,district,0807260,Primero Reorganized School District No. 2,All students,Suspension rate (%),3.9,
@@ -2358,8 +2358,8 @@ us-co-ed-crdc,district,0807260,Primero Reorganized School District No. 2,Hispani
 us-co-ed-crdc,district,0807260,Primero Reorganized School District No. 2,Hispanic or Latino,Students suspended out of school,,1 to 4 students: exact count left out to protect them
 us-co-ed-crdc,district,0807260,Primero Reorganized School District No. 2,Hispanic or Latino,Suspension rate (%),,1 to 4 students: exact count left out to protect them
 us-co-ed-crdc,district,0807260,Primero Reorganized School District No. 2,White,Students,92,
-us-co-ed-crdc,district,0807260,Primero Reorganized School District No. 2,White,Students suspended out of school,8,
-us-co-ed-crdc,district,0807260,Primero Reorganized School District No. 2,White,Suspension rate (%),8.7,
+us-co-ed-crdc,district,0807260,Primero Reorganized School District No. 2,White,Students suspended out of school,,Left out so that a count of 1 to 4 cannot be worked out
+us-co-ed-crdc,district,0807260,Primero Reorganized School District No. 2,White,Suspension rate (%),,Left out so that a count of 1 to 4 cannot be worked out
 us-co-ed-crdc,district,0807260,Primero Reorganized School District No. 2,Two or more races,Students,8,
 us-co-ed-crdc,district,0807260,Primero Reorganized School District No. 2,Two or more races,Students suspended out of school,0,
 us-co-ed-crdc,district,0807260,Primero Reorganized School District No. 2,Two or more races,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
@@ -2468,7 +2468,7 @@ us-co-ed-crdc,district,0806210,Ridgway School District No. R-2 of the county of 
 us-co-ed-crdc,district,0806210,Ridgway School District No. R-2 of the county of Ouray a,White,Students,247,
 us-co-ed-crdc,district,0806210,Ridgway School District No. R-2 of the county of Ouray a,White,Students suspended out of school,,1 to 4 students: exact count left out to protect them
 us-co-ed-crdc,district,0806210,Ridgway School District No. R-2 of the county of Ouray a,White,Suspension rate (%),,1 to 4 students: exact count left out to protect them
-us-co-ed-crdc,district,0806210,Ridgway School District No. R-2 of the county of Ouray a,Two or more races,Students,16,
+us-co-ed-crdc,district,0806210,Ridgway School District No. R-2 of the county of Ouray a,Two or more races,Students,,Left out so that a count of 1 to 4 cannot be worked out
 us-co-ed-crdc,district,0806210,Ridgway School District No. R-2 of the county of Ouray a,Two or more races,Students suspended out of school,0,
 us-co-ed-crdc,district,0806210,Ridgway School District No. R-2 of the county of Ouray a,Two or more races,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
 us-co-ed-crdc,district,0804260,Roaring Fork School District No. Re-1,All students,Students,5600,
@@ -2490,9 +2490,9 @@ us-co-ed-crdc,district,0804260,Roaring Fork School District No. Re-1,Black or Af
 us-co-ed-crdc,district,0804260,Roaring Fork School District No. Re-1,Black or African American,Students suspended out of school,,1 to 4 students: exact count left out to protect them
 us-co-ed-crdc,district,0804260,Roaring Fork School District No. Re-1,Black or African American,Suspension rate (%),,1 to 4 students: exact count left out to protect them
 us-co-ed-crdc,district,0804260,Roaring Fork School District No. Re-1,White,Students,2257,
-us-co-ed-crdc,district,0804260,Roaring Fork School District No. Re-1,White,Students suspended out of school,45,
-us-co-ed-crdc,district,0804260,Roaring Fork School District No. Re-1,White,Suspension rate (%),2.0,
-us-co-ed-crdc,district,0804260,Roaring Fork School District No. Re-1,Two or more races,Students,122,
+us-co-ed-crdc,district,0804260,Roaring Fork School District No. Re-1,White,Students suspended out of school,,Left out so that a count of 1 to 4 cannot be worked out
+us-co-ed-crdc,district,0804260,Roaring Fork School District No. Re-1,White,Suspension rate (%),,Left out so that a count of 1 to 4 cannot be worked out
+us-co-ed-crdc,district,0804260,Roaring Fork School District No. Re-1,Two or more races,Students,,Left out so that a count of 1 to 4 cannot be worked out
 us-co-ed-crdc,district,0804260,Roaring Fork School District No. Re-1,Two or more races,Students suspended out of school,,1 to 4 students: exact count left out to protect them
 us-co-ed-crdc,district,0804260,Roaring Fork School District No. Re-1,Two or more races,Suspension rate (%),,1 to 4 students: exact count left out to protect them
 us-co-ed-crdc,district,0806270,Rocky Ford School District No. R2,All students,Students,616,
@@ -2511,8 +2511,8 @@ us-co-ed-crdc,district,0806270,Rocky Ford School District No. R2,Black or Africa
 us-co-ed-crdc,district,0806270,Rocky Ford School District No. R2,Black or African American,Students suspended out of school,,1 to 4 students: exact count left out to protect them
 us-co-ed-crdc,district,0806270,Rocky Ford School District No. R2,Black or African American,Suspension rate (%),,1 to 4 students: exact count left out to protect them
 us-co-ed-crdc,district,0806270,Rocky Ford School District No. R2,White,Students,146,
-us-co-ed-crdc,district,0806270,Rocky Ford School District No. R2,White,Students suspended out of school,12,
-us-co-ed-crdc,district,0806270,Rocky Ford School District No. R2,White,Suspension rate (%),8.2,
+us-co-ed-crdc,district,0806270,Rocky Ford School District No. R2,White,Students suspended out of school,,Left out so that a count of 1 to 4 cannot be worked out
+us-co-ed-crdc,district,0806270,Rocky Ford School District No. R2,White,Suspension rate (%),,Left out so that a count of 1 to 4 cannot be worked out
 us-co-ed-crdc,district,0806270,Rocky Ford School District No. R2,Two or more races,Students,,1 to 4 students: exact count left out to protect them
 us-co-ed-crdc,district,0806270,Rocky Ford School District No. R2,Two or more races,Students suspended out of school,0,
 us-co-ed-crdc,district,0806270,Rocky Ford School District No. R2,Two or more races,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
@@ -2538,8 +2538,8 @@ us-co-ed-crdc,district,0806330,Salida School District No. R-32,White,Students,10
 us-co-ed-crdc,district,0806330,Salida School District No. R-32,White,Students suspended out of school,33,
 us-co-ed-crdc,district,0806330,Salida School District No. R-32,White,Suspension rate (%),3.2,
 us-co-ed-crdc,district,0806330,Salida School District No. R-32,Two or more races,Students,36,
-us-co-ed-crdc,district,0806330,Salida School District No. R-32,Two or more races,Students suspended out of school,5,
-us-co-ed-crdc,district,0806330,Salida School District No. R-32,Two or more races,Suspension rate (%),13.9,
+us-co-ed-crdc,district,0806330,Salida School District No. R-32,Two or more races,Students suspended out of school,,Left out so that a count of 1 to 4 cannot be worked out
+us-co-ed-crdc,district,0806330,Salida School District No. R-32,Two or more races,Suspension rate (%),,Left out so that a count of 1 to 4 cannot be worked out
 us-co-ed-crdc,district,0899300,San Juan boces,All students,Students,45,
 us-co-ed-crdc,district,0899300,San Juan boces,All students,Students suspended out of school,0,
 us-co-ed-crdc,district,0899300,San Juan boces,All students,Suspension rate (%),0.0,
@@ -2586,9 +2586,9 @@ us-co-ed-crdc,district,0806420,Sangre de Cristo School District No. Re-22J,Black
 us-co-ed-crdc,district,0806420,Sangre de Cristo School District No. Re-22J,Black or African American,Students suspended out of school,0,
 us-co-ed-crdc,district,0806420,Sangre de Cristo School District No. Re-22J,Black or African American,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
 us-co-ed-crdc,district,0806420,Sangre de Cristo School District No. Re-22J,White,Students,220,
-us-co-ed-crdc,district,0806420,Sangre de Cristo School District No. Re-22J,White,Students suspended out of school,11,
-us-co-ed-crdc,district,0806420,Sangre de Cristo School District No. Re-22J,White,Suspension rate (%),5.0,
-us-co-ed-crdc,district,0806420,Sangre de Cristo School District No. Re-22J,Two or more races,Students,5,
+us-co-ed-crdc,district,0806420,Sangre de Cristo School District No. Re-22J,White,Students suspended out of school,,Left out so that a count of 1 to 4 cannot be worked out
+us-co-ed-crdc,district,0806420,Sangre de Cristo School District No. Re-22J,White,Suspension rate (%),,Left out so that a count of 1 to 4 cannot be worked out
+us-co-ed-crdc,district,0806420,Sangre de Cristo School District No. Re-22J,Two or more races,Students,,Left out so that a count of 1 to 4 cannot be worked out
 us-co-ed-crdc,district,0806420,Sangre de Cristo School District No. Re-22J,Two or more races,Students suspended out of school,0,
 us-co-ed-crdc,district,0806420,Sangre de Cristo School District No. Re-22J,Two or more races,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
 us-co-ed-crdc,district,0806450,Sargent School District No. Re-33J,All students,Students,297,
@@ -2604,8 +2604,8 @@ us-co-ed-crdc,district,0806450,Sargent School District No. Re-33J,Black or Afric
 us-co-ed-crdc,district,0806450,Sargent School District No. Re-33J,Black or African American,Students suspended out of school,0,
 us-co-ed-crdc,district,0806450,Sargent School District No. Re-33J,Black or African American,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
 us-co-ed-crdc,district,0806450,Sargent School District No. Re-33J,White,Students,197,
-us-co-ed-crdc,district,0806450,Sargent School District No. Re-33J,White,Students suspended out of school,6,
-us-co-ed-crdc,district,0806450,Sargent School District No. Re-33J,White,Suspension rate (%),3.0,
+us-co-ed-crdc,district,0806450,Sargent School District No. Re-33J,White,Students suspended out of school,,Left out so that a count of 1 to 4 cannot be worked out
+us-co-ed-crdc,district,0806450,Sargent School District No. Re-33J,White,Suspension rate (%),,Left out so that a count of 1 to 4 cannot be worked out
 us-co-ed-crdc,district,0806450,Sargent School District No. Re-33J,Two or more races,Students,7,
 us-co-ed-crdc,district,0806450,Sargent School District No. Re-33J,Two or more races,Students suspended out of school,0,
 us-co-ed-crdc,district,0806450,Sargent School District No. Re-33J,Two or more races,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
@@ -2631,8 +2631,8 @@ us-co-ed-crdc,district,0802580,School District 27J,White,Students,8543,
 us-co-ed-crdc,district,0802580,School District 27J,White,Students suspended out of school,428,
 us-co-ed-crdc,district,0802580,School District 27J,White,Suspension rate (%),5.0,
 us-co-ed-crdc,district,0802580,School District 27J,Two or more races,Students,900,
-us-co-ed-crdc,district,0802580,School District 27J,Two or more races,Students suspended out of school,53,
-us-co-ed-crdc,district,0802580,School District 27J,Two or more races,Suspension rate (%),5.9,
+us-co-ed-crdc,district,0802580,School District 27J,Two or more races,Students suspended out of school,,Left out so that a count of 1 to 4 cannot be worked out
+us-co-ed-crdc,district,0802580,School District 27J,Two or more races,Suspension rate (%),,Left out so that a count of 1 to 4 cannot be worked out
 us-co-ed-crdc,district,0801950,School District N. 14 in the county of Adams & State of Colo,All students,Students,5111,
 us-co-ed-crdc,district,0801950,School District N. 14 in the county of Adams & State of Colo,All students,Students suspended out of school,664,
 us-co-ed-crdc,district,0801950,School District N. 14 in the county of Adams & State of Colo,All students,Suspension rate (%),13.0,
@@ -2652,8 +2652,8 @@ us-co-ed-crdc,district,0801950,School District N. 14 in the county of Adams & St
 us-co-ed-crdc,district,0801950,School District N. 14 in the county of Adams & State of Colo,Black or African American,Students suspended out of school,22,
 us-co-ed-crdc,district,0801950,School District N. 14 in the county of Adams & State of Colo,Black or African American,Suspension rate (%),28.6,
 us-co-ed-crdc,district,0801950,School District N. 14 in the county of Adams & State of Colo,White,Students,389,
-us-co-ed-crdc,district,0801950,School District N. 14 in the county of Adams & State of Colo,White,Students suspended out of school,76,
-us-co-ed-crdc,district,0801950,School District N. 14 in the county of Adams & State of Colo,White,Suspension rate (%),19.5,
+us-co-ed-crdc,district,0801950,School District N. 14 in the county of Adams & State of Colo,White,Students suspended out of school,,Left out so that a count of 1 to 4 cannot be worked out
+us-co-ed-crdc,district,0801950,School District N. 14 in the county of Adams & State of Colo,White,Suspension rate (%),,Left out so that a count of 1 to 4 cannot be worked out
 us-co-ed-crdc,district,0801950,School District N. 14 in the county of Adams & State of Colo,Two or more races,Students,55,
 us-co-ed-crdc,district,0801950,School District N. 14 in the county of Adams & State of Colo,Two or more races,Students suspended out of school,,1 to 4 students: exact count left out to protect them
 us-co-ed-crdc,district,0801950,School District N. 14 in the county of Adams & State of Colo,Two or more races,Suspension rate (%),,1 to 4 students: exact count left out to protect them
@@ -2735,7 +2735,7 @@ us-co-ed-crdc,district,0806780,School District No. R-4 in the county of Kit Cars
 us-co-ed-crdc,district,0806780,School District No. R-4 in the county of Kit Carson and Stat,Asian,Students,,1 to 4 students: exact count left out to protect them
 us-co-ed-crdc,district,0806780,School District No. R-4 in the county of Kit Carson and Stat,Asian,Students suspended out of school,0,
 us-co-ed-crdc,district,0806780,School District No. R-4 in the county of Kit Carson and Stat,Asian,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
-us-co-ed-crdc,district,0806780,School District No. R-4 in the county of Kit Carson and Stat,White,Students,152,
+us-co-ed-crdc,district,0806780,School District No. R-4 in the county of Kit Carson and Stat,White,Students,,Left out so that a count of 1 to 4 cannot be worked out
 us-co-ed-crdc,district,0806780,School District No. R-4 in the county of Kit Carson and Stat,White,Students suspended out of school,,1 to 4 students: exact count left out to protect them
 us-co-ed-crdc,district,0806780,School District No. R-4 in the county of Kit Carson and Stat,White,Suspension rate (%),,1 to 4 students: exact count left out to protect them
 us-co-ed-crdc,district,0806690,School District No. Re-1 Valley,All students,Students,1762,
@@ -2759,9 +2759,9 @@ us-co-ed-crdc,district,0806690,School District No. Re-1 Valley,Black or African 
 us-co-ed-crdc,district,0806690,School District No. Re-1 Valley,White,Students,1177,
 us-co-ed-crdc,district,0806690,School District No. Re-1 Valley,White,Students suspended out of school,75,
 us-co-ed-crdc,district,0806690,School District No. Re-1 Valley,White,Suspension rate (%),6.4,
-us-co-ed-crdc,district,0806690,School District No. Re-1 Valley,Two or more races,Students,48,
+us-co-ed-crdc,district,0806690,School District No. Re-1 Valley,Two or more races,Students,,Left out so that a count of 1 to 4 cannot be worked out
 us-co-ed-crdc,district,0806690,School District No. Re-1 Valley,Two or more races,Students suspended out of school,5,
-us-co-ed-crdc,district,0806690,School District No. Re-1 Valley,Two or more races,Suspension rate (%),10.4,
+us-co-ed-crdc,district,0806690,School District No. Re-1 Valley,Two or more races,Suspension rate (%),,Left out so that a count of 1 to 4 cannot be worked out
 us-co-ed-crdc,district,0802550,School District No. Re-10 in the county of Weld and State o,All students,Students,157,
 us-co-ed-crdc,district,0802550,School District No. Re-10 in the county of Weld and State o,All students,Students suspended out of school,,1 to 4 students: exact count left out to protect them
 us-co-ed-crdc,district,0802550,School District No. Re-10 in the county of Weld and State o,All students,Suspension rate (%),,1 to 4 students: exact count left out to protect them
@@ -2786,18 +2786,18 @@ us-co-ed-crdc,district,0806720,School District No. Re-11 in the county of Weld a
 us-co-ed-crdc,district,0806720,School District No. Re-11 in the county of Weld and State of,Asian,Students,,1 to 4 students: exact count left out to protect them
 us-co-ed-crdc,district,0806720,School District No. Re-11 in the county of Weld and State of,Asian,Students suspended out of school,0,
 us-co-ed-crdc,district,0806720,School District No. Re-11 in the county of Weld and State of,Asian,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
-us-co-ed-crdc,district,0806720,School District No. Re-11 in the county of Weld and State of,White,Students,149,
+us-co-ed-crdc,district,0806720,School District No. Re-11 in the county of Weld and State of,White,Students,,Left out so that a count of 1 to 4 cannot be worked out
 us-co-ed-crdc,district,0806720,School District No. Re-11 in the county of Weld and State of,White,Students suspended out of school,0,
-us-co-ed-crdc,district,0806720,School District No. Re-11 in the county of Weld and State of,White,Suspension rate (%),0.0,
+us-co-ed-crdc,district,0806720,School District No. Re-11 in the county of Weld and State of,White,Suspension rate (%),,Left out so that a count of 1 to 4 cannot be worked out
 us-co-ed-crdc,district,0804440,School District No. Re-12 in the county of Weld and State of,All students,Students,60,
 us-co-ed-crdc,district,0804440,School District No. Re-12 in the county of Weld and State of,All students,Students suspended out of school,0,
 us-co-ed-crdc,district,0804440,School District No. Re-12 in the county of Weld and State of,All students,Suspension rate (%),0.0,
 us-co-ed-crdc,district,0804440,School District No. Re-12 in the county of Weld and State of,Hispanic or Latino,Students,12,
 us-co-ed-crdc,district,0804440,School District No. Re-12 in the county of Weld and State of,Hispanic or Latino,Students suspended out of school,0,
 us-co-ed-crdc,district,0804440,School District No. Re-12 in the county of Weld and State of,Hispanic or Latino,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
-us-co-ed-crdc,district,0804440,School District No. Re-12 in the county of Weld and State of,White,Students,47,
+us-co-ed-crdc,district,0804440,School District No. Re-12 in the county of Weld and State of,White,Students,,Left out so that a count of 1 to 4 cannot be worked out
 us-co-ed-crdc,district,0804440,School District No. Re-12 in the county of Weld and State of,White,Students suspended out of school,0,
-us-co-ed-crdc,district,0804440,School District No. Re-12 in the county of Weld and State of,White,Suspension rate (%),0.0,
+us-co-ed-crdc,district,0804440,School District No. Re-12 in the county of Weld and State of,White,Suspension rate (%),,Left out so that a count of 1 to 4 cannot be worked out
 us-co-ed-crdc,district,0804440,School District No. Re-12 in the county of Weld and State of,Two or more races,Students,,1 to 4 students: exact count left out to protect them
 us-co-ed-crdc,district,0804440,School District No. Re-12 in the county of Weld and State of,Two or more races,Students suspended out of school,0,
 us-co-ed-crdc,district,0804440,School District No. Re-12 in the county of Weld and State of,Two or more races,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
@@ -2834,9 +2834,9 @@ us-co-ed-crdc,district,0807140,School District No. Re-20 Weldon Valley,Hispanic 
 us-co-ed-crdc,district,0807140,School District No. Re-20 Weldon Valley,Black or African American,Students,,1 to 4 students: exact count left out to protect them
 us-co-ed-crdc,district,0807140,School District No. Re-20 Weldon Valley,Black or African American,Students suspended out of school,0,
 us-co-ed-crdc,district,0807140,School District No. Re-20 Weldon Valley,Black or African American,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
-us-co-ed-crdc,district,0807140,School District No. Re-20 Weldon Valley,White,Students,169,
-us-co-ed-crdc,district,0807140,School District No. Re-20 Weldon Valley,White,Students suspended out of school,5,
-us-co-ed-crdc,district,0807140,School District No. Re-20 Weldon Valley,White,Suspension rate (%),3.0,
+us-co-ed-crdc,district,0807140,School District No. Re-20 Weldon Valley,White,Students,,Left out so that a count of 1 to 4 cannot be worked out
+us-co-ed-crdc,district,0807140,School District No. Re-20 Weldon Valley,White,Students suspended out of school,,Left out so that a count of 1 to 4 cannot be worked out
+us-co-ed-crdc,district,0807140,School District No. Re-20 Weldon Valley,White,Suspension rate (%),,Left out so that a count of 1 to 4 cannot be worked out
 us-co-ed-crdc,district,0807140,School District No. Re-20 Weldon Valley,Two or more races,Students,,1 to 4 students: exact count left out to protect them
 us-co-ed-crdc,district,0807140,School District No. Re-20 Weldon Valley,Two or more races,Students suspended out of school,0,
 us-co-ed-crdc,district,0807140,School District No. Re-20 Weldon Valley,Two or more races,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
@@ -2859,9 +2859,9 @@ us-co-ed-crdc,district,0804050,School District No. Re-3 Fort Morgan,Black or Afr
 us-co-ed-crdc,district,0804050,School District No. Re-3 Fort Morgan,Black or African American,Students suspended out of school,5,
 us-co-ed-crdc,district,0804050,School District No. Re-3 Fort Morgan,Black or African American,Suspension rate (%),3.4,
 us-co-ed-crdc,district,0804050,School District No. Re-3 Fort Morgan,White,Students,895,
-us-co-ed-crdc,district,0804050,School District No. Re-3 Fort Morgan,White,Students suspended out of school,63,
-us-co-ed-crdc,district,0804050,School District No. Re-3 Fort Morgan,White,Suspension rate (%),7.0,
-us-co-ed-crdc,district,0804050,School District No. Re-3 Fort Morgan,Two or more races,Students,40,
+us-co-ed-crdc,district,0804050,School District No. Re-3 Fort Morgan,White,Students suspended out of school,,Left out so that a count of 1 to 4 cannot be worked out
+us-co-ed-crdc,district,0804050,School District No. Re-3 Fort Morgan,White,Suspension rate (%),,Left out so that a count of 1 to 4 cannot be worked out
+us-co-ed-crdc,district,0804050,School District No. Re-3 Fort Morgan,Two or more races,Students,,Left out so that a count of 1 to 4 cannot be worked out
 us-co-ed-crdc,district,0804050,School District No. Re-3 Fort Morgan,Two or more races,Students suspended out of school,,1 to 4 students: exact count left out to protect them
 us-co-ed-crdc,district,0804050,School District No. Re-3 Fort Morgan,Two or more races,Suspension rate (%),,1 to 4 students: exact count left out to protect them
 us-co-ed-crdc,district,0803930,School District No. Re-3 Frenchman,All students,Students,201,
@@ -2876,9 +2876,9 @@ us-co-ed-crdc,district,0803930,School District No. Re-3 Frenchman,Asian,Suspensi
 us-co-ed-crdc,district,0803930,School District No. Re-3 Frenchman,Black or African American,Students,,1 to 4 students: exact count left out to protect them
 us-co-ed-crdc,district,0803930,School District No. Re-3 Frenchman,Black or African American,Students suspended out of school,0,
 us-co-ed-crdc,district,0803930,School District No. Re-3 Frenchman,Black or African American,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
-us-co-ed-crdc,district,0803930,School District No. Re-3 Frenchman,White,Students,181,
+us-co-ed-crdc,district,0803930,School District No. Re-3 Frenchman,White,Students,,Left out so that a count of 1 to 4 cannot be worked out
 us-co-ed-crdc,district,0803930,School District No. Re-3 Frenchman,White,Students suspended out of school,0,
-us-co-ed-crdc,district,0803930,School District No. Re-3 Frenchman,White,Suspension rate (%),0.0,
+us-co-ed-crdc,district,0803930,School District No. Re-3 Frenchman,White,Suspension rate (%),,Left out so that a count of 1 to 4 cannot be worked out
 us-co-ed-crdc,district,0805640,School District No. Re-4 Buffalo,All students,Students,322,
 us-co-ed-crdc,district,0805640,School District No. Re-4 Buffalo,All students,Students suspended out of school,8,
 us-co-ed-crdc,district,0805640,School District No. Re-4 Buffalo,All students,Suspension rate (%),2.5,
@@ -2906,7 +2906,7 @@ us-co-ed-crdc,district,0806030,School District No. Re-5 Plateau,Hispanic or Lati
 us-co-ed-crdc,district,0806030,School District No. Re-5 Plateau,American Indian or Alaska Native,Students,,1 to 4 students: exact count left out to protect them
 us-co-ed-crdc,district,0806030,School District No. Re-5 Plateau,American Indian or Alaska Native,Students suspended out of school,0,
 us-co-ed-crdc,district,0806030,School District No. Re-5 Plateau,American Indian or Alaska Native,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
-us-co-ed-crdc,district,0806030,School District No. Re-5 Plateau,White,Students,168,
+us-co-ed-crdc,district,0806030,School District No. Re-5 Plateau,White,Students,,Left out so that a count of 1 to 4 cannot be worked out
 us-co-ed-crdc,district,0806030,School District No. Re-5 Plateau,White,Students suspended out of school,,1 to 4 students: exact count left out to protect them
 us-co-ed-crdc,district,0806030,School District No. Re-5 Plateau,White,Suspension rate (%),,1 to 4 students: exact count left out to protect them
 us-co-ed-crdc,district,0807290,School District No. Re-50 Wiggins,All students,Students,808,
@@ -2988,9 +2988,9 @@ us-co-ed-crdc,district,0802130,South Conejos School District No. Re10,All studen
 us-co-ed-crdc,district,0802130,South Conejos School District No. Re10,All students,Students suspended out of school,26,
 us-co-ed-crdc,district,0802130,South Conejos School District No. Re10,All students,Suspension rate (%),16.0,
 us-co-ed-crdc,district,0802130,South Conejos School District No. Re10,Hispanic or Latino,Students,150,
-us-co-ed-crdc,district,0802130,South Conejos School District No. Re10,Hispanic or Latino,Students suspended out of school,24,
-us-co-ed-crdc,district,0802130,South Conejos School District No. Re10,Hispanic or Latino,Suspension rate (%),16.0,
-us-co-ed-crdc,district,0802130,South Conejos School District No. Re10,White,Students,11,
+us-co-ed-crdc,district,0802130,South Conejos School District No. Re10,Hispanic or Latino,Students suspended out of school,,Left out so that a count of 1 to 4 cannot be worked out
+us-co-ed-crdc,district,0802130,South Conejos School District No. Re10,Hispanic or Latino,Suspension rate (%),,Left out so that a count of 1 to 4 cannot be worked out
+us-co-ed-crdc,district,0802130,South Conejos School District No. Re10,White,Students,,Left out so that a count of 1 to 4 cannot be worked out
 us-co-ed-crdc,district,0802130,South Conejos School District No. Re10,White,Students suspended out of school,,1 to 4 students: exact count left out to protect them
 us-co-ed-crdc,district,0802130,South Conejos School District No. Re10,White,Suspension rate (%),,1 to 4 students: exact count left out to protect them
 us-co-ed-crdc,district,0802130,South Conejos School District No. Re10,Two or more races,Students,,1 to 4 students: exact count left out to protect them
@@ -3012,8 +3012,8 @@ us-co-ed-crdc,district,0805910,South Routt School District No. Re 3,Native Hawai
 us-co-ed-crdc,district,0805910,South Routt School District No. Re 3,Native Hawaiian or Other Pacific Islander,Students suspended out of school,0,
 us-co-ed-crdc,district,0805910,South Routt School District No. Re 3,Native Hawaiian or Other Pacific Islander,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
 us-co-ed-crdc,district,0805910,South Routt School District No. Re 3,White,Students,262,
-us-co-ed-crdc,district,0805910,South Routt School District No. Re 3,White,Students suspended out of school,6,
-us-co-ed-crdc,district,0805910,South Routt School District No. Re 3,White,Suspension rate (%),2.3,
+us-co-ed-crdc,district,0805910,South Routt School District No. Re 3,White,Students suspended out of school,,Left out so that a count of 1 to 4 cannot be worked out
+us-co-ed-crdc,district,0805910,South Routt School District No. Re 3,White,Suspension rate (%),,Left out so that a count of 1 to 4 cannot be worked out
 us-co-ed-crdc,district,0805910,South Routt School District No. Re 3,Two or more races,Students,,1 to 4 students: exact count left out to protect them
 us-co-ed-crdc,district,0805910,South Routt School District No. Re 3,Two or more races,Students suspended out of school,0,
 us-co-ed-crdc,district,0805910,South Routt School District No. Re 3,Two or more races,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
@@ -3032,7 +3032,7 @@ us-co-ed-crdc,district,0806630,Springfield School District No. Re-4,Asian,Suspen
 us-co-ed-crdc,district,0806630,Springfield School District No. Re-4,White,Students,194,
 us-co-ed-crdc,district,0806630,Springfield School District No. Re-4,White,Students suspended out of school,16,
 us-co-ed-crdc,district,0806630,Springfield School District No. Re-4,White,Suspension rate (%),8.2,
-us-co-ed-crdc,district,0806630,Springfield School District No. Re-4,Two or more races,Students,27,
+us-co-ed-crdc,district,0806630,Springfield School District No. Re-4,Two or more races,Students,,Left out so that a count of 1 to 4 cannot be worked out
 us-co-ed-crdc,district,0806630,Springfield School District No. Re-4,Two or more races,Students suspended out of school,,1 to 4 students: exact count left out to protect them
 us-co-ed-crdc,district,0806630,Springfield School District No. Re-4,Two or more races,Suspension rate (%),,1 to 4 students: exact count left out to protect them
 us-co-ed-crdc,district,0805370,St. Vrain Valley School District No. Re1J,All students,Students,30480,
@@ -3057,8 +3057,8 @@ us-co-ed-crdc,district,0805370,St. Vrain Valley School District No. Re1J,White,S
 us-co-ed-crdc,district,0805370,St. Vrain Valley School District No. Re1J,White,Students suspended out of school,788,
 us-co-ed-crdc,district,0805370,St. Vrain Valley School District No. Re1J,White,Suspension rate (%),4.3,
 us-co-ed-crdc,district,0805370,St. Vrain Valley School District No. Re1J,Two or more races,Students,1142,
-us-co-ed-crdc,district,0805370,St. Vrain Valley School District No. Re1J,Two or more races,Students suspended out of school,61,
-us-co-ed-crdc,district,0805370,St. Vrain Valley School District No. Re1J,Two or more races,Suspension rate (%),5.3,
+us-co-ed-crdc,district,0805370,St. Vrain Valley School District No. Re1J,Two or more races,Students suspended out of school,,Left out so that a count of 1 to 4 cannot be worked out
+us-co-ed-crdc,district,0805370,St. Vrain Valley School District No. Re1J,Two or more races,Suspension rate (%),,Left out so that a count of 1 to 4 cannot be worked out
 us-co-ed-crdc,district,0800020,State Charter School Institute,All students,Students,19236,
 us-co-ed-crdc,district,0800020,State Charter School Institute,All students,Students suspended out of school,958,
 us-co-ed-crdc,district,0800020,State Charter School Institute,All students,Suspension rate (%),5.0,
@@ -3081,8 +3081,8 @@ us-co-ed-crdc,district,0800020,State Charter School Institute,White,Students,969
 us-co-ed-crdc,district,0800020,State Charter School Institute,White,Students suspended out of school,314,
 us-co-ed-crdc,district,0800020,State Charter School Institute,White,Suspension rate (%),3.2,
 us-co-ed-crdc,district,0800020,State Charter School Institute,Two or more races,Students,882,
-us-co-ed-crdc,district,0800020,State Charter School Institute,Two or more races,Students suspended out of school,39,
-us-co-ed-crdc,district,0800020,State Charter School Institute,Two or more races,Suspension rate (%),4.4,
+us-co-ed-crdc,district,0800020,State Charter School Institute,Two or more races,Students suspended out of school,,Left out so that a count of 1 to 4 cannot be worked out
+us-co-ed-crdc,district,0800020,State Charter School Institute,Two or more races,Suspension rate (%),,Left out so that a count of 1 to 4 cannot be worked out
 us-co-ed-crdc,district,0806660,Steamboat Springs School District No. Re 2,All students,Students,2521,
 us-co-ed-crdc,district,0806660,Steamboat Springs School District No. Re 2,All students,Students suspended out of school,28,
 us-co-ed-crdc,district,0806660,Steamboat Springs School District No. Re 2,All students,Suspension rate (%),1.1,
@@ -3102,9 +3102,9 @@ us-co-ed-crdc,district,0806660,Steamboat Springs School District No. Re 2,Black 
 us-co-ed-crdc,district,0806660,Steamboat Springs School District No. Re 2,Black or African American,Students suspended out of school,,1 to 4 students: exact count left out to protect them
 us-co-ed-crdc,district,0806660,Steamboat Springs School District No. Re 2,Black or African American,Suspension rate (%),,1 to 4 students: exact count left out to protect them
 us-co-ed-crdc,district,0806660,Steamboat Springs School District No. Re 2,White,Students,1981,
-us-co-ed-crdc,district,0806660,Steamboat Springs School District No. Re 2,White,Students suspended out of school,17,
-us-co-ed-crdc,district,0806660,Steamboat Springs School District No. Re 2,White,Suspension rate (%),0.9,
-us-co-ed-crdc,district,0806660,Steamboat Springs School District No. Re 2,Two or more races,Students,62,
+us-co-ed-crdc,district,0806660,Steamboat Springs School District No. Re 2,White,Students suspended out of school,,Left out so that a count of 1 to 4 cannot be worked out
+us-co-ed-crdc,district,0806660,Steamboat Springs School District No. Re 2,White,Suspension rate (%),,Left out so that a count of 1 to 4 cannot be worked out
+us-co-ed-crdc,district,0806660,Steamboat Springs School District No. Re 2,Two or more races,Students,,Left out so that a count of 1 to 4 cannot be worked out
 us-co-ed-crdc,district,0806660,Steamboat Springs School District No. Re 2,Two or more races,Students suspended out of school,,1 to 4 students: exact count left out to protect them
 us-co-ed-crdc,district,0806660,Steamboat Springs School District No. Re 2,Two or more races,Suspension rate (%),,1 to 4 students: exact count left out to protect them
 us-co-ed-crdc,district,0806750,Strasburg School District 31J,All students,Students,1101,
@@ -3128,7 +3128,7 @@ us-co-ed-crdc,district,0806750,Strasburg School District 31J,Black or African Am
 us-co-ed-crdc,district,0806750,Strasburg School District 31J,White,Students,636,
 us-co-ed-crdc,district,0806750,Strasburg School District 31J,White,Students suspended out of school,24,
 us-co-ed-crdc,district,0806750,Strasburg School District 31J,White,Suspension rate (%),3.8,
-us-co-ed-crdc,district,0806750,Strasburg School District 31J,Two or more races,Students,45,
+us-co-ed-crdc,district,0806750,Strasburg School District 31J,Two or more races,Students,,Left out so that a count of 1 to 4 cannot be worked out
 us-co-ed-crdc,district,0806750,Strasburg School District 31J,Two or more races,Students suspended out of school,,1 to 4 students: exact count left out to protect them
 us-co-ed-crdc,district,0806750,Strasburg School District 31J,Two or more races,Suspension rate (%),,1 to 4 students: exact count left out to protect them
 us-co-ed-crdc,district,0806810,Summit School District No. Re 1,All students,Students,3424,
@@ -3186,8 +3186,8 @@ us-co-ed-crdc,district,0806870,Telluride School District No. R-1,Black or Africa
 us-co-ed-crdc,district,0806870,Telluride School District No. R-1,Black or African American,Students suspended out of school,0,
 us-co-ed-crdc,district,0806870,Telluride School District No. R-1,Black or African American,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
 us-co-ed-crdc,district,0806870,Telluride School District No. R-1,White,Students,613,
-us-co-ed-crdc,district,0806870,Telluride School District No. R-1,White,Students suspended out of school,9,
-us-co-ed-crdc,district,0806870,Telluride School District No. R-1,White,Suspension rate (%),1.5,
+us-co-ed-crdc,district,0806870,Telluride School District No. R-1,White,Students suspended out of school,,Left out so that a count of 1 to 4 cannot be worked out
+us-co-ed-crdc,district,0806870,Telluride School District No. R-1,White,Suspension rate (%),,Left out so that a count of 1 to 4 cannot be worked out
 us-co-ed-crdc,district,0806870,Telluride School District No. R-1,Two or more races,Students,11,
 us-co-ed-crdc,district,0806870,Telluride School District No. R-1,Two or more races,Students suspended out of school,,1 to 4 students: exact count left out to protect them
 us-co-ed-crdc,district,0806870,Telluride School District No. R-1,Two or more races,Suspension rate (%),,1 to 4 students: exact count left out to protect them
@@ -3213,8 +3213,8 @@ us-co-ed-crdc,district,0805400,Thompson School District R-2J,White,Students,1000
 us-co-ed-crdc,district,0805400,Thompson School District R-2J,White,Students suspended out of school,442,
 us-co-ed-crdc,district,0805400,Thompson School District R-2J,White,Suspension rate (%),4.4,
 us-co-ed-crdc,district,0805400,Thompson School District R-2J,Two or more races,Students,649,
-us-co-ed-crdc,district,0805400,Thompson School District R-2J,Two or more races,Students suspended out of school,31,
-us-co-ed-crdc,district,0805400,Thompson School District R-2J,Two or more races,Suspension rate (%),4.8,
+us-co-ed-crdc,district,0805400,Thompson School District R-2J,Two or more races,Students suspended out of school,,Left out so that a count of 1 to 4 cannot be worked out
+us-co-ed-crdc,district,0805400,Thompson School District R-2J,Two or more races,Suspension rate (%),,Left out so that a count of 1 to 4 cannot be worked out
 us-co-ed-crdc,district,0806960,Trinidad School District 1 in the county of Las Animas and,All students,Students,744,
 us-co-ed-crdc,district,0806960,Trinidad School District 1 in the county of Las Animas and,All students,Students suspended out of school,66,
 us-co-ed-crdc,district,0806960,Trinidad School District 1 in the county of Las Animas and,All students,Suspension rate (%),8.9,
@@ -3233,7 +3233,7 @@ us-co-ed-crdc,district,0806960,Trinidad School District 1 in the county of Las A
 us-co-ed-crdc,district,0806960,Trinidad School District 1 in the county of Las Animas and,White,Students,207,
 us-co-ed-crdc,district,0806960,Trinidad School District 1 in the county of Las Animas and,White,Students suspended out of school,18,
 us-co-ed-crdc,district,0806960,Trinidad School District 1 in the county of Las Animas and,White,Suspension rate (%),8.7,
-us-co-ed-crdc,district,0806960,Trinidad School District 1 in the county of Las Animas and,Two or more races,Students,15,
+us-co-ed-crdc,district,0806960,Trinidad School District 1 in the county of Las Animas and,Two or more races,Students,,Left out so that a count of 1 to 4 cannot be worked out
 us-co-ed-crdc,district,0806960,Trinidad School District 1 in the county of Las Animas and,Two or more races,Students suspended out of school,,1 to 4 students: exact count left out to protect them
 us-co-ed-crdc,district,0806960,Trinidad School District 1 in the county of Las Animas and,Two or more races,Suspension rate (%),,1 to 4 students: exact count left out to protect them
 us-co-ed-crdc,district,0803300,Upper Rio Grande School District C-7,All students,Students,371,
@@ -3260,9 +3260,9 @@ us-co-ed-crdc,district,0806990,Vilas School District Re-5,All students,Suspensio
 us-co-ed-crdc,district,0806990,Vilas School District Re-5,Hispanic or Latino,Students,16,
 us-co-ed-crdc,district,0806990,Vilas School District Re-5,Hispanic or Latino,Students suspended out of school,0,
 us-co-ed-crdc,district,0806990,Vilas School District Re-5,Hispanic or Latino,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
-us-co-ed-crdc,district,0806990,Vilas School District Re-5,White,Students,39,
+us-co-ed-crdc,district,0806990,Vilas School District Re-5,White,Students,,Left out so that a count of 1 to 4 cannot be worked out
 us-co-ed-crdc,district,0806990,Vilas School District Re-5,White,Students suspended out of school,0,
-us-co-ed-crdc,district,0806990,Vilas School District Re-5,White,Suspension rate (%),0.0,
+us-co-ed-crdc,district,0806990,Vilas School District Re-5,White,Suspension rate (%),,Left out so that a count of 1 to 4 cannot be worked out
 us-co-ed-crdc,district,0806990,Vilas School District Re-5,Two or more races,Students,,1 to 4 students: exact count left out to protect them
 us-co-ed-crdc,district,0806990,Vilas School District Re-5,Two or more races,Students suspended out of school,0,
 us-co-ed-crdc,district,0806990,Vilas School District Re-5,Two or more races,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
@@ -3303,8 +3303,8 @@ us-co-ed-crdc,district,0804200,Weld County Reorganized School District No. Re-1,
 us-co-ed-crdc,district,0804200,Weld County Reorganized School District No. Re-1,White,Students suspended out of school,43,
 us-co-ed-crdc,district,0804200,Weld County Reorganized School District No. Re-1,White,Suspension rate (%),7.0,
 us-co-ed-crdc,district,0804200,Weld County Reorganized School District No. Re-1,Two or more races,Students,43,
-us-co-ed-crdc,district,0804200,Weld County Reorganized School District No. Re-1,Two or more races,Students suspended out of school,8,
-us-co-ed-crdc,district,0804200,Weld County Reorganized School District No. Re-1,Two or more races,Suspension rate (%),18.6,
+us-co-ed-crdc,district,0804200,Weld County Reorganized School District No. Re-1,Two or more races,Students suspended out of school,,Left out so that a count of 1 to 4 cannot be worked out
+us-co-ed-crdc,district,0804200,Weld County Reorganized School District No. Re-1,Two or more races,Suspension rate (%),,Left out so that a count of 1 to 4 cannot be worked out
 us-co-ed-crdc,district,0807350,Weld County Reorganized School District No. Re-4,All students,Students,8214,
 us-co-ed-crdc,district,0807350,Weld County Reorganized School District No. Re-4,All students,Students suspended out of school,300,
 us-co-ed-crdc,district,0807350,Weld County Reorganized School District No. Re-4,All students,Suspension rate (%),3.7,
@@ -3327,8 +3327,8 @@ us-co-ed-crdc,district,0807350,Weld County Reorganized School District No. Re-4,
 us-co-ed-crdc,district,0807350,Weld County Reorganized School District No. Re-4,White,Students suspended out of school,195,
 us-co-ed-crdc,district,0807350,Weld County Reorganized School District No. Re-4,White,Suspension rate (%),3.2,
 us-co-ed-crdc,district,0807350,Weld County Reorganized School District No. Re-4,Two or more races,Students,271,
-us-co-ed-crdc,district,0807350,Weld County Reorganized School District No. Re-4,Two or more races,Students suspended out of school,13,
-us-co-ed-crdc,district,0807350,Weld County Reorganized School District No. Re-4,Two or more races,Suspension rate (%),4.8,
+us-co-ed-crdc,district,0807350,Weld County Reorganized School District No. Re-4,Two or more races,Students suspended out of school,,Left out so that a count of 1 to 4 cannot be worked out
+us-co-ed-crdc,district,0807350,Weld County Reorganized School District No. Re-4,Two or more races,Suspension rate (%),,Left out so that a count of 1 to 4 cannot be worked out
 us-co-ed-crdc,district,0803600,Weld County School District No. Re-2,All students,Students,2006,
 us-co-ed-crdc,district,0803600,Weld County School District No. Re-2,All students,Students suspended out of school,67,
 us-co-ed-crdc,district,0803600,Weld County School District No. Re-2,All students,Suspension rate (%),3.3,
@@ -3347,9 +3347,9 @@ us-co-ed-crdc,district,0803600,Weld County School District No. Re-2,Black or Afr
 us-co-ed-crdc,district,0803600,Weld County School District No. Re-2,White,Students,1428,
 us-co-ed-crdc,district,0803600,Weld County School District No. Re-2,White,Students suspended out of school,42,
 us-co-ed-crdc,district,0803600,Weld County School District No. Re-2,White,Suspension rate (%),2.9,
-us-co-ed-crdc,district,0803600,Weld County School District No. Re-2,Two or more races,Students,38,
+us-co-ed-crdc,district,0803600,Weld County School District No. Re-2,Two or more races,Students,,Left out so that a count of 1 to 4 cannot be worked out
 us-co-ed-crdc,district,0803600,Weld County School District No. Re-2,Two or more races,Students suspended out of school,5,
-us-co-ed-crdc,district,0803600,Weld County School District No. Re-2,Two or more races,Suspension rate (%),13.2,
+us-co-ed-crdc,district,0803600,Weld County School District No. Re-2,Two or more races,Suspension rate (%),,Left out so that a count of 1 to 4 cannot be worked out
 us-co-ed-crdc,district,0804830,Weld County School District No. Re-5J,All students,Students,3812,
 us-co-ed-crdc,district,0804830,Weld County School District No. Re-5J,All students,Students suspended out of school,233,
 us-co-ed-crdc,district,0804830,Weld County School District No. Re-5J,All students,Suspension rate (%),6.1,
@@ -3393,14 +3393,14 @@ us-co-ed-crdc,district,0804950,Weld County School District No. Re-7,Black or Afr
 us-co-ed-crdc,district,0804950,Weld County School District No. Re-7,Black or African American,Students suspended out of school,0,
 us-co-ed-crdc,district,0804950,Weld County School District No. Re-7,Black or African American,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
 us-co-ed-crdc,district,0804950,Weld County School District No. Re-7,White,Students,620,
-us-co-ed-crdc,district,0804950,Weld County School District No. Re-7,White,Students suspended out of school,20,
-us-co-ed-crdc,district,0804950,Weld County School District No. Re-7,White,Suspension rate (%),3.2,
+us-co-ed-crdc,district,0804950,Weld County School District No. Re-7,White,Students suspended out of school,,Left out so that a count of 1 to 4 cannot be worked out
+us-co-ed-crdc,district,0804950,Weld County School District No. Re-7,White,Suspension rate (%),,Left out so that a count of 1 to 4 cannot be worked out
 us-co-ed-crdc,district,0804950,Weld County School District No. Re-7,Two or more races,Students,16,
 us-co-ed-crdc,district,0804950,Weld County School District No. Re-7,Two or more races,Students suspended out of school,,1 to 4 students: exact count left out to protect them
 us-co-ed-crdc,district,0804950,Weld County School District No. Re-7,Two or more races,Suspension rate (%),,1 to 4 students: exact count left out to protect them
 us-co-ed-crdc,district,0802310,Weld County School District No. Re-9,All students,Students,961,
-us-co-ed-crdc,district,0802310,Weld County School District No. Re-9,All students,Students suspended out of school,8,
-us-co-ed-crdc,district,0802310,Weld County School District No. Re-9,All students,Suspension rate (%),0.8,
+us-co-ed-crdc,district,0802310,Weld County School District No. Re-9,All students,Students suspended out of school,,Left out so that a count of 1 to 4 cannot be worked out
+us-co-ed-crdc,district,0802310,Weld County School District No. Re-9,All students,Suspension rate (%),,Left out so that a count of 1 to 4 cannot be worked out
 us-co-ed-crdc,district,0802310,Weld County School District No. Re-9,Hispanic or Latino,Students,324,
 us-co-ed-crdc,district,0802310,Weld County School District No. Re-9,Hispanic or Latino,Students suspended out of school,,1 to 4 students: exact count left out to protect them
 us-co-ed-crdc,district,0802310,Weld County School District No. Re-9,Hispanic or Latino,Suspension rate (%),,1 to 4 students: exact count left out to protect them
@@ -3440,7 +3440,7 @@ us-co-ed-crdc,district,0804920,Weld County School District RE-3J,Black or Africa
 us-co-ed-crdc,district,0804920,Weld County School District RE-3J,White,Students,1195,
 us-co-ed-crdc,district,0804920,Weld County School District RE-3J,White,Students suspended out of school,82,
 us-co-ed-crdc,district,0804920,Weld County School District RE-3J,White,Suspension rate (%),6.9,
-us-co-ed-crdc,district,0804920,Weld County School District RE-3J,Two or more races,Students,68,
+us-co-ed-crdc,district,0804920,Weld County School District RE-3J,Two or more races,Students,,Left out so that a count of 1 to 4 cannot be worked out
 us-co-ed-crdc,district,0804920,Weld County School District RE-3J,Two or more races,Students suspended out of school,,1 to 4 students: exact count left out to protect them
 us-co-ed-crdc,district,0804920,Weld County School District RE-3J,Two or more races,Suspension rate (%),,1 to 4 students: exact count left out to protect them
 us-co-ed-crdc,district,0804020,Weld re-8 schools,All students,Students,2310,
@@ -3480,8 +3480,8 @@ us-co-ed-crdc,district,0805850,West End School District No. Re-2,Black or Africa
 us-co-ed-crdc,district,0805850,West End School District No. Re-2,Black or African American,Students suspended out of school,0,
 us-co-ed-crdc,district,0805850,West End School District No. Re-2,Black or African American,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
 us-co-ed-crdc,district,0805850,West End School District No. Re-2,White,Students,198,
-us-co-ed-crdc,district,0805850,West End School District No. Re-2,White,Students suspended out of school,8,
-us-co-ed-crdc,district,0805850,West End School District No. Re-2,White,Suspension rate (%),4.0,
+us-co-ed-crdc,district,0805850,West End School District No. Re-2,White,Students suspended out of school,,Left out so that a count of 1 to 4 cannot be worked out
+us-co-ed-crdc,district,0805850,West End School District No. Re-2,White,Suspension rate (%),,Left out so that a count of 1 to 4 cannot be worked out
 us-co-ed-crdc,district,0805850,West End School District No. Re-2,Two or more races,Students,6,
 us-co-ed-crdc,district,0805850,West End School District No. Re-2,Two or more races,Students suspended out of school,0,
 us-co-ed-crdc,district,0805850,West End School District No. Re-2,Two or more races,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
@@ -3551,18 +3551,18 @@ us-co-ed-crdc,district,0807380,Woodland Park School District No. Re-2,Black or A
 us-co-ed-crdc,district,0807380,Woodland Park School District No. Re-2,White,Students,1412,
 us-co-ed-crdc,district,0807380,Woodland Park School District No. Re-2,White,Students suspended out of school,62,
 us-co-ed-crdc,district,0807380,Woodland Park School District No. Re-2,White,Suspension rate (%),4.4,
-us-co-ed-crdc,district,0807380,Woodland Park School District No. Re-2,Two or more races,Students,114,
-us-co-ed-crdc,district,0807380,Woodland Park School District No. Re-2,Two or more races,Students suspended out of school,5,
-us-co-ed-crdc,district,0807380,Woodland Park School District No. Re-2,Two or more races,Suspension rate (%),4.4,
+us-co-ed-crdc,district,0807380,Woodland Park School District No. Re-2,Two or more races,Students,,Left out so that a count of 1 to 4 cannot be worked out
+us-co-ed-crdc,district,0807380,Woodland Park School District No. Re-2,Two or more races,Students suspended out of school,,Left out so that a count of 1 to 4 cannot be worked out
+us-co-ed-crdc,district,0807380,Woodland Park School District No. Re-2,Two or more races,Suspension rate (%),,Left out so that a count of 1 to 4 cannot be worked out
 us-co-ed-crdc,district,0807410,Woodlin School District No. R-104,All students,Students,68,
 us-co-ed-crdc,district,0807410,Woodlin School District No. R-104,All students,Students suspended out of school,0,
 us-co-ed-crdc,district,0807410,Woodlin School District No. R-104,All students,Suspension rate (%),0.0,
 us-co-ed-crdc,district,0807410,Woodlin School District No. R-104,Black or African American,Students,,1 to 4 students: exact count left out to protect them
 us-co-ed-crdc,district,0807410,Woodlin School District No. R-104,Black or African American,Students suspended out of school,0,
 us-co-ed-crdc,district,0807410,Woodlin School District No. R-104,Black or African American,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
-us-co-ed-crdc,district,0807410,Woodlin School District No. R-104,White,Students,65,
+us-co-ed-crdc,district,0807410,Woodlin School District No. R-104,White,Students,,Left out so that a count of 1 to 4 cannot be worked out
 us-co-ed-crdc,district,0807410,Woodlin School District No. R-104,White,Students suspended out of school,0,
-us-co-ed-crdc,district,0807410,Woodlin School District No. R-104,White,Suspension rate (%),0.0,
+us-co-ed-crdc,district,0807410,Woodlin School District No. R-104,White,Suspension rate (%),,Left out so that a count of 1 to 4 cannot be worked out
 us-co-ed-crdc,district,0800017,Wray RD-2 School District,All students,Students,688,
 us-co-ed-crdc,district,0800017,Wray RD-2 School District,All students,Students suspended out of school,15,
 us-co-ed-crdc,district,0800017,Wray RD-2 School District,All students,Suspension rate (%),2.2,
@@ -3575,7 +3575,7 @@ us-co-ed-crdc,district,0800017,Wray RD-2 School District,American Indian or Alas
 us-co-ed-crdc,district,0800017,Wray RD-2 School District,White,Students,447,
 us-co-ed-crdc,district,0800017,Wray RD-2 School District,White,Students suspended out of school,10,
 us-co-ed-crdc,district,0800017,Wray RD-2 School District,White,Suspension rate (%),2.2,
-us-co-ed-crdc,district,0800017,Wray RD-2 School District,Two or more races,Students,5,
+us-co-ed-crdc,district,0800017,Wray RD-2 School District,Two or more races,Students,,Left out so that a count of 1 to 4 cannot be worked out
 us-co-ed-crdc,district,0800017,Wray RD-2 School District,Two or more races,Students suspended out of school,0,
 us-co-ed-crdc,district,0800017,Wray RD-2 School District,Two or more races,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
 us-co-ed-crdc,district,0800016,Yuma 1 School District,All students,Students,787,

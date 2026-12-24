@@ -51,7 +51,7 @@ source_url: https://nces.ed.gov/ccd/
 citation:
   text: U.S. Department of Education, National Center for Education Statistics. Common Core of Data (CCD), Public Elementary/Secondary
     School Universe Survey, Wyoming, 2024-25. Retrieved {retrieved} from https://nces.ed.gov/ccd/
-  retrieved: "2026-12-22"
+  retrieved: "2026-12-24"
 caveats:
 - The owner reports girls and boys separately. Each group's total is the sum of the two, added up by the Corpus Initiative.
 - Schools run by the federal Bureau of Indian Education are not in the state figures. The owner counts them as a separate system,
@@ -61,7 +61,7 @@ caveats:
 - Race and ethnicity are as reported by schools. Hispanic or Latino students are counted once, under that group, whatever their race.
 - Each state decides which prekindergarten students it counts, so compare states with care.
 - To protect students, district figures of 1 to 4 are left blank with a note, and figures for single schools are not copied here.
-  The owner's files have both.
+  The owner's files have both. Some larger figures next to them are blank too, so that a small count cannot be worked out by subtraction.
 keywords:
 - Wyoming
 - schools

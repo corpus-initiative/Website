@@ -1,11 +1,11 @@
 {
-  "retrieved": "2026-12-22",
+  "retrieved": "2026-12-24",
   "source_request": "https://ffiec.cfpb.gov/v2/data-browser-api/view/csv?states=UT&years=2025&loan_purposes=1",
   "files": [
     {
       "path": "data/lending.csv",
-      "sha256": "a20c9c66855b9d361492d3e303e9808a2bf1a7358bdd23b053dce8f8516c7155",
-      "bytes": 108417
+      "sha256": "593222676a9374bd0abf882269b5c2f9945082a40cfff83392a536b87992ee26",
+      "bytes": 104897
     }
   ]
 }

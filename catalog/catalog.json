@@ -752,7 +752,7 @@
       ],
       "time": "2023-2024",
       "published": "2026-08",
-      "pulled": "2026-12-22",
+      "pulled": "2026-12-24",
       "checked": "2026-12-22",
       "license": "LicenseRef-US-Government-Public-Domain",
       "license_url": "https://www.ed.gov/laws-and-policy/civil-rights-laws/civil-rights-data-collection-crdc/civil-rights-data/civil-rights-data-collection-crdc-2021-22-school-year",
@@ -762,7 +762,7 @@
       "source_url": "https://civilrightsdata.ed.gov/",
       "page": "https://corpusinitiative.com/datasets/us/ut/ed-crdc-civil-rights-schools/",
       "path": "datasets/us/ut/ed-crdc-civil-rights-schools",
-      "citation": "U.S. Department of Education, Office for Civil Rights. Civil Rights Data Collection, 2023-24, Utah. Retrieved 2026-12-22 from https://civilrightsdata.ed.gov/data. Accessed via the Corpus Initiative, ID us-ut-ed-crdc."
+      "citation": "U.S. Department of Education, Office for Civil Rights. Civil Rights Data Collection, 2023-24, Utah. Retrieved 2026-12-24 from https://civilrightsdata.ed.gov/data. Accessed via the Corpus Initiative, ID us-ut-ed-crdc."
     },
     {
       "id": "us-ut-fbi-hate-crime",
@@ -825,7 +825,7 @@
       ],
       "time": "2025-2025",
       "published": "2026",
-      "pulled": "2026-12-22",
+      "pulled": "2026-12-24",
       "checked": "2026-12-22",
       "license": "LicenseRef-US-Government-Public-Domain",
       "license_url": "https://catalog-old.data.gov/dataset/hmda-public-data-starting-in-2017",
@@ -835,7 +835,7 @@
       "source_url": "https://ffiec.cfpb.gov/data-publication/",
       "page": "https://corpusinitiative.com/datasets/us/ut/ffiec-hmda-mortgage-lending/",
       "path": "datasets/us/ut/ffiec-hmda-mortgage-lending",
-      "citation": "Federal Financial Institutions Examination Council. Home Mortgage Disclosure Act (HMDA) Public Data, Utah, 2025. Retrieved 2026-12-22 from https://ffiec.cfpb.gov/data-browser/. Accessed via the Corpus Initiative, ID us-ut-ffiec-hmda."
+      "citation": "Federal Financial Institutions Examination Council. Home Mortgage Disclosure Act (HMDA) Public Data, Utah, 2025. Retrieved 2026-12-24 from https://ffiec.cfpb.gov/data-browser/. Accessed via the Corpus Initiative, ID us-ut-ffiec-hmda."
     },
     {
       "id": "us-ut-hud-chas",
@@ -972,7 +972,7 @@
       ],
       "time": "2024-2025",
       "published": "2025-12-30",
-      "pulled": "2026-12-22",
+      "pulled": "2026-12-24",
       "checked": "2026-12-22",
       "license": "LicenseRef-US-Government-Public-Domain",
       "license_url": "https://nces.ed.gov/help",
@@ -982,7 +982,7 @@
       "source_url": "https://nces.ed.gov/ccd/",
       "page": "https://corpusinitiative.com/datasets/us/ut/nces-ccd-school-enrollment/",
       "path": "datasets/us/ut/nces-ccd-school-enrollment",
-      "citation": "U.S. Department of Education, National Center for Education Statistics. Common Core of Data (CCD), Public Elementary/Secondary School Universe Survey, Utah, 2024-25. Retrieved 2026-12-22 from https://nces.ed.gov/ccd/. Accessed via the Corpus Initiative, ID us-ut-nces-ccd."
+      "citation": "U.S. Department of Education, National Center for Education Statistics. Common Core of Data (CCD), Public Elementary/Secondary School Universe Survey, Utah, 2024-25. Retrieved 2026-12-24 from https://nces.ed.gov/ccd/. Accessed via the Corpus Initiative, ID us-ut-nces-ccd."
     },
     {
       "id": "us-ut-ugrc-county-boundaries",
@@ -1803,7 +1803,7 @@
       ],
       "time": "2023-2024",
       "published": "2026-08",
-      "pulled": "2026-12-22",
+      "pulled": "2026-12-24",
       "checked": "2026-12-22",
       "license": "LicenseRef-US-Government-Public-Domain",
       "license_url": "https://www.ed.gov/laws-and-policy/civil-rights-laws/civil-rights-data-collection-crdc/civil-rights-data/civil-rights-data-collection-crdc-2021-22-school-year",
@@ -1813,7 +1813,7 @@
       "source_url": "https://civilrightsdata.ed.gov/",
       "page": "https://corpusinitiative.com/datasets/us/az/ed-crdc-civil-rights-schools/",
       "path": "datasets/us/az/ed-crdc-civil-rights-schools",
-      "citation": "U.S. Department of Education, Office for Civil Rights. Civil Rights Data Collection, 2023-24, Arizona. Retrieved 2026-12-22 from https://civilrightsdata.ed.gov/data. Accessed via the Corpus Initiative, ID us-az-ed-crdc."
+      "citation": "U.S. Department of Education, Office for Civil Rights. Civil Rights Data Collection, 2023-24, Arizona. Retrieved 2026-12-24 from https://civilrightsdata.ed.gov/data. Accessed via the Corpus Initiative, ID us-az-ed-crdc."
     },
     {
       "id": "us-az-fbi-hate-crime",
@@ -1876,7 +1876,7 @@
       ],
       "time": "2025-2025",
       "published": "2026",
-      "pulled": "2026-12-22",
+      "pulled": "2026-12-24",
       "checked": "2026-12-22",
       "license": "LicenseRef-US-Government-Public-Domain",
       "license_url": "https://catalog-old.data.gov/dataset/hmda-public-data-starting-in-2017",
@@ -1886,7 +1886,7 @@
       "source_url": "https://ffiec.cfpb.gov/data-publication/",
       "page": "https://corpusinitiative.com/datasets/us/az/ffiec-hmda-mortgage-lending/",
       "path": "datasets/us/az/ffiec-hmda-mortgage-lending",
-      "citation": "Federal Financial Institutions Examination Council. Home Mortgage Disclosure Act (HMDA) Public Data, Arizona, 2025. Retrieved 2026-12-22 from https://ffiec.cfpb.gov/data-browser/. Accessed via the Corpus Initiative, ID us-az-ffiec-hmda."
+      "citation": "Federal Financial Institutions Examination Council. Home Mortgage Disclosure Act (HMDA) Public Data, Arizona, 2025. Retrieved 2026-12-24 from https://ffiec.cfpb.gov/data-browser/. Accessed via the Corpus Initiative, ID us-az-ffiec-hmda."
     },
     {
       "id": "us-az-hud-chas",
@@ -1949,7 +1949,7 @@
       ],
       "time": "2024-2025",
       "published": "2025-12-30",
-      "pulled": "2026-12-22",
+      "pulled": "2026-12-24",
       "checked": "2026-12-22",
       "license": "LicenseRef-US-Government-Public-Domain",
       "license_url": "https://nces.ed.gov/help",
@@ -1959,7 +1959,7 @@
       "source_url": "https://nces.ed.gov/ccd/",
       "page": "https://corpusinitiative.com/datasets/us/az/nces-ccd-school-enrollment/",
       "path": "datasets/us/az/nces-ccd-school-enrollment",
-      "citation": "U.S. Department of Education, National Center for Education Statistics. Common Core of Data (CCD), Public Elementary/Secondary School Universe Survey, Arizona, 2024-25. Retrieved 2026-12-22 from https://nces.ed.gov/ccd/. Accessed via the Corpus Initiative, ID us-az-nces-ccd."
+      "citation": "U.S. Department of Education, National Center for Education Statistics. Common Core of Data (CCD), Public Elementary/Secondary School Universe Survey, Arizona, 2024-25. Retrieved 2026-12-24 from https://nces.ed.gov/ccd/. Accessed via the Corpus Initiative, ID us-az-nces-ccd."
     },
     {
       "id": "us-az-usda-agcensus-2022-race",
@@ -2749,7 +2749,7 @@
       ],
       "time": "2023-2024",
       "published": "2026-08",
-      "pulled": "2026-12-22",
+      "pulled": "2026-12-24",
       "checked": "2026-12-22",
       "license": "LicenseRef-US-Government-Public-Domain",
       "license_url": "https://www.ed.gov/laws-and-policy/civil-rights-laws/civil-rights-data-collection-crdc/civil-rights-data/civil-rights-data-collection-crdc-2021-22-school-year",
@@ -2759,7 +2759,7 @@
       "source_url": "https://civilrightsdata.ed.gov/",
       "page": "https://corpusinitiative.com/datasets/us/co/ed-crdc-civil-rights-schools/",
       "path": "datasets/us/co/ed-crdc-civil-rights-schools",
-      "citation": "U.S. Department of Education, Office for Civil Rights. Civil Rights Data Collection, 2023-24, Colorado. Retrieved 2026-12-22 from https://civilrightsdata.ed.gov/data. Accessed via the Corpus Initiative, ID us-co-ed-crdc."
+      "citation": "U.S. Department of Education, Office for Civil Rights. Civil Rights Data Collection, 2023-24, Colorado. Retrieved 2026-12-24 from https://civilrightsdata.ed.gov/data. Accessed via the Corpus Initiative, ID us-co-ed-crdc."
     },
     {
       "id": "us-co-fbi-hate-crime",
@@ -2822,7 +2822,7 @@
       ],
       "time": "2025-2025",
       "published": "2026",
-      "pulled": "2026-12-22",
+      "pulled": "2026-12-24",
       "checked": "2026-12-22",
       "license": "LicenseRef-US-Government-Public-Domain",
       "license_url": "https://catalog-old.data.gov/dataset/hmda-public-data-starting-in-2017",
@@ -2832,7 +2832,7 @@
       "source_url": "https://ffiec.cfpb.gov/data-publication/",
       "page": "https://corpusinitiative.com/datasets/us/co/ffiec-hmda-mortgage-lending/",
       "path": "datasets/us/co/ffiec-hmda-mortgage-lending",
-      "citation": "Federal Financial Institutions Examination Council. Home Mortgage Disclosure Act (HMDA) Public Data, Colorado, 2025. Retrieved 2026-12-22 from https://ffiec.cfpb.gov/data-browser/. Accessed via the Corpus Initiative, ID us-co-ffiec-hmda."
+      "citation": "Federal Financial Institutions Examination Council. Home Mortgage Disclosure Act (HMDA) Public Data, Colorado, 2025. Retrieved 2026-12-24 from https://ffiec.cfpb.gov/data-browser/. Accessed via the Corpus Initiative, ID us-co-ffiec-hmda."
     },
     {
       "id": "us-co-hud-chas",
@@ -2895,7 +2895,7 @@
       ],
       "time": "2024-2025",
       "published": "2025-12-30",
-      "pulled": "2026-12-22",
+      "pulled": "2026-12-24",
       "checked": "2026-12-22",
       "license": "LicenseRef-US-Government-Public-Domain",
       "license_url": "https://nces.ed.gov/help",
@@ -2905,7 +2905,7 @@
       "source_url": "https://nces.ed.gov/ccd/",
       "page": "https://corpusinitiative.com/datasets/us/co/nces-ccd-school-enrollment/",
       "path": "datasets/us/co/nces-ccd-school-enrollment",
-      "citation": "U.S. Department of Education, National Center for Education Statistics. Common Core of Data (CCD), Public Elementary/Secondary School Universe Survey, Colorado, 2024-25. Retrieved 2026-12-22 from https://nces.ed.gov/ccd/. Accessed via the Corpus Initiative, ID us-co-nces-ccd."
+      "citation": "U.S. Department of Education, National Center for Education Statistics. Common Core of Data (CCD), Public Elementary/Secondary School Universe Survey, Colorado, 2024-25. Retrieved 2026-12-24 from https://nces.ed.gov/ccd/. Accessed via the Corpus Initiative, ID us-co-nces-ccd."
     },
     {
       "id": "us-co-usda-agcensus-2022-race",
@@ -3695,7 +3695,7 @@
       ],
       "time": "2023-2024",
       "published": "2026-08",
-      "pulled": "2026-12-22",
+      "pulled": "2026-12-24",
       "checked": "2026-12-22",
       "license": "LicenseRef-US-Government-Public-Domain",
       "license_url": "https://www.ed.gov/laws-and-policy/civil-rights-laws/civil-rights-data-collection-crdc/civil-rights-data/civil-rights-data-collection-crdc-2021-22-school-year",
@@ -3705,7 +3705,7 @@
       "source_url": "https://civilrightsdata.ed.gov/",
       "page": "https://corpusinitiative.com/datasets/us/id/ed-crdc-civil-rights-schools/",
       "path": "datasets/us/id/ed-crdc-civil-rights-schools",
-      "citation": "U.S. Department of Education, Office for Civil Rights. Civil Rights Data Collection, 2023-24, Idaho. Retrieved 2026-12-22 from https://civilrightsdata.ed.gov/data. Accessed via the Corpus Initiative, ID us-id-ed-crdc."
+      "citation": "U.S. Department of Education, Office for Civil Rights. Civil Rights Data Collection, 2023-24, Idaho. Retrieved 2026-12-24 from https://civilrightsdata.ed.gov/data. Accessed via the Corpus Initiative, ID us-id-ed-crdc."
     },
     {
       "id": "us-id-fbi-hate-crime",
@@ -3768,7 +3768,7 @@
       ],
       "time": "2025-2025",
       "published": "2026",
-      "pulled": "2026-12-22",
+      "pulled": "2026-12-24",
       "checked": "2026-12-22",
       "license": "LicenseRef-US-Government-Public-Domain",
       "license_url": "https://catalog-old.data.gov/dataset/hmda-public-data-starting-in-2017",
@@ -3778,7 +3778,7 @@
       "source_url": "https://ffiec.cfpb.gov/data-publication/",
       "page": "https://corpusinitiative.com/datasets/us/id/ffiec-hmda-mortgage-lending/",
       "path": "datasets/us/id/ffiec-hmda-mortgage-lending",
-      "citation": "Federal Financial Institutions Examination Council. Home Mortgage Disclosure Act (HMDA) Public Data, Idaho, 2025. Retrieved 2026-12-22 from https://ffiec.cfpb.gov/data-browser/. Accessed via the Corpus Initiative, ID us-id-ffiec-hmda."
+      "citation": "Federal Financial Institutions Examination Council. Home Mortgage Disclosure Act (HMDA) Public Data, Idaho, 2025. Retrieved 2026-12-24 from https://ffiec.cfpb.gov/data-browser/. Accessed via the Corpus Initiative, ID us-id-ffiec-hmda."
     },
     {
       "id": "us-id-hud-chas",
@@ -3841,7 +3841,7 @@
       ],
       "time": "2024-2025",
       "published": "2025-12-30",
-      "pulled": "2026-12-22",
+      "pulled": "2026-12-24",
       "checked": "2026-12-22",
       "license": "LicenseRef-US-Government-Public-Domain",
       "license_url": "https://nces.ed.gov/help",
@@ -3851,7 +3851,7 @@
       "source_url": "https://nces.ed.gov/ccd/",
       "page": "https://corpusinitiative.com/datasets/us/id/nces-ccd-school-enrollment/",
       "path": "datasets/us/id/nces-ccd-school-enrollment",
-      "citation": "U.S. Department of Education, National Center for Education Statistics. Common Core of Data (CCD), Public Elementary/Secondary School Universe Survey, Idaho, 2024-25. Retrieved 2026-12-22 from https://nces.ed.gov/ccd/. Accessed via the Corpus Initiative, ID us-id-nces-ccd."
+      "citation": "U.S. Department of Education, National Center for Education Statistics. Common Core of Data (CCD), Public Elementary/Secondary School Universe Survey, Idaho, 2024-25. Retrieved 2026-12-24 from https://nces.ed.gov/ccd/. Accessed via the Corpus Initiative, ID us-id-nces-ccd."
     },
     {
       "id": "us-id-usda-agcensus-2022-race",
@@ -4641,7 +4641,7 @@
       ],
       "time": "2023-2024",
       "published": "2026-08",
-      "pulled": "2026-12-22",
+      "pulled": "2026-12-24",
       "checked": "2026-12-22",
       "license": "LicenseRef-US-Government-Public-Domain",
       "license_url": "https://www.ed.gov/laws-and-policy/civil-rights-laws/civil-rights-data-collection-crdc/civil-rights-data/civil-rights-data-collection-crdc-2021-22-school-year",
@@ -4651,7 +4651,7 @@
       "source_url": "https://civilrightsdata.ed.gov/",
       "page": "https://corpusinitiative.com/datasets/us/wy/ed-crdc-civil-rights-schools/",
       "path": "datasets/us/wy/ed-crdc-civil-rights-schools",
-      "citation": "U.S. Department of Education, Office for Civil Rights. Civil Rights Data Collection, 2023-24, Wyoming. Retrieved 2026-12-22 from https://civilrightsdata.ed.gov/data. Accessed via the Corpus Initiative, ID us-wy-ed-crdc."
+      "citation": "U.S. Department of Education, Office for Civil Rights. Civil Rights Data Collection, 2023-24, Wyoming. Retrieved 2026-12-24 from https://civilrightsdata.ed.gov/data. Accessed via the Corpus Initiative, ID us-wy-ed-crdc."
     },
     {
       "id": "us-wy-fbi-hate-crime",
@@ -4714,7 +4714,7 @@
       ],
       "time": "2025-2025",
       "published": "2026",
-      "pulled": "2026-12-22",
+      "pulled": "2026-12-24",
       "checked": "2026-12-22",
       "license": "LicenseRef-US-Government-Public-Domain",
       "license_url": "https://catalog-old.data.gov/dataset/hmda-public-data-starting-in-2017",
@@ -4724,7 +4724,7 @@
       "source_url": "https://ffiec.cfpb.gov/data-publication/",
       "page": "https://corpusinitiative.com/datasets/us/wy/ffiec-hmda-mortgage-lending/",
       "path": "datasets/us/wy/ffiec-hmda-mortgage-lending",
-      "citation": "Federal Financial Institutions Examination Council. Home Mortgage Disclosure Act (HMDA) Public Data, Wyoming, 2025. Retrieved 2026-12-22 from https://ffiec.cfpb.gov/data-browser/. Accessed via the Corpus Initiative, ID us-wy-ffiec-hmda."
+      "citation": "Federal Financial Institutions Examination Council. Home Mortgage Disclosure Act (HMDA) Public Data, Wyoming, 2025. Retrieved 2026-12-24 from https://ffiec.cfpb.gov/data-browser/. Accessed via the Corpus Initiative, ID us-wy-ffiec-hmda."
     },
     {
       "id": "us-wy-hud-chas",
@@ -4787,7 +4787,7 @@
       ],
       "time": "2024-2025",
       "published": "2025-12-30",
-      "pulled": "2026-12-22",
+      "pulled": "2026-12-24",
       "checked": "2026-12-22",
       "license": "LicenseRef-US-Government-Public-Domain",
       "license_url": "https://nces.ed.gov/help",
@@ -4797,7 +4797,7 @@
       "source_url": "https://nces.ed.gov/ccd/",
       "page": "https://corpusinitiative.com/datasets/us/wy/nces-ccd-school-enrollment/",
       "path": "datasets/us/wy/nces-ccd-school-enrollment",
-      "citation": "U.S. Department of Education, National Center for Education Statistics. Common Core of Data (CCD), Public Elementary/Secondary School Universe Survey, Wyoming, 2024-25. Retrieved 2026-12-22 from https://nces.ed.gov/ccd/. Accessed via the Corpus Initiative, ID us-wy-nces-ccd."
+      "citation": "U.S. Department of Education, National Center for Education Statistics. Common Core of Data (CCD), Public Elementary/Secondary School Universe Survey, Wyoming, 2024-25. Retrieved 2026-12-24 from https://nces.ed.gov/ccd/. Accessed via the Corpus Initiative, ID us-wy-nces-ccd."
     },
     {
       "id": "us-wy-usda-agcensus-2022-race",

@@ -22,7 +22,7 @@ license_link: https://nces.ed.gov/help
 
 **Corpus ID:** `us-ut-nces-ccd`  
 **Status:** mirrored  
-**Data date:** Covers 2024 to 2025 · published 2025-12-30 · copy pulled 2026-12-22
+**Data date:** Covers 2024 to 2025 · published 2025-12-30 · copy pulled 2026-12-24
 
 How many students of each race and ethnicity attend Utah public schools, for the state and every school district and charter agency, from the U.S. Department of Education's Common Core of Data. The state figures are also split by grade and by sex. The owner's files go down to each school.
 
@@ -33,7 +33,7 @@ How many students of each race and ethnicity attend Utah public schools, for the
 ## How to cite it
 
 ```
-U.S. Department of Education, National Center for Education Statistics. Common Core of Data (CCD), Public Elementary/Secondary School Universe Survey, Utah, 2024-25. Retrieved 2026-12-22 from https://nces.ed.gov/ccd/. Accessed via the Corpus Initiative, ID us-ut-nces-ccd.
+U.S. Department of Education, National Center for Education Statistics. Common Core of Data (CCD), Public Elementary/Secondary School Universe Survey, Utah, 2024-25. Retrieved 2026-12-24 from https://nces.ed.gov/ccd/. Accessed via the Corpus Initiative, ID us-ut-nces-ccd.
 ```
 
 ## License
@@ -53,7 +53,7 @@ Owner's terms, as checked: "All information on the U.S. Department of Education'
 
 - Period the data covers: 2024 to 2025
 - Published by the owner: 2025-12-30
-- Our copy pulled: 2026-12-22
+- Our copy pulled: 2026-12-24
 - Owner updates it: yearly
 
 ## Get the data
@@ -71,7 +71,7 @@ Original: https://nces.ed.gov/ccd/files.asp
 - Where the owner withheld a figure, the row is blank and the note column says so. In some states the district figures add up to slightly less than the state figure.
 - Race and ethnicity are as reported by schools. Hispanic or Latino students are counted once, under that group, whatever their race.
 - Each state decides which prekindergarten students it counts, so compare states with care.
-- To protect students, district figures of 1 to 4 are left blank with a note, and figures for single schools are not copied here. The owner's files have both.
+- To protect students, district figures of 1 to 4 are left blank with a note, and figures for single schools are not copied here. The owner's files have both. Some larger figures next to them are blank too, so that a small count cannot be worked out by subtraction.
 
 ## Verification
 

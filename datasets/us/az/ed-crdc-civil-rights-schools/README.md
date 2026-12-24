@@ -24,7 +24,7 @@ license_link: https://www.ed.gov/laws-and-policy/civil-rights-laws/civil-rights-
 
 **Corpus ID:** `us-az-ed-crdc`  
 **Status:** mirrored  
-**Data date:** Covers 2023 to 2024 · published 2026-08 · copy pulled 2026-12-22
+**Data date:** Covers 2023 to 2024 · published 2026-08 · copy pulled 2026-12-24
 
 How many students of each race and ethnicity were suspended out of school in Arizona and each of its school districts, and the share that is of all their students. Collected by the U.S. Department of Education's Office for Civil Rights. The owner's files also cover expulsions, arrests, advanced courses and more, down to each school.
 
@@ -35,7 +35,7 @@ How many students of each race and ethnicity were suspended out of school in Ari
 ## How to cite it
 
 ```
-U.S. Department of Education, Office for Civil Rights. Civil Rights Data Collection, 2023-24, Arizona. Retrieved 2026-12-22 from https://civilrightsdata.ed.gov/data. Accessed via the Corpus Initiative, ID us-az-ed-crdc.
+U.S. Department of Education, Office for Civil Rights. Civil Rights Data Collection, 2023-24, Arizona. Retrieved 2026-12-24 from https://civilrightsdata.ed.gov/data. Accessed via the Corpus Initiative, ID us-az-ed-crdc.
 ```
 
 ## License
@@ -55,7 +55,7 @@ Owner's terms, as checked: "The 2021-22 public-use data file, User's Manual and 
 
 - Period the data covers: 2023 to 2024
 - Published by the owner: 2026-08
-- Our copy pulled: 2026-12-22
+- Our copy pulled: 2026-12-24
 - Owner updates it: every two years
 
 ## Get the data
@@ -72,7 +72,7 @@ Original: https://civilrightsdata.ed.gov/data
 - Counts students with at least one out-of-school suspension, with or without a disability. Schools are added up by the Corpus Initiative.
 - The owner makes small random changes to student counts to protect privacy (described in its 2021-22 manual), so figures can be off by a few students.
 - Students reported as nonbinary are not in these figures. The owner withheld those counts for 2023-24.
-- To protect students, district counts of 1 to 4 are left blank with a note, there is no rate under 30 students, and figures for single schools are not copied here.
+- To protect students, counts of 1 to 4 are left blank with a note, there is no rate under 30 students, and figures for single schools are not copied here. Some larger figures next to them are blank too, so that a small count cannot be worked out by subtraction.
 - Use only the public-use file. The restricted-use file needs an NCES license and will never be in the corpus.
 
 ## Verification

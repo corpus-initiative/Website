@@ -426,7 +426,7 @@
         "race",
         "ethnicity"
       ],
-      "dct:bibliographicCitation": "U.S. Department of Education, Office for Civil Rights. Civil Rights Data Collection, 2023-24, Utah. Retrieved 2026-12-22 from https://civilrightsdata.ed.gov/data. Accessed via the Corpus Initiative, ID us-ut-ed-crdc."
+      "dct:bibliographicCitation": "U.S. Department of Education, Office for Civil Rights. Civil Rights Data Collection, 2023-24, Utah. Retrieved 2026-12-24 from https://civilrightsdata.ed.gov/data. Accessed via the Corpus Initiative, ID us-ut-ed-crdc."
     },
     {
       "@id": "https://corpusinitiative.com/datasets/us/ut/fbi-hate-crime-statistics/",
@@ -462,7 +462,7 @@
         "race",
         "ethnicity"
       ],
-      "dct:bibliographicCitation": "Federal Financial Institutions Examination Council. Home Mortgage Disclosure Act (HMDA) Public Data, Utah, 2025. Retrieved 2026-12-22 from https://ffiec.cfpb.gov/data-browser/. Accessed via the Corpus Initiative, ID us-ut-ffiec-hmda."
+      "dct:bibliographicCitation": "Federal Financial Institutions Examination Council. Home Mortgage Disclosure Act (HMDA) Public Data, Utah, 2025. Retrieved 2026-12-24 from https://ffiec.cfpb.gov/data-browser/. Accessed via the Corpus Initiative, ID us-ut-ffiec-hmda."
     },
     {
       "@id": "https://corpusinitiative.com/datasets/us/ut/hud-chas-housing-problems/",
@@ -538,7 +538,7 @@
         "race",
         "ethnicity"
       ],
-      "dct:bibliographicCitation": "U.S. Department of Education, National Center for Education Statistics. Common Core of Data (CCD), Public Elementary/Secondary School Universe Survey, Utah, 2024-25. Retrieved 2026-12-22 from https://nces.ed.gov/ccd/. Accessed via the Corpus Initiative, ID us-ut-nces-ccd."
+      "dct:bibliographicCitation": "U.S. Department of Education, National Center for Education Statistics. Common Core of Data (CCD), Public Elementary/Secondary School Universe Survey, Utah, 2024-25. Retrieved 2026-12-24 from https://nces.ed.gov/ccd/. Accessed via the Corpus Initiative, ID us-ut-nces-ccd."
     },
     {
       "@id": "https://corpusinitiative.com/datasets/us/ut/ugrc-county-boundaries/",
@@ -997,7 +997,7 @@
         "race",
         "ethnicity"
       ],
-      "dct:bibliographicCitation": "U.S. Department of Education, Office for Civil Rights. Civil Rights Data Collection, 2023-24, Arizona. Retrieved 2026-12-22 from https://civilrightsdata.ed.gov/data. Accessed via the Corpus Initiative, ID us-az-ed-crdc."
+      "dct:bibliographicCitation": "U.S. Department of Education, Office for Civil Rights. Civil Rights Data Collection, 2023-24, Arizona. Retrieved 2026-12-24 from https://civilrightsdata.ed.gov/data. Accessed via the Corpus Initiative, ID us-az-ed-crdc."
     },
     {
       "@id": "https://corpusinitiative.com/datasets/us/az/fbi-hate-crime-statistics/",
@@ -1033,7 +1033,7 @@
         "race",
         "ethnicity"
       ],
-      "dct:bibliographicCitation": "Federal Financial Institutions Examination Council. Home Mortgage Disclosure Act (HMDA) Public Data, Arizona, 2025. Retrieved 2026-12-22 from https://ffiec.cfpb.gov/data-browser/. Accessed via the Corpus Initiative, ID us-az-ffiec-hmda."
+      "dct:bibliographicCitation": "Federal Financial Institutions Examination Council. Home Mortgage Disclosure Act (HMDA) Public Data, Arizona, 2025. Retrieved 2026-12-24 from https://ffiec.cfpb.gov/data-browser/. Accessed via the Corpus Initiative, ID us-az-ffiec-hmda."
     },
     {
       "@id": "https://corpusinitiative.com/datasets/us/az/hud-chas-housing-problems/",
@@ -1072,7 +1072,7 @@
         "race",
         "ethnicity"
       ],
-      "dct:bibliographicCitation": "U.S. Department of Education, National Center for Education Statistics. Common Core of Data (CCD), Public Elementary/Secondary School Universe Survey, Arizona, 2024-25. Retrieved 2026-12-22 from https://nces.ed.gov/ccd/. Accessed via the Corpus Initiative, ID us-az-nces-ccd."
+      "dct:bibliographicCitation": "U.S. Department of Education, National Center for Education Statistics. Common Core of Data (CCD), Public Elementary/Secondary School Universe Survey, Arizona, 2024-25. Retrieved 2026-12-24 from https://nces.ed.gov/ccd/. Accessed via the Corpus Initiative, ID us-az-nces-ccd."
     },
     {
       "@id": "https://corpusinitiative.com/datasets/us/az/usda-agcensus-2022-producer-race/",
@@ -1513,7 +1513,7 @@
         "race",
         "ethnicity"
       ],
-      "dct:bibliographicCitation": "U.S. Department of Education, Office for Civil Rights. Civil Rights Data Collection, 2023-24, Colorado. Retrieved 2026-12-22 from https://civilrightsdata.ed.gov/data. Accessed via the Corpus Initiative, ID us-co-ed-crdc."
+      "dct:bibliographicCitation": "U.S. Department of Education, Office for Civil Rights. Civil Rights Data Collection, 2023-24, Colorado. Retrieved 2026-12-24 from https://civilrightsdata.ed.gov/data. Accessed via the Corpus Initiative, ID us-co-ed-crdc."
     },
     {
       "@id": "https://corpusinitiative.com/datasets/us/co/fbi-hate-crime-statistics/",
@@ -1549,7 +1549,7 @@
         "race",
         "ethnicity"
       ],
-      "dct:bibliographicCitation": "Federal Financial Institutions Examination Council. Home Mortgage Disclosure Act (HMDA) Public Data, Colorado, 2025. Retrieved 2026-12-22 from https://ffiec.cfpb.gov/data-browser/. Accessed via the Corpus Initiative, ID us-co-ffiec-hmda."
+      "dct:bibliographicCitation": "Federal Financial Institutions Examination Council. Home Mortgage Disclosure Act (HMDA) Public Data, Colorado, 2025. Retrieved 2026-12-24 from https://ffiec.cfpb.gov/data-browser/. Accessed via the Corpus Initiative, ID us-co-ffiec-hmda."
     },
     {
       "@id": "https://corpusinitiative.com/datasets/us/co/hud-chas-housing-problems/",
@@ -1588,7 +1588,7 @@
         "race",
         "ethnicity"
       ],
-      "dct:bibliographicCitation": "U.S. Department of Education, National Center for Education Statistics. Common Core of Data (CCD), Public Elementary/Secondary School Universe Survey, Colorado, 2024-25. Retrieved 2026-12-22 from https://nces.ed.gov/ccd/. Accessed via the Corpus Initiative, ID us-co-nces-ccd."
+      "dct:bibliographicCitation": "U.S. Department of Education, National Center for Education Statistics. Common Core of Data (CCD), Public Elementary/Secondary School Universe Survey, Colorado, 2024-25. Retrieved 2026-12-24 from https://nces.ed.gov/ccd/. Accessed via the Corpus Initiative, ID us-co-nces-ccd."
     },
     {
       "@id": "https://corpusinitiative.com/datasets/us/co/usda-agcensus-2022-producer-race/",
@@ -2029,7 +2029,7 @@
         "race",
         "ethnicity"
       ],
-      "dct:bibliographicCitation": "U.S. Department of Education, Office for Civil Rights. Civil Rights Data Collection, 2023-24, Idaho. Retrieved 2026-12-22 from https://civilrightsdata.ed.gov/data. Accessed via the Corpus Initiative, ID us-id-ed-crdc."
+      "dct:bibliographicCitation": "U.S. Department of Education, Office for Civil Rights. Civil Rights Data Collection, 2023-24, Idaho. Retrieved 2026-12-24 from https://civilrightsdata.ed.gov/data. Accessed via the Corpus Initiative, ID us-id-ed-crdc."
     },
     {
       "@id": "https://corpusinitiative.com/datasets/us/id/fbi-hate-crime-statistics/",
@@ -2065,7 +2065,7 @@
         "race",
         "ethnicity"
       ],
-      "dct:bibliographicCitation": "Federal Financial Institutions Examination Council. Home Mortgage Disclosure Act (HMDA) Public Data, Idaho, 2025. Retrieved 2026-12-22 from https://ffiec.cfpb.gov/data-browser/. Accessed via the Corpus Initiative, ID us-id-ffiec-hmda."
+      "dct:bibliographicCitation": "Federal Financial Institutions Examination Council. Home Mortgage Disclosure Act (HMDA) Public Data, Idaho, 2025. Retrieved 2026-12-24 from https://ffiec.cfpb.gov/data-browser/. Accessed via the Corpus Initiative, ID us-id-ffiec-hmda."
     },
     {
       "@id": "https://corpusinitiative.com/datasets/us/id/hud-chas-housing-problems/",
@@ -2104,7 +2104,7 @@
         "race",
         "ethnicity"
       ],
-      "dct:bibliographicCitation": "U.S. Department of Education, National Center for Education Statistics. Common Core of Data (CCD), Public Elementary/Secondary School Universe Survey, Idaho, 2024-25. Retrieved 2026-12-22 from https://nces.ed.gov/ccd/. Accessed via the Corpus Initiative, ID us-id-nces-ccd."
+      "dct:bibliographicCitation": "U.S. Department of Education, National Center for Education Statistics. Common Core of Data (CCD), Public Elementary/Secondary School Universe Survey, Idaho, 2024-25. Retrieved 2026-12-24 from https://nces.ed.gov/ccd/. Accessed via the Corpus Initiative, ID us-id-nces-ccd."
     },
     {
       "@id": "https://corpusinitiative.com/datasets/us/id/usda-agcensus-2022-producer-race/",
@@ -2545,7 +2545,7 @@
         "race",
         "ethnicity"
       ],
-      "dct:bibliographicCitation": "U.S. Department of Education, Office for Civil Rights. Civil Rights Data Collection, 2023-24, Wyoming. Retrieved 2026-12-22 from https://civilrightsdata.ed.gov/data. Accessed via the Corpus Initiative, ID us-wy-ed-crdc."
+      "dct:bibliographicCitation": "U.S. Department of Education, Office for Civil Rights. Civil Rights Data Collection, 2023-24, Wyoming. Retrieved 2026-12-24 from https://civilrightsdata.ed.gov/data. Accessed via the Corpus Initiative, ID us-wy-ed-crdc."
     },
     {
       "@id": "https://corpusinitiative.com/datasets/us/wy/fbi-hate-crime-statistics/",
@@ -2581,7 +2581,7 @@
         "race",
         "ethnicity"
       ],
-      "dct:bibliographicCitation": "Federal Financial Institutions Examination Council. Home Mortgage Disclosure Act (HMDA) Public Data, Wyoming, 2025. Retrieved 2026-12-22 from https://ffiec.cfpb.gov/data-browser/. Accessed via the Corpus Initiative, ID us-wy-ffiec-hmda."
+      "dct:bibliographicCitation": "Federal Financial Institutions Examination Council. Home Mortgage Disclosure Act (HMDA) Public Data, Wyoming, 2025. Retrieved 2026-12-24 from https://ffiec.cfpb.gov/data-browser/. Accessed via the Corpus Initiative, ID us-wy-ffiec-hmda."
     },
     {
       "@id": "https://corpusinitiative.com/datasets/us/wy/hud-chas-housing-problems/",
@@ -2620,7 +2620,7 @@
         "race",
         "ethnicity"
       ],
-      "dct:bibliographicCitation": "U.S. Department of Education, National Center for Education Statistics. Common Core of Data (CCD), Public Elementary/Secondary School Universe Survey, Wyoming, 2024-25. Retrieved 2026-12-22 from https://nces.ed.gov/ccd/. Accessed via the Corpus Initiative, ID us-wy-nces-ccd."
+      "dct:bibliographicCitation": "U.S. Department of Education, National Center for Education Statistics. Common Core of Data (CCD), Public Elementary/Secondary School Universe Survey, Wyoming, 2024-25. Retrieved 2026-12-24 from https://nces.ed.gov/ccd/. Accessed via the Corpus Initiative, ID us-wy-nces-ccd."
     },
     {
       "@id": "https://corpusinitiative.com/datasets/us/wy/usda-agcensus-2022-producer-race/",

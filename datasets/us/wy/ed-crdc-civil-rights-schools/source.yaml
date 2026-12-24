@@ -52,15 +52,15 @@ source_url: https://civilrightsdata.ed.gov/
 citation:
   text: U.S. Department of Education, Office for Civil Rights. Civil Rights Data Collection, 2023-24, Wyoming. Retrieved {retrieved}
     from https://civilrightsdata.ed.gov/data
-  retrieved: "2026-12-22"
+  retrieved: "2026-12-24"
 caveats:
 - A higher suspension rate does not prove unfair treatment by itself. These figures do not say why students were suspended.
 - Counts students with at least one out-of-school suspension, with or without a disability. Schools are added up by the Corpus Initiative.
 - The owner makes small random changes to student counts to protect privacy (described in its 2021-22 manual), so figures can be off by a
   few students.
 - Students reported as nonbinary are not in these figures. The owner withheld those counts for 2023-24.
-- To protect students, district counts of 1 to 4 are left blank with a note, there is no rate under 30 students, and figures for single
-  schools are not copied here.
+- To protect students, counts of 1 to 4 are left blank with a note, there is no rate under 30 students, and figures for single
+  schools are not copied here. Some larger figures next to them are blank too, so that a small count cannot be worked out by subtraction.
 - Use only the public-use file. The restricted-use file needs an NCES license and will never be in the corpus.
 keywords:
 - Wyoming

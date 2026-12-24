@@ -44,7 +44,7 @@ us-id-ed-crdc,district,1600030,ABERDEEN DISTRICT,Black or African American,Suspe
 us-id-ed-crdc,district,1600030,ABERDEEN DISTRICT,White,Students,225,
 us-id-ed-crdc,district,1600030,ABERDEEN DISTRICT,White,Students suspended out of school,5,
 us-id-ed-crdc,district,1600030,ABERDEEN DISTRICT,White,Suspension rate (%),2.2,
-us-id-ed-crdc,district,1600030,ABERDEEN DISTRICT,Two or more races,Students,6,
+us-id-ed-crdc,district,1600030,ABERDEEN DISTRICT,Two or more races,Students,,Left out so that a count of 1 to 4 cannot be worked out
 us-id-ed-crdc,district,1600030,ABERDEEN DISTRICT,Two or more races,Students suspended out of school,0,
 us-id-ed-crdc,district,1600030,ABERDEEN DISTRICT,Two or more races,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
 us-id-ed-crdc,district,1600175,ALTURAS INTERNATIONAL ACADEMY INC.,All students,Students,576,
@@ -87,9 +87,9 @@ us-id-ed-crdc,district,1600060,AMERICAN FALLS JOINT DISTRICT,Black or African Am
 us-id-ed-crdc,district,1600060,AMERICAN FALLS JOINT DISTRICT,Black or African American,Students suspended out of school,0,
 us-id-ed-crdc,district,1600060,AMERICAN FALLS JOINT DISTRICT,Black or African American,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
 us-id-ed-crdc,district,1600060,AMERICAN FALLS JOINT DISTRICT,White,Students,691,
-us-id-ed-crdc,district,1600060,AMERICAN FALLS JOINT DISTRICT,White,Students suspended out of school,27,
-us-id-ed-crdc,district,1600060,AMERICAN FALLS JOINT DISTRICT,White,Suspension rate (%),3.9,
-us-id-ed-crdc,district,1600060,AMERICAN FALLS JOINT DISTRICT,Two or more races,Students,417,
+us-id-ed-crdc,district,1600060,AMERICAN FALLS JOINT DISTRICT,White,Students suspended out of school,,Left out so that a count of 1 to 4 cannot be worked out
+us-id-ed-crdc,district,1600060,AMERICAN FALLS JOINT DISTRICT,White,Suspension rate (%),,Left out so that a count of 1 to 4 cannot be worked out
+us-id-ed-crdc,district,1600060,AMERICAN FALLS JOINT DISTRICT,Two or more races,Students,,Left out so that a count of 1 to 4 cannot be worked out
 us-id-ed-crdc,district,1600060,AMERICAN FALLS JOINT DISTRICT,Two or more races,Students suspended out of school,,1 to 4 students: exact count left out to protect them
 us-id-ed-crdc,district,1600060,AMERICAN FALLS JOINT DISTRICT,Two or more races,Suspension rate (%),,1 to 4 students: exact count left out to protect them
 us-id-ed-crdc,district,1600162,AMERICAN HERITAGE CHARTER SCHOOL INC.,All students,Students,538,
@@ -158,7 +158,7 @@ us-id-ed-crdc,district,1600150,AVERY ELEMENTARY DISTRICT,All students,Suspension
 us-id-ed-crdc,district,1600150,AVERY ELEMENTARY DISTRICT,Hispanic or Latino,Students,,1 to 4 students: exact count left out to protect them
 us-id-ed-crdc,district,1600150,AVERY ELEMENTARY DISTRICT,Hispanic or Latino,Students suspended out of school,0,
 us-id-ed-crdc,district,1600150,AVERY ELEMENTARY DISTRICT,Hispanic or Latino,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
-us-id-ed-crdc,district,1600150,AVERY ELEMENTARY DISTRICT,White,Students,16,
+us-id-ed-crdc,district,1600150,AVERY ELEMENTARY DISTRICT,White,Students,,Left out so that a count of 1 to 4 cannot be worked out
 us-id-ed-crdc,district,1600150,AVERY ELEMENTARY DISTRICT,White,Students suspended out of school,0,
 us-id-ed-crdc,district,1600150,AVERY ELEMENTARY DISTRICT,White,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
 us-id-ed-crdc,district,1600180,BASIN SCHOOL DISTRICT,All students,Students,380,
@@ -204,9 +204,9 @@ us-id-ed-crdc,district,1600240,BEAR LAKE COUNTY DISTRICT,Black or African Americ
 us-id-ed-crdc,district,1600240,BEAR LAKE COUNTY DISTRICT,Black or African American,Students suspended out of school,0,
 us-id-ed-crdc,district,1600240,BEAR LAKE COUNTY DISTRICT,Black or African American,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
 us-id-ed-crdc,district,1600240,BEAR LAKE COUNTY DISTRICT,White,Students,1355,
-us-id-ed-crdc,district,1600240,BEAR LAKE COUNTY DISTRICT,White,Students suspended out of school,20,
-us-id-ed-crdc,district,1600240,BEAR LAKE COUNTY DISTRICT,White,Suspension rate (%),1.5,
-us-id-ed-crdc,district,1600240,BEAR LAKE COUNTY DISTRICT,Two or more races,Students,16,
+us-id-ed-crdc,district,1600240,BEAR LAKE COUNTY DISTRICT,White,Students suspended out of school,,Left out so that a count of 1 to 4 cannot be worked out
+us-id-ed-crdc,district,1600240,BEAR LAKE COUNTY DISTRICT,White,Suspension rate (%),,Left out so that a count of 1 to 4 cannot be worked out
+us-id-ed-crdc,district,1600240,BEAR LAKE COUNTY DISTRICT,Two or more races,Students,,Left out so that a count of 1 to 4 cannot be worked out
 us-id-ed-crdc,district,1600240,BEAR LAKE COUNTY DISTRICT,Two or more races,Students suspended out of school,0,
 us-id-ed-crdc,district,1600240,BEAR LAKE COUNTY DISTRICT,Two or more races,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
 us-id-ed-crdc,district,1600153,BLACKFOOT CHARTER COMMUNITY LEARNING CENTER INC.,All students,Students,399,
@@ -228,8 +228,8 @@ us-id-ed-crdc,district,1600153,BLACKFOOT CHARTER COMMUNITY LEARNING CENTER INC.,
 us-id-ed-crdc,district,1600153,BLACKFOOT CHARTER COMMUNITY LEARNING CENTER INC.,Black or African American,Students suspended out of school,0,
 us-id-ed-crdc,district,1600153,BLACKFOOT CHARTER COMMUNITY LEARNING CENTER INC.,Black or African American,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
 us-id-ed-crdc,district,1600153,BLACKFOOT CHARTER COMMUNITY LEARNING CENTER INC.,White,Students,282,
-us-id-ed-crdc,district,1600153,BLACKFOOT CHARTER COMMUNITY LEARNING CENTER INC.,White,Students suspended out of school,13,
-us-id-ed-crdc,district,1600153,BLACKFOOT CHARTER COMMUNITY LEARNING CENTER INC.,White,Suspension rate (%),4.6,
+us-id-ed-crdc,district,1600153,BLACKFOOT CHARTER COMMUNITY LEARNING CENTER INC.,White,Students suspended out of school,,Left out so that a count of 1 to 4 cannot be worked out
+us-id-ed-crdc,district,1600153,BLACKFOOT CHARTER COMMUNITY LEARNING CENTER INC.,White,Suspension rate (%),,Left out so that a count of 1 to 4 cannot be worked out
 us-id-ed-crdc,district,1600153,BLACKFOOT CHARTER COMMUNITY LEARNING CENTER INC.,Two or more races,Students,22,
 us-id-ed-crdc,district,1600153,BLACKFOOT CHARTER COMMUNITY LEARNING CENTER INC.,Two or more races,Students suspended out of school,0,
 us-id-ed-crdc,district,1600153,BLACKFOOT CHARTER COMMUNITY LEARNING CENTER INC.,Two or more races,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
@@ -255,8 +255,8 @@ us-id-ed-crdc,district,1600270,BLACKFOOT DISTRICT,White,Students,2318,
 us-id-ed-crdc,district,1600270,BLACKFOOT DISTRICT,White,Students suspended out of school,136,
 us-id-ed-crdc,district,1600270,BLACKFOOT DISTRICT,White,Suspension rate (%),5.9,
 us-id-ed-crdc,district,1600270,BLACKFOOT DISTRICT,Two or more races,Students,625,
-us-id-ed-crdc,district,1600270,BLACKFOOT DISTRICT,Two or more races,Students suspended out of school,8,
-us-id-ed-crdc,district,1600270,BLACKFOOT DISTRICT,Two or more races,Suspension rate (%),1.3,
+us-id-ed-crdc,district,1600270,BLACKFOOT DISTRICT,Two or more races,Students suspended out of school,,Left out so that a count of 1 to 4 cannot be worked out
+us-id-ed-crdc,district,1600270,BLACKFOOT DISTRICT,Two or more races,Suspension rate (%),,Left out so that a count of 1 to 4 cannot be worked out
 us-id-ed-crdc,district,1600300,BLAINE COUNTY DISTRICT,All students,Students,3470,
 us-id-ed-crdc,district,1600300,BLAINE COUNTY DISTRICT,All students,Students suspended out of school,77,
 us-id-ed-crdc,district,1600300,BLAINE COUNTY DISTRICT,All students,Suspension rate (%),2.2,
@@ -378,9 +378,9 @@ us-id-ed-crdc,district,1600450,BRUNEAU-GRAND VIEW JOINT SCHOOL DISTRICT,Black or
 us-id-ed-crdc,district,1600450,BRUNEAU-GRAND VIEW JOINT SCHOOL DISTRICT,Black or African American,Students suspended out of school,0,
 us-id-ed-crdc,district,1600450,BRUNEAU-GRAND VIEW JOINT SCHOOL DISTRICT,Black or African American,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
 us-id-ed-crdc,district,1600450,BRUNEAU-GRAND VIEW JOINT SCHOOL DISTRICT,White,Students,167,
-us-id-ed-crdc,district,1600450,BRUNEAU-GRAND VIEW JOINT SCHOOL DISTRICT,White,Students suspended out of school,7,
-us-id-ed-crdc,district,1600450,BRUNEAU-GRAND VIEW JOINT SCHOOL DISTRICT,White,Suspension rate (%),4.2,
-us-id-ed-crdc,district,1600450,BRUNEAU-GRAND VIEW JOINT SCHOOL DISTRICT,Two or more races,Students,6,
+us-id-ed-crdc,district,1600450,BRUNEAU-GRAND VIEW JOINT SCHOOL DISTRICT,White,Students suspended out of school,,Left out so that a count of 1 to 4 cannot be worked out
+us-id-ed-crdc,district,1600450,BRUNEAU-GRAND VIEW JOINT SCHOOL DISTRICT,White,Suspension rate (%),,Left out so that a count of 1 to 4 cannot be worked out
+us-id-ed-crdc,district,1600450,BRUNEAU-GRAND VIEW JOINT SCHOOL DISTRICT,Two or more races,Students,,Left out so that a count of 1 to 4 cannot be worked out
 us-id-ed-crdc,district,1600450,BRUNEAU-GRAND VIEW JOINT SCHOOL DISTRICT,Two or more races,Students suspended out of school,0,
 us-id-ed-crdc,district,1600450,BRUNEAU-GRAND VIEW JOINT SCHOOL DISTRICT,Two or more races,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
 us-id-ed-crdc,district,1600480,BUHL JOINT DISTRICT,All students,Students,1181,
@@ -423,8 +423,8 @@ us-id-ed-crdc,district,1600490,BUTTE COUNTY JOINT DISTRICT,Black or African Amer
 us-id-ed-crdc,district,1600490,BUTTE COUNTY JOINT DISTRICT,Black or African American,Students suspended out of school,0,
 us-id-ed-crdc,district,1600490,BUTTE COUNTY JOINT DISTRICT,Black or African American,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
 us-id-ed-crdc,district,1600490,BUTTE COUNTY JOINT DISTRICT,White,Students,357,
-us-id-ed-crdc,district,1600490,BUTTE COUNTY JOINT DISTRICT,White,Students suspended out of school,8,
-us-id-ed-crdc,district,1600490,BUTTE COUNTY JOINT DISTRICT,White,Suspension rate (%),2.2,
+us-id-ed-crdc,district,1600490,BUTTE COUNTY JOINT DISTRICT,White,Students suspended out of school,,Left out so that a count of 1 to 4 cannot be worked out
+us-id-ed-crdc,district,1600490,BUTTE COUNTY JOINT DISTRICT,White,Suspension rate (%),,Left out so that a count of 1 to 4 cannot be worked out
 us-id-ed-crdc,district,1600490,BUTTE COUNTY JOINT DISTRICT,Two or more races,Students,30,
 us-id-ed-crdc,district,1600490,BUTTE COUNTY JOINT DISTRICT,Two or more races,Students suspended out of school,,1 to 4 students: exact count left out to protect them
 us-id-ed-crdc,district,1600490,BUTTE COUNTY JOINT DISTRICT,Two or more races,Suspension rate (%),,1 to 4 students: exact count left out to protect them
@@ -485,9 +485,9 @@ us-id-ed-crdc,district,1600152,CANYON-OWYHEE SCHOOL SERVICE AGENCY (COSSA),Hispa
 us-id-ed-crdc,district,1600152,CANYON-OWYHEE SCHOOL SERVICE AGENCY (COSSA),Black or African American,Students,,1 to 4 students: exact count left out to protect them
 us-id-ed-crdc,district,1600152,CANYON-OWYHEE SCHOOL SERVICE AGENCY (COSSA),Black or African American,Students suspended out of school,0,
 us-id-ed-crdc,district,1600152,CANYON-OWYHEE SCHOOL SERVICE AGENCY (COSSA),Black or African American,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
-us-id-ed-crdc,district,1600152,CANYON-OWYHEE SCHOOL SERVICE AGENCY (COSSA),White,Students,52,
+us-id-ed-crdc,district,1600152,CANYON-OWYHEE SCHOOL SERVICE AGENCY (COSSA),White,Students,,Left out so that a count of 1 to 4 cannot be worked out
 us-id-ed-crdc,district,1600152,CANYON-OWYHEE SCHOOL SERVICE AGENCY (COSSA),White,Students suspended out of school,25,
-us-id-ed-crdc,district,1600152,CANYON-OWYHEE SCHOOL SERVICE AGENCY (COSSA),White,Suspension rate (%),48.1,
+us-id-ed-crdc,district,1600152,CANYON-OWYHEE SCHOOL SERVICE AGENCY (COSSA),White,Suspension rate (%),,Left out so that a count of 1 to 4 cannot be worked out
 us-id-ed-crdc,district,1600152,CANYON-OWYHEE SCHOOL SERVICE AGENCY (COSSA),Two or more races,Students,,1 to 4 students: exact count left out to protect them
 us-id-ed-crdc,district,1600152,CANYON-OWYHEE SCHOOL SERVICE AGENCY (COSSA),Two or more races,Students suspended out of school,0,
 us-id-ed-crdc,district,1600152,CANYON-OWYHEE SCHOOL SERVICE AGENCY (COSSA),Two or more races,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
@@ -528,8 +528,8 @@ us-id-ed-crdc,district,1600660,CASSIA COUNTY JOINT DISTRICT,Black or African Ame
 us-id-ed-crdc,district,1600660,CASSIA COUNTY JOINT DISTRICT,Black or African American,Students suspended out of school,0,
 us-id-ed-crdc,district,1600660,CASSIA COUNTY JOINT DISTRICT,Black or African American,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
 us-id-ed-crdc,district,1600660,CASSIA COUNTY JOINT DISTRICT,White,Students,3490,
-us-id-ed-crdc,district,1600660,CASSIA COUNTY JOINT DISTRICT,White,Students suspended out of school,32,
-us-id-ed-crdc,district,1600660,CASSIA COUNTY JOINT DISTRICT,White,Suspension rate (%),0.9,
+us-id-ed-crdc,district,1600660,CASSIA COUNTY JOINT DISTRICT,White,Students suspended out of school,,Left out so that a count of 1 to 4 cannot be worked out
+us-id-ed-crdc,district,1600660,CASSIA COUNTY JOINT DISTRICT,White,Suspension rate (%),,Left out so that a count of 1 to 4 cannot be worked out
 us-id-ed-crdc,district,1600660,CASSIA COUNTY JOINT DISTRICT,Two or more races,Students,64,
 us-id-ed-crdc,district,1600660,CASSIA COUNTY JOINT DISTRICT,Two or more races,Students suspended out of school,,1 to 4 students: exact count left out to protect them
 us-id-ed-crdc,district,1600660,CASSIA COUNTY JOINT DISTRICT,Two or more races,Suspension rate (%),,1 to 4 students: exact count left out to protect them
@@ -537,8 +537,8 @@ us-id-ed-crdc,district,1600690,CASTLEFORD DISTRICT,All students,Students,300,
 us-id-ed-crdc,district,1600690,CASTLEFORD DISTRICT,All students,Students suspended out of school,10,
 us-id-ed-crdc,district,1600690,CASTLEFORD DISTRICT,All students,Suspension rate (%),3.3,
 us-id-ed-crdc,district,1600690,CASTLEFORD DISTRICT,Hispanic or Latino,Students,105,
-us-id-ed-crdc,district,1600690,CASTLEFORD DISTRICT,Hispanic or Latino,Students suspended out of school,6,
-us-id-ed-crdc,district,1600690,CASTLEFORD DISTRICT,Hispanic or Latino,Suspension rate (%),5.7,
+us-id-ed-crdc,district,1600690,CASTLEFORD DISTRICT,Hispanic or Latino,Students suspended out of school,,Left out so that a count of 1 to 4 cannot be worked out
+us-id-ed-crdc,district,1600690,CASTLEFORD DISTRICT,Hispanic or Latino,Suspension rate (%),,Left out so that a count of 1 to 4 cannot be worked out
 us-id-ed-crdc,district,1600690,CASTLEFORD DISTRICT,White,Students,195,
 us-id-ed-crdc,district,1600690,CASTLEFORD DISTRICT,White,Students suspended out of school,,1 to 4 students: exact count left out to protect them
 us-id-ed-crdc,district,1600690,CASTLEFORD DISTRICT,White,Suspension rate (%),,1 to 4 students: exact count left out to protect them
@@ -572,9 +572,9 @@ us-id-ed-crdc,district,1600750,CLARK COUNTY DISTRICT,Hispanic or Latino,Suspensi
 us-id-ed-crdc,district,1600750,CLARK COUNTY DISTRICT,Black or African American,Students,,1 to 4 students: exact count left out to protect them
 us-id-ed-crdc,district,1600750,CLARK COUNTY DISTRICT,Black or African American,Students suspended out of school,0,
 us-id-ed-crdc,district,1600750,CLARK COUNTY DISTRICT,Black or African American,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
-us-id-ed-crdc,district,1600750,CLARK COUNTY DISTRICT,White,Students,47,
+us-id-ed-crdc,district,1600750,CLARK COUNTY DISTRICT,White,Students,,Left out so that a count of 1 to 4 cannot be worked out
 us-id-ed-crdc,district,1600750,CLARK COUNTY DISTRICT,White,Students suspended out of school,0,
-us-id-ed-crdc,district,1600750,CLARK COUNTY DISTRICT,White,Suspension rate (%),0.0,
+us-id-ed-crdc,district,1600750,CLARK COUNTY DISTRICT,White,Suspension rate (%),,Left out so that a count of 1 to 4 cannot be worked out
 us-id-ed-crdc,district,1600173,COEUR D'ALENE CHARTER ACADEMY INC.,All students,Students,638,
 us-id-ed-crdc,district,1600173,COEUR D'ALENE CHARTER ACADEMY INC.,All students,Students suspended out of school,26,
 us-id-ed-crdc,district,1600173,COEUR D'ALENE CHARTER ACADEMY INC.,All students,Suspension rate (%),4.1,
@@ -591,11 +591,11 @@ us-id-ed-crdc,district,1600173,COEUR D'ALENE CHARTER ACADEMY INC.,Native Hawaiia
 us-id-ed-crdc,district,1600173,COEUR D'ALENE CHARTER ACADEMY INC.,Native Hawaiian or Other Pacific Islander,Students suspended out of school,0,
 us-id-ed-crdc,district,1600173,COEUR D'ALENE CHARTER ACADEMY INC.,Native Hawaiian or Other Pacific Islander,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
 us-id-ed-crdc,district,1600173,COEUR D'ALENE CHARTER ACADEMY INC.,White,Students,527,
-us-id-ed-crdc,district,1600173,COEUR D'ALENE CHARTER ACADEMY INC.,White,Students suspended out of school,24,
-us-id-ed-crdc,district,1600173,COEUR D'ALENE CHARTER ACADEMY INC.,White,Suspension rate (%),4.6,
-us-id-ed-crdc,district,1600173,COEUR D'ALENE CHARTER ACADEMY INC.,Two or more races,Students,43,
+us-id-ed-crdc,district,1600173,COEUR D'ALENE CHARTER ACADEMY INC.,White,Students suspended out of school,,Left out so that a count of 1 to 4 cannot be worked out
+us-id-ed-crdc,district,1600173,COEUR D'ALENE CHARTER ACADEMY INC.,White,Suspension rate (%),,Left out so that a count of 1 to 4 cannot be worked out
+us-id-ed-crdc,district,1600173,COEUR D'ALENE CHARTER ACADEMY INC.,Two or more races,Students,,Left out so that a count of 1 to 4 cannot be worked out
 us-id-ed-crdc,district,1600173,COEUR D'ALENE CHARTER ACADEMY INC.,Two or more races,Students suspended out of school,0,
-us-id-ed-crdc,district,1600173,COEUR D'ALENE CHARTER ACADEMY INC.,Two or more races,Suspension rate (%),0.0,
+us-id-ed-crdc,district,1600173,COEUR D'ALENE CHARTER ACADEMY INC.,Two or more races,Suspension rate (%),,Left out so that a count of 1 to 4 cannot be worked out
 us-id-ed-crdc,district,1600780,COEUR D'ALENE DISTRICT,All students,Students,9591,
 us-id-ed-crdc,district,1600780,COEUR D'ALENE DISTRICT,All students,Students suspended out of school,330,
 us-id-ed-crdc,district,1600780,COEUR D'ALENE DISTRICT,All students,Suspension rate (%),3.4,
@@ -741,8 +741,8 @@ us-id-ed-crdc,district,1600189,ELEVATE ACADEMY INC.,White,Students,180,
 us-id-ed-crdc,district,1600189,ELEVATE ACADEMY INC.,White,Students suspended out of school,86,
 us-id-ed-crdc,district,1600189,ELEVATE ACADEMY INC.,White,Suspension rate (%),47.8,
 us-id-ed-crdc,district,1600189,ELEVATE ACADEMY INC.,Two or more races,Students,17,
-us-id-ed-crdc,district,1600189,ELEVATE ACADEMY INC.,Two or more races,Students suspended out of school,5,
-us-id-ed-crdc,district,1600189,ELEVATE ACADEMY INC.,Two or more races,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
+us-id-ed-crdc,district,1600189,ELEVATE ACADEMY INC.,Two or more races,Students suspended out of school,,Left out so that a count of 1 to 4 cannot be worked out
+us-id-ed-crdc,district,1600189,ELEVATE ACADEMY INC.,Two or more races,Suspension rate (%),,Left out so that a count of 1 to 4 cannot be worked out
 us-id-ed-crdc,district,1601020,EMMETT INDEPENDENT DISTRICT,All students,Students,3398,
 us-id-ed-crdc,district,1601020,EMMETT INDEPENDENT DISTRICT,All students,Students suspended out of school,138,
 us-id-ed-crdc,district,1601020,EMMETT INDEPENDENT DISTRICT,All students,Suspension rate (%),4.1,
@@ -791,9 +791,9 @@ us-id-ed-crdc,district,1600008,FALCON RIDGE PUBLIC CHARTER SCHOOL INC.,Two or mo
 us-id-ed-crdc,district,1600186,FERN-WATERS PUBLIC CHARTER SCHOOL INC.,All students,Students,78,
 us-id-ed-crdc,district,1600186,FERN-WATERS PUBLIC CHARTER SCHOOL INC.,All students,Students suspended out of school,0,
 us-id-ed-crdc,district,1600186,FERN-WATERS PUBLIC CHARTER SCHOOL INC.,All students,Suspension rate (%),0.0,
-us-id-ed-crdc,district,1600186,FERN-WATERS PUBLIC CHARTER SCHOOL INC.,White,Students,77,
+us-id-ed-crdc,district,1600186,FERN-WATERS PUBLIC CHARTER SCHOOL INC.,White,Students,,Left out so that a count of 1 to 4 cannot be worked out
 us-id-ed-crdc,district,1600186,FERN-WATERS PUBLIC CHARTER SCHOOL INC.,White,Students suspended out of school,0,
-us-id-ed-crdc,district,1600186,FERN-WATERS PUBLIC CHARTER SCHOOL INC.,White,Suspension rate (%),0.0,
+us-id-ed-crdc,district,1600186,FERN-WATERS PUBLIC CHARTER SCHOOL INC.,White,Suspension rate (%),,Left out so that a count of 1 to 4 cannot be worked out
 us-id-ed-crdc,district,1600186,FERN-WATERS PUBLIC CHARTER SCHOOL INC.,Two or more races,Students,,1 to 4 students: exact count left out to protect them
 us-id-ed-crdc,district,1600186,FERN-WATERS PUBLIC CHARTER SCHOOL INC.,Two or more races,Students suspended out of school,0,
 us-id-ed-crdc,district,1600186,FERN-WATERS PUBLIC CHARTER SCHOOL INC.,Two or more races,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
@@ -816,8 +816,8 @@ us-id-ed-crdc,district,1601050,FILER DISTRICT,Black or African American,Students
 us-id-ed-crdc,district,1601050,FILER DISTRICT,Black or African American,Students suspended out of school,,1 to 4 students: exact count left out to protect them
 us-id-ed-crdc,district,1601050,FILER DISTRICT,Black or African American,Suspension rate (%),,1 to 4 students: exact count left out to protect them
 us-id-ed-crdc,district,1601050,FILER DISTRICT,White,Students,1252,
-us-id-ed-crdc,district,1601050,FILER DISTRICT,White,Students suspended out of school,31,
-us-id-ed-crdc,district,1601050,FILER DISTRICT,White,Suspension rate (%),2.5,
+us-id-ed-crdc,district,1601050,FILER DISTRICT,White,Students suspended out of school,,Left out so that a count of 1 to 4 cannot be worked out
+us-id-ed-crdc,district,1601050,FILER DISTRICT,White,Suspension rate (%),,Left out so that a count of 1 to 4 cannot be worked out
 us-id-ed-crdc,district,1601050,FILER DISTRICT,Two or more races,Students,10,
 us-id-ed-crdc,district,1601050,FILER DISTRICT,Two or more races,Students suspended out of school,0,
 us-id-ed-crdc,district,1601050,FILER DISTRICT,Two or more races,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
@@ -890,9 +890,9 @@ us-id-ed-crdc,district,1601110,FREMONT COUNTY JOINT DISTRICT,Black or African Am
 us-id-ed-crdc,district,1601110,FREMONT COUNTY JOINT DISTRICT,White,Students,1670,
 us-id-ed-crdc,district,1601110,FREMONT COUNTY JOINT DISTRICT,White,Students suspended out of school,11,
 us-id-ed-crdc,district,1601110,FREMONT COUNTY JOINT DISTRICT,White,Suspension rate (%),0.7,
-us-id-ed-crdc,district,1601110,FREMONT COUNTY JOINT DISTRICT,Two or more races,Students,40,
+us-id-ed-crdc,district,1601110,FREMONT COUNTY JOINT DISTRICT,Two or more races,Students,,Left out so that a count of 1 to 4 cannot be worked out
 us-id-ed-crdc,district,1601110,FREMONT COUNTY JOINT DISTRICT,Two or more races,Students suspended out of school,0,
-us-id-ed-crdc,district,1601110,FREMONT COUNTY JOINT DISTRICT,Two or more races,Suspension rate (%),0.0,
+us-id-ed-crdc,district,1601110,FREMONT COUNTY JOINT DISTRICT,Two or more races,Suspension rate (%),,Left out so that a count of 1 to 4 cannot be worked out
 us-id-ed-crdc,district,1601140,FRUITLAND DISTRICT,All students,Students,1609,
 us-id-ed-crdc,district,1601140,FRUITLAND DISTRICT,All students,Students suspended out of school,59,
 us-id-ed-crdc,district,1601140,FRUITLAND DISTRICT,All students,Suspension rate (%),3.7,
@@ -935,7 +935,7 @@ us-id-ed-crdc,district,1600181,FUTURE PUBLIC SCHOOL INC.,Black or African Americ
 us-id-ed-crdc,district,1600181,FUTURE PUBLIC SCHOOL INC.,White,Students,245,
 us-id-ed-crdc,district,1600181,FUTURE PUBLIC SCHOOL INC.,White,Students suspended out of school,5,
 us-id-ed-crdc,district,1600181,FUTURE PUBLIC SCHOOL INC.,White,Suspension rate (%),2.0,
-us-id-ed-crdc,district,1600181,FUTURE PUBLIC SCHOOL INC.,Two or more races,Students,34,
+us-id-ed-crdc,district,1600181,FUTURE PUBLIC SCHOOL INC.,Two or more races,Students,,Left out so that a count of 1 to 4 cannot be worked out
 us-id-ed-crdc,district,1600181,FUTURE PUBLIC SCHOOL INC.,Two or more races,Students suspended out of school,,1 to 4 students: exact count left out to protect them
 us-id-ed-crdc,district,1600181,FUTURE PUBLIC SCHOOL INC.,Two or more races,Suspension rate (%),,1 to 4 students: exact count left out to protect them
 us-id-ed-crdc,district,1601170,GARDEN VALLEY DISTRICT,All students,Students,308,
@@ -980,7 +980,7 @@ us-id-ed-crdc,district,1600179,GEM PREP: MERIDIAN LLC,Black or African American,
 us-id-ed-crdc,district,1600179,GEM PREP: MERIDIAN LLC,White,Students,371,
 us-id-ed-crdc,district,1600179,GEM PREP: MERIDIAN LLC,White,Students suspended out of school,11,
 us-id-ed-crdc,district,1600179,GEM PREP: MERIDIAN LLC,White,Suspension rate (%),3.0,
-us-id-ed-crdc,district,1600179,GEM PREP: MERIDIAN LLC,Two or more races,Students,10,
+us-id-ed-crdc,district,1600179,GEM PREP: MERIDIAN LLC,Two or more races,Students,,Left out so that a count of 1 to 4 cannot be worked out
 us-id-ed-crdc,district,1600179,GEM PREP: MERIDIAN LLC,Two or more races,Students suspended out of school,0,
 us-id-ed-crdc,district,1600179,GEM PREP: MERIDIAN LLC,Two or more races,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
 us-id-ed-crdc,district,1600172,GEM PREP: ONLINE LLC,All students,Students,371,
@@ -1065,8 +1065,8 @@ us-id-ed-crdc,district,1601230,GLENNS FERRY JOINT DISTRICT,Black or African Amer
 us-id-ed-crdc,district,1601230,GLENNS FERRY JOINT DISTRICT,Black or African American,Students suspended out of school,0,
 us-id-ed-crdc,district,1601230,GLENNS FERRY JOINT DISTRICT,Black or African American,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
 us-id-ed-crdc,district,1601230,GLENNS FERRY JOINT DISTRICT,White,Students,230,
-us-id-ed-crdc,district,1601230,GLENNS FERRY JOINT DISTRICT,White,Students suspended out of school,7,
-us-id-ed-crdc,district,1601230,GLENNS FERRY JOINT DISTRICT,White,Suspension rate (%),3.0,
+us-id-ed-crdc,district,1601230,GLENNS FERRY JOINT DISTRICT,White,Students suspended out of school,,Left out so that a count of 1 to 4 cannot be worked out
+us-id-ed-crdc,district,1601230,GLENNS FERRY JOINT DISTRICT,White,Suspension rate (%),,Left out so that a count of 1 to 4 cannot be worked out
 us-id-ed-crdc,district,1601230,GLENNS FERRY JOINT DISTRICT,Two or more races,Students,,1 to 4 students: exact count left out to protect them
 us-id-ed-crdc,district,1601230,GLENNS FERRY JOINT DISTRICT,Two or more races,Students suspended out of school,0,
 us-id-ed-crdc,district,1601230,GLENNS FERRY JOINT DISTRICT,Two or more races,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
@@ -1089,9 +1089,9 @@ us-id-ed-crdc,district,1601260,GOODING JOINT DISTRICT,Black or African American,
 us-id-ed-crdc,district,1601260,GOODING JOINT DISTRICT,Black or African American,Students suspended out of school,0,
 us-id-ed-crdc,district,1601260,GOODING JOINT DISTRICT,Black or African American,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
 us-id-ed-crdc,district,1601260,GOODING JOINT DISTRICT,White,Students,670,
-us-id-ed-crdc,district,1601260,GOODING JOINT DISTRICT,White,Students suspended out of school,19,
-us-id-ed-crdc,district,1601260,GOODING JOINT DISTRICT,White,Suspension rate (%),2.8,
-us-id-ed-crdc,district,1601260,GOODING JOINT DISTRICT,Two or more races,Students,13,
+us-id-ed-crdc,district,1601260,GOODING JOINT DISTRICT,White,Students suspended out of school,,Left out so that a count of 1 to 4 cannot be worked out
+us-id-ed-crdc,district,1601260,GOODING JOINT DISTRICT,White,Suspension rate (%),,Left out so that a count of 1 to 4 cannot be worked out
+us-id-ed-crdc,district,1601260,GOODING JOINT DISTRICT,Two or more races,Students,,Left out so that a count of 1 to 4 cannot be worked out
 us-id-ed-crdc,district,1601260,GOODING JOINT DISTRICT,Two or more races,Students suspended out of school,,1 to 4 students: exact count left out to protect them
 us-id-ed-crdc,district,1601260,GOODING JOINT DISTRICT,Two or more races,Suspension rate (%),,1 to 4 students: exact count left out to protect them
 us-id-ed-crdc,district,1601290,GRACE JOINT DISTRICT,All students,Students,515,
@@ -1124,7 +1124,7 @@ us-id-ed-crdc,district,1601380,HAGERMAN JOINT DISTRICT,Black or African American
 us-id-ed-crdc,district,1601380,HAGERMAN JOINT DISTRICT,White,Students,286,
 us-id-ed-crdc,district,1601380,HAGERMAN JOINT DISTRICT,White,Students suspended out of school,13,
 us-id-ed-crdc,district,1601380,HAGERMAN JOINT DISTRICT,White,Suspension rate (%),4.5,
-us-id-ed-crdc,district,1601380,HAGERMAN JOINT DISTRICT,Two or more races,Students,13,
+us-id-ed-crdc,district,1601380,HAGERMAN JOINT DISTRICT,Two or more races,Students,,Left out so that a count of 1 to 4 cannot be worked out
 us-id-ed-crdc,district,1601380,HAGERMAN JOINT DISTRICT,Two or more races,Students suspended out of school,0,
 us-id-ed-crdc,district,1601380,HAGERMAN JOINT DISTRICT,Two or more races,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
 us-id-ed-crdc,district,1601410,HANSEN DISTRICT,All students,Students,311,
@@ -1349,9 +1349,9 @@ us-id-ed-crdc,district,1600016,IDAHO DEPARTMENT OF JUVENILE CORRECTIONS,Asian,Su
 us-id-ed-crdc,district,1600016,IDAHO DEPARTMENT OF JUVENILE CORRECTIONS,Black or African American,Students,8,
 us-id-ed-crdc,district,1600016,IDAHO DEPARTMENT OF JUVENILE CORRECTIONS,Black or African American,Students suspended out of school,0,
 us-id-ed-crdc,district,1600016,IDAHO DEPARTMENT OF JUVENILE CORRECTIONS,Black or African American,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
-us-id-ed-crdc,district,1600016,IDAHO DEPARTMENT OF JUVENILE CORRECTIONS,White,Students,75,
+us-id-ed-crdc,district,1600016,IDAHO DEPARTMENT OF JUVENILE CORRECTIONS,White,Students,,Left out so that a count of 1 to 4 cannot be worked out
 us-id-ed-crdc,district,1600016,IDAHO DEPARTMENT OF JUVENILE CORRECTIONS,White,Students suspended out of school,0,
-us-id-ed-crdc,district,1600016,IDAHO DEPARTMENT OF JUVENILE CORRECTIONS,White,Suspension rate (%),0.0,
+us-id-ed-crdc,district,1600016,IDAHO DEPARTMENT OF JUVENILE CORRECTIONS,White,Suspension rate (%),,Left out so that a count of 1 to 4 cannot be worked out
 us-id-ed-crdc,district,1600016,IDAHO DEPARTMENT OF JUVENILE CORRECTIONS,Two or more races,Students,,1 to 4 students: exact count left out to protect them
 us-id-ed-crdc,district,1600016,IDAHO DEPARTMENT OF JUVENILE CORRECTIONS,Two or more races,Students suspended out of school,0,
 us-id-ed-crdc,district,1600016,IDAHO DEPARTMENT OF JUVENILE CORRECTIONS,Two or more races,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
@@ -1439,9 +1439,9 @@ us-id-ed-crdc,district,1600004,IDAHO VIRTUAL ACADEMY INC.,Black or African Ameri
 us-id-ed-crdc,district,1600004,IDAHO VIRTUAL ACADEMY INC.,White,Students,1369,
 us-id-ed-crdc,district,1600004,IDAHO VIRTUAL ACADEMY INC.,White,Students suspended out of school,0,
 us-id-ed-crdc,district,1600004,IDAHO VIRTUAL ACADEMY INC.,White,Suspension rate (%),0.0,
-us-id-ed-crdc,district,1600004,IDAHO VIRTUAL ACADEMY INC.,Two or more races,Students,93,
+us-id-ed-crdc,district,1600004,IDAHO VIRTUAL ACADEMY INC.,Two or more races,Students,,Left out so that a count of 1 to 4 cannot be worked out
 us-id-ed-crdc,district,1600004,IDAHO VIRTUAL ACADEMY INC.,Two or more races,Students suspended out of school,0,
-us-id-ed-crdc,district,1600004,IDAHO VIRTUAL ACADEMY INC.,Two or more races,Suspension rate (%),0.0,
+us-id-ed-crdc,district,1600004,IDAHO VIRTUAL ACADEMY INC.,Two or more races,Suspension rate (%),,Left out so that a count of 1 to 4 cannot be worked out
 us-id-ed-crdc,district,1600148,IDAHO VIRTUAL EDUCATION PARTNERS INC.,All students,Students,477,
 us-id-ed-crdc,district,1600148,IDAHO VIRTUAL EDUCATION PARTNERS INC.,All students,Students suspended out of school,0,
 us-id-ed-crdc,district,1600148,IDAHO VIRTUAL EDUCATION PARTNERS INC.,All students,Suspension rate (%),0.0,
@@ -1502,9 +1502,9 @@ us-id-ed-crdc,district,1600011,INSPIRE ACADEMICS INC.,Black or African American,
 us-id-ed-crdc,district,1600011,INSPIRE ACADEMICS INC.,White,Students,1024,
 us-id-ed-crdc,district,1600011,INSPIRE ACADEMICS INC.,White,Students suspended out of school,,1 to 4 students: exact count left out to protect them
 us-id-ed-crdc,district,1600011,INSPIRE ACADEMICS INC.,White,Suspension rate (%),,1 to 4 students: exact count left out to protect them
-us-id-ed-crdc,district,1600011,INSPIRE ACADEMICS INC.,Two or more races,Students,63,
+us-id-ed-crdc,district,1600011,INSPIRE ACADEMICS INC.,Two or more races,Students,,Left out so that a count of 1 to 4 cannot be worked out
 us-id-ed-crdc,district,1600011,INSPIRE ACADEMICS INC.,Two or more races,Students suspended out of school,0,
-us-id-ed-crdc,district,1600011,INSPIRE ACADEMICS INC.,Two or more races,Suspension rate (%),0.0,
+us-id-ed-crdc,district,1600011,INSPIRE ACADEMICS INC.,Two or more races,Suspension rate (%),,Left out so that a count of 1 to 4 cannot be worked out
 us-id-ed-crdc,district,1600192,ISLAND PARK CHARTER SCHOOL INC.,All students,Students,22,
 us-id-ed-crdc,district,1600192,ISLAND PARK CHARTER SCHOOL INC.,All students,Students suspended out of school,0,
 us-id-ed-crdc,district,1600192,ISLAND PARK CHARTER SCHOOL INC.,All students,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
@@ -1514,7 +1514,7 @@ us-id-ed-crdc,district,1600192,ISLAND PARK CHARTER SCHOOL INC.,Asian,Suspension 
 us-id-ed-crdc,district,1600192,ISLAND PARK CHARTER SCHOOL INC.,White,Students,14,
 us-id-ed-crdc,district,1600192,ISLAND PARK CHARTER SCHOOL INC.,White,Students suspended out of school,0,
 us-id-ed-crdc,district,1600192,ISLAND PARK CHARTER SCHOOL INC.,White,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
-us-id-ed-crdc,district,1600192,ISLAND PARK CHARTER SCHOOL INC.,Two or more races,Students,6,
+us-id-ed-crdc,district,1600192,ISLAND PARK CHARTER SCHOOL INC.,Two or more races,Students,,Left out so that a count of 1 to 4 cannot be worked out
 us-id-ed-crdc,district,1600192,ISLAND PARK CHARTER SCHOOL INC.,Two or more races,Students suspended out of school,0,
 us-id-ed-crdc,district,1600192,ISLAND PARK CHARTER SCHOOL INC.,Two or more races,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
 us-id-ed-crdc,district,1600144,ISUCCEED VIRTUAL HIGH SCHOOL INC.,All students,Students,1171,
@@ -1563,8 +1563,8 @@ us-id-ed-crdc,district,1601570,JEFFERSON COUNTY JOINT DISTRICT,White,Students,56
 us-id-ed-crdc,district,1601570,JEFFERSON COUNTY JOINT DISTRICT,White,Students suspended out of school,87,
 us-id-ed-crdc,district,1601570,JEFFERSON COUNTY JOINT DISTRICT,White,Suspension rate (%),1.5,
 us-id-ed-crdc,district,1601570,JEFFERSON COUNTY JOINT DISTRICT,Two or more races,Students,254,
-us-id-ed-crdc,district,1601570,JEFFERSON COUNTY JOINT DISTRICT,Two or more races,Students suspended out of school,5,
-us-id-ed-crdc,district,1601570,JEFFERSON COUNTY JOINT DISTRICT,Two or more races,Suspension rate (%),2.0,
+us-id-ed-crdc,district,1601570,JEFFERSON COUNTY JOINT DISTRICT,Two or more races,Students suspended out of school,,Left out so that a count of 1 to 4 cannot be worked out
+us-id-ed-crdc,district,1601570,JEFFERSON COUNTY JOINT DISTRICT,Two or more races,Suspension rate (%),,Left out so that a count of 1 to 4 cannot be worked out
 us-id-ed-crdc,district,1601590,JEROME JOINT DISTRICT,All students,Students,3968,
 us-id-ed-crdc,district,1601590,JEROME JOINT DISTRICT,All students,Students suspended out of school,126,
 us-id-ed-crdc,district,1601590,JEROME JOINT DISTRICT,All students,Suspension rate (%),3.2,
@@ -1628,9 +1628,9 @@ us-id-ed-crdc,district,1601620,KAMIAH JOINT DISTRICT,Black or African American,S
 us-id-ed-crdc,district,1601620,KAMIAH JOINT DISTRICT,White,Students,270,
 us-id-ed-crdc,district,1601620,KAMIAH JOINT DISTRICT,White,Students suspended out of school,13,
 us-id-ed-crdc,district,1601620,KAMIAH JOINT DISTRICT,White,Suspension rate (%),4.8,
-us-id-ed-crdc,district,1601620,KAMIAH JOINT DISTRICT,Two or more races,Students,39,
-us-id-ed-crdc,district,1601620,KAMIAH JOINT DISTRICT,Two or more races,Students suspended out of school,7,
-us-id-ed-crdc,district,1601620,KAMIAH JOINT DISTRICT,Two or more races,Suspension rate (%),17.9,
+us-id-ed-crdc,district,1601620,KAMIAH JOINT DISTRICT,Two or more races,Students,,Left out so that a count of 1 to 4 cannot be worked out
+us-id-ed-crdc,district,1601620,KAMIAH JOINT DISTRICT,Two or more races,Students suspended out of school,,Left out so that a count of 1 to 4 cannot be worked out
+us-id-ed-crdc,district,1601620,KAMIAH JOINT DISTRICT,Two or more races,Suspension rate (%),,Left out so that a count of 1 to 4 cannot be worked out
 us-id-ed-crdc,district,1601650,KELLOGG JOINT DISTRICT,All students,Students,1139,
 us-id-ed-crdc,district,1601650,KELLOGG JOINT DISTRICT,All students,Students suspended out of school,76,
 us-id-ed-crdc,district,1601650,KELLOGG JOINT DISTRICT,All students,Suspension rate (%),6.7,
@@ -1650,9 +1650,9 @@ us-id-ed-crdc,district,1601650,KELLOGG JOINT DISTRICT,Black or African American,
 us-id-ed-crdc,district,1601650,KELLOGG JOINT DISTRICT,Black or African American,Students suspended out of school,0,
 us-id-ed-crdc,district,1601650,KELLOGG JOINT DISTRICT,Black or African American,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
 us-id-ed-crdc,district,1601650,KELLOGG JOINT DISTRICT,White,Students,1066,
-us-id-ed-crdc,district,1601650,KELLOGG JOINT DISTRICT,White,Students suspended out of school,74,
-us-id-ed-crdc,district,1601650,KELLOGG JOINT DISTRICT,White,Suspension rate (%),6.9,
-us-id-ed-crdc,district,1601650,KELLOGG JOINT DISTRICT,Two or more races,Students,20,
+us-id-ed-crdc,district,1601650,KELLOGG JOINT DISTRICT,White,Students suspended out of school,,Left out so that a count of 1 to 4 cannot be worked out
+us-id-ed-crdc,district,1601650,KELLOGG JOINT DISTRICT,White,Suspension rate (%),,Left out so that a count of 1 to 4 cannot be worked out
+us-id-ed-crdc,district,1601650,KELLOGG JOINT DISTRICT,Two or more races,Students,,Left out so that a count of 1 to 4 cannot be worked out
 us-id-ed-crdc,district,1601650,KELLOGG JOINT DISTRICT,Two or more races,Students suspended out of school,0,
 us-id-ed-crdc,district,1601650,KELLOGG JOINT DISTRICT,Two or more races,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
 us-id-ed-crdc,district,1601680,KENDRICK JOINT DISTRICT,All students,Students,275,
@@ -1668,8 +1668,8 @@ us-id-ed-crdc,district,1601680,KENDRICK JOINT DISTRICT,Black or African American
 us-id-ed-crdc,district,1601680,KENDRICK JOINT DISTRICT,Black or African American,Students suspended out of school,0,
 us-id-ed-crdc,district,1601680,KENDRICK JOINT DISTRICT,Black or African American,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
 us-id-ed-crdc,district,1601680,KENDRICK JOINT DISTRICT,White,Students,261,
-us-id-ed-crdc,district,1601680,KENDRICK JOINT DISTRICT,White,Students suspended out of school,17,
-us-id-ed-crdc,district,1601680,KENDRICK JOINT DISTRICT,White,Suspension rate (%),6.5,
+us-id-ed-crdc,district,1601680,KENDRICK JOINT DISTRICT,White,Students suspended out of school,,Left out so that a count of 1 to 4 cannot be worked out
+us-id-ed-crdc,district,1601680,KENDRICK JOINT DISTRICT,White,Suspension rate (%),,Left out so that a count of 1 to 4 cannot be worked out
 us-id-ed-crdc,district,1601680,KENDRICK JOINT DISTRICT,Two or more races,Students,8,
 us-id-ed-crdc,district,1601680,KENDRICK JOINT DISTRICT,Two or more races,Students suspended out of school,,1 to 4 students: exact count left out to protect them
 us-id-ed-crdc,district,1601680,KENDRICK JOINT DISTRICT,Two or more races,Suspension rate (%),,1 to 4 students: exact count left out to protect them
@@ -1692,8 +1692,8 @@ us-id-ed-crdc,district,1601710,KIMBERLY DISTRICT,Black or African American,Stude
 us-id-ed-crdc,district,1601710,KIMBERLY DISTRICT,Black or African American,Students suspended out of school,,1 to 4 students: exact count left out to protect them
 us-id-ed-crdc,district,1601710,KIMBERLY DISTRICT,Black or African American,Suspension rate (%),,1 to 4 students: exact count left out to protect them
 us-id-ed-crdc,district,1601710,KIMBERLY DISTRICT,White,Students,1734,
-us-id-ed-crdc,district,1601710,KIMBERLY DISTRICT,White,Students suspended out of school,36,
-us-id-ed-crdc,district,1601710,KIMBERLY DISTRICT,White,Suspension rate (%),2.1,
+us-id-ed-crdc,district,1601710,KIMBERLY DISTRICT,White,Students suspended out of school,,Left out so that a count of 1 to 4 cannot be worked out
+us-id-ed-crdc,district,1601710,KIMBERLY DISTRICT,White,Suspension rate (%),,Left out so that a count of 1 to 4 cannot be worked out
 us-id-ed-crdc,district,1601710,KIMBERLY DISTRICT,Two or more races,Students,30,
 us-id-ed-crdc,district,1601710,KIMBERLY DISTRICT,Two or more races,Students suspended out of school,,1 to 4 students: exact count left out to protect them
 us-id-ed-crdc,district,1601710,KIMBERLY DISTRICT,Two or more races,Suspension rate (%),,1 to 4 students: exact count left out to protect them
@@ -1709,7 +1709,7 @@ us-id-ed-crdc,district,1603513,KOOTENAI CLASSICAL ACADEMY INC,Native Hawaiian or
 us-id-ed-crdc,district,1603513,KOOTENAI CLASSICAL ACADEMY INC,White,Students,350,
 us-id-ed-crdc,district,1603513,KOOTENAI CLASSICAL ACADEMY INC,White,Students suspended out of school,0,
 us-id-ed-crdc,district,1603513,KOOTENAI CLASSICAL ACADEMY INC,White,Suspension rate (%),0.0,
-us-id-ed-crdc,district,1603513,KOOTENAI CLASSICAL ACADEMY INC,Two or more races,Students,38,
+us-id-ed-crdc,district,1603513,KOOTENAI CLASSICAL ACADEMY INC,Two or more races,Students,,Left out so that a count of 1 to 4 cannot be worked out
 us-id-ed-crdc,district,1603513,KOOTENAI CLASSICAL ACADEMY INC,Two or more races,Students suspended out of school,,1 to 4 students: exact count left out to protect them
 us-id-ed-crdc,district,1603513,KOOTENAI CLASSICAL ACADEMY INC,Two or more races,Suspension rate (%),,1 to 4 students: exact count left out to protect them
 us-id-ed-crdc,district,1601740,KOOTENAI DISTRICT,All students,Students,200,
@@ -1725,8 +1725,8 @@ us-id-ed-crdc,district,1601740,KOOTENAI DISTRICT,Black or African American,Stude
 us-id-ed-crdc,district,1601740,KOOTENAI DISTRICT,Black or African American,Students suspended out of school,0,
 us-id-ed-crdc,district,1601740,KOOTENAI DISTRICT,Black or African American,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
 us-id-ed-crdc,district,1601740,KOOTENAI DISTRICT,White,Students,189,
-us-id-ed-crdc,district,1601740,KOOTENAI DISTRICT,White,Students suspended out of school,7,
-us-id-ed-crdc,district,1601740,KOOTENAI DISTRICT,White,Suspension rate (%),3.7,
+us-id-ed-crdc,district,1601740,KOOTENAI DISTRICT,White,Students suspended out of school,,Left out so that a count of 1 to 4 cannot be worked out
+us-id-ed-crdc,district,1601740,KOOTENAI DISTRICT,White,Suspension rate (%),,Left out so that a count of 1 to 4 cannot be worked out
 us-id-ed-crdc,district,1601740,KOOTENAI DISTRICT,Two or more races,Students,,1 to 4 students: exact count left out to protect them
 us-id-ed-crdc,district,1601740,KOOTENAI DISTRICT,Two or more races,Students suspended out of school,0,
 us-id-ed-crdc,district,1601740,KOOTENAI DISTRICT,Two or more races,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
@@ -1799,9 +1799,9 @@ us-id-ed-crdc,district,1601800,LAKELAND DISTRICT,Black or African American,Suspe
 us-id-ed-crdc,district,1601800,LAKELAND DISTRICT,White,Students,4014,
 us-id-ed-crdc,district,1601800,LAKELAND DISTRICT,White,Students suspended out of school,0,
 us-id-ed-crdc,district,1601800,LAKELAND DISTRICT,White,Suspension rate (%),0.0,
-us-id-ed-crdc,district,1601800,LAKELAND DISTRICT,Two or more races,Students,256,
+us-id-ed-crdc,district,1601800,LAKELAND DISTRICT,Two or more races,Students,,Left out so that a count of 1 to 4 cannot be worked out
 us-id-ed-crdc,district,1601800,LAKELAND DISTRICT,Two or more races,Students suspended out of school,0,
-us-id-ed-crdc,district,1601800,LAKELAND DISTRICT,Two or more races,Suspension rate (%),0.0,
+us-id-ed-crdc,district,1601800,LAKELAND DISTRICT,Two or more races,Suspension rate (%),,Left out so that a count of 1 to 4 cannot be worked out
 us-id-ed-crdc,district,1601830,LAPWAI DISTRICT,All students,Students,741,
 us-id-ed-crdc,district,1601830,LAPWAI DISTRICT,All students,Students suspended out of school,21,
 us-id-ed-crdc,district,1601830,LAPWAI DISTRICT,All students,Suspension rate (%),2.8,
@@ -1809,8 +1809,8 @@ us-id-ed-crdc,district,1601830,LAPWAI DISTRICT,Hispanic or Latino,Students,49,
 us-id-ed-crdc,district,1601830,LAPWAI DISTRICT,Hispanic or Latino,Students suspended out of school,0,
 us-id-ed-crdc,district,1601830,LAPWAI DISTRICT,Hispanic or Latino,Suspension rate (%),0.0,
 us-id-ed-crdc,district,1601830,LAPWAI DISTRICT,American Indian or Alaska Native,Students,536,
-us-id-ed-crdc,district,1601830,LAPWAI DISTRICT,American Indian or Alaska Native,Students suspended out of school,19,
-us-id-ed-crdc,district,1601830,LAPWAI DISTRICT,American Indian or Alaska Native,Suspension rate (%),3.5,
+us-id-ed-crdc,district,1601830,LAPWAI DISTRICT,American Indian or Alaska Native,Students suspended out of school,,Left out so that a count of 1 to 4 cannot be worked out
+us-id-ed-crdc,district,1601830,LAPWAI DISTRICT,American Indian or Alaska Native,Suspension rate (%),,Left out so that a count of 1 to 4 cannot be worked out
 us-id-ed-crdc,district,1601830,LAPWAI DISTRICT,Native Hawaiian or Other Pacific Islander,Students,9,
 us-id-ed-crdc,district,1601830,LAPWAI DISTRICT,Native Hawaiian or Other Pacific Islander,Students suspended out of school,0,
 us-id-ed-crdc,district,1601830,LAPWAI DISTRICT,Native Hawaiian or Other Pacific Islander,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
@@ -1841,7 +1841,7 @@ us-id-ed-crdc,district,1600158,LEGACY PUBLIC CHARTER SCHOOL INC.,Black or Africa
 us-id-ed-crdc,district,1600158,LEGACY PUBLIC CHARTER SCHOOL INC.,White,Students,239,
 us-id-ed-crdc,district,1600158,LEGACY PUBLIC CHARTER SCHOOL INC.,White,Students suspended out of school,8,
 us-id-ed-crdc,district,1600158,LEGACY PUBLIC CHARTER SCHOOL INC.,White,Suspension rate (%),3.3,
-us-id-ed-crdc,district,1600158,LEGACY PUBLIC CHARTER SCHOOL INC.,Two or more races,Students,10,
+us-id-ed-crdc,district,1600158,LEGACY PUBLIC CHARTER SCHOOL INC.,Two or more races,Students,,Left out so that a count of 1 to 4 cannot be worked out
 us-id-ed-crdc,district,1600158,LEGACY PUBLIC CHARTER SCHOOL INC.,Two or more races,Students suspended out of school,,1 to 4 students: exact count left out to protect them
 us-id-ed-crdc,district,1600158,LEGACY PUBLIC CHARTER SCHOOL INC.,Two or more races,Suspension rate (%),,1 to 4 students: exact count left out to protect them
 us-id-ed-crdc,district,1601860,LEWISTON INDEPENDENT DISTRICT,All students,Students,4356,
@@ -1923,8 +1923,8 @@ us-id-ed-crdc,district,1601920,MADISON DISTRICT,Black or African American,Studen
 us-id-ed-crdc,district,1601920,MADISON DISTRICT,Black or African American,Students suspended out of school,0,
 us-id-ed-crdc,district,1601920,MADISON DISTRICT,Black or African American,Suspension rate (%),0.0,
 us-id-ed-crdc,district,1601920,MADISON DISTRICT,White,Students,5160,
-us-id-ed-crdc,district,1601920,MADISON DISTRICT,White,Students suspended out of school,13,
-us-id-ed-crdc,district,1601920,MADISON DISTRICT,White,Suspension rate (%),0.3,
+us-id-ed-crdc,district,1601920,MADISON DISTRICT,White,Students suspended out of school,,Left out so that a count of 1 to 4 cannot be worked out
+us-id-ed-crdc,district,1601920,MADISON DISTRICT,White,Suspension rate (%),,Left out so that a count of 1 to 4 cannot be worked out
 us-id-ed-crdc,district,1601920,MADISON DISTRICT,Two or more races,Students,654,
 us-id-ed-crdc,district,1601920,MADISON DISTRICT,Two or more races,Students suspended out of school,,1 to 4 students: exact count left out to protect them
 us-id-ed-crdc,district,1601920,MADISON DISTRICT,Two or more races,Suspension rate (%),,1 to 4 students: exact count left out to protect them
@@ -1949,9 +1949,9 @@ us-id-ed-crdc,district,1601950,MARSH VALLEY JOINT DISTRICT,Black or African Amer
 us-id-ed-crdc,district,1601950,MARSH VALLEY JOINT DISTRICT,White,Students,1076,
 us-id-ed-crdc,district,1601950,MARSH VALLEY JOINT DISTRICT,White,Students suspended out of school,,1 to 4 students: exact count left out to protect them
 us-id-ed-crdc,district,1601950,MARSH VALLEY JOINT DISTRICT,White,Suspension rate (%),,1 to 4 students: exact count left out to protect them
-us-id-ed-crdc,district,1601950,MARSH VALLEY JOINT DISTRICT,Two or more races,Students,32,
+us-id-ed-crdc,district,1601950,MARSH VALLEY JOINT DISTRICT,Two or more races,Students,,Left out so that a count of 1 to 4 cannot be worked out
 us-id-ed-crdc,district,1601950,MARSH VALLEY JOINT DISTRICT,Two or more races,Students suspended out of school,0,
-us-id-ed-crdc,district,1601950,MARSH VALLEY JOINT DISTRICT,Two or more races,Suspension rate (%),0.0,
+us-id-ed-crdc,district,1601950,MARSH VALLEY JOINT DISTRICT,Two or more races,Suspension rate (%),,Left out so that a count of 1 to 4 cannot be worked out
 us-id-ed-crdc,district,1601980,MARSING JOINT DISTRICT,All students,Students,826,
 us-id-ed-crdc,district,1601980,MARSING JOINT DISTRICT,All students,Students suspended out of school,6,
 us-id-ed-crdc,district,1601980,MARSING JOINT DISTRICT,All students,Suspension rate (%),0.7,
@@ -2027,7 +2027,7 @@ us-id-ed-crdc,district,1602060,MEADOWS VALLEY DISTRICT,Asian,Suspension rate (%)
 us-id-ed-crdc,district,1602060,MEADOWS VALLEY DISTRICT,White,Students,97,
 us-id-ed-crdc,district,1602060,MEADOWS VALLEY DISTRICT,White,Students suspended out of school,0,
 us-id-ed-crdc,district,1602060,MEADOWS VALLEY DISTRICT,White,Suspension rate (%),0.0,
-us-id-ed-crdc,district,1602060,MEADOWS VALLEY DISTRICT,Two or more races,Students,23,
+us-id-ed-crdc,district,1602060,MEADOWS VALLEY DISTRICT,Two or more races,Students,,Left out so that a count of 1 to 4 cannot be worked out
 us-id-ed-crdc,district,1602060,MEADOWS VALLEY DISTRICT,Two or more races,Students suspended out of school,0,
 us-id-ed-crdc,district,1602060,MEADOWS VALLEY DISTRICT,Two or more races,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
 us-id-ed-crdc,district,1602070,MELBA JOINT DISTRICT,All students,Students,1593,
@@ -2048,9 +2048,9 @@ us-id-ed-crdc,district,1602070,MELBA JOINT DISTRICT,Native Hawaiian or Other Pac
 us-id-ed-crdc,district,1602070,MELBA JOINT DISTRICT,Black or African American,Students,,1 to 4 students: exact count left out to protect them
 us-id-ed-crdc,district,1602070,MELBA JOINT DISTRICT,Black or African American,Students suspended out of school,0,
 us-id-ed-crdc,district,1602070,MELBA JOINT DISTRICT,Black or African American,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
-us-id-ed-crdc,district,1602070,MELBA JOINT DISTRICT,White,Students,1226,
-us-id-ed-crdc,district,1602070,MELBA JOINT DISTRICT,White,Students suspended out of school,36,
-us-id-ed-crdc,district,1602070,MELBA JOINT DISTRICT,White,Suspension rate (%),2.9,
+us-id-ed-crdc,district,1602070,MELBA JOINT DISTRICT,White,Students,,Left out so that a count of 1 to 4 cannot be worked out
+us-id-ed-crdc,district,1602070,MELBA JOINT DISTRICT,White,Students suspended out of school,,Left out so that a count of 1 to 4 cannot be worked out
+us-id-ed-crdc,district,1602070,MELBA JOINT DISTRICT,White,Suspension rate (%),,Left out so that a count of 1 to 4 cannot be worked out
 us-id-ed-crdc,district,1602130,MIDDLETON DISTRICT,All students,Students,4311,
 us-id-ed-crdc,district,1602130,MIDDLETON DISTRICT,All students,Students suspended out of school,76,
 us-id-ed-crdc,district,1602130,MIDDLETON DISTRICT,All students,Suspension rate (%),1.8,
@@ -2070,8 +2070,8 @@ us-id-ed-crdc,district,1602130,MIDDLETON DISTRICT,Black or African American,Stud
 us-id-ed-crdc,district,1602130,MIDDLETON DISTRICT,Black or African American,Students suspended out of school,,1 to 4 students: exact count left out to protect them
 us-id-ed-crdc,district,1602130,MIDDLETON DISTRICT,Black or African American,Suspension rate (%),,1 to 4 students: exact count left out to protect them
 us-id-ed-crdc,district,1602130,MIDDLETON DISTRICT,White,Students,3594,
-us-id-ed-crdc,district,1602130,MIDDLETON DISTRICT,White,Students suspended out of school,51,
-us-id-ed-crdc,district,1602130,MIDDLETON DISTRICT,White,Suspension rate (%),1.4,
+us-id-ed-crdc,district,1602130,MIDDLETON DISTRICT,White,Students suspended out of school,,Left out so that a count of 1 to 4 cannot be worked out
+us-id-ed-crdc,district,1602130,MIDDLETON DISTRICT,White,Suspension rate (%),,Left out so that a count of 1 to 4 cannot be worked out
 us-id-ed-crdc,district,1602130,MIDDLETON DISTRICT,Two or more races,Students,96,
 us-id-ed-crdc,district,1602130,MIDDLETON DISTRICT,Two or more races,Students suspended out of school,0,
 us-id-ed-crdc,district,1602130,MIDDLETON DISTRICT,Two or more races,Suspension rate (%),0.0,
@@ -2081,9 +2081,9 @@ us-id-ed-crdc,district,1602160,MIDVALE DISTRICT,All students,Suspension rate (%)
 us-id-ed-crdc,district,1602160,MIDVALE DISTRICT,Hispanic or Latino,Students,8,
 us-id-ed-crdc,district,1602160,MIDVALE DISTRICT,Hispanic or Latino,Students suspended out of school,0,
 us-id-ed-crdc,district,1602160,MIDVALE DISTRICT,Hispanic or Latino,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
-us-id-ed-crdc,district,1602160,MIDVALE DISTRICT,White,Students,128,
+us-id-ed-crdc,district,1602160,MIDVALE DISTRICT,White,Students,,Left out so that a count of 1 to 4 cannot be worked out
 us-id-ed-crdc,district,1602160,MIDVALE DISTRICT,White,Students suspended out of school,5,
-us-id-ed-crdc,district,1602160,MIDVALE DISTRICT,White,Suspension rate (%),3.9,
+us-id-ed-crdc,district,1602160,MIDVALE DISTRICT,White,Suspension rate (%),,Left out so that a count of 1 to 4 cannot be worked out
 us-id-ed-crdc,district,1602160,MIDVALE DISTRICT,Two or more races,Students,,1 to 4 students: exact count left out to protect them
 us-id-ed-crdc,district,1602160,MIDVALE DISTRICT,Two or more races,Students suspended out of school,0,
 us-id-ed-crdc,district,1602160,MIDVALE DISTRICT,Two or more races,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
@@ -2106,8 +2106,8 @@ us-id-ed-crdc,district,1602190,MINIDOKA COUNTY JOINT DISTRICT,Black or African A
 us-id-ed-crdc,district,1602190,MINIDOKA COUNTY JOINT DISTRICT,Black or African American,Students suspended out of school,0,
 us-id-ed-crdc,district,1602190,MINIDOKA COUNTY JOINT DISTRICT,Black or African American,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
 us-id-ed-crdc,district,1602190,MINIDOKA COUNTY JOINT DISTRICT,White,Students,2335,
-us-id-ed-crdc,district,1602190,MINIDOKA COUNTY JOINT DISTRICT,White,Students suspended out of school,36,
-us-id-ed-crdc,district,1602190,MINIDOKA COUNTY JOINT DISTRICT,White,Suspension rate (%),1.5,
+us-id-ed-crdc,district,1602190,MINIDOKA COUNTY JOINT DISTRICT,White,Students suspended out of school,,Left out so that a count of 1 to 4 cannot be worked out
+us-id-ed-crdc,district,1602190,MINIDOKA COUNTY JOINT DISTRICT,White,Suspension rate (%),,Left out so that a count of 1 to 4 cannot be worked out
 us-id-ed-crdc,district,1602190,MINIDOKA COUNTY JOINT DISTRICT,Two or more races,Students,54,
 us-id-ed-crdc,district,1602190,MINIDOKA COUNTY JOINT DISTRICT,Two or more races,Students suspended out of school,,1 to 4 students: exact count left out to protect them
 us-id-ed-crdc,district,1602190,MINIDOKA COUNTY JOINT DISTRICT,Two or more races,Suspension rate (%),,1 to 4 students: exact count left out to protect them
@@ -2237,7 +2237,7 @@ us-id-ed-crdc,district,1602280,MULLAN DISTRICT,Black or African American,Suspens
 us-id-ed-crdc,district,1602280,MULLAN DISTRICT,White,Students,82,
 us-id-ed-crdc,district,1602280,MULLAN DISTRICT,White,Students suspended out of school,0,
 us-id-ed-crdc,district,1602280,MULLAN DISTRICT,White,Suspension rate (%),0.0,
-us-id-ed-crdc,district,1602280,MULLAN DISTRICT,Two or more races,Students,13,
+us-id-ed-crdc,district,1602280,MULLAN DISTRICT,Two or more races,Students,,Left out so that a count of 1 to 4 cannot be worked out
 us-id-ed-crdc,district,1602280,MULLAN DISTRICT,Two or more races,Students suspended out of school,0,
 us-id-ed-crdc,district,1602280,MULLAN DISTRICT,Two or more races,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
 us-id-ed-crdc,district,1602310,MURTAUGH JOINT DISTRICT,All students,Students,401,
@@ -2277,8 +2277,8 @@ us-id-ed-crdc,district,1602340,NAMPA SCHOOL DISTRICT,White,Students,6820,
 us-id-ed-crdc,district,1602340,NAMPA SCHOOL DISTRICT,White,Students suspended out of school,469,
 us-id-ed-crdc,district,1602340,NAMPA SCHOOL DISTRICT,White,Suspension rate (%),6.9,
 us-id-ed-crdc,district,1602340,NAMPA SCHOOL DISTRICT,Two or more races,Students,610,
-us-id-ed-crdc,district,1602340,NAMPA SCHOOL DISTRICT,Two or more races,Students suspended out of school,58,
-us-id-ed-crdc,district,1602340,NAMPA SCHOOL DISTRICT,Two or more races,Suspension rate (%),9.5,
+us-id-ed-crdc,district,1602340,NAMPA SCHOOL DISTRICT,Two or more races,Students suspended out of school,,Left out so that a count of 1 to 4 cannot be worked out
+us-id-ed-crdc,district,1602340,NAMPA SCHOOL DISTRICT,Two or more races,Suspension rate (%),,Left out so that a count of 1 to 4 cannot be worked out
 us-id-ed-crdc,district,1602370,NEW PLYMOUTH DISTRICT,All students,Students,976,
 us-id-ed-crdc,district,1602370,NEW PLYMOUTH DISTRICT,All students,Students suspended out of school,30,
 us-id-ed-crdc,district,1602370,NEW PLYMOUTH DISTRICT,All students,Suspension rate (%),3.1,
@@ -2298,9 +2298,9 @@ us-id-ed-crdc,district,1602370,NEW PLYMOUTH DISTRICT,Black or African American,S
 us-id-ed-crdc,district,1602370,NEW PLYMOUTH DISTRICT,Black or African American,Students suspended out of school,,1 to 4 students: exact count left out to protect them
 us-id-ed-crdc,district,1602370,NEW PLYMOUTH DISTRICT,Black or African American,Suspension rate (%),,1 to 4 students: exact count left out to protect them
 us-id-ed-crdc,district,1602370,NEW PLYMOUTH DISTRICT,White,Students,821,
-us-id-ed-crdc,district,1602370,NEW PLYMOUTH DISTRICT,White,Students suspended out of school,27,
-us-id-ed-crdc,district,1602370,NEW PLYMOUTH DISTRICT,White,Suspension rate (%),3.3,
-us-id-ed-crdc,district,1602370,NEW PLYMOUTH DISTRICT,Two or more races,Students,11,
+us-id-ed-crdc,district,1602370,NEW PLYMOUTH DISTRICT,White,Students suspended out of school,,Left out so that a count of 1 to 4 cannot be worked out
+us-id-ed-crdc,district,1602370,NEW PLYMOUTH DISTRICT,White,Suspension rate (%),,Left out so that a count of 1 to 4 cannot be worked out
+us-id-ed-crdc,district,1602370,NEW PLYMOUTH DISTRICT,Two or more races,Students,,Left out so that a count of 1 to 4 cannot be worked out
 us-id-ed-crdc,district,1602370,NEW PLYMOUTH DISTRICT,Two or more races,Students suspended out of school,0,
 us-id-ed-crdc,district,1602370,NEW PLYMOUTH DISTRICT,Two or more races,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
 us-id-ed-crdc,district,1602400,NEZPERCE JOINT DISTRICT,All students,Students,178,
@@ -2324,9 +2324,9 @@ us-id-ed-crdc,district,1602430,NORTH GEM DISTRICT,All students,Suspension rate (
 us-id-ed-crdc,district,1602430,NORTH GEM DISTRICT,Native Hawaiian or Other Pacific Islander,Students,,1 to 4 students: exact count left out to protect them
 us-id-ed-crdc,district,1602430,NORTH GEM DISTRICT,Native Hawaiian or Other Pacific Islander,Students suspended out of school,0,
 us-id-ed-crdc,district,1602430,NORTH GEM DISTRICT,Native Hawaiian or Other Pacific Islander,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
-us-id-ed-crdc,district,1602430,NORTH GEM DISTRICT,White,Students,215,
+us-id-ed-crdc,district,1602430,NORTH GEM DISTRICT,White,Students,,Left out so that a count of 1 to 4 cannot be worked out
 us-id-ed-crdc,district,1602430,NORTH GEM DISTRICT,White,Students suspended out of school,0,
-us-id-ed-crdc,district,1602430,NORTH GEM DISTRICT,White,Suspension rate (%),0.0,
+us-id-ed-crdc,district,1602430,NORTH GEM DISTRICT,White,Suspension rate (%),,Left out so that a count of 1 to 4 cannot be worked out
 us-id-ed-crdc,district,1600160,NORTH IDAHO STEM CHARTER ACADEMY INC.,All students,Students,583,
 us-id-ed-crdc,district,1600160,NORTH IDAHO STEM CHARTER ACADEMY INC.,All students,Students suspended out of school,11,
 us-id-ed-crdc,district,1600160,NORTH IDAHO STEM CHARTER ACADEMY INC.,All students,Suspension rate (%),1.9,
@@ -2346,8 +2346,8 @@ us-id-ed-crdc,district,1600160,NORTH IDAHO STEM CHARTER ACADEMY INC.,Black or Af
 us-id-ed-crdc,district,1600160,NORTH IDAHO STEM CHARTER ACADEMY INC.,Black or African American,Students suspended out of school,0,
 us-id-ed-crdc,district,1600160,NORTH IDAHO STEM CHARTER ACADEMY INC.,Black or African American,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
 us-id-ed-crdc,district,1600160,NORTH IDAHO STEM CHARTER ACADEMY INC.,White,Students,497,
-us-id-ed-crdc,district,1600160,NORTH IDAHO STEM CHARTER ACADEMY INC.,White,Students suspended out of school,9,
-us-id-ed-crdc,district,1600160,NORTH IDAHO STEM CHARTER ACADEMY INC.,White,Suspension rate (%),1.8,
+us-id-ed-crdc,district,1600160,NORTH IDAHO STEM CHARTER ACADEMY INC.,White,Students suspended out of school,,Left out so that a count of 1 to 4 cannot be worked out
+us-id-ed-crdc,district,1600160,NORTH IDAHO STEM CHARTER ACADEMY INC.,White,Suspension rate (%),,Left out so that a count of 1 to 4 cannot be worked out
 us-id-ed-crdc,district,1600160,NORTH IDAHO STEM CHARTER ACADEMY INC.,Two or more races,Students,7,
 us-id-ed-crdc,district,1600160,NORTH IDAHO STEM CHARTER ACADEMY INC.,Two or more races,Students suspended out of school,0,
 us-id-ed-crdc,district,1600160,NORTH IDAHO STEM CHARTER ACADEMY INC.,Two or more races,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
@@ -2411,9 +2411,9 @@ us-id-ed-crdc,district,1602460,NOTUS DISTRICT,Asian,Suspension rate (%),,Fewer t
 us-id-ed-crdc,district,1602460,NOTUS DISTRICT,Black or African American,Students,,1 to 4 students: exact count left out to protect them
 us-id-ed-crdc,district,1602460,NOTUS DISTRICT,Black or African American,Students suspended out of school,0,
 us-id-ed-crdc,district,1602460,NOTUS DISTRICT,Black or African American,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
-us-id-ed-crdc,district,1602460,NOTUS DISTRICT,White,Students,222,
-us-id-ed-crdc,district,1602460,NOTUS DISTRICT,White,Students suspended out of school,7,
-us-id-ed-crdc,district,1602460,NOTUS DISTRICT,White,Suspension rate (%),3.2,
+us-id-ed-crdc,district,1602460,NOTUS DISTRICT,White,Students,,Left out so that a count of 1 to 4 cannot be worked out
+us-id-ed-crdc,district,1602460,NOTUS DISTRICT,White,Students suspended out of school,,Left out so that a count of 1 to 4 cannot be worked out
+us-id-ed-crdc,district,1602460,NOTUS DISTRICT,White,Suspension rate (%),,Left out so that a count of 1 to 4 cannot be worked out
 us-id-ed-crdc,district,1602460,NOTUS DISTRICT,Two or more races,Students,,1 to 4 students: exact count left out to protect them
 us-id-ed-crdc,district,1602460,NOTUS DISTRICT,Two or more races,Students suspended out of school,0,
 us-id-ed-crdc,district,1602460,NOTUS DISTRICT,Two or more races,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
@@ -2460,8 +2460,8 @@ us-id-ed-crdc,district,1602520,OROFINO JOINT DISTRICT,Black or African American,
 us-id-ed-crdc,district,1602520,OROFINO JOINT DISTRICT,Black or African American,Students suspended out of school,0,
 us-id-ed-crdc,district,1602520,OROFINO JOINT DISTRICT,Black or African American,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
 us-id-ed-crdc,district,1602520,OROFINO JOINT DISTRICT,White,Students,1034,
-us-id-ed-crdc,district,1602520,OROFINO JOINT DISTRICT,White,Students suspended out of school,44,
-us-id-ed-crdc,district,1602520,OROFINO JOINT DISTRICT,White,Suspension rate (%),4.3,
+us-id-ed-crdc,district,1602520,OROFINO JOINT DISTRICT,White,Students suspended out of school,,Left out so that a count of 1 to 4 cannot be worked out
+us-id-ed-crdc,district,1602520,OROFINO JOINT DISTRICT,White,Suspension rate (%),,Left out so that a count of 1 to 4 cannot be worked out
 us-id-ed-crdc,district,1602520,OROFINO JOINT DISTRICT,Two or more races,Students,27,
 us-id-ed-crdc,district,1602520,OROFINO JOINT DISTRICT,Two or more races,Students suspended out of school,,1 to 4 students: exact count left out to protect them
 us-id-ed-crdc,district,1602520,OROFINO JOINT DISTRICT,Two or more races,Suspension rate (%),,1 to 4 students: exact count left out to protect them
@@ -2504,9 +2504,9 @@ us-id-ed-crdc,district,1602550,PARMA DISTRICT,Native Hawaiian or Other Pacific I
 us-id-ed-crdc,district,1602550,PARMA DISTRICT,Black or African American,Students,10,
 us-id-ed-crdc,district,1602550,PARMA DISTRICT,Black or African American,Students suspended out of school,,1 to 4 students: exact count left out to protect them
 us-id-ed-crdc,district,1602550,PARMA DISTRICT,Black or African American,Suspension rate (%),,1 to 4 students: exact count left out to protect them
-us-id-ed-crdc,district,1602550,PARMA DISTRICT,White,Students,780,
+us-id-ed-crdc,district,1602550,PARMA DISTRICT,White,Students,,Left out so that a count of 1 to 4 cannot be worked out
 us-id-ed-crdc,district,1602550,PARMA DISTRICT,White,Students suspended out of school,24,
-us-id-ed-crdc,district,1602550,PARMA DISTRICT,White,Suspension rate (%),3.1,
+us-id-ed-crdc,district,1602550,PARMA DISTRICT,White,Suspension rate (%),,Left out so that a count of 1 to 4 cannot be worked out
 us-id-ed-crdc,district,1600183,PATHWAYS IN EDUCATION - NAMPA INC.,All students,Students,311,
 us-id-ed-crdc,district,1600183,PATHWAYS IN EDUCATION - NAMPA INC.,All students,Students suspended out of school,0,
 us-id-ed-crdc,district,1600183,PATHWAYS IN EDUCATION - NAMPA INC.,All students,Suspension rate (%),0.0,
@@ -2522,7 +2522,7 @@ us-id-ed-crdc,district,1600183,PATHWAYS IN EDUCATION - NAMPA INC.,Black or Afric
 us-id-ed-crdc,district,1600183,PATHWAYS IN EDUCATION - NAMPA INC.,White,Students,173,
 us-id-ed-crdc,district,1600183,PATHWAYS IN EDUCATION - NAMPA INC.,White,Students suspended out of school,0,
 us-id-ed-crdc,district,1600183,PATHWAYS IN EDUCATION - NAMPA INC.,White,Suspension rate (%),0.0,
-us-id-ed-crdc,district,1600183,PATHWAYS IN EDUCATION - NAMPA INC.,Two or more races,Students,16,
+us-id-ed-crdc,district,1600183,PATHWAYS IN EDUCATION - NAMPA INC.,Two or more races,Students,,Left out so that a count of 1 to 4 cannot be worked out
 us-id-ed-crdc,district,1600183,PATHWAYS IN EDUCATION - NAMPA INC.,Two or more races,Students suspended out of school,0,
 us-id-ed-crdc,district,1600183,PATHWAYS IN EDUCATION - NAMPA INC.,Two or more races,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
 us-id-ed-crdc,district,1602580,PAYETTE JOINT DISTRICT,All students,Students,1386,
@@ -2630,7 +2630,7 @@ us-id-ed-crdc,district,1600815,PLUMMER-WORLEY JOINT DISTRICT,Black or African Am
 us-id-ed-crdc,district,1600815,PLUMMER-WORLEY JOINT DISTRICT,White,Students,78,
 us-id-ed-crdc,district,1600815,PLUMMER-WORLEY JOINT DISTRICT,White,Students suspended out of school,,1 to 4 students: exact count left out to protect them
 us-id-ed-crdc,district,1600815,PLUMMER-WORLEY JOINT DISTRICT,White,Suspension rate (%),,1 to 4 students: exact count left out to protect them
-us-id-ed-crdc,district,1600815,PLUMMER-WORLEY JOINT DISTRICT,Two or more races,Students,58,
+us-id-ed-crdc,district,1600815,PLUMMER-WORLEY JOINT DISTRICT,Two or more races,Students,,Left out so that a count of 1 to 4 cannot be worked out
 us-id-ed-crdc,district,1600815,PLUMMER-WORLEY JOINT DISTRICT,Two or more races,Students suspended out of school,,1 to 4 students: exact count left out to protect them
 us-id-ed-crdc,district,1600815,PLUMMER-WORLEY JOINT DISTRICT,Two or more races,Suspension rate (%),,1 to 4 students: exact count left out to protect them
 us-id-ed-crdc,district,1602640,POCATELLO DISTRICT,All students,Students,12755,
@@ -2655,8 +2655,8 @@ us-id-ed-crdc,district,1602640,POCATELLO DISTRICT,White,Students,9718,
 us-id-ed-crdc,district,1602640,POCATELLO DISTRICT,White,Students suspended out of school,178,
 us-id-ed-crdc,district,1602640,POCATELLO DISTRICT,White,Suspension rate (%),1.8,
 us-id-ed-crdc,district,1602640,POCATELLO DISTRICT,Two or more races,Students,696,
-us-id-ed-crdc,district,1602640,POCATELLO DISTRICT,Two or more races,Students suspended out of school,9,
-us-id-ed-crdc,district,1602640,POCATELLO DISTRICT,Two or more races,Suspension rate (%),1.3,
+us-id-ed-crdc,district,1602640,POCATELLO DISTRICT,Two or more races,Students suspended out of school,,Left out so that a count of 1 to 4 cannot be worked out
+us-id-ed-crdc,district,1602640,POCATELLO DISTRICT,Two or more races,Suspension rate (%),,Left out so that a count of 1 to 4 cannot be worked out
 us-id-ed-crdc,district,1602670,POST FALLS DISTRICT,All students,Students,5540,
 us-id-ed-crdc,district,1602670,POST FALLS DISTRICT,All students,Students suspended out of school,278,
 us-id-ed-crdc,district,1602670,POST FALLS DISTRICT,All students,Suspension rate (%),5.0,
@@ -2690,13 +2690,13 @@ us-id-ed-crdc,district,1602700,POTLATCH DISTRICT,American Indian or Alaska Nativ
 us-id-ed-crdc,district,1602700,POTLATCH DISTRICT,White,Students,467,
 us-id-ed-crdc,district,1602700,POTLATCH DISTRICT,White,Students suspended out of school,12,
 us-id-ed-crdc,district,1602700,POTLATCH DISTRICT,White,Suspension rate (%),2.6,
-us-id-ed-crdc,district,1602700,POTLATCH DISTRICT,Two or more races,Students,25,
+us-id-ed-crdc,district,1602700,POTLATCH DISTRICT,Two or more races,Students,,Left out so that a count of 1 to 4 cannot be worked out
 us-id-ed-crdc,district,1602700,POTLATCH DISTRICT,Two or more races,Students suspended out of school,0,
 us-id-ed-crdc,district,1602700,POTLATCH DISTRICT,Two or more races,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
-us-id-ed-crdc,district,1602730,PRAIRIE ELEMENTARY DISTRICT,All students,Students,6,
+us-id-ed-crdc,district,1602730,PRAIRIE ELEMENTARY DISTRICT,All students,Students,,Left out so that a count of 1 to 4 cannot be worked out
 us-id-ed-crdc,district,1602730,PRAIRIE ELEMENTARY DISTRICT,All students,Students suspended out of school,0,
 us-id-ed-crdc,district,1602730,PRAIRIE ELEMENTARY DISTRICT,All students,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
-us-id-ed-crdc,district,1602730,PRAIRIE ELEMENTARY DISTRICT,White,Students,6,
+us-id-ed-crdc,district,1602730,PRAIRIE ELEMENTARY DISTRICT,White,Students,,Left out so that a count of 1 to 4 cannot be worked out
 us-id-ed-crdc,district,1602730,PRAIRIE ELEMENTARY DISTRICT,White,Students suspended out of school,0,
 us-id-ed-crdc,district,1602730,PRAIRIE ELEMENTARY DISTRICT,White,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
 us-id-ed-crdc,district,1600960,PRESTON JOINT DISTRICT,All students,Students,2395,
@@ -2720,7 +2720,7 @@ us-id-ed-crdc,district,1600960,PRESTON JOINT DISTRICT,Black or African American,
 us-id-ed-crdc,district,1600960,PRESTON JOINT DISTRICT,White,Students,2082,
 us-id-ed-crdc,district,1600960,PRESTON JOINT DISTRICT,White,Students suspended out of school,0,
 us-id-ed-crdc,district,1600960,PRESTON JOINT DISTRICT,White,Suspension rate (%),0.0,
-us-id-ed-crdc,district,1600960,PRESTON JOINT DISTRICT,Two or more races,Students,28,
+us-id-ed-crdc,district,1600960,PRESTON JOINT DISTRICT,Two or more races,Students,,Left out so that a count of 1 to 4 cannot be worked out
 us-id-ed-crdc,district,1600960,PRESTON JOINT DISTRICT,Two or more races,Students suspended out of school,0,
 us-id-ed-crdc,district,1600960,PRESTON JOINT DISTRICT,Two or more races,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
 us-id-ed-crdc,district,1600182,PROJECT IMPACT STEM ACADEMY INC.,All students,Students,266,
@@ -2735,9 +2735,9 @@ us-id-ed-crdc,district,1600182,PROJECT IMPACT STEM ACADEMY INC.,American Indian 
 us-id-ed-crdc,district,1600182,PROJECT IMPACT STEM ACADEMY INC.,Native Hawaiian or Other Pacific Islander,Students,,1 to 4 students: exact count left out to protect them
 us-id-ed-crdc,district,1600182,PROJECT IMPACT STEM ACADEMY INC.,Native Hawaiian or Other Pacific Islander,Students suspended out of school,0,
 us-id-ed-crdc,district,1600182,PROJECT IMPACT STEM ACADEMY INC.,Native Hawaiian or Other Pacific Islander,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
-us-id-ed-crdc,district,1600182,PROJECT IMPACT STEM ACADEMY INC.,White,Students,235,
-us-id-ed-crdc,district,1600182,PROJECT IMPACT STEM ACADEMY INC.,White,Students suspended out of school,17,
-us-id-ed-crdc,district,1600182,PROJECT IMPACT STEM ACADEMY INC.,White,Suspension rate (%),7.2,
+us-id-ed-crdc,district,1600182,PROJECT IMPACT STEM ACADEMY INC.,White,Students,,Left out so that a count of 1 to 4 cannot be worked out
+us-id-ed-crdc,district,1600182,PROJECT IMPACT STEM ACADEMY INC.,White,Students suspended out of school,,Left out so that a count of 1 to 4 cannot be worked out
+us-id-ed-crdc,district,1600182,PROJECT IMPACT STEM ACADEMY INC.,White,Suspension rate (%),,Left out so that a count of 1 to 4 cannot be worked out
 us-id-ed-crdc,district,1603515,PROMISE ACADEMY INC,All students,Students,22,
 us-id-ed-crdc,district,1603515,PROMISE ACADEMY INC,All students,Students suspended out of school,0,
 us-id-ed-crdc,district,1603515,PROMISE ACADEMY INC,All students,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
@@ -2810,9 +2810,9 @@ us-id-ed-crdc,district,1602820,ROCKLAND DISTRICT,All students,Suspension rate (%
 us-id-ed-crdc,district,1602820,ROCKLAND DISTRICT,American Indian or Alaska Native,Students,,1 to 4 students: exact count left out to protect them
 us-id-ed-crdc,district,1602820,ROCKLAND DISTRICT,American Indian or Alaska Native,Students suspended out of school,0,
 us-id-ed-crdc,district,1602820,ROCKLAND DISTRICT,American Indian or Alaska Native,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
-us-id-ed-crdc,district,1602820,ROCKLAND DISTRICT,White,Students,173,
+us-id-ed-crdc,district,1602820,ROCKLAND DISTRICT,White,Students,,Left out so that a count of 1 to 4 cannot be worked out
 us-id-ed-crdc,district,1602820,ROCKLAND DISTRICT,White,Students suspended out of school,0,
-us-id-ed-crdc,district,1602820,ROCKLAND DISTRICT,White,Suspension rate (%),0.0,
+us-id-ed-crdc,district,1602820,ROCKLAND DISTRICT,White,Suspension rate (%),,Left out so that a count of 1 to 4 cannot be worked out
 us-id-ed-crdc,district,1600006,ROLLING HILLS PUBLIC CHARTER SCHOOL INC.,All students,Students,227,
 us-id-ed-crdc,district,1600006,ROLLING HILLS PUBLIC CHARTER SCHOOL INC.,All students,Students suspended out of school,,1 to 4 students: exact count left out to protect them
 us-id-ed-crdc,district,1600006,ROLLING HILLS PUBLIC CHARTER SCHOOL INC.,All students,Suspension rate (%),,1 to 4 students: exact count left out to protect them
@@ -2831,7 +2831,7 @@ us-id-ed-crdc,district,1600006,ROLLING HILLS PUBLIC CHARTER SCHOOL INC.,Native H
 us-id-ed-crdc,district,1600006,ROLLING HILLS PUBLIC CHARTER SCHOOL INC.,Black or African American,Students,,1 to 4 students: exact count left out to protect them
 us-id-ed-crdc,district,1600006,ROLLING HILLS PUBLIC CHARTER SCHOOL INC.,Black or African American,Students suspended out of school,0,
 us-id-ed-crdc,district,1600006,ROLLING HILLS PUBLIC CHARTER SCHOOL INC.,Black or African American,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
-us-id-ed-crdc,district,1600006,ROLLING HILLS PUBLIC CHARTER SCHOOL INC.,White,Students,207,
+us-id-ed-crdc,district,1600006,ROLLING HILLS PUBLIC CHARTER SCHOOL INC.,White,Students,,Left out so that a count of 1 to 4 cannot be worked out
 us-id-ed-crdc,district,1600006,ROLLING HILLS PUBLIC CHARTER SCHOOL INC.,White,Students suspended out of school,,1 to 4 students: exact count left out to protect them
 us-id-ed-crdc,district,1600006,ROLLING HILLS PUBLIC CHARTER SCHOOL INC.,White,Suspension rate (%),,1 to 4 students: exact count left out to protect them
 us-id-ed-crdc,district,1600006,ROLLING HILLS PUBLIC CHARTER SCHOOL INC.,Two or more races,Students,,1 to 4 students: exact count left out to protect them
@@ -2853,9 +2853,9 @@ us-id-ed-crdc,district,1602850,SALMON DISTRICT,Black or African American,Student
 us-id-ed-crdc,district,1602850,SALMON DISTRICT,Black or African American,Students suspended out of school,0,
 us-id-ed-crdc,district,1602850,SALMON DISTRICT,Black or African American,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
 us-id-ed-crdc,district,1602850,SALMON DISTRICT,White,Students,623,
-us-id-ed-crdc,district,1602850,SALMON DISTRICT,White,Students suspended out of school,16,
-us-id-ed-crdc,district,1602850,SALMON DISTRICT,White,Suspension rate (%),2.6,
-us-id-ed-crdc,district,1602850,SALMON DISTRICT,Two or more races,Students,12,
+us-id-ed-crdc,district,1602850,SALMON DISTRICT,White,Students suspended out of school,,Left out so that a count of 1 to 4 cannot be worked out
+us-id-ed-crdc,district,1602850,SALMON DISTRICT,White,Suspension rate (%),,Left out so that a count of 1 to 4 cannot be worked out
+us-id-ed-crdc,district,1602850,SALMON DISTRICT,Two or more races,Students,,Left out so that a count of 1 to 4 cannot be worked out
 us-id-ed-crdc,district,1602850,SALMON DISTRICT,Two or more races,Students suspended out of school,,1 to 4 students: exact count left out to protect them
 us-id-ed-crdc,district,1602850,SALMON DISTRICT,Two or more races,Suspension rate (%),,1 to 4 students: exact count left out to protect them
 us-id-ed-crdc,district,1600138,SALMON RIVER JOINT SCHOOL DISTRICT,All students,Students,134,
@@ -3023,9 +3023,9 @@ us-id-ed-crdc,district,1603060,ST MARIES JOINT DISTRICT,Black or African America
 us-id-ed-crdc,district,1603060,ST MARIES JOINT DISTRICT,White,Students,815,
 us-id-ed-crdc,district,1603060,ST MARIES JOINT DISTRICT,White,Students suspended out of school,40,
 us-id-ed-crdc,district,1603060,ST MARIES JOINT DISTRICT,White,Suspension rate (%),4.9,
-us-id-ed-crdc,district,1603060,ST MARIES JOINT DISTRICT,Two or more races,Students,93,
+us-id-ed-crdc,district,1603060,ST MARIES JOINT DISTRICT,Two or more races,Students,,Left out so that a count of 1 to 4 cannot be worked out
 us-id-ed-crdc,district,1603060,ST MARIES JOINT DISTRICT,Two or more races,Students suspended out of school,5,
-us-id-ed-crdc,district,1603060,ST MARIES JOINT DISTRICT,Two or more races,Suspension rate (%),5.4,
+us-id-ed-crdc,district,1603060,ST MARIES JOINT DISTRICT,Two or more races,Suspension rate (%),,Left out so that a count of 1 to 4 cannot be worked out
 us-id-ed-crdc,district,1603090,SUGAR-SALEM JOINT DISTRICT,All students,Students,1638,
 us-id-ed-crdc,district,1603090,SUGAR-SALEM JOINT DISTRICT,All students,Students suspended out of school,0,
 us-id-ed-crdc,district,1603090,SUGAR-SALEM JOINT DISTRICT,All students,Suspension rate (%),0.0,
@@ -3047,7 +3047,7 @@ us-id-ed-crdc,district,1603090,SUGAR-SALEM JOINT DISTRICT,Black or African Ameri
 us-id-ed-crdc,district,1603090,SUGAR-SALEM JOINT DISTRICT,White,Students,1432,
 us-id-ed-crdc,district,1603090,SUGAR-SALEM JOINT DISTRICT,White,Students suspended out of school,0,
 us-id-ed-crdc,district,1603090,SUGAR-SALEM JOINT DISTRICT,White,Suspension rate (%),0.0,
-us-id-ed-crdc,district,1603090,SUGAR-SALEM JOINT DISTRICT,Two or more races,Students,25,
+us-id-ed-crdc,district,1603090,SUGAR-SALEM JOINT DISTRICT,Two or more races,Students,,Left out so that a count of 1 to 4 cannot be worked out
 us-id-ed-crdc,district,1603090,SUGAR-SALEM JOINT DISTRICT,Two or more races,Students suspended out of school,0,
 us-id-ed-crdc,district,1603090,SUGAR-SALEM JOINT DISTRICT,Two or more races,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
 us-id-ed-crdc,district,1603120,SWAN VALLEY ELEMENTARY DISTRICT,All students,Students,52,
@@ -3056,9 +3056,9 @@ us-id-ed-crdc,district,1603120,SWAN VALLEY ELEMENTARY DISTRICT,All students,Susp
 us-id-ed-crdc,district,1603120,SWAN VALLEY ELEMENTARY DISTRICT,Hispanic or Latino,Students,,1 to 4 students: exact count left out to protect them
 us-id-ed-crdc,district,1603120,SWAN VALLEY ELEMENTARY DISTRICT,Hispanic or Latino,Students suspended out of school,0,
 us-id-ed-crdc,district,1603120,SWAN VALLEY ELEMENTARY DISTRICT,Hispanic or Latino,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
-us-id-ed-crdc,district,1603120,SWAN VALLEY ELEMENTARY DISTRICT,White,Students,51,
+us-id-ed-crdc,district,1603120,SWAN VALLEY ELEMENTARY DISTRICT,White,Students,,Left out so that a count of 1 to 4 cannot be worked out
 us-id-ed-crdc,district,1603120,SWAN VALLEY ELEMENTARY DISTRICT,White,Students suspended out of school,0,
-us-id-ed-crdc,district,1603120,SWAN VALLEY ELEMENTARY DISTRICT,White,Suspension rate (%),0.0,
+us-id-ed-crdc,district,1603120,SWAN VALLEY ELEMENTARY DISTRICT,White,Suspension rate (%),,Left out so that a count of 1 to 4 cannot be worked out
 us-id-ed-crdc,district,1600166,SYRINGA MOUNTAIN SCHOOL INC.,All students,Students,111,
 us-id-ed-crdc,district,1600166,SYRINGA MOUNTAIN SCHOOL INC.,All students,Students suspended out of school,0,
 us-id-ed-crdc,district,1600166,SYRINGA MOUNTAIN SCHOOL INC.,All students,Suspension rate (%),0.0,
@@ -3098,7 +3098,7 @@ us-id-ed-crdc,district,1600015,TAYLOR'S CROSSING PUBLIC CHARTER SCHOOL INC.,Blac
 us-id-ed-crdc,district,1600015,TAYLOR'S CROSSING PUBLIC CHARTER SCHOOL INC.,White,Students,334,
 us-id-ed-crdc,district,1600015,TAYLOR'S CROSSING PUBLIC CHARTER SCHOOL INC.,White,Students suspended out of school,,1 to 4 students: exact count left out to protect them
 us-id-ed-crdc,district,1600015,TAYLOR'S CROSSING PUBLIC CHARTER SCHOOL INC.,White,Suspension rate (%),,1 to 4 students: exact count left out to protect them
-us-id-ed-crdc,district,1600015,TAYLOR'S CROSSING PUBLIC CHARTER SCHOOL INC.,Two or more races,Students,10,
+us-id-ed-crdc,district,1600015,TAYLOR'S CROSSING PUBLIC CHARTER SCHOOL INC.,Two or more races,Students,,Left out so that a count of 1 to 4 cannot be worked out
 us-id-ed-crdc,district,1600015,TAYLOR'S CROSSING PUBLIC CHARTER SCHOOL INC.,Two or more races,Students suspended out of school,0,
 us-id-ed-crdc,district,1600015,TAYLOR'S CROSSING PUBLIC CHARTER SCHOOL INC.,Two or more races,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
 us-id-ed-crdc,district,1603180,TETON COUNTY DISTRICT,All students,Students,1939,
@@ -3117,8 +3117,8 @@ us-id-ed-crdc,district,1603180,TETON COUNTY DISTRICT,Native Hawaiian or Other Pa
 us-id-ed-crdc,district,1603180,TETON COUNTY DISTRICT,Native Hawaiian or Other Pacific Islander,Students suspended out of school,,1 to 4 students: exact count left out to protect them
 us-id-ed-crdc,district,1603180,TETON COUNTY DISTRICT,Native Hawaiian or Other Pacific Islander,Suspension rate (%),,1 to 4 students: exact count left out to protect them
 us-id-ed-crdc,district,1603180,TETON COUNTY DISTRICT,White,Students,1318,
-us-id-ed-crdc,district,1603180,TETON COUNTY DISTRICT,White,Students suspended out of school,28,
-us-id-ed-crdc,district,1603180,TETON COUNTY DISTRICT,White,Suspension rate (%),2.1,
+us-id-ed-crdc,district,1603180,TETON COUNTY DISTRICT,White,Students suspended out of school,,Left out so that a count of 1 to 4 cannot be worked out
+us-id-ed-crdc,district,1603180,TETON COUNTY DISTRICT,White,Suspension rate (%),,Left out so that a count of 1 to 4 cannot be worked out
 us-id-ed-crdc,district,1603180,TETON COUNTY DISTRICT,Two or more races,Students,27,
 us-id-ed-crdc,district,1603180,TETON COUNTY DISTRICT,Two or more races,Students suspended out of school,,1 to 4 students: exact count left out to protect them
 us-id-ed-crdc,district,1603180,TETON COUNTY DISTRICT,Two or more races,Suspension rate (%),,1 to 4 students: exact count left out to protect them
@@ -3141,11 +3141,11 @@ us-id-ed-crdc,district,1600014,THE ACADEMY INC.,Black or African American,Studen
 us-id-ed-crdc,district,1600014,THE ACADEMY INC.,Black or African American,Students suspended out of school,0,
 us-id-ed-crdc,district,1600014,THE ACADEMY INC.,Black or African American,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
 us-id-ed-crdc,district,1600014,THE ACADEMY INC.,White,Students,605,
-us-id-ed-crdc,district,1600014,THE ACADEMY INC.,White,Students suspended out of school,9,
-us-id-ed-crdc,district,1600014,THE ACADEMY INC.,White,Suspension rate (%),1.5,
-us-id-ed-crdc,district,1600014,THE ACADEMY INC.,Two or more races,Students,32,
+us-id-ed-crdc,district,1600014,THE ACADEMY INC.,White,Students suspended out of school,,Left out so that a count of 1 to 4 cannot be worked out
+us-id-ed-crdc,district,1600014,THE ACADEMY INC.,White,Suspension rate (%),,Left out so that a count of 1 to 4 cannot be worked out
+us-id-ed-crdc,district,1600014,THE ACADEMY INC.,Two or more races,Students,,Left out so that a count of 1 to 4 cannot be worked out
 us-id-ed-crdc,district,1600014,THE ACADEMY INC.,Two or more races,Students suspended out of school,0,
-us-id-ed-crdc,district,1600014,THE ACADEMY INC.,Two or more races,Suspension rate (%),0.0,
+us-id-ed-crdc,district,1600014,THE ACADEMY INC.,Two or more races,Suspension rate (%),,Left out so that a count of 1 to 4 cannot be worked out
 us-id-ed-crdc,district,1600149,THE KOOTENAI BRIDGE ACADEMY INC.,All students,Students,354,
 us-id-ed-crdc,district,1600149,THE KOOTENAI BRIDGE ACADEMY INC.,All students,Students suspended out of school,0,
 us-id-ed-crdc,district,1600149,THE KOOTENAI BRIDGE ACADEMY INC.,All students,Suspension rate (%),0.0,
@@ -3161,9 +3161,9 @@ us-id-ed-crdc,district,1600149,THE KOOTENAI BRIDGE ACADEMY INC.,Asian,Suspension
 us-id-ed-crdc,district,1600149,THE KOOTENAI BRIDGE ACADEMY INC.,Black or African American,Students,15,
 us-id-ed-crdc,district,1600149,THE KOOTENAI BRIDGE ACADEMY INC.,Black or African American,Students suspended out of school,0,
 us-id-ed-crdc,district,1600149,THE KOOTENAI BRIDGE ACADEMY INC.,Black or African American,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
-us-id-ed-crdc,district,1600149,THE KOOTENAI BRIDGE ACADEMY INC.,White,Students,297,
+us-id-ed-crdc,district,1600149,THE KOOTENAI BRIDGE ACADEMY INC.,White,Students,,Left out so that a count of 1 to 4 cannot be worked out
 us-id-ed-crdc,district,1600149,THE KOOTENAI BRIDGE ACADEMY INC.,White,Students suspended out of school,0,
-us-id-ed-crdc,district,1600149,THE KOOTENAI BRIDGE ACADEMY INC.,White,Suspension rate (%),0.0,
+us-id-ed-crdc,district,1600149,THE KOOTENAI BRIDGE ACADEMY INC.,White,Suspension rate (%),,Left out so that a count of 1 to 4 cannot be worked out
 us-id-ed-crdc,district,1600176,THE POCATELLO COMMUNITY CHARTER SCHOOL INC.,All students,Students,319,
 us-id-ed-crdc,district,1600176,THE POCATELLO COMMUNITY CHARTER SCHOOL INC.,All students,Students suspended out of school,,1 to 4 students: exact count left out to protect them
 us-id-ed-crdc,district,1600176,THE POCATELLO COMMUNITY CHARTER SCHOOL INC.,All students,Suspension rate (%),,1 to 4 students: exact count left out to protect them
@@ -3207,9 +3207,9 @@ us-id-ed-crdc,district,1600156,THE SAGE INTERNATIONAL SCHOOL OF BOISE A PUBLIC C
 us-id-ed-crdc,district,1600156,THE SAGE INTERNATIONAL SCHOOL OF BOISE A PUBLIC CHARTER SCH,Black or African American,Students suspended out of school,,1 to 4 students: exact count left out to protect them
 us-id-ed-crdc,district,1600156,THE SAGE INTERNATIONAL SCHOOL OF BOISE A PUBLIC CHARTER SCH,Black or African American,Suspension rate (%),,1 to 4 students: exact count left out to protect them
 us-id-ed-crdc,district,1600156,THE SAGE INTERNATIONAL SCHOOL OF BOISE A PUBLIC CHARTER SCH,White,Students,784,
-us-id-ed-crdc,district,1600156,THE SAGE INTERNATIONAL SCHOOL OF BOISE A PUBLIC CHARTER SCH,White,Students suspended out of school,25,
-us-id-ed-crdc,district,1600156,THE SAGE INTERNATIONAL SCHOOL OF BOISE A PUBLIC CHARTER SCH,White,Suspension rate (%),3.2,
-us-id-ed-crdc,district,1600156,THE SAGE INTERNATIONAL SCHOOL OF BOISE A PUBLIC CHARTER SCH,Two or more races,Students,93,
+us-id-ed-crdc,district,1600156,THE SAGE INTERNATIONAL SCHOOL OF BOISE A PUBLIC CHARTER SCH,White,Students suspended out of school,,Left out so that a count of 1 to 4 cannot be worked out
+us-id-ed-crdc,district,1600156,THE SAGE INTERNATIONAL SCHOOL OF BOISE A PUBLIC CHARTER SCH,White,Suspension rate (%),,Left out so that a count of 1 to 4 cannot be worked out
+us-id-ed-crdc,district,1600156,THE SAGE INTERNATIONAL SCHOOL OF BOISE A PUBLIC CHARTER SCH,Two or more races,Students,,Left out so that a count of 1 to 4 cannot be worked out
 us-id-ed-crdc,district,1600156,THE SAGE INTERNATIONAL SCHOOL OF BOISE A PUBLIC CHARTER SCH,Two or more races,Students suspended out of school,,1 to 4 students: exact count left out to protect them
 us-id-ed-crdc,district,1600156,THE SAGE INTERNATIONAL SCHOOL OF BOISE A PUBLIC CHARTER SCH,Two or more races,Suspension rate (%),,1 to 4 students: exact count left out to protect them
 us-id-ed-crdc,district,1600194,THOMAS JEFFERSON CHARTER SCHOOL INC.,All students,Students,377,
@@ -3354,8 +3354,8 @@ us-id-ed-crdc,district,1600600,VALLIVUE SCHOOL DISTRICT,White,Students,5225,
 us-id-ed-crdc,district,1600600,VALLIVUE SCHOOL DISTRICT,White,Students suspended out of school,233,
 us-id-ed-crdc,district,1600600,VALLIVUE SCHOOL DISTRICT,White,Suspension rate (%),4.5,
 us-id-ed-crdc,district,1600600,VALLIVUE SCHOOL DISTRICT,Two or more races,Students,303,
-us-id-ed-crdc,district,1600600,VALLIVUE SCHOOL DISTRICT,Two or more races,Students suspended out of school,19,
-us-id-ed-crdc,district,1600600,VALLIVUE SCHOOL DISTRICT,Two or more races,Suspension rate (%),6.3,
+us-id-ed-crdc,district,1600600,VALLIVUE SCHOOL DISTRICT,Two or more races,Students suspended out of school,,Left out so that a count of 1 to 4 cannot be worked out
+us-id-ed-crdc,district,1600600,VALLIVUE SCHOOL DISTRICT,Two or more races,Suspension rate (%),,Left out so that a count of 1 to 4 cannot be worked out
 us-id-ed-crdc,district,1600003,VICTORY CHARTER SCHOOL INC.,All students,Students,512,
 us-id-ed-crdc,district,1600003,VICTORY CHARTER SCHOOL INC.,All students,Students suspended out of school,8,
 us-id-ed-crdc,district,1600003,VICTORY CHARTER SCHOOL INC.,All students,Suspension rate (%),1.6,
@@ -3411,8 +3411,8 @@ us-id-ed-crdc,district,1603300,WALLACE DISTRICT,Black or African American,Studen
 us-id-ed-crdc,district,1603300,WALLACE DISTRICT,Black or African American,Students suspended out of school,,1 to 4 students: exact count left out to protect them
 us-id-ed-crdc,district,1603300,WALLACE DISTRICT,Black or African American,Suspension rate (%),,1 to 4 students: exact count left out to protect them
 us-id-ed-crdc,district,1603300,WALLACE DISTRICT,White,Students,468,
-us-id-ed-crdc,district,1603300,WALLACE DISTRICT,White,Students suspended out of school,29,
-us-id-ed-crdc,district,1603300,WALLACE DISTRICT,White,Suspension rate (%),6.2,
+us-id-ed-crdc,district,1603300,WALLACE DISTRICT,White,Students suspended out of school,,Left out so that a count of 1 to 4 cannot be worked out
+us-id-ed-crdc,district,1603300,WALLACE DISTRICT,White,Suspension rate (%),,Left out so that a count of 1 to 4 cannot be worked out
 us-id-ed-crdc,district,1603300,WALLACE DISTRICT,Two or more races,Students,19,
 us-id-ed-crdc,district,1603300,WALLACE DISTRICT,Two or more races,Students suspended out of school,0,
 us-id-ed-crdc,district,1603300,WALLACE DISTRICT,Two or more races,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
@@ -3437,9 +3437,9 @@ us-id-ed-crdc,district,1603330,WEISER DISTRICT,Black or African American,Suspens
 us-id-ed-crdc,district,1603330,WEISER DISTRICT,White,Students,1071,
 us-id-ed-crdc,district,1603330,WEISER DISTRICT,White,Students suspended out of school,34,
 us-id-ed-crdc,district,1603330,WEISER DISTRICT,White,Suspension rate (%),3.2,
-us-id-ed-crdc,district,1603330,WEISER DISTRICT,Two or more races,Students,44,
+us-id-ed-crdc,district,1603330,WEISER DISTRICT,Two or more races,Students,,Left out so that a count of 1 to 4 cannot be worked out
 us-id-ed-crdc,district,1603330,WEISER DISTRICT,Two or more races,Students suspended out of school,0,
-us-id-ed-crdc,district,1603330,WEISER DISTRICT,Two or more races,Suspension rate (%),0.0,
+us-id-ed-crdc,district,1603330,WEISER DISTRICT,Two or more races,Suspension rate (%),,Left out so that a count of 1 to 4 cannot be worked out
 us-id-ed-crdc,district,1603360,WENDELL DISTRICT,All students,Students,963,
 us-id-ed-crdc,district,1603360,WENDELL DISTRICT,All students,Students suspended out of school,59,
 us-id-ed-crdc,district,1603360,WENDELL DISTRICT,All students,Suspension rate (%),6.1,
@@ -3494,7 +3494,7 @@ us-id-ed-crdc,district,1603400,WEST JEFFERSON DISTRICT,Native Hawaiian or Other 
 us-id-ed-crdc,district,1603400,WEST JEFFERSON DISTRICT,White,Students,441,
 us-id-ed-crdc,district,1603400,WEST JEFFERSON DISTRICT,White,Students suspended out of school,0,
 us-id-ed-crdc,district,1603400,WEST JEFFERSON DISTRICT,White,Suspension rate (%),0.0,
-us-id-ed-crdc,district,1603400,WEST JEFFERSON DISTRICT,Two or more races,Students,6,
+us-id-ed-crdc,district,1603400,WEST JEFFERSON DISTRICT,Two or more races,Students,,Left out so that a count of 1 to 4 cannot be worked out
 us-id-ed-crdc,district,1603400,WEST JEFFERSON DISTRICT,Two or more races,Students suspended out of school,0,
 us-id-ed-crdc,district,1603400,WEST JEFFERSON DISTRICT,Two or more races,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
 us-id-ed-crdc,district,1603420,WEST SIDE JOINT DISTRICT,All students,Students,791,
@@ -3551,7 +3551,7 @@ us-id-ed-crdc,district,1600010,WHITEPINE JOINT SCHOOL DISTRICT,All students,Susp
 us-id-ed-crdc,district,1600010,WHITEPINE JOINT SCHOOL DISTRICT,Hispanic or Latino,Students,,1 to 4 students: exact count left out to protect them
 us-id-ed-crdc,district,1600010,WHITEPINE JOINT SCHOOL DISTRICT,Hispanic or Latino,Students suspended out of school,0,
 us-id-ed-crdc,district,1600010,WHITEPINE JOINT SCHOOL DISTRICT,Hispanic or Latino,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
-us-id-ed-crdc,district,1600010,WHITEPINE JOINT SCHOOL DISTRICT,White,Students,219,
+us-id-ed-crdc,district,1600010,WHITEPINE JOINT SCHOOL DISTRICT,White,Students,,Left out so that a count of 1 to 4 cannot be worked out
 us-id-ed-crdc,district,1600010,WHITEPINE JOINT SCHOOL DISTRICT,White,Students suspended out of school,,1 to 4 students: exact count left out to protect them
 us-id-ed-crdc,district,1600010,WHITEPINE JOINT SCHOOL DISTRICT,White,Suspension rate (%),,1 to 4 students: exact count left out to protect them
 us-id-ed-crdc,district,1603480,WILDER DISTRICT,All students,Students,623,
@@ -3573,8 +3573,8 @@ us-id-ed-crdc,district,1603480,WILDER DISTRICT,Black or African American,Student
 us-id-ed-crdc,district,1603480,WILDER DISTRICT,Black or African American,Students suspended out of school,0,
 us-id-ed-crdc,district,1603480,WILDER DISTRICT,Black or African American,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
 us-id-ed-crdc,district,1603480,WILDER DISTRICT,White,Students,230,
-us-id-ed-crdc,district,1603480,WILDER DISTRICT,White,Students suspended out of school,8,
-us-id-ed-crdc,district,1603480,WILDER DISTRICT,White,Suspension rate (%),3.5,
+us-id-ed-crdc,district,1603480,WILDER DISTRICT,White,Students suspended out of school,,Left out so that a count of 1 to 4 cannot be worked out
+us-id-ed-crdc,district,1603480,WILDER DISTRICT,White,Suspension rate (%),,Left out so that a count of 1 to 4 cannot be worked out
 us-id-ed-crdc,district,1603480,WILDER DISTRICT,Two or more races,Students,15,
 us-id-ed-crdc,district,1603480,WILDER DISTRICT,Two or more races,Students suspended out of school,,1 to 4 students: exact count left out to protect them
 us-id-ed-crdc,district,1603480,WILDER DISTRICT,Two or more races,Suspension rate (%),,1 to 4 students: exact count left out to protect them
@@ -3597,8 +3597,8 @@ us-id-ed-crdc,district,1600140,XAVIER CHARTER SCHOOL INC.,Black or African Ameri
 us-id-ed-crdc,district,1600140,XAVIER CHARTER SCHOOL INC.,Black or African American,Students suspended out of school,0,
 us-id-ed-crdc,district,1600140,XAVIER CHARTER SCHOOL INC.,Black or African American,Suspension rate (%),,Fewer than 30 students: too few for a fair rate
 us-id-ed-crdc,district,1600140,XAVIER CHARTER SCHOOL INC.,White,Students,487,
-us-id-ed-crdc,district,1600140,XAVIER CHARTER SCHOOL INC.,White,Students suspended out of school,9,
-us-id-ed-crdc,district,1600140,XAVIER CHARTER SCHOOL INC.,White,Suspension rate (%),1.8,
+us-id-ed-crdc,district,1600140,XAVIER CHARTER SCHOOL INC.,White,Students suspended out of school,,Left out so that a count of 1 to 4 cannot be worked out
+us-id-ed-crdc,district,1600140,XAVIER CHARTER SCHOOL INC.,White,Suspension rate (%),,Left out so that a count of 1 to 4 cannot be worked out
 us-id-ed-crdc,district,1600140,XAVIER CHARTER SCHOOL INC.,Two or more races,Students,15,
 us-id-ed-crdc,district,1600140,XAVIER CHARTER SCHOOL INC.,Two or more races,Students suspended out of school,0,
 us-id-ed-crdc,district,1600140,XAVIER CHARTER SCHOOL INC.,Two or more races,Suspension rate (%),,Fewer than 30 students: too few for a fair rate

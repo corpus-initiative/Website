@@ -3,18 +3,10 @@ us-id-ffiec-hmda,state,16,Idaho,All applicants,Applications decided,26565,
 us-id-ffiec-hmda,state,16,Idaho,All applicants,Loans made,23300,
 us-id-ffiec-hmda,state,16,Idaho,All applicants,Applications denied,1867,
 us-id-ffiec-hmda,state,16,Idaho,All applicants,Denial rate (%),7.0,
-us-id-ffiec-hmda,state,16,Idaho,"2 or more minority races, not Hispanic or Latino",Applications decided,18,
-us-id-ffiec-hmda,state,16,Idaho,"2 or more minority races, not Hispanic or Latino",Loans made,17,
-us-id-ffiec-hmda,state,16,Idaho,"2 or more minority races, not Hispanic or Latino",Applications denied,,1 to 4 applications: exact count left out to protect applicants
-us-id-ffiec-hmda,state,16,Idaho,"2 or more minority races, not Hispanic or Latino",Denial rate (%),,Fewer than 30 applications: too few for a fair rate
 us-id-ffiec-hmda,state,16,Idaho,"American Indian or Alaska Native, not Hispanic or Latino",Applications decided,98,
 us-id-ffiec-hmda,state,16,Idaho,"American Indian or Alaska Native, not Hispanic or Latino",Loans made,84,
-us-id-ffiec-hmda,state,16,Idaho,"American Indian or Alaska Native, not Hispanic or Latino",Applications denied,9,
-us-id-ffiec-hmda,state,16,Idaho,"American Indian or Alaska Native, not Hispanic or Latino",Denial rate (%),9.2,
-us-id-ffiec-hmda,state,16,Idaho,Applicants of different races or ethnicities,Applications decided,1768,
-us-id-ffiec-hmda,state,16,Idaho,Applicants of different races or ethnicities,Loans made,1552,
-us-id-ffiec-hmda,state,16,Idaho,Applicants of different races or ethnicities,Applications denied,138,
-us-id-ffiec-hmda,state,16,Idaho,Applicants of different races or ethnicities,Denial rate (%),7.8,
+us-id-ffiec-hmda,state,16,Idaho,"American Indian or Alaska Native, not Hispanic or Latino",Applications denied,,Left out so that a count of 1 to 4 cannot be worked out
+us-id-ffiec-hmda,state,16,Idaho,"American Indian or Alaska Native, not Hispanic or Latino",Denial rate (%),,Left out so that a count of 1 to 4 cannot be worked out
 us-id-ffiec-hmda,state,16,Idaho,"Asian, not Hispanic or Latino",Applications decided,437,
 us-id-ffiec-hmda,state,16,Idaho,"Asian, not Hispanic or Latino",Loans made,382,
 us-id-ffiec-hmda,state,16,Idaho,"Asian, not Hispanic or Latino",Applications denied,21,
@@ -27,6 +19,10 @@ us-id-ffiec-hmda,state,16,Idaho,Hispanic or Latino,Applications decided,2301,
 us-id-ffiec-hmda,state,16,Idaho,Hispanic or Latino,Loans made,1952,
 us-id-ffiec-hmda,state,16,Idaho,Hispanic or Latino,Applications denied,251,
 us-id-ffiec-hmda,state,16,Idaho,Hispanic or Latino,Denial rate (%),10.9,
+us-id-ffiec-hmda,state,16,Idaho,More than one race or ethnicity,Applications decided,1786,
+us-id-ffiec-hmda,state,16,Idaho,More than one race or ethnicity,Loans made,1569,
+us-id-ffiec-hmda,state,16,Idaho,More than one race or ethnicity,Applications denied,139,
+us-id-ffiec-hmda,state,16,Idaho,More than one race or ethnicity,Denial rate (%),7.8,
 us-id-ffiec-hmda,state,16,Idaho,"Native Hawaiian or Other Pacific Islander, not Hispanic or Latino",Applications decided,33,
 us-id-ffiec-hmda,state,16,Idaho,"Native Hawaiian or Other Pacific Islander, not Hispanic or Latino",Loans made,30,
 us-id-ffiec-hmda,state,16,Idaho,"Native Hawaiian or Other Pacific Islander, not Hispanic or Latino",Applications denied,,1 to 4 applications: exact count left out to protect applicants
@@ -43,18 +39,10 @@ us-id-ffiec-hmda,county,16001,Ada County,All applicants,Applications decided,792
 us-id-ffiec-hmda,county,16001,Ada County,All applicants,Loans made,7064,
 us-id-ffiec-hmda,county,16001,Ada County,All applicants,Applications denied,405,
 us-id-ffiec-hmda,county,16001,Ada County,All applicants,Denial rate (%),5.1,
-us-id-ffiec-hmda,county,16001,Ada County,"2 or more minority races, not Hispanic or Latino",Applications decided,,1 to 4 applications: exact count left out to protect applicants
-us-id-ffiec-hmda,county,16001,Ada County,"2 or more minority races, not Hispanic or Latino",Loans made,,1 to 4 applications: exact count left out to protect applicants
-us-id-ffiec-hmda,county,16001,Ada County,"2 or more minority races, not Hispanic or Latino",Applications denied,0,
-us-id-ffiec-hmda,county,16001,Ada County,"2 or more minority races, not Hispanic or Latino",Denial rate (%),,Fewer than 30 applications: too few for a fair rate
 us-id-ffiec-hmda,county,16001,Ada County,"American Indian or Alaska Native, not Hispanic or Latino",Applications decided,20,
 us-id-ffiec-hmda,county,16001,Ada County,"American Indian or Alaska Native, not Hispanic or Latino",Loans made,18,
-us-id-ffiec-hmda,county,16001,Ada County,"American Indian or Alaska Native, not Hispanic or Latino",Applications denied,,1 to 4 applications: exact count left out to protect applicants
+us-id-ffiec-hmda,county,16001,Ada County,"American Indian or Alaska Native, not Hispanic or Latino",Applications denied,,Left out so that a count of 1 to 4 cannot be worked out
 us-id-ffiec-hmda,county,16001,Ada County,"American Indian or Alaska Native, not Hispanic or Latino",Denial rate (%),,Fewer than 30 applications: too few for a fair rate
-us-id-ffiec-hmda,county,16001,Ada County,Applicants of different races or ethnicities,Applications decided,555,
-us-id-ffiec-hmda,county,16001,Ada County,Applicants of different races or ethnicities,Loans made,497,
-us-id-ffiec-hmda,county,16001,Ada County,Applicants of different races or ethnicities,Applications denied,28,
-us-id-ffiec-hmda,county,16001,Ada County,Applicants of different races or ethnicities,Denial rate (%),5.0,
 us-id-ffiec-hmda,county,16001,Ada County,"Asian, not Hispanic or Latino",Applications decided,303,
 us-id-ffiec-hmda,county,16001,Ada County,"Asian, not Hispanic or Latino",Loans made,262,
 us-id-ffiec-hmda,county,16001,Ada County,"Asian, not Hispanic or Latino",Applications denied,12,
@@ -67,14 +55,18 @@ us-id-ffiec-hmda,county,16001,Ada County,Hispanic or Latino,Applications decided
 us-id-ffiec-hmda,county,16001,Ada County,Hispanic or Latino,Loans made,381,
 us-id-ffiec-hmda,county,16001,Ada County,Hispanic or Latino,Applications denied,44,
 us-id-ffiec-hmda,county,16001,Ada County,Hispanic or Latino,Denial rate (%),9.7,
+us-id-ffiec-hmda,county,16001,Ada County,More than one race or ethnicity,Applications decided,557,
+us-id-ffiec-hmda,county,16001,Ada County,More than one race or ethnicity,Loans made,499,
+us-id-ffiec-hmda,county,16001,Ada County,More than one race or ethnicity,Applications denied,,Left out so that a count of 1 to 4 cannot be worked out
+us-id-ffiec-hmda,county,16001,Ada County,More than one race or ethnicity,Denial rate (%),,Left out so that a count of 1 to 4 cannot be worked out
 us-id-ffiec-hmda,county,16001,Ada County,"Native Hawaiian or Other Pacific Islander, not Hispanic or Latino",Applications decided,14,
 us-id-ffiec-hmda,county,16001,Ada County,"Native Hawaiian or Other Pacific Islander, not Hispanic or Latino",Loans made,14,
 us-id-ffiec-hmda,county,16001,Ada County,"Native Hawaiian or Other Pacific Islander, not Hispanic or Latino",Applications denied,0,
 us-id-ffiec-hmda,county,16001,Ada County,"Native Hawaiian or Other Pacific Islander, not Hispanic or Latino",Denial rate (%),,Fewer than 30 applications: too few for a fair rate
 us-id-ffiec-hmda,county,16001,Ada County,Race or ethnicity not reported,Applications decided,1375,
 us-id-ffiec-hmda,county,16001,Ada County,Race or ethnicity not reported,Loans made,1208,
-us-id-ffiec-hmda,county,16001,Ada County,Race or ethnicity not reported,Applications denied,67,
-us-id-ffiec-hmda,county,16001,Ada County,Race or ethnicity not reported,Denial rate (%),4.9,
+us-id-ffiec-hmda,county,16001,Ada County,Race or ethnicity not reported,Applications denied,,Left out so that a count of 1 to 4 cannot be worked out
+us-id-ffiec-hmda,county,16001,Ada County,Race or ethnicity not reported,Denial rate (%),,Left out so that a count of 1 to 4 cannot be worked out
 us-id-ffiec-hmda,county,16001,Ada County,"White, not Hispanic or Latino",Applications decided,5149,
 us-id-ffiec-hmda,county,16001,Ada County,"White, not Hispanic or Latino",Loans made,4639,
 us-id-ffiec-hmda,county,16001,Ada County,"White, not Hispanic or Latino",Applications denied,244,
@@ -83,78 +75,74 @@ us-id-ffiec-hmda,county,16003,Adams County,All applicants,Applications decided,4
 us-id-ffiec-hmda,county,16003,Adams County,All applicants,Loans made,36,
 us-id-ffiec-hmda,county,16003,Adams County,All applicants,Applications denied,6,
 us-id-ffiec-hmda,county,16003,Adams County,All applicants,Denial rate (%),14.0,
-us-id-ffiec-hmda,county,16003,Adams County,Applicants of different races or ethnicities,Applications decided,,1 to 4 applications: exact count left out to protect applicants
-us-id-ffiec-hmda,county,16003,Adams County,Applicants of different races or ethnicities,Loans made,0,
-us-id-ffiec-hmda,county,16003,Adams County,Applicants of different races or ethnicities,Applications denied,,1 to 4 applications: exact count left out to protect applicants
-us-id-ffiec-hmda,county,16003,Adams County,Applicants of different races or ethnicities,Denial rate (%),,Fewer than 30 applications: too few for a fair rate
 us-id-ffiec-hmda,county,16003,Adams County,Hispanic or Latino,Applications decided,,1 to 4 applications: exact count left out to protect applicants
 us-id-ffiec-hmda,county,16003,Adams County,Hispanic or Latino,Loans made,,1 to 4 applications: exact count left out to protect applicants
-us-id-ffiec-hmda,county,16003,Adams County,Hispanic or Latino,Applications denied,,1 to 4 applications: exact count left out to protect applicants
+us-id-ffiec-hmda,county,16003,Adams County,Hispanic or Latino,Applications denied,,Left out so that a count of 1 to 4 cannot be worked out
 us-id-ffiec-hmda,county,16003,Adams County,Hispanic or Latino,Denial rate (%),,Fewer than 30 applications: too few for a fair rate
-us-id-ffiec-hmda,county,16003,Adams County,Race or ethnicity not reported,Applications decided,9,
-us-id-ffiec-hmda,county,16003,Adams County,Race or ethnicity not reported,Loans made,9,
+us-id-ffiec-hmda,county,16003,Adams County,More than one race or ethnicity,Applications decided,,Left out so that a count of 1 to 4 cannot be worked out
+us-id-ffiec-hmda,county,16003,Adams County,More than one race or ethnicity,Loans made,0,
+us-id-ffiec-hmda,county,16003,Adams County,More than one race or ethnicity,Applications denied,,Left out so that a count of 1 to 4 cannot be worked out
+us-id-ffiec-hmda,county,16003,Adams County,More than one race or ethnicity,Denial rate (%),,Fewer than 30 applications: too few for a fair rate
+us-id-ffiec-hmda,county,16003,Adams County,Race or ethnicity not reported,Applications decided,,Left out so that a count of 1 to 4 cannot be worked out
+us-id-ffiec-hmda,county,16003,Adams County,Race or ethnicity not reported,Loans made,,Left out so that a count of 1 to 4 cannot be worked out
 us-id-ffiec-hmda,county,16003,Adams County,Race or ethnicity not reported,Applications denied,0,
 us-id-ffiec-hmda,county,16003,Adams County,Race or ethnicity not reported,Denial rate (%),,Fewer than 30 applications: too few for a fair rate
 us-id-ffiec-hmda,county,16003,Adams County,"White, not Hispanic or Latino",Applications decided,30,
-us-id-ffiec-hmda,county,16003,Adams County,"White, not Hispanic or Latino",Loans made,25,
-us-id-ffiec-hmda,county,16003,Adams County,"White, not Hispanic or Latino",Applications denied,,1 to 4 applications: exact count left out to protect applicants
-us-id-ffiec-hmda,county,16003,Adams County,"White, not Hispanic or Latino",Denial rate (%),,1 to 4 applications: exact count left out to protect applicants
+us-id-ffiec-hmda,county,16003,Adams County,"White, not Hispanic or Latino",Loans made,,Left out so that a count of 1 to 4 cannot be worked out
+us-id-ffiec-hmda,county,16003,Adams County,"White, not Hispanic or Latino",Applications denied,,Left out so that a count of 1 to 4 cannot be worked out
+us-id-ffiec-hmda,county,16003,Adams County,"White, not Hispanic or Latino",Denial rate (%),,Left out so that a count of 1 to 4 cannot be worked out
 us-id-ffiec-hmda,county,16005,Bannock County,All applicants,Applications decided,1098,
 us-id-ffiec-hmda,county,16005,Bannock County,All applicants,Loans made,944,
 us-id-ffiec-hmda,county,16005,Bannock County,All applicants,Applications denied,109,
 us-id-ffiec-hmda,county,16005,Bannock County,All applicants,Denial rate (%),9.9,
-us-id-ffiec-hmda,county,16005,Bannock County,"2 or more minority races, not Hispanic or Latino",Applications decided,,1 to 4 applications: exact count left out to protect applicants
-us-id-ffiec-hmda,county,16005,Bannock County,"2 or more minority races, not Hispanic or Latino",Loans made,,1 to 4 applications: exact count left out to protect applicants
-us-id-ffiec-hmda,county,16005,Bannock County,"2 or more minority races, not Hispanic or Latino",Applications denied,0,
-us-id-ffiec-hmda,county,16005,Bannock County,"2 or more minority races, not Hispanic or Latino",Denial rate (%),,Fewer than 30 applications: too few for a fair rate
 us-id-ffiec-hmda,county,16005,Bannock County,"American Indian or Alaska Native, not Hispanic or Latino",Applications decided,10,
-us-id-ffiec-hmda,county,16005,Bannock County,"American Indian or Alaska Native, not Hispanic or Latino",Loans made,9,
-us-id-ffiec-hmda,county,16005,Bannock County,"American Indian or Alaska Native, not Hispanic or Latino",Applications denied,,1 to 4 applications: exact count left out to protect applicants
+us-id-ffiec-hmda,county,16005,Bannock County,"American Indian or Alaska Native, not Hispanic or Latino",Loans made,,Left out so that a count of 1 to 4 cannot be worked out
+us-id-ffiec-hmda,county,16005,Bannock County,"American Indian or Alaska Native, not Hispanic or Latino",Applications denied,,Left out so that a count of 1 to 4 cannot be worked out
 us-id-ffiec-hmda,county,16005,Bannock County,"American Indian or Alaska Native, not Hispanic or Latino",Denial rate (%),,Fewer than 30 applications: too few for a fair rate
-us-id-ffiec-hmda,county,16005,Bannock County,Applicants of different races or ethnicities,Applications decided,70,
-us-id-ffiec-hmda,county,16005,Bannock County,Applicants of different races or ethnicities,Loans made,61,
-us-id-ffiec-hmda,county,16005,Bannock County,Applicants of different races or ethnicities,Applications denied,8,
-us-id-ffiec-hmda,county,16005,Bannock County,Applicants of different races or ethnicities,Denial rate (%),11.4,
 us-id-ffiec-hmda,county,16005,Bannock County,"Asian, not Hispanic or Latino",Applications decided,12,
 us-id-ffiec-hmda,county,16005,Bannock County,"Asian, not Hispanic or Latino",Loans made,10,
 us-id-ffiec-hmda,county,16005,Bannock County,"Asian, not Hispanic or Latino",Applications denied,0,
 us-id-ffiec-hmda,county,16005,Bannock County,"Asian, not Hispanic or Latino",Denial rate (%),,Fewer than 30 applications: too few for a fair rate
 us-id-ffiec-hmda,county,16005,Bannock County,"Black or African American, not Hispanic or Latino",Applications decided,7,
 us-id-ffiec-hmda,county,16005,Bannock County,"Black or African American, not Hispanic or Latino",Loans made,5,
-us-id-ffiec-hmda,county,16005,Bannock County,"Black or African American, not Hispanic or Latino",Applications denied,,1 to 4 applications: exact count left out to protect applicants
+us-id-ffiec-hmda,county,16005,Bannock County,"Black or African American, not Hispanic or Latino",Applications denied,,Left out so that a count of 1 to 4 cannot be worked out
 us-id-ffiec-hmda,county,16005,Bannock County,"Black or African American, not Hispanic or Latino",Denial rate (%),,Fewer than 30 applications: too few for a fair rate
 us-id-ffiec-hmda,county,16005,Bannock County,Hispanic or Latino,Applications decided,66,
 us-id-ffiec-hmda,county,16005,Bannock County,Hispanic or Latino,Loans made,50,
 us-id-ffiec-hmda,county,16005,Bannock County,Hispanic or Latino,Applications denied,14,
 us-id-ffiec-hmda,county,16005,Bannock County,Hispanic or Latino,Denial rate (%),21.2,
+us-id-ffiec-hmda,county,16005,Bannock County,More than one race or ethnicity,Applications decided,,Left out so that a count of 1 to 4 cannot be worked out
+us-id-ffiec-hmda,county,16005,Bannock County,More than one race or ethnicity,Loans made,,Left out so that a count of 1 to 4 cannot be worked out
+us-id-ffiec-hmda,county,16005,Bannock County,More than one race or ethnicity,Applications denied,,Left out so that a count of 1 to 4 cannot be worked out
+us-id-ffiec-hmda,county,16005,Bannock County,More than one race or ethnicity,Denial rate (%),,Left out so that a count of 1 to 4 cannot be worked out
 us-id-ffiec-hmda,county,16005,Bannock County,"Native Hawaiian or Other Pacific Islander, not Hispanic or Latino",Applications decided,,1 to 4 applications: exact count left out to protect applicants
 us-id-ffiec-hmda,county,16005,Bannock County,"Native Hawaiian or Other Pacific Islander, not Hispanic or Latino",Loans made,,1 to 4 applications: exact count left out to protect applicants
 us-id-ffiec-hmda,county,16005,Bannock County,"Native Hawaiian or Other Pacific Islander, not Hispanic or Latino",Applications denied,0,
 us-id-ffiec-hmda,county,16005,Bannock County,"Native Hawaiian or Other Pacific Islander, not Hispanic or Latino",Denial rate (%),,Fewer than 30 applications: too few for a fair rate
 us-id-ffiec-hmda,county,16005,Bannock County,Race or ethnicity not reported,Applications decided,77,
 us-id-ffiec-hmda,county,16005,Bannock County,Race or ethnicity not reported,Loans made,62,
-us-id-ffiec-hmda,county,16005,Bannock County,Race or ethnicity not reported,Applications denied,13,
-us-id-ffiec-hmda,county,16005,Bannock County,Race or ethnicity not reported,Denial rate (%),16.9,
+us-id-ffiec-hmda,county,16005,Bannock County,Race or ethnicity not reported,Applications denied,,Left out so that a count of 1 to 4 cannot be worked out
+us-id-ffiec-hmda,county,16005,Bannock County,Race or ethnicity not reported,Denial rate (%),,Left out so that a count of 1 to 4 cannot be worked out
 us-id-ffiec-hmda,county,16005,Bannock County,"White, not Hispanic or Latino",Applications decided,852,
 us-id-ffiec-hmda,county,16005,Bannock County,"White, not Hispanic or Latino",Loans made,743,
 us-id-ffiec-hmda,county,16005,Bannock County,"White, not Hispanic or Latino",Applications denied,72,
 us-id-ffiec-hmda,county,16005,Bannock County,"White, not Hispanic or Latino",Denial rate (%),8.5,
 us-id-ffiec-hmda,county,16007,Bear Lake County,All applicants,Applications decided,48,
 us-id-ffiec-hmda,county,16007,Bear Lake County,All applicants,Loans made,35,
-us-id-ffiec-hmda,county,16007,Bear Lake County,All applicants,Applications denied,8,
-us-id-ffiec-hmda,county,16007,Bear Lake County,All applicants,Denial rate (%),16.7,
-us-id-ffiec-hmda,county,16007,Bear Lake County,Applicants of different races or ethnicities,Applications decided,,1 to 4 applications: exact count left out to protect applicants
-us-id-ffiec-hmda,county,16007,Bear Lake County,Applicants of different races or ethnicities,Loans made,0,
-us-id-ffiec-hmda,county,16007,Bear Lake County,Applicants of different races or ethnicities,Applications denied,0,
-us-id-ffiec-hmda,county,16007,Bear Lake County,Applicants of different races or ethnicities,Denial rate (%),,Fewer than 30 applications: too few for a fair rate
-us-id-ffiec-hmda,county,16007,Bear Lake County,Race or ethnicity not reported,Applications decided,,1 to 4 applications: exact count left out to protect applicants
-us-id-ffiec-hmda,county,16007,Bear Lake County,Race or ethnicity not reported,Loans made,,1 to 4 applications: exact count left out to protect applicants
+us-id-ffiec-hmda,county,16007,Bear Lake County,All applicants,Applications denied,,Left out so that a count of 1 to 4 cannot be worked out
+us-id-ffiec-hmda,county,16007,Bear Lake County,All applicants,Denial rate (%),,Left out so that a count of 1 to 4 cannot be worked out
+us-id-ffiec-hmda,county,16007,Bear Lake County,More than one race or ethnicity,Applications decided,,Left out so that a count of 1 to 4 cannot be worked out
+us-id-ffiec-hmda,county,16007,Bear Lake County,More than one race or ethnicity,Loans made,0,
+us-id-ffiec-hmda,county,16007,Bear Lake County,More than one race or ethnicity,Applications denied,0,
+us-id-ffiec-hmda,county,16007,Bear Lake County,More than one race or ethnicity,Denial rate (%),,Fewer than 30 applications: too few for a fair rate
+us-id-ffiec-hmda,county,16007,Bear Lake County,Race or ethnicity not reported,Applications decided,,Left out so that a count of 1 to 4 cannot be worked out
+us-id-ffiec-hmda,county,16007,Bear Lake County,Race or ethnicity not reported,Loans made,,Left out so that a count of 1 to 4 cannot be worked out
 us-id-ffiec-hmda,county,16007,Bear Lake County,Race or ethnicity not reported,Applications denied,0,
 us-id-ffiec-hmda,county,16007,Bear Lake County,Race or ethnicity not reported,Denial rate (%),,Fewer than 30 applications: too few for a fair rate
 us-id-ffiec-hmda,county,16007,Bear Lake County,"White, not Hispanic or Latino",Applications decided,45,
-us-id-ffiec-hmda,county,16007,Bear Lake County,"White, not Hispanic or Latino",Loans made,33,
-us-id-ffiec-hmda,county,16007,Bear Lake County,"White, not Hispanic or Latino",Applications denied,8,
-us-id-ffiec-hmda,county,16007,Bear Lake County,"White, not Hispanic or Latino",Denial rate (%),17.8,
+us-id-ffiec-hmda,county,16007,Bear Lake County,"White, not Hispanic or Latino",Loans made,,Left out so that a count of 1 to 4 cannot be worked out
+us-id-ffiec-hmda,county,16007,Bear Lake County,"White, not Hispanic or Latino",Applications denied,,Left out so that a count of 1 to 4 cannot be worked out
+us-id-ffiec-hmda,county,16007,Bear Lake County,"White, not Hispanic or Latino",Denial rate (%),,Left out so that a count of 1 to 4 cannot be worked out
 us-id-ffiec-hmda,county,16009,Benewah County,All applicants,Applications decided,95,
 us-id-ffiec-hmda,county,16009,Benewah County,All applicants,Loans made,78,
 us-id-ffiec-hmda,county,16009,Benewah County,All applicants,Applications denied,12,
@@ -163,50 +151,46 @@ us-id-ffiec-hmda,county,16009,Benewah County,"American Indian or Alaska Native, 
 us-id-ffiec-hmda,county,16009,Benewah County,"American Indian or Alaska Native, not Hispanic or Latino",Loans made,,1 to 4 applications: exact count left out to protect applicants
 us-id-ffiec-hmda,county,16009,Benewah County,"American Indian or Alaska Native, not Hispanic or Latino",Applications denied,0,
 us-id-ffiec-hmda,county,16009,Benewah County,"American Indian or Alaska Native, not Hispanic or Latino",Denial rate (%),,Fewer than 30 applications: too few for a fair rate
-us-id-ffiec-hmda,county,16009,Benewah County,Applicants of different races or ethnicities,Applications decided,8,
-us-id-ffiec-hmda,county,16009,Benewah County,Applicants of different races or ethnicities,Loans made,,1 to 4 applications: exact count left out to protect applicants
-us-id-ffiec-hmda,county,16009,Benewah County,Applicants of different races or ethnicities,Applications denied,,1 to 4 applications: exact count left out to protect applicants
-us-id-ffiec-hmda,county,16009,Benewah County,Applicants of different races or ethnicities,Denial rate (%),,Fewer than 30 applications: too few for a fair rate
 us-id-ffiec-hmda,county,16009,Benewah County,Hispanic or Latino,Applications decided,,1 to 4 applications: exact count left out to protect applicants
 us-id-ffiec-hmda,county,16009,Benewah County,Hispanic or Latino,Loans made,,1 to 4 applications: exact count left out to protect applicants
 us-id-ffiec-hmda,county,16009,Benewah County,Hispanic or Latino,Applications denied,0,
 us-id-ffiec-hmda,county,16009,Benewah County,Hispanic or Latino,Denial rate (%),,Fewer than 30 applications: too few for a fair rate
+us-id-ffiec-hmda,county,16009,Benewah County,More than one race or ethnicity,Applications decided,8,
+us-id-ffiec-hmda,county,16009,Benewah County,More than one race or ethnicity,Loans made,,1 to 4 applications: exact count left out to protect applicants
+us-id-ffiec-hmda,county,16009,Benewah County,More than one race or ethnicity,Applications denied,,Left out so that a count of 1 to 4 cannot be worked out
+us-id-ffiec-hmda,county,16009,Benewah County,More than one race or ethnicity,Denial rate (%),,Fewer than 30 applications: too few for a fair rate
 us-id-ffiec-hmda,county,16009,Benewah County,Race or ethnicity not reported,Applications decided,13,
 us-id-ffiec-hmda,county,16009,Benewah County,Race or ethnicity not reported,Loans made,11,
-us-id-ffiec-hmda,county,16009,Benewah County,Race or ethnicity not reported,Applications denied,,1 to 4 applications: exact count left out to protect applicants
+us-id-ffiec-hmda,county,16009,Benewah County,Race or ethnicity not reported,Applications denied,,Left out so that a count of 1 to 4 cannot be worked out
 us-id-ffiec-hmda,county,16009,Benewah County,Race or ethnicity not reported,Denial rate (%),,Fewer than 30 applications: too few for a fair rate
 us-id-ffiec-hmda,county,16009,Benewah County,"White, not Hispanic or Latino",Applications decided,69,
 us-id-ffiec-hmda,county,16009,Benewah County,"White, not Hispanic or Latino",Loans made,59,
-us-id-ffiec-hmda,county,16009,Benewah County,"White, not Hispanic or Latino",Applications denied,6,
-us-id-ffiec-hmda,county,16009,Benewah County,"White, not Hispanic or Latino",Denial rate (%),8.7,
+us-id-ffiec-hmda,county,16009,Benewah County,"White, not Hispanic or Latino",Applications denied,,Left out so that a count of 1 to 4 cannot be worked out
+us-id-ffiec-hmda,county,16009,Benewah County,"White, not Hispanic or Latino",Denial rate (%),,Left out so that a count of 1 to 4 cannot be worked out
 us-id-ffiec-hmda,county,16011,Bingham County,All applicants,Applications decided,508,
 us-id-ffiec-hmda,county,16011,Bingham County,All applicants,Loans made,433,
 us-id-ffiec-hmda,county,16011,Bingham County,All applicants,Applications denied,42,
 us-id-ffiec-hmda,county,16011,Bingham County,All applicants,Denial rate (%),8.3,
-us-id-ffiec-hmda,county,16011,Bingham County,"2 or more minority races, not Hispanic or Latino",Applications decided,,1 to 4 applications: exact count left out to protect applicants
-us-id-ffiec-hmda,county,16011,Bingham County,"2 or more minority races, not Hispanic or Latino",Loans made,0,
-us-id-ffiec-hmda,county,16011,Bingham County,"2 or more minority races, not Hispanic or Latino",Applications denied,,1 to 4 applications: exact count left out to protect applicants
-us-id-ffiec-hmda,county,16011,Bingham County,"2 or more minority races, not Hispanic or Latino",Denial rate (%),,Fewer than 30 applications: too few for a fair rate
 us-id-ffiec-hmda,county,16011,Bingham County,"American Indian or Alaska Native, not Hispanic or Latino",Applications decided,,1 to 4 applications: exact count left out to protect applicants
 us-id-ffiec-hmda,county,16011,Bingham County,"American Indian or Alaska Native, not Hispanic or Latino",Loans made,,1 to 4 applications: exact count left out to protect applicants
 us-id-ffiec-hmda,county,16011,Bingham County,"American Indian or Alaska Native, not Hispanic or Latino",Applications denied,0,
 us-id-ffiec-hmda,county,16011,Bingham County,"American Indian or Alaska Native, not Hispanic or Latino",Denial rate (%),,Fewer than 30 applications: too few for a fair rate
-us-id-ffiec-hmda,county,16011,Bingham County,Applicants of different races or ethnicities,Applications decided,28,
-us-id-ffiec-hmda,county,16011,Bingham County,Applicants of different races or ethnicities,Loans made,23,
-us-id-ffiec-hmda,county,16011,Bingham County,Applicants of different races or ethnicities,Applications denied,,1 to 4 applications: exact count left out to protect applicants
-us-id-ffiec-hmda,county,16011,Bingham County,Applicants of different races or ethnicities,Denial rate (%),,Fewer than 30 applications: too few for a fair rate
-us-id-ffiec-hmda,county,16011,Bingham County,"Black or African American, not Hispanic or Latino",Applications decided,,1 to 4 applications: exact count left out to protect applicants
-us-id-ffiec-hmda,county,16011,Bingham County,"Black or African American, not Hispanic or Latino",Loans made,,1 to 4 applications: exact count left out to protect applicants
+us-id-ffiec-hmda,county,16011,Bingham County,"Black or African American, not Hispanic or Latino",Applications decided,,Left out so that a count of 1 to 4 cannot be worked out
+us-id-ffiec-hmda,county,16011,Bingham County,"Black or African American, not Hispanic or Latino",Loans made,,Left out so that a count of 1 to 4 cannot be worked out
 us-id-ffiec-hmda,county,16011,Bingham County,"Black or African American, not Hispanic or Latino",Applications denied,0,
 us-id-ffiec-hmda,county,16011,Bingham County,"Black or African American, not Hispanic or Latino",Denial rate (%),,Fewer than 30 applications: too few for a fair rate
 us-id-ffiec-hmda,county,16011,Bingham County,Hispanic or Latino,Applications decided,41,
 us-id-ffiec-hmda,county,16011,Bingham County,Hispanic or Latino,Loans made,31,
 us-id-ffiec-hmda,county,16011,Bingham County,Hispanic or Latino,Applications denied,,1 to 4 applications: exact count left out to protect applicants
 us-id-ffiec-hmda,county,16011,Bingham County,Hispanic or Latino,Denial rate (%),,1 to 4 applications: exact count left out to protect applicants
+us-id-ffiec-hmda,county,16011,Bingham County,More than one race or ethnicity,Applications decided,29,
+us-id-ffiec-hmda,county,16011,Bingham County,More than one race or ethnicity,Loans made,,Left out so that a count of 1 to 4 cannot be worked out
+us-id-ffiec-hmda,county,16011,Bingham County,More than one race or ethnicity,Applications denied,,Left out so that a count of 1 to 4 cannot be worked out
+us-id-ffiec-hmda,county,16011,Bingham County,More than one race or ethnicity,Denial rate (%),,Fewer than 30 applications: too few for a fair rate
 us-id-ffiec-hmda,county,16011,Bingham County,Race or ethnicity not reported,Applications decided,46,
 us-id-ffiec-hmda,county,16011,Bingham County,Race or ethnicity not reported,Loans made,35,
-us-id-ffiec-hmda,county,16011,Bingham County,Race or ethnicity not reported,Applications denied,5,
-us-id-ffiec-hmda,county,16011,Bingham County,Race or ethnicity not reported,Denial rate (%),10.9,
+us-id-ffiec-hmda,county,16011,Bingham County,Race or ethnicity not reported,Applications denied,,Left out so that a count of 1 to 4 cannot be worked out
+us-id-ffiec-hmda,county,16011,Bingham County,Race or ethnicity not reported,Denial rate (%),,Left out so that a count of 1 to 4 cannot be worked out
 us-id-ffiec-hmda,county,16011,Bingham County,"White, not Hispanic or Latino",Applications decided,389,
 us-id-ffiec-hmda,county,16011,Bingham County,"White, not Hispanic or Latino",Loans made,342,
 us-id-ffiec-hmda,county,16011,Bingham County,"White, not Hispanic or Latino",Applications denied,29,
@@ -215,10 +199,6 @@ us-id-ffiec-hmda,county,16013,Blaine County,All applicants,Applications decided,
 us-id-ffiec-hmda,county,16013,Blaine County,All applicants,Loans made,174,
 us-id-ffiec-hmda,county,16013,Blaine County,All applicants,Applications denied,28,
 us-id-ffiec-hmda,county,16013,Blaine County,All applicants,Denial rate (%),13.4,
-us-id-ffiec-hmda,county,16013,Blaine County,Applicants of different races or ethnicities,Applications decided,7,
-us-id-ffiec-hmda,county,16013,Blaine County,Applicants of different races or ethnicities,Loans made,5,
-us-id-ffiec-hmda,county,16013,Blaine County,Applicants of different races or ethnicities,Applications denied,,1 to 4 applications: exact count left out to protect applicants
-us-id-ffiec-hmda,county,16013,Blaine County,Applicants of different races or ethnicities,Denial rate (%),,Fewer than 30 applications: too few for a fair rate
 us-id-ffiec-hmda,county,16013,Blaine County,"Asian, not Hispanic or Latino",Applications decided,,1 to 4 applications: exact count left out to protect applicants
 us-id-ffiec-hmda,county,16013,Blaine County,"Asian, not Hispanic or Latino",Loans made,,1 to 4 applications: exact count left out to protect applicants
 us-id-ffiec-hmda,county,16013,Blaine County,"Asian, not Hispanic or Latino",Applications denied,0,
@@ -227,14 +207,18 @@ us-id-ffiec-hmda,county,16013,Blaine County,Hispanic or Latino,Applications deci
 us-id-ffiec-hmda,county,16013,Blaine County,Hispanic or Latino,Loans made,19,
 us-id-ffiec-hmda,county,16013,Blaine County,Hispanic or Latino,Applications denied,6,
 us-id-ffiec-hmda,county,16013,Blaine County,Hispanic or Latino,Denial rate (%),,Fewer than 30 applications: too few for a fair rate
+us-id-ffiec-hmda,county,16013,Blaine County,More than one race or ethnicity,Applications decided,,Left out so that a count of 1 to 4 cannot be worked out
+us-id-ffiec-hmda,county,16013,Blaine County,More than one race or ethnicity,Loans made,,Left out so that a count of 1 to 4 cannot be worked out
+us-id-ffiec-hmda,county,16013,Blaine County,More than one race or ethnicity,Applications denied,,Left out so that a count of 1 to 4 cannot be worked out
+us-id-ffiec-hmda,county,16013,Blaine County,More than one race or ethnicity,Denial rate (%),,Fewer than 30 applications: too few for a fair rate
 us-id-ffiec-hmda,county,16013,Blaine County,Race or ethnicity not reported,Applications decided,36,
 us-id-ffiec-hmda,county,16013,Blaine County,Race or ethnicity not reported,Loans made,26,
-us-id-ffiec-hmda,county,16013,Blaine County,Race or ethnicity not reported,Applications denied,6,
-us-id-ffiec-hmda,county,16013,Blaine County,Race or ethnicity not reported,Denial rate (%),16.7,
+us-id-ffiec-hmda,county,16013,Blaine County,Race or ethnicity not reported,Applications denied,,Left out so that a count of 1 to 4 cannot be worked out
+us-id-ffiec-hmda,county,16013,Blaine County,Race or ethnicity not reported,Denial rate (%),,Left out so that a count of 1 to 4 cannot be worked out
 us-id-ffiec-hmda,county,16013,Blaine County,"White, not Hispanic or Latino",Applications decided,136,
 us-id-ffiec-hmda,county,16013,Blaine County,"White, not Hispanic or Latino",Loans made,121,
-us-id-ffiec-hmda,county,16013,Blaine County,"White, not Hispanic or Latino",Applications denied,14,
-us-id-ffiec-hmda,county,16013,Blaine County,"White, not Hispanic or Latino",Denial rate (%),10.3,
+us-id-ffiec-hmda,county,16013,Blaine County,"White, not Hispanic or Latino",Applications denied,,Left out so that a count of 1 to 4 cannot be worked out
+us-id-ffiec-hmda,county,16013,Blaine County,"White, not Hispanic or Latino",Denial rate (%),,Left out so that a count of 1 to 4 cannot be worked out
 us-id-ffiec-hmda,county,16015,Boise County,All applicants,Applications decided,145,
 us-id-ffiec-hmda,county,16015,Boise County,All applicants,Loans made,125,
 us-id-ffiec-hmda,county,16015,Boise County,All applicants,Applications denied,11,
@@ -243,22 +227,22 @@ us-id-ffiec-hmda,county,16015,Boise County,"American Indian or Alaska Native, no
 us-id-ffiec-hmda,county,16015,Boise County,"American Indian or Alaska Native, not Hispanic or Latino",Loans made,0,
 us-id-ffiec-hmda,county,16015,Boise County,"American Indian or Alaska Native, not Hispanic or Latino",Applications denied,,1 to 4 applications: exact count left out to protect applicants
 us-id-ffiec-hmda,county,16015,Boise County,"American Indian or Alaska Native, not Hispanic or Latino",Denial rate (%),,Fewer than 30 applications: too few for a fair rate
-us-id-ffiec-hmda,county,16015,Boise County,Applicants of different races or ethnicities,Applications decided,5,
-us-id-ffiec-hmda,county,16015,Boise County,Applicants of different races or ethnicities,Loans made,5,
-us-id-ffiec-hmda,county,16015,Boise County,Applicants of different races or ethnicities,Applications denied,0,
-us-id-ffiec-hmda,county,16015,Boise County,Applicants of different races or ethnicities,Denial rate (%),,Fewer than 30 applications: too few for a fair rate
 us-id-ffiec-hmda,county,16015,Boise County,Hispanic or Latino,Applications decided,,1 to 4 applications: exact count left out to protect applicants
 us-id-ffiec-hmda,county,16015,Boise County,Hispanic or Latino,Loans made,,1 to 4 applications: exact count left out to protect applicants
 us-id-ffiec-hmda,county,16015,Boise County,Hispanic or Latino,Applications denied,0,
 us-id-ffiec-hmda,county,16015,Boise County,Hispanic or Latino,Denial rate (%),,Fewer than 30 applications: too few for a fair rate
+us-id-ffiec-hmda,county,16015,Boise County,More than one race or ethnicity,Applications decided,,Left out so that a count of 1 to 4 cannot be worked out
+us-id-ffiec-hmda,county,16015,Boise County,More than one race or ethnicity,Loans made,,Left out so that a count of 1 to 4 cannot be worked out
+us-id-ffiec-hmda,county,16015,Boise County,More than one race or ethnicity,Applications denied,0,
+us-id-ffiec-hmda,county,16015,Boise County,More than one race or ethnicity,Denial rate (%),,Fewer than 30 applications: too few for a fair rate
 us-id-ffiec-hmda,county,16015,Boise County,Race or ethnicity not reported,Applications decided,35,
-us-id-ffiec-hmda,county,16015,Boise County,Race or ethnicity not reported,Loans made,30,
-us-id-ffiec-hmda,county,16015,Boise County,Race or ethnicity not reported,Applications denied,,1 to 4 applications: exact count left out to protect applicants
-us-id-ffiec-hmda,county,16015,Boise County,Race or ethnicity not reported,Denial rate (%),,1 to 4 applications: exact count left out to protect applicants
+us-id-ffiec-hmda,county,16015,Boise County,Race or ethnicity not reported,Loans made,,Left out so that a count of 1 to 4 cannot be worked out
+us-id-ffiec-hmda,county,16015,Boise County,Race or ethnicity not reported,Applications denied,,Left out so that a count of 1 to 4 cannot be worked out
+us-id-ffiec-hmda,county,16015,Boise County,Race or ethnicity not reported,Denial rate (%),,Left out so that a count of 1 to 4 cannot be worked out
 us-id-ffiec-hmda,county,16015,Boise County,"White, not Hispanic or Latino",Applications decided,100,
 us-id-ffiec-hmda,county,16015,Boise County,"White, not Hispanic or Latino",Loans made,86,
-us-id-ffiec-hmda,county,16015,Boise County,"White, not Hispanic or Latino",Applications denied,8,
-us-id-ffiec-hmda,county,16015,Boise County,"White, not Hispanic or Latino",Denial rate (%),8.0,
+us-id-ffiec-hmda,county,16015,Boise County,"White, not Hispanic or Latino",Applications denied,,Left out so that a count of 1 to 4 cannot be worked out
+us-id-ffiec-hmda,county,16015,Boise County,"White, not Hispanic or Latino",Denial rate (%),,Left out so that a count of 1 to 4 cannot be worked out
 us-id-ffiec-hmda,county,16017,Bonner County,All applicants,Applications decided,563,
 us-id-ffiec-hmda,county,16017,Bonner County,All applicants,Loans made,474,
 us-id-ffiec-hmda,county,16017,Bonner County,All applicants,Applications denied,72,
@@ -267,11 +251,7 @@ us-id-ffiec-hmda,county,16017,Bonner County,"American Indian or Alaska Native, n
 us-id-ffiec-hmda,county,16017,Bonner County,"American Indian or Alaska Native, not Hispanic or Latino",Loans made,,1 to 4 applications: exact count left out to protect applicants
 us-id-ffiec-hmda,county,16017,Bonner County,"American Indian or Alaska Native, not Hispanic or Latino",Applications denied,0,
 us-id-ffiec-hmda,county,16017,Bonner County,"American Indian or Alaska Native, not Hispanic or Latino",Denial rate (%),,Fewer than 30 applications: too few for a fair rate
-us-id-ffiec-hmda,county,16017,Bonner County,Applicants of different races or ethnicities,Applications decided,27,
-us-id-ffiec-hmda,county,16017,Bonner County,Applicants of different races or ethnicities,Loans made,24,
-us-id-ffiec-hmda,county,16017,Bonner County,Applicants of different races or ethnicities,Applications denied,,1 to 4 applications: exact count left out to protect applicants
-us-id-ffiec-hmda,county,16017,Bonner County,Applicants of different races or ethnicities,Denial rate (%),,Fewer than 30 applications: too few for a fair rate
-us-id-ffiec-hmda,county,16017,Bonner County,"Asian, not Hispanic or Latino",Applications decided,,1 to 4 applications: exact count left out to protect applicants
+us-id-ffiec-hmda,county,16017,Bonner County,"Asian, not Hispanic or Latino",Applications decided,,Left out so that a count of 1 to 4 cannot be worked out
 us-id-ffiec-hmda,county,16017,Bonner County,"Asian, not Hispanic or Latino",Loans made,,1 to 4 applications: exact count left out to protect applicants
 us-id-ffiec-hmda,county,16017,Bonner County,"Asian, not Hispanic or Latino",Applications denied,0,
 us-id-ffiec-hmda,county,16017,Bonner County,"Asian, not Hispanic or Latino",Denial rate (%),,Fewer than 30 applications: too few for a fair rate
@@ -279,30 +259,26 @@ us-id-ffiec-hmda,county,16017,Bonner County,Hispanic or Latino,Applications deci
 us-id-ffiec-hmda,county,16017,Bonner County,Hispanic or Latino,Loans made,10,
 us-id-ffiec-hmda,county,16017,Bonner County,Hispanic or Latino,Applications denied,5,
 us-id-ffiec-hmda,county,16017,Bonner County,Hispanic or Latino,Denial rate (%),,Fewer than 30 applications: too few for a fair rate
+us-id-ffiec-hmda,county,16017,Bonner County,More than one race or ethnicity,Applications decided,,Left out so that a count of 1 to 4 cannot be worked out
+us-id-ffiec-hmda,county,16017,Bonner County,More than one race or ethnicity,Loans made,24,
+us-id-ffiec-hmda,county,16017,Bonner County,More than one race or ethnicity,Applications denied,,Left out so that a count of 1 to 4 cannot be worked out
+us-id-ffiec-hmda,county,16017,Bonner County,More than one race or ethnicity,Denial rate (%),,Fewer than 30 applications: too few for a fair rate
 us-id-ffiec-hmda,county,16017,Bonner County,"Native Hawaiian or Other Pacific Islander, not Hispanic or Latino",Applications decided,,1 to 4 applications: exact count left out to protect applicants
 us-id-ffiec-hmda,county,16017,Bonner County,"Native Hawaiian or Other Pacific Islander, not Hispanic or Latino",Loans made,0,
-us-id-ffiec-hmda,county,16017,Bonner County,"Native Hawaiian or Other Pacific Islander, not Hispanic or Latino",Applications denied,,1 to 4 applications: exact count left out to protect applicants
+us-id-ffiec-hmda,county,16017,Bonner County,"Native Hawaiian or Other Pacific Islander, not Hispanic or Latino",Applications denied,,Left out so that a count of 1 to 4 cannot be worked out
 us-id-ffiec-hmda,county,16017,Bonner County,"Native Hawaiian or Other Pacific Islander, not Hispanic or Latino",Denial rate (%),,Fewer than 30 applications: too few for a fair rate
-us-id-ffiec-hmda,county,16017,Bonner County,Race or ethnicity not reported,Applications decided,109,
+us-id-ffiec-hmda,county,16017,Bonner County,Race or ethnicity not reported,Applications decided,,Left out so that a count of 1 to 4 cannot be worked out
 us-id-ffiec-hmda,county,16017,Bonner County,Race or ethnicity not reported,Loans made,93,
-us-id-ffiec-hmda,county,16017,Bonner County,Race or ethnicity not reported,Applications denied,12,
-us-id-ffiec-hmda,county,16017,Bonner County,Race or ethnicity not reported,Denial rate (%),11.0,
-us-id-ffiec-hmda,county,16017,Bonner County,"White, not Hispanic or Latino",Applications decided,408,
+us-id-ffiec-hmda,county,16017,Bonner County,Race or ethnicity not reported,Applications denied,,Left out so that a count of 1 to 4 cannot be worked out
+us-id-ffiec-hmda,county,16017,Bonner County,Race or ethnicity not reported,Denial rate (%),,Left out so that a count of 1 to 4 cannot be worked out
+us-id-ffiec-hmda,county,16017,Bonner County,"White, not Hispanic or Latino",Applications decided,,Left out so that a count of 1 to 4 cannot be worked out
 us-id-ffiec-hmda,county,16017,Bonner County,"White, not Hispanic or Latino",Loans made,344,
 us-id-ffiec-hmda,county,16017,Bonner County,"White, not Hispanic or Latino",Applications denied,51,
-us-id-ffiec-hmda,county,16017,Bonner County,"White, not Hispanic or Latino",Denial rate (%),12.5,
+us-id-ffiec-hmda,county,16017,Bonner County,"White, not Hispanic or Latino",Denial rate (%),,Left out so that a count of 1 to 4 cannot be worked out
 us-id-ffiec-hmda,county,16019,Bonneville County,All applicants,Applications decided,1752,
 us-id-ffiec-hmda,county,16019,Bonneville County,All applicants,Loans made,1564,
 us-id-ffiec-hmda,county,16019,Bonneville County,All applicants,Applications denied,111,
 us-id-ffiec-hmda,county,16019,Bonneville County,All applicants,Denial rate (%),6.3,
-us-id-ffiec-hmda,county,16019,Bonneville County,"2 or more minority races, not Hispanic or Latino",Applications decided,,1 to 4 applications: exact count left out to protect applicants
-us-id-ffiec-hmda,county,16019,Bonneville County,"2 or more minority races, not Hispanic or Latino",Loans made,,1 to 4 applications: exact count left out to protect applicants
-us-id-ffiec-hmda,county,16019,Bonneville County,"2 or more minority races, not Hispanic or Latino",Applications denied,0,
-us-id-ffiec-hmda,county,16019,Bonneville County,"2 or more minority races, not Hispanic or Latino",Denial rate (%),,Fewer than 30 applications: too few for a fair rate
-us-id-ffiec-hmda,county,16019,Bonneville County,Applicants of different races or ethnicities,Applications decided,118,
-us-id-ffiec-hmda,county,16019,Bonneville County,Applicants of different races or ethnicities,Loans made,101,
-us-id-ffiec-hmda,county,16019,Bonneville County,Applicants of different races or ethnicities,Applications denied,8,
-us-id-ffiec-hmda,county,16019,Bonneville County,Applicants of different races or ethnicities,Denial rate (%),6.8,
 us-id-ffiec-hmda,county,16019,Bonneville County,"Asian, not Hispanic or Latino",Applications decided,20,
 us-id-ffiec-hmda,county,16019,Bonneville County,"Asian, not Hispanic or Latino",Loans made,18,
 us-id-ffiec-hmda,county,16019,Bonneville County,"Asian, not Hispanic or Latino",Applications denied,,1 to 4 applications: exact count left out to protect applicants
@@ -315,14 +291,18 @@ us-id-ffiec-hmda,county,16019,Bonneville County,Hispanic or Latino,Applications 
 us-id-ffiec-hmda,county,16019,Bonneville County,Hispanic or Latino,Loans made,151,
 us-id-ffiec-hmda,county,16019,Bonneville County,Hispanic or Latino,Applications denied,25,
 us-id-ffiec-hmda,county,16019,Bonneville County,Hispanic or Latino,Denial rate (%),13.9,
+us-id-ffiec-hmda,county,16019,Bonneville County,More than one race or ethnicity,Applications decided,119,
+us-id-ffiec-hmda,county,16019,Bonneville County,More than one race or ethnicity,Loans made,102,
+us-id-ffiec-hmda,county,16019,Bonneville County,More than one race or ethnicity,Applications denied,,Left out so that a count of 1 to 4 cannot be worked out
+us-id-ffiec-hmda,county,16019,Bonneville County,More than one race or ethnicity,Denial rate (%),,Left out so that a count of 1 to 4 cannot be worked out
 us-id-ffiec-hmda,county,16019,Bonneville County,"Native Hawaiian or Other Pacific Islander, not Hispanic or Latino",Applications decided,,1 to 4 applications: exact count left out to protect applicants
 us-id-ffiec-hmda,county,16019,Bonneville County,"Native Hawaiian or Other Pacific Islander, not Hispanic or Latino",Loans made,,1 to 4 applications: exact count left out to protect applicants
-us-id-ffiec-hmda,county,16019,Bonneville County,"Native Hawaiian or Other Pacific Islander, not Hispanic or Latino",Applications denied,,1 to 4 applications: exact count left out to protect applicants
+us-id-ffiec-hmda,county,16019,Bonneville County,"Native Hawaiian or Other Pacific Islander, not Hispanic or Latino",Applications denied,,Left out so that a count of 1 to 4 cannot be worked out
 us-id-ffiec-hmda,county,16019,Bonneville County,"Native Hawaiian or Other Pacific Islander, not Hispanic or Latino",Denial rate (%),,Fewer than 30 applications: too few for a fair rate
 us-id-ffiec-hmda,county,16019,Bonneville County,Race or ethnicity not reported,Applications decided,174,
 us-id-ffiec-hmda,county,16019,Bonneville County,Race or ethnicity not reported,Loans made,151,
-us-id-ffiec-hmda,county,16019,Bonneville County,Race or ethnicity not reported,Applications denied,8,
-us-id-ffiec-hmda,county,16019,Bonneville County,Race or ethnicity not reported,Denial rate (%),4.6,
+us-id-ffiec-hmda,county,16019,Bonneville County,Race or ethnicity not reported,Applications denied,,Left out so that a count of 1 to 4 cannot be worked out
+us-id-ffiec-hmda,county,16019,Bonneville County,Race or ethnicity not reported,Denial rate (%),,Left out so that a count of 1 to 4 cannot be worked out
 us-id-ffiec-hmda,county,16019,Bonneville County,"White, not Hispanic or Latino",Applications decided,1253,
 us-id-ffiec-hmda,county,16019,Bonneville County,"White, not Hispanic or Latino",Loans made,1137,
 us-id-ffiec-hmda,county,16019,Bonneville County,"White, not Hispanic or Latino",Applications denied,67,
@@ -335,78 +315,70 @@ us-id-ffiec-hmda,county,16021,Boundary County,"American Indian or Alaska Native,
 us-id-ffiec-hmda,county,16021,Boundary County,"American Indian or Alaska Native, not Hispanic or Latino",Loans made,,1 to 4 applications: exact count left out to protect applicants
 us-id-ffiec-hmda,county,16021,Boundary County,"American Indian or Alaska Native, not Hispanic or Latino",Applications denied,0,
 us-id-ffiec-hmda,county,16021,Boundary County,"American Indian or Alaska Native, not Hispanic or Latino",Denial rate (%),,Fewer than 30 applications: too few for a fair rate
-us-id-ffiec-hmda,county,16021,Boundary County,Applicants of different races or ethnicities,Applications decided,5,
-us-id-ffiec-hmda,county,16021,Boundary County,Applicants of different races or ethnicities,Loans made,5,
-us-id-ffiec-hmda,county,16021,Boundary County,Applicants of different races or ethnicities,Applications denied,0,
-us-id-ffiec-hmda,county,16021,Boundary County,Applicants of different races or ethnicities,Denial rate (%),,Fewer than 30 applications: too few for a fair rate
 us-id-ffiec-hmda,county,16021,Boundary County,Hispanic or Latino,Applications decided,5,
 us-id-ffiec-hmda,county,16021,Boundary County,Hispanic or Latino,Loans made,5,
 us-id-ffiec-hmda,county,16021,Boundary County,Hispanic or Latino,Applications denied,0,
 us-id-ffiec-hmda,county,16021,Boundary County,Hispanic or Latino,Denial rate (%),,Fewer than 30 applications: too few for a fair rate
+us-id-ffiec-hmda,county,16021,Boundary County,More than one race or ethnicity,Applications decided,,Left out so that a count of 1 to 4 cannot be worked out
+us-id-ffiec-hmda,county,16021,Boundary County,More than one race or ethnicity,Loans made,,Left out so that a count of 1 to 4 cannot be worked out
+us-id-ffiec-hmda,county,16021,Boundary County,More than one race or ethnicity,Applications denied,0,
+us-id-ffiec-hmda,county,16021,Boundary County,More than one race or ethnicity,Denial rate (%),,Fewer than 30 applications: too few for a fair rate
 us-id-ffiec-hmda,county,16021,Boundary County,Race or ethnicity not reported,Applications decided,26,
 us-id-ffiec-hmda,county,16021,Boundary County,Race or ethnicity not reported,Loans made,23,
-us-id-ffiec-hmda,county,16021,Boundary County,Race or ethnicity not reported,Applications denied,,1 to 4 applications: exact count left out to protect applicants
+us-id-ffiec-hmda,county,16021,Boundary County,Race or ethnicity not reported,Applications denied,,Left out so that a count of 1 to 4 cannot be worked out
 us-id-ffiec-hmda,county,16021,Boundary County,Race or ethnicity not reported,Denial rate (%),,Fewer than 30 applications: too few for a fair rate
 us-id-ffiec-hmda,county,16021,Boundary County,"White, not Hispanic or Latino",Applications decided,80,
 us-id-ffiec-hmda,county,16021,Boundary County,"White, not Hispanic or Latino",Loans made,69,
-us-id-ffiec-hmda,county,16021,Boundary County,"White, not Hispanic or Latino",Applications denied,8,
-us-id-ffiec-hmda,county,16021,Boundary County,"White, not Hispanic or Latino",Denial rate (%),10.0,
+us-id-ffiec-hmda,county,16021,Boundary County,"White, not Hispanic or Latino",Applications denied,,Left out so that a count of 1 to 4 cannot be worked out
+us-id-ffiec-hmda,county,16021,Boundary County,"White, not Hispanic or Latino",Denial rate (%),,Left out so that a count of 1 to 4 cannot be worked out
 us-id-ffiec-hmda,county,16023,Butte County,All applicants,Applications decided,32,
 us-id-ffiec-hmda,county,16023,Butte County,All applicants,Loans made,26,
 us-id-ffiec-hmda,county,16023,Butte County,All applicants,Applications denied,,1 to 4 applications: exact count left out to protect applicants
 us-id-ffiec-hmda,county,16023,Butte County,All applicants,Denial rate (%),,1 to 4 applications: exact count left out to protect applicants
-us-id-ffiec-hmda,county,16023,Butte County,Applicants of different races or ethnicities,Applications decided,,1 to 4 applications: exact count left out to protect applicants
-us-id-ffiec-hmda,county,16023,Butte County,Applicants of different races or ethnicities,Loans made,,1 to 4 applications: exact count left out to protect applicants
-us-id-ffiec-hmda,county,16023,Butte County,Applicants of different races or ethnicities,Applications denied,0,
-us-id-ffiec-hmda,county,16023,Butte County,Applicants of different races or ethnicities,Denial rate (%),,Fewer than 30 applications: too few for a fair rate
 us-id-ffiec-hmda,county,16023,Butte County,Hispanic or Latino,Applications decided,,1 to 4 applications: exact count left out to protect applicants
 us-id-ffiec-hmda,county,16023,Butte County,Hispanic or Latino,Loans made,,1 to 4 applications: exact count left out to protect applicants
 us-id-ffiec-hmda,county,16023,Butte County,Hispanic or Latino,Applications denied,0,
 us-id-ffiec-hmda,county,16023,Butte County,Hispanic or Latino,Denial rate (%),,Fewer than 30 applications: too few for a fair rate
+us-id-ffiec-hmda,county,16023,Butte County,More than one race or ethnicity,Applications decided,,1 to 4 applications: exact count left out to protect applicants
+us-id-ffiec-hmda,county,16023,Butte County,More than one race or ethnicity,Loans made,,1 to 4 applications: exact count left out to protect applicants
+us-id-ffiec-hmda,county,16023,Butte County,More than one race or ethnicity,Applications denied,0,
+us-id-ffiec-hmda,county,16023,Butte County,More than one race or ethnicity,Denial rate (%),,Fewer than 30 applications: too few for a fair rate
 us-id-ffiec-hmda,county,16023,Butte County,Race or ethnicity not reported,Applications decided,,1 to 4 applications: exact count left out to protect applicants
-us-id-ffiec-hmda,county,16023,Butte County,Race or ethnicity not reported,Loans made,,1 to 4 applications: exact count left out to protect applicants
-us-id-ffiec-hmda,county,16023,Butte County,Race or ethnicity not reported,Applications denied,,1 to 4 applications: exact count left out to protect applicants
+us-id-ffiec-hmda,county,16023,Butte County,Race or ethnicity not reported,Loans made,,Left out so that a count of 1 to 4 cannot be worked out
+us-id-ffiec-hmda,county,16023,Butte County,Race or ethnicity not reported,Applications denied,,Left out so that a count of 1 to 4 cannot be worked out
 us-id-ffiec-hmda,county,16023,Butte County,Race or ethnicity not reported,Denial rate (%),,Fewer than 30 applications: too few for a fair rate
 us-id-ffiec-hmda,county,16023,Butte County,"White, not Hispanic or Latino",Applications decided,26,
 us-id-ffiec-hmda,county,16023,Butte County,"White, not Hispanic or Latino",Loans made,21,
-us-id-ffiec-hmda,county,16023,Butte County,"White, not Hispanic or Latino",Applications denied,,1 to 4 applications: exact count left out to protect applicants
+us-id-ffiec-hmda,county,16023,Butte County,"White, not Hispanic or Latino",Applications denied,,Left out so that a count of 1 to 4 cannot be worked out
 us-id-ffiec-hmda,county,16023,Butte County,"White, not Hispanic or Latino",Denial rate (%),,Fewer than 30 applications: too few for a fair rate
-us-id-ffiec-hmda,county,16025,Camas County,All applicants,Applications decided,24,
-us-id-ffiec-hmda,county,16025,Camas County,All applicants,Loans made,22,
+us-id-ffiec-hmda,county,16025,Camas County,All applicants,Applications decided,,Left out so that a count of 1 to 4 cannot be worked out
+us-id-ffiec-hmda,county,16025,Camas County,All applicants,Loans made,,Left out so that a count of 1 to 4 cannot be worked out
 us-id-ffiec-hmda,county,16025,Camas County,All applicants,Applications denied,,1 to 4 applications: exact count left out to protect applicants
 us-id-ffiec-hmda,county,16025,Camas County,All applicants,Denial rate (%),,Fewer than 30 applications: too few for a fair rate
 us-id-ffiec-hmda,county,16025,Camas County,Hispanic or Latino,Applications decided,,1 to 4 applications: exact count left out to protect applicants
 us-id-ffiec-hmda,county,16025,Camas County,Hispanic or Latino,Loans made,,1 to 4 applications: exact count left out to protect applicants
 us-id-ffiec-hmda,county,16025,Camas County,Hispanic or Latino,Applications denied,,1 to 4 applications: exact count left out to protect applicants
 us-id-ffiec-hmda,county,16025,Camas County,Hispanic or Latino,Denial rate (%),,Fewer than 30 applications: too few for a fair rate
-us-id-ffiec-hmda,county,16025,Camas County,Race or ethnicity not reported,Applications decided,,1 to 4 applications: exact count left out to protect applicants
-us-id-ffiec-hmda,county,16025,Camas County,Race or ethnicity not reported,Loans made,,1 to 4 applications: exact count left out to protect applicants
+us-id-ffiec-hmda,county,16025,Camas County,Race or ethnicity not reported,Applications decided,,Left out so that a count of 1 to 4 cannot be worked out
+us-id-ffiec-hmda,county,16025,Camas County,Race or ethnicity not reported,Loans made,,Left out so that a count of 1 to 4 cannot be worked out
 us-id-ffiec-hmda,county,16025,Camas County,Race or ethnicity not reported,Applications denied,0,
 us-id-ffiec-hmda,county,16025,Camas County,Race or ethnicity not reported,Denial rate (%),,Fewer than 30 applications: too few for a fair rate
 us-id-ffiec-hmda,county,16025,Camas County,"White, not Hispanic or Latino",Applications decided,19,
-us-id-ffiec-hmda,county,16025,Camas County,"White, not Hispanic or Latino",Loans made,18,
-us-id-ffiec-hmda,county,16025,Camas County,"White, not Hispanic or Latino",Applications denied,,1 to 4 applications: exact count left out to protect applicants
+us-id-ffiec-hmda,county,16025,Camas County,"White, not Hispanic or Latino",Loans made,,Left out so that a count of 1 to 4 cannot be worked out
+us-id-ffiec-hmda,county,16025,Camas County,"White, not Hispanic or Latino",Applications denied,,Left out so that a count of 1 to 4 cannot be worked out
 us-id-ffiec-hmda,county,16025,Camas County,"White, not Hispanic or Latino",Denial rate (%),,Fewer than 30 applications: too few for a fair rate
 us-id-ffiec-hmda,county,16027,Canyon County,All applicants,Applications decided,4611,
 us-id-ffiec-hmda,county,16027,Canyon County,All applicants,Loans made,4155,
 us-id-ffiec-hmda,county,16027,Canyon County,All applicants,Applications denied,249,
 us-id-ffiec-hmda,county,16027,Canyon County,All applicants,Denial rate (%),5.4,
-us-id-ffiec-hmda,county,16027,Canyon County,"2 or more minority races, not Hispanic or Latino",Applications decided,,1 to 4 applications: exact count left out to protect applicants
-us-id-ffiec-hmda,county,16027,Canyon County,"2 or more minority races, not Hispanic or Latino",Loans made,,1 to 4 applications: exact count left out to protect applicants
-us-id-ffiec-hmda,county,16027,Canyon County,"2 or more minority races, not Hispanic or Latino",Applications denied,0,
-us-id-ffiec-hmda,county,16027,Canyon County,"2 or more minority races, not Hispanic or Latino",Denial rate (%),,Fewer than 30 applications: too few for a fair rate
 us-id-ffiec-hmda,county,16027,Canyon County,"American Indian or Alaska Native, not Hispanic or Latino",Applications decided,10,
-us-id-ffiec-hmda,county,16027,Canyon County,"American Indian or Alaska Native, not Hispanic or Latino",Loans made,9,
-us-id-ffiec-hmda,county,16027,Canyon County,"American Indian or Alaska Native, not Hispanic or Latino",Applications denied,,1 to 4 applications: exact count left out to protect applicants
+us-id-ffiec-hmda,county,16027,Canyon County,"American Indian or Alaska Native, not Hispanic or Latino",Loans made,,Left out so that a count of 1 to 4 cannot be worked out
+us-id-ffiec-hmda,county,16027,Canyon County,"American Indian or Alaska Native, not Hispanic or Latino",Applications denied,,Left out so that a count of 1 to 4 cannot be worked out
 us-id-ffiec-hmda,county,16027,Canyon County,"American Indian or Alaska Native, not Hispanic or Latino",Denial rate (%),,Fewer than 30 applications: too few for a fair rate
-us-id-ffiec-hmda,county,16027,Canyon County,Applicants of different races or ethnicities,Applications decided,363,
-us-id-ffiec-hmda,county,16027,Canyon County,Applicants of different races or ethnicities,Loans made,323,
-us-id-ffiec-hmda,county,16027,Canyon County,Applicants of different races or ethnicities,Applications denied,26,
-us-id-ffiec-hmda,county,16027,Canyon County,Applicants of different races or ethnicities,Denial rate (%),7.2,
 us-id-ffiec-hmda,county,16027,Canyon County,"Asian, not Hispanic or Latino",Applications decided,42,
 us-id-ffiec-hmda,county,16027,Canyon County,"Asian, not Hispanic or Latino",Loans made,40,
-us-id-ffiec-hmda,county,16027,Canyon County,"Asian, not Hispanic or Latino",Applications denied,,1 to 4 applications: exact count left out to protect applicants
-us-id-ffiec-hmda,county,16027,Canyon County,"Asian, not Hispanic or Latino",Denial rate (%),,1 to 4 applications: exact count left out to protect applicants
+us-id-ffiec-hmda,county,16027,Canyon County,"Asian, not Hispanic or Latino",Applications denied,,Left out so that a count of 1 to 4 cannot be worked out
+us-id-ffiec-hmda,county,16027,Canyon County,"Asian, not Hispanic or Latino",Denial rate (%),,Left out so that a count of 1 to 4 cannot be worked out
 us-id-ffiec-hmda,county,16027,Canyon County,"Black or African American, not Hispanic or Latino",Applications decided,31,
 us-id-ffiec-hmda,county,16027,Canyon County,"Black or African American, not Hispanic or Latino",Loans made,27,
 us-id-ffiec-hmda,county,16027,Canyon County,"Black or African American, not Hispanic or Latino",Applications denied,,1 to 4 applications: exact count left out to protect applicants
@@ -415,46 +387,46 @@ us-id-ffiec-hmda,county,16027,Canyon County,Hispanic or Latino,Applications deci
 us-id-ffiec-hmda,county,16027,Canyon County,Hispanic or Latino,Loans made,639,
 us-id-ffiec-hmda,county,16027,Canyon County,Hispanic or Latino,Applications denied,54,
 us-id-ffiec-hmda,county,16027,Canyon County,Hispanic or Latino,Denial rate (%),7.5,
+us-id-ffiec-hmda,county,16027,Canyon County,More than one race or ethnicity,Applications decided,367,
+us-id-ffiec-hmda,county,16027,Canyon County,More than one race or ethnicity,Loans made,,Left out so that a count of 1 to 4 cannot be worked out
+us-id-ffiec-hmda,county,16027,Canyon County,More than one race or ethnicity,Applications denied,,Left out so that a count of 1 to 4 cannot be worked out
+us-id-ffiec-hmda,county,16027,Canyon County,More than one race or ethnicity,Denial rate (%),,Left out so that a count of 1 to 4 cannot be worked out
 us-id-ffiec-hmda,county,16027,Canyon County,"Native Hawaiian or Other Pacific Islander, not Hispanic or Latino",Applications decided,8,
-us-id-ffiec-hmda,county,16027,Canyon County,"Native Hawaiian or Other Pacific Islander, not Hispanic or Latino",Loans made,7,
-us-id-ffiec-hmda,county,16027,Canyon County,"Native Hawaiian or Other Pacific Islander, not Hispanic or Latino",Applications denied,,1 to 4 applications: exact count left out to protect applicants
+us-id-ffiec-hmda,county,16027,Canyon County,"Native Hawaiian or Other Pacific Islander, not Hispanic or Latino",Loans made,,Left out so that a count of 1 to 4 cannot be worked out
+us-id-ffiec-hmda,county,16027,Canyon County,"Native Hawaiian or Other Pacific Islander, not Hispanic or Latino",Applications denied,,Left out so that a count of 1 to 4 cannot be worked out
 us-id-ffiec-hmda,county,16027,Canyon County,"Native Hawaiian or Other Pacific Islander, not Hispanic or Latino",Denial rate (%),,Fewer than 30 applications: too few for a fair rate
 us-id-ffiec-hmda,county,16027,Canyon County,Race or ethnicity not reported,Applications decided,684,
-us-id-ffiec-hmda,county,16027,Canyon County,Race or ethnicity not reported,Loans made,604,
-us-id-ffiec-hmda,county,16027,Canyon County,Race or ethnicity not reported,Applications denied,35,
-us-id-ffiec-hmda,county,16027,Canyon County,Race or ethnicity not reported,Denial rate (%),5.1,
+us-id-ffiec-hmda,county,16027,Canyon County,Race or ethnicity not reported,Loans made,,Left out so that a count of 1 to 4 cannot be worked out
+us-id-ffiec-hmda,county,16027,Canyon County,Race or ethnicity not reported,Applications denied,,Left out so that a count of 1 to 4 cannot be worked out
+us-id-ffiec-hmda,county,16027,Canyon County,Race or ethnicity not reported,Denial rate (%),,Left out so that a count of 1 to 4 cannot be worked out
 us-id-ffiec-hmda,county,16027,Canyon County,"White, not Hispanic or Latino",Applications decided,2745,
-us-id-ffiec-hmda,county,16027,Canyon County,"White, not Hispanic or Latino",Loans made,2502,
-us-id-ffiec-hmda,county,16027,Canyon County,"White, not Hispanic or Latino",Applications denied,128,
-us-id-ffiec-hmda,county,16027,Canyon County,"White, not Hispanic or Latino",Denial rate (%),4.7,
+us-id-ffiec-hmda,county,16027,Canyon County,"White, not Hispanic or Latino",Loans made,,Left out so that a count of 1 to 4 cannot be worked out
+us-id-ffiec-hmda,county,16027,Canyon County,"White, not Hispanic or Latino",Applications denied,,Left out so that a count of 1 to 4 cannot be worked out
+us-id-ffiec-hmda,county,16027,Canyon County,"White, not Hispanic or Latino",Denial rate (%),,Left out so that a count of 1 to 4 cannot be worked out
 us-id-ffiec-hmda,county,16029,Caribou County,All applicants,Applications decided,87,
 us-id-ffiec-hmda,county,16029,Caribou County,All applicants,Loans made,65,
 us-id-ffiec-hmda,county,16029,Caribou County,All applicants,Applications denied,10,
 us-id-ffiec-hmda,county,16029,Caribou County,All applicants,Denial rate (%),11.5,
-us-id-ffiec-hmda,county,16029,Caribou County,Applicants of different races or ethnicities,Applications decided,6,
-us-id-ffiec-hmda,county,16029,Caribou County,Applicants of different races or ethnicities,Loans made,5,
-us-id-ffiec-hmda,county,16029,Caribou County,Applicants of different races or ethnicities,Applications denied,,1 to 4 applications: exact count left out to protect applicants
-us-id-ffiec-hmda,county,16029,Caribou County,Applicants of different races or ethnicities,Denial rate (%),,Fewer than 30 applications: too few for a fair rate
 us-id-ffiec-hmda,county,16029,Caribou County,Hispanic or Latino,Applications decided,,1 to 4 applications: exact count left out to protect applicants
 us-id-ffiec-hmda,county,16029,Caribou County,Hispanic or Latino,Loans made,,1 to 4 applications: exact count left out to protect applicants
 us-id-ffiec-hmda,county,16029,Caribou County,Hispanic or Latino,Applications denied,,1 to 4 applications: exact count left out to protect applicants
 us-id-ffiec-hmda,county,16029,Caribou County,Hispanic or Latino,Denial rate (%),,Fewer than 30 applications: too few for a fair rate
+us-id-ffiec-hmda,county,16029,Caribou County,More than one race or ethnicity,Applications decided,,Left out so that a count of 1 to 4 cannot be worked out
+us-id-ffiec-hmda,county,16029,Caribou County,More than one race or ethnicity,Loans made,,Left out so that a count of 1 to 4 cannot be worked out
+us-id-ffiec-hmda,county,16029,Caribou County,More than one race or ethnicity,Applications denied,,Left out so that a count of 1 to 4 cannot be worked out
+us-id-ffiec-hmda,county,16029,Caribou County,More than one race or ethnicity,Denial rate (%),,Fewer than 30 applications: too few for a fair rate
 us-id-ffiec-hmda,county,16029,Caribou County,Race or ethnicity not reported,Applications decided,9,
-us-id-ffiec-hmda,county,16029,Caribou County,Race or ethnicity not reported,Loans made,8,
-us-id-ffiec-hmda,county,16029,Caribou County,Race or ethnicity not reported,Applications denied,,1 to 4 applications: exact count left out to protect applicants
+us-id-ffiec-hmda,county,16029,Caribou County,Race or ethnicity not reported,Loans made,,Left out so that a count of 1 to 4 cannot be worked out
+us-id-ffiec-hmda,county,16029,Caribou County,Race or ethnicity not reported,Applications denied,,Left out so that a count of 1 to 4 cannot be worked out
 us-id-ffiec-hmda,county,16029,Caribou County,Race or ethnicity not reported,Denial rate (%),,Fewer than 30 applications: too few for a fair rate
 us-id-ffiec-hmda,county,16029,Caribou County,"White, not Hispanic or Latino",Applications decided,70,
 us-id-ffiec-hmda,county,16029,Caribou County,"White, not Hispanic or Latino",Loans made,51,
-us-id-ffiec-hmda,county,16029,Caribou County,"White, not Hispanic or Latino",Applications denied,7,
-us-id-ffiec-hmda,county,16029,Caribou County,"White, not Hispanic or Latino",Denial rate (%),10.0,
+us-id-ffiec-hmda,county,16029,Caribou County,"White, not Hispanic or Latino",Applications denied,,Left out so that a count of 1 to 4 cannot be worked out
+us-id-ffiec-hmda,county,16029,Caribou County,"White, not Hispanic or Latino",Denial rate (%),,Left out so that a count of 1 to 4 cannot be worked out
 us-id-ffiec-hmda,county,16031,Cassia County,All applicants,Applications decided,239,
 us-id-ffiec-hmda,county,16031,Cassia County,All applicants,Loans made,206,
 us-id-ffiec-hmda,county,16031,Cassia County,All applicants,Applications denied,22,
 us-id-ffiec-hmda,county,16031,Cassia County,All applicants,Denial rate (%),9.2,
-us-id-ffiec-hmda,county,16031,Cassia County,Applicants of different races or ethnicities,Applications decided,16,
-us-id-ffiec-hmda,county,16031,Cassia County,Applicants of different races or ethnicities,Loans made,13,
-us-id-ffiec-hmda,county,16031,Cassia County,Applicants of different races or ethnicities,Applications denied,,1 to 4 applications: exact count left out to protect applicants
-us-id-ffiec-hmda,county,16031,Cassia County,Applicants of different races or ethnicities,Denial rate (%),,Fewer than 30 applications: too few for a fair rate
 us-id-ffiec-hmda,county,16031,Cassia County,"Asian, not Hispanic or Latino",Applications decided,,1 to 4 applications: exact count left out to protect applicants
 us-id-ffiec-hmda,county,16031,Cassia County,"Asian, not Hispanic or Latino",Loans made,,1 to 4 applications: exact count left out to protect applicants
 us-id-ffiec-hmda,county,16031,Cassia County,"Asian, not Hispanic or Latino",Applications denied,0,
@@ -463,30 +435,30 @@ us-id-ffiec-hmda,county,16031,Cassia County,Hispanic or Latino,Applications deci
 us-id-ffiec-hmda,county,16031,Cassia County,Hispanic or Latino,Loans made,57,
 us-id-ffiec-hmda,county,16031,Cassia County,Hispanic or Latino,Applications denied,9,
 us-id-ffiec-hmda,county,16031,Cassia County,Hispanic or Latino,Denial rate (%),13.2,
+us-id-ffiec-hmda,county,16031,Cassia County,More than one race or ethnicity,Applications decided,,Left out so that a count of 1 to 4 cannot be worked out
+us-id-ffiec-hmda,county,16031,Cassia County,More than one race or ethnicity,Loans made,,Left out so that a count of 1 to 4 cannot be worked out
+us-id-ffiec-hmda,county,16031,Cassia County,More than one race or ethnicity,Applications denied,,Left out so that a count of 1 to 4 cannot be worked out
+us-id-ffiec-hmda,county,16031,Cassia County,More than one race or ethnicity,Denial rate (%),,Fewer than 30 applications: too few for a fair rate
 us-id-ffiec-hmda,county,16031,Cassia County,Race or ethnicity not reported,Applications decided,20,
 us-id-ffiec-hmda,county,16031,Cassia County,Race or ethnicity not reported,Loans made,19,
 us-id-ffiec-hmda,county,16031,Cassia County,Race or ethnicity not reported,Applications denied,0,
 us-id-ffiec-hmda,county,16031,Cassia County,Race or ethnicity not reported,Denial rate (%),,Fewer than 30 applications: too few for a fair rate
 us-id-ffiec-hmda,county,16031,Cassia County,"White, not Hispanic or Latino",Applications decided,133,
 us-id-ffiec-hmda,county,16031,Cassia County,"White, not Hispanic or Latino",Loans made,115,
-us-id-ffiec-hmda,county,16031,Cassia County,"White, not Hispanic or Latino",Applications denied,10,
-us-id-ffiec-hmda,county,16031,Cassia County,"White, not Hispanic or Latino",Denial rate (%),7.5,
-us-id-ffiec-hmda,county,16033,Clark County,All applicants,Applications decided,5,
-us-id-ffiec-hmda,county,16033,Clark County,All applicants,Loans made,5,
+us-id-ffiec-hmda,county,16031,Cassia County,"White, not Hispanic or Latino",Applications denied,,Left out so that a count of 1 to 4 cannot be worked out
+us-id-ffiec-hmda,county,16031,Cassia County,"White, not Hispanic or Latino",Denial rate (%),,Left out so that a count of 1 to 4 cannot be worked out
+us-id-ffiec-hmda,county,16033,Clark County,All applicants,Applications decided,,Left out so that a count of 1 to 4 cannot be worked out
+us-id-ffiec-hmda,county,16033,Clark County,All applicants,Loans made,,Left out so that a count of 1 to 4 cannot be worked out
 us-id-ffiec-hmda,county,16033,Clark County,All applicants,Applications denied,0,
 us-id-ffiec-hmda,county,16033,Clark County,All applicants,Denial rate (%),,Fewer than 30 applications: too few for a fair rate
-us-id-ffiec-hmda,county,16033,Clark County,"White, not Hispanic or Latino",Applications decided,5,
-us-id-ffiec-hmda,county,16033,Clark County,"White, not Hispanic or Latino",Loans made,5,
+us-id-ffiec-hmda,county,16033,Clark County,"White, not Hispanic or Latino",Applications decided,,Left out so that a count of 1 to 4 cannot be worked out
+us-id-ffiec-hmda,county,16033,Clark County,"White, not Hispanic or Latino",Loans made,,Left out so that a count of 1 to 4 cannot be worked out
 us-id-ffiec-hmda,county,16033,Clark County,"White, not Hispanic or Latino",Applications denied,0,
 us-id-ffiec-hmda,county,16033,Clark County,"White, not Hispanic or Latino",Denial rate (%),,Fewer than 30 applications: too few for a fair rate
 us-id-ffiec-hmda,county,16035,Clearwater County,All applicants,Applications decided,94,
 us-id-ffiec-hmda,county,16035,Clearwater County,All applicants,Loans made,72,
-us-id-ffiec-hmda,county,16035,Clearwater County,All applicants,Applications denied,15,
-us-id-ffiec-hmda,county,16035,Clearwater County,All applicants,Denial rate (%),16.0,
-us-id-ffiec-hmda,county,16035,Clearwater County,Applicants of different races or ethnicities,Applications decided,,1 to 4 applications: exact count left out to protect applicants
-us-id-ffiec-hmda,county,16035,Clearwater County,Applicants of different races or ethnicities,Loans made,,1 to 4 applications: exact count left out to protect applicants
-us-id-ffiec-hmda,county,16035,Clearwater County,Applicants of different races or ethnicities,Applications denied,0,
-us-id-ffiec-hmda,county,16035,Clearwater County,Applicants of different races or ethnicities,Denial rate (%),,Fewer than 30 applications: too few for a fair rate
+us-id-ffiec-hmda,county,16035,Clearwater County,All applicants,Applications denied,,Left out so that a count of 1 to 4 cannot be worked out
+us-id-ffiec-hmda,county,16035,Clearwater County,All applicants,Denial rate (%),,Left out so that a count of 1 to 4 cannot be worked out
 us-id-ffiec-hmda,county,16035,Clearwater County,"Asian, not Hispanic or Latino",Applications decided,,1 to 4 applications: exact count left out to protect applicants
 us-id-ffiec-hmda,county,16035,Clearwater County,"Asian, not Hispanic or Latino",Loans made,0,
 us-id-ffiec-hmda,county,16035,Clearwater County,"Asian, not Hispanic or Latino",Applications denied,0,
@@ -495,14 +467,18 @@ us-id-ffiec-hmda,county,16035,Clearwater County,Hispanic or Latino,Applications 
 us-id-ffiec-hmda,county,16035,Clearwater County,Hispanic or Latino,Loans made,,1 to 4 applications: exact count left out to protect applicants
 us-id-ffiec-hmda,county,16035,Clearwater County,Hispanic or Latino,Applications denied,0,
 us-id-ffiec-hmda,county,16035,Clearwater County,Hispanic or Latino,Denial rate (%),,Fewer than 30 applications: too few for a fair rate
-us-id-ffiec-hmda,county,16035,Clearwater County,Race or ethnicity not reported,Applications decided,9,
+us-id-ffiec-hmda,county,16035,Clearwater County,More than one race or ethnicity,Applications decided,,Left out so that a count of 1 to 4 cannot be worked out
+us-id-ffiec-hmda,county,16035,Clearwater County,More than one race or ethnicity,Loans made,,1 to 4 applications: exact count left out to protect applicants
+us-id-ffiec-hmda,county,16035,Clearwater County,More than one race or ethnicity,Applications denied,0,
+us-id-ffiec-hmda,county,16035,Clearwater County,More than one race or ethnicity,Denial rate (%),,Fewer than 30 applications: too few for a fair rate
+us-id-ffiec-hmda,county,16035,Clearwater County,Race or ethnicity not reported,Applications decided,,Left out so that a count of 1 to 4 cannot be worked out
 us-id-ffiec-hmda,county,16035,Clearwater County,Race or ethnicity not reported,Loans made,7,
 us-id-ffiec-hmda,county,16035,Clearwater County,Race or ethnicity not reported,Applications denied,0,
 us-id-ffiec-hmda,county,16035,Clearwater County,Race or ethnicity not reported,Denial rate (%),,Fewer than 30 applications: too few for a fair rate
-us-id-ffiec-hmda,county,16035,Clearwater County,"White, not Hispanic or Latino",Applications decided,79,
+us-id-ffiec-hmda,county,16035,Clearwater County,"White, not Hispanic or Latino",Applications decided,,Left out so that a count of 1 to 4 cannot be worked out
 us-id-ffiec-hmda,county,16035,Clearwater County,"White, not Hispanic or Latino",Loans made,60,
-us-id-ffiec-hmda,county,16035,Clearwater County,"White, not Hispanic or Latino",Applications denied,15,
-us-id-ffiec-hmda,county,16035,Clearwater County,"White, not Hispanic or Latino",Denial rate (%),19.0,
+us-id-ffiec-hmda,county,16035,Clearwater County,"White, not Hispanic or Latino",Applications denied,,Left out so that a count of 1 to 4 cannot be worked out
+us-id-ffiec-hmda,county,16035,Clearwater County,"White, not Hispanic or Latino",Denial rate (%),,Left out so that a count of 1 to 4 cannot be worked out
 us-id-ffiec-hmda,county,16037,Custer County,All applicants,Applications decided,44,
 us-id-ffiec-hmda,county,16037,Custer County,All applicants,Loans made,36,
 us-id-ffiec-hmda,county,16037,Custer County,All applicants,Applications denied,6,
@@ -511,70 +487,66 @@ us-id-ffiec-hmda,county,16037,Custer County,"American Indian or Alaska Native, n
 us-id-ffiec-hmda,county,16037,Custer County,"American Indian or Alaska Native, not Hispanic or Latino",Loans made,,1 to 4 applications: exact count left out to protect applicants
 us-id-ffiec-hmda,county,16037,Custer County,"American Indian or Alaska Native, not Hispanic or Latino",Applications denied,0,
 us-id-ffiec-hmda,county,16037,Custer County,"American Indian or Alaska Native, not Hispanic or Latino",Denial rate (%),,Fewer than 30 applications: too few for a fair rate
-us-id-ffiec-hmda,county,16037,Custer County,Applicants of different races or ethnicities,Applications decided,,1 to 4 applications: exact count left out to protect applicants
-us-id-ffiec-hmda,county,16037,Custer County,Applicants of different races or ethnicities,Loans made,,1 to 4 applications: exact count left out to protect applicants
-us-id-ffiec-hmda,county,16037,Custer County,Applicants of different races or ethnicities,Applications denied,0,
-us-id-ffiec-hmda,county,16037,Custer County,Applicants of different races or ethnicities,Denial rate (%),,Fewer than 30 applications: too few for a fair rate
+us-id-ffiec-hmda,county,16037,Custer County,More than one race or ethnicity,Applications decided,,1 to 4 applications: exact count left out to protect applicants
+us-id-ffiec-hmda,county,16037,Custer County,More than one race or ethnicity,Loans made,,Left out so that a count of 1 to 4 cannot be worked out
+us-id-ffiec-hmda,county,16037,Custer County,More than one race or ethnicity,Applications denied,0,
+us-id-ffiec-hmda,county,16037,Custer County,More than one race or ethnicity,Denial rate (%),,Fewer than 30 applications: too few for a fair rate
 us-id-ffiec-hmda,county,16037,Custer County,Race or ethnicity not reported,Applications decided,6,
-us-id-ffiec-hmda,county,16037,Custer County,Race or ethnicity not reported,Loans made,,1 to 4 applications: exact count left out to protect applicants
-us-id-ffiec-hmda,county,16037,Custer County,Race or ethnicity not reported,Applications denied,,1 to 4 applications: exact count left out to protect applicants
+us-id-ffiec-hmda,county,16037,Custer County,Race or ethnicity not reported,Loans made,,Left out so that a count of 1 to 4 cannot be worked out
+us-id-ffiec-hmda,county,16037,Custer County,Race or ethnicity not reported,Applications denied,,Left out so that a count of 1 to 4 cannot be worked out
 us-id-ffiec-hmda,county,16037,Custer County,Race or ethnicity not reported,Denial rate (%),,Fewer than 30 applications: too few for a fair rate
 us-id-ffiec-hmda,county,16037,Custer County,"White, not Hispanic or Latino",Applications decided,33,
 us-id-ffiec-hmda,county,16037,Custer County,"White, not Hispanic or Latino",Loans made,27,
-us-id-ffiec-hmda,county,16037,Custer County,"White, not Hispanic or Latino",Applications denied,,1 to 4 applications: exact count left out to protect applicants
-us-id-ffiec-hmda,county,16037,Custer County,"White, not Hispanic or Latino",Denial rate (%),,1 to 4 applications: exact count left out to protect applicants
+us-id-ffiec-hmda,county,16037,Custer County,"White, not Hispanic or Latino",Applications denied,,Left out so that a count of 1 to 4 cannot be worked out
+us-id-ffiec-hmda,county,16037,Custer County,"White, not Hispanic or Latino",Denial rate (%),,Left out so that a count of 1 to 4 cannot be worked out
 us-id-ffiec-hmda,county,16039,Elmore County,All applicants,Applications decided,502,
 us-id-ffiec-hmda,county,16039,Elmore County,All applicants,Loans made,424,
 us-id-ffiec-hmda,county,16039,Elmore County,All applicants,Applications denied,54,
 us-id-ffiec-hmda,county,16039,Elmore County,All applicants,Denial rate (%),10.8,
-us-id-ffiec-hmda,county,16039,Elmore County,"2 or more minority races, not Hispanic or Latino",Applications decided,,1 to 4 applications: exact count left out to protect applicants
-us-id-ffiec-hmda,county,16039,Elmore County,"2 or more minority races, not Hispanic or Latino",Loans made,,1 to 4 applications: exact count left out to protect applicants
-us-id-ffiec-hmda,county,16039,Elmore County,"2 or more minority races, not Hispanic or Latino",Applications denied,0,
-us-id-ffiec-hmda,county,16039,Elmore County,"2 or more minority races, not Hispanic or Latino",Denial rate (%),,Fewer than 30 applications: too few for a fair rate
 us-id-ffiec-hmda,county,16039,Elmore County,"American Indian or Alaska Native, not Hispanic or Latino",Applications decided,6,
-us-id-ffiec-hmda,county,16039,Elmore County,"American Indian or Alaska Native, not Hispanic or Latino",Loans made,5,
-us-id-ffiec-hmda,county,16039,Elmore County,"American Indian or Alaska Native, not Hispanic or Latino",Applications denied,,1 to 4 applications: exact count left out to protect applicants
+us-id-ffiec-hmda,county,16039,Elmore County,"American Indian or Alaska Native, not Hispanic or Latino",Loans made,,Left out so that a count of 1 to 4 cannot be worked out
+us-id-ffiec-hmda,county,16039,Elmore County,"American Indian or Alaska Native, not Hispanic or Latino",Applications denied,,Left out so that a count of 1 to 4 cannot be worked out
 us-id-ffiec-hmda,county,16039,Elmore County,"American Indian or Alaska Native, not Hispanic or Latino",Denial rate (%),,Fewer than 30 applications: too few for a fair rate
-us-id-ffiec-hmda,county,16039,Elmore County,Applicants of different races or ethnicities,Applications decided,57,
-us-id-ffiec-hmda,county,16039,Elmore County,Applicants of different races or ethnicities,Loans made,47,
-us-id-ffiec-hmda,county,16039,Elmore County,Applicants of different races or ethnicities,Applications denied,8,
-us-id-ffiec-hmda,county,16039,Elmore County,Applicants of different races or ethnicities,Denial rate (%),14.0,
 us-id-ffiec-hmda,county,16039,Elmore County,"Asian, not Hispanic or Latino",Applications decided,6,
 us-id-ffiec-hmda,county,16039,Elmore County,"Asian, not Hispanic or Latino",Loans made,6,
 us-id-ffiec-hmda,county,16039,Elmore County,"Asian, not Hispanic or Latino",Applications denied,0,
 us-id-ffiec-hmda,county,16039,Elmore County,"Asian, not Hispanic or Latino",Denial rate (%),,Fewer than 30 applications: too few for a fair rate
 us-id-ffiec-hmda,county,16039,Elmore County,"Black or African American, not Hispanic or Latino",Applications decided,,1 to 4 applications: exact count left out to protect applicants
 us-id-ffiec-hmda,county,16039,Elmore County,"Black or African American, not Hispanic or Latino",Loans made,,1 to 4 applications: exact count left out to protect applicants
-us-id-ffiec-hmda,county,16039,Elmore County,"Black or African American, not Hispanic or Latino",Applications denied,,1 to 4 applications: exact count left out to protect applicants
+us-id-ffiec-hmda,county,16039,Elmore County,"Black or African American, not Hispanic or Latino",Applications denied,,Left out so that a count of 1 to 4 cannot be worked out
 us-id-ffiec-hmda,county,16039,Elmore County,"Black or African American, not Hispanic or Latino",Denial rate (%),,Fewer than 30 applications: too few for a fair rate
 us-id-ffiec-hmda,county,16039,Elmore County,Hispanic or Latino,Applications decided,51,
 us-id-ffiec-hmda,county,16039,Elmore County,Hispanic or Latino,Loans made,37,
 us-id-ffiec-hmda,county,16039,Elmore County,Hispanic or Latino,Applications denied,11,
 us-id-ffiec-hmda,county,16039,Elmore County,Hispanic or Latino,Denial rate (%),21.6,
+us-id-ffiec-hmda,county,16039,Elmore County,More than one race or ethnicity,Applications decided,61,
+us-id-ffiec-hmda,county,16039,Elmore County,More than one race or ethnicity,Loans made,,Left out so that a count of 1 to 4 cannot be worked out
+us-id-ffiec-hmda,county,16039,Elmore County,More than one race or ethnicity,Applications denied,,Left out so that a count of 1 to 4 cannot be worked out
+us-id-ffiec-hmda,county,16039,Elmore County,More than one race or ethnicity,Denial rate (%),,Left out so that a count of 1 to 4 cannot be worked out
 us-id-ffiec-hmda,county,16039,Elmore County,"Native Hawaiian or Other Pacific Islander, not Hispanic or Latino",Applications decided,,1 to 4 applications: exact count left out to protect applicants
 us-id-ffiec-hmda,county,16039,Elmore County,"Native Hawaiian or Other Pacific Islander, not Hispanic or Latino",Loans made,,1 to 4 applications: exact count left out to protect applicants
 us-id-ffiec-hmda,county,16039,Elmore County,"Native Hawaiian or Other Pacific Islander, not Hispanic or Latino",Applications denied,0,
 us-id-ffiec-hmda,county,16039,Elmore County,"Native Hawaiian or Other Pacific Islander, not Hispanic or Latino",Denial rate (%),,Fewer than 30 applications: too few for a fair rate
 us-id-ffiec-hmda,county,16039,Elmore County,Race or ethnicity not reported,Applications decided,89,
 us-id-ffiec-hmda,county,16039,Elmore County,Race or ethnicity not reported,Loans made,71,
-us-id-ffiec-hmda,county,16039,Elmore County,Race or ethnicity not reported,Applications denied,12,
-us-id-ffiec-hmda,county,16039,Elmore County,Race or ethnicity not reported,Denial rate (%),13.5,
+us-id-ffiec-hmda,county,16039,Elmore County,Race or ethnicity not reported,Applications denied,,Left out so that a count of 1 to 4 cannot be worked out
+us-id-ffiec-hmda,county,16039,Elmore County,Race or ethnicity not reported,Denial rate (%),,Left out so that a count of 1 to 4 cannot be worked out
 us-id-ffiec-hmda,county,16039,Elmore County,"White, not Hispanic or Latino",Applications decided,284,
 us-id-ffiec-hmda,county,16039,Elmore County,"White, not Hispanic or Latino",Loans made,250,
-us-id-ffiec-hmda,county,16039,Elmore County,"White, not Hispanic or Latino",Applications denied,21,
-us-id-ffiec-hmda,county,16039,Elmore County,"White, not Hispanic or Latino",Denial rate (%),7.4,
+us-id-ffiec-hmda,county,16039,Elmore County,"White, not Hispanic or Latino",Applications denied,,Left out so that a count of 1 to 4 cannot be worked out
+us-id-ffiec-hmda,county,16039,Elmore County,"White, not Hispanic or Latino",Denial rate (%),,Left out so that a count of 1 to 4 cannot be worked out
 us-id-ffiec-hmda,county,16041,Franklin County,All applicants,Applications decided,182,
 us-id-ffiec-hmda,county,16041,Franklin County,All applicants,Loans made,146,
 us-id-ffiec-hmda,county,16041,Franklin County,All applicants,Applications denied,25,
 us-id-ffiec-hmda,county,16041,Franklin County,All applicants,Denial rate (%),13.7,
-us-id-ffiec-hmda,county,16041,Franklin County,Applicants of different races or ethnicities,Applications decided,7,
-us-id-ffiec-hmda,county,16041,Franklin County,Applicants of different races or ethnicities,Loans made,7,
-us-id-ffiec-hmda,county,16041,Franklin County,Applicants of different races or ethnicities,Applications denied,0,
-us-id-ffiec-hmda,county,16041,Franklin County,Applicants of different races or ethnicities,Denial rate (%),,Fewer than 30 applications: too few for a fair rate
 us-id-ffiec-hmda,county,16041,Franklin County,Hispanic or Latino,Applications decided,13,
 us-id-ffiec-hmda,county,16041,Franklin County,Hispanic or Latino,Loans made,10,
 us-id-ffiec-hmda,county,16041,Franklin County,Hispanic or Latino,Applications denied,,1 to 4 applications: exact count left out to protect applicants
 us-id-ffiec-hmda,county,16041,Franklin County,Hispanic or Latino,Denial rate (%),,Fewer than 30 applications: too few for a fair rate
+us-id-ffiec-hmda,county,16041,Franklin County,More than one race or ethnicity,Applications decided,,Left out so that a count of 1 to 4 cannot be worked out
+us-id-ffiec-hmda,county,16041,Franklin County,More than one race or ethnicity,Loans made,,Left out so that a count of 1 to 4 cannot be worked out
+us-id-ffiec-hmda,county,16041,Franklin County,More than one race or ethnicity,Applications denied,0,
+us-id-ffiec-hmda,county,16041,Franklin County,More than one race or ethnicity,Denial rate (%),,Fewer than 30 applications: too few for a fair rate
 us-id-ffiec-hmda,county,16041,Franklin County,"Native Hawaiian or Other Pacific Islander, not Hispanic or Latino",Applications decided,,1 to 4 applications: exact count left out to protect applicants
 us-id-ffiec-hmda,county,16041,Franklin County,"Native Hawaiian or Other Pacific Islander, not Hispanic or Latino",Loans made,,1 to 4 applications: exact count left out to protect applicants
 us-id-ffiec-hmda,county,16041,Franklin County,"Native Hawaiian or Other Pacific Islander, not Hispanic or Latino",Applications denied,0,
@@ -591,16 +563,16 @@ us-id-ffiec-hmda,county,16043,Fremont County,All applicants,Applications decided
 us-id-ffiec-hmda,county,16043,Fremont County,All applicants,Loans made,101,
 us-id-ffiec-hmda,county,16043,Fremont County,All applicants,Applications denied,22,
 us-id-ffiec-hmda,county,16043,Fremont County,All applicants,Denial rate (%),17.6,
-us-id-ffiec-hmda,county,16043,Fremont County,Applicants of different races or ethnicities,Applications decided,9,
-us-id-ffiec-hmda,county,16043,Fremont County,Applicants of different races or ethnicities,Loans made,5,
-us-id-ffiec-hmda,county,16043,Fremont County,Applicants of different races or ethnicities,Applications denied,,1 to 4 applications: exact count left out to protect applicants
-us-id-ffiec-hmda,county,16043,Fremont County,Applicants of different races or ethnicities,Denial rate (%),,Fewer than 30 applications: too few for a fair rate
 us-id-ffiec-hmda,county,16043,Fremont County,Hispanic or Latino,Applications decided,5,
 us-id-ffiec-hmda,county,16043,Fremont County,Hispanic or Latino,Loans made,,1 to 4 applications: exact count left out to protect applicants
 us-id-ffiec-hmda,county,16043,Fremont County,Hispanic or Latino,Applications denied,,1 to 4 applications: exact count left out to protect applicants
 us-id-ffiec-hmda,county,16043,Fremont County,Hispanic or Latino,Denial rate (%),,Fewer than 30 applications: too few for a fair rate
+us-id-ffiec-hmda,county,16043,Fremont County,More than one race or ethnicity,Applications decided,9,
+us-id-ffiec-hmda,county,16043,Fremont County,More than one race or ethnicity,Loans made,,Left out so that a count of 1 to 4 cannot be worked out
+us-id-ffiec-hmda,county,16043,Fremont County,More than one race or ethnicity,Applications denied,,Left out so that a count of 1 to 4 cannot be worked out
+us-id-ffiec-hmda,county,16043,Fremont County,More than one race or ethnicity,Denial rate (%),,Fewer than 30 applications: too few for a fair rate
 us-id-ffiec-hmda,county,16043,Fremont County,Race or ethnicity not reported,Applications decided,11,
-us-id-ffiec-hmda,county,16043,Fremont County,Race or ethnicity not reported,Loans made,10,
+us-id-ffiec-hmda,county,16043,Fremont County,Race or ethnicity not reported,Loans made,,Left out so that a count of 1 to 4 cannot be worked out
 us-id-ffiec-hmda,county,16043,Fremont County,Race or ethnicity not reported,Applications denied,0,
 us-id-ffiec-hmda,county,16043,Fremont County,Race or ethnicity not reported,Denial rate (%),,Fewer than 30 applications: too few for a fair rate
 us-id-ffiec-hmda,county,16043,Fremont County,"White, not Hispanic or Latino",Applications decided,100,
@@ -611,34 +583,34 @@ us-id-ffiec-hmda,county,16045,Gem County,All applicants,Applications decided,317
 us-id-ffiec-hmda,county,16045,Gem County,All applicants,Loans made,268,
 us-id-ffiec-hmda,county,16045,Gem County,All applicants,Applications denied,31,
 us-id-ffiec-hmda,county,16045,Gem County,All applicants,Denial rate (%),9.8,
-us-id-ffiec-hmda,county,16045,Gem County,"American Indian or Alaska Native, not Hispanic or Latino",Applications decided,,1 to 4 applications: exact count left out to protect applicants
+us-id-ffiec-hmda,county,16045,Gem County,"American Indian or Alaska Native, not Hispanic or Latino",Applications decided,,Left out so that a count of 1 to 4 cannot be worked out
 us-id-ffiec-hmda,county,16045,Gem County,"American Indian or Alaska Native, not Hispanic or Latino",Loans made,,1 to 4 applications: exact count left out to protect applicants
 us-id-ffiec-hmda,county,16045,Gem County,"American Indian or Alaska Native, not Hispanic or Latino",Applications denied,0,
 us-id-ffiec-hmda,county,16045,Gem County,"American Indian or Alaska Native, not Hispanic or Latino",Denial rate (%),,Fewer than 30 applications: too few for a fair rate
-us-id-ffiec-hmda,county,16045,Gem County,Applicants of different races or ethnicities,Applications decided,30,
-us-id-ffiec-hmda,county,16045,Gem County,Applicants of different races or ethnicities,Loans made,25,
-us-id-ffiec-hmda,county,16045,Gem County,Applicants of different races or ethnicities,Applications denied,,1 to 4 applications: exact count left out to protect applicants
-us-id-ffiec-hmda,county,16045,Gem County,Applicants of different races or ethnicities,Denial rate (%),,1 to 4 applications: exact count left out to protect applicants
 us-id-ffiec-hmda,county,16045,Gem County,"Asian, not Hispanic or Latino",Applications decided,,1 to 4 applications: exact count left out to protect applicants
 us-id-ffiec-hmda,county,16045,Gem County,"Asian, not Hispanic or Latino",Loans made,,1 to 4 applications: exact count left out to protect applicants
-us-id-ffiec-hmda,county,16045,Gem County,"Asian, not Hispanic or Latino",Applications denied,,1 to 4 applications: exact count left out to protect applicants
+us-id-ffiec-hmda,county,16045,Gem County,"Asian, not Hispanic or Latino",Applications denied,,Left out so that a count of 1 to 4 cannot be worked out
 us-id-ffiec-hmda,county,16045,Gem County,"Asian, not Hispanic or Latino",Denial rate (%),,Fewer than 30 applications: too few for a fair rate
 us-id-ffiec-hmda,county,16045,Gem County,"Black or African American, not Hispanic or Latino",Applications decided,,1 to 4 applications: exact count left out to protect applicants
 us-id-ffiec-hmda,county,16045,Gem County,"Black or African American, not Hispanic or Latino",Loans made,0,
 us-id-ffiec-hmda,county,16045,Gem County,"Black or African American, not Hispanic or Latino",Applications denied,0,
 us-id-ffiec-hmda,county,16045,Gem County,"Black or African American, not Hispanic or Latino",Denial rate (%),,Fewer than 30 applications: too few for a fair rate
 us-id-ffiec-hmda,county,16045,Gem County,Hispanic or Latino,Applications decided,16,
-us-id-ffiec-hmda,county,16045,Gem County,Hispanic or Latino,Loans made,15,
+us-id-ffiec-hmda,county,16045,Gem County,Hispanic or Latino,Loans made,,Left out so that a count of 1 to 4 cannot be worked out
 us-id-ffiec-hmda,county,16045,Gem County,Hispanic or Latino,Applications denied,,1 to 4 applications: exact count left out to protect applicants
 us-id-ffiec-hmda,county,16045,Gem County,Hispanic or Latino,Denial rate (%),,Fewer than 30 applications: too few for a fair rate
-us-id-ffiec-hmda,county,16045,Gem County,Race or ethnicity not reported,Applications decided,49,
-us-id-ffiec-hmda,county,16045,Gem County,Race or ethnicity not reported,Loans made,36,
-us-id-ffiec-hmda,county,16045,Gem County,Race or ethnicity not reported,Applications denied,8,
-us-id-ffiec-hmda,county,16045,Gem County,Race or ethnicity not reported,Denial rate (%),16.3,
-us-id-ffiec-hmda,county,16045,Gem County,"White, not Hispanic or Latino",Applications decided,218,
-us-id-ffiec-hmda,county,16045,Gem County,"White, not Hispanic or Latino",Loans made,190,
-us-id-ffiec-hmda,county,16045,Gem County,"White, not Hispanic or Latino",Applications denied,19,
-us-id-ffiec-hmda,county,16045,Gem County,"White, not Hispanic or Latino",Denial rate (%),8.7,
+us-id-ffiec-hmda,county,16045,Gem County,More than one race or ethnicity,Applications decided,,Left out so that a count of 1 to 4 cannot be worked out
+us-id-ffiec-hmda,county,16045,Gem County,More than one race or ethnicity,Loans made,,Left out so that a count of 1 to 4 cannot be worked out
+us-id-ffiec-hmda,county,16045,Gem County,More than one race or ethnicity,Applications denied,,Left out so that a count of 1 to 4 cannot be worked out
+us-id-ffiec-hmda,county,16045,Gem County,More than one race or ethnicity,Denial rate (%),,Left out so that a count of 1 to 4 cannot be worked out
+us-id-ffiec-hmda,county,16045,Gem County,Race or ethnicity not reported,Applications decided,,Left out so that a count of 1 to 4 cannot be worked out
+us-id-ffiec-hmda,county,16045,Gem County,Race or ethnicity not reported,Loans made,,Left out so that a count of 1 to 4 cannot be worked out
+us-id-ffiec-hmda,county,16045,Gem County,Race or ethnicity not reported,Applications denied,,Left out so that a count of 1 to 4 cannot be worked out
+us-id-ffiec-hmda,county,16045,Gem County,Race or ethnicity not reported,Denial rate (%),,Left out so that a count of 1 to 4 cannot be worked out
+us-id-ffiec-hmda,county,16045,Gem County,"White, not Hispanic or Latino",Applications decided,,Left out so that a count of 1 to 4 cannot be worked out
+us-id-ffiec-hmda,county,16045,Gem County,"White, not Hispanic or Latino",Loans made,,Left out so that a count of 1 to 4 cannot be worked out
+us-id-ffiec-hmda,county,16045,Gem County,"White, not Hispanic or Latino",Applications denied,,Left out so that a count of 1 to 4 cannot be worked out
+us-id-ffiec-hmda,county,16045,Gem County,"White, not Hispanic or Latino",Denial rate (%),,Left out so that a count of 1 to 4 cannot be worked out
 us-id-ffiec-hmda,county,16047,Gooding County,All applicants,Applications decided,141,
 us-id-ffiec-hmda,county,16047,Gooding County,All applicants,Loans made,121,
 us-id-ffiec-hmda,county,16047,Gooding County,All applicants,Applications denied,14,
@@ -647,10 +619,6 @@ us-id-ffiec-hmda,county,16047,Gooding County,"American Indian or Alaska Native, 
 us-id-ffiec-hmda,county,16047,Gooding County,"American Indian or Alaska Native, not Hispanic or Latino",Loans made,,1 to 4 applications: exact count left out to protect applicants
 us-id-ffiec-hmda,county,16047,Gooding County,"American Indian or Alaska Native, not Hispanic or Latino",Applications denied,0,
 us-id-ffiec-hmda,county,16047,Gooding County,"American Indian or Alaska Native, not Hispanic or Latino",Denial rate (%),,Fewer than 30 applications: too few for a fair rate
-us-id-ffiec-hmda,county,16047,Gooding County,Applicants of different races or ethnicities,Applications decided,7,
-us-id-ffiec-hmda,county,16047,Gooding County,Applicants of different races or ethnicities,Loans made,6,
-us-id-ffiec-hmda,county,16047,Gooding County,Applicants of different races or ethnicities,Applications denied,,1 to 4 applications: exact count left out to protect applicants
-us-id-ffiec-hmda,county,16047,Gooding County,Applicants of different races or ethnicities,Denial rate (%),,Fewer than 30 applications: too few for a fair rate
 us-id-ffiec-hmda,county,16047,Gooding County,"Asian, not Hispanic or Latino",Applications decided,,1 to 4 applications: exact count left out to protect applicants
 us-id-ffiec-hmda,county,16047,Gooding County,"Asian, not Hispanic or Latino",Loans made,,1 to 4 applications: exact count left out to protect applicants
 us-id-ffiec-hmda,county,16047,Gooding County,"Asian, not Hispanic or Latino",Applications denied,0,
@@ -659,46 +627,42 @@ us-id-ffiec-hmda,county,16047,Gooding County,Hispanic or Latino,Applications dec
 us-id-ffiec-hmda,county,16047,Gooding County,Hispanic or Latino,Loans made,14,
 us-id-ffiec-hmda,county,16047,Gooding County,Hispanic or Latino,Applications denied,,1 to 4 applications: exact count left out to protect applicants
 us-id-ffiec-hmda,county,16047,Gooding County,Hispanic or Latino,Denial rate (%),,Fewer than 30 applications: too few for a fair rate
+us-id-ffiec-hmda,county,16047,Gooding County,More than one race or ethnicity,Applications decided,7,
+us-id-ffiec-hmda,county,16047,Gooding County,More than one race or ethnicity,Loans made,,Left out so that a count of 1 to 4 cannot be worked out
+us-id-ffiec-hmda,county,16047,Gooding County,More than one race or ethnicity,Applications denied,,Left out so that a count of 1 to 4 cannot be worked out
+us-id-ffiec-hmda,county,16047,Gooding County,More than one race or ethnicity,Denial rate (%),,Fewer than 30 applications: too few for a fair rate
 us-id-ffiec-hmda,county,16047,Gooding County,Race or ethnicity not reported,Applications decided,16,
 us-id-ffiec-hmda,county,16047,Gooding County,Race or ethnicity not reported,Loans made,15,
 us-id-ffiec-hmda,county,16047,Gooding County,Race or ethnicity not reported,Applications denied,0,
 us-id-ffiec-hmda,county,16047,Gooding County,Race or ethnicity not reported,Denial rate (%),,Fewer than 30 applications: too few for a fair rate
 us-id-ffiec-hmda,county,16047,Gooding County,"White, not Hispanic or Latino",Applications decided,96,
 us-id-ffiec-hmda,county,16047,Gooding County,"White, not Hispanic or Latino",Loans made,83,
-us-id-ffiec-hmda,county,16047,Gooding County,"White, not Hispanic or Latino",Applications denied,9,
-us-id-ffiec-hmda,county,16047,Gooding County,"White, not Hispanic or Latino",Denial rate (%),9.4,
+us-id-ffiec-hmda,county,16047,Gooding County,"White, not Hispanic or Latino",Applications denied,,Left out so that a count of 1 to 4 cannot be worked out
+us-id-ffiec-hmda,county,16047,Gooding County,"White, not Hispanic or Latino",Denial rate (%),,Left out so that a count of 1 to 4 cannot be worked out
 us-id-ffiec-hmda,county,16049,Idaho County,All applicants,Applications decided,124,
 us-id-ffiec-hmda,county,16049,Idaho County,All applicants,Loans made,109,
 us-id-ffiec-hmda,county,16049,Idaho County,All applicants,Applications denied,8,
 us-id-ffiec-hmda,county,16049,Idaho County,All applicants,Denial rate (%),6.5,
-us-id-ffiec-hmda,county,16049,Idaho County,Applicants of different races or ethnicities,Applications decided,,1 to 4 applications: exact count left out to protect applicants
-us-id-ffiec-hmda,county,16049,Idaho County,Applicants of different races or ethnicities,Loans made,,1 to 4 applications: exact count left out to protect applicants
-us-id-ffiec-hmda,county,16049,Idaho County,Applicants of different races or ethnicities,Applications denied,0,
-us-id-ffiec-hmda,county,16049,Idaho County,Applicants of different races or ethnicities,Denial rate (%),,Fewer than 30 applications: too few for a fair rate
 us-id-ffiec-hmda,county,16049,Idaho County,Hispanic or Latino,Applications decided,,1 to 4 applications: exact count left out to protect applicants
 us-id-ffiec-hmda,county,16049,Idaho County,Hispanic or Latino,Loans made,,1 to 4 applications: exact count left out to protect applicants
 us-id-ffiec-hmda,county,16049,Idaho County,Hispanic or Latino,Applications denied,0,
 us-id-ffiec-hmda,county,16049,Idaho County,Hispanic or Latino,Denial rate (%),,Fewer than 30 applications: too few for a fair rate
+us-id-ffiec-hmda,county,16049,Idaho County,More than one race or ethnicity,Applications decided,,1 to 4 applications: exact count left out to protect applicants
+us-id-ffiec-hmda,county,16049,Idaho County,More than one race or ethnicity,Loans made,,1 to 4 applications: exact count left out to protect applicants
+us-id-ffiec-hmda,county,16049,Idaho County,More than one race or ethnicity,Applications denied,0,
+us-id-ffiec-hmda,county,16049,Idaho County,More than one race or ethnicity,Denial rate (%),,Fewer than 30 applications: too few for a fair rate
 us-id-ffiec-hmda,county,16049,Idaho County,Race or ethnicity not reported,Applications decided,21,
 us-id-ffiec-hmda,county,16049,Idaho County,Race or ethnicity not reported,Loans made,16,
 us-id-ffiec-hmda,county,16049,Idaho County,Race or ethnicity not reported,Applications denied,,1 to 4 applications: exact count left out to protect applicants
 us-id-ffiec-hmda,county,16049,Idaho County,Race or ethnicity not reported,Denial rate (%),,Fewer than 30 applications: too few for a fair rate
 us-id-ffiec-hmda,county,16049,Idaho County,"White, not Hispanic or Latino",Applications decided,98,
 us-id-ffiec-hmda,county,16049,Idaho County,"White, not Hispanic or Latino",Loans made,88,
-us-id-ffiec-hmda,county,16049,Idaho County,"White, not Hispanic or Latino",Applications denied,5,
-us-id-ffiec-hmda,county,16049,Idaho County,"White, not Hispanic or Latino",Denial rate (%),5.1,
+us-id-ffiec-hmda,county,16049,Idaho County,"White, not Hispanic or Latino",Applications denied,,Left out so that a count of 1 to 4 cannot be worked out
+us-id-ffiec-hmda,county,16049,Idaho County,"White, not Hispanic or Latino",Denial rate (%),,Left out so that a count of 1 to 4 cannot be worked out
 us-id-ffiec-hmda,county,16051,Jefferson County,All applicants,Applications decided,479,
 us-id-ffiec-hmda,county,16051,Jefferson County,All applicants,Loans made,411,
 us-id-ffiec-hmda,county,16051,Jefferson County,All applicants,Applications denied,40,
 us-id-ffiec-hmda,county,16051,Jefferson County,All applicants,Denial rate (%),8.4,
-us-id-ffiec-hmda,county,16051,Jefferson County,"2 or more minority races, not Hispanic or Latino",Applications decided,,1 to 4 applications: exact count left out to protect applicants
-us-id-ffiec-hmda,county,16051,Jefferson County,"2 or more minority races, not Hispanic or Latino",Loans made,,1 to 4 applications: exact count left out to protect applicants
-us-id-ffiec-hmda,county,16051,Jefferson County,"2 or more minority races, not Hispanic or Latino",Applications denied,0,
-us-id-ffiec-hmda,county,16051,Jefferson County,"2 or more minority races, not Hispanic or Latino",Denial rate (%),,Fewer than 30 applications: too few for a fair rate
-us-id-ffiec-hmda,county,16051,Jefferson County,Applicants of different races or ethnicities,Applications decided,29,
-us-id-ffiec-hmda,county,16051,Jefferson County,Applicants of different races or ethnicities,Loans made,24,
-us-id-ffiec-hmda,county,16051,Jefferson County,Applicants of different races or ethnicities,Applications denied,,1 to 4 applications: exact count left out to protect applicants
-us-id-ffiec-hmda,county,16051,Jefferson County,Applicants of different races or ethnicities,Denial rate (%),,Fewer than 30 applications: too few for a fair rate
 us-id-ffiec-hmda,county,16051,Jefferson County,"Asian, not Hispanic or Latino",Applications decided,,1 to 4 applications: exact count left out to protect applicants
 us-id-ffiec-hmda,county,16051,Jefferson County,"Asian, not Hispanic or Latino",Loans made,,1 to 4 applications: exact count left out to protect applicants
 us-id-ffiec-hmda,county,16051,Jefferson County,"Asian, not Hispanic or Latino",Applications denied,0,
@@ -707,10 +671,14 @@ us-id-ffiec-hmda,county,16051,Jefferson County,Hispanic or Latino,Applications d
 us-id-ffiec-hmda,county,16051,Jefferson County,Hispanic or Latino,Loans made,20,
 us-id-ffiec-hmda,county,16051,Jefferson County,Hispanic or Latino,Applications denied,5,
 us-id-ffiec-hmda,county,16051,Jefferson County,Hispanic or Latino,Denial rate (%),,Fewer than 30 applications: too few for a fair rate
+us-id-ffiec-hmda,county,16051,Jefferson County,More than one race or ethnicity,Applications decided,,Left out so that a count of 1 to 4 cannot be worked out
+us-id-ffiec-hmda,county,16051,Jefferson County,More than one race or ethnicity,Loans made,,Left out so that a count of 1 to 4 cannot be worked out
+us-id-ffiec-hmda,county,16051,Jefferson County,More than one race or ethnicity,Applications denied,,Left out so that a count of 1 to 4 cannot be worked out
+us-id-ffiec-hmda,county,16051,Jefferson County,More than one race or ethnicity,Denial rate (%),,Left out so that a count of 1 to 4 cannot be worked out
 us-id-ffiec-hmda,county,16051,Jefferson County,Race or ethnicity not reported,Applications decided,48,
 us-id-ffiec-hmda,county,16051,Jefferson County,Race or ethnicity not reported,Loans made,39,
-us-id-ffiec-hmda,county,16051,Jefferson County,Race or ethnicity not reported,Applications denied,5,
-us-id-ffiec-hmda,county,16051,Jefferson County,Race or ethnicity not reported,Denial rate (%),10.4,
+us-id-ffiec-hmda,county,16051,Jefferson County,Race or ethnicity not reported,Applications denied,,Left out so that a count of 1 to 4 cannot be worked out
+us-id-ffiec-hmda,county,16051,Jefferson County,Race or ethnicity not reported,Denial rate (%),,Left out so that a count of 1 to 4 cannot be worked out
 us-id-ffiec-hmda,county,16051,Jefferson County,"White, not Hispanic or Latino",Applications decided,373,
 us-id-ffiec-hmda,county,16051,Jefferson County,"White, not Hispanic or Latino",Loans made,325,
 us-id-ffiec-hmda,county,16051,Jefferson County,"White, not Hispanic or Latino",Applications denied,27,
@@ -719,14 +687,14 @@ us-id-ffiec-hmda,county,16053,Jerome County,All applicants,Applications decided,
 us-id-ffiec-hmda,county,16053,Jerome County,All applicants,Loans made,262,
 us-id-ffiec-hmda,county,16053,Jerome County,All applicants,Applications denied,32,
 us-id-ffiec-hmda,county,16053,Jerome County,All applicants,Denial rate (%),10.4,
-us-id-ffiec-hmda,county,16053,Jerome County,Applicants of different races or ethnicities,Applications decided,16,
-us-id-ffiec-hmda,county,16053,Jerome County,Applicants of different races or ethnicities,Loans made,13,
-us-id-ffiec-hmda,county,16053,Jerome County,Applicants of different races or ethnicities,Applications denied,,1 to 4 applications: exact count left out to protect applicants
-us-id-ffiec-hmda,county,16053,Jerome County,Applicants of different races or ethnicities,Denial rate (%),,Fewer than 30 applications: too few for a fair rate
 us-id-ffiec-hmda,county,16053,Jerome County,Hispanic or Latino,Applications decided,114,
 us-id-ffiec-hmda,county,16053,Jerome County,Hispanic or Latino,Loans made,101,
 us-id-ffiec-hmda,county,16053,Jerome County,Hispanic or Latino,Applications denied,11,
 us-id-ffiec-hmda,county,16053,Jerome County,Hispanic or Latino,Denial rate (%),9.6,
+us-id-ffiec-hmda,county,16053,Jerome County,More than one race or ethnicity,Applications decided,16,
+us-id-ffiec-hmda,county,16053,Jerome County,More than one race or ethnicity,Loans made,13,
+us-id-ffiec-hmda,county,16053,Jerome County,More than one race or ethnicity,Applications denied,,Left out so that a count of 1 to 4 cannot be worked out
+us-id-ffiec-hmda,county,16053,Jerome County,More than one race or ethnicity,Denial rate (%),,Fewer than 30 applications: too few for a fair rate
 us-id-ffiec-hmda,county,16053,Jerome County,Race or ethnicity not reported,Applications decided,34,
 us-id-ffiec-hmda,county,16053,Jerome County,Race or ethnicity not reported,Loans made,25,
 us-id-ffiec-hmda,county,16053,Jerome County,Race or ethnicity not reported,Applications denied,,1 to 4 applications: exact count left out to protect applicants
@@ -739,18 +707,10 @@ us-id-ffiec-hmda,county,16055,Kootenai County,All applicants,Applications decide
 us-id-ffiec-hmda,county,16055,Kootenai County,All applicants,Loans made,2300,
 us-id-ffiec-hmda,county,16055,Kootenai County,All applicants,Applications denied,186,
 us-id-ffiec-hmda,county,16055,Kootenai County,All applicants,Denial rate (%),7.1,
-us-id-ffiec-hmda,county,16055,Kootenai County,"2 or more minority races, not Hispanic or Latino",Applications decided,,1 to 4 applications: exact count left out to protect applicants
-us-id-ffiec-hmda,county,16055,Kootenai County,"2 or more minority races, not Hispanic or Latino",Loans made,,1 to 4 applications: exact count left out to protect applicants
-us-id-ffiec-hmda,county,16055,Kootenai County,"2 or more minority races, not Hispanic or Latino",Applications denied,0,
-us-id-ffiec-hmda,county,16055,Kootenai County,"2 or more minority races, not Hispanic or Latino",Denial rate (%),,Fewer than 30 applications: too few for a fair rate
 us-id-ffiec-hmda,county,16055,Kootenai County,"American Indian or Alaska Native, not Hispanic or Latino",Applications decided,22,
 us-id-ffiec-hmda,county,16055,Kootenai County,"American Indian or Alaska Native, not Hispanic or Latino",Loans made,20,
 us-id-ffiec-hmda,county,16055,Kootenai County,"American Indian or Alaska Native, not Hispanic or Latino",Applications denied,,1 to 4 applications: exact count left out to protect applicants
 us-id-ffiec-hmda,county,16055,Kootenai County,"American Indian or Alaska Native, not Hispanic or Latino",Denial rate (%),,Fewer than 30 applications: too few for a fair rate
-us-id-ffiec-hmda,county,16055,Kootenai County,Applicants of different races or ethnicities,Applications decided,161,
-us-id-ffiec-hmda,county,16055,Kootenai County,Applicants of different races or ethnicities,Loans made,141,
-us-id-ffiec-hmda,county,16055,Kootenai County,Applicants of different races or ethnicities,Applications denied,13,
-us-id-ffiec-hmda,county,16055,Kootenai County,Applicants of different races or ethnicities,Denial rate (%),8.1,
 us-id-ffiec-hmda,county,16055,Kootenai County,"Asian, not Hispanic or Latino",Applications decided,14,
 us-id-ffiec-hmda,county,16055,Kootenai County,"Asian, not Hispanic or Latino",Loans made,12,
 us-id-ffiec-hmda,county,16055,Kootenai County,"Asian, not Hispanic or Latino",Applications denied,,1 to 4 applications: exact count left out to protect applicants
@@ -763,6 +723,10 @@ us-id-ffiec-hmda,county,16055,Kootenai County,Hispanic or Latino,Applications de
 us-id-ffiec-hmda,county,16055,Kootenai County,Hispanic or Latino,Loans made,46,
 us-id-ffiec-hmda,county,16055,Kootenai County,Hispanic or Latino,Applications denied,10,
 us-id-ffiec-hmda,county,16055,Kootenai County,Hispanic or Latino,Denial rate (%),17.5,
+us-id-ffiec-hmda,county,16055,Kootenai County,More than one race or ethnicity,Applications decided,163,
+us-id-ffiec-hmda,county,16055,Kootenai County,More than one race or ethnicity,Loans made,143,
+us-id-ffiec-hmda,county,16055,Kootenai County,More than one race or ethnicity,Applications denied,,Left out so that a count of 1 to 4 cannot be worked out
+us-id-ffiec-hmda,county,16055,Kootenai County,More than one race or ethnicity,Denial rate (%),,Left out so that a count of 1 to 4 cannot be worked out
 us-id-ffiec-hmda,county,16055,Kootenai County,"Native Hawaiian or Other Pacific Islander, not Hispanic or Latino",Applications decided,,1 to 4 applications: exact count left out to protect applicants
 us-id-ffiec-hmda,county,16055,Kootenai County,"Native Hawaiian or Other Pacific Islander, not Hispanic or Latino",Loans made,,1 to 4 applications: exact count left out to protect applicants
 us-id-ffiec-hmda,county,16055,Kootenai County,"Native Hawaiian or Other Pacific Islander, not Hispanic or Latino",Applications denied,0,
@@ -783,10 +747,6 @@ us-id-ffiec-hmda,county,16057,Latah County,"American Indian or Alaska Native, no
 us-id-ffiec-hmda,county,16057,Latah County,"American Indian or Alaska Native, not Hispanic or Latino",Loans made,,1 to 4 applications: exact count left out to protect applicants
 us-id-ffiec-hmda,county,16057,Latah County,"American Indian or Alaska Native, not Hispanic or Latino",Applications denied,0,
 us-id-ffiec-hmda,county,16057,Latah County,"American Indian or Alaska Native, not Hispanic or Latino",Denial rate (%),,Fewer than 30 applications: too few for a fair rate
-us-id-ffiec-hmda,county,16057,Latah County,Applicants of different races or ethnicities,Applications decided,19,
-us-id-ffiec-hmda,county,16057,Latah County,Applicants of different races or ethnicities,Loans made,16,
-us-id-ffiec-hmda,county,16057,Latah County,Applicants of different races or ethnicities,Applications denied,,1 to 4 applications: exact count left out to protect applicants
-us-id-ffiec-hmda,county,16057,Latah County,Applicants of different races or ethnicities,Denial rate (%),,Fewer than 30 applications: too few for a fair rate
 us-id-ffiec-hmda,county,16057,Latah County,"Asian, not Hispanic or Latino",Applications decided,,1 to 4 applications: exact count left out to protect applicants
 us-id-ffiec-hmda,county,16057,Latah County,"Asian, not Hispanic or Latino",Loans made,,1 to 4 applications: exact count left out to protect applicants
 us-id-ffiec-hmda,county,16057,Latah County,"Asian, not Hispanic or Latino",Applications denied,0,
@@ -799,22 +759,22 @@ us-id-ffiec-hmda,county,16057,Latah County,Hispanic or Latino,Applications decid
 us-id-ffiec-hmda,county,16057,Latah County,Hispanic or Latino,Loans made,7,
 us-id-ffiec-hmda,county,16057,Latah County,Hispanic or Latino,Applications denied,0,
 us-id-ffiec-hmda,county,16057,Latah County,Hispanic or Latino,Denial rate (%),,Fewer than 30 applications: too few for a fair rate
+us-id-ffiec-hmda,county,16057,Latah County,More than one race or ethnicity,Applications decided,19,
+us-id-ffiec-hmda,county,16057,Latah County,More than one race or ethnicity,Loans made,16,
+us-id-ffiec-hmda,county,16057,Latah County,More than one race or ethnicity,Applications denied,,Left out so that a count of 1 to 4 cannot be worked out
+us-id-ffiec-hmda,county,16057,Latah County,More than one race or ethnicity,Denial rate (%),,Fewer than 30 applications: too few for a fair rate
 us-id-ffiec-hmda,county,16057,Latah County,Race or ethnicity not reported,Applications decided,78,
 us-id-ffiec-hmda,county,16057,Latah County,Race or ethnicity not reported,Loans made,69,
 us-id-ffiec-hmda,county,16057,Latah County,Race or ethnicity not reported,Applications denied,,1 to 4 applications: exact count left out to protect applicants
 us-id-ffiec-hmda,county,16057,Latah County,Race or ethnicity not reported,Denial rate (%),,1 to 4 applications: exact count left out to protect applicants
 us-id-ffiec-hmda,county,16057,Latah County,"White, not Hispanic or Latino",Applications decided,225,
 us-id-ffiec-hmda,county,16057,Latah County,"White, not Hispanic or Latino",Loans made,198,
-us-id-ffiec-hmda,county,16057,Latah County,"White, not Hispanic or Latino",Applications denied,14,
-us-id-ffiec-hmda,county,16057,Latah County,"White, not Hispanic or Latino",Denial rate (%),6.2,
+us-id-ffiec-hmda,county,16057,Latah County,"White, not Hispanic or Latino",Applications denied,,Left out so that a count of 1 to 4 cannot be worked out
+us-id-ffiec-hmda,county,16057,Latah County,"White, not Hispanic or Latino",Denial rate (%),,Left out so that a count of 1 to 4 cannot be worked out
 us-id-ffiec-hmda,county,16059,Lemhi County,All applicants,Applications decided,56,
 us-id-ffiec-hmda,county,16059,Lemhi County,All applicants,Loans made,48,
-us-id-ffiec-hmda,county,16059,Lemhi County,All applicants,Applications denied,8,
-us-id-ffiec-hmda,county,16059,Lemhi County,All applicants,Denial rate (%),14.3,
-us-id-ffiec-hmda,county,16059,Lemhi County,Applicants of different races or ethnicities,Applications decided,,1 to 4 applications: exact count left out to protect applicants
-us-id-ffiec-hmda,county,16059,Lemhi County,Applicants of different races or ethnicities,Loans made,,1 to 4 applications: exact count left out to protect applicants
-us-id-ffiec-hmda,county,16059,Lemhi County,Applicants of different races or ethnicities,Applications denied,,1 to 4 applications: exact count left out to protect applicants
-us-id-ffiec-hmda,county,16059,Lemhi County,Applicants of different races or ethnicities,Denial rate (%),,Fewer than 30 applications: too few for a fair rate
+us-id-ffiec-hmda,county,16059,Lemhi County,All applicants,Applications denied,,Left out so that a count of 1 to 4 cannot be worked out
+us-id-ffiec-hmda,county,16059,Lemhi County,All applicants,Denial rate (%),,Left out so that a count of 1 to 4 cannot be worked out
 us-id-ffiec-hmda,county,16059,Lemhi County,"Asian, not Hispanic or Latino",Applications decided,,1 to 4 applications: exact count left out to protect applicants
 us-id-ffiec-hmda,county,16059,Lemhi County,"Asian, not Hispanic or Latino",Loans made,,1 to 4 applications: exact count left out to protect applicants
 us-id-ffiec-hmda,county,16059,Lemhi County,"Asian, not Hispanic or Latino",Applications denied,0,
@@ -823,58 +783,58 @@ us-id-ffiec-hmda,county,16059,Lemhi County,Hispanic or Latino,Applications decid
 us-id-ffiec-hmda,county,16059,Lemhi County,Hispanic or Latino,Loans made,,1 to 4 applications: exact count left out to protect applicants
 us-id-ffiec-hmda,county,16059,Lemhi County,Hispanic or Latino,Applications denied,0,
 us-id-ffiec-hmda,county,16059,Lemhi County,Hispanic or Latino,Denial rate (%),,Fewer than 30 applications: too few for a fair rate
+us-id-ffiec-hmda,county,16059,Lemhi County,More than one race or ethnicity,Applications decided,,Left out so that a count of 1 to 4 cannot be worked out
+us-id-ffiec-hmda,county,16059,Lemhi County,More than one race or ethnicity,Loans made,,Left out so that a count of 1 to 4 cannot be worked out
+us-id-ffiec-hmda,county,16059,Lemhi County,More than one race or ethnicity,Applications denied,,Left out so that a count of 1 to 4 cannot be worked out
+us-id-ffiec-hmda,county,16059,Lemhi County,More than one race or ethnicity,Denial rate (%),,Fewer than 30 applications: too few for a fair rate
 us-id-ffiec-hmda,county,16059,Lemhi County,Race or ethnicity not reported,Applications decided,7,
 us-id-ffiec-hmda,county,16059,Lemhi County,Race or ethnicity not reported,Loans made,7,
 us-id-ffiec-hmda,county,16059,Lemhi County,Race or ethnicity not reported,Applications denied,0,
 us-id-ffiec-hmda,county,16059,Lemhi County,Race or ethnicity not reported,Denial rate (%),,Fewer than 30 applications: too few for a fair rate
 us-id-ffiec-hmda,county,16059,Lemhi County,"White, not Hispanic or Latino",Applications decided,44,
 us-id-ffiec-hmda,county,16059,Lemhi County,"White, not Hispanic or Latino",Loans made,37,
-us-id-ffiec-hmda,county,16059,Lemhi County,"White, not Hispanic or Latino",Applications denied,7,
-us-id-ffiec-hmda,county,16059,Lemhi County,"White, not Hispanic or Latino",Denial rate (%),15.9,
+us-id-ffiec-hmda,county,16059,Lemhi County,"White, not Hispanic or Latino",Applications denied,,Left out so that a count of 1 to 4 cannot be worked out
+us-id-ffiec-hmda,county,16059,Lemhi County,"White, not Hispanic or Latino",Denial rate (%),,Left out so that a count of 1 to 4 cannot be worked out
 us-id-ffiec-hmda,county,16061,Lewis County,All applicants,Applications decided,27,
 us-id-ffiec-hmda,county,16061,Lewis County,All applicants,Loans made,23,
 us-id-ffiec-hmda,county,16061,Lewis County,All applicants,Applications denied,,1 to 4 applications: exact count left out to protect applicants
 us-id-ffiec-hmda,county,16061,Lewis County,All applicants,Denial rate (%),,Fewer than 30 applications: too few for a fair rate
-us-id-ffiec-hmda,county,16061,Lewis County,Applicants of different races or ethnicities,Applications decided,,1 to 4 applications: exact count left out to protect applicants
-us-id-ffiec-hmda,county,16061,Lewis County,Applicants of different races or ethnicities,Loans made,,1 to 4 applications: exact count left out to protect applicants
-us-id-ffiec-hmda,county,16061,Lewis County,Applicants of different races or ethnicities,Applications denied,0,
-us-id-ffiec-hmda,county,16061,Lewis County,Applicants of different races or ethnicities,Denial rate (%),,Fewer than 30 applications: too few for a fair rate
+us-id-ffiec-hmda,county,16061,Lewis County,More than one race or ethnicity,Applications decided,,1 to 4 applications: exact count left out to protect applicants
+us-id-ffiec-hmda,county,16061,Lewis County,More than one race or ethnicity,Loans made,,1 to 4 applications: exact count left out to protect applicants
+us-id-ffiec-hmda,county,16061,Lewis County,More than one race or ethnicity,Applications denied,0,
+us-id-ffiec-hmda,county,16061,Lewis County,More than one race or ethnicity,Denial rate (%),,Fewer than 30 applications: too few for a fair rate
 us-id-ffiec-hmda,county,16061,Lewis County,Race or ethnicity not reported,Applications decided,,1 to 4 applications: exact count left out to protect applicants
-us-id-ffiec-hmda,county,16061,Lewis County,Race or ethnicity not reported,Loans made,,1 to 4 applications: exact count left out to protect applicants
+us-id-ffiec-hmda,county,16061,Lewis County,Race or ethnicity not reported,Loans made,,Left out so that a count of 1 to 4 cannot be worked out
 us-id-ffiec-hmda,county,16061,Lewis County,Race or ethnicity not reported,Applications denied,0,
 us-id-ffiec-hmda,county,16061,Lewis County,Race or ethnicity not reported,Denial rate (%),,Fewer than 30 applications: too few for a fair rate
 us-id-ffiec-hmda,county,16061,Lewis County,"White, not Hispanic or Latino",Applications decided,23,
 us-id-ffiec-hmda,county,16061,Lewis County,"White, not Hispanic or Latino",Loans made,19,
-us-id-ffiec-hmda,county,16061,Lewis County,"White, not Hispanic or Latino",Applications denied,,1 to 4 applications: exact count left out to protect applicants
+us-id-ffiec-hmda,county,16061,Lewis County,"White, not Hispanic or Latino",Applications denied,,Left out so that a count of 1 to 4 cannot be worked out
 us-id-ffiec-hmda,county,16061,Lewis County,"White, not Hispanic or Latino",Denial rate (%),,Fewer than 30 applications: too few for a fair rate
 us-id-ffiec-hmda,county,16063,Lincoln County,All applicants,Applications decided,54,
 us-id-ffiec-hmda,county,16063,Lincoln County,All applicants,Loans made,48,
 us-id-ffiec-hmda,county,16063,Lincoln County,All applicants,Applications denied,,1 to 4 applications: exact count left out to protect applicants
 us-id-ffiec-hmda,county,16063,Lincoln County,All applicants,Denial rate (%),,1 to 4 applications: exact count left out to protect applicants
-us-id-ffiec-hmda,county,16063,Lincoln County,Applicants of different races or ethnicities,Applications decided,,1 to 4 applications: exact count left out to protect applicants
-us-id-ffiec-hmda,county,16063,Lincoln County,Applicants of different races or ethnicities,Loans made,,1 to 4 applications: exact count left out to protect applicants
-us-id-ffiec-hmda,county,16063,Lincoln County,Applicants of different races or ethnicities,Applications denied,0,
-us-id-ffiec-hmda,county,16063,Lincoln County,Applicants of different races or ethnicities,Denial rate (%),,Fewer than 30 applications: too few for a fair rate
 us-id-ffiec-hmda,county,16063,Lincoln County,Hispanic or Latino,Applications decided,15,
 us-id-ffiec-hmda,county,16063,Lincoln County,Hispanic or Latino,Loans made,13,
 us-id-ffiec-hmda,county,16063,Lincoln County,Hispanic or Latino,Applications denied,,1 to 4 applications: exact count left out to protect applicants
 us-id-ffiec-hmda,county,16063,Lincoln County,Hispanic or Latino,Denial rate (%),,Fewer than 30 applications: too few for a fair rate
-us-id-ffiec-hmda,county,16063,Lincoln County,Race or ethnicity not reported,Applications decided,8,
-us-id-ffiec-hmda,county,16063,Lincoln County,Race or ethnicity not reported,Loans made,8,
+us-id-ffiec-hmda,county,16063,Lincoln County,More than one race or ethnicity,Applications decided,,1 to 4 applications: exact count left out to protect applicants
+us-id-ffiec-hmda,county,16063,Lincoln County,More than one race or ethnicity,Loans made,,1 to 4 applications: exact count left out to protect applicants
+us-id-ffiec-hmda,county,16063,Lincoln County,More than one race or ethnicity,Applications denied,0,
+us-id-ffiec-hmda,county,16063,Lincoln County,More than one race or ethnicity,Denial rate (%),,Fewer than 30 applications: too few for a fair rate
+us-id-ffiec-hmda,county,16063,Lincoln County,Race or ethnicity not reported,Applications decided,,Left out so that a count of 1 to 4 cannot be worked out
+us-id-ffiec-hmda,county,16063,Lincoln County,Race or ethnicity not reported,Loans made,,Left out so that a count of 1 to 4 cannot be worked out
 us-id-ffiec-hmda,county,16063,Lincoln County,Race or ethnicity not reported,Applications denied,0,
 us-id-ffiec-hmda,county,16063,Lincoln County,Race or ethnicity not reported,Denial rate (%),,Fewer than 30 applications: too few for a fair rate
 us-id-ffiec-hmda,county,16063,Lincoln County,"White, not Hispanic or Latino",Applications decided,30,
 us-id-ffiec-hmda,county,16063,Lincoln County,"White, not Hispanic or Latino",Loans made,26,
-us-id-ffiec-hmda,county,16063,Lincoln County,"White, not Hispanic or Latino",Applications denied,,1 to 4 applications: exact count left out to protect applicants
-us-id-ffiec-hmda,county,16063,Lincoln County,"White, not Hispanic or Latino",Denial rate (%),,1 to 4 applications: exact count left out to protect applicants
+us-id-ffiec-hmda,county,16063,Lincoln County,"White, not Hispanic or Latino",Applications denied,,Left out so that a count of 1 to 4 cannot be worked out
+us-id-ffiec-hmda,county,16063,Lincoln County,"White, not Hispanic or Latino",Denial rate (%),,Left out so that a count of 1 to 4 cannot be worked out
 us-id-ffiec-hmda,county,16065,Madison County,All applicants,Applications decided,358,
 us-id-ffiec-hmda,county,16065,Madison County,All applicants,Loans made,289,
 us-id-ffiec-hmda,county,16065,Madison County,All applicants,Applications denied,35,
 us-id-ffiec-hmda,county,16065,Madison County,All applicants,Denial rate (%),9.8,
-us-id-ffiec-hmda,county,16065,Madison County,Applicants of different races or ethnicities,Applications decided,22,
-us-id-ffiec-hmda,county,16065,Madison County,Applicants of different races or ethnicities,Loans made,20,
-us-id-ffiec-hmda,county,16065,Madison County,Applicants of different races or ethnicities,Applications denied,,1 to 4 applications: exact count left out to protect applicants
-us-id-ffiec-hmda,county,16065,Madison County,Applicants of different races or ethnicities,Denial rate (%),,Fewer than 30 applications: too few for a fair rate
 us-id-ffiec-hmda,county,16065,Madison County,"Asian, not Hispanic or Latino",Applications decided,,1 to 4 applications: exact count left out to protect applicants
 us-id-ffiec-hmda,county,16065,Madison County,"Asian, not Hispanic or Latino",Loans made,,1 to 4 applications: exact count left out to protect applicants
 us-id-ffiec-hmda,county,16065,Madison County,"Asian, not Hispanic or Latino",Applications denied,0,
@@ -883,6 +843,10 @@ us-id-ffiec-hmda,county,16065,Madison County,Hispanic or Latino,Applications dec
 us-id-ffiec-hmda,county,16065,Madison County,Hispanic or Latino,Loans made,8,
 us-id-ffiec-hmda,county,16065,Madison County,Hispanic or Latino,Applications denied,5,
 us-id-ffiec-hmda,county,16065,Madison County,Hispanic or Latino,Denial rate (%),,Fewer than 30 applications: too few for a fair rate
+us-id-ffiec-hmda,county,16065,Madison County,More than one race or ethnicity,Applications decided,,Left out so that a count of 1 to 4 cannot be worked out
+us-id-ffiec-hmda,county,16065,Madison County,More than one race or ethnicity,Loans made,,Left out so that a count of 1 to 4 cannot be worked out
+us-id-ffiec-hmda,county,16065,Madison County,More than one race or ethnicity,Applications denied,,Left out so that a count of 1 to 4 cannot be worked out
+us-id-ffiec-hmda,county,16065,Madison County,More than one race or ethnicity,Denial rate (%),,Fewer than 30 applications: too few for a fair rate
 us-id-ffiec-hmda,county,16065,Madison County,Race or ethnicity not reported,Applications decided,28,
 us-id-ffiec-hmda,county,16065,Madison County,Race or ethnicity not reported,Loans made,24,
 us-id-ffiec-hmda,county,16065,Madison County,Race or ethnicity not reported,Applications denied,,1 to 4 applications: exact count left out to protect applicants
@@ -899,10 +863,6 @@ us-id-ffiec-hmda,county,16067,Minidoka County,"American Indian or Alaska Native,
 us-id-ffiec-hmda,county,16067,Minidoka County,"American Indian or Alaska Native, not Hispanic or Latino",Loans made,,1 to 4 applications: exact count left out to protect applicants
 us-id-ffiec-hmda,county,16067,Minidoka County,"American Indian or Alaska Native, not Hispanic or Latino",Applications denied,0,
 us-id-ffiec-hmda,county,16067,Minidoka County,"American Indian or Alaska Native, not Hispanic or Latino",Denial rate (%),,Fewer than 30 applications: too few for a fair rate
-us-id-ffiec-hmda,county,16067,Minidoka County,Applicants of different races or ethnicities,Applications decided,11,
-us-id-ffiec-hmda,county,16067,Minidoka County,Applicants of different races or ethnicities,Loans made,9,
-us-id-ffiec-hmda,county,16067,Minidoka County,Applicants of different races or ethnicities,Applications denied,,1 to 4 applications: exact count left out to protect applicants
-us-id-ffiec-hmda,county,16067,Minidoka County,Applicants of different races or ethnicities,Denial rate (%),,Fewer than 30 applications: too few for a fair rate
 us-id-ffiec-hmda,county,16067,Minidoka County,"Asian, not Hispanic or Latino",Applications decided,,1 to 4 applications: exact count left out to protect applicants
 us-id-ffiec-hmda,county,16067,Minidoka County,"Asian, not Hispanic or Latino",Loans made,,1 to 4 applications: exact count left out to protect applicants
 us-id-ffiec-hmda,county,16067,Minidoka County,"Asian, not Hispanic or Latino",Applications denied,0,
@@ -911,30 +871,26 @@ us-id-ffiec-hmda,county,16067,Minidoka County,Hispanic or Latino,Applications de
 us-id-ffiec-hmda,county,16067,Minidoka County,Hispanic or Latino,Loans made,73,
 us-id-ffiec-hmda,county,16067,Minidoka County,Hispanic or Latino,Applications denied,8,
 us-id-ffiec-hmda,county,16067,Minidoka County,Hispanic or Latino,Denial rate (%),9.6,
+us-id-ffiec-hmda,county,16067,Minidoka County,More than one race or ethnicity,Applications decided,,Left out so that a count of 1 to 4 cannot be worked out
+us-id-ffiec-hmda,county,16067,Minidoka County,More than one race or ethnicity,Loans made,,Left out so that a count of 1 to 4 cannot be worked out
+us-id-ffiec-hmda,county,16067,Minidoka County,More than one race or ethnicity,Applications denied,,Left out so that a count of 1 to 4 cannot be worked out
+us-id-ffiec-hmda,county,16067,Minidoka County,More than one race or ethnicity,Denial rate (%),,Fewer than 30 applications: too few for a fair rate
 us-id-ffiec-hmda,county,16067,Minidoka County,Race or ethnicity not reported,Applications decided,16,
 us-id-ffiec-hmda,county,16067,Minidoka County,Race or ethnicity not reported,Loans made,12,
 us-id-ffiec-hmda,county,16067,Minidoka County,Race or ethnicity not reported,Applications denied,,1 to 4 applications: exact count left out to protect applicants
 us-id-ffiec-hmda,county,16067,Minidoka County,Race or ethnicity not reported,Denial rate (%),,Fewer than 30 applications: too few for a fair rate
 us-id-ffiec-hmda,county,16067,Minidoka County,"White, not Hispanic or Latino",Applications decided,170,
 us-id-ffiec-hmda,county,16067,Minidoka County,"White, not Hispanic or Latino",Loans made,149,
-us-id-ffiec-hmda,county,16067,Minidoka County,"White, not Hispanic or Latino",Applications denied,13,
-us-id-ffiec-hmda,county,16067,Minidoka County,"White, not Hispanic or Latino",Denial rate (%),7.6,
+us-id-ffiec-hmda,county,16067,Minidoka County,"White, not Hispanic or Latino",Applications denied,,Left out so that a count of 1 to 4 cannot be worked out
+us-id-ffiec-hmda,county,16067,Minidoka County,"White, not Hispanic or Latino",Denial rate (%),,Left out so that a count of 1 to 4 cannot be worked out
 us-id-ffiec-hmda,county,16069,Nez Perce County,All applicants,Applications decided,452,
 us-id-ffiec-hmda,county,16069,Nez Perce County,All applicants,Loans made,398,
 us-id-ffiec-hmda,county,16069,Nez Perce County,All applicants,Applications denied,33,
 us-id-ffiec-hmda,county,16069,Nez Perce County,All applicants,Denial rate (%),7.3,
-us-id-ffiec-hmda,county,16069,Nez Perce County,"2 or more minority races, not Hispanic or Latino",Applications decided,,1 to 4 applications: exact count left out to protect applicants
-us-id-ffiec-hmda,county,16069,Nez Perce County,"2 or more minority races, not Hispanic or Latino",Loans made,,1 to 4 applications: exact count left out to protect applicants
-us-id-ffiec-hmda,county,16069,Nez Perce County,"2 or more minority races, not Hispanic or Latino",Applications denied,0,
-us-id-ffiec-hmda,county,16069,Nez Perce County,"2 or more minority races, not Hispanic or Latino",Denial rate (%),,Fewer than 30 applications: too few for a fair rate
 us-id-ffiec-hmda,county,16069,Nez Perce County,"American Indian or Alaska Native, not Hispanic or Latino",Applications decided,5,
 us-id-ffiec-hmda,county,16069,Nez Perce County,"American Indian or Alaska Native, not Hispanic or Latino",Loans made,,1 to 4 applications: exact count left out to protect applicants
 us-id-ffiec-hmda,county,16069,Nez Perce County,"American Indian or Alaska Native, not Hispanic or Latino",Applications denied,,1 to 4 applications: exact count left out to protect applicants
 us-id-ffiec-hmda,county,16069,Nez Perce County,"American Indian or Alaska Native, not Hispanic or Latino",Denial rate (%),,Fewer than 30 applications: too few for a fair rate
-us-id-ffiec-hmda,county,16069,Nez Perce County,Applicants of different races or ethnicities,Applications decided,29,
-us-id-ffiec-hmda,county,16069,Nez Perce County,Applicants of different races or ethnicities,Loans made,25,
-us-id-ffiec-hmda,county,16069,Nez Perce County,Applicants of different races or ethnicities,Applications denied,,1 to 4 applications: exact count left out to protect applicants
-us-id-ffiec-hmda,county,16069,Nez Perce County,Applicants of different races or ethnicities,Denial rate (%),,Fewer than 30 applications: too few for a fair rate
 us-id-ffiec-hmda,county,16069,Nez Perce County,"Asian, not Hispanic or Latino",Applications decided,,1 to 4 applications: exact count left out to protect applicants
 us-id-ffiec-hmda,county,16069,Nez Perce County,"Asian, not Hispanic or Latino",Loans made,,1 to 4 applications: exact count left out to protect applicants
 us-id-ffiec-hmda,county,16069,Nez Perce County,"Asian, not Hispanic or Latino",Applications denied,0,
@@ -947,10 +903,14 @@ us-id-ffiec-hmda,county,16069,Nez Perce County,Hispanic or Latino,Applications d
 us-id-ffiec-hmda,county,16069,Nez Perce County,Hispanic or Latino,Loans made,10,
 us-id-ffiec-hmda,county,16069,Nez Perce County,Hispanic or Latino,Applications denied,0,
 us-id-ffiec-hmda,county,16069,Nez Perce County,Hispanic or Latino,Denial rate (%),,Fewer than 30 applications: too few for a fair rate
+us-id-ffiec-hmda,county,16069,Nez Perce County,More than one race or ethnicity,Applications decided,30,
+us-id-ffiec-hmda,county,16069,Nez Perce County,More than one race or ethnicity,Loans made,,Left out so that a count of 1 to 4 cannot be worked out
+us-id-ffiec-hmda,county,16069,Nez Perce County,More than one race or ethnicity,Applications denied,,Left out so that a count of 1 to 4 cannot be worked out
+us-id-ffiec-hmda,county,16069,Nez Perce County,More than one race or ethnicity,Denial rate (%),,Left out so that a count of 1 to 4 cannot be worked out
 us-id-ffiec-hmda,county,16069,Nez Perce County,Race or ethnicity not reported,Applications decided,61,
 us-id-ffiec-hmda,county,16069,Nez Perce County,Race or ethnicity not reported,Loans made,51,
-us-id-ffiec-hmda,county,16069,Nez Perce County,Race or ethnicity not reported,Applications denied,8,
-us-id-ffiec-hmda,county,16069,Nez Perce County,Race or ethnicity not reported,Denial rate (%),13.1,
+us-id-ffiec-hmda,county,16069,Nez Perce County,Race or ethnicity not reported,Applications denied,,Left out so that a count of 1 to 4 cannot be worked out
+us-id-ffiec-hmda,county,16069,Nez Perce County,Race or ethnicity not reported,Denial rate (%),,Left out so that a count of 1 to 4 cannot be worked out
 us-id-ffiec-hmda,county,16069,Nez Perce County,"White, not Hispanic or Latino",Applications decided,340,
 us-id-ffiec-hmda,county,16069,Nez Perce County,"White, not Hispanic or Latino",Loans made,301,
 us-id-ffiec-hmda,county,16069,Nez Perce County,"White, not Hispanic or Latino",Applications denied,22,
@@ -959,30 +919,26 @@ us-id-ffiec-hmda,county,16071,Oneida County,All applicants,Applications decided,
 us-id-ffiec-hmda,county,16071,Oneida County,All applicants,Loans made,60,
 us-id-ffiec-hmda,county,16071,Oneida County,All applicants,Applications denied,6,
 us-id-ffiec-hmda,county,16071,Oneida County,All applicants,Denial rate (%),8.6,
-us-id-ffiec-hmda,county,16071,Oneida County,Applicants of different races or ethnicities,Applications decided,5,
-us-id-ffiec-hmda,county,16071,Oneida County,Applicants of different races or ethnicities,Loans made,,1 to 4 applications: exact count left out to protect applicants
-us-id-ffiec-hmda,county,16071,Oneida County,Applicants of different races or ethnicities,Applications denied,,1 to 4 applications: exact count left out to protect applicants
-us-id-ffiec-hmda,county,16071,Oneida County,Applicants of different races or ethnicities,Denial rate (%),,Fewer than 30 applications: too few for a fair rate
 us-id-ffiec-hmda,county,16071,Oneida County,Hispanic or Latino,Applications decided,,1 to 4 applications: exact count left out to protect applicants
 us-id-ffiec-hmda,county,16071,Oneida County,Hispanic or Latino,Loans made,,1 to 4 applications: exact count left out to protect applicants
 us-id-ffiec-hmda,county,16071,Oneida County,Hispanic or Latino,Applications denied,0,
 us-id-ffiec-hmda,county,16071,Oneida County,Hispanic or Latino,Denial rate (%),,Fewer than 30 applications: too few for a fair rate
-us-id-ffiec-hmda,county,16071,Oneida County,Race or ethnicity not reported,Applications decided,,1 to 4 applications: exact count left out to protect applicants
+us-id-ffiec-hmda,county,16071,Oneida County,More than one race or ethnicity,Applications decided,,Left out so that a count of 1 to 4 cannot be worked out
+us-id-ffiec-hmda,county,16071,Oneida County,More than one race or ethnicity,Loans made,,Left out so that a count of 1 to 4 cannot be worked out
+us-id-ffiec-hmda,county,16071,Oneida County,More than one race or ethnicity,Applications denied,,Left out so that a count of 1 to 4 cannot be worked out
+us-id-ffiec-hmda,county,16071,Oneida County,More than one race or ethnicity,Denial rate (%),,Fewer than 30 applications: too few for a fair rate
+us-id-ffiec-hmda,county,16071,Oneida County,Race or ethnicity not reported,Applications decided,,Left out so that a count of 1 to 4 cannot be worked out
 us-id-ffiec-hmda,county,16071,Oneida County,Race or ethnicity not reported,Loans made,0,
 us-id-ffiec-hmda,county,16071,Oneida County,Race or ethnicity not reported,Applications denied,0,
 us-id-ffiec-hmda,county,16071,Oneida County,Race or ethnicity not reported,Denial rate (%),,Fewer than 30 applications: too few for a fair rate
 us-id-ffiec-hmda,county,16071,Oneida County,"White, not Hispanic or Latino",Applications decided,61,
 us-id-ffiec-hmda,county,16071,Oneida County,"White, not Hispanic or Latino",Loans made,54,
-us-id-ffiec-hmda,county,16071,Oneida County,"White, not Hispanic or Latino",Applications denied,,1 to 4 applications: exact count left out to protect applicants
-us-id-ffiec-hmda,county,16071,Oneida County,"White, not Hispanic or Latino",Denial rate (%),,1 to 4 applications: exact count left out to protect applicants
+us-id-ffiec-hmda,county,16071,Oneida County,"White, not Hispanic or Latino",Applications denied,,Left out so that a count of 1 to 4 cannot be worked out
+us-id-ffiec-hmda,county,16071,Oneida County,"White, not Hispanic or Latino",Denial rate (%),,Left out so that a count of 1 to 4 cannot be worked out
 us-id-ffiec-hmda,county,16073,Owyhee County,All applicants,Applications decided,116,
 us-id-ffiec-hmda,county,16073,Owyhee County,All applicants,Loans made,101,
 us-id-ffiec-hmda,county,16073,Owyhee County,All applicants,Applications denied,9,
 us-id-ffiec-hmda,county,16073,Owyhee County,All applicants,Denial rate (%),7.8,
-us-id-ffiec-hmda,county,16073,Owyhee County,Applicants of different races or ethnicities,Applications decided,8,
-us-id-ffiec-hmda,county,16073,Owyhee County,Applicants of different races or ethnicities,Loans made,5,
-us-id-ffiec-hmda,county,16073,Owyhee County,Applicants of different races or ethnicities,Applications denied,,1 to 4 applications: exact count left out to protect applicants
-us-id-ffiec-hmda,county,16073,Owyhee County,Applicants of different races or ethnicities,Denial rate (%),,Fewer than 30 applications: too few for a fair rate
 us-id-ffiec-hmda,county,16073,Owyhee County,"Black or African American, not Hispanic or Latino",Applications decided,,1 to 4 applications: exact count left out to protect applicants
 us-id-ffiec-hmda,county,16073,Owyhee County,"Black or African American, not Hispanic or Latino",Loans made,,1 to 4 applications: exact count left out to protect applicants
 us-id-ffiec-hmda,county,16073,Owyhee County,"Black or African American, not Hispanic or Latino",Applications denied,0,
@@ -991,32 +947,32 @@ us-id-ffiec-hmda,county,16073,Owyhee County,Hispanic or Latino,Applications deci
 us-id-ffiec-hmda,county,16073,Owyhee County,Hispanic or Latino,Loans made,6,
 us-id-ffiec-hmda,county,16073,Owyhee County,Hispanic or Latino,Applications denied,,1 to 4 applications: exact count left out to protect applicants
 us-id-ffiec-hmda,county,16073,Owyhee County,Hispanic or Latino,Denial rate (%),,Fewer than 30 applications: too few for a fair rate
+us-id-ffiec-hmda,county,16073,Owyhee County,More than one race or ethnicity,Applications decided,,Left out so that a count of 1 to 4 cannot be worked out
+us-id-ffiec-hmda,county,16073,Owyhee County,More than one race or ethnicity,Loans made,,Left out so that a count of 1 to 4 cannot be worked out
+us-id-ffiec-hmda,county,16073,Owyhee County,More than one race or ethnicity,Applications denied,,Left out so that a count of 1 to 4 cannot be worked out
+us-id-ffiec-hmda,county,16073,Owyhee County,More than one race or ethnicity,Denial rate (%),,Fewer than 30 applications: too few for a fair rate
 us-id-ffiec-hmda,county,16073,Owyhee County,Race or ethnicity not reported,Applications decided,17,
 us-id-ffiec-hmda,county,16073,Owyhee County,Race or ethnicity not reported,Loans made,13,
 us-id-ffiec-hmda,county,16073,Owyhee County,Race or ethnicity not reported,Applications denied,,1 to 4 applications: exact count left out to protect applicants
 us-id-ffiec-hmda,county,16073,Owyhee County,Race or ethnicity not reported,Denial rate (%),,Fewer than 30 applications: too few for a fair rate
 us-id-ffiec-hmda,county,16073,Owyhee County,"White, not Hispanic or Latino",Applications decided,82,
 us-id-ffiec-hmda,county,16073,Owyhee County,"White, not Hispanic or Latino",Loans made,76,
-us-id-ffiec-hmda,county,16073,Owyhee County,"White, not Hispanic or Latino",Applications denied,,1 to 4 applications: exact count left out to protect applicants
-us-id-ffiec-hmda,county,16073,Owyhee County,"White, not Hispanic or Latino",Denial rate (%),,1 to 4 applications: exact count left out to protect applicants
+us-id-ffiec-hmda,county,16073,Owyhee County,"White, not Hispanic or Latino",Applications denied,,Left out so that a count of 1 to 4 cannot be worked out
+us-id-ffiec-hmda,county,16073,Owyhee County,"White, not Hispanic or Latino",Denial rate (%),,Left out so that a count of 1 to 4 cannot be worked out
 us-id-ffiec-hmda,county,16075,Payette County,All applicants,Applications decided,388,
 us-id-ffiec-hmda,county,16075,Payette County,All applicants,Loans made,344,
 us-id-ffiec-hmda,county,16075,Payette County,All applicants,Applications denied,25,
 us-id-ffiec-hmda,county,16075,Payette County,All applicants,Denial rate (%),6.4,
-us-id-ffiec-hmda,county,16075,Payette County,"2 or more minority races, not Hispanic or Latino",Applications decided,,1 to 4 applications: exact count left out to protect applicants
-us-id-ffiec-hmda,county,16075,Payette County,"2 or more minority races, not Hispanic or Latino",Loans made,,1 to 4 applications: exact count left out to protect applicants
-us-id-ffiec-hmda,county,16075,Payette County,"2 or more minority races, not Hispanic or Latino",Applications denied,0,
-us-id-ffiec-hmda,county,16075,Payette County,"2 or more minority races, not Hispanic or Latino",Denial rate (%),,Fewer than 30 applications: too few for a fair rate
-us-id-ffiec-hmda,county,16075,Payette County,Applicants of different races or ethnicities,Applications decided,19,
-us-id-ffiec-hmda,county,16075,Payette County,Applicants of different races or ethnicities,Loans made,18,
-us-id-ffiec-hmda,county,16075,Payette County,Applicants of different races or ethnicities,Applications denied,,1 to 4 applications: exact count left out to protect applicants
-us-id-ffiec-hmda,county,16075,Payette County,Applicants of different races or ethnicities,Denial rate (%),,Fewer than 30 applications: too few for a fair rate
 us-id-ffiec-hmda,county,16075,Payette County,Hispanic or Latino,Applications decided,39,
 us-id-ffiec-hmda,county,16075,Payette County,Hispanic or Latino,Loans made,33,
 us-id-ffiec-hmda,county,16075,Payette County,Hispanic or Latino,Applications denied,,1 to 4 applications: exact count left out to protect applicants
 us-id-ffiec-hmda,county,16075,Payette County,Hispanic or Latino,Denial rate (%),,1 to 4 applications: exact count left out to protect applicants
+us-id-ffiec-hmda,county,16075,Payette County,More than one race or ethnicity,Applications decided,20,
+us-id-ffiec-hmda,county,16075,Payette County,More than one race or ethnicity,Loans made,,Left out so that a count of 1 to 4 cannot be worked out
+us-id-ffiec-hmda,county,16075,Payette County,More than one race or ethnicity,Applications denied,,Left out so that a count of 1 to 4 cannot be worked out
+us-id-ffiec-hmda,county,16075,Payette County,More than one race or ethnicity,Denial rate (%),,Fewer than 30 applications: too few for a fair rate
 us-id-ffiec-hmda,county,16075,Payette County,Race or ethnicity not reported,Applications decided,64,
-us-id-ffiec-hmda,county,16075,Payette County,Race or ethnicity not reported,Loans made,55,
+us-id-ffiec-hmda,county,16075,Payette County,Race or ethnicity not reported,Loans made,,Left out so that a count of 1 to 4 cannot be worked out
 us-id-ffiec-hmda,county,16075,Payette County,Race or ethnicity not reported,Applications denied,,1 to 4 applications: exact count left out to protect applicants
 us-id-ffiec-hmda,county,16075,Payette County,Race or ethnicity not reported,Denial rate (%),,1 to 4 applications: exact count left out to protect applicants
 us-id-ffiec-hmda,county,16075,Payette County,"White, not Hispanic or Latino",Applications decided,265,
@@ -1027,18 +983,18 @@ us-id-ffiec-hmda,county,16077,Power County,All applicants,Applications decided,5
 us-id-ffiec-hmda,county,16077,Power County,All applicants,Loans made,40,
 us-id-ffiec-hmda,county,16077,Power County,All applicants,Applications denied,9,
 us-id-ffiec-hmda,county,16077,Power County,All applicants,Denial rate (%),16.7,
-us-id-ffiec-hmda,county,16077,Power County,Applicants of different races or ethnicities,Applications decided,,1 to 4 applications: exact count left out to protect applicants
-us-id-ffiec-hmda,county,16077,Power County,Applicants of different races or ethnicities,Loans made,,1 to 4 applications: exact count left out to protect applicants
-us-id-ffiec-hmda,county,16077,Power County,Applicants of different races or ethnicities,Applications denied,0,
-us-id-ffiec-hmda,county,16077,Power County,Applicants of different races or ethnicities,Denial rate (%),,Fewer than 30 applications: too few for a fair rate
 us-id-ffiec-hmda,county,16077,Power County,Hispanic or Latino,Applications decided,12,
 us-id-ffiec-hmda,county,16077,Power County,Hispanic or Latino,Loans made,9,
 us-id-ffiec-hmda,county,16077,Power County,Hispanic or Latino,Applications denied,,1 to 4 applications: exact count left out to protect applicants
 us-id-ffiec-hmda,county,16077,Power County,Hispanic or Latino,Denial rate (%),,Fewer than 30 applications: too few for a fair rate
-us-id-ffiec-hmda,county,16077,Power County,"White, not Hispanic or Latino",Applications decided,40,
-us-id-ffiec-hmda,county,16077,Power County,"White, not Hispanic or Latino",Loans made,29,
-us-id-ffiec-hmda,county,16077,Power County,"White, not Hispanic or Latino",Applications denied,6,
-us-id-ffiec-hmda,county,16077,Power County,"White, not Hispanic or Latino",Denial rate (%),15.0,
+us-id-ffiec-hmda,county,16077,Power County,More than one race or ethnicity,Applications decided,,Left out so that a count of 1 to 4 cannot be worked out
+us-id-ffiec-hmda,county,16077,Power County,More than one race or ethnicity,Loans made,,1 to 4 applications: exact count left out to protect applicants
+us-id-ffiec-hmda,county,16077,Power County,More than one race or ethnicity,Applications denied,0,
+us-id-ffiec-hmda,county,16077,Power County,More than one race or ethnicity,Denial rate (%),,Fewer than 30 applications: too few for a fair rate
+us-id-ffiec-hmda,county,16077,Power County,"White, not Hispanic or Latino",Applications decided,,Left out so that a count of 1 to 4 cannot be worked out
+us-id-ffiec-hmda,county,16077,Power County,"White, not Hispanic or Latino",Loans made,,Left out so that a count of 1 to 4 cannot be worked out
+us-id-ffiec-hmda,county,16077,Power County,"White, not Hispanic or Latino",Applications denied,,Left out so that a count of 1 to 4 cannot be worked out
+us-id-ffiec-hmda,county,16077,Power County,"White, not Hispanic or Latino",Denial rate (%),,Left out so that a count of 1 to 4 cannot be worked out
 us-id-ffiec-hmda,county,16079,Shoshone County,All applicants,Applications decided,198,
 us-id-ffiec-hmda,county,16079,Shoshone County,All applicants,Loans made,162,
 us-id-ffiec-hmda,county,16079,Shoshone County,All applicants,Applications denied,23,
@@ -1047,14 +1003,14 @@ us-id-ffiec-hmda,county,16079,Shoshone County,"American Indian or Alaska Native,
 us-id-ffiec-hmda,county,16079,Shoshone County,"American Indian or Alaska Native, not Hispanic or Latino",Loans made,,1 to 4 applications: exact count left out to protect applicants
 us-id-ffiec-hmda,county,16079,Shoshone County,"American Indian or Alaska Native, not Hispanic or Latino",Applications denied,0,
 us-id-ffiec-hmda,county,16079,Shoshone County,"American Indian or Alaska Native, not Hispanic or Latino",Denial rate (%),,Fewer than 30 applications: too few for a fair rate
-us-id-ffiec-hmda,county,16079,Shoshone County,Applicants of different races or ethnicities,Applications decided,10,
-us-id-ffiec-hmda,county,16079,Shoshone County,Applicants of different races or ethnicities,Loans made,10,
-us-id-ffiec-hmda,county,16079,Shoshone County,Applicants of different races or ethnicities,Applications denied,0,
-us-id-ffiec-hmda,county,16079,Shoshone County,Applicants of different races or ethnicities,Denial rate (%),,Fewer than 30 applications: too few for a fair rate
 us-id-ffiec-hmda,county,16079,Shoshone County,Hispanic or Latino,Applications decided,6,
 us-id-ffiec-hmda,county,16079,Shoshone County,Hispanic or Latino,Loans made,5,
 us-id-ffiec-hmda,county,16079,Shoshone County,Hispanic or Latino,Applications denied,0,
 us-id-ffiec-hmda,county,16079,Shoshone County,Hispanic or Latino,Denial rate (%),,Fewer than 30 applications: too few for a fair rate
+us-id-ffiec-hmda,county,16079,Shoshone County,More than one race or ethnicity,Applications decided,,Left out so that a count of 1 to 4 cannot be worked out
+us-id-ffiec-hmda,county,16079,Shoshone County,More than one race or ethnicity,Loans made,,Left out so that a count of 1 to 4 cannot be worked out
+us-id-ffiec-hmda,county,16079,Shoshone County,More than one race or ethnicity,Applications denied,0,
+us-id-ffiec-hmda,county,16079,Shoshone County,More than one race or ethnicity,Denial rate (%),,Fewer than 30 applications: too few for a fair rate
 us-id-ffiec-hmda,county,16079,Shoshone County,Race or ethnicity not reported,Applications decided,31,
 us-id-ffiec-hmda,county,16079,Shoshone County,Race or ethnicity not reported,Loans made,24,
 us-id-ffiec-hmda,county,16079,Shoshone County,Race or ethnicity not reported,Applications denied,5,
@@ -1067,10 +1023,6 @@ us-id-ffiec-hmda,county,16081,Teton County,All applicants,Applications decided,1
 us-id-ffiec-hmda,county,16081,Teton County,All applicants,Loans made,125,
 us-id-ffiec-hmda,county,16081,Teton County,All applicants,Applications denied,17,
 us-id-ffiec-hmda,county,16081,Teton County,All applicants,Denial rate (%),10.5,
-us-id-ffiec-hmda,county,16081,Teton County,Applicants of different races or ethnicities,Applications decided,5,
-us-id-ffiec-hmda,county,16081,Teton County,Applicants of different races or ethnicities,Loans made,,1 to 4 applications: exact count left out to protect applicants
-us-id-ffiec-hmda,county,16081,Teton County,Applicants of different races or ethnicities,Applications denied,0,
-us-id-ffiec-hmda,county,16081,Teton County,Applicants of different races or ethnicities,Denial rate (%),,Fewer than 30 applications: too few for a fair rate
 us-id-ffiec-hmda,county,16081,Teton County,"Asian, not Hispanic or Latino",Applications decided,,1 to 4 applications: exact count left out to protect applicants
 us-id-ffiec-hmda,county,16081,Teton County,"Asian, not Hispanic or Latino",Loans made,,1 to 4 applications: exact count left out to protect applicants
 us-id-ffiec-hmda,county,16081,Teton County,"Asian, not Hispanic or Latino",Applications denied,0,
@@ -1079,14 +1031,18 @@ us-id-ffiec-hmda,county,16081,Teton County,Hispanic or Latino,Applications decid
 us-id-ffiec-hmda,county,16081,Teton County,Hispanic or Latino,Loans made,7,
 us-id-ffiec-hmda,county,16081,Teton County,Hispanic or Latino,Applications denied,,1 to 4 applications: exact count left out to protect applicants
 us-id-ffiec-hmda,county,16081,Teton County,Hispanic or Latino,Denial rate (%),,Fewer than 30 applications: too few for a fair rate
+us-id-ffiec-hmda,county,16081,Teton County,More than one race or ethnicity,Applications decided,,Left out so that a count of 1 to 4 cannot be worked out
+us-id-ffiec-hmda,county,16081,Teton County,More than one race or ethnicity,Loans made,,1 to 4 applications: exact count left out to protect applicants
+us-id-ffiec-hmda,county,16081,Teton County,More than one race or ethnicity,Applications denied,0,
+us-id-ffiec-hmda,county,16081,Teton County,More than one race or ethnicity,Denial rate (%),,Fewer than 30 applications: too few for a fair rate
 us-id-ffiec-hmda,county,16081,Teton County,Race or ethnicity not reported,Applications decided,21,
 us-id-ffiec-hmda,county,16081,Teton County,Race or ethnicity not reported,Loans made,21,
 us-id-ffiec-hmda,county,16081,Teton County,Race or ethnicity not reported,Applications denied,0,
 us-id-ffiec-hmda,county,16081,Teton County,Race or ethnicity not reported,Denial rate (%),,Fewer than 30 applications: too few for a fair rate
 us-id-ffiec-hmda,county,16081,Teton County,"White, not Hispanic or Latino",Applications decided,126,
 us-id-ffiec-hmda,county,16081,Teton County,"White, not Hispanic or Latino",Loans made,92,
-us-id-ffiec-hmda,county,16081,Teton County,"White, not Hispanic or Latino",Applications denied,15,
-us-id-ffiec-hmda,county,16081,Teton County,"White, not Hispanic or Latino",Denial rate (%),11.9,
+us-id-ffiec-hmda,county,16081,Teton County,"White, not Hispanic or Latino",Applications denied,,Left out so that a count of 1 to 4 cannot be worked out
+us-id-ffiec-hmda,county,16081,Teton County,"White, not Hispanic or Latino",Denial rate (%),,Left out so that a count of 1 to 4 cannot be worked out
 us-id-ffiec-hmda,county,16083,Twin Falls County,All applicants,Applications decided,1252,
 us-id-ffiec-hmda,county,16083,Twin Falls County,All applicants,Loans made,1112,
 us-id-ffiec-hmda,county,16083,Twin Falls County,All applicants,Applications denied,84,
@@ -1095,50 +1051,50 @@ us-id-ffiec-hmda,county,16083,Twin Falls County,"American Indian or Alaska Nativ
 us-id-ffiec-hmda,county,16083,Twin Falls County,"American Indian or Alaska Native, not Hispanic or Latino",Loans made,,1 to 4 applications: exact count left out to protect applicants
 us-id-ffiec-hmda,county,16083,Twin Falls County,"American Indian or Alaska Native, not Hispanic or Latino",Applications denied,0,
 us-id-ffiec-hmda,county,16083,Twin Falls County,"American Indian or Alaska Native, not Hispanic or Latino",Denial rate (%),,Fewer than 30 applications: too few for a fair rate
-us-id-ffiec-hmda,county,16083,Twin Falls County,Applicants of different races or ethnicities,Applications decided,84,
-us-id-ffiec-hmda,county,16083,Twin Falls County,Applicants of different races or ethnicities,Loans made,81,
-us-id-ffiec-hmda,county,16083,Twin Falls County,Applicants of different races or ethnicities,Applications denied,,1 to 4 applications: exact count left out to protect applicants
-us-id-ffiec-hmda,county,16083,Twin Falls County,Applicants of different races or ethnicities,Denial rate (%),,1 to 4 applications: exact count left out to protect applicants
 us-id-ffiec-hmda,county,16083,Twin Falls County,"Asian, not Hispanic or Latino",Applications decided,13,
 us-id-ffiec-hmda,county,16083,Twin Falls County,"Asian, not Hispanic or Latino",Loans made,11,
 us-id-ffiec-hmda,county,16083,Twin Falls County,"Asian, not Hispanic or Latino",Applications denied,,1 to 4 applications: exact count left out to protect applicants
 us-id-ffiec-hmda,county,16083,Twin Falls County,"Asian, not Hispanic or Latino",Denial rate (%),,Fewer than 30 applications: too few for a fair rate
 us-id-ffiec-hmda,county,16083,Twin Falls County,"Black or African American, not Hispanic or Latino",Applications decided,12,
-us-id-ffiec-hmda,county,16083,Twin Falls County,"Black or African American, not Hispanic or Latino",Loans made,11,
+us-id-ffiec-hmda,county,16083,Twin Falls County,"Black or African American, not Hispanic or Latino",Loans made,,Left out so that a count of 1 to 4 cannot be worked out
 us-id-ffiec-hmda,county,16083,Twin Falls County,"Black or African American, not Hispanic or Latino",Applications denied,,1 to 4 applications: exact count left out to protect applicants
 us-id-ffiec-hmda,county,16083,Twin Falls County,"Black or African American, not Hispanic or Latino",Denial rate (%),,Fewer than 30 applications: too few for a fair rate
 us-id-ffiec-hmda,county,16083,Twin Falls County,Hispanic or Latino,Applications decided,171,
 us-id-ffiec-hmda,county,16083,Twin Falls County,Hispanic or Latino,Loans made,153,
 us-id-ffiec-hmda,county,16083,Twin Falls County,Hispanic or Latino,Applications denied,14,
 us-id-ffiec-hmda,county,16083,Twin Falls County,Hispanic or Latino,Denial rate (%),8.2,
-us-id-ffiec-hmda,county,16083,Twin Falls County,Race or ethnicity not reported,Applications decided,120,
-us-id-ffiec-hmda,county,16083,Twin Falls County,Race or ethnicity not reported,Loans made,109,
-us-id-ffiec-hmda,county,16083,Twin Falls County,Race or ethnicity not reported,Applications denied,,1 to 4 applications: exact count left out to protect applicants
-us-id-ffiec-hmda,county,16083,Twin Falls County,Race or ethnicity not reported,Denial rate (%),,1 to 4 applications: exact count left out to protect applicants
+us-id-ffiec-hmda,county,16083,Twin Falls County,More than one race or ethnicity,Applications decided,,Left out so that a count of 1 to 4 cannot be worked out
+us-id-ffiec-hmda,county,16083,Twin Falls County,More than one race or ethnicity,Loans made,,Left out so that a count of 1 to 4 cannot be worked out
+us-id-ffiec-hmda,county,16083,Twin Falls County,More than one race or ethnicity,Applications denied,,Left out so that a count of 1 to 4 cannot be worked out
+us-id-ffiec-hmda,county,16083,Twin Falls County,More than one race or ethnicity,Denial rate (%),,Left out so that a count of 1 to 4 cannot be worked out
+us-id-ffiec-hmda,county,16083,Twin Falls County,Race or ethnicity not reported,Applications decided,,Left out so that a count of 1 to 4 cannot be worked out
+us-id-ffiec-hmda,county,16083,Twin Falls County,Race or ethnicity not reported,Loans made,,Left out so that a count of 1 to 4 cannot be worked out
+us-id-ffiec-hmda,county,16083,Twin Falls County,Race or ethnicity not reported,Applications denied,,Left out so that a count of 1 to 4 cannot be worked out
+us-id-ffiec-hmda,county,16083,Twin Falls County,Race or ethnicity not reported,Denial rate (%),,Left out so that a count of 1 to 4 cannot be worked out
 us-id-ffiec-hmda,county,16083,Twin Falls County,"White, not Hispanic or Latino",Applications decided,849,
-us-id-ffiec-hmda,county,16083,Twin Falls County,"White, not Hispanic or Latino",Loans made,744,
+us-id-ffiec-hmda,county,16083,Twin Falls County,"White, not Hispanic or Latino",Loans made,,Left out so that a count of 1 to 4 cannot be worked out
 us-id-ffiec-hmda,county,16083,Twin Falls County,"White, not Hispanic or Latino",Applications denied,60,
 us-id-ffiec-hmda,county,16083,Twin Falls County,"White, not Hispanic or Latino",Denial rate (%),7.1,
 us-id-ffiec-hmda,county,16085,Valley County,All applicants,Applications decided,153,
 us-id-ffiec-hmda,county,16085,Valley County,All applicants,Loans made,132,
 us-id-ffiec-hmda,county,16085,Valley County,All applicants,Applications denied,14,
 us-id-ffiec-hmda,county,16085,Valley County,All applicants,Denial rate (%),9.2,
-us-id-ffiec-hmda,county,16085,Valley County,Applicants of different races or ethnicities,Applications decided,5,
-us-id-ffiec-hmda,county,16085,Valley County,Applicants of different races or ethnicities,Loans made,5,
-us-id-ffiec-hmda,county,16085,Valley County,Applicants of different races or ethnicities,Applications denied,0,
-us-id-ffiec-hmda,county,16085,Valley County,Applicants of different races or ethnicities,Denial rate (%),,Fewer than 30 applications: too few for a fair rate
 us-id-ffiec-hmda,county,16085,Valley County,Hispanic or Latino,Applications decided,7,
 us-id-ffiec-hmda,county,16085,Valley County,Hispanic or Latino,Loans made,7,
 us-id-ffiec-hmda,county,16085,Valley County,Hispanic or Latino,Applications denied,0,
 us-id-ffiec-hmda,county,16085,Valley County,Hispanic or Latino,Denial rate (%),,Fewer than 30 applications: too few for a fair rate
+us-id-ffiec-hmda,county,16085,Valley County,More than one race or ethnicity,Applications decided,5,
+us-id-ffiec-hmda,county,16085,Valley County,More than one race or ethnicity,Loans made,5,
+us-id-ffiec-hmda,county,16085,Valley County,More than one race or ethnicity,Applications denied,0,
+us-id-ffiec-hmda,county,16085,Valley County,More than one race or ethnicity,Denial rate (%),,Fewer than 30 applications: too few for a fair rate
 us-id-ffiec-hmda,county,16085,Valley County,Race or ethnicity not reported,Applications decided,20,
 us-id-ffiec-hmda,county,16085,Valley County,Race or ethnicity not reported,Loans made,17,
 us-id-ffiec-hmda,county,16085,Valley County,Race or ethnicity not reported,Applications denied,,1 to 4 applications: exact count left out to protect applicants
 us-id-ffiec-hmda,county,16085,Valley County,Race or ethnicity not reported,Denial rate (%),,Fewer than 30 applications: too few for a fair rate
 us-id-ffiec-hmda,county,16085,Valley County,"White, not Hispanic or Latino",Applications decided,121,
 us-id-ffiec-hmda,county,16085,Valley County,"White, not Hispanic or Latino",Loans made,103,
-us-id-ffiec-hmda,county,16085,Valley County,"White, not Hispanic or Latino",Applications denied,12,
-us-id-ffiec-hmda,county,16085,Valley County,"White, not Hispanic or Latino",Denial rate (%),9.9,
+us-id-ffiec-hmda,county,16085,Valley County,"White, not Hispanic or Latino",Applications denied,,Left out so that a count of 1 to 4 cannot be worked out
+us-id-ffiec-hmda,county,16085,Valley County,"White, not Hispanic or Latino",Denial rate (%),,Left out so that a count of 1 to 4 cannot be worked out
 us-id-ffiec-hmda,county,16087,Washington County,All applicants,Applications decided,121,
 us-id-ffiec-hmda,county,16087,Washington County,All applicants,Loans made,103,
 us-id-ffiec-hmda,county,16087,Washington County,All applicants,Applications denied,13,
@@ -1147,19 +1103,19 @@ us-id-ffiec-hmda,county,16087,Washington County,"American Indian or Alaska Nativ
 us-id-ffiec-hmda,county,16087,Washington County,"American Indian or Alaska Native, not Hispanic or Latino",Loans made,0,
 us-id-ffiec-hmda,county,16087,Washington County,"American Indian or Alaska Native, not Hispanic or Latino",Applications denied,,1 to 4 applications: exact count left out to protect applicants
 us-id-ffiec-hmda,county,16087,Washington County,"American Indian or Alaska Native, not Hispanic or Latino",Denial rate (%),,Fewer than 30 applications: too few for a fair rate
-us-id-ffiec-hmda,county,16087,Washington County,Applicants of different races or ethnicities,Applications decided,7,
-us-id-ffiec-hmda,county,16087,Washington County,Applicants of different races or ethnicities,Loans made,6,
-us-id-ffiec-hmda,county,16087,Washington County,Applicants of different races or ethnicities,Applications denied,,1 to 4 applications: exact count left out to protect applicants
-us-id-ffiec-hmda,county,16087,Washington County,Applicants of different races or ethnicities,Denial rate (%),,Fewer than 30 applications: too few for a fair rate
 us-id-ffiec-hmda,county,16087,Washington County,Hispanic or Latino,Applications decided,13,
 us-id-ffiec-hmda,county,16087,Washington County,Hispanic or Latino,Loans made,10,
 us-id-ffiec-hmda,county,16087,Washington County,Hispanic or Latino,Applications denied,,1 to 4 applications: exact count left out to protect applicants
 us-id-ffiec-hmda,county,16087,Washington County,Hispanic or Latino,Denial rate (%),,Fewer than 30 applications: too few for a fair rate
+us-id-ffiec-hmda,county,16087,Washington County,More than one race or ethnicity,Applications decided,,Left out so that a count of 1 to 4 cannot be worked out
+us-id-ffiec-hmda,county,16087,Washington County,More than one race or ethnicity,Loans made,,Left out so that a count of 1 to 4 cannot be worked out
+us-id-ffiec-hmda,county,16087,Washington County,More than one race or ethnicity,Applications denied,,Left out so that a count of 1 to 4 cannot be worked out
+us-id-ffiec-hmda,county,16087,Washington County,More than one race or ethnicity,Denial rate (%),,Fewer than 30 applications: too few for a fair rate
 us-id-ffiec-hmda,county,16087,Washington County,Race or ethnicity not reported,Applications decided,17,
-us-id-ffiec-hmda,county,16087,Washington County,Race or ethnicity not reported,Loans made,14,
-us-id-ffiec-hmda,county,16087,Washington County,Race or ethnicity not reported,Applications denied,,1 to 4 applications: exact count left out to protect applicants
+us-id-ffiec-hmda,county,16087,Washington County,Race or ethnicity not reported,Loans made,,Left out so that a count of 1 to 4 cannot be worked out
+us-id-ffiec-hmda,county,16087,Washington County,Race or ethnicity not reported,Applications denied,,Left out so that a count of 1 to 4 cannot be worked out
 us-id-ffiec-hmda,county,16087,Washington County,Race or ethnicity not reported,Denial rate (%),,Fewer than 30 applications: too few for a fair rate
 us-id-ffiec-hmda,county,16087,Washington County,"White, not Hispanic or Latino",Applications decided,83,
 us-id-ffiec-hmda,county,16087,Washington County,"White, not Hispanic or Latino",Loans made,73,
-us-id-ffiec-hmda,county,16087,Washington County,"White, not Hispanic or Latino",Applications denied,7,
-us-id-ffiec-hmda,county,16087,Washington County,"White, not Hispanic or Latino",Denial rate (%),8.4,
+us-id-ffiec-hmda,county,16087,Washington County,"White, not Hispanic or Latino",Applications denied,,Left out so that a count of 1 to 4 cannot be worked out
+us-id-ffiec-hmda,county,16087,Washington County,"White, not Hispanic or Latino",Denial rate (%),,Left out so that a count of 1 to 4 cannot be worked out

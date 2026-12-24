@@ -1,11 +1,11 @@
 {
-  "retrieved": "2026-12-22",
+  "retrieved": "2026-12-24",
   "source_request": "https://nces.ed.gov/ccd/Data/zip/ccd_sea_052_2425_l_1a_073025.zip | https://nces.ed.gov/ccd/Data/zip/ccd_lea_052_2425_l_1a_073025.zip",
   "files": [
     {
       "path": "data/enrollment.csv",
-      "sha256": "1597293a32ddbb7f4a02537391d06917bed925add9ff0816c6732a2d068682ee",
-      "bytes": 151005
+      "sha256": "8ec384037d1bf0a1ec203aaa4a763e878d6adf933379ad58cf6beb64a05b20c6",
+      "bytes": 154648
     }
   ]
 }

@@ -1,0 +1,39 @@
+{
+  "name": "us-id-census-business-industries-by-year",
+  "title": "Idaho business industries by race and Hispanic origin of the owner, year by year (Census ABS and NES-D, 2017-2024)",
+  "description": "Which industries Idaho businesses are in, for each community of owners, for every year the Census Bureau has published. For the state, its counties and its cities. Businesses with employees from 2017, businesses without employees from 2018.",
+  "homepage": "https://corpusinitiative.com/datasets/us/id/census-business-industries-by-year/",
+  "licenses": [
+    {
+      "name": "LicenseRef-US-Government-Public-Domain",
+      "path": "https://census.gov/data/developers/terms-of-service.html",
+      "title": "U.S. federal government work, public domain (17 U.S.C. 105)"
+    }
+  ],
+  "sources": [
+    {
+      "title": "U.S. Census Bureau",
+      "path": "https://www.census.gov/programs-surveys/abs.html"
+    }
+  ],
+  "citation": "U.S. Census Bureau. Annual Business Survey, 2017 to 2024, and Nonemployer Statistics by Demographics, 2018 to 2024, Idaho. Retrieved 2026-12-24 from the Census Bureau bulk files. Accessed via the Corpus Initiative, ID us-id-census-business-industries-by-year.",
+  "keywords": [
+    "Idaho",
+    "business owners",
+    "industries",
+    "cities",
+    "Hispanic-owned businesses",
+    "Black-owned businesses",
+    "Native American-owned businesses",
+    "Asian-owned businesses",
+    "change over time"
+  ],
+  "resources": [
+    {
+      "name": "industries_by_year",
+      "path": "data/industries_by_year.csv",
+      "mediatype": "text/csv",
+      "description": "One row per year, kind of business (with or without employees), place, industry and owner group, with the margin of error (90% confidence) for surveyed figures. State rows also have sales. The note column says why a figure is missing."
+    }
+  ]
+}

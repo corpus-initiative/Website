@@ -1,0 +1,87 @@
+id: us-co-census-business-industries-by-year
+title: Colorado business industries by race and Hispanic origin of the owner, year by year (Census ABS and NES-D, 2017-2024)
+description: Which industries Colorado businesses are in, for each community of owners, for every year the Census Bureau has published.
+  For the state, its counties and its cities. Businesses with employees from 2017, businesses without employees from 2018.
+layers:
+- economic
+groups:
+- hispanic-latino
+- american-indian-alaska-native
+- native-hawaiian-pacific-islander
+- black-african-american
+- asian
+geography:
+  country: US
+  region: US-CO
+  region_name: Colorado
+  levels:
+  - state
+  - county
+  - place
+  notes: States have every year. Cities have 2022 to 2024 for businesses without employees, and 2017, 2022 and 2024 for businesses
+    with employees. Counties have 2021 to 2024 without employees, and 2017, 2022, 2023 and 2024 with employees.
+time:
+  start: '2017'
+  end: '2024'
+  published: '2026'
+  vintage: Annual Business Survey 2017 to 2024 and Nonemployer Statistics by Demographics 2018 to 2024 (years the data covers)
+  update_frequency: yearly
+owner:
+  name: U.S. Census Bureau
+  group: U.S. Census Bureau
+  parent: U.S. Department of Commerce
+  url: https://www.census.gov/programs-surveys/abs.html
+  contact_url: https://www.census.gov/about/contact-us.html
+license:
+  spdx: LicenseRef-US-Government-Public-Domain
+  name: U.S. federal government work, public domain (17 U.S.C. 105)
+  url: https://census.gov/data/developers/terms-of-service.html
+  redistribution: allowed
+distribution:
+  mode: mirror
+  access_url: https://www2.census.gov/programs-surveys/abs/data/
+  fetch_script: tools/fetch_business_industries.py
+  files:
+  - path: data/industries_by_year.csv
+    format: text/csv
+    description: One row per year, kind of business (with or without employees), place, industry and owner group, with the margin
+      of error (90% confidence) for surveyed figures. State rows also have sales. The note column says why a figure is missing.
+source_url: https://www.census.gov/programs-surveys/abs.html
+methodology_url: https://www.census.gov/programs-surveys/abs/technical-documentation/methodology.html
+citation:
+  text: U.S. Census Bureau. Annual Business Survey, 2017 to 2024, and Nonemployer Statistics by Demographics, 2018 to 2024,
+    Colorado. Retrieved {retrieved} from the Census Bureau bulk files.
+  retrieved: "2026-12-24"
+caveats:
+- A business belongs to a group when people of that group own more than half of it. Businesses owned half and half by Hispanic
+  and other owners are on their own line.
+- Race and Hispanic origin are separate questions. A Hispanic owner is also counted under a race, so do not add Hispanic to
+  the race groups.
+- Minority is the Census Bureau's own total and counts each business once. State rows also have each race without its Hispanic
+  owners. Those lines plus Hispanic or Latino add up to about the Minority total.
+- Businesses with employees come from a survey, so check the margin of error before calling a difference between years a change.
+  Businesses without employees come from records.
+- Sales are as published, in thousands of dollars of each year. Adjust them for inflation before comparing.
+- A person who earns money from an app, such as driving or delivering, can count as a business without employees. The number of
+  businesses is not the number of full-time jobs.
+- City figures use the Census Bureau's economic places. The part of a county outside its listed cities is on its own line, Balance
+  of the county.
+- Businesses without employees are rounded by the Census Bureau, so industries do not add up exactly to the total. American Indian
+  and Alaska Native counts jump between 2018 and 2019, so start comparisons in 2019.
+- The Census Bureau withholds figures that are not reliable enough, so some groups have gaps in some years.
+- Farms, religious and civic organizations and government are not covered.
+keywords:
+- Colorado
+- business owners
+- industries
+- cities
+- Hispanic-owned businesses
+- Black-owned businesses
+- Native American-owned businesses
+- Asian-owned businesses
+- change over time
+status: mirrored
+checked:
+  date: '2026-12-24'
+  by: Claude (agent)
+  what: Read from the Census Bureau bulk files on 2026-12-24.

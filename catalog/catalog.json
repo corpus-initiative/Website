@@ -807,6 +807,41 @@
       "citation": "U.S. Census Bureau. (2026). Sex by Age by Veteran Status for the Civilian Population 18 Years and Over, by Race (Tables C21001B-I), American Community Survey 5-Year Estimates 2020-2024, Utah counties. Retrieved 2026-12-19 via the Census Bureau Data API. Accessed via the Corpus Initiative, ID us-ut-census-acs5-c21001-race-2024."
     },
     {
+      "id": "us-ut-census-business-industries-by-year",
+      "title": "Utah business industries by race and Hispanic origin of the owner, year by year (Census ABS and NES-D, 2017-2024)",
+      "owner": "U.S. Census Bureau",
+      "layers": [
+        "economic"
+      ],
+      "groups": [
+        "hispanic-latino",
+        "american-indian-alaska-native",
+        "native-hawaiian-pacific-islander",
+        "black-african-american",
+        "asian"
+      ],
+      "region": "US-UT",
+      "place": "Utah",
+      "levels": [
+        "state",
+        "county",
+        "place"
+      ],
+      "time": "2017-2024",
+      "published": "2026",
+      "pulled": "2026-12-24",
+      "checked": "2026-12-24",
+      "license": "LicenseRef-US-Government-Public-Domain",
+      "license_url": "https://census.gov/data/developers/terms-of-service.html",
+      "redistribution": "allowed",
+      "mode": "mirror",
+      "status": "mirrored",
+      "source_url": "https://www.census.gov/programs-surveys/abs.html",
+      "page": "https://corpusinitiative.com/datasets/us/ut/census-business-industries-by-year/",
+      "path": "datasets/us/ut/census-business-industries-by-year",
+      "citation": "U.S. Census Bureau. Annual Business Survey, 2017 to 2024, and Nonemployer Statistics by Demographics, 2018 to 2024, Utah. Retrieved 2026-12-24 from the Census Bureau bulk files. Accessed via the Corpus Initiative, ID us-ut-census-business-industries-by-year."
+    },
+    {
       "id": "us-ut-census-business-owners-by-year",
       "title": "Utah business owners by race and Hispanic origin, year by year (Census ABS and NES-D, 2017-2024)",
       "owner": "U.S. Census Bureau",
@@ -2078,6 +2113,41 @@
       "citation": "U.S. Census Bureau. (2026). Sex by Age by Veteran Status for the Civilian Population 18 Years and Over, by Race (Tables C21001B-I), American Community Survey 5-Year Estimates 2020-2024, Arizona counties. Retrieved 2026-12-19 via the Census Bureau Data API. Accessed via the Corpus Initiative, ID us-az-census-acs5-c21001-race-2024."
     },
     {
+      "id": "us-az-census-business-industries-by-year",
+      "title": "Arizona business industries by race and Hispanic origin of the owner, year by year (Census ABS and NES-D, 2017-2024)",
+      "owner": "U.S. Census Bureau",
+      "layers": [
+        "economic"
+      ],
+      "groups": [
+        "hispanic-latino",
+        "american-indian-alaska-native",
+        "native-hawaiian-pacific-islander",
+        "black-african-american",
+        "asian"
+      ],
+      "region": "US-AZ",
+      "place": "Arizona",
+      "levels": [
+        "state",
+        "county",
+        "place"
+      ],
+      "time": "2017-2024",
+      "published": "2026",
+      "pulled": "2026-12-24",
+      "checked": "2026-12-24",
+      "license": "LicenseRef-US-Government-Public-Domain",
+      "license_url": "https://census.gov/data/developers/terms-of-service.html",
+      "redistribution": "allowed",
+      "mode": "mirror",
+      "status": "mirrored",
+      "source_url": "https://www.census.gov/programs-surveys/abs.html",
+      "page": "https://corpusinitiative.com/datasets/us/az/census-business-industries-by-year/",
+      "path": "datasets/us/az/census-business-industries-by-year",
+      "citation": "U.S. Census Bureau. Annual Business Survey, 2017 to 2024, and Nonemployer Statistics by Demographics, 2018 to 2024, Arizona. Retrieved 2026-12-24 from the Census Bureau bulk files. Accessed via the Corpus Initiative, ID us-az-census-business-industries-by-year."
+    },
+    {
       "id": "us-az-census-business-owners-by-year",
       "title": "Arizona business owners by race and Hispanic origin, year by year (Census ABS and NES-D, 2017-2024)",
       "owner": "U.S. Census Bureau",
@@ -3242,6 +3312,41 @@
       "page": "https://corpusinitiative.com/datasets/us/co/census-acs5-veterans-by-race-2024/",
       "path": "datasets/us/co/census-acs5-veterans-by-race-2024",
       "citation": "U.S. Census Bureau. (2026). Sex by Age by Veteran Status for the Civilian Population 18 Years and Over, by Race (Tables C21001B-I), American Community Survey 5-Year Estimates 2020-2024, Colorado counties. Retrieved 2026-12-19 via the Census Bureau Data API. Accessed via the Corpus Initiative, ID us-co-census-acs5-c21001-race-2024."
+    },
+    {
+      "id": "us-co-census-business-industries-by-year",
+      "title": "Colorado business industries by race and Hispanic origin of the owner, year by year (Census ABS and NES-D, 2017-2024)",
+      "owner": "U.S. Census Bureau",
+      "layers": [
+        "economic"
+      ],
+      "groups": [
+        "hispanic-latino",
+        "american-indian-alaska-native",
+        "native-hawaiian-pacific-islander",
+        "black-african-american",
+        "asian"
+      ],
+      "region": "US-CO",
+      "place": "Colorado",
+      "levels": [
+        "state",
+        "county",
+        "place"
+      ],
+      "time": "2017-2024",
+      "published": "2026",
+      "pulled": "2026-12-24",
+      "checked": "2026-12-24",
+      "license": "LicenseRef-US-Government-Public-Domain",
+      "license_url": "https://census.gov/data/developers/terms-of-service.html",
+      "redistribution": "allowed",
+      "mode": "mirror",
+      "status": "mirrored",
+      "source_url": "https://www.census.gov/programs-surveys/abs.html",
+      "page": "https://corpusinitiative.com/datasets/us/co/census-business-industries-by-year/",
+      "path": "datasets/us/co/census-business-industries-by-year",
+      "citation": "U.S. Census Bureau. Annual Business Survey, 2017 to 2024, and Nonemployer Statistics by Demographics, 2018 to 2024, Colorado. Retrieved 2026-12-24 from the Census Bureau bulk files. Accessed via the Corpus Initiative, ID us-co-census-business-industries-by-year."
     },
     {
       "id": "us-co-census-business-owners-by-year",
@@ -4410,6 +4515,41 @@
       "citation": "U.S. Census Bureau. (2026). Sex by Age by Veteran Status for the Civilian Population 18 Years and Over, by Race (Tables C21001B-I), American Community Survey 5-Year Estimates 2020-2024, Idaho counties. Retrieved 2026-12-19 via the Census Bureau Data API. Accessed via the Corpus Initiative, ID us-id-census-acs5-c21001-race-2024."
     },
     {
+      "id": "us-id-census-business-industries-by-year",
+      "title": "Idaho business industries by race and Hispanic origin of the owner, year by year (Census ABS and NES-D, 2017-2024)",
+      "owner": "U.S. Census Bureau",
+      "layers": [
+        "economic"
+      ],
+      "groups": [
+        "hispanic-latino",
+        "american-indian-alaska-native",
+        "native-hawaiian-pacific-islander",
+        "black-african-american",
+        "asian"
+      ],
+      "region": "US-ID",
+      "place": "Idaho",
+      "levels": [
+        "state",
+        "county",
+        "place"
+      ],
+      "time": "2017-2024",
+      "published": "2026",
+      "pulled": "2026-12-24",
+      "checked": "2026-12-24",
+      "license": "LicenseRef-US-Government-Public-Domain",
+      "license_url": "https://census.gov/data/developers/terms-of-service.html",
+      "redistribution": "allowed",
+      "mode": "mirror",
+      "status": "mirrored",
+      "source_url": "https://www.census.gov/programs-surveys/abs.html",
+      "page": "https://corpusinitiative.com/datasets/us/id/census-business-industries-by-year/",
+      "path": "datasets/us/id/census-business-industries-by-year",
+      "citation": "U.S. Census Bureau. Annual Business Survey, 2017 to 2024, and Nonemployer Statistics by Demographics, 2018 to 2024, Idaho. Retrieved 2026-12-24 from the Census Bureau bulk files. Accessed via the Corpus Initiative, ID us-id-census-business-industries-by-year."
+    },
+    {
       "id": "us-id-census-business-owners-by-year",
       "title": "Idaho business owners by race and Hispanic origin, year by year (Census ABS and NES-D, 2017-2024)",
       "owner": "U.S. Census Bureau",
@@ -5574,6 +5714,41 @@
       "page": "https://corpusinitiative.com/datasets/us/wy/census-acs5-veterans-by-race-2024/",
       "path": "datasets/us/wy/census-acs5-veterans-by-race-2024",
       "citation": "U.S. Census Bureau. (2026). Sex by Age by Veteran Status for the Civilian Population 18 Years and Over, by Race (Tables C21001B-I), American Community Survey 5-Year Estimates 2020-2024, Wyoming counties. Retrieved 2026-12-19 via the Census Bureau Data API. Accessed via the Corpus Initiative, ID us-wy-census-acs5-c21001-race-2024."
+    },
+    {
+      "id": "us-wy-census-business-industries-by-year",
+      "title": "Wyoming business industries by race and Hispanic origin of the owner, year by year (Census ABS and NES-D, 2017-2024)",
+      "owner": "U.S. Census Bureau",
+      "layers": [
+        "economic"
+      ],
+      "groups": [
+        "hispanic-latino",
+        "american-indian-alaska-native",
+        "native-hawaiian-pacific-islander",
+        "black-african-american",
+        "asian"
+      ],
+      "region": "US-WY",
+      "place": "Wyoming",
+      "levels": [
+        "state",
+        "county",
+        "place"
+      ],
+      "time": "2017-2024",
+      "published": "2026",
+      "pulled": "2026-12-24",
+      "checked": "2026-12-24",
+      "license": "LicenseRef-US-Government-Public-Domain",
+      "license_url": "https://census.gov/data/developers/terms-of-service.html",
+      "redistribution": "allowed",
+      "mode": "mirror",
+      "status": "mirrored",
+      "source_url": "https://www.census.gov/programs-surveys/abs.html",
+      "page": "https://corpusinitiative.com/datasets/us/wy/census-business-industries-by-year/",
+      "path": "datasets/us/wy/census-business-industries-by-year",
+      "citation": "U.S. Census Bureau. Annual Business Survey, 2017 to 2024, and Nonemployer Statistics by Demographics, 2018 to 2024, Wyoming. Retrieved 2026-12-24 from the Census Bureau bulk files. Accessed via the Corpus Initiative, ID us-wy-census-business-industries-by-year."
     },
     {
       "id": "us-wy-census-business-owners-by-year",

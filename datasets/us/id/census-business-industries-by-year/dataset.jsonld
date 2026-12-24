@@ -1,0 +1,67 @@
+{
+  "@context": {
+    "@vocab": "https://schema.org/",
+    "cr": "http://mlcommons.org/croissant/",
+    "dct": "http://purl.org/dc/terms/"
+  },
+  "@type": "Dataset",
+  "@id": "https://corpusinitiative.com/datasets/us/id/census-business-industries-by-year/",
+  "identifier": "us-id-census-business-industries-by-year",
+  "name": "Idaho business industries by race and Hispanic origin of the owner, year by year (Census ABS and NES-D, 2017-2024)",
+  "description": "Which industries Idaho businesses are in, for each community of owners, for every year the Census Bureau has published. For the state, its counties and its cities. Businesses with employees from 2017, businesses without employees from 2018.",
+  "url": "https://corpusinitiative.com/datasets/us/id/census-business-industries-by-year/",
+  "sameAs": "https://www.census.gov/programs-surveys/abs.html",
+  "isBasedOn": "https://www.census.gov/programs-surveys/abs.html",
+  "creator": {
+    "@type": "Organization",
+    "name": "U.S. Census Bureau",
+    "url": "https://www.census.gov/programs-surveys/abs.html"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "U.S. Census Bureau"
+  },
+  "provider": {
+    "@type": "Organization",
+    "name": "Corpus Initiative",
+    "url": "https://corpusinitiative.com"
+  },
+  "license": "https://census.gov/data/developers/terms-of-service.html",
+  "citation": "U.S. Census Bureau. Annual Business Survey, 2017 to 2024, and Nonemployer Statistics by Demographics, 2018 to 2024, Idaho. Retrieved 2026-12-24 from the Census Bureau bulk files. Accessed via the Corpus Initiative, ID us-id-census-business-industries-by-year.",
+  "creditText": "U.S. Census Bureau. Annual Business Survey, 2017 to 2024, and Nonemployer Statistics by Demographics, 2018 to 2024, Idaho. Retrieved 2026-12-24 from the Census Bureau bulk files. Accessed via the Corpus Initiative, ID us-id-census-business-industries-by-year.",
+  "keywords": [
+    "Idaho",
+    "business owners",
+    "industries",
+    "cities",
+    "Hispanic-owned businesses",
+    "Black-owned businesses",
+    "Native American-owned businesses",
+    "Asian-owned businesses",
+    "change over time",
+    "economic",
+    "hispanic-latino",
+    "american-indian-alaska-native",
+    "native-hawaiian-pacific-islander",
+    "black-african-american",
+    "asian"
+  ],
+  "spatialCoverage": {
+    "@type": "Place",
+    "name": "Idaho",
+    "identifier": "US-ID"
+  },
+  "temporalCoverage": "2017/2024",
+  "datePublished": "2026",
+  "dateModified": "2026-12-24",
+  "isAccessibleForFree": true,
+  "dct:conformsTo": "http://mlcommons.org/croissant/1.0",
+  "cr:citeAs": "U.S. Census Bureau. Annual Business Survey, 2017 to 2024, and Nonemployer Statistics by Demographics, 2018 to 2024, Idaho. Retrieved 2026-12-24 from the Census Bureau bulk files. Accessed via the Corpus Initiative, ID us-id-census-business-industries-by-year.",
+  "distribution": [
+    {
+      "@type": "DataDownload",
+      "contentUrl": "https://corpusinitiative.com/datasets/us/id/census-business-industries-by-year/data/industries_by_year.csv",
+      "encodingFormat": "text/csv"
+    }
+  ]
+}

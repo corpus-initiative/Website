@@ -1,0 +1,11 @@
+{
+  "retrieved": "2026-12-24",
+  "source_request": "https://www2.census.gov/programs-surveys/abs/data/2017/AB1700CSA01.zip | https://www2.census.gov/programs-surveys/abs/data/2018/AB1800CSA01.zip | https://www2.census.gov/programs-surveys/abs/data/2019/AB1900CSA01.zip | https://www2.census.gov/programs-surveys/abs/data/2020/AB2000CSA01.zip | https://www2.census.gov/programs-surveys/abs/data/2021/AB2100CSA01.zip | https://www2.census.gov/programs-surveys/abs/data/2022/AB2200CSA01.zip | https://www2.census.gov/programs-surveys/abs/data/2023/AB2300CSA01.zip | https://www2.census.gov/programs-surveys/abs/data/2024/AB2400CSA01.zip | https://www2.census.gov/programs-surveys/abs/data/2018/AB1800NESD01.zip | https://www2.census.gov/programs-surveys/abs/data/2019/AB1900NESD01.zip | https://www2.census.gov/programs-surveys/abs/data/2020/AB2000NESD01.zip | https://www2.census.gov/programs-surveys/abs/data/2021/AB2100NESD01.zip | https://www2.census.gov/programs-surveys/abs/data/2022/AB2200NESD01.zip | https://www2.census.gov/programs-surveys/abs/data/2023/AB2300NESD01.zip | https://www2.census.gov/programs-surveys/abs/data/2024/AB2400NESD01.zip",
+  "files": [
+    {
+      "path": "data/industries_by_year.csv",
+      "sha256": "ad7e0415175079a7e5114fca52890e2a5f45f47aab470d7b4bc487f091fffa30",
+      "bytes": 8422131
+    }
+  ]
+}

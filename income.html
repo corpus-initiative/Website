@@ -14,7 +14,7 @@
 <meta property="og:image" content="https://corpusinitiative.com/charts/income/share.jpg?v=a60937a7"><meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Roboto:wght@400;500;700&display=swap">
-<link rel="stylesheet" href="assets/site.css?v=5ef20770">
+<link rel="stylesheet" href="assets/site.css?v=4b282075">
 <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
 <link rel="alternate" type="text/plain" href="llms.txt" title="llms.txt">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "In 35 Mountain West cities and towns, Hispanic, Asian, Black or Native American households out-earn their state", "description": "Where a community’s typical household income is clearly above its state’s, in Arizona, Colorado, Idaho and Utah, with the state averages alongside.", "url": "https://corpusinitiative.com/income", "image": "https://corpusinitiative.com/charts/income/share.jpg", "publisher": {"@type": "Organization", "name": "Corpus Initiative", "url": "https://corpusinitiative.com/"}}</script>
@@ -62,6 +62,11 @@
   @media(max-width:900px){.minis,.rise{grid-template-columns:repeat(2,minmax(0,1fr))}}
   @media(max-width:800px){header,.read{grid-template-columns:minmax(0,1fr)}}
 }
+html.poster .chart #fig span{font-size:22px;line-height:1.3}html.poster .chart #fig .nm{font-size:19.5px;line-height:1.1;grid-template-columns:222px 158px 90px 66px}
+html.poster .chart #fig .big b.s{font-size:44px}
+html.poster .chart #fig .minis{position:absolute;right:0;top:0;width:340px;margin:0;grid-template-columns:minmax(0,1fr);gap:10px}
+html.poster .chart .mini{padding:0;margin:0;border:0}html.poster .chart .mini .t{font-size:24px;min-height:0;line-height:1.2}html.poster .chart .mini .p{font-size:36px}html.poster .chart #fig .mini span{position:static;font-size:22px}
+html.poster .chart .rise{display:none}html.poster .chart h1{font-size:70px}html.poster .chart #m-C .t{font-size:21px;white-space:nowrap}html.poster .chart #fig .typ{line-height:1.2;text-shadow:0 0 5px var(--bg),0 0 5px var(--bg)}
 </style>
 <div class="chart">
 <div class="in" id="poster">
@@ -79,15 +84,15 @@ https://corpusinitiative.com/income" href="https://www.linkedin.com/sharing/shar
 <p><b>44 of 212</b>local communities with enough data to test are clearly ahead of their state. The rest are not, or are too close to call</p>
 </div>
 <div class="read">
-<p><b>Rising strands.</b> One community in one city, such as Hispanic households in Riverton. They end at how far its typical income is above the state’s. One strand is 20 households.</p>
-<p><b>Gray strands.</b> The same communities across their whole state. These averages are still below the line. Asian households are above it in all four states.</p>
-<p><b>A white dot.</b> This community also clearly out-earns the typical household in its own city, not only the state’s.</p>
+<p><b>Rising strands.</b> <span class="web-only">One community in one city, such as Hispanic households in Riverton. They end at how far its typical income is above the state’s. One strand is 20 households.</span><span class="poster-only">One community in one city. They end at how far its typical income is above the state’s. One strand is 20 households.</span></p>
+<p><b>Gray strands.</b> <span class="web-only">The same communities across their whole state. These averages are still below the line. Asian households are above it in all four states.</span><span class="poster-only">The same communities across their whole state, still below the line. Asian households are above it in all four states.</span></p>
+<p><b>A white dot.</b> <span class="web-only">This community also clearly out-earns the typical household in its own city, not only the state’s.</span><span class="poster-only">This community also clearly out-earns its own city’s typical household. That is true of 11 of the 44.</span></p>
 </div>
-<p class="credit">Typical means median household income, in 2024 dollars. Clearly means at 99% confidence. Drawn where a community has at least 1,000 residents and 200 households in a city or town. No Pacific Islander community had enough data in any one city to test, and none of the six tested in Wyoming was clearly ahead, so neither is drawn. Source: U.S. Census Bureau, American Community Survey 2020–2024 and 2010–2014, tables B19013, B25003 and B03002; inflation from the Bureau of Labor Statistics. This product uses the Census Bureau Data API but is not endorsed or certified by the Census Bureau. Chart: Corpus Initiative.</p>
+<p class="credit">Typical means median household income, in 2024 dollars. Clearly means at 99% confidence. Drawn where a community has at least 1,000 residents and 200 households in a city or town<span class="poster-only">: 212 communities were tested and 44 are clearly ahead of their state. The rest are not, or are too close to call</span>. No Pacific Islander community had enough data in any one city to test, and none of the six tested in Wyoming was clearly ahead, so neither is drawn. Source: U.S. Census Bureau, American Community Survey 2020–2024 and 2010–2014, tables B19013, B25003 and B03002; inflation from the Bureau of Labor Statistics. This product uses the Census Bureau Data API but is not endorsed or certified by the Census Bureau. Chart: Corpus Initiative.</p>
 </div>
 <div class="ask"><div class="in">
 <div><h2>Help us show what this chart can’t</h2>
-<p>This chart can’t show Pacific Islander households, because no single city had enough survey answers to test. If your organization holds data that would help, share it. You keep ownership, and we credit you by name everywhere it goes.</p>
+<p>This chart can’t show Pacific Islander households, because no single city had enough survey answers to test. If your organization holds data that would help, share it. You keep ownership, and we credit you by name<span class="web-only"> everywhere it goes</span>.</p>
 <p class="poster-only address">corpusinitiative.com/income</p>
 <div class="actions web-only"><a class="btn primary" href="share.html">Share your data</a><a class="btn ghost" href="charts/income/poster.pdf">Get the poster (PDF)</a></div></div>
 <div class="poster-only scan"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 33 33" class="segno"><path class="qrline" stroke="#16283a" d="M0 0.5h7m1 0h1m2 0h1m1 0h1m3 0h3m1 0h1m1 0h1m2 0h7m-33 1h1m5 0h1m1 0h3m1 0h2m4 0h2m2 0h3m1 0h1m5 0h1m-33 1h1m1 0h3m1 0h1m1 0h1m1 0h2m3 0h1m1 0h2m2 0h2m3 0h1m1 0h3m1 0h1m-33 1h1m1 0h3m1 0h1m1 0h1m1 0h4m3 0h7m2 0h1m1 0h3m1 0h1m-33 1h1m1 0h3m1 0h1m1 0h1m1 0h1m2 0h1m1 0h1m1 0h2m1 0h1m1 0h1m1 0h1m1 0h1m1 0h3m1 0h1m-33 1h1m5 0h1m2 0h2m1 0h1m1 0h4m1 0h2m2 0h1m2 0h1m5 0h1m-33 1h7m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h7m-25 1h1m1 0h2m1 0h1m2 0h4m1 0h3m-23 1h2m1 0h1m1 0h2m2 0h1m5 0h2m3 0h1m4 0h1m1 0h5m-33 1h1m3 0h1m3 0h1m1 0h1m1 0h2m1 0h1m1 0h2m1 0h2m2 0h4m3 0h2m-27 1h2m1 0h1m6 0h1m1 0h1m3 0h1m1 0h2m1 0h1m2 0h3m-31 1h2m3 0h2m1 0h1m1 0h1m1 0h1m1 0h4m1 0h3m1 0h2m1 0h1m2 0h2m-33 1h1m4 0h4m1 0h1m2 0h1m1 0h2m1 0h1m1 0h1m1 0h1m1 0h3m2 0h1m1 0h1m-29 1h2m3 0h1m2 0h1m2 0h2m2 0h3m1 0h2m1 0h2m2 0h1m2 0h1m-33 1h2m4 0h2m2 0h2m1 0h2m2 0h1m1 0h2m1 0h1m2 0h1m1 0h3m1 0h2m-33 1h1m1 0h2m1 0h1m1 0h2m5 0h1m1 0h1m3 0h5m1 0h3m2 0h1m-30 1h1m1 0h1m1 0h4m1 0h1m1 0h2m1 0h6m3 0h2m-26 1h1m1 0h3m1 0h1m1 0h1m3 0h2m5 0h1m3 0h4m3 0h2m-32 1h2m3 0h1m1 0h2m5 0h1m2 0h1m2 0h1m2 0h1m1 0h1m3 0h1m1 0h1m-33 1h2m3 0h1m2 0h1m1 0h2m1 0h5m1 0h1m6 0h3m-29 1h2m3 0h3m1 0h2m1 0h1m2 0h1m3 0h1m4 0h3m2 0h1m1 0h2m-31 1h3m2 0h1m1 0h1m4 0h4m1 0h1m4 0h3m3 0h3m-33 1h1m4 0h2m1 0h1m4 0h3m1 0h2m2 0h1m4 0h2m1 0h1m1 0h2m-32 1h1m1 0h1m3 0h1m1 0h4m3 0h1m1 0h2m1 0h1m1 0h2m1 0h1m1 0h1m3 0h1m-33 1h1m2 0h1m1 0h2m1 0h1m1 0h6m4 0h2m1 0h6m3 0h1m-25 1h1m4 0h2m1 0h1m3 0h2m2 0h1m3 0h2m1 0h2m-33 1h7m1 0h2m1 0h3m1 0h1m1 0h2m1 0h1m1 0h3m1 0h1m1 0h1m1 0h3m-33 1h1m5 0h1m2 0h2m5 0h2m1 0h4m1 0h1m3 0h1m2 0h2m-33 1h1m1 0h3m1 0h1m1 0h2m1 0h2m1 0h2m4 0h1m1 0h1m1 0h6m1 0h2m-33 1h1m1 0h3m1 0h1m2 0h2m1 0h3m1 0h5m1 0h1m1 0h1m3 0h1m1 0h3m-33 1h1m1 0h3m1 0h1m1 0h2m1 0h3m1 0h3m1 0h2m1 0h2m4 0h3m1 0h1m-33 1h1m5 0h1m1 0h1m1 0h1m4 0h1m1 0h1m2 0h5m1 0h1m1 0h2m1 0h1m-32 1h7m4 0h1m3 0h5m1 0h1m1 0h3m2 0h1m2 0h2"/></svg><p>Scan to see the figures and share your data</p></div>
@@ -148,24 +153,25 @@ const add=(cls,x,yy,html)=>{const e=document.createElement("span");e.className=c
 // moves labels apart so each has its own line, inside a and b
 function spread(p,gap,a,b){for(let i=0;i<p.length;i++)p[i]=Math.max(p[i],a+i*gap,i?p[i-1]+gap:a);for(let i=p.length-1;i>=0;i--)p[i]=Math.min(p[i],b-(p.length-1-i)*gap,i<p.length-1?p[i+1]-gap:b);return p}
 function draw(){
-  W=fig.clientWidth;small=W<860;fig.parentNode.classList.toggle("small",small);dpr=Math.min(2,devicePixelRatio||1);H=small?1120:1200;
-  cv.width=W*dpr;cv.height=H*dpr;cv.style.height=H+"px";fig.querySelectorAll("span").forEach(e=>e.remove());
-  const g=cv.getContext("2d");g.scale(dpr,dpr);X0=small?6:8;X1=small?W*.3:W*.47;y=scale(4,H-6,HI,LO);const y0=y(0),wins=WIN.filter(on),avg=AVG.filter(on);
+  const print=document.documentElement.classList.contains("poster");if(print)fig.append($("minis")); // on the poster the four small charts stand beside the list
+  W=fig.clientWidth;small=W<860;fig.parentNode.classList.toggle("small",small);dpr=Math.min(2,devicePixelRatio||1);H=print?1184:small?1120:1200;
+  cv.width=W*dpr;cv.height=H*dpr;cv.style.height=H+"px";fig.querySelectorAll(":scope>span").forEach(e=>e.remove());
+  const g=cv.getContext("2d");g.scale(dpr,dpr);X0=small?6:8;X1=small?W*.3:W*(print?.35:.47);y=scale(4,H-6,HI,LO);const y0=y(0),wins=WIN.filter(on),avg=AVG.filter(on);
   fan(g,AVG.filter(o=>!on(o)),X0,X1,y,()=>14,3,.05,.8);fan(g,WIN.filter(o=>!on(o)),X0,X1,y,o=>Math.ceil(o.hh/UNIT/4),9,.05,.7);
   fan(g,avg,X0,X1,y,()=>26,3,.5,.8);fan(g,wins,X0,X1,y,o=>Math.round(o.hh/UNIT),9,.36,.75);
   g.strokeStyle="rgba(242,201,160,.8)";g.lineWidth=1.5;g.setLineDash([6,4]);g.beginPath();g.moveTo(X0,y0);g.lineTo(W,y0);g.stroke();g.setLineDash([]);
   g.fillStyle="#fff";g.beginPath();g.arc(X0,y0,5,0,7);g.fill();
   const label=(o,p,x)=>{g.strokeStyle="rgba(169,190,208,.55)";g.lineWidth=1;g.beginPath();g.moveTo(X1+4,y(o.pct));g.lineTo(x-5,p);g.stroke();
     const c=o.avg?"":` style="color:${INK[o.g]}"`,e=add("nm"+(o.avg?" avg":""),x,p,`<b${o.top?' class="top"':""}>${o.avg?"All of "+o.p:o.p+(small?"":", "+o.s)}${small?` <u${c}>${o.avg?"":o.s+" "}${SHORT[o.g]}</u>`:""}</b><i${c}>${SHORT[o.g]}</i><b>${usd(o.v)}</b><em>${pc(o.pct)}</em>`)};
-  const lx=X1+(small?18:34),gap=small?17.4:18.2;
-  const a=spread(wins.map(o=>y(o.pct)),gap,9,y0-(small?16:20));wins.forEach((o,i)=>label(o,a[i],lx));
+  const lx=X1+(small?18:34),gap=print?20.7:small?17.4:18.2;
+  const a=spread(wins.map(o=>y(o.pct)),gap,9,y0-(small?16:print?14:20));wins.forEach((o,i)=>label(o,a[i],lx));
   avg.sort((p,q)=>q.pct-p.pct);const b=spread(avg.map(o=>y(o.pct)),gap,y0+(small?46:20),H-10);avg.forEach((o,i)=>label(o,b[i],lx));
   const line=st?`<b>${usd(D.typical[st])}</b><br>the typical ${FULL[st]} household`:"<b>0%</b><br>the typical household<br>in each state";
   if(small)add("",lx,y0+4,st?line:"<b>The typical household in each state</b>").style.fontSize="12px";
-  else{add("",0,y0+16,line);
-    const x=lx+412,box=(top,h,t)=>{const e=add("big",x,0,`<b${top?"":' class="s"'}>${h}</b>${t}`);e.style.width=W-x+"px";e.style.top=(top?y0-e.offsetHeight-22:y0+22)+"px"};
+  else{add("typ",0,y0+(print?26:16),print?"<b>0%</b><br>the typical<br>household in<br>each state":line);
+    const x=print?W-340:lx+412,box=(top,h,t)=>{const e=add("big",x,0,`<b${top?"":' class="s"'}>${h}</b>${t}`);e.style.width=W-x+"px";e.style.top=(top?y0-e.offsetHeight-22:y0+22)+"px"};
     const who=(sel?SHORT[sel]+" ":"local ")+(wins.length==1?"community":"communities");
-    box(1,wins.length,`${who}${st?" in "+FULL[st]:""} clearly out-earn${wins.length==1?"s":""} the state’s typical household`);
+    if(!print)box(1,wins.length,`${who}${st?" in "+FULL[st]:""} clearly out-earn${wins.length==1?"s":""} the state’s typical household`);
     if(avg.length)box(0,"The gap",`The same communities, taken across the whole state, are still below the line`)}
   tip=add("tip",0,0,"")}
 const press=()=>{for(const k of D.fan)$("m-"+k).setAttribute("aria-pressed",k==sel);document.querySelectorAll("#pick button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.s==st));draw()};
@@ -173,7 +179,7 @@ $("pick").innerHTML=["",...STATES].map(s=>`<button type="button" data-s="${s}" a
 $("pick").onclick=e=>{const b=e.target.closest("button");if(!b)return;st=b.dataset.s;if(!WIN.some(on))sel="";press()};
 $("minis").innerHTML=[...D.fan].map(g=>`<button class="mini" id="m-${g}" type="button" aria-pressed="false"><b class="t">${D.names[g]}</b><canvas aria-hidden="true"></canvas><b class="p">${D.total.by_group[g]} wins</b><span>out of ${D.total.tested_by_group[g]} cities and towns tested</span></button>`).join("");
 for(const g of D.fan)$("m-"+g).onclick=()=>{sel=sel==g?"":g;if(!WIN.some(on))st="";press();fig.scrollIntoView({behavior:"smooth",block:"nearest"})};
-function minis(){for(const k of D.fan){const c=$("m-"+k).querySelector("canvas"),w=c.clientWidth,h=Math.round(Math.max(120,w*.6));c.width=w*dpr;c.height=h*dpr;c.style.height=h+"px";const g=c.getContext("2d");g.scale(dpr,dpr);
+function minis(){for(const k of D.fan){const c=$("m-"+k).querySelector("canvas"),w=c.clientWidth,h=document.documentElement.classList.contains("poster")?112:Math.round(Math.max(120,w*.6));c.width=w*dpr;c.height=h*dpr;c.style.height=h+"px";const g=c.getContext("2d");g.scale(dpr,dpr);
   const l=WIN.filter(o=>o.g==k),t=l.reduce((s,o)=>s+o.hh,0),yy=scale(2,h-2,HI,LO);
   g.strokeStyle="rgba(242,201,160,.55)";g.setLineDash([4,3]);g.beginPath();g.moveTo(4,yy(0));g.lineTo(w,yy(0));g.stroke();g.setLineDash([]);
   fan(g,AVG.filter(o=>o.g==k),4,w-2,yy,()=>14,3,.5,.7);fan(g,l,4,w-2,yy,o=>Math.max(6,Math.round(o.hh/t*420)),40,.42,.7);g.fillStyle="#fff";g.beginPath();g.arc(4,yy(0),3,0,7);g.fill()}}

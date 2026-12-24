@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Utah home loan ribbons · Corpus Initiative</title>
+
+<meta name="description" content="Hispanic applicants filed 13% of Utah’s home loan applications and got 25% of the denials. Who applied for a loan to buy a home in Utah in 2025, who got one and who was turned down.">
+<link rel="canonical" href="https://corpusinitiative.com/home-loans">
+<meta property="og:title" content="Utah home loan ribbons · Corpus Initiative">
+<meta property="og:description" content="Hispanic applicants filed 13% of Utah’s home loan applications and got 25% of the denials. Who applied for a loan to buy a home in Utah in 2025, who got one and who was turned down.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://corpusinitiative.com/charts/home-loans/share.jpg"><meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Roboto:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="assets/site.css?v=57c30be3">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="alternate" type="text/plain" href="llms.txt" title="llms.txt">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Hispanic applicants filed 13% of Utah’s home loan applications and got 25% of the denials", "description": "Who applied for a loan to buy a home in Utah in 2025, who got one and who was turned down.", "url": "https://corpusinitiative.com/home-loans", "image": "https://corpusinitiative.com/charts/home-loans/share.jpg", "publisher": {"@type": "Organization", "name": "Corpus Initiative", "url": "https://corpusinitiative.com/"}}</script>
+</head>
+<body>
+<header class="top"><div class="wrap">
+<a class="brand" href="index.html"><svg class="wm" viewBox="595 50 835 490" style="height:84px;width:auto" role="img" aria-label="Corpus Initiative"><text transform="translate(608.3 273.7)" fill="var(--logo-ink)" style="font:262.2px 'Instrument Serif',Georgia,serif"><tspan x="0" y="0">Corpus</tspan><tspan x="0" y="207.8">Initiative</tspan></text></svg></a>
+<nav class="main" aria-label="Main"><a href="about.html">About</a><a href="data.html">Data</a><a href="charts.html">Charts</a><a href="sources.html">Sources</a><a href="people.html">People</a><a class="btn primary" href="share.html">Share your data</a></nav>
+</div></header>
+<main>
+<style>
+.chart{
+  &{color-scheme:dark;--bg:#0A1524;--ink:#E6F0FA;--soft:#A9BED0;--line:#2F4E66;--sand:#F2C9A0}
+  h1,h2{font-family:"Instrument Serif",Georgia,serif;font-weight:400;line-height:1.05;margin:0;text-wrap:balance}
+  h1{font-size:clamp(36px,5vw,68px);max-width:21ch}h2{font-size:32px;margin-bottom:14px}
+  header{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:20px 56px;align-items:end}
+  header p{margin:0;color:var(--soft);font-size:17px;max-width:52ch}
+  .scroll{overflow-x:auto}.hint{display:none;color:var(--soft);margin:20px 0 0;font-size:14px}
+  #fig{position:relative;min-width:980px;margin-top:36px}canvas{display:block;width:100%}
+  #fig span{position:absolute;font-size:14px;line-height:1.35;color:var(--soft);pointer-events:none}
+  #fig b,.mini b{color:var(--ink);font-weight:500}
+  #fig .nm{transform:translateY(-50%);white-space:nowrap}#fig .l{text-align:right}
+  #fig .big b{display:block;font-size:clamp(34px,3.4vw,48px);line-height:1.1}
+  #fig .out b{display:block;font-size:20px;line-height:1.25}
+  #fig .hd{font-size:15px;white-space:nowrap}
+  #fig .tip{background:#13273b;border:1px solid var(--line);border-radius:8px;padding:8px 12px;z-index:2;width:250px;display:none}
+  .minis{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:20px;margin:18px 0 0}
+  .lead{margin:44px 0 0;font-size:17px}
+  .mini{display:flex;flex-direction:column;background:none;border:1px solid transparent;border-radius:10px;padding:8px;margin:-8px;color:var(--soft);font:14px/1.4 Roboto,system-ui,sans-serif;text-align:left;cursor:pointer}
+  .mini:hover{border-color:var(--line)}.mini[aria-pressed=true]{border-color:var(--sand)}.mini:focus-visible{outline:2px solid var(--sand)}
+  .mini b{display:block}.mini .p{font-size:32px;line-height:1.15;margin-top:4px}.mini .t{min-height:2.8em;font-size:15px;line-height:1.35}
+  .read{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px 48px;border-top:1px solid var(--line);padding-top:24px;margin-top:32px}
+  .read p{margin:0;color:var(--soft)}.read b{color:var(--ink);font-weight:500}
+  .credit{color:var(--soft);font-size:13px;margin:24px 0 0}section{margin-top:56px}
+  table{border-collapse:collapse;width:100%;min-width:860px;font-size:15px}th,td{text-align:right;padding:10px 0 10px 18px;border-bottom:1px solid #1d3346;vertical-align:bottom;font-variant-numeric:tabular-nums}
+  th{font-weight:500;color:var(--soft);line-height:1.3}th:first-child{text-align:left;padding-left:0;position:sticky;left:0;background:var(--bg)}tbody th{color:var(--ink)}
+  .notes{color:var(--soft);font-size:15px}.notes ul{columns:2 380px;column-gap:56px;margin:0;padding-left:20px}.notes li{break-inside:avoid;margin-bottom:8px}
+  @media(max-width:1010px){.hint{display:block}}
+  @media(max-width:1000px){.minis{grid-template-columns:repeat(3,minmax(0,1fr))}}
+  @media(max-width:800px){header,.read{grid-template-columns:minmax(0,1fr)}}
+  @media(max-width:560px){.minis{grid-template-columns:repeat(2,minmax(0,1fr))}#tbl th:first-child{width:36vw}}
+}
+</style>
+<div class="chart">
+<div class="in" id="poster">
+<header><h1>Hispanic applicants filed 13% of Utah’s home loan applications and got 25% of the denials</h1>
+<p>Lenders decided 41,659 applications to buy a home in Utah in 2025. Follow the coral ribbon. It is narrow going in and nearly twice as wide among the denials. Hispanic applicants were turned down 15.5% of the time, White applicants 6.8%.</p><div class="poster-only mark"><svg class="wm" viewBox="595 50 835 490" style="height:104px;width:auto" role="img" aria-label="Corpus Initiative"><text transform="translate(608.3 273.7)" fill="var(--logo-ink)" style="font:262.2px 'Instrument Serif',Georgia,serif"><tspan x="0" y="0">Corpus</tspan><tspan x="0" y="207.8">Initiative</tspan></text></svg></div></header>
+<p class="hint">Swipe the chart sideways to see all of it.</p>
+<div class="scroll" tabindex="0" aria-label="Chart, scrolls sideways on small screens"><div id="fig"><canvas id="c" role="img" aria-label="Ribbons run from eight groups of applicants to three outcomes. The denials are then enlarged to show each group’s share. Hispanic applicants are 13% of applications and 25% of denials; White applicants are 64% and 52%. All values are in the table below."></canvas></div></div>
+<p class="lead">Out of every 100 applicants, how many were denied</p>
+<div class="minis" id="minis" role="group" aria-label="Pick a community to follow it in the large chart"></div>
+<div class="read">
+<p><b>The ribbons.</b> A ribbon’s width is its number of applications. On the right, the denials are enlarged 12 times, so the two outer columns are the same height and their shares can be compared.</p>
+<p><b>Part of the gap is the kind of home.</b> Loans for manufactured homes were denied 48% of the time, and Hispanic and Native American applicants seek them more often. Without them, denial rates are 10.4% for Hispanic, 7.4% for Native American and 5.6% for White applicants.</p>
+<p><b>What it does not show.</b> Who was denied, not whether the decision was fair. These figures do not account for income, debt or credit history.</p>
+</div>
+<p class="credit">First mortgages to buy a home of one to four units that the buyer will live in, decided in 2025. Withdrawn and incomplete applications are not included. Small charts round to whole people. Source: Federal Financial Institutions Examination Council, Home Mortgage Disclosure Act (HMDA) Public Data, Utah, 2025, retrieved December 22, 2026. Totals added up by the Corpus Initiative.</p>
+</div>
+<div class="ask"><div class="in">
+<div><h2>Help us show what this chart can’t</h2>
+<p>Race or ethnicity is missing from 12% of the applications in this chart. If your organization holds data that would help, share it. You keep ownership, and we credit you by name everywhere it goes.</p>
+<p class="poster-only address">corpusinitiative.com/home-loans</p>
+<div class="actions web-only"><a class="btn primary" href="share.html">Share your data</a><a class="btn ghost" href="charts/home-loans/poster.pdf">Get the poster (PDF)</a></div></div>
+<div class="poster-only scan"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 33 33" class="segno"><path class="qrline" stroke="#16283a" d="M0 0.5h7m3 0h5m2 0h7m2 0h7m-33 1h1m5 0h1m1 0h2m2 0h2m4 0h1m1 0h1m2 0h2m1 0h1m5 0h1m-33 1h1m1 0h3m1 0h1m1 0h1m1 0h1m6 0h1m1 0h2m3 0h1m1 0h1m1 0h3m1 0h1m-33 1h1m1 0h3m1 0h1m3 0h3m2 0h2m3 0h1m1 0h1m1 0h1m1 0h1m1 0h3m1 0h1m-33 1h1m1 0h3m1 0h1m2 0h2m1 0h2m1 0h1m4 0h1m3 0h1m1 0h1m1 0h3m1 0h1m-33 1h1m5 0h1m3 0h1m1 0h1m2 0h2m2 0h4m1 0h1m1 0h1m5 0h1m-33 1h7m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h7m-24 1h2m2 0h3m1 0h2m1 0h1m1 0h1m1 0h1m-24 1h3m1 0h2m7 0h1m2 0h5m1 0h2m5 0h2m-31 1h1m2 0h2m1 0h3m1 0h1m1 0h1m1 0h1m3 0h2m2 0h1m2 0h2m1 0h2m1 0h1m-32 1h1m1 0h1m2 0h1m1 0h1m4 0h1m3 0h1m3 0h3m1 0h1m1 0h3m1 0h2m-33 1h1m1 0h1m1 0h2m3 0h4m3 0h1m1 0h2m2 0h1m3 0h2m1 0h1m1 0h2m-33 1h1m1 0h2m2 0h5m2 0h1m2 0h1m1 0h1m3 0h1m1 0h2m1 0h3m1 0h2m-33 1h2m1 0h3m1 0h2m2 0h3m1 0h1m2 0h1m2 0h2m1 0h1m2 0h1m1 0h1m1 0h1m-32 1h2m2 0h7m2 0h1m3 0h1m4 0h1m3 0h1m1 0h3m-30 1h1m1 0h2m5 0h1m1 0h2m3 0h1m1 0h4m2 0h6m-31 1h3m3 0h1m1 0h1m4 0h1m2 0h1m1 0h5m1 0h3m1 0h3m-31 1h3m2 0h1m1 0h4m1 0h6m2 0h1m1 0h5m1 0h2m1 0h2m-29 1h1m1 0h1m1 0h1m6 0h4m1 0h1m3 0h5m1 0h1m-31 1h3m1 0h1m3 0h6m6 0h1m1 0h1m2 0h2m1 0h1m2 0h2m-31 1h1m3 0h1m2 0h5m2 0h1m3 0h1m1 0h1m6 0h2m-31 1h3m5 0h1m5 0h2m1 0h1m5 0h1m2 0h1m2 0h1m2 0h1m-30 1h4m3 0h1m1 0h2m1 0h1m2 0h1m2 0h4m1 0h3m1 0h3m-32 1h1m5 0h1m2 0h2m1 0h1m1 0h1m3 0h1m2 0h1m1 0h1m1 0h2m1 0h1m2 0h1m-33 1h1m2 0h2m1 0h1m1 0h5m4 0h2m3 0h7m2 0h1m-24 1h6m1 0h2m2 0h1m4 0h1m3 0h2m-30 1h7m2 0h3m1 0h1m1 0h1m2 0h2m2 0h3m1 0h1m1 0h1m-29 1h1m5 0h1m1 0h2m4 0h1m2 0h1m2 0h2m1 0h2m3 0h3m1 0h1m-33 1h1m1 0h3m1 0h1m3 0h3m7 0h1m2 0h6m1 0h3m-33 1h1m1 0h3m1 0h1m1 0h3m1 0h1m2 0h10m2 0h1m1 0h4m-33 1h1m1 0h3m1 0h1m1 0h2m3 0h2m3 0h2m1 0h1m1 0h1m2 0h2m1 0h2m-31 1h1m5 0h1m1 0h3m2 0h1m5 0h1m2 0h8m2 0h1m-33 1h7m4 0h4m1 0h2m2 0h2m6 0h1m1 0h1"/></svg><p>Scan to see the figures and share your data</p></div>
+</div></div>
+<div class="in below">
+<section><h2>The numbers behind the ribbons</h2>
+<div class="scroll" id="tbl" tabindex="0" aria-label="Table, scrolls sideways"><table><thead><tr><th scope="col">Applicants</th><th scope="col">Applications decided</th><th scope="col">Loan made</th><th scope="col">Approved, but no loan made</th><th scope="col">Denied</th><th scope="col">Denial rate</th><th scope="col">Denial rate without manufactured homes</th></tr></thead><tbody id="tb"></tbody></table></div></section>
+<section class="notes"><h2>What to know before quoting it</h2><ul>
+<li>Say “applications”, not “people”. One person can apply more than once, and a couple can file one application together.</li>
+<li>“Approved, but no loan made” means the lender said yes and the applicant did not take the loan. It happened at about the same rate for Hispanic applicants (4.0%) and White applicants (4.1%).</li>
+<li>Manufactured homes were 10.4% of Hispanic applications, 3.5% of White applications and 22.8% of Native American applications. Without them, Hispanic applicants made up 13% of applications and 20% of denials.</li>
+<li>Some groups are small. The Native American rate rests on 158 applications and 31 denials, so it can move a lot from one year to the next.</li>
+<li>The reason lenders listed first most often was too much debt for the applicant’s income: 41% of Hispanic denials and 38% of White denials.</li>
+<li>Race or ethnicity was not reported on 4,813 applications, 12% of the total. They have their own ribbon.</li>
+<li>Hispanic or Latino applicants are counted once, whatever their race. Every other group is not Hispanic.</li>
+<li>“More than one race or ethnicity” joins couples of different backgrounds with multiracial applicants.</li>
+</ul></section>
+</div>
+</div>
+<script>{
+const D=[{"id":"w","name":"White","full":"White, not Hispanic","color":"#3F7FB5","n":26621,"made":23730,"denied":1810,"other":1081,"site":[1438,25701]},{"id":"u","name":"Not reported","full":"Race or ethnicity not reported","color":"#5B7186","n":4813,"made":4113,"denied":453,"other":247,"site":[334,4561]},{"id":"m","name":"More than one","full":"More than one race or ethnicity","color":"#7E93C9","n":2972,"made":2638,"denied":213,"other":121,"site":null},{"id":"a","name":"Asian","full":"Asian","color":"#8CC3EE","n":1029,"made":896,"denied":87,"other":46,"site":[82,1019]},{"id":"p","name":"Pacific Islander","full":"Native Hawaiian or Other Pacific Islander","color":"#7FC9BE","n":247,"made":211,"denied":29,"other":7,"site":[29,244]},{"id":"b","name":"Black","full":"Black or African American","color":"#E3C567","n":245,"made":216,"denied":22,"other":7,"site":[16,235]},{"id":"n","name":"Native American","full":"American Indian or Alaska Native","color":"#F2A98A","n":158,"made":119,"denied":31,"other":8,"site":[9,122]},{"id":"h","name":"Hispanic","full":"Hispanic or Latino","color":"#F26B5B","n":5574,"made":4484,"denied":866,"other":224,"site":[517,4993]}];
+const $=i=>document.getElementById(i),fig=$("fig"),cv=$("c"),num=n=>n.toLocaleString("en-US"),sum=k=>D.reduce((s,d)=>s+d[k],0);
+const T={n:sum("n"),made:sum("made"),other:sum("other"),denied:sum("denied")},pct=(a,b,k=0)=>(100*a/b).toFixed(k)+"%",share=(a,b)=>pct(a,b,a/b<.03?1:0);
+// table
+const all={full:"All applicants",...T,site:[2596,39752]};
+$("tb").innerHTML=[...D].reverse().concat(all).map(d=>`<tr><th scope=row>${d.full}</th>${[d.n,d.made,d.other,d.denied].map(v=>`<td>${num(v)}</td>`).join("")}<td>${pct(d.denied,d.n,1)}</td><td>${d.site?pct(...d.site,1):"–"}</td></tr>`).join("");
+// drawing
+const rnd=s=>()=>{s|=0;s=s+0x6D2B79F5|0;let t=Math.imul(s^s>>>15,1|s);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296};
+const rgb=h=>[1,3,5].map(i=>parseInt(h.slice(i,i+2),16));
+const tint=(c,k)=>`rgb(${c.map(v=>Math.round(k<0?v*(1+k):v+(255-v)*k))})`; // k<0 darker, k>0 lighter
+function shape(g,x0,a0,a1,x1,b0,b1){const m=(x0+x1)/2;g.beginPath();g.moveTo(x0,a0);g.bezierCurveTo(m,a0,m,b0,x1,b0);g.lineTo(x1,b1);g.bezierCurveTo(m,b1,m,a1,x0,a1);g.closePath()}
+// one ribbon, made of fine threads that share its exact width
+function ribbon(g,color,seed,x0,a0,a1,x1,b0,b1){
+  const c=rgb(color),n=Math.max(1,Math.round(Math.max(a1-a0,b1-b0)/2.2)),r=rnd(seed);
+  shape(g,x0,a0,a1,x1,b0,b1);g.fillStyle=tint(c,-.22);g.fill();
+  for(let i=0;i<n;i++){const s=i/n,t=(i+.8)/n;shape(g,x0,a0+(a1-a0)*s,a0+(a1-a0)*t,x1,b0+(b1-b0)*s,b0+(b1-b0)*t);const q=r();g.fillStyle=tint(c,q<.12?.3:q*.5-.38);g.fill()}}
+let W,H,dpr,X0,X1,X2,sel=null,tip,G=[],mid,TOP;const BAR=9,GAP=5;
+function layout(){
+  TOP=44;const inner=H-TOP-54-GAP*(D.length-1),gapMid=(H-TOP-54-inner)/2+H*.05,k=inner*.9/T.n,k2=inner*.9/T.denied;
+  const span=inner*.9+GAP*(D.length-1),y0=TOP+(H-TOP-54-span)/2;
+  let y=y0,z=y0;G=D.map(d=>{const o={d,l0:y,l1:y+d.n*k,r0:z,r1:z+d.denied*k2};y=o.l1+GAP;z=o.r1+GAP;return o});
+  mid={};let m=TOP;const gm=(H-TOP-54-inner*.9)/2;
+  for(const f of["other","made","denied"]){mid[f]=[m,m+T[f]*k];let u=m;for(const o of G){o[f]=[u,u+o.d[f]*k];u=o[f][1]}m=mid[f][1]+gm}
+  for(const o of G){let u=o.l0;for(const f of["other","made","denied"]){o["s"+f]=[u,u+o.d[f]*k];u=o["s"+f][1]}}}
+function paint(){
+  const g=cv.getContext("2d");g.setTransform(dpr,0,0,dpr,0,0);g.clearRect(0,0,W,H);
+  G.forEach((o,i)=>{g.globalAlpha=!sel||sel==o.d.id?1:.1;const c=o.d.color;
+    ["other","made","denied"].forEach((f,j)=>ribbon(g,c,i*9+j,X0+BAR,...o["s"+f],X1,...o[f]));
+    ribbon(g,c,i*9+5,X1+BAR,...o.denied,X2,o.r0,o.r1);
+    g.fillStyle=c;g.fillRect(X0,o.l0,BAR,o.l1-o.l0);g.fillRect(X2,o.r0,BAR,o.r1-o.r0);
+    for(const f of["other","made","denied"])g.fillRect(X1,o[f][0],BAR,o[f][1]-o[f][0])});
+  g.globalAlpha=1;labels(g)}
+const add=(cls,x,y,html,w)=>{const e=document.createElement("span");e.className=cls;e.style.left=x+"px";e.style.top=y+"px";if(w)e.style.width=w+"px";e.innerHTML=html;fig.append(e);return e};
+const BIG={h:1,w:1};
+function side(g,left){
+  const p=G.map(o=>left?(o.l0+o.l1)/2:(o.r0+o.r1)/2),need=G.map(o=>BIG[o.d.id]?74:21),q=[...p];
+  for(let k=0;k<200;k++)for(let i=1;i<q.length;i++){const d=(need[i]+need[i-1])/2-(q[i]-q[i-1]);if(d>0){const f=BIG[G[i].d.id]?1:BIG[G[i-1].d.id]?0:.5;q[i]+=d*f;q[i-1]-=d*(1-f)}}
+  G.forEach((o,i)=>{const d=o.d,v=left?share(d.n,T.n):share(d.denied,T.denied),w=X0-24;
+    const x=left?0:X2+BAR+24,e=BIG[d.id]?add("nm big"+(left?" l":""),x,q[i],`<b>${v}</b>${d.name}`,w):add("nm"+(left?" l":""),x,q[i],left?`${d.name} <b>${v}</b>`:`<b>${v}</b> ${d.name}`,w);
+    if(sel&&sel!=d.id)e.style.opacity=.35;
+    g.strokeStyle="rgba(169,190,208,.55)";g.lineWidth=1;g.beginPath();const a=left?X0-4:X2+BAR+4,b=left?X0-18:X2+BAR+18;g.moveTo(a,p[i]);g.lineTo(b,q[i]);g.stroke()})}
+function labels(g){
+  fig.querySelectorAll("span").forEach(e=>e.remove());side(g,1);side(g,0);
+  const s=sel?D.find(d=>d.id==sel):T,x=X1+BAR+14,who=sel?` ${s.name}`:"";
+  add("hd",X0,G[0].l0-30,`<b>${num(T.n)}</b> applications`);
+  const h=add("hd l",0,G[0].r0-30,`<b>${num(T.denied)}</b> denials, enlarged 12 times`);h.style.left=X2+BAR-h.offsetWidth+"px";
+  add("nm out",x,(mid.other[0]+mid.other[1])/2+4,`<b>${num(s.other)}</b>${sel?s.name+", a":"A"}pproved, but no loan made`);
+  add("nm out",x,mid.made[0]+(mid.made[1]-mid.made[0])*.36,`<b>${num(s.made)}</b>${sel?s.name+", l":"L"}oan made, ${pct(s.made,s.n)}`);
+  const e=add("out",0,0,`<b>${num(s.denied)}</b>${sel?s.name+", d":"D"}enied, ${pct(s.denied,s.n,1)}`);e.style.left=X1+"px";e.style.top=mid.denied[1]+6+"px";
+  tip=add("tip",0,0,"")}
+function draw(){W=fig.clientWidth;dpr=Math.min(2,devicePixelRatio||1);H=Math.max(700,W*.58);cv.width=W*dpr;cv.height=H*dpr;cv.style.height=H+"px";
+  X0=Math.max(172,W*.14);X2=W-X0-BAR;X1=W*.47;layout();paint();minis()}
+// 100 applicants per community
+const ORDER=D.filter(d=>!["u","m"].includes(d.id)).sort((a,b)=>b.denied/b.n-a.denied/a.n);
+$("minis").innerHTML=ORDER.map(d=>`<button class="mini" id="m-${d.id}" type="button" aria-pressed="false"><b class="t">${d.full}</b><canvas aria-hidden="true"></canvas><b class="p">${pct(d.denied,d.n,1)}</b><span>denied<br>${num(d.denied)} of ${num(d.n)}</span></button>`).join("");
+for(const d of ORDER)$("m-"+d.id).onclick=()=>{sel=sel==d.id?null:d.id;for(const k of ORDER)$("m-"+k.id).setAttribute("aria-pressed",k.id==sel);paint()};
+function minis(){for(const d of ORDER){const c=$("m-"+d.id).querySelector("canvas"),w=c.clientWidth,h=170;c.width=w*dpr;c.height=h*dpr;c.style.height=h+"px";
+  const g=c.getContext("2d");g.scale(dpr,dpr);const no=Math.round(100*d.denied/d.n),k=1.05,a0=6,col=rgb(d.color);
+  for(let i=0;i<100;i++){const bad=i>=100-no,y0=a0+i*k,y1=bad?h-6-(99-i)*k*2.1:a0+i*k,x0=2,x1=w-(bad?6:2);
+    g.strokeStyle=bad?tint(col,.12):tint(col,-.52);g.lineWidth=bad?1.5:.75;g.beginPath();g.moveTo(x0,y0);g.bezierCurveTo(w*.5,y0,w*.45,y1,x1,y1);g.stroke();
+    if(bad){g.fillStyle=tint(col,.12);g.beginPath();g.arc(x1,y1,1.3,0,7);g.fill()}}}}
+cv.onpointermove=e=>{const b=cv.getBoundingClientRect(),x=e.clientX-b.left,y=e.clientY-b.top,t=(a,p,q)=>{ // y of a ribbon edge at x
+    let lo=0,hi=1;for(let i=0;i<18;i++){const u=(lo+hi)/2,X=1.5*u*(1-u)+u*u*u;X<a?lo=u:hi=u}const u=lo;return p+(q-p)*(3*u*u-2*u*u*u)};
+  let hit=null;const near=3;
+  for(const o of[...G].reverse()){if(hit||sel&&o.d.id!=sel)continue;
+    if(x>=X0&&x<=X1+BAR)for(const f of["other","made","denied"]){const a=Math.min(1,Math.max(0,(x-X0-BAR)/(X1-X0-BAR)));if(y>=t(a,o["s"+f][0],o[f][0])-1&&y<=t(a,o["s"+f][1],o[f][1])+1){hit=o.d;break}}
+    else if(x>X1&&x<=X2+BAR+near){const a=Math.min(1,Math.max(0,(x-X1-BAR)/(X2-X1-BAR)));if(y>=t(a,o.denied[0],o.r0)-1&&y<=t(a,o.denied[1],o.r1)+1)hit=o.d}}
+  if(!hit){tip.style.display="none";return}
+  tip.innerHTML=`<b>${hit.full}</b><br>${num(hit.n)} applications<br>${num(hit.made)} loans made<br>${num(hit.other)} approved, but no loan made<br>${num(hit.denied)} denied, <b>${pct(hit.denied,hit.n,1)}</b>`;
+  tip.style.display="block";tip.style.left=(x>W/2?x-270:x+20)+"px";tip.style.top=Math.min(H-130,Math.max(0,y-50))+"px"};
+cv.onpointerleave=()=>tip.style.display="none";
+let last=0;const ro=new ResizeObserver(()=>{if(fig.clientWidth!=last){last=fig.clientWidth;draw()}});ro.observe(fig);
+}</script>
+<section class="band"><div class="wrap"><h2>The data behind this chart</h2>
+<p class="lede">Every figure comes from public data in the commons, with its owner credited. Open a dataset to check it or to use it yourself.</p>
+<div class="grid"><a class="card" href="datasets/us/ut/ffiec-hmda-mortgage-lending/index.html" data-layers="economic housing" data-groups="hispanic-latino american-indian-alaska-native native-hawaiian-pacific-islander black-african-american asian multiracial white-non-hispanic" data-place="US-UT" data-mode="mirror" data-text="utah home purchase loans and denials by race and ethnicity, by county (hmda, 2025) consumer financial protection bureau, on behalf of the ffiec how many people of each race and ethnicity applied for a mortgage to buy a home to live in, how many got the loan and how many were denied, for utah and each of its counties. added up from the applications that lenders report under the home mortgage disclosure act. utah hmda mortgage lending home ownership race ethnicity hispanic or latino american indian and alaska native native hawaiian and pacific islander black or african american asian multiracial white, not hispanic"><span class="owner">Consumer Financial Protection Bureau, on behalf of the FFIEC</span><h3>Utah home purchase loans and denials by race and ethnicity, by county (HMDA, 2025)</h3><p>How many people of each race and ethnicity applied for a mortgage to buy a home to live in, how many got the loan and how many were denied, for Utah and each of its counties.</p><div class="meta"><span class="pill in">In the corpus</span><span class="pill">Economic</span><span class="pill">Housing</span><span class="pill">2025</span></div></a></div></div></section>
+<img class="print-poster" alt="" data-src="charts/home-loans/poster.jpg">
+<script>addEventListener("load",()=>setTimeout(()=>{const i=document.querySelector(".print-poster");i.src=i.dataset.src},1500))</script>
+</main>
+<footer><div class="wrap">
+<div>
+<a class="brand" href="index.html"><svg class="wm" viewBox="595 50 835 490" style="height:96px;width:auto" role="img" aria-label="Corpus Initiative"><text transform="translate(608.3 273.7)" fill="var(--logo-ink)" style="font:262.2px 'Instrument Serif',Georgia,serif"><tspan x="0" y="0">Corpus</tspan><tspan x="0" y="207.8">Initiative</tspan></text></svg></a>
+<p style="margin-top:14px">No community lost in the average. An open data commons for underrepresented communities.</p>
+<div class="support">Supported by <a href="https://fisga.co" aria-label="Fisga"><span class="logo-slot has-img logo-fisga" style="width:92px;height:28px"><img src="assets/img/logo-fisga.svg" alt="Fisga logo for the &#x27;Supported by&#x27; line"></span></a></div>
+</div>
+<div><h4>Explore</h4><ul><li><a href="utah-averages.html">What Utah’s averages hide</a></li><li><a href="charts.html">Charts</a></li><li><a href="data.html">Data catalog</a></li><li><a href="sources.html">Sources and partners</a></li><li><a href="about.html#how-to-cite">How to cite</a></li></ul></div>
+<div><h4>Organization</h4><ul><li><a href="about.html">About</a></li><li><a href="people.html">People</a></li><li><a href="share.html">Share your data</a></li><li><a href="mailto:ed@fisga.co">ed@fisga.co</a></li></ul></div>
+<div><h4>For machines</h4><ul><li><a href="catalog/catalog.json">catalog.json</a></li><li><a href="catalog/catalog.csv">catalog.csv</a></li><li><a href="catalog/dcat.jsonld">DCAT catalog</a></li><li><a href="llms.txt">llms.txt</a></li><li><a href="sitemap.xml">sitemap.xml</a></li></ul></div>
+<div class="legal"><span>Our text and metadata: CC BY 4.0. Each dataset keeps its owner’s license.</span><span>This product uses the Census Bureau Data API but is not endorsed or certified by the Census Bureau.</span></div>
+</div></footer>
+<script src="assets/site.js?v=010f4a8d"></script>
+</body>
+</html>

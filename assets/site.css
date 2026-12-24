@@ -333,3 +333,39 @@ footer .legal{grid-column:1/-1;border-top:1px solid #2B4256;padding-top:20px;dis
 #utmap path.top{stroke:var(--coral);stroke-width:3}
 #utmap text{fill:#fff;stroke:#14222E;stroke-width:3px}
 .scale i{background:linear-gradient(90deg,#22395A,#3F78A8,#9CC6EA,#F6E6D4,#F26B5B)}
+/* Chart pages (tools/charts.py). The chart itself is always dark; its own styles are in charts/<name>/chart.html */
+.chart{background:#0A1524;color:#E6F0FA;font:16px/1.55 var(--sans)}
+.chart p{max-width:none}
+.chart .in{max-width:1240px;margin:auto;padding:clamp(28px,4vw,56px) max(5vw,16px)}
+.chart .below section:first-child{margin-top:0}
+.chart .ask{background:var(--cielo);color:#16283A}
+.chart .ask .in{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:24px 56px;align-items:center;padding-block:clamp(32px,3.4vw,48px)}
+.chart .ask h2{font-size:clamp(30px,3.2vw,44px);margin:0 0 12px}
+.chart .ask p{margin:0;font-size:18px;max-width:66ch}
+.chart .ask .actions{margin-top:22px}
+.chart .ask .btn.ghost:hover{color:#16283A;background:#fff}
+.poster-only,.print-poster{display:none}
+.poster .poster-only{display:block}
+.poster :is(.web-only,.below,.hint,header.top,footer),.poster main>:not(.chart,style){display:none!important}
+.poster .chart{min-height:100vh;display:flex;flex-direction:column}
+.poster .chart .in{width:100%;max-width:none;margin:0;padding:64px 64px 44px}
+.poster .chart #poster{flex:1;display:flex;flex-direction:column;justify-content:space-between}
+.poster .chart header{grid-template-rows:auto 1fr}
+.poster .chart header h1{grid-row:1/3}
+.poster .chart header>p{grid-column:2;grid-row:2;align-self:end}
+.poster .chart .mark{grid-column:2;grid-row:1;justify-self:end;--logo-ink:#fff}
+.poster .chart .ask .in{padding-block:44px}
+.poster .chart .ask h2{font-size:60px}
+.poster .chart .ask p{font-size:22px;max-width:62ch}
+.poster .chart .ask .address{font:400 68px/1 var(--serif);margin-top:30px}
+.poster .chart .scan{width:232px}
+.poster .chart .scan svg{display:block;width:100%;height:auto}
+.poster .chart .ask .scan p{font-size:18px;line-height:1.35;margin-top:14px}
+.chart-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:40px 28px;margin-top:36px}
+.chart-card{text-decoration:none;color:var(--ink)}
+.chart-card img{width:100%;height:auto;border-radius:12px}
+.chart-card h2{font-size:28px;line-height:1.12;margin:18px 0 8px}
+.chart-card p{color:var(--soft);margin:0}
+.chart-card:hover h2{text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:1px}
+/* printing a chart page from the browser gives the finished poster */
+@media print{body:has(.print-poster[src]){background:none}body:has(.print-poster[src])>:not(main),body:has(.print-poster[src]) main>:not(.print-poster){display:none!important}.print-poster[src]{display:block;height:98vh;width:auto;max-width:100%;object-fit:contain;margin:auto}}

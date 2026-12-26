@@ -93,10 +93,29 @@ nav.main a.btn{padding:9px 16px;border:0}
 .chip{min-height:40px;padding:8px 14px;border-radius:8px;border:1.5px solid var(--line);background:var(--card);color:var(--ink);font:500 14px var(--sans);cursor:pointer}
 .chip[aria-pressed=true]{background:var(--oceano);border-color:var(--oceano);color:#fff}
 .mapbox{position:relative}
-#utmap{width:100%;height:auto;display:block}
-#utmap path{stroke:#fff;stroke-width:1.2;transition:fill .35s}
-#utmap path:hover,#utmap path.on{stroke:var(--coral);stroke-width:2.4}
-#utmap text{font:500 12px var(--sans);fill:#14222E;paint-order:stroke;stroke:#fff;stroke-width:3px;pointer-events:none}
+/* every state sits in the same box, so the page keeps its shape when the state changes */
+.cmap{width:100%;aspect-ratio:560/690;display:block;animation:arrive .5s ease}
+.cmap[hidden]{display:none}
+@keyframes arrive{from{opacity:0;transform:translateY(10px)}}
+@media(prefers-reduced-motion:reduce){.cmap{animation:none}}
+@media(max-width:860px){.cmap{aspect-ratio:auto;height:auto;max-height:120vw}
+  /* phones: the map follows the buttons that change it, then the figures and the source */
+  .story{gap:0}.story>div:first-child{display:contents}
+  .story .mapbox{order:1;margin:14px 0 26px}.story #maphead,.story #mapbars,.story .source{order:2}}
+#mapstory h3{font:400 clamp(28px,3vw,42px)/1.1 var(--serif);margin:0 0 .5em;text-wrap:balance}
+.state-head{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:20px 40px;margin-bottom:clamp(28px,4vw,52px);padding-bottom:22px;border-bottom:1px solid var(--line)}
+.state-head h2{margin:0}
+.states{display:flex;gap:8px}
+.state{display:grid;justify-items:center;gap:6px;min-width:92px;padding:12px 8px 10px;border-radius:8px;border:1.5px solid transparent;background:none;color:var(--soft);font:500 14px var(--sans);cursor:pointer}
+.state svg{width:44px;height:44px}
+.state path{fill:currentColor;opacity:.55;transition:opacity .2s,fill .2s}
+.state:hover{color:var(--ink)}.state:hover path{opacity:.85}
+.state[aria-pressed=true]{background:var(--card);border-color:var(--line);color:var(--ink)}
+.state[aria-pressed=true] path{fill:var(--coral);opacity:1}
+@media(max-width:600px){.states{width:100%;gap:2px}.state{flex:1;min-width:0;padding-inline:0;font-size:13px}.state svg{width:36px;height:36px}}
+.cmap path{stroke:#fff;stroke-width:1.2;transition:fill .35s}
+.cmap path:hover,.cmap path.on{stroke:var(--coral);stroke-width:2.4}
+.cmap text{font:500 calc(12px*var(--k,1)) var(--sans);fill:#14222E;paint-order:stroke;stroke:#fff;stroke-width:3px;pointer-events:none}
 .scale{display:flex;align-items:center;gap:10px;font-size:13px;color:var(--soft);margin-top:8px}
 .scale i{flex:1;max-width:220px;height:10px;border-radius:5px;background:linear-gradient(90deg,#E6F0FA,#2F4E66)}
 .tip{font-size:15px;min-height:3.2em;margin-top:10px}
@@ -329,9 +348,9 @@ footer .legal{grid-column:1/-1;border-top:1px solid #2B4256;padding-top:20px;dis
 .btn.primary,nav.main a.btn.primary,button.btn,.cite button{color:#16283A}
 .btn.primary:hover,nav.main a.btn.primary:hover{background:#F68A7D;color:#16283A}
 /* map: stronger colour ramp, lowest to highest county per group (2026-12-22) */
-#utmap path{stroke:rgba(255,255,255,.55);stroke-width:1;transition:fill .6s ease}
-#utmap path.top{stroke:var(--coral);stroke-width:3}
-#utmap text{fill:#fff;stroke:#14222E;stroke-width:3px}
+.cmap path{stroke:rgba(255,255,255,.55);stroke-width:1;transition:fill .6s ease}
+.cmap path.top{stroke:var(--coral);stroke-width:3}
+.cmap text{fill:#fff;stroke:#14222E;stroke-width:3px}
 .scale i{background:linear-gradient(90deg,#22395A,#3F78A8,#9CC6EA,#F6E6D4,#F26B5B)}
 /* Chart pages (tools/charts.py). The chart itself is always dark; its own styles are in charts/<name>/chart.html */
 .chart{background:#0A1524;color:#E6F0FA;font:16px/1.55 var(--sans)}

@@ -30,45 +30,60 @@
     setTimeout(() => { b.textContent = old; }, 1800);
   }));
 
-  // County map on the home page
+  // County maps on the home page: one drawing per state, one shown at a time
   const mapData = $('#map-data');
-  const svg = $('#utmap');
-  if (mapData && svg) {
+  if (mapData) {
     const D = JSON.parse(mapData.textContent);
     // colour ramp: deep navy (lowest county) through sky and cream to coral (highest county); square root so one outlier county does not flatten the rest
     const RAMP = [[0x22, 0x39, 0x5A], [0x3F, 0x78, 0xA8], [0x9C, 0xC6, 0xEA], [0xF6, 0xE6, 0xD4], [0xF2, 0x6B, 0x5B]];
     const mix = t => { t = Math.max(0, Math.min(1, t)) * (RAMP.length - 1); const i = Math.min(RAMP.length - 2, Math.floor(t)), f = t - i;
       return '#' + RAMP[i].map((c, k) => Math.round(c + (RAMP[i + 1][k] - c) * f).toString(16).padStart(2, '0')).join(''); };
-    const minEl = $('#mapmin');
-    const tip = $('#maptip'), bars = $('#mapbars'), max = $('#mapmax'), head = $('#maphead');
+    const tip = $('#maptip'), bars = $('#mapbars'), story = $('#mapstory'), link = $('#maplink');
     const fmt = v => (v >= 10 ? v.toFixed(0) : v.toFixed(1)) + '%';
-    let g = D.groups[0].key;
-    const story = $('#mapstory');
-    const tell = grp => { $('h2', story).textContent = grp.title; $('p', story).textContent = grp.text; };
-    // Keep room for the longest story, so the buttons do not jump when the text changes
+    let S = D.states[0], g = D.groups[0].key;
+    const mapOf = s => $(`.cmap[data-state="${s.key}"]`);
+    const tell = ([title, text]) => { $('h3', story).textContent = title; $('p', story).textContent = text; };
+    // Keep room for the longest story of any state, so the buttons do not jump when the text changes
     const fit = () => {
       story.style.minHeight = '';
-      const tallest = Math.max(...D.groups.map(x => { tell(x); return story.offsetHeight; }));
+      const tallest = Math.max(...D.states.flatMap(s => Object.values(s.story)).map(x => { tell(x); return story.offsetHeight; }));
       story.style.minHeight = tallest + 'px';
-      tell(D.groups.find(x => x.key === g));
+      tell(S.story[g]);
+    };
+    // Name the leading county, then the most populous ones, wherever a name fits without touching another
+    const label = (svg, lead) => {
+      const layer = $('g', svg), put = [], box = svg.viewBox.baseVal;
+      // names stay 12px on screen however small the map is drawn
+      const k = Math.max(1, box.width / svg.clientWidth, box.height / svg.clientHeight);
+      svg.style.setProperty('--k', k);
+      layer.textContent = '';
+      [lead, ...S.counties.filter(c => c !== lead).sort((a, b) => b.pop - a.pop)].forEach(c => {
+        const w = (c.name.length * 7 + 8) * k, [x, y] = c.at;
+        if (put.length > 8 || (c !== lead && w > c.wide * 1.1) || put.some(p => Math.abs(p.x - x) < (p.w + w) / 2 && Math.abs(p.y - y) < 20 * k)) return;
+        const t = document.createElementNS('http://www.w3.org/2000/svg', 'text');
+        t.setAttribute('x', Math.max(box.x + w / 2, Math.min(box.x + box.width - w / 2, x))); t.setAttribute('y', y + 4 * k); t.setAttribute('text-anchor', 'middle');
+        t.textContent = c.name; layer.append(t); put.push({ x, y, w });
+      });
     };
     const draw = () => {
-      const grp = D.groups.find(x => x.key === g);
-      tell(grp);
-      const vals = D.counties.map(c => c.share[g]);
-      const top = Math.max(...vals), low = Math.min(...vals), span = top - low || 1;
-      const best = D.counties.reduce((a, b) => (b.share[g] > a.share[g] ? b : a));
+      const grp = D.groups.find(x => x.key === g), svg = mapOf(S);
+      const ranked = [...S.counties].sort((a, b) => b.share[g] - a.share[g]);
+      const lead = ranked[0], top = lead.share[g], low = ranked[ranked.length - 1].share[g], span = top - low || 1;
+      tell(S.story[g]);
+      $$('.cmap').forEach(m => m.toggleAttribute('hidden', m !== svg));
       $$('path', svg).forEach(p => {
-        const c = D.counties.find(x => x.fips === p.dataset.fips);
-        const v = c ? c.share[g] : 0;
-        p.style.fill = mix(Math.sqrt((v - low) / span));
-        p.classList.toggle('top', c === best);
-        p.querySelector('title').textContent = `${c.name} County: ${fmt(v)} ${grp.label}`;
+        const c = S.counties.find(x => x.fips === p.dataset.fips);
+        p.style.fill = mix(Math.sqrt((c.share[g] - low) / span));
+        p.classList.toggle('top', c === lead);
+        p.classList.remove('on');
+        $('title', p).textContent = `${c.name} County: ${fmt(c.share[g])} ${grp.label}`;
       });
-      max.textContent = fmt(top); if (minEl) minEl.textContent = fmt(low);
-      const ranked = [...D.counties].sort((a, b) => b.share[g] - a.share[g]);
-      const lead = ranked[0];
-      head.textContent = `${grp.label}: ${fmt(lead.share[g])} of ${lead.name} County, ${fmt(D.state[g])} of Utah.`;
+      label(svg, lead);
+      $('#mapmax').textContent = fmt(top); $('#mapmin').textContent = fmt(low);
+      $('#mapstate').textContent = S.name;
+      $('#maptracts').textContent = `${S.tracts} ${S.name}`;
+      link.setAttribute('href', S.link[0]); link.textContent = S.link[1];
+      $('#maphead').textContent = `${grp.label}: ${fmt(top)} of ${lead.name} County, ${fmt(S.state[g])} of ${S.name}.`;
       bars.innerHTML = '';
       ranked.slice(0, 5).forEach(c => {
         const row = document.createElement('div'); row.className = 'bar';
@@ -78,21 +93,23 @@
         row.append(n, w, e); bars.append(row);
       });
       $$('.chip').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.g === g)));
+      $$('.state').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.s === S.key)));
       tip.textContent = 'Point at or tap a county for its figure.';
     };
     $$('.chip').forEach(b => b.addEventListener('click', () => { g = b.dataset.g; draw(); }));
+    $$('.state').forEach(b => b.addEventListener('click', () => { S = D.states.find(s => s.key === b.dataset.s); draw(); }));
     const show = p => {
-      $$('path.on', svg).forEach(x => x.classList.remove('on'));
+      $$('.cmap path.on').forEach(x => x.classList.remove('on'));
       p.classList.add('on');
-      const c = D.counties.find(x => x.fips === p.dataset.fips);
+      const c = S.counties.find(x => x.fips === p.dataset.fips);
       const grp = D.groups.find(x => x.key === g);
-      tip.textContent = `${c.name} County: ${fmt(c.share[g])} ${grp.label}, of ${c.pop.toLocaleString('en-US')} residents (2020 Census).`;
+      tip.textContent = `${c.name} County, ${S.name}: ${fmt(c.share[g])} ${grp.label}, of ${c.pop.toLocaleString('en-US')} residents (2020 Census).`;
     };
-    $$('path', svg).forEach(p => { p.addEventListener('pointerenter', () => show(p)); p.addEventListener('click', () => show(p)); p.addEventListener('focus', () => show(p)); });
+    $$('.cmap path').forEach(p => ['pointerenter', 'click', 'focus'].forEach(e => p.addEventListener(e, () => show(p))));
     draw(); fit();
     if (document.fonts && document.fonts.ready) document.fonts.ready.then(fit);
     let width = innerWidth;
-    addEventListener('resize', () => { if (innerWidth !== width) { width = innerWidth; fit(); } });
+    addEventListener('resize', () => { if (innerWidth !== width) { width = innerWidth; draw(); fit(); } });
   }
 
   // Catalog filters on the data page. Looks the controls up fresh on every change and hides cards
@@ -120,6 +137,12 @@
       const s = JSON.parse(sessionStorage.getItem('ci-filter2') || 'null');
       if (s) ['q', 'layer', 'mode', 'place', 'group'].forEach((id, k) => { const el = document.getElementById(id); if (el && s[k] != null) el.value = s[k]; });
     } catch (e) {}
+    // A link such as data.html?place=US-CO opens the catalog on that state, whatever was filtered before
+    const asked = new URLSearchParams(location.search).get('place'), place = document.getElementById('place');
+    if (asked && place && [...place.options].some(o => o.value === asked)) {
+      ['q', 'layer', 'mode', 'group'].forEach(id => { const el = document.getElementById(id); if (el) el.value = ''; });
+      place.value = asked;
+    }
     const ids = new Set(['q', 'layer', 'mode', 'place', 'group']);
     ['input', 'change', 'keyup'].forEach(ev => document.addEventListener(ev, e => { if (e.target && ids.has(e.target.id)) run(); }, true));
     run();

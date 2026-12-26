@@ -216,3 +216,34 @@
   }
   start();
 })();
+
+// Contact form: show the questions that fit the reason, then send without leaving the page.
+(() => {
+  const form = document.getElementById('contact-form');
+  if (!form) return;
+  const status = form.querySelector('.form-status'), button = form.querySelector('[type=submit]');
+  const reason = () => form.querySelector('[name=Reason]:checked');
+  function fit() {
+    form.querySelectorAll('.part').forEach(p => { p.hidden = p.disabled = p.dataset.for !== reason().dataset.k; });
+  }
+  form.addEventListener('change', fit);
+  addEventListener('pageshow', fit);
+  fit();
+  form.addEventListener('submit', async e => {
+    e.preventDefault();
+    const data = new FormData(form);
+    data.set('subject', [reason().value, data.get('Organization') || data.get('name')].join(': '));
+    [...data].forEach(([k, v]) => { if (v === '') data.delete(k); });
+    button.disabled = true; button.textContent = 'Sending…'; status.textContent = '';
+    try {
+      const reply = await fetch(form.action, { method: 'POST', body: data, headers: { Accept: 'application/json' } });
+      if (!reply.ok || !(await reply.json()).success) throw new Error('not sent');
+      form.classList.add('sent');
+      status.textContent = 'Thank you. Your message is on its way, and we will reply by email.';
+      status.focus();
+    } catch (err) {
+      status.textContent = 'Your message was not sent. Your answers are still here, so please try again in a moment.';
+    }
+    button.disabled = false; button.textContent = 'Send message';
+  });
+})();

@@ -14,7 +14,7 @@
 
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Roboto:wght@400;500;700&display=swap">
-<link rel="stylesheet" href="assets/site.css?v=5ef20770">
+<link rel="stylesheet" href="assets/site.css?v=f0054296">
 <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
 <link rel="alternate" type="text/plain" href="llms.txt" title="llms.txt">
 
@@ -30,7 +30,7 @@
 <div>
 <h1>Share your data</h1>
 <p class="lede">If your organization holds data about communities that are often left out, the commons can carry it further, with your name on it everywhere it goes.</p>
-<div class="actions"><a class="btn primary" href="mailto:ed@fisga.co">Start a conversation</a><a class="btn ghost" href="about.html#how-to-cite">See how we cite</a></div>
+<div class="actions"><a class="btn primary" href="#contact">Start a conversation</a><a class="btn ghost" href="about.html#how-to-cite">See how we cite</a></div>
 </div>
 
 </div></section>
@@ -52,9 +52,29 @@
 <li>Tribal data without the nation’s consent.</li></ul></div>
 </div></section>
 
-<section class="band deep"><div class="wrap cta">
-<div><h2 style="color:#fff">Start with one dataset</h2><p class="lede">Write to <a href="mailto:ed@fisga.co">ed@fisga.co</a>. Tell us which dataset, and which of the three levels fits.</p></div>
-<a class="btn primary" href="mailto:ed@fisga.co">Email us</a>
+<section class="band tint" id="contact"><div class="wrap contact">
+<div><h2>Get in touch</h2>
+<p class="lede">Offer a dataset, ask about ours, or request an interview. One dataset is enough to start.</p></div>
+<form class="contact-form" id="contact-form" action="https://api.web3forms.com/submit" method="POST">
+<input type="hidden" name="access_key" value="1894861c-868d-48f8-8076-31aff4941e63">
+<input type="hidden" name="subject" value="Message from corpusinitiative.com">
+<input type="hidden" name="from_name" value="Corpus Initiative website">
+<input type="checkbox" name="botcheck" class="trap" tabindex="-1" autocomplete="off" aria-hidden="true">
+<fieldset class="picks"><legend>What is this about?</legend><label class="pick"><input type="radio" name="Reason" value="Share data" data-k="share" checked><span>Share data</span></label><label class="pick"><input type="radio" name="Reason" value="Ask about our data" data-k="question"><span>Ask about our data</span></label><label class="pick"><input type="radio" name="Reason" value="Media request" data-k="media"><span>Media request</span></label><label class="pick"><input type="radio" name="Reason" value="Something else" data-k="other"><span>Something else</span></label></fieldset>
+<div class="pair"><div class="field"><label for="f-name">Your name</label><input id="f-name" name="name" type="text" maxlength="200" required autocomplete="name"></div><div class="field"><label for="f-email">Your email</label><input id="f-email" name="email" type="email" maxlength="200" required autocomplete="email"></div></div>
+<div class="field"><label for="f-organization">Organization <span>(optional)</span></label><input id="f-organization" name="Organization" type="text" maxlength="200" autocomplete="organization"></div>
+<fieldset class="part" data-for="share"><legend class="sr">About your data</legend>
+<div class="pair"><div class="field"><label for="f-type-of-organization">Type of organization <span>(optional)</span></label><select id="f-type-of-organization" name="Type of organization"><option value="">Choose one</option><option>Community organization or nonprofit</option><option>Tribal nation or tribal organization</option><option>University or research group</option><option>Government agency</option><option>Business or industry group</option><option>Health care</option><option>Foundation</option><option>Other</option></select></div>
+<div class="field"><label for="f-how-you-would-like-to-share">How you would like to share <span>(optional)</span></label><select id="f-how-you-would-like-to-share" name="How you would like to share"><option value="">Choose one</option><option>Not sure yet</option><option>Link and cite</option><option>Republish</option><option>Data partner</option></select></div></div>
+<div class="field"><label for="f-data-you-hold">What data do you hold? <span>(optional)</span></label><p class="small" id="f-data-you-hold-hint">The topic, the communities and places it covers, and the years. Please describe it only, and do not send records about individuals.</p><textarea aria-describedby="f-data-you-hold-hint" id="f-data-you-hold" name="Data you hold" rows="4" maxlength="4000"></textarea></div>
+</fieldset>
+<fieldset class="part" data-for="media"><legend class="sr">About your story</legend>
+<div class="pair"><div class="field"><label for="f-outlet">Outlet <span>(optional)</span></label><input id="f-outlet" name="Outlet" type="text" maxlength="200" ></div><div class="field"><label for="f-deadline">Deadline <span>(optional)</span></label><input id="f-deadline" name="Deadline" type="text" maxlength="200" ></div></div>
+</fieldset>
+<div class="field"><label for="f-message">Your message</label><textarea id="f-message" name="message" rows="4" maxlength="4000" required></textarea></div>
+<div class="send"><button class="btn primary" type="submit">Send message</button><p class="small">We use your details only to reply to you. Web3Forms, a form service, delivers the message and keeps a copy.</p></div>
+<p class="form-status" role="status" aria-live="polite" tabindex="-1"></p>
+</form>
 </div></section>
 </main>
 <footer><div class="wrap">
@@ -64,10 +84,10 @@
 <div class="support">Supported by <a href="https://fisga.co" aria-label="Fisga"><span class="logo-slot has-img logo-fisga" style="width:92px;height:28px"><img src="assets/img/logo-fisga.svg" alt="Fisga logo for the &#x27;Supported by&#x27; line"></span></a></div>
 </div>
 <div><h4>Explore</h4><ul><li><a href="utah-averages.html">What Utah’s averages hide</a></li><li><a href="charts.html">Charts</a></li><li><a href="data.html">Data catalog</a></li><li><a href="sources.html">Sources and partners</a></li><li><a href="about.html#how-to-cite">How to cite</a></li></ul></div>
-<div><h4>Organization</h4><ul><li><a href="about.html">About</a></li><li><a href="people.html">People</a></li><li><a href="share.html">Share your data</a></li></ul></div>
+<div><h4>Organization</h4><ul><li><a href="about.html">About</a></li><li><a href="people.html">People</a></li><li><a href="share.html">Share your data</a></li><li><a href="share.html#contact">Contact</a></li></ul></div>
 <div><h4>For machines</h4><ul><li><a href="catalog/catalog.json">catalog.json</a></li><li><a href="catalog/catalog.csv">catalog.csv</a></li><li><a href="catalog/dcat.jsonld">DCAT catalog</a></li><li><a href="llms.txt">llms.txt</a></li><li><a href="sitemap.xml">sitemap.xml</a></li></ul></div>
 <div class="legal"><span>Our text and metadata: CC BY 4.0. Each dataset keeps its owner’s license.</span><span>This product uses the Census Bureau Data API but is not endorsed or certified by the Census Bureau.</span></div>
 </div></footer>
-<script src="assets/site.js?v=ef014bd0"></script>
+<script src="assets/site.js?v=c913f6de"></script>
 </body>
 </html>
